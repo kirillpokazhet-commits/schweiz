@@ -1,0 +1,1170 @@
+{
+  "id": 8,
+  "level": "A1.2",
+  "titleDe": "Beruf und Arbeit",
+  "titleRu": "Профессия и работа",
+  "subtitleRu": "Профессии, предлоги времени vor / seit / für, Präteritum sein и haben, вакансии",
+  "theory": [
+    {
+      "id": "sec-a",
+      "badge": "Раздел A",
+      "title": "Профессии, суффикс -in, als и bei",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Чтобы назвать женскую профессию, к форме мужского рода обычно добавляют суффикс **-in**. Во многих коротких словах корневые гласные **a, o, u** получают умлаут (**ä, ö, ü**). Если слово заканчивается на **-mann**, в женском роде оно меняется на **-frau**."
+        },
+        {
+          "type": "table",
+          "caption": "Образование названий профессий",
+          "headers": ["Мужской род (der)", "Женский род (die)", "Перевод"],
+          "rows": [
+            ["der Mechatroniker", "die Mechatronikerin", "мехатроник"],
+            ["der Polizist", "die Polizistin", "полицейский"],
+            ["der Journalist", "die Journalistin", "журналист"],
+            ["der Arzt", "die Ärztin", "врач (умлаут a → ä)"],
+            ["der Koch", "die Köchin", "повар (умлаут o → ö)"],
+            ["der Verkäufer", "die Verkäuferin", "продавец"],
+            ["der Hausmann", "die Hausfrau", "домохозяин / домохозяйка"],
+            ["der Pflegefachmann", "die Pflegefachfrau", "медбрат / медсестра"]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "rule",
+          "title": "Профессия без артикля + als / bei",
+          "text": "После глаголов **sein** (быть) и **arbeiten als** (работать кем-либо) название профессии употребляется **без артикля**: *Ich bin Ärztin. Ich arbeite als Hauswart.* Предлог **bei** указывает на компанию или работодателя: *Ich arbeite bei «Immowohl».*"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "de": "Was sind Sie von Beruf? — Ich bin Physiotherapeutin.",
+              "ru": "Кто вы по профессии? — Я физиотерапевт."
+            },
+            {
+              "de": "Was machst du beruflich? — Ich arbeite als Fahrer bei einem Paketdienst.",
+              "ru": "Кем ты работаешь? — Я работаю водителем в службе доставки посылок."
+            },
+            {
+              "de": "Ich mache eine Ausbildung als Köchin.",
+              "ru": "Я прохожу профессиональное обучение на повара."
+            },
+            {
+              "de": "Ich bin angestellt. / Ich bin selbständig. / Ich bin im Moment arbeitslos.",
+              "ru": "Я работаю по найму. / Я работаю на себя (ИП). / Сейчас я без работы."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-b",
+      "badge": "Раздел B",
+      "title": "Предлоги времени: vor, seit и für",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "В немецком важно различать **когда** произошло событие в прошлом (**vor**), **как долго** оно уже длится до сих пор (**seit**) и **на какой срок** рассчитано действие (**für**)."
+        },
+        {
+          "type": "table",
+          "caption": "Сравнение vor, seit и für",
+          "headers": ["Предлог и падеж", "Вопрос и время", "der Monat / das Jahr / die Woche", "Plural (два…)"],
+          "rows": [
+            [
+              "vor + Dativ\n(… назад)",
+              "Wann? (Когда?)\nПрошлое (Perfekt / Präteritum)",
+              "vor einem Monat\nvor einem Jahr\nvor einer Woche",
+              "vor zwei Monaten\nvor zwei Jahren\nvor zwei Wochen"
+            ],
+            [
+              "seit + Dativ\n(с тех пор / уже)",
+              "Seit wann? Wie lange?\nНачалось в прошлом, длится сейчас (Präsens!)",
+              "seit einem Monat\nseit einem Jahr\nseit einer Woche",
+              "seit zwei Monaten\nseit zwei Jahren\nseit zwei Wochen"
+            ],
+            [
+              "für + Akkusativ\n(на срок)",
+              "Für wie lange?\nДлительность / план",
+              "für einen Monat\nfür ein Jahr\nfür eine Woche",
+              "für zwei Monate\nfür zwei Jahre\nfür zwei Wochen"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "tip",
+          "title": "Подсказка: время глагола и окончание -n в Dativ Plural",
+          "text": "С **seit** обычно используется настоящее время (**Präsens**), потому что действие всё ещё продолжается: *Ich wohne seit einem Jahr in Zürich.* Во множественном числе после **vor** и **seit** (Dativ) существительные получают окончание **-n**: *vor drei Monat**en***, *seit fünf Jahr**en***. После **für** (Akkusativ) этого **-n** нет: *für drei Monat**e***."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "de": "Wann haben Sie die Ausbildung gemacht? — Vor zehn Jahren.",
+              "ru": "Когда вы получили образование? — Десять лет назад."
+            },
+            {
+              "de": "Seit wann arbeiten Sie bei «Immowohl»? — Seit 35 Jahren.",
+              "ru": "С каких пор вы работаете в «Immowohl»? — Уже 35 лет."
+            },
+            {
+              "de": "Ich suche für einen Monat einen Job.",
+              "ru": "Я ищу работу на один месяц."
+            },
+            {
+              "de": "Wie lange hat die Ausbildung gedauert? — Drei Jahre.",
+              "ru": "Как долго длилось обучение? — Три года. (Длительность в прошлом без предлога)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-c",
+      "badge": "Раздел C",
+      "title": "Präteritum глаголов sein и haben",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Для рассказа о прошлом с глаголами **sein** (быть) и **haben** (иметь) в разговорной и письменной речи используют форму **Präteritum** — вместо громоздкого Perfekt."
+        },
+        {
+          "type": "table",
+          "caption": "Спряжение sein и haben в настоящем и прошедшем времени",
+          "headers": ["Местоимение", "sein (Präsens → Präteritum)", "haben (Präsens → Präteritum)"],
+          "rows": [
+            ["ich", "bin → war", "habe → hatte"],
+            ["du", "bist → warst", "hast → hattest"],
+            ["er / es / sie", "ist → war", "hat → hatte"],
+            ["wir", "sind → waren", "haben → hatten"],
+            ["ihr", "seid → wart", "habt → hattet"],
+            ["sie / Sie", "sind → waren", "haben → hatten"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "de": "Früher hatte ich total viel Arbeit und oft Stress.",
+              "ru": "Раньше у меня было очень много работы и часто стресс."
+            },
+            {
+              "de": "Mein Chef war gar nicht nett, aber die Arbeitskollegen waren super.",
+              "ru": "Мой начальник был совсем не милым, но коллеги по работе были супер."
+            },
+            {
+              "de": "Hattest du gleich deine eigene Praxis? — Nein, ich hatte noch keine Berufserfahrung.",
+              "ru": "У тебя сразу была своя практика? — Нет, у меня ещё не было опыта работы."
+            },
+            {
+              "de": "Wo wart ihr am Samstag? — Wir waren bei Freunden.",
+              "ru": "Где вы были в субботу? — Мы были у друзей."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-d",
+      "badge": "Раздел D · Schweiz",
+      "title": "Вакансии, звонок и особенности Швейцарии",
+      "blocks": [
+        {
+          "type": "callout",
+          "variant": "swiss",
+          "title": "Особенности швейцарского стандарта (Schweizer Hochdeutsch)",
+          "text": "В швейцарском издании учебника буква **ß не используется** — вместо неё всегда пишется **ss** (*ich heisse*, *Spass*, *Freundliche Grüsse*, *gross*). Также здесь принята местная лексика: **das Spital** (больница вместо *Krankenhaus*), **der Hauswart** (смотритель здания), **die Coiffeuse** (парикмахерша), **die Spitex** (служба ухода на дому), **selbständig** (пишется с одним st)."
+        },
+        {
+          "type": "table",
+          "caption": "Слова из объявлений о работе (Stellenanzeigen)",
+          "headers": ["Немецкий", "Перевод"],
+          "rows": [
+            ["die Vollzeit / die Teilzeit", "полная занятость / частичная занятость"],
+            ["ganztags / halbtags", "полный день / полдня"],
+            ["befristet", "срочный (на ограниченный срок)"],
+            ["die Aushilfe, -n", "подсобный работник / временный помощник"],
+            ["im Stundenlohn / auf Stundenlohn-Basis", "с почасовой оплатой"],
+            ["vormittags / nachmittags / abends", "по утрам (до обеда) / во второй половине дня / по вечерам"],
+            ["montags / samstags / jeweils", "по понедельникам / по субботам / каждый раз"]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "de": "Guten Tag, ich habe Ihre Stellenanzeige gelesen. Ist die Stelle noch frei?",
+              "ru": "Добрый день, я прочитал(а) ваше объявление о вакансии. Место ещё свободно?"
+            },
+            {
+              "de": "Wie ist denn die Arbeitszeit? — Jeweils samstags von 10 bis 18 Uhr.",
+              "ru": "Какой график работы? — Каждый раз по субботам с 10 до 18 часов."
+            },
+            {
+              "de": "Dann kommen Sie doch mal vorbei. Können Sie morgen um 12 Uhr?",
+              "ru": "Тогда заходите как-нибудь. Вы можете завтра в 12 часов?"
+            },
+            {
+              "de": "Ja, da kann ich. Auf Wiederhören!",
+              "ru": "Да, в это время я могу. До свидания (по телефону)!"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l8-ex-01",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "choice",
+      "promptRu": "Выберите правильную форму женского рода для профессии «der Arzt»:",
+      "options": ["die Arztin", "die Ärztin", "die Ärzte", "die Arztfrau"],
+      "correctIndex": 1,
+      "explanationRu": "У коротких слов с корневым гласным a, o или u при добавлении суффикса -in появляется умлаут: der Arzt → die Ärztin."
+    },
+    {
+      "id": "l8-ex-02",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "choice",
+      "promptRu": "Как правильно сказать «Он работает поваром в ресторане»?",
+      "contextDe": "Er arbeitet ___ Koch in einem Restaurant.",
+      "options": ["als", "bei", "wie", "für"],
+      "correctIndex": 0,
+      "explanationRu": "Для указания роли или профессии после глагола arbeiten используется предлог «als» (в качестве кого) без артикля."
+    },
+    {
+      "id": "l8-ex-03",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "cloze",
+      "promptRu": "Заполните два пропуска подходящими предлогами:",
+      "parts": ["Ich arbeite ", " Hauswart ", " «Immowohl»."],
+      "bank": ["als", "bei", "in", "mit"],
+      "answers": ["als", "bei"],
+      "translationRu": "Я работаю смотрителем здания в компании «Immowohl».",
+      "explanationRu": "Перед названием профессии ставится «als» (кем работаю), а перед названием компании или работодателя — «bei» (где / у кого работаю)."
+    },
+    {
+      "id": "l8-ex-04",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "choice",
+      "promptRu": "Выберите грамматически правильный ответ о профессии:",
+      "contextDe": "Was sind Sie von Beruf?",
+      "options": [
+        "Ich bin ein Physiotherapeutin.",
+        "Ich bin Physiotherapeutin.",
+        "Ich arbeite Physiotherapeutin.",
+        "Ich bin als Physiotherapeutin."
+      ],
+      "correctIndex": 1,
+      "explanationRu": "После глагола sein (ich bin) профессия называется без артикля и без предлога als: «Ich bin Physiotherapeutin»."
+    },
+    {
+      "id": "l8-ex-05",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "choice",
+      "promptRu": "Какая пара образована НЕВЕРНО?",
+      "options": [
+        "der Koch → die Köchin",
+        "der Polizist → die Polizistin",
+        "der Pflegefachmann → die Pflegefachmannin",
+        "der Journalist → die Journalistin"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Слова на -mann в женском роде меняют окончание на -frau: der Pflegefachmann → die Pflegefachfrau."
+    },
+    {
+      "id": "l8-ex-06",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "cloze",
+      "promptRu": "Вставьте подходящее слово в предложение о занятости:",
+      "parts": ["Sofia hat eine eigene Praxis. Sie ist ", "."],
+      "bank": ["selbständig", "arbeitslos", "Schülerin", "angestellt"],
+      "answers": ["selbständig"],
+      "translationRu": "У Софии своя практика. Она работает на себя (самозанятая).",
+      "explanationRu": "Если у человека собственная практика или бизнес, он «selbständig» (работает самостоятельно). «Angestellt» — работа по найму."
+    },
+    {
+      "id": "l8-ex-07",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "builder",
+      "promptRu": "Соберите фразу на немецком:",
+      "translationRu": "Она работает по профессии полицейской.",
+      "correctTokens": ["Sie", "arbeitet", "als", "Polizistin."],
+      "distractors": ["bei", "eine"],
+      "altAccepted": [["Sie", "arbeitet", "als", "Polizistin."]],
+      "explanationRu": "«Sie arbeitet als Polizistin.» — с глаголом arbeiten профессия вводится через als без артикля."
+    },
+    {
+      "id": "l8-ex-08",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "match",
+      "promptRu": "Соедините профессию с местом работы (по упр. A1 учебника):",
+      "pairs": [
+        { "left": "die Ärztin", "right": "das Spital" },
+        { "left": "der Hauswart", "right": "das Wohnhaus" },
+        { "left": "der Verkäufer", "right": "die Bäckerei" },
+        { "left": "die Journalistin", "right": "die Zeitung" }
+      ],
+      "explanationRu": "Врач работает в больнице (das Spital), смотритель — в жилом доме (das Wohnhaus), продавец — в булочной (die Bäckerei), журналистка — в газете (die Zeitung)."
+    },
+    {
+      "id": "l8-ex-09",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "cloze",
+      "promptRu": "Дополните фразу из диалога о поиске работы:",
+      "parts": ["Ich habe im Moment keinen Job. Ich bin ", "."],
+      "bank": ["arbeitslos", "berufstätig", "selbständig", "angestellt"],
+      "answers": ["arbeitslos"],
+      "translationRu": "Сейчас у меня нет работы. Я безработный(-ая).",
+      "explanationRu": "«arbeitslos» означает «безработный», а «berufstätig» — «работающий / имеющий работу»."
+    },
+    {
+      "id": "l8-ex-10",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "builder",
+      "promptRu": "Соберите вопрос собеседнику на «Вы»:",
+      "translationRu": "Кем Вы работаете по профессии?",
+      "correctTokens": ["Was", "machen", "Sie", "beruflich?"],
+      "distractors": ["bist", "als"],
+      "altAccepted": [["Was", "machen", "Sie", "beruflich?"]],
+      "explanationRu": "Вежливый вопрос о роде деятельности — «Was machen Sie beruflich?» или «Was sind Sie von Beruf?»."
+    },
+    {
+      "id": "l8-ex-11",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "choice",
+      "promptRu": "Выберите правильный глагол:",
+      "contextDe": "Jennifer ___ eine Ausbildung als Köchin.",
+      "options": ["arbeitet", "macht", "ist", "wohnt"],
+      "correctIndex": 1,
+      "explanationRu": "В немецком языке устойчивое выражение — «eine Ausbildung machen» (проходить обучение / учиться на специальность)."
+    },
+    {
+      "id": "l8-ex-12",
+      "topic": "Профессии, суффикс -in, als и bei",
+      "type": "match",
+      "promptRu": "Соедините начало и конец предложений о работе:",
+      "pairs": [
+        { "left": "Ich arbeite", "right": "als Pizza-Kurier." },
+        { "left": "Ich bin bei", "right": "Rüegg & Partner angestellt." },
+        { "left": "Ich mache", "right": "eine Ausbildung als Koch." },
+        { "left": "Ich bin leider", "right": "nicht berufstätig." }
+      ],
+      "explanationRu": "als + профессия, bei + компания + angestellt, eine Ausbildung machen, nicht berufstätig sein."
+    },
+    {
+      "id": "l8-ex-13",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Выберите правильный предлог (действие началось в прошлом и длится сейчас):",
+      "contextDe": "Ich wohne ___ einem Jahr in Winterthur.",
+      "hintRu": "Я живу в Винтертуре уже один год.",
+      "options": ["vor", "seit", "für", "um"],
+      "correctIndex": 1,
+      "explanationRu": "Так как человек всё ещё живёт в Винтертуре (глагол в Präsens: wohne), используется «seit» + Dativ."
+    },
+    {
+      "id": "l8-ex-14",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Выберите правильный предлог (событие завершилось в прошлом):",
+      "contextDe": "Ich bin ___ sechs Monaten in die Schweiz gekommen.",
+      "hintRu": "Я приехал в Швейцарию шесть месяцев назад.",
+      "options": ["seit", "vor", "für", "bis"],
+      "correctIndex": 1,
+      "explanationRu": "Приезд уже состоялся в прошлом (Perfekt: bin gekommen), поэтому «шесть месяцев назад» переводится предлогом «vor» + Dativ."
+    },
+    {
+      "id": "l8-ex-15",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Выберите правильную форму артикля после предлога «für»:",
+      "contextDe": "Nadim sucht für ___ Monat einen Job.",
+      "hintRu": "der Monat (мужской род), предлог für требует Akkusativ.",
+      "options": ["einem", "einen", "ein", "einer"],
+      "correctIndex": 1,
+      "explanationRu": "Предлог «für» всегда требует Akkusativ. Слово Monat — мужского рода (der Monat), в Akkusativ получается «einen Monat»."
+    },
+    {
+      "id": "l8-ex-16",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "cloze",
+      "promptRu": "Вставьте подходящие формы времени в рассказ:",
+      "parts": ["Anna ist ", " einer Woche fertig mit der Schule. Nun möchte sie ", " ein Jahr im Ausland arbeiten."],
+      "bank": ["seit", "für", "vor", "einen"],
+      "answers": ["seit", "für"],
+      "translationRu": "Анна закончила школу неделю назад (и уже неделю свободна — состояние длится). Теперь она хочет поработать за границей один год.",
+      "explanationRu": "В первом предложении «ist fertig» описывает текущее состояние, которое длится неделю → «seit einer Woche». Во втором указан срок будущей поездки → «für ein Jahr»."
+    },
+    {
+      "id": "l8-ex-17",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Какая форма правильна после «vor» во множественном числе?",
+      "contextDe": "Mein Mann und ich haben vor drei ___ geheiratet.",
+      "options": ["Jahre", "Jahren", "Jahr", "Jahres"],
+      "correctIndex": 1,
+      "explanationRu": "После предлогов vor и seit стоит Dativ. Во множественном числе в Dativ существительное получает окончание -n: vor drei Jahren."
+    },
+    {
+      "id": "l8-ex-18",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Какая форма правильна после «für» во множественном числе?",
+      "contextDe": "Die Ausbildung dauert noch für zwei ___.",
+      "options": ["Monaten", "Monate", "Monat", "Monatem"],
+      "correctIndex": 1,
+      "explanationRu": "После «für» стоит Akkusativ. В Akkusativ Plural окончание -n не добавляется: für zwei Monate."
+    },
+    {
+      "id": "l8-ex-19",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "cloze",
+      "promptRu": "Подставьте правильный артикль в Dativ (die Woche):",
+      "parts": ["Sie lernt erst seit ", " Woche Deutsch."],
+      "bank": ["eine", "einer", "einem", "einen"],
+      "answers": ["einer"],
+      "translationRu": "Она учит немецкий только одну неделю.",
+      "explanationRu": "Слово Woche — женского рода (die Woche). После предлога seit нужен Dativ: die → einer (seit einer Woche)."
+    },
+    {
+      "id": "l8-ex-20",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "cloze",
+      "promptRu": "Подставьте правильный артикль в Dativ (das Jahr):",
+      "parts": ["Er lebt schon seit ", " Jahr in Chur."],
+      "bank": ["ein", "einem", "einer", "einen"],
+      "answers": ["einem"],
+      "translationRu": "Он живёт в Куре уже один год.",
+      "explanationRu": "Слово Jahr — среднего рода (das Jahr). В Dativ средний род имеет форму «einem»: seit einem Jahr."
+    },
+    {
+      "id": "l8-ex-21",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "builder",
+      "promptRu": "Соберите вопрос о начале обучения:",
+      "translationRu": "Когда вы прошли обучение?",
+      "correctTokens": ["Wann", "haben", "Sie", "die", "Ausbildung", "gemacht?"],
+      "distractors": ["Seit", "für"],
+      "altAccepted": [["Wann", "haben", "Sie", "die", "Ausbildung", "gemacht?"]],
+      "explanationRu": "Вопрос о моменте в прошлом начинается с «Wann», глагол haben стоит на втором месте, а причастие gemacht — в конце."
+    },
+    {
+      "id": "l8-ex-22",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "builder",
+      "promptRu": "Соберите ответ с предлогом «seit»:",
+      "translationRu": "Я уже пять месяцев учу немецкий.",
+      "correctTokens": ["Ich", "lerne", "seit", "fünf", "Monaten", "Deutsch."],
+      "distractors": ["vor", "Monate"],
+      "altAccepted": [
+        ["Ich", "lerne", "seit", "fünf", "Monaten", "Deutsch."],
+        ["Seit", "fünf", "Monaten", "lerne", "ich", "Deutsch."]
+      ],
+      "explanationRu": "С предлогом seit используется Präsens (lerne) и Dativ Plural с окончанием -n (fünf Monaten)."
+    },
+    {
+      "id": "l8-ex-23",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "match",
+      "promptRu": "Соедините вопрос с подходящим ответом:",
+      "pairs": [
+        { "left": "Wann bist du geboren?", "right": "1989." },
+        { "left": "Wann hast du den Kurs gemacht?", "right": "Vor zwei Monaten." },
+        { "left": "Seit wann lebst du in Basel?", "right": "Seit einem Jahr." },
+        { "left": "Wie lange hat die Ausbildung gedauert?", "right": "Drei Jahre." }
+      ],
+      "explanationRu": "На вопрос Wann? отвечает год (без предлога) или vor + Dativ. На Seit wann? — seit + Dativ. На Wie lange? (длительность) — просто срок."
+    },
+    {
+      "id": "l8-ex-24",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Как правильно указать год рождения по-немецки?",
+      "contextDe": "Antonio, wann bist du geboren?",
+      "options": [
+        "Ich bin in 1989 geboren.",
+        "Ich bin 1989 geboren.",
+        "Ich bin vor 1989 geboren.",
+        "Ich habe 1989 geboren."
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Перед годом рождения в немецком предлог «in» не ставится: просто «Ich bin 1989 geboren» (читается: neunzehnhundertneunundachtzig)."
+    },
+    {
+      "id": "l8-ex-25",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "cloze",
+      "promptRu": "Дополните вежливое деловое письмо о практике (Bewerbung):",
+      "parts": ["Sehr ", " Herr Winter, ich möchte gern ein Praktikum machen. Für weitere Informationen ", " ich Ihnen gern zur Verfügung."],
+      "bank": ["geehrter", "stehe", "geehrte", "habe"],
+      "answers": ["geehrter", "stehe"],
+      "translationRu": "Уважаемый господин Винтер, я бы хотел(а) пройти практику. Для дальнейшей информации я с радостью в Вашем распоряжении.",
+      "explanationRu": "При обращении к мужчине пишется «Sehr geehrter Herr…» (к женщине — «Sehr geehrte Frau…»). Стандартная концовка: «Für weitere Informationen stehe ich Ihnen gern zur Verfügung.»"
+    },
+    {
+      "id": "l8-ex-26",
+      "topic": "Предлоги времени: vor, seit и für",
+      "type": "choice",
+      "promptRu": "Как правильно закончить деловое письмо в Швейцарии?",
+      "options": [
+        "Freundliche Grüße",
+        "Freundliche Grüsse",
+        "Schöne Grüss",
+        "Hallo zusammen"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В Швейцарии вместо буквы ß всегда пишется ss, поэтому стандартная подпись в письме — «Freundliche Grüsse»."
+    },
+    {
+      "id": "l8-ex-27",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "choice",
+      "promptRu": "Выберите форму глагола sein в Präteritum для «ich»:",
+      "contextDe": "Ich glaube, ich ___ keine gute Kellnerin.",
+      "options": ["bin", "war", "hatte", "wart"],
+      "correctIndex": 1,
+      "explanationRu": "В прошедшем времени Präteritum от глагола sein для 1-го лица (ich) используется форма «war»."
+    },
+    {
+      "id": "l8-ex-28",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "choice",
+      "promptRu": "Выберите форму глагола haben в Präteritum для «ich»:",
+      "contextDe": "Ich ___ am Anfang noch fast keine Berufserfahrung.",
+      "options": ["habe", "war", "hatte", "hatten"],
+      "correctIndex": 2,
+      "explanationRu": "«У меня не было опыта» — прошедшее время от haben для «ich» звучит как «hatte»."
+    },
+    {
+      "id": "l8-ex-29",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "cloze",
+      "promptRu": "Заполните пропуски формами «war» и «waren»:",
+      "parts": ["Mein erster Job ", " nicht einfach. Meine Arbeitskollegen ", " leider nicht sehr nett."],
+      "bank": ["war", "waren", "wart", "hatte"],
+      "answers": ["war", "waren"],
+      "translationRu": "Моя первая работа была непростой. Мои коллеги, к сожалению, были не очень милыми.",
+      "explanationRu": "«Mein erster Job» (ед. число, er) → «war». «Meine Arbeitskollegen» (мн. число, sie) → «waren»."
+    },
+    {
+      "id": "l8-ex-30",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "choice",
+      "promptRu": "Выберите правильную форму для обращения на «du»:",
+      "contextDe": "___ du ein schönes Wochenende, Sandra?",
+      "options": ["Warst", "Hattest", "Hattet", "Hatte"],
+      "correctIndex": 1,
+      "explanationRu": "Устойчивое выражение «ein schönes Wochenende haben» (хорошо провести выходные). Для «du» в Präteritum нужна форма «Hattest»."
+    },
+    {
+      "id": "l8-ex-31",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "cloze",
+      "promptRu": "Дополните диалог о выходных (обращение на «ihr» — вы все):",
+      "parts": ["Wo ", " ihr denn am Samstag? — Wir ", " bei Freunden in Schweden."],
+      "bank": ["wart", "waren", "warst", "hatten"],
+      "answers": ["wart", "waren"],
+      "translationRu": "Где же вы были в субботу? — Мы были у друзей в Швеции.",
+      "explanationRu": "Для местоимения «ihr» (вы) форма глагола sein в Präteritum — «wart», а для «wir» (мы) — «waren»."
+    },
+    {
+      "id": "l8-ex-32",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "choice",
+      "promptRu": "Выберите правильный глагол:",
+      "contextDe": "Oh, schön! Und wie ___ das Wetter? ___ ihr viel Sonne?",
+      "options": [
+        "war / Hattet",
+        "hatte / Wart",
+        "war / Hattest",
+        "waren / Hatten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Какой БЫЛА погода → «war das Wetter». БЫЛО ЛИ у вас (ihr) много солнца → «Hattet ihr viel Sonne»."
+    },
+    {
+      "id": "l8-ex-33",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "cloze",
+      "promptRu": "Выберите верную форму для «er»:",
+      "parts": ["Mein Freund war nicht da. Er ", " leider einen Termin."],
+      "bank": ["war", "hatte", "hattest", "waren"],
+      "answers": ["hatte"],
+      "translationRu": "Моего друга не было. У него, к сожалению, была назначена встреча.",
+      "explanationRu": "«Иметь встречу / запись» — einen Termin haben. Для «er» в Präteritum — «hatte»."
+    },
+    {
+      "id": "l8-ex-34",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "builder",
+      "promptRu": "Соберите предложение о прошлой работе:",
+      "translationRu": "Раньше у меня было очень много работы.",
+      "correctTokens": ["Früher", "hatte", "ich", "total", "viel", "Arbeit."],
+      "distractors": ["war", "habe"],
+      "altAccepted": [
+        ["Früher", "hatte", "ich", "total", "viel", "Arbeit."],
+        ["Ich", "hatte", "früher", "total", "viel", "Arbeit."]
+      ],
+      "explanationRu": "Глагол «hatte» всегда стоит на втором месте в повествовательном предложении."
+    },
+    {
+      "id": "l8-ex-35",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "builder",
+      "promptRu": "Соберите вопрос о прошлом опыте:",
+      "translationRu": "Каким был твой начальник?",
+      "correctTokens": ["Wie", "war", "dein", "Chef?"],
+      "distractors": ["hatte", "waren"],
+      "altAccepted": [["Wie", "war", "dein", "Chef?"]],
+      "explanationRu": "«Wie war dein Chef?» — для единственного числа (der Chef) используется форма «war»."
+    },
+    {
+      "id": "l8-ex-36",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "match",
+      "promptRu": "Соедините формы настоящего времени (Präsens) с прошедшим (Präteritum):",
+      "pairs": [
+        { "left": "ich bin", "right": "ich war" },
+        { "left": "du hast", "right": "du hattest" },
+        { "left": "ihr seid", "right": "ihr wart" },
+        { "left": "wir haben", "right": "wir hatten" }
+      ],
+      "explanationRu": "ich bin → war; du hast → hattest; ihr seid → wart; wir haben → hatten."
+    },
+    {
+      "id": "l8-ex-37",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "choice",
+      "promptRu": "Выберите вариант без ошибок:",
+      "contextDe": "Sandra, wo ___ du eigentlich am Samstag?",
+      "options": ["war", "wart", "warst", "hattest"],
+      "correctIndex": 2,
+      "explanationRu": "К Сандре обращаются на «du», поэтому глагол sein имеет форму «warst»."
+    },
+    {
+      "id": "l8-ex-38",
+      "topic": "Präteritum глаголов sein и haben",
+      "type": "cloze",
+      "promptRu": "Сравните «раньше» и «сегодня» (früher / heute):",
+      "parts": ["Früher ", " ich keine Berufserfahrung. Heute ", " ich einen super Job."],
+      "bank": ["hatte", "habe", "war", "bin"],
+      "answers": ["hatte", "habe"],
+      "translationRu": "Раньше у меня не было опыта работы. Сегодня у меня отличная работа.",
+      "explanationRu": "С «Früher» (раньше) используется Präteritum «hatte», а с «Heute» (сегодня) — Präsens «habe»."
+    },
+    {
+      "id": "l8-ex-39",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "choice",
+      "promptRu": "Что означает слово «befristet» в объявлении о работе?",
+      "contextDe": "Wir suchen befristet für ein Jahr Verkäufer/-innen.",
+      "options": [
+        "бессрочный контракт",
+        "срочный (на ограниченный срок)",
+        "работа только по выходным",
+        "оплата наличными"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "«befristet» означает временный или срочный контракт (например, на 1 год или до определённой даты)."
+    },
+    {
+      "id": "l8-ex-40",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "choice",
+      "promptRu": "Какой синоним слова «jeden Samstag» (каждую субботу)?",
+      "options": ["samstag", "samstags", "am Nachmittag", "halbtags"],
+      "correctIndex": 1,
+      "explanationRu": "Регулярно повторяющийся день недели пишется со строчной буквы и с окончанием -s: samstags (по субботам), montags (по понедельникам)."
+    },
+    {
+      "id": "l8-ex-41",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "match",
+      "promptRu": "Соедините термины из вакансий с их переводом:",
+      "pairs": [
+        { "left": "die Vollzeit", "right": "полная занятость" },
+        { "left": "die Teilzeit", "right": "частичная занятость" },
+        { "left": "der Stundenlohn", "right": "почасовая оплата" },
+        { "left": "die Nachhilfe", "right": "репетиторство" }
+      ],
+      "explanationRu": "Эти термины регулярно встречаются в швейцарских объявлениях о работе (Stellenanzeigen / Inserate)."
+    },
+    {
+      "id": "l8-ex-42",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "cloze",
+      "promptRu": "Вставьте слова в начало телефонного звонка по вакансии:",
+      "parts": ["Guten Tag, mein Name ist Adamczyk. Ich habe Ihre ", " gelesen. Ist die Stelle noch ", "?"],
+      "bank": ["Stellenanzeige", "frei", "Ausbildung", "befristet"],
+      "answers": ["Stellenanzeige", "frei"],
+      "translationRu": "Добрый день, меня зовут Адамчик. Я прочитала Ваше объявление о работе. Место ещё свободно?",
+      "explanationRu": "«die Stellenanzeige» (в Швейцарии также «das Stelleninserat») — объявление о вакансии; «Ist die Stelle noch frei?» — место ещё свободно?"
+    },
+    {
+      "id": "l8-ex-43",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "choice",
+      "promptRu": "Что значит швейцарское слово «das Spital»?",
+      "options": ["аптека", "больница", "школа", "вопрос"],
+      "correctIndex": 1,
+      "explanationRu": "В Швейцарии вместо немецкого «das Krankenhaus» говорят «das Spital» (мн. ч. die Spitäler)."
+    },
+    {
+      "id": "l8-ex-44",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "choice",
+      "promptRu": "Как переводится «dringend gesucht: Aushilfen»?",
+      "options": [
+        "Срочно требуются подсобные работники / помощники",
+        "Ищу руководителя отдела",
+        "Срочно продаётся магазин",
+        "Работа строго на полную ставку"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«dringend» — срочно; «die Aushilfe» — временный помощник или подсобный работник."
+    },
+    {
+      "id": "l8-ex-45",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "cloze",
+      "promptRu": "Дополните график работы в объявлении:",
+      "parts": ["Arbeitszeit: von Montag bis Samstag, ", " (8 Stunden) oder ", " (4 Stunden)."],
+      "bank": ["ganztags", "halbtags", "abends", "dringend"],
+      "answers": ["ganztags", "halbtags"],
+      "translationRu": "Рабочее время: с понедельника по субботу, полный день (8 часов) или полдня (4 часа).",
+      "explanationRu": "«ganztags» — полный рабочий день, «halbtags» — полдня."
+    },
+    {
+      "id": "l8-ex-46",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "builder",
+      "promptRu": "Соберите вопрос о графике работы:",
+      "translationRu": "Какой режим рабочего времени?",
+      "correctTokens": ["Wie", "ist", "denn", "die", "Arbeitszeit?"],
+      "distractors": ["Wo", "Stellenanzeige"],
+      "altAccepted": [
+        ["Wie", "ist", "denn", "die", "Arbeitszeit?"],
+        ["Wie", "ist", "die", "Arbeitszeit?"]
+      ],
+      "explanationRu": "Частица «denn» в вопросе делает речь живой и естественной: «Wie ist denn die Arbeitszeit?»."
+    },
+    {
+      "id": "l8-ex-47",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "builder",
+      "promptRu": "Соберите реплику приглашения на собеседование:",
+      "translationRu": "Тогда заходите к нам завтра в 12 часов!",
+      "correctTokens": ["Dann", "kommen", "Sie", "morgen", "um", "12", "Uhr", "vorbei."],
+      "distractors": ["für", "seit"],
+      "altAccepted": [
+        ["Dann", "kommen", "Sie", "morgen", "um", "12", "Uhr", "vorbei."],
+        ["Dann", "kommen", "Sie", "um", "12", "Uhr", "morgen", "vorbei."]
+      ],
+      "explanationRu": "Глагол «vorbeikommen» (зайти / заглянуть) имеет отделяемую приставку vorbei-, которая уходит в самый конец предложения."
+    },
+    {
+      "id": "l8-ex-48",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "choice",
+      "promptRu": "Какое предложение написано по нормам швейцарского правописания?",
+      "options": [
+        "Hallo, ich heiße Mihaela. Das macht Spaß!",
+        "Hallo, ich heisse Mihaela. Das macht Spass!",
+        "Hallo, ich heise Mihaela. Das macht Spas!",
+        "Hallo, ich heiße Mihaela. Das macht Spass!"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В Швейцарии буква ß заменена на двойное ss: правильно «ich heisse» и «Spass»."
+    },
+    {
+      "id": "l8-ex-49",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "match",
+      "promptRu": "Соедините реплики телефонного разговора о работе:",
+      "pairs": [
+        { "left": "Ist die Stelle noch frei?", "right": "Ja, wir suchen eine Aushilfe." },
+        { "left": "Wie ist die Arbeitszeit?", "right": "Samstags von 10 bis 18 Uhr." },
+        { "left": "Können Sie morgen um 11 Uhr?", "right": "Ja, da kann ich." },
+        { "left": "Gut, dann bis morgen!", "right": "Vielen Dank! Auf Wiederhören!" }
+      ],
+      "explanationRu": "При прощании по телефону по-немецки всегда говорят «Auf Wiederhören!» (а не «Auf Wiedersehen!»)."
+    },
+    {
+      "id": "l8-ex-50",
+      "topic": "Вакансии, звонок и особенности Швейцарии",
+      "type": "cloze",
+      "promptRu": "Заполните текст объявления о поиске работы (Stellengesuch):",
+      "parts": ["Suche Arbeit als Pizza-Kurier ", " einen Tag in der Woche ", " Abend."],
+      "bank": ["für", "am", "seit", "vor"],
+      "answers": ["für", "am"],
+      "translationRu": "Ищу работу курьером пиццы на один день в неделю по вечерам / вечером.",
+      "explanationRu": "Для указания срока («на один день») нужен предлог «für» + Akkusativ (einen Tag). Время суток «вечером» — «am Abend»."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l8-beruf",
+      "article": "der",
+      "word": "Beruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "профессия",
+      "exampleDe": "Was sind Sie von Beruf?",
+      "exampleRu": "Кто Вы по профессии?"
+    },
+    {
+      "id": "l8-arbeit",
+      "article": "die",
+      "word": "Arbeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "работа, труд",
+      "exampleDe": "Das Thema ist «Arbeit und Beruf».",
+      "exampleRu": "Тема называется «Работа и профессия»."
+    },
+    {
+      "id": "l8-spital",
+      "article": "das",
+      "word": "Spital",
+      "wordNote": "¨-er (CH)",
+      "partOfSpeech": "noun",
+      "translationRu": "больница (швейц.)",
+      "exampleDe": "Die Geschichte spielt im Spital.",
+      "exampleRu": "История происходит в больнице."
+    },
+    {
+      "id": "l8-praxis",
+      "article": "die",
+      "word": "Praxis",
+      "wordNote": "Praxen",
+      "partOfSpeech": "noun",
+      "translationRu": "кабинет врача / частная практика",
+      "exampleDe": "Sofia hat eine eigene Praxis.",
+      "exampleRu": "У Софии собственная практика."
+    },
+    {
+      "id": "l8-ausbildung",
+      "article": "die",
+      "word": "Ausbildung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "профессиональное обучение, образование",
+      "exampleDe": "Sie sprechen mit Sofia über Ausbildung und Beruf.",
+      "exampleRu": "Они говорят с Софией об обучении и профессии."
+    },
+    {
+      "id": "l8-chef",
+      "article": "der",
+      "word": "Chef",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "начальник, руководитель",
+      "exampleDe": "Der Mann ist der Chef von Sofia.",
+      "exampleRu": "Этот мужчина — начальник Софии."
+    },
+    {
+      "id": "l8-hauswart",
+      "article": "der",
+      "word": "Hauswart",
+      "wordNote": "-e (CH)",
+      "partOfSpeech": "noun",
+      "translationRu": "смотритель здания, завхоз",
+      "exampleDe": "Herr Koch ist Hauswart von Beruf.",
+      "exampleRu": "Господин Кох по профессии смотритель здания."
+    },
+    {
+      "id": "l8-pflegefachmann",
+      "article": "der",
+      "word": "Pflegefachmann",
+      "wordNote": "¨-er / -frau",
+      "partOfSpeech": "noun",
+      "translationRu": "медбрат / специалист по уходу",
+      "exampleDe": "Er ist Pflegefachmann von Beruf.",
+      "exampleRu": "Он медбрат по профессии."
+    },
+    {
+      "id": "l8-mechatroniker",
+      "article": "der",
+      "word": "Mechatroniker",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "мехатроник",
+      "exampleDe": "Er arbeitet als Mechatroniker.",
+      "exampleRu": "Он работает мехатроником."
+    },
+    {
+      "id": "l8-zeitung",
+      "article": "die",
+      "word": "Zeitung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "газета",
+      "exampleDe": "Sie machen ein Interview für eine Zeitung.",
+      "exampleRu": "Они берут интервью для газеты."
+    },
+    {
+      "id": "l8-studieren",
+      "article": null,
+      "word": "studieren",
+      "wordNote": "hat studiert",
+      "partOfSpeech": "verb",
+      "translationRu": "учиться в вузе, изучать",
+      "exampleDe": "Ich studiere noch.",
+      "exampleRu": "Я ещё учусь в университете."
+    },
+    {
+      "id": "l8-job",
+      "article": "der",
+      "word": "Job",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "работа, подработка",
+      "exampleDe": "Ich habe einen Job als Pizza-Kurier.",
+      "exampleRu": "У меня есть подработка курьером пиццы."
+    },
+    {
+      "id": "l8-stelle",
+      "article": "die",
+      "word": "Stelle",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "должность, рабочее место",
+      "exampleDe": "Ich habe eine Stelle als Ärztin.",
+      "exampleRu": "У меня есть место врача."
+    },
+    {
+      "id": "l8-selbstaendig",
+      "article": null,
+      "word": "selbständig",
+      "wordNote": "прилаг.",
+      "partOfSpeech": "adj",
+      "translationRu": "самозанятый, работающий на себя",
+      "exampleDe": "Ich bin selbständig.",
+      "exampleRu": "Я работаю на себя."
+    },
+    {
+      "id": "l8-arbeitslos",
+      "article": null,
+      "word": "arbeitslos",
+      "wordNote": "прилаг.",
+      "partOfSpeech": "adj",
+      "translationRu": "безработный",
+      "exampleDe": "Ich bin im Moment arbeitslos.",
+      "exampleRu": "В данный момент я без работы."
+    },
+    {
+      "id": "l8-dauern",
+      "article": null,
+      "word": "dauern",
+      "wordNote": "hat gedauert",
+      "partOfSpeech": "verb",
+      "translationRu": "длиться, продолжаться",
+      "exampleDe": "Wie lange hat die Ausbildung gedauert? — Drei Jahre.",
+      "exampleRu": "Как долго длилось обучение? — Три года."
+    },
+    {
+      "id": "l8-bewerbung",
+      "article": "die",
+      "word": "Bewerbung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "заявка на работу, резюме",
+      "exampleDe": "Bewerbung um ein Praktikum im Marketing.",
+      "exampleRu": "Заявка на практику в отделе маркетинга."
+    },
+    {
+      "id": "l8-praktikum",
+      "article": "das",
+      "word": "Praktikum",
+      "wordNote": "Praktika",
+      "partOfSpeech": "noun",
+      "translationRu": "практика, стажировка",
+      "exampleDe": "Frau Szabo möchte ein Praktikum bei «MediaX» machen.",
+      "exampleRu": "Госпожа Сабо хочет пройти практику в «MediaX»."
+    },
+    {
+      "id": "l8-abteilung",
+      "article": "die",
+      "word": "Abteilung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "отдел",
+      "exampleDe": "Ich möchte in Ihrer Marketing-Abteilung arbeiten.",
+      "exampleRu": "Я хотела бы работать в Вашем отделе маркетинга."
+    },
+    {
+      "id": "l8-abschluss",
+      "article": "der",
+      "word": "Abschluss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "окончание учёбы, диплом",
+      "exampleDe": "Ich habe meinen Abschluss gemacht.",
+      "exampleRu": "Я окончил(а) учёбу / получил(а) диплом."
+    },
+    {
+      "id": "l8-heiraten",
+      "article": null,
+      "word": "heiraten",
+      "wordNote": "hat geheiratet",
+      "partOfSpeech": "verb",
+      "translationRu": "жениться, выходить замуж",
+      "exampleDe": "Wann hast du geheiratet?",
+      "exampleRu": "Когда ты женился / вышла замуж?"
+    },
+    {
+      "id": "l8-berufserfahrung",
+      "article": "die",
+      "word": "Berufserfahrung",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "опыт работы",
+      "exampleDe": "Ich hatte ja noch fast keine Berufserfahrung.",
+      "exampleRu": "У меня тогда почти не было опыта работы."
+    },
+    {
+      "id": "l8-stress",
+      "article": "der",
+      "word": "Stress",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "стресс",
+      "exampleDe": "Ich hatte total viel Arbeit und oft Stress.",
+      "exampleRu": "У меня было очень много работы и часто стресс."
+    },
+    {
+      "id": "l8-kellner",
+      "article": "der",
+      "word": "Kellner",
+      "wordNote": "- / -in",
+      "partOfSpeech": "noun",
+      "translationRu": "официант",
+      "exampleDe": "Ich war keine gute Kellnerin.",
+      "exampleRu": "Я была не очень хорошей официанткой."
+    },
+    {
+      "id": "l8-koch",
+      "article": "der",
+      "word": "Koch",
+      "wordNote": "¨-e / Köchin",
+      "partOfSpeech": "noun",
+      "translationRu": "повар",
+      "exampleDe": "Ich war Koch in einem Restaurant.",
+      "exampleRu": "Я был поваром в ресторане."
+    },
+    {
+      "id": "l8-kollege",
+      "article": "der",
+      "word": "Kollege",
+      "wordNote": "-n / Kollegin",
+      "partOfSpeech": "noun",
+      "translationRu": "коллега",
+      "exampleDe": "Die Arbeitskollegen waren nett.",
+      "exampleRu": "Коллеги по работе были милыми."
+    },
+    {
+      "id": "l8-ausland",
+      "article": "das",
+      "word": "Ausland",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "заграница",
+      "exampleDe": "Im Ausland arbeiten oder studieren?",
+      "exampleRu": "Работать или учиться за границей?"
+    },
+    {
+      "id": "l8-bekommen",
+      "article": null,
+      "word": "bekommen",
+      "wordNote": "hat bekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "получать",
+      "exampleDe": "Ich habe sofort eine Stelle bekommen.",
+      "exampleRu": "Я сразу получил(а) рабочее место."
+    },
+    {
+      "id": "l8-fahrer",
+      "article": "der",
+      "word": "Fahrer",
+      "wordNote": "- / -in",
+      "partOfSpeech": "noun",
+      "translationRu": "водитель",
+      "exampleDe": "Ich arbeite als Fahrer bei einem Paketdienst.",
+      "exampleRu": "Я работаю водителем в службе доставки."
+    },
+    {
+      "id": "l8-befristet",
+      "article": null,
+      "word": "befristet",
+      "wordNote": "прилаг.",
+      "partOfSpeech": "adj",
+      "translationRu": "срочный, на ограниченный срок",
+      "exampleDe": "Wir suchen befristet für ein Jahr Verkäufer/-innen.",
+      "exampleRu": "Мы ищем продавцов сроком на один год."
+    },
+    {
+      "id": "l8-vollzeit",
+      "article": "die",
+      "word": "Vollzeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "полная занятость",
+      "exampleDe": "Wir suchen Verkäufer/-innen in Vollzeit.",
+      "exampleRu": "Мы ищем продавцов на полную ставку."
+    },
+    {
+      "id": "l8-teilzeit",
+      "article": "die",
+      "word": "Teilzeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "частичная занятость",
+      "exampleDe": "Wir suchen Mitarbeiter in Teilzeit.",
+      "exampleRu": "Мы ищем сотрудников на неполную занятость."
+    },
+    {
+      "id": "l8-aushilfe",
+      "article": "die",
+      "word": "Aushilfe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "подсобный работник, временный помощник",
+      "exampleDe": "Dringend gesucht: Aushilfen.",
+      "exampleRu": "Срочно требуются подсобные работники."
+    },
+    {
+      "id": "l8-lohn",
+      "article": "der",
+      "word": "Lohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "зарплата, оплата труда",
+      "exampleDe": "Wir suchen Aushilfen auf Stundenlohn-Basis.",
+      "exampleRu": "Мы ищем помощников с почасовой оплатой."
+    },
+    {
+      "id": "l8-stellenanzeige",
+      "article": "die",
+      "word": "Stellenanzeige",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "объявление о вакансии",
+      "exampleDe": "Ich habe Ihre Stellenanzeige gelesen.",
+      "exampleRu": "Я прочитал(а) Ваше объявление о вакансии."
+    },
+    {
+      "id": "l8-jeweils",
+      "article": null,
+      "word": "jeweils",
+      "wordNote": "наречие",
+      "partOfSpeech": "adv",
+      "translationRu": "каждый раз, соответственно",
+      "exampleDe": "Aushilfe gesucht, jeweils samstags von 10 bis 18 Uhr.",
+      "exampleRu": "Требуется помощник, каждую субботу с 10 до 18 часов."
+    }
+  ]
+}
