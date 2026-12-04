@@ -1,5 +1,6 @@
 import type { TheorySection } from '../types/lesson';
 import { FormattedText } from './FormattedText';
+import { IconArrowRight } from './Icons';
 
 interface TheoryTabProps {
   sections: TheorySection[];
@@ -101,7 +102,8 @@ export function TheoryTab({ sections, onStartTrainer }: TheoryTabProps) {
       ))}
 
       <button type="button" className="btn-primary" onClick={onStartTrainer}>
-        Перейти к тренажеру →
+        <span>Перейти к тренажеру</span>
+        <IconArrowRight />
       </button>
     </div>
   );

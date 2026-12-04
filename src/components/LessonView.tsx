@@ -50,7 +50,7 @@ export function LessonView({
           </h1>
           <p className="top-bar-subtitle">{lesson.titleRu}</p>
         </div>
-        <span className="top-pill">{pct}%</span>
+        <span className={`top-pill ${pct > 0 ? 'ok' : ''}`}>{pct}%</span>
       </header>
 
       <main className="main-scroll with-tabbar">

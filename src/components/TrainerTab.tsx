@@ -5,7 +5,13 @@ import type {
   Exercise,
   MatchExercise,
 } from '../types/lesson';
-import { IconReset } from './Icons';
+import {
+  IconCheckCircle,
+  IconChevronRight,
+  IconReset,
+  IconTrophy,
+  IconXCircle,
+} from './Icons';
 
 interface TrainerTabProps {
   exercises: Exercise[];
@@ -13,8 +19,6 @@ interface TrainerTabProps {
   onCompleteExercise: (exerciseId: string) => void;
   onResetProgress: () => void;
 }
-
-const LETTERS = ['A', 'B', 'C', 'D'];
 
 function seededShuffle<T>(items: T[], seedStr: string): T[] {
   const arr = [...items];
@@ -282,32 +286,11 @@ export function TrainerTab({
 
   return (
     <div>
-      <div className="trainer-status-card">
-        <div className="trainer-status-top">
-          <div>
-            <span className={`trainer-pct ${pct === 100 ? 'done' : ''}`}>{pct}%</span>{' '}
-            <span className="trainer-count">
-              ({validCompletedCount} из {totalCount} заданий)
-            </span>
-          </div>
-          {validCompletedCount > 0 && (
-            <button type="button" className="btn-ghost" onClick={handleReset}>
-              <IconReset />
-              {confirmReset ? 'Сбросить всё?' : 'Сброс'}
-            </button>
-          )}
-        </div>
-        <div className="progress-track">
-          <div
-            className={`progress-fill ${pct === 100 ? 'ok' : ''}`}
-            style={{ width: `${pct}%` }}
-          />
-        </div>
-      </div>
-
       {!currentEx ? (
         <div className="done-card">
-          <div className="done-emoji">🏆</div>
+          <div className="done-icon ok">
+            <IconTrophy />
+          </div>
           <h3 className="done-title">100% — все {totalCount} заданий выполнены!</h3>
           <p className="done-desc">
             Вы без повторов прошли всю практику этой лекции. Можно сбросить прогресс и пройти
@@ -321,31 +304,64 @@ export function TrainerTab({
         </div>
       ) : (
         <div className="exercise-card">
-          <div className="exercise-meta">
-            <span className="type-badge">{getTypeLabel(currentEx.type)}</span>
-            <span className="topic-label">{currentEx.topic}</span>
+          <div className="trainer-card-head">
+            <div className="trainer-card-head-left">
+              <span className="trainer-head-label">Практика · {currentEx.topic}</span>
+            </div>
+            <div className="trainer-card-head-right">
+              {validCompletedCount > 0 && (
+                <button
+                  type="button"
+                  className="btn-ghost btn-ghost-compact"
+                  onClick={handleReset}
+                  aria-label="Сбросить прогресс тренажера"
+                >
+                  <IconReset />
+                  <span>{confirmReset ? 'Сбросить?' : 'Сброс'}</span>
+                </button>
+              )}
+              <span className={`trainer-pct ${pct === 100 ? 'done' : ''}`}>{pct}%</span>
+            </div>
           </div>
 
-          <h2 className="exercise-prompt">{currentEx.promptRu}</h2>
+          <div className="progress-track trainer-progress-track">
+            <div className="progress-fill" style={{ width: `${pct}%` }} />
+          </div>
 
-          {currentEx.type === 'choice' && (
+          <div className="exercise-meta">
+            <span className="exercise-counter">
+              Задание {Math.min(validCompletedCount + 1, totalCount)} из {totalCount}
+            </span>
+            <span className="type-badge">{getTypeLabel(currentEx.type)}</span>
+          </div>
+
+          {currentEx.type === 'choice' ? (
             <>
-              {(currentEx.contextDe || currentEx.hintRu) && (
-                <div className="context-box">
-                  {currentEx.contextDe && <div>{currentEx.contextDe}</div>}
-                  {currentEx.hintRu && <div className="context-hint">{currentEx.hintRu}</div>}
-                </div>
+              {currentEx.contextDe ? (
+                <>
+                  <h2 className="exercise-prompt exercise-prompt-de">{currentEx.contextDe}</h2>
+                  <p className="exercise-subprompt">{currentEx.promptRu}</p>
+                  {currentEx.hintRu && <p className="exercise-hint">{currentEx.hintRu}</p>}
+                </>
+              ) : (
+                <>
+                  <h2 className="exercise-prompt">{currentEx.promptRu}</h2>
+                  {currentEx.hintRu && <p className="exercise-hint">{currentEx.hintRu}</p>}
+                </>
               )}
 
               <div className="options-stack">
                 {currentEx.options.map((opt, idx) => {
+                  const isCorrectOpt = checkedResult !== null && idx === currentEx.correctIndex;
+                  const isWrongOpt =
+                    checkedResult !== null && idx === choiceIdx && idx !== currentEx.correctIndex;
+                  const isSelected = checkedResult === null && idx === choiceIdx;
+
                   let cls = 'option-btn';
-                  if (checkedResult) {
-                    if (idx === currentEx.correctIndex) cls += ' correct';
-                    else if (idx === choiceIdx) cls += ' wrong';
-                  } else if (idx === choiceIdx) {
-                    cls += ' selected';
-                  }
+                  if (isCorrectOpt) cls += ' correct';
+                  else if (isWrongOpt) cls += ' wrong';
+                  else if (isSelected) cls += ' selected';
+
                   return (
                     <button
                       key={idx}
@@ -354,13 +370,23 @@ export function TrainerTab({
                       onClick={() => !checkedResult && setChoiceIdx(idx)}
                       disabled={checkedResult !== null}
                     >
-                      <span className="option-letter">{LETTERS[idx] ?? idx + 1}</span>
-                      <span>{opt}</span>
+                      <span className="option-text">{opt}</span>
+                      <span className="option-indicator" aria-hidden="true">
+                        {isCorrectOpt ? (
+                          <IconCheckCircle />
+                        ) : isWrongOpt ? (
+                          <IconXCircle />
+                        ) : (
+                          <span className={`option-dot ${isSelected ? 'selected' : ''}`} />
+                        )}
+                      </span>
                     </button>
                   );
                 })}
               </div>
             </>
+          ) : (
+            <h2 className="exercise-prompt">{currentEx.promptRu}</h2>
           )}
 
           {currentEx.type === 'cloze' && (
@@ -520,15 +546,13 @@ export function TrainerTab({
           {checkedResult && (
             <div className={`feedback-box ${checkedResult.isCorrect ? 'ok' : 'err'}`}>
               <div className="feedback-head">
-                {checkedResult.isCorrect ? 'Верно! (+% к прогрессу)' : 'Есть ошибка — разберём правило'}
+                {checkedResult.isCorrect ? 'Правильно!' : 'Есть ошибка — разберём правило'}
               </div>
               {!checkedResult.isCorrect && (
                 <div className="feedback-answer">Правильно: {checkedResult.correctLabel}</div>
               )}
               {currentEx.type === 'cloze' && (
-                <div className="context-hint" style={{ marginBottom: 6 }}>
-                  {currentEx.translationRu}
-                </div>
+                <div className="feedback-translation">{currentEx.translationRu}</div>
               )}
               <div className="feedback-explain">{currentEx.explanationRu}</div>
             </div>
@@ -546,7 +570,8 @@ export function TrainerTab({
               </button>
             ) : (
               <button type="button" className="btn-primary" onClick={handleNext}>
-                {checkedResult.isCorrect ? 'Дальше →' : 'Понятно, дальше →'}
+                <span>{checkedResult.isCorrect ? 'Далее' : 'Понятно, далее'}</span>
+                <IconChevronRight />
               </button>
             )}
           </div>

@@ -7,7 +7,7 @@ import {
   previewKnowIntervalDays,
   reviewCard,
 } from '../utils/srs';
-import { IconReset } from './Icons';
+import { IconDoneCheck, IconReset } from './Icons';
 
 export interface DeckCard extends Flashcard {
   lessonLabel?: string;
@@ -144,7 +144,9 @@ export function FlashcardDeck({
 
       {!currentCard ? (
         <div className="done-card">
-          <div className="done-emoji">🎉</div>
+          <div className="done-icon ok">
+            <IconDoneCheck />
+          </div>
           <h3 className="done-title">{emptyDoneTitle}</h3>
           <p className="done-desc">
             Изучено слов: {stats.learnedCount} из {stats.total}. Карточки автоматически появятся снова,
