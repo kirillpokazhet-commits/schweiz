@@ -7,9 +7,12 @@ function run(cmd, args, cwd = process.cwd()) {
   execFileSync(cmd, args, { cwd, stdio: 'inherit' });
 }
 
-const npmCmd = process.platform === 'win32' ? 'npm.cmd' : 'npm';
-run(npmCmd, ['run', 'validate-data']);
-run(npmCmd, ['run', 'build']);
+const skipBuild = process.argv.includes('--skip-build');
+if (!skipBuild) {
+  run(process.execPath, [path.resolve('scripts/validate-data.mjs')]);
+  run(process.execPath, [path.resolve('node_modules/typescript/bin/tsc'), '-b']);
+  run(process.execPath, [path.resolve('node_modules/vite/bin/vite.js'), 'build']);
+}
 
 const distDir = path.resolve(process.cwd(), 'dist');
 if (!fs.existsSync(distDir)) {
