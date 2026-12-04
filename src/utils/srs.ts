@@ -229,3 +229,40 @@ export function buildDueQueue<T extends { id: string }>(
   dueReviews.sort((a, b) => a.dueAt - b.dueAt);
   return [...dueReviews.map((item) => item.card), ...newCards];
 }
+
+export interface WordStrengthStats {
+  total: number;
+  strongCount: number;
+  learningCount: number;
+  weakCount: number;
+  newCount: number;
+}
+
+/**
+ * Busuu-inspired memory strength distribution for the Words Hub.
+ */
+export function computeStrengthStats(
+  cards: Pick<Flashcard, 'id'>[],
+  srsCards: Record<string, SrsState>
+): WordStrengthStats {
+  let strongCount = 0;
+  let learningCount = 0;
+  let weakCount = 0;
+  let newCount = 0;
+
+  for (const card of cards) {
+    const st = srsCards[card.id];
+    if (!st) {
+      newCount++;
+    } else if (st.reps === 0) {
+      weakCount++;
+    } else if (st.reps >= 2 || st.intervalDays >= 4) {
+      strongCount++;
+    } else {
+      learningCount++;
+    }
+  }
+
+  return { total: cards.length, strongCount, learningCount, weakCount, newCount };
+}
+

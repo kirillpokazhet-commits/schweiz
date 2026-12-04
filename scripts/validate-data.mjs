@@ -47,45 +47,57 @@ for (const meta of available) {
   if (!Array.isArray(lesson.theory) || lesson.theory.length === 0) {
     throw new Error(`Lesson ${lesson.id} has no theory sections`);
   }
-  if (!Array.isArray(lesson.exerciseSets) || lesson.exerciseSets.length === 0) {
-    throw new Error(`Lesson ${lesson.id} must define exerciseSets`);
+  if (!Array.isArray(lesson.steps) || lesson.steps.length === 0) {
+    throw new Error(`Lesson ${lesson.id} must define guided learning steps`);
   }
 
-  const setIds = new Set();
-  for (const set of lesson.exerciseSets) {
-    if (!set.id || setIds.has(set.id)) {
-      throw new Error(`Duplicate or missing exerciseSet id in lesson ${lesson.id}: ${set.id}`);
+  const theoryIds = new Set(lesson.theory.map((t) => t.id));
+  const insightIds = new Set((lesson.insights ?? []).map((ins) => ins.id));
+  const stepIds = new Set();
+
+  for (const step of lesson.steps) {
+    if (!step.id || stepIds.has(step.id)) {
+      throw new Error(`Duplicate or missing step id in lesson ${lesson.id}: ${step.id}`);
     }
-    setIds.add(set.id);
+    stepIds.add(step.id);
+    if (!theoryIds.has(step.theorySectionId)) {
+      throw new Error(`Step ${step.id} references unknown theorySectionId "${step.theorySectionId}"`);
+    }
+    if (!Array.isArray(step.items) || step.items.length === 0) {
+      throw new Error(`Step ${step.id} has no items`);
+    }
   }
 
   if (!Array.isArray(lesson.exercises) || lesson.exercises.length < 20) {
     throw new Error(`Lesson ${lesson.id} must have >= 20 exercises, got ${lesson.exercises?.length}`);
   }
 
-  const perSetCounts = new Map();
+  const lessonExIds = new Set();
 
   for (const ex of lesson.exercises) {
     if (!ex.id || globalExIds.has(ex.id)) {
       throw new Error(`Duplicate or missing exercise id: ${ex.id}`);
     }
     globalExIds.add(ex.id);
+    lessonExIds.add(ex.id);
 
-    if (!ex.setId || !setIds.has(ex.setId)) {
-      throw new Error(`Exercise ${ex.id} has invalid setId "${ex.setId}"`);
+    if (!ex.stepId || !stepIds.has(ex.stepId)) {
+      throw new Error(`Exercise ${ex.id} has invalid stepId "${ex.stepId}"`);
     }
-    perSetCounts.set(ex.setId, (perSetCounts.get(ex.setId) ?? 0) + 1);
 
     if (!ex.explanationRu?.trim()) {
       throw new Error(`Missing explanationRu in ${ex.id}`);
     }
 
-    if (ex.type === 'choice') {
+    if (ex.type === 'choice' || ex.type === 'dialogue') {
       if (typeof ex.correctIndex !== 'number' || !ex.options?.[ex.correctIndex]) {
-        throw new Error(`Invalid choice correctIndex in ${ex.id}`);
+        throw new Error(`Invalid ${ex.type} correctIndex in ${ex.id}`);
       }
       if (ex.options[ex.correctIndex].includes('ß')) {
         throw new Error(`Swiss orthography violation (ß in correct option) in ${ex.id}`);
+      }
+      if (ex.type === 'dialogue' && (!ex.speakerName || !ex.speakerLineDe)) {
+        throw new Error(`Dialogue exercise ${ex.id} missing speakerName or speakerLineDe`);
       }
     } else if (ex.type === 'cloze') {
       if (ex.parts.length !== ex.answers.length + 1) {
@@ -139,9 +151,27 @@ for (const meta of available) {
     }
   }
 
-  for (const set of lesson.exerciseSets) {
-    if ((perSetCounts.get(set.id) ?? 0) === 0) {
-      throw new Error(`Exercise set "${set.id}" in lesson ${lesson.id} has 0 exercises`);
+  // Validate every step item ref resolves cleanly
+  const referencedExIds = new Set();
+  for (const step of lesson.steps) {
+    for (const item of step.items) {
+      if (item.kind === 'insight') {
+        if (!insightIds.has(item.insightId)) {
+          throw new Error(`Step ${step.id} references unknown insightId "${item.insightId}"`);
+        }
+      } else if (item.kind === 'exercise') {
+        if (!lessonExIds.has(item.exerciseId)) {
+          throw new Error(`Step ${step.id} references unknown exerciseId "${item.exerciseId}"`);
+        }
+        referencedExIds.add(item.exerciseId);
+      } else {
+        throw new Error(`Unknown step item kind in ${step.id}`);
+      }
+    }
+  }
+  for (const exId of lessonExIds) {
+    if (!referencedExIds.has(exId)) {
+      throw new Error(`Exercise ${exId} in lesson ${lesson.id} is not placed in any step`);
     }
   }
 
@@ -163,6 +193,6 @@ for (const meta of available) {
   }
 
   console.log(
-    `✓ Validated ${meta.file}: ${lesson.theory.length} theory sections, ${lesson.exerciseSets.length} sets (${lesson.exercises.length} exercises), ${lesson.cards.length} cards.`
+    `✓ Validated ${meta.file}: ${lesson.steps.length} guided steps (${lesson.insights.length} insights + ${lesson.exercises.length} exercises), ${lesson.theory.length} guide sections, ${lesson.cards.length} cards.`
   );
 }

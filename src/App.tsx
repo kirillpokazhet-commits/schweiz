@@ -1,32 +1,41 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { AnkiSessionView } from './components/AnkiSessionView';
+import { CourseView } from './components/CourseView';
+import { FlashcardSessionView } from './components/FlashcardSessionView';
+import { GlobalShell } from './components/GlobalShell';
+import { GuideView } from './components/GuideView';
 import { HomeView } from './components/HomeView';
-import { LessonView } from './components/LessonView';
+import { SettingsSheet } from './components/SettingsSheet';
+import { StepRunnerView } from './components/StepRunnerView';
+import { WordsHubView } from './components/WordsHubView';
 import type {
   AppSettings,
   AppStorageState,
   LessonData,
   LessonsIndex,
-  LessonTab,
   SrsState,
 } from './types/lesson';
 import {
   clearLoaderCaches,
   collectGlobalCards,
   fetchAllAvailableLessons,
-  fetchLessonData,
   fetchLessonsIndex,
 } from './utils/lessonLoader';
-import { type AppRoute, navigateToRoute, parseHashRoute } from './utils/router';
-import { stopSpeaking } from './utils/speech';
-import { getStudyDayKey } from './utils/srs';
 import {
+  type AppRoute,
+  navigateToRoute,
+  parseHashRoute,
+  type PrimaryTab,
+} from './utils/router';
+import { stopSpeaking } from './utils/speech';
+import { computeDeckStats, getStudyDayKey } from './utils/srs';
+import {
+  computeStreak,
   loadStorageState,
   markExerciseCompleted,
   markExerciseMistake,
+  markStepCompleted,
   resetCardsSrs,
-  resetLessonExercises,
-  setLessonLastTab,
+  setActiveLesson,
   updateCardSrs,
   updateSettings,
 } from './utils/storage';
@@ -38,6 +47,7 @@ export function App() {
   const [failedLessonIds, setFailedLessonIds] = useState<number[]>([]);
   const [storage, setStorage] = useState<AppStorageState>(() => loadStorageState());
   const [error, setError] = useState<string | null>(null);
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [dayTick, setDayTick] = useState(0);
 
   const loadData = useCallback(async (forceRefresh = false) => {
@@ -62,7 +72,6 @@ export function App() {
     void loadData(false);
   }, [loadData]);
 
-  // Sync with browser/Android hardware Back button & hash navigation
   useEffect(() => {
     const onHashChange = () => {
       stopSpeaking();
@@ -73,7 +82,6 @@ export function App() {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  // Recompute Anki stats/queues when PWA returns from background (e.g. next morning)
   useEffect(() => {
     const onVisibility = () => {
       if (document.visibilityState === 'visible') {
@@ -83,24 +91,6 @@ export function App() {
     document.addEventListener('visibilitychange', onVisibility);
     return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
-
-  // If deep-linked to a lesson not yet loaded, attempt lazy load
-  useEffect(() => {
-    if (route.view !== 'lesson' || !index || availableLessons[route.lessonId]) return;
-    const meta = index.lessons.find((l) => l.id === route.lessonId);
-    if (meta?.status !== 'available') {
-      navigateToRoute({ view: 'home' }, { replace: true });
-      setRoute({ view: 'home' });
-      return;
-    }
-    fetchLessonData(meta.id, meta.file)
-      .then((data) => {
-        setAvailableLessons((prev) => ({ ...prev, [meta.id]: data }));
-      })
-      .catch(() => {
-        setFailedLessonIds((prev) => (prev.includes(meta.id) ? prev : [...prev, meta.id]));
-      });
-  }, [route, index, availableLessons]);
 
   const globalCards = useMemo(
     () => collectGlobalCards(Object.values(availableLessons)),
@@ -112,6 +102,28 @@ export function App() {
     return storage.dailyNewLog[key] ?? [];
   }, [storage.dailyNewLog, dayTick]);
 
+  const globalDeckStats = useMemo(
+    () =>
+      computeDeckStats(globalCards, storage.srsCards, {
+        dailyNewLimit: storage.settings.dailyNewLimit,
+        introducedTodayIds,
+      }),
+    [globalCards, storage.srsCards, storage.settings.dailyNewLimit, introducedTodayIds, dayTick]
+  );
+
+  const streakInfo = useMemo(
+    () => computeStreak(storage.activityLog),
+    [storage.activityLog, dayTick]
+  );
+
+  const activeLesson: LessonData | undefined = useMemo(() => {
+    if (availableLessons[storage.activeLessonId]) {
+      return availableLessons[storage.activeLessonId];
+    }
+    const list = Object.values(availableLessons).sort((a, b) => a.id - b.id);
+    return list[0];
+  }, [availableLessons, storage.activeLessonId]);
+
   const go = (next: AppRoute, replace = false) => {
     stopSpeaking();
     navigateToRoute(next, { replace });
@@ -119,25 +131,12 @@ export function App() {
     window.scrollTo({ top: 0 });
   };
 
-  const handleOpenLesson = async (lessonId: number) => {
-    if (!availableLessons[lessonId]) {
-      const meta = index?.lessons.find((l) => l.id === lessonId);
-      if (meta?.status !== 'available') return;
-      try {
-        const data = await fetchLessonData(lessonId, meta.file);
-        setAvailableLessons((prev) => ({ ...prev, [lessonId]: data }));
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Не удалось открыть лекцию');
-        return;
-      }
-    }
-    const savedTab = storage.lessonProgress[lessonId]?.lastTab ?? 'theory';
-    go({ view: 'lesson', lessonId, tab: savedTab });
+  const handleGoHome = () => {
+    go({ view: 'tab', tab: 'home' });
   };
 
-  const handleChangeLessonTab = (lessonId: number, tab: LessonTab) => {
-    setStorage((prev) => setLessonLastTab(prev, lessonId, tab));
-    go({ view: 'lesson', lessonId, tab }, true);
+  const handleSelectTab = (tab: PrimaryTab) => {
+    go({ view: 'tab', tab });
   };
 
   const handleReviewCard = (cardId: string, nextState: SrsState, wasNew: boolean) => {
@@ -158,7 +157,7 @@ export function App() {
         <main className="main-scroll">
           <div className="error-panel">
             <strong>Ошибка загрузки:</strong> {error}
-            <div style={{ marginTop: 14 }}>
+            <div style={{ marginTop: 16 }}>
               <button type="button" className="btn-primary" onClick={() => void loadData(true)}>
                 Повторить загрузку
               </button>
@@ -169,84 +168,163 @@ export function App() {
     );
   }
 
-  if (!index) {
+  if (!index || !activeLesson) {
     return (
       <div className="app-shell">
         <main className="main-scroll">
-          <div className="done-card">
-            <p className="done-desc" style={{ margin: 0 }}>
-              Загружаем материалы учебника…
-            </p>
-          </div>
+          <div className="loading-card">Загружаем курс Schritte A1.2…</div>
         </main>
       </div>
     );
   }
 
-  return (
-    <div className="app-shell">
-      {route.view === 'home' && (
-        <HomeView
-          index={index}
-          availableLessons={availableLessons}
-          failedLessonIds={failedLessonIds}
-          globalCards={globalCards}
-          storage={storage}
-          introducedTodayIds={introducedTodayIds}
-          dayTick={dayTick}
-          onOpenLesson={handleOpenLesson}
-          onOpenGlobalAnki={() => go({ view: 'anki' })}
-          onRetryLoad={() => void loadData(true)}
-          onUpdateSettings={handleUpdateSettings}
-          onImportState={(restored) => setStorage(restored)}
-        />
-      )}
-
-      {route.view === 'anki' && (
-        <AnkiSessionView
-          globalCards={globalCards}
-          srsCards={storage.srsCards}
-          introducedTodayIds={introducedTodayIds}
-          settings={storage.settings}
-          dayTick={dayTick}
-          onBack={() => go({ view: 'home' })}
-          onReviewCard={handleReviewCard}
-          onResetCards={handleResetCards}
-          onUpdateSettings={handleUpdateSettings}
-        />
-      )}
-
-      {route.view === 'lesson' && availableLessons[route.lessonId] && (
-        <LessonView
-          key={route.lessonId}
-          lesson={availableLessons[route.lessonId]}
-          activeTab={
-            route.tab ?? storage.lessonProgress[route.lessonId]?.lastTab ?? 'theory'
-          }
-          completedExerciseIds={
-            storage.lessonProgress[route.lessonId]?.completedExerciseIds ?? []
-          }
-          mistakenExerciseIds={
-            storage.lessonProgress[route.lessonId]?.mistakenExerciseIds ?? []
-          }
-          srsCards={storage.srsCards}
-          introducedTodayIds={introducedTodayIds}
-          settings={storage.settings}
-          dayTick={dayTick}
-          onChangeTab={(tab) => handleChangeLessonTab(route.lessonId, tab)}
-          onBack={() => go({ view: 'home' })}
+  // --- FOCUS SESSIONS (NO Global Tab Bar) ---
+  if (route.view === 'step') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    const step = lesson.steps.find((s) => s.id === route.stepId) ?? lesson.steps[0];
+    return (
+      <div className="app-shell">
+        <StepRunnerView
+          key={`${lesson.id}-${step.id}`}
+          lesson={lesson}
+          mode="step"
+          step={step}
+          onClose={() => go({ view: 'tab', tab: 'home' })}
           onCompleteExercise={(exId, opts) =>
-            setStorage((prev) => markExerciseCompleted(prev, route.lessonId, exId, opts))
+            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId, opts))
           }
           onMistakeExercise={(exId) =>
-            setStorage((prev) => markExerciseMistake(prev, route.lessonId, exId))
+            setStorage((prev) => markExerciseMistake(prev, lesson.id, exId))
           }
-          onResetExercises={(subset) =>
-            setStorage((prev) => resetLessonExercises(prev, route.lessonId, subset))
+          onCompleteStep={(stepId) =>
+            setStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
           }
+          onStartNextStep={(nextStepId) =>
+            go({ view: 'step', lessonId: lesson.id, stepId: nextStepId }, true)
+          }
+        />
+      </div>
+    );
+  }
+
+  if (route.view === 'mistakes') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    const mistakenIds = storage.lessonProgress[lesson.id]?.mistakenExerciseIds ?? [];
+    return (
+      <div className="app-shell">
+        <StepRunnerView
+          key={`mistakes-${lesson.id}`}
+          lesson={lesson}
+          mode="mistakes"
+          mistakenExerciseIds={mistakenIds}
+          onClose={() => go({ view: 'tab', tab: 'home' })}
+          onCompleteExercise={(exId, opts) =>
+            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId, opts))
+          }
+          onMistakeExercise={(exId) =>
+            setStorage((prev) => markExerciseMistake(prev, lesson.id, exId))
+          }
+          onCompleteStep={() => {}}
+        />
+      </div>
+    );
+  }
+
+  if (route.view === 'anki-session') {
+    const sessionCards = route.lessonId
+      ? globalCards.filter((c) => c.lessonId === route.lessonId)
+      : globalCards;
+    return (
+      <div className="app-shell">
+        <FlashcardSessionView
+          cards={sessionCards}
+          initialMode={route.mode ?? 'anki'}
+          srsCards={storage.srsCards}
+          introducedTodayIds={introducedTodayIds}
+          settings={storage.settings}
+          dayTick={dayTick}
+          onClose={() => go({ view: 'tab', tab: 'words' })}
           onReviewCard={handleReviewCard}
           onResetCards={handleResetCards}
           onUpdateSettings={handleUpdateSettings}
+        />
+      </div>
+    );
+  }
+
+  // --- PRIMARY 4-TAB SHELL ---
+  const activeTab: PrimaryTab = route.tab;
+  const guideLesson =
+    route.lessonId && availableLessons[route.lessonId]
+      ? availableLessons[route.lessonId]
+      : activeLesson;
+
+  return (
+    <div className="app-shell">
+      <GlobalShell
+        activeTab={activeTab}
+        streakDays={streakInfo.streakDays}
+        activeToday={streakInfo.activeToday}
+        wordsDueBadge={globalDeckStats.dueTodayTotal}
+        onGoHome={handleGoHome}
+        onSelectTab={handleSelectTab}
+        onOpenSettings={() => setSettingsOpen(true)}
+      >
+        {activeTab === 'home' && (
+          <HomeView
+            lesson={activeLesson}
+            failedLessonIds={failedLessonIds}
+            globalCards={globalCards}
+            storage={storage}
+            introducedTodayIds={introducedTodayIds}
+            dayTick={dayTick}
+            onStartStep={(lessonId, stepId) => go({ view: 'step', lessonId, stepId })}
+            onStartMistakes={(lessonId) => go({ view: 'mistakes', lessonId })}
+            onStartAnkiRound={() => go({ view: 'anki-session', mode: 'anki' })}
+            onOpenGuide={(lessonId) => go({ view: 'tab', tab: 'guide', lessonId })}
+            onOpenCourse={() => go({ view: 'tab', tab: 'course' })}
+            onRetryLoad={() => void loadData(true)}
+          />
+        )}
+
+        {activeTab === 'course' && (
+          <CourseView
+            index={index}
+            availableLessons={availableLessons}
+            storage={storage}
+            onSelectLesson={(lessonId) => {
+              setStorage((prev) => setActiveLesson(prev, lessonId));
+              go({ view: 'tab', tab: 'home' });
+            }}
+            onOpenGuide={(lessonId) => go({ view: 'tab', tab: 'guide', lessonId })}
+          />
+        )}
+
+        {activeTab === 'words' && (
+          <WordsHubView
+            globalCards={globalCards}
+            srsCards={storage.srsCards}
+            introducedTodayIds={introducedTodayIds}
+            settings={storage.settings}
+            dayTick={dayTick}
+            onStartAnki={(mode) => go({ view: 'anki-session', mode })}
+          />
+        )}
+
+        {activeTab === 'guide' && (
+          <GuideView
+            lesson={guideLesson}
+            initialSectionId={route.sectionId}
+          />
+        )}
+      </GlobalShell>
+
+      {settingsOpen && (
+        <SettingsSheet
+          storage={storage}
+          onClose={() => setSettingsOpen(false)}
+          onUpdateSettings={handleUpdateSettings}
+          onImportState={(restored) => setStorage(restored)}
         />
       )}
     </div>

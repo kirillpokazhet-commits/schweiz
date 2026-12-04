@@ -1,27 +1,30 @@
 import type {
   AppSettings,
   AppStorageState,
+  DayActivity,
   LessonProgress,
-  LessonTab,
   SrsState,
 } from '../types/lesson';
 import { getStudyDayKey } from './srs';
 
-const STORAGE_KEY_V2 = 'schritte_a12_ch_state_v2';
+const STORAGE_KEY_V3 = 'schritte_a12_ch_state_v3';
+const LEGACY_STORAGE_KEY_V2 = 'schritte_a12_ch_state_v2';
 const LEGACY_STORAGE_KEY_V1 = 'schritte_a12_ch_state_v1';
 
 export const DEFAULT_SETTINGS: AppSettings = {
-  dailyNewLimit: 15,
+  dailyNewLimit: 10,
   cardDirection: 'de-ru',
   hideArticleOnFront: false,
 };
 
 function createEmptyState(): AppStorageState {
   return {
-    version: 2,
+    version: 3,
+    activeLessonId: 8,
     lessonProgress: {},
     srsCards: {},
     dailyNewLog: {},
+    activityLog: {},
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -50,7 +53,7 @@ function sanitizeSrsState(raw: unknown): SrsState | null {
 
 function sanitizeLessonProgress(raw: unknown): LessonProgress {
   if (!raw || typeof raw !== 'object') {
-    return { completedExerciseIds: [], mistakenExerciseIds: [] };
+    return { completedExerciseIds: [], mistakenExerciseIds: [], completedStepIds: [] };
   }
   const r = raw as Record<string, unknown>;
   const completed = Array.isArray(r.completedExerciseIds)
@@ -59,15 +62,14 @@ function sanitizeLessonProgress(raw: unknown): LessonProgress {
   const mistaken = Array.isArray(r.mistakenExerciseIds)
     ? r.mistakenExerciseIds.filter((v): v is string => typeof v === 'string')
     : [];
-  const lastTab =
-    r.lastTab === 'theory' || r.lastTab === 'trainer' || r.lastTab === 'cards'
-      ? r.lastTab
-      : undefined;
+  const steps = Array.isArray(r.completedStepIds)
+    ? r.completedStepIds.filter((v): v is string => typeof v === 'string')
+    : [];
 
   return {
     completedExerciseIds: Array.from(new Set(completed)),
     mistakenExerciseIds: Array.from(new Set(mistaken)),
-    lastTab,
+    completedStepIds: Array.from(new Set(steps)),
   };
 }
 
@@ -83,9 +85,29 @@ function sanitizeSettings(raw: unknown): AppSettings {
   return { dailyNewLimit, cardDirection, hideArticleOnFront };
 }
 
+function sanitizeActivityLog(raw: unknown): Record<string, DayActivity> {
+  if (!raw || typeof raw !== 'object') return {};
+  const result: Record<string, DayActivity> = {};
+  for (const [key, val] of Object.entries(raw as Record<string, unknown>)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(key) || !val || typeof val !== 'object') continue;
+    const v = val as Record<string, unknown>;
+    result[key] = {
+      exercises: typeof v.exercises === 'number' ? Math.max(0, Math.floor(v.exercises)) : 0,
+      cards: typeof v.cards === 'number' ? Math.max(0, Math.floor(v.cards)) : 0,
+      steps: typeof v.steps === 'number' ? Math.max(0, Math.floor(v.steps)) : 0,
+    };
+  }
+  return result;
+}
+
 function parseAndSanitize(parsed: unknown): AppStorageState {
   if (!parsed || typeof parsed !== 'object') return createEmptyState();
   const obj = parsed as Record<string, unknown>;
+
+  const activeLessonId =
+    typeof obj.activeLessonId === 'number' && Number.isInteger(obj.activeLessonId) && obj.activeLessonId > 0
+      ? obj.activeLessonId
+      : 8;
 
   const lessonProgress: Record<number, LessonProgress> = {};
   if (obj.lessonProgress && typeof obj.lessonProgress === 'object') {
@@ -109,7 +131,6 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
   if (obj.dailyNewLog && typeof obj.dailyNewLog === 'object') {
     const todayKey = getStudyDayKey();
     for (const [dayKey, ids] of Object.entries(obj.dailyNewLog as Record<string, unknown>)) {
-      // Keep recent days only so storage stays compact
       if (dayKey >= todayKey.slice(0, 7) && Array.isArray(ids)) {
         dailyNewLog[dayKey] = Array.from(
           new Set(ids.filter((v): v is string => typeof v === 'string'))
@@ -119,23 +140,26 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
   }
 
   return {
-    version: 2,
+    version: 3,
+    activeLessonId,
     lessonProgress,
     srsCards,
     dailyNewLog,
+    activityLog: sanitizeActivityLog(obj.activityLog),
     settings: sanitizeSettings(obj.settings),
   };
 }
 
 export function loadStorageState(): AppStorageState {
   try {
-    const rawV2 = window.localStorage.getItem(STORAGE_KEY_V2);
-    if (rawV2) {
-      return parseAndSanitize(JSON.parse(rawV2));
-    }
-    const rawV1 = window.localStorage.getItem(LEGACY_STORAGE_KEY_V1);
-    if (rawV1) {
-      const migrated = parseAndSanitize(JSON.parse(rawV1));
+    const rawV3 = window.localStorage.getItem(STORAGE_KEY_V3);
+    if (rawV3) return parseAndSanitize(JSON.parse(rawV3));
+
+    const rawLegacy =
+      window.localStorage.getItem(LEGACY_STORAGE_KEY_V2) ??
+      window.localStorage.getItem(LEGACY_STORAGE_KEY_V1);
+    if (rawLegacy) {
+      const migrated = parseAndSanitize(JSON.parse(rawLegacy));
       saveStorageState(migrated);
       return migrated;
     }
@@ -147,7 +171,7 @@ export function loadStorageState(): AppStorageState {
 
 export function saveStorageState(state: AppStorageState): void {
   try {
-    window.localStorage.setItem(STORAGE_KEY_V2, JSON.stringify(state));
+    window.localStorage.setItem(STORAGE_KEY_V3, JSON.stringify(state));
   } catch {
     // Ignore quota errors in restricted browsing contexts.
   }
@@ -158,22 +182,100 @@ function getLessonProg(state: AppStorageState, lessonId: number): LessonProgress
     state.lessonProgress[lessonId] ?? {
       completedExerciseIds: [],
       mistakenExerciseIds: [],
+      completedStepIds: [],
     }
   );
+}
+
+function bumpTodayActivity(
+  log: Record<string, DayActivity>,
+  delta: Partial<DayActivity>,
+  now = Date.now()
+): Record<string, DayActivity> {
+  const key = getStudyDayKey(now);
+  const cur = log[key] ?? { exercises: 0, cards: 0, steps: 0 };
+  return {
+    ...log,
+    [key]: {
+      exercises: cur.exercises + (delta.exercises ?? 0),
+      cards: cur.cards + (delta.cards ?? 0),
+      steps: cur.steps + (delta.steps ?? 0),
+    },
+  };
+}
+
+export function isDayActive(activity: DayActivity | undefined): boolean {
+  if (!activity) return false;
+  return activity.steps > 0 || activity.exercises >= 3 || activity.cards >= 5;
+}
+
+/**
+ * Computes consecutive active study days (ending today or yesterday so streak stays alive during the day).
+ */
+export function computeStreak(
+  activityLog: Record<string, DayActivity>,
+  now = Date.now()
+): { streakDays: number; activeToday: boolean; weekDays: { key: string; label: string; active: boolean; isToday: boolean }[] } {
+  const DAY_MS = 24 * 60 * 60 * 1000;
+  const todayKey = getStudyDayKey(now);
+  const activeToday = isDayActive(activityLog[todayKey]);
+
+  let streakDays = 0;
+  let offset = activeToday ? 0 : 1;
+  while (offset < 365) {
+    const k = getStudyDayKey(now - offset * DAY_MS);
+    if (isDayActive(activityLog[k])) {
+      streakDays++;
+      offset++;
+    } else {
+      break;
+    }
+  }
+
+  // Current week Mon -> Sun based on study day
+  const shifted = new Date(now - 4 * 60 * 60 * 1000);
+  const jsDay = shifted.getDay(); // 0=Sun..6=Sat
+  const mondayOffset = jsDay === 0 ? -6 : 1 - jsDay;
+  const labels = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+  const weekDays = labels.map((label, idx) => {
+    const d = new Date(
+      shifted.getFullYear(),
+      shifted.getMonth(),
+      shifted.getDate() + mondayOffset + idx,
+      12,
+      0,
+      0
+    );
+    const key = getStudyDayKey(d.getTime());
+    return {
+      key,
+      label,
+      active: isDayActive(activityLog[key]),
+      isToday: key === todayKey,
+    };
+  });
+
+  return { streakDays, activeToday, weekDays };
+}
+
+export function setActiveLesson(state: AppStorageState, lessonId: number): AppStorageState {
+  if (state.activeLessonId === lessonId) return state;
+  const next = { ...state, activeLessonId: lessonId };
+  saveStorageState(next);
+  return next;
 }
 
 export function markExerciseCompleted(
   state: AppStorageState,
   lessonId: number,
   exerciseId: string,
-  options: { clearMistake?: boolean } = {}
+  options: { clearMistake?: boolean } = {},
+  now = Date.now()
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
   const alreadyCompleted = prog.completedExerciseIds.includes(exerciseId);
   const shouldClearMistake =
     Boolean(options.clearMistake) && prog.mistakenExerciseIds.includes(exerciseId);
-
-  if (alreadyCompleted && !shouldClearMistake) return state;
 
   const next: AppStorageState = {
     ...state,
@@ -189,6 +291,7 @@ export function markExerciseCompleted(
           : prog.mistakenExerciseIds,
       },
     },
+    activityLog: bumpTodayActivity(state.activityLog, { exercises: 1 }, now),
   };
   saveStorageState(next);
   return next;
@@ -215,47 +318,39 @@ export function markExerciseMistake(
   return next;
 }
 
-export function setLessonLastTab(
+export function markStepCompleted(
   state: AppStorageState,
   lessonId: number,
-  tab: LessonTab
+  stepId: string,
+  now = Date.now()
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
-  if (prog.lastTab === tab) return state;
   const next: AppStorageState = {
     ...state,
     lessonProgress: {
       ...state.lessonProgress,
       [lessonId]: {
         ...prog,
-        lastTab: tab,
+        completedStepIds: prog.completedStepIds.includes(stepId)
+          ? prog.completedStepIds
+          : [...prog.completedStepIds, stepId],
       },
     },
+    activityLog: bumpTodayActivity(state.activityLog, { steps: 1 }, now),
   };
   saveStorageState(next);
   return next;
 }
 
-export function resetLessonExercises(
-  state: AppStorageState,
-  lessonId: number,
-  exerciseIdsSubset?: string[]
-): AppStorageState {
-  const prog = getLessonProg(state, lessonId);
-  const subsetSet = exerciseIdsSubset ? new Set(exerciseIdsSubset) : null;
-
+export function resetLessonProgress(state: AppStorageState, lessonId: number): AppStorageState {
   const next: AppStorageState = {
     ...state,
     lessonProgress: {
       ...state.lessonProgress,
       [lessonId]: {
-        ...prog,
-        completedExerciseIds: subsetSet
-          ? prog.completedExerciseIds.filter((id) => !subsetSet.has(id))
-          : [],
-        mistakenExerciseIds: subsetSet
-          ? prog.mistakenExerciseIds.filter((id) => !subsetSet.has(id))
-          : [],
+        completedExerciseIds: [],
+        mistakenExerciseIds: [],
+        completedStepIds: [],
       },
     },
   };
@@ -287,6 +382,7 @@ export function updateCardSrs(
       [cardId]: cardState,
     },
     dailyNewLog: nextDailyLog,
+    activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now),
   };
   saveStorageState(next);
   return next;

@@ -6,6 +6,8 @@ export interface LessonMeta {
   titleDe: string;
   titleRu: string;
   subtitleRu: string;
+  accent?: string;
+  goalsRu?: string[];
   status: LessonStatus;
   file?: string;
 }
@@ -68,16 +70,42 @@ export interface TheorySection {
   blocks: TheoryBlock[];
 }
 
-export interface ExerciseSet {
+/**
+ * A bite-sized interactive insight card shown inside a guided learning step
+ * (Babbel / Busuu style: 15-20 seconds reading, then immediate practice).
+ */
+export interface StepInsight {
   id: string;
+  variant: 'rule' | 'swiss' | 'tip';
   badge: string;
   title: string;
-  subtitle?: string;
+  body: string;
+  examples?: {
+    de: string;
+    ru: string;
+    note?: string;
+  }[];
+}
+
+export type StepItemRef =
+  | { kind: 'insight'; insightId: string }
+  | { kind: 'exercise'; exerciseId: string };
+
+export interface LearningStep {
+  id: string;
+  order: number;
+  badge: string;
+  title: string;
+  subtitle: string;
+  minutes: number;
+  theorySectionId: string;
+  isTest?: boolean;
+  items: StepItemRef[];
 }
 
 interface ExerciseBase {
   id: string;
-  setId: string;
+  stepId: string;
   topic: string;
   explanationRu: string;
 }
@@ -87,6 +115,20 @@ export interface ChoiceExercise extends ExerciseBase {
   promptRu: string;
   contextDe?: string;
   hintRu?: string;
+  options: string[];
+  correctIndex: number;
+}
+
+/**
+ * Interactive Berlitz/Babbel-style chat dialogue exercise:
+ * speaker bubble on left -> pick your natural reply on right.
+ */
+export interface DialogueExercise extends ExerciseBase {
+  type: 'dialogue';
+  situationRu: string;
+  speakerName: string;
+  speakerLineDe: string;
+  speakerLineRu?: string;
   options: string[];
   correctIndex: number;
 }
@@ -121,6 +163,7 @@ export interface MatchExercise extends ExerciseBase {
 
 export type Exercise =
   | ChoiceExercise
+  | DialogueExercise
   | ClozeExercise
   | BuilderExercise
   | MatchExercise;
@@ -146,8 +189,11 @@ export interface LessonData {
   titleDe: string;
   titleRu: string;
   subtitleRu: string;
+  accent?: string;
+  goalsRu?: string[];
   theory: TheorySection[];
-  exerciseSets: ExerciseSet[];
+  insights: StepInsight[];
+  steps: LearningStep[];
   exercises: Exercise[];
   cards: Flashcard[];
 }
@@ -163,12 +209,16 @@ export interface SrsState {
   lastReviewedAt?: number;
 }
 
-export type LessonTab = 'theory' | 'trainer' | 'cards';
+export interface DayActivity {
+  exercises: number;
+  cards: number;
+  steps: number;
+}
 
 export interface LessonProgress {
   completedExerciseIds: string[];
   mistakenExerciseIds: string[];
-  lastTab?: LessonTab;
+  completedStepIds: string[];
 }
 
 export interface AppSettings {
@@ -178,10 +228,13 @@ export interface AppSettings {
 }
 
 export interface AppStorageState {
-  version: 2;
+  version: 3;
+  activeLessonId: number;
   lessonProgress: Record<number, LessonProgress>;
   srsCards: Record<string, SrsState>;
-  /** Study day key (YYYY-MM-DD, 04:00 boundary) -> newly introduced card IDs */
+  /** Study day key (YYYY-MM-DD, 04:00 rollover) -> newly introduced card IDs */
   dailyNewLog: Record<string, string[]>;
+  /** Study day key (YYYY-MM-DD) -> activity metrics for Streak & Daily Goal */
+  activityLog: Record<string, DayActivity>;
   settings: AppSettings;
 }
