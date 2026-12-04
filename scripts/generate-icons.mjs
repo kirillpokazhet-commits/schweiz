@@ -39,7 +39,7 @@ function encodePng(width, height, rgba) {
   const stride = width * 4 + 1;
   const raw = Buffer.alloc(stride * height);
   for (let y = 0; y < height; y++) {
-    raw[y * stride] = 0; // filter None
+    raw[y * stride] = 0;
     rgba.copy(raw, y * stride + 1, y * width * 4, (y + 1) * width * 4);
   }
   const compressed = zlib.deflateSync(raw, { level: 9 });
@@ -68,64 +68,97 @@ function blend(dst, idx, r, g, b, alpha) {
   dst[idx + 3] = 255;
 }
 
-function renderIcon(size, maskablePadding = false) {
+function cov(dist, pxScale) {
+  return Math.min(1, Math.max(0, 0.5 - dist * pxScale));
+}
+
+/**
+ * Renders the minimalist ChatGPT-inspired icon with a dark obsidian base,
+ * crisp white study card, subtle green progress accent, and a true Swiss flag
+ * badge (white cross on red).
+ */
+function renderIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
   const rgba = Buffer.alloc(size * size * 4);
   const scale = size / 512;
+  const aaScale = scale * contentScale;
 
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
       const idx = (y * size + x) * 4;
-      const u = (x + 0.5) / scale;
-      const v = (y + 0.5) / scale;
+      const rawU = (x + 0.5) / scale;
+      const rawV = (y + 0.5) / scale;
 
-      // Diagonal Swiss red gradient background
-      const t = (u + v) / 1024;
-      const bgR = Math.round(227 * (1 - t) + 184 * t);
-      const bgG = Math.round(56 * (1 - t) + 29 * t);
-      const bgB = Math.round(43 * (1 - t) + 19 * t);
+      // Subtle obsidian vertical gradient (#1E1E22 -> #0D0D0F)
+      const t = Math.min(1, Math.max(0, (rawV * 0.85 + rawU * 0.15) / 512));
+      const bgR = Math.round(30 * (1 - t) + 13 * t);
+      const bgG = Math.round(30 * (1 - t) + 13 * t);
+      const bgB = Math.round(34 * (1 - t) + 15 * t);
 
-      if (maskablePadding) {
+      if (fullBleed) {
         rgba[idx] = bgR;
         rgba[idx + 1] = bgG;
         rgba[idx + 2] = bgB;
         rgba[idx + 3] = 255;
       } else {
-        const bgDist = sdRoundedRect(u, v, 256, 256, 256, 256, 112);
-        const bgAlpha = Math.min(1, Math.max(0, 0.5 - bgDist * scale));
+        const bgDist = sdRoundedRect(rawU, rawV, 256, 256, 256, 256, 112);
+        const bgAlpha = cov(bgDist, scale);
         rgba[idx] = bgR;
         rgba[idx + 1] = bgG;
         rgba[idx + 2] = bgB;
         rgba[idx + 3] = Math.round(bgAlpha * 255);
+        if (bgAlpha <= 0) continue;
       }
 
-      // Outer translucent card
-      const outerDist = sdRoundedRect(u, v, 256, 256, 164, 150, 44);
-      const outerAlpha = Math.min(1, Math.max(0, 0.5 - outerDist * scale));
-      blend(rgba, idx, 255, 255, 255, outerAlpha * 0.16);
+      // Scaled coordinates for content inside maskable safe zone
+      const u = 256 + (rawU - 256) / contentScale;
+      const v = 256 + (rawV - 256) / contentScale;
 
-      // Inner crisp white card
-      const cardDist = sdRoundedRect(u, v, 256, 256, 140, 126, 32);
-      const cardAlpha = Math.min(1, Math.max(0, 0.5 - cardDist * scale));
-      blend(rgba, idx, 255, 255, 255, cardAlpha);
+      // Back layered flashcard (centered deck perspective)
+      const backDist = sdRoundedRect(u, v, 246, 236, 104, 88, 28);
+      blend(rgba, idx, 255, 255, 255, cov(backDist, aaScale) * 0.16);
 
-      // Swiss cross vertical & horizontal bars
-      const vBar = sdRoundedRect(u, v, 256, 256, 26, 74, 10);
-      const hBar = sdRoundedRect(u, v, 256, 256, 74, 26, 10);
+      // Main crisp white study card
+      const cardDist = sdRoundedRect(u, v, 246, 270, 122, 98, 30);
+      blend(rgba, idx, 255, 255, 255, cov(cardDist, aaScale));
+
+      // Minimalist text & progress bars inside white card
+      const bar1 = sdRoundedRect(u, v, 217, 237, 55, 9, 9);
+      blend(rgba, idx, 13, 13, 13, cov(bar1, aaScale));
+
+      const bar2 = sdRoundedRect(u, v, 239, 275, 77, 7, 7);
+      blend(rgba, idx, 161, 161, 170, cov(bar2, aaScale));
+
+      const bar3 = sdRoundedRect(u, v, 200, 313, 38, 7, 7);
+      blend(rgba, idx, 22, 163, 74, cov(bar3, aaScale));
+
+      // Dark cutout ring behind Swiss flag badge
+      const ringDist = sdRoundedRect(u, v, 348, 180, 56, 56, 26);
+      blend(rgba, idx, 21, 21, 24, cov(ringDist, aaScale));
+
+      // Swiss red flag square
+      const flagDist = sdRoundedRect(u, v, 348, 180, 46, 46, 18);
+      blend(rgba, idx, 213, 43, 30, cov(flagDist, aaScale));
+
+      // Crisp WHITE Swiss cross
+      const vBar = sdRoundedRect(u, v, 348, 180, 9, 26, 3);
+      const hBar = sdRoundedRect(u, v, 348, 180, 26, 9, 3);
       const crossDist = Math.min(vBar, hBar);
-      const crossAlpha = Math.min(1, Math.max(0, 0.5 - crossDist * scale));
-      blend(rgba, idx, 213, 43, 30, crossAlpha);
-
-      // Subtle slate progress bar accent
-      const lineDist = sdRoundedRect(u, v, 256, 354, 80, 6, 6);
-      const lineAlpha = Math.min(1, Math.max(0, 0.5 - lineDist * scale));
-      blend(rgba, idx, 226, 232, 240, lineAlpha);
+      blend(rgba, idx, 255, 255, 255, cov(crossDist, aaScale));
     }
   }
 
   return encodePng(size, size, rgba);
 }
 
-fs.writeFileSync(path.join(outDir, 'icon-192.png'), renderIcon(192, false));
-fs.writeFileSync(path.join(outDir, 'icon-512.png'), renderIcon(512, false));
-fs.writeFileSync(path.join(outDir, 'apple-touch-icon-180.png'), renderIcon(180, true));
-console.log('Generated PNG icons in public/icons');
+fs.writeFileSync(path.join(outDir, 'icon-192.png'), renderIcon(192, { fullBleed: false }));
+fs.writeFileSync(path.join(outDir, 'icon-512.png'), renderIcon(512, { fullBleed: false }));
+fs.writeFileSync(
+  path.join(outDir, 'icon-512-maskable.png'),
+  renderIcon(512, { fullBleed: true, contentScale: 0.9 })
+);
+fs.writeFileSync(
+  path.join(outDir, 'apple-touch-icon-180.png'),
+  renderIcon(180, { fullBleed: true, contentScale: 0.96 })
+);
+
+console.log('Generated minimalist icons in public/icons');

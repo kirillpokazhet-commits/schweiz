@@ -1,13 +1,24 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { Flashcard, SrsState } from '../types/lesson';
+import type { AppSettings, Flashcard, SrsRating, SrsState } from '../types/lesson';
+import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
 import {
   buildDueQueue,
   computeDeckStats,
   formatIntervalRu,
-  previewKnowIntervalDays,
+  formatIntervalShortRu,
+  previewRatingIntervalDays,
   reviewCard,
 } from '../utils/srs';
-import { IconDoneCheck, IconReset } from './Icons';
+import {
+  IconChevronLeft,
+  IconChevronRight,
+  IconDoneCheck,
+  IconEye,
+  IconReset,
+  IconSpeaker,
+  IconSwap,
+  SwissFlagBadge,
+} from './Icons';
 
 export interface DeckCard extends Flashcard {
   lessonLabel?: string;
@@ -16,8 +27,12 @@ export interface DeckCard extends Flashcard {
 interface FlashcardDeckProps {
   cards: DeckCard[];
   srsCards: Record<string, SrsState>;
-  onReviewCard: (cardId: string, nextState: SrsState) => void;
+  introducedTodayIds: string[];
+  settings: AppSettings;
+  dayTick: number;
+  onReviewCard: (cardId: string, nextState: SrsState, wasNew: boolean) => void;
   onResetCards: (cardIds: string[]) => void;
+  onUpdateSettings: (patch: Partial<AppSettings>) => void;
   emptyDoneTitle?: string;
 }
 
@@ -40,51 +55,100 @@ function getPosBadge(card: Flashcard): { label: string; cls: string } {
 export function FlashcardDeck({
   cards,
   srsCards,
+  introducedTodayIds,
+  settings,
+  dayTick,
   onReviewCard,
   onResetCards,
-  emptyDoneTitle = 'На сегодня все карточки повторены!',
+  onUpdateSettings,
+  emptyDoneTitle = 'На сегодня все слова повторены!',
 }: FlashcardDeckProps) {
   const [mode, setMode] = useState<'anki' | 'all'>('anki');
+  const [sectionFilter, setSectionFilter] = useState<string>('ALL');
+  const [extraNewBudget, setExtraNewBudget] = useState(0);
   const [queueIds, setQueueIds] = useState<string[]>([]);
-  const [flipped, setFlipped] = useState(false);
+  const [allIdx, setAllIdx] = useState(0);
+  const [revealed, setRevealed] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+
+  const canSpeak = isSpeechSupported();
+
+  const availableSections = useMemo(() => {
+    const seen = new Set<string>();
+    for (const c of cards) {
+      if (c.section) seen.add(c.section);
+    }
+    return Array.from(seen);
+  }, [cards]);
+
+  const filteredCards = useMemo(() => {
+    if (sectionFilter === 'ALL') return cards;
+    return cards.filter((c) => c.section === sectionFilter);
+  }, [cards, sectionFilter]);
 
   const cardMap = useMemo(() => {
     const map = new Map<string, DeckCard>();
-    for (const c of cards) map.set(c.id, c);
+    for (const c of filteredCards) map.set(c.id, c);
     return map;
-  }, [cards]);
+  }, [filteredCards]);
 
-  const stats = useMemo(() => computeDeckStats(cards, srsCards), [cards, srsCards]);
+  const stats = useMemo(
+    () =>
+      computeDeckStats(filteredCards, srsCards, {
+        dailyNewLimit: settings.dailyNewLimit,
+        introducedTodayIds,
+        extraNewBudget,
+      }),
+    [filteredCards, srsCards, settings.dailyNewLimit, introducedTodayIds, extraNewBudget, dayTick]
+  );
 
-  // Rebuild queue when mode changes or card set changes
+  // Rebuild Anki queue when mode, card subset, daily limit, extra budget, or day rollover changes.
   useEffect(() => {
-    setFlipped(false);
+    stopSpeaking();
+    setRevealed(false);
     setConfirmReset(false);
     if (mode === 'anki') {
-      setQueueIds(buildDueQueue(cards, srsCards).map((c) => c.id));
+      const q = buildDueQueue(filteredCards, srsCards, {
+        newCardLimit: stats.newTodayRemaining,
+      });
+      setQueueIds(q.map((c) => c.id));
     } else {
-      setQueueIds(cards.map((c) => c.id));
+      setAllIdx(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, cards]);
+  }, [mode, filteredCards, settings.dailyNewLimit, extraNewBudget, dayTick]);
 
-  const currentCard = queueIds.length > 0 ? cardMap.get(queueIds[0]) : undefined;
+  const currentCard =
+    mode === 'anki'
+      ? queueIds.length > 0
+        ? cardMap.get(queueIds[0])
+        : undefined
+      : filteredCards[allIdx];
+
   const currentSrs = currentCard ? srsCards[currentCard.id] : undefined;
+  const isRuToDe = settings.cardDirection === 'ru-de';
+  const hideArticle = settings.hideArticleOnFront && Boolean(currentCard?.article);
 
-  const handleFlip = () => setFlipped((prev) => !prev);
+  const fullGermanText = currentCard
+    ? `${currentCard.article && currentCard.article !== 'die (Pl.)' ? `${currentCard.article} ` : ''}${currentCard.word}`
+    : '';
 
-  const handleDecision = (outcome: 'again' | 'know') => {
-    if (!currentCard) return;
-    const nextSrs = reviewCard(currentSrs, outcome);
-    onReviewCard(currentCard.id, nextSrs);
-    setFlipped(false);
+  const handleReveal = () => {
+    setRevealed((prev) => !prev);
+  };
+
+  const handleAnkiRating = (rating: SrsRating) => {
+    if (!currentCard || mode !== 'anki') return;
+    stopSpeaking();
+    const wasNew = !currentSrs;
+    const nextSrs = reviewCard(currentSrs, rating);
+    onReviewCard(currentCard.id, nextSrs, wasNew);
+    setRevealed(false);
 
     setQueueIds((prev) => {
       const [head, ...rest] = prev;
       if (!head) return [];
-      if (outcome === 'again') {
-        // Re-insert 3 cards ahead (or at the end) so the learner repeats it inside the session.
+      if (rating === 'again') {
         const insertAt = Math.min(3, rest.length);
         const updated = [...rest];
         updated.splice(insertAt, 0, head);
@@ -94,26 +158,33 @@ export function FlashcardDeck({
     });
   };
 
+  const handleBrowseStep = (delta: number) => {
+    if (filteredCards.length === 0) return;
+    stopSpeaking();
+    setRevealed(false);
+    setAllIdx((prev) => (prev + delta + filteredCards.length) % filteredCards.length);
+  };
+
   const handleReset = () => {
     if (!confirmReset) {
       setConfirmReset(true);
       return;
     }
-    onResetCards(cards.map((c) => c.id));
+    onResetCards(filteredCards.map((c) => c.id));
     setConfirmReset(false);
+    setExtraNewBudget(0);
+    setRevealed(false);
     setMode('anki');
-    setQueueIds(cards.map((c) => c.id));
-    setFlipped(false);
+    const q = buildDueQueue(filteredCards, {}, { newCardLimit: settings.dailyNewLimit });
+    setQueueIds(q.map((c) => c.id));
   };
 
-  const startAllMode = () => {
-    setMode('all');
-    setQueueIds(cards.map((c) => c.id));
-    setFlipped(false);
+  const handleAddMoreNew = () => {
+    setExtraNewBudget((prev) => prev + 10);
   };
 
   return (
-    <div>
+    <div className="cards-container">
       <div className="cards-toolbar">
         <div className="segmented" role="tablist" aria-label="Режим карточек">
           <button
@@ -123,7 +194,7 @@ export function FlashcardDeck({
             className={`seg-btn ${mode === 'anki' ? 'active' : ''}`}
             onClick={() => setMode('anki')}
           >
-            Anki ({stats.dueTotal})
+            Anki ({stats.dueTodayTotal})
           </button>
           <button
             type="button"
@@ -132,15 +203,79 @@ export function FlashcardDeck({
             className={`seg-btn ${mode === 'all' ? 'active' : ''}`}
             onClick={() => setMode('all')}
           >
-            Все ({cards.length})
+            Все ({filteredCards.length})
           </button>
         </div>
 
-        <button type="button" className="btn-ghost" onClick={handleReset}>
+        <button
+          type="button"
+          className="btn-ghost"
+          onClick={handleReset}
+          onBlur={() => setConfirmReset(false)}
+        >
           <IconReset />
-          {confirmReset ? 'Точно сбросить?' : 'Сброс'}
+          <span>{confirmReset ? 'Сбросить?' : 'Сброс'}</span>
         </button>
       </div>
+
+      {/* Direction & Article-hide controls */}
+      <div className="cards-options-row">
+        <button
+          type="button"
+          className="option-pill-btn"
+          onClick={() =>
+            onUpdateSettings({ cardDirection: isRuToDe ? 'de-ru' : 'ru-de' })
+          }
+        >
+          <IconSwap />
+          <span>{isRuToDe ? 'RU → DE' : 'DE → RU'}</span>
+        </button>
+
+        {!isRuToDe && (
+          <button
+            type="button"
+            className={`option-pill-btn ${settings.hideArticleOnFront ? 'active' : ''}`}
+            onClick={() =>
+              onUpdateSettings({ hideArticleOnFront: !settings.hideArticleOnFront })
+            }
+          >
+            <IconEye hidden={settings.hideArticleOnFront} />
+            <span>{settings.hideArticleOnFront ? 'Артикль скрыт' : 'Скрыть артикль'}</span>
+          </button>
+        )}
+      </div>
+
+      {/* Section filter chips when sections exist */}
+      {availableSections.length > 1 && (
+        <div className="chip-scroller chip-scroller-tight" aria-label="Фильтр слов по разделу">
+          <button
+            type="button"
+            className={`jump-chip ${sectionFilter === 'ALL' ? 'active' : ''}`}
+            onClick={() => setSectionFilter('ALL')}
+          >
+            Все ({cards.length})
+          </button>
+          {availableSections.map((sec) => {
+            const count = cards.filter((c) => c.section === sec).length;
+            return (
+              <button
+                key={sec}
+                type="button"
+                className={`jump-chip ${sectionFilter === sec ? 'active' : ''}`}
+                onClick={() => setSectionFilter(sec)}
+              >
+                {sec === 'Foto' ? 'История' : `Раздел ${sec}`} ({count})
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      {mode === 'all' && (
+        <div className="browse-notice">
+          Свободный просмотр: листай слова для повторения — расписание Anki не меняется.
+        </div>
+      )}
 
       {!currentCard ? (
         <div className="done-card">
@@ -149,15 +284,21 @@ export function FlashcardDeck({
           </div>
           <h3 className="done-title">{emptyDoneTitle}</h3>
           <p className="done-desc">
-            Изучено слов: {stats.learnedCount} из {stats.total}. Карточки автоматически появятся снова,
-            когда подойдёт их интервал повторения.
+            Изучено слов: {stats.learnedCount} из {stats.total}.
+            {stats.unseenCount > 0
+              ? ` В запасе ещё ${stats.unseenCount} новых слов (дневной лимит: ${settings.dailyNewLimit}).`
+              : stats.nextDueDays !== null
+                ? ` Ближайшее повторение примерно через ${formatIntervalRu(stats.nextDueDays)}.`
+                : ''}
           </p>
           <div className="done-actions">
-            <button type="button" className="btn-primary" onClick={startAllMode}>
-              Повторять все слова ({cards.length})
-            </button>
-            <button type="button" className="btn-secondary" onClick={handleReset}>
-              {confirmReset ? 'Подтвердить сброс Anki' : 'Сбросить прогресс карточек'}
+            {stats.unseenCount > 0 && (
+              <button type="button" className="btn-primary" onClick={handleAddMoreNew}>
+                Учить ещё +{Math.min(10, stats.unseenCount)} новых слов
+              </button>
+            )}
+            <button type="button" className="btn-secondary" onClick={() => setMode('all')}>
+              Свободный просмотр всех ({filteredCards.length})
             </button>
           </div>
         </div>
@@ -171,25 +312,54 @@ export function FlashcardDeck({
                   ? `Интервал: ${formatIntervalRu(currentSrs.intervalDays)}`
                   : 'Новое слово'}
             </span>
-            <span>Осталось в очереди: {queueIds.length}</span>
+            <span>
+              {mode === 'anki'
+                ? `Осталось: ${queueIds.length}`
+                : `${allIdx + 1} из ${filteredCards.length}`}
+            </span>
           </div>
 
-          <div className="flip-scene">
-            <button
-              type="button"
-              className={`flip-card ${flipped ? 'flipped' : ''}`}
-              onClick={handleFlip}
-              aria-label={flipped ? 'Показать лицевую сторону' : 'Перевернуть карточку'}
-            >
-              <div className="flip-face">
+          <article className="study-card" onClick={handleReveal}>
+            <div className="study-card-top">
+              <div className="study-card-badges">
                 {(() => {
                   const badge = getPosBadge(currentCard);
+                  if (hideArticle && !revealed && !isRuToDe) {
+                    return <span className="pos-pill neutral">артикль скрыт</span>;
+                  }
+                  if (isRuToDe && !revealed) {
+                    return <span className="pos-pill neutral">переведи на немецкий</span>;
+                  }
                   return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
                 })()}
+                {currentCard.isSwiss && (
+                  <span className="swiss-mini-pill">
+                    <SwissFlagBadge size={13} />
+                    <span>CH</span>
+                  </span>
+                )}
+              </div>
 
-                <div className="card-word-wrap">
+              {canSpeak && (!isRuToDe || revealed) && (
+                <button
+                  type="button"
+                  className="speak-icon-btn"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    speakGerman(fullGermanText);
+                  }}
+                  aria-label={`Произнести слово ${fullGermanText}`}
+                >
+                  <IconSpeaker size={20} />
+                </button>
+              )}
+            </div>
+
+            <div className="study-card-front">
+              {!isRuToDe ? (
+                <>
                   <h3 className="card-word">
-                    {currentCard.article && (
+                    {currentCard.article && (!hideArticle || revealed) && (
                       <span className="card-article-inline">{currentCard.article}</span>
                     )}
                     {currentCard.word}
@@ -197,51 +367,123 @@ export function FlashcardDeck({
                   {currentCard.wordNote && (
                     <div className="card-word-note">{currentCard.wordNote}</div>
                   )}
-                </div>
-
-                <span className="card-tap-hint">Нажмите, чтобы увидеть перевод</span>
-              </div>
-
-              <div className="flip-face flip-back">
-                <div className="card-back-head">
-                  {currentCard.article ? `${currentCard.article} ` : ''}
-                  {currentCard.word}
-                </div>
-                <p className="card-translation">{currentCard.translationRu}</p>
-                <div className="card-example-box">
-                  <div className="card-example-de">{currentCard.exampleDe}</div>
-                  <div className="card-example-ru">{currentCard.exampleRu}</div>
-                </div>
-              </div>
-            </button>
-          </div>
-
-          {!flipped ? (
-            <button type="button" className="btn-primary" onClick={handleFlip}>
-              Показать перевод
-            </button>
-          ) : (
-            <div className="srs-actions-row">
-              <button
-                type="button"
-                className="srs-btn again"
-                onClick={() => handleDecision('again')}
-              >
-                <span className="srs-btn-title">Повторить</span>
-                <span className="srs-btn-sub">вернуть в сессию</span>
-              </button>
-              <button
-                type="button"
-                className="srs-btn know"
-                onClick={() => handleDecision('know')}
-              >
-                <span className="srs-btn-title">Знаю</span>
-                <span className="srs-btn-sub">
-                  через {formatIntervalRu(previewKnowIntervalDays(currentSrs))}
-                </span>
-              </button>
+                </>
+              ) : (
+                <h3 className="card-word card-word-ru">{currentCard.translationRu}</h3>
+              )}
             </div>
-          )}
+
+            {!revealed ? (
+              <div className="card-tap-hint">Нажми на карточку, чтобы увидеть ответ</div>
+            ) : (
+              <div className="study-card-reveal" onClick={(e) => e.stopPropagation()}>
+                {!isRuToDe ? (
+                  <p className="card-translation">{currentCard.translationRu}</p>
+                ) : (
+                  <div className="card-translation-de-wrap">
+                    <p className="card-translation">
+                      {currentCard.article ? `${currentCard.article} ` : ''}
+                      {currentCard.word}
+                    </p>
+                    {currentCard.wordNote && (
+                      <div className="card-word-note">{currentCard.wordNote}</div>
+                    )}
+                  </div>
+                )}
+
+                <div className="card-example-box">
+                  <div className="card-example-texts">
+                    <div className="card-example-de">{currentCard.exampleDe}</div>
+                    <div className="card-example-ru">{currentCard.exampleRu}</div>
+                  </div>
+                  {canSpeak && (
+                    <button
+                      type="button"
+                      className="speak-icon-btn"
+                      onClick={() => speakGerman(currentCard.exampleDe)}
+                      aria-label={`Озвучить пример: ${currentCard.exampleDe}`}
+                    >
+                      <IconSpeaker size={19} />
+                    </button>
+                  )}
+                </div>
+              </div>
+            )}
+          </article>
+
+          <div className="cards-action-dock">
+            {mode === 'all' ? (
+              <div className="browse-nav-row">
+                <button
+                  type="button"
+                  className="btn-secondary"
+                  onClick={() => handleBrowseStep(-1)}
+                >
+                  <IconChevronLeft />
+                  <span>Назад</span>
+                </button>
+                {!revealed ? (
+                  <button type="button" className="btn-primary" onClick={handleReveal}>
+                    Показать ответ
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    onClick={() => handleBrowseStep(1)}
+                  >
+                    <span>Дальше</span>
+                    <IconChevronRight />
+                  </button>
+                )}
+              </div>
+            ) : !revealed ? (
+              <button type="button" className="btn-primary" onClick={handleReveal}>
+                Показать ответ
+              </button>
+            ) : (
+              <div className="srs-grid-4">
+                <button
+                  type="button"
+                  className="srs-rate-btn again"
+                  onClick={() => handleAnkiRating('again')}
+                >
+                  <span className="srs-rate-title">Снова</span>
+                  <span className="srs-rate-sub">сейчас</span>
+                </button>
+                <button
+                  type="button"
+                  className="srs-rate-btn hard"
+                  onClick={() => handleAnkiRating('hard')}
+                >
+                  <span className="srs-rate-title">Трудно</span>
+                  <span className="srs-rate-sub">
+                    {formatIntervalShortRu(previewRatingIntervalDays(currentSrs, 'hard'))}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  className="srs-rate-btn good"
+                  onClick={() => handleAnkiRating('good')}
+                >
+                  <span className="srs-rate-title">Хорошо</span>
+                  <span className="srs-rate-sub">
+                    {formatIntervalShortRu(previewRatingIntervalDays(currentSrs, 'good'))}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  className="srs-rate-btn easy"
+                  onClick={() => handleAnkiRating('easy')}
+                >
+                  <span className="srs-rate-title">Легко</span>
+                  <span className="srs-rate-sub">
+                    {formatIntervalShortRu(previewRatingIntervalDays(currentSrs, 'easy'))}
+                  </span>
+                </button>
+              </div>
+            )}
+          </div>
         </>
       )}
     </div>

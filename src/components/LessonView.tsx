@@ -1,42 +1,53 @@
-import { useState } from 'react';
-import type { LessonData, SrsState } from '../types/lesson';
+import { useEffect } from 'react';
+import type { AppSettings, LessonData, LessonTab, SrsState } from '../types/lesson';
+import { stopSpeaking } from '../utils/speech';
 import { FlashcardDeck } from './FlashcardDeck';
 import { IconArrowLeft, IconBook, IconCards, IconTrainer } from './Icons';
 import { TheoryTab } from './TheoryTab';
 import { TrainerTab } from './TrainerTab';
 
-type LessonTab = 'theory' | 'trainer' | 'cards';
-
 interface LessonViewProps {
   lesson: LessonData;
+  activeTab: LessonTab;
   completedExerciseIds: string[];
+  mistakenExerciseIds: string[];
   srsCards: Record<string, SrsState>;
+  introducedTodayIds: string[];
+  settings: AppSettings;
+  dayTick: number;
+  onChangeTab: (tab: LessonTab) => void;
   onBack: () => void;
-  onCompleteExercise: (exerciseId: string) => void;
-  onResetExercises: () => void;
-  onReviewCard: (cardId: string, nextState: SrsState) => void;
+  onCompleteExercise: (exerciseId: string, options?: { clearMistake?: boolean }) => void;
+  onMistakeExercise: (exerciseId: string) => void;
+  onResetExercises: (exerciseIdsSubset?: string[]) => void;
+  onReviewCard: (cardId: string, nextState: SrsState, wasNew: boolean) => void;
   onResetCards: (cardIds: string[]) => void;
+  onUpdateSettings: (patch: Partial<AppSettings>) => void;
 }
 
 export function LessonView({
   lesson,
+  activeTab,
   completedExerciseIds,
+  mistakenExerciseIds,
   srsCards,
+  introducedTodayIds,
+  settings,
+  dayTick,
+  onChangeTab,
   onBack,
   onCompleteExercise,
+  onMistakeExercise,
   onResetExercises,
   onReviewCard,
   onResetCards,
+  onUpdateSettings,
 }: LessonViewProps) {
-  const [activeTab, setActiveTab] = useState<LessonTab>('theory');
-
-  const validDoneCount = lesson.exercises.filter((ex) =>
-    completedExerciseIds.includes(ex.id)
-  ).length;
-  const pct =
-    lesson.exercises.length > 0
-      ? Math.round((validDoneCount / lesson.exercises.length) * 100)
-      : 0;
+  // Scroll smoothly to top and stop audio whenever tab changes
+  useEffect(() => {
+    stopSpeaking();
+    window.scrollTo({ top: 0 });
+  }, [activeTab]);
 
   return (
     <>
@@ -46,63 +57,71 @@ export function LessonView({
         </button>
         <div className="top-bar-titles">
           <h1 className="top-bar-title">
-            Лекция {lesson.id}: {lesson.titleDe}
+            Лекция {lesson.id} · {lesson.titleDe}
           </h1>
           <p className="top-bar-subtitle">{lesson.titleRu}</p>
         </div>
-        <span className={`top-pill ${pct > 0 ? 'ok' : ''}`}>{pct}%</span>
       </header>
 
+      {/* Panels stay mounted so switching to Theory never loses Trainer or Card state */}
       <main className="main-scroll with-tabbar">
-        {activeTab === 'theory' && (
+        <div className={activeTab === 'theory' ? '' : 'tab-panel-hidden'}>
           <TheoryTab
             sections={lesson.theory}
-            onStartTrainer={() => setActiveTab('trainer')}
+            onStartTrainer={() => onChangeTab('trainer')}
           />
-        )}
+        </div>
 
-        {activeTab === 'trainer' && (
+        <div className={activeTab === 'trainer' ? '' : 'tab-panel-hidden'}>
           <TrainerTab
+            lessonId={lesson.id}
+            exerciseSets={lesson.exerciseSets}
             exercises={lesson.exercises}
             completedIds={completedExerciseIds}
+            mistakenIds={mistakenExerciseIds}
             onCompleteExercise={onCompleteExercise}
+            onMistakeExercise={onMistakeExercise}
             onResetProgress={onResetExercises}
           />
-        )}
+        </div>
 
-        {activeTab === 'cards' && (
+        <div className={activeTab === 'cards' ? '' : 'tab-panel-hidden'}>
           <FlashcardDeck
             cards={lesson.cards}
             srsCards={srsCards}
+            introducedTodayIds={introducedTodayIds}
+            settings={settings}
+            dayTick={dayTick}
             onReviewCard={onReviewCard}
             onResetCards={onResetCards}
+            onUpdateSettings={onUpdateSettings}
           />
-        )}
+        </div>
       </main>
 
       <nav className="bottom-tabbar" aria-label="Разделы лекции">
         <button
           type="button"
           className={`tab-btn ${activeTab === 'theory' ? 'active' : ''}`}
-          onClick={() => setActiveTab('theory')}
+          onClick={() => onChangeTab('theory')}
         >
-          <IconBook />
+          <IconBook active={activeTab === 'theory'} />
           <span>Теория</span>
         </button>
         <button
           type="button"
           className={`tab-btn ${activeTab === 'trainer' ? 'active' : ''}`}
-          onClick={() => setActiveTab('trainer')}
+          onClick={() => onChangeTab('trainer')}
         >
-          <IconTrainer />
-          <span>Тренажер</span>
+          <IconTrainer active={activeTab === 'trainer'} />
+          <span>Тренажёр</span>
         </button>
         <button
           type="button"
           className={`tab-btn ${activeTab === 'cards' ? 'active' : ''}`}
-          onClick={() => setActiveTab('cards')}
+          onClick={() => onChangeTab('cards')}
         >
-          <IconCards />
+          <IconCards active={activeTab === 'cards'} />
           <span>Карточки</span>
         </button>
       </nav>

@@ -34,11 +34,30 @@ export type TheoryBlock =
       rows: string[][];
     }
   | {
+      type: 'cards';
+      caption?: string;
+      items: {
+        title: string;
+        badge?: string;
+        subtitle?: string;
+        lines: string[];
+      }[];
+    }
+  | {
       type: 'examples';
       items: {
         de: string;
         ru: string;
         note?: string;
+      }[];
+    }
+  | {
+      type: 'cheatsheet';
+      title: string;
+      intro?: string;
+      items: {
+        de: string;
+        ru: string;
       }[];
     };
 
@@ -49,21 +68,30 @@ export interface TheorySection {
   blocks: TheoryBlock[];
 }
 
-export interface ChoiceExercise {
+export interface ExerciseSet {
   id: string;
+  badge: string;
+  title: string;
+  subtitle?: string;
+}
+
+interface ExerciseBase {
+  id: string;
+  setId: string;
   topic: string;
+  explanationRu: string;
+}
+
+export interface ChoiceExercise extends ExerciseBase {
   type: 'choice';
   promptRu: string;
   contextDe?: string;
   hintRu?: string;
   options: string[];
   correctIndex: number;
-  explanationRu: string;
 }
 
-export interface ClozeExercise {
-  id: string;
-  topic: string;
+export interface ClozeExercise extends ExerciseBase {
   type: 'cloze';
   promptRu: string;
   /** Text segments surrounding each gap (length = answers.length + 1). */
@@ -71,31 +99,24 @@ export interface ClozeExercise {
   bank: string[];
   answers: string[];
   translationRu: string;
-  explanationRu: string;
 }
 
-export interface BuilderExercise {
-  id: string;
-  topic: string;
+export interface BuilderExercise extends ExerciseBase {
   type: 'builder';
   promptRu: string;
   translationRu: string;
   correctTokens: string[];
   distractors?: string[];
   altAccepted?: string[][];
-  explanationRu: string;
 }
 
-export interface MatchExercise {
-  id: string;
-  topic: string;
+export interface MatchExercise extends ExerciseBase {
   type: 'match';
   promptRu: string;
   pairs: {
     left: string;
     right: string;
   }[];
-  explanationRu: string;
 }
 
 export type Exercise =
@@ -108,10 +129,12 @@ export type Article = 'der' | 'die' | 'das' | 'die (Pl.)';
 
 export interface Flashcard {
   id: string;
+  section?: string;
   article?: Article | null;
   word: string;
   wordNote?: string;
   partOfSpeech: 'noun' | 'verb' | 'adj' | 'adv' | 'phrase';
+  isSwiss?: boolean;
   translationRu: string;
   exampleDe: string;
   exampleRu: string;
@@ -124,9 +147,12 @@ export interface LessonData {
   titleRu: string;
   subtitleRu: string;
   theory: TheorySection[];
+  exerciseSets: ExerciseSet[];
   exercises: Exercise[];
   cards: Flashcard[];
 }
+
+export type SrsRating = 'again' | 'hard' | 'good' | 'easy';
 
 export interface SrsState {
   reps: number;
@@ -137,12 +163,25 @@ export interface SrsState {
   lastReviewedAt?: number;
 }
 
+export type LessonTab = 'theory' | 'trainer' | 'cards';
+
 export interface LessonProgress {
   completedExerciseIds: string[];
+  mistakenExerciseIds: string[];
+  lastTab?: LessonTab;
+}
+
+export interface AppSettings {
+  dailyNewLimit: number;
+  cardDirection: 'de-ru' | 'ru-de';
+  hideArticleOnFront: boolean;
 }
 
 export interface AppStorageState {
-  version: 1;
+  version: 2;
   lessonProgress: Record<number, LessonProgress>;
   srsCards: Record<string, SrsState>;
+  /** Study day key (YYYY-MM-DD, 04:00 boundary) -> newly introduced card IDs */
+  dailyNewLog: Record<string, string[]>;
+  settings: AppSettings;
 }

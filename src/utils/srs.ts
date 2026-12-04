@@ -1,7 +1,37 @@
-import type { Flashcard, SrsState } from '../types/lesson';
+import type { Flashcard, SrsRating, SrsState } from '../types/lesson';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
+const STUDY_DAY_ROLLOVER_HOUR = 4; // New study day starts at 04:00 local time (like Anki)
 const DEFAULT_EASE = 2.5;
+
+/**
+ * Returns local study day key (YYYY-MM-DD) where the day flips at 04:00 local time.
+ */
+export function getStudyDayKey(now = Date.now()): string {
+  const shifted = new Date(now - STUDY_DAY_ROLLOVER_HOUR * 60 * 60 * 1000);
+  const y = shifted.getFullYear();
+  const m = String(shifted.getMonth() + 1).padStart(2, '0');
+  const d = String(shifted.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+/**
+ * Returns the timestamp (ms) of 04:00 local time `offsetDays` days from the current study day.
+ * This ensures cards scheduled for "1 day" are ready the next morning instead of drifting to late night.
+ */
+export function getStudyDayStartMs(offsetDays: number, now = Date.now()): number {
+  const shifted = new Date(now - STUDY_DAY_ROLLOVER_HOUR * 60 * 60 * 1000);
+  const start = new Date(
+    shifted.getFullYear(),
+    shifted.getMonth(),
+    shifted.getDate() + offsetDays,
+    STUDY_DAY_ROLLOVER_HOUR,
+    0,
+    0,
+    0
+  );
+  return start.getTime();
+}
 
 export function createInitialSrsState(now = Date.now()): SrsState {
   return {
@@ -13,13 +43,43 @@ export function createInitialSrsState(now = Date.now()): SrsState {
   };
 }
 
+export function previewRatingIntervalDays(
+  prev: SrsState | undefined,
+  rating: SrsRating
+): number {
+  const base = prev ?? createInitialSrsState(0);
+
+  if (rating === 'again') return 0;
+
+  if (rating === 'hard') {
+    if (base.reps === 0) return 1;
+    if (base.reps === 1) return 2;
+    return Math.max(2, Math.round(base.intervalDays * 1.2));
+  }
+
+  if (rating === 'good') {
+    if (base.reps === 0) return 1;
+    if (base.reps === 1) return 3;
+    return Math.max(4, Math.round(base.intervalDays * base.ease));
+  }
+
+  // easy
+  if (base.reps === 0) return 4;
+  if (base.reps === 1) return 6;
+  return Math.max(7, Math.round(base.intervalDays * base.ease * 1.3));
+}
+
 /**
- * Computes the next SM-2 state when the user presses "Повторить" (again) or "Знаю" (know).
+ * Computes the next SM-2 state for 4 ratings: again / hard / good / easy.
  */
-export function reviewCard(prev: SrsState | undefined, outcome: 'again' | 'know', now = Date.now()): SrsState {
+export function reviewCard(
+  prev: SrsState | undefined,
+  rating: SrsRating,
+  now = Date.now()
+): SrsState {
   const base = prev ?? createInitialSrsState(now);
 
-  if (outcome === 'again') {
+  if (rating === 'again') {
     return {
       reps: 0,
       intervalDays: 0,
@@ -30,31 +90,22 @@ export function reviewCard(prev: SrsState | undefined, outcome: 'again' | 'know'
     };
   }
 
-  let nextInterval: number;
-  if (base.reps === 0) {
-    nextInterval = 1;
-  } else if (base.reps === 1) {
-    nextInterval = 3;
-  } else {
-    nextInterval = Math.max(4, Math.round(base.intervalDays * base.ease));
-  }
+  const nextInterval = previewRatingIntervalDays(base, rating);
+  let easeDelta = 0.05;
+  if (rating === 'hard') easeDelta = -0.15;
+  if (rating === 'easy') easeDelta = 0.15;
 
-  const nextEase = Math.min(2.8, Math.max(1.3, Number((base.ease + 0.05).toFixed(2))));
+  const nextEase = Math.min(3.0, Math.max(1.3, Number((base.ease + easeDelta).toFixed(2))));
+  const dueAt = Math.max(now + 60 * 1000, getStudyDayStartMs(nextInterval, now));
 
   return {
     reps: base.reps + 1,
     intervalDays: nextInterval,
     ease: nextEase,
     lapses: base.lapses,
-    dueAt: now + nextInterval * DAY_MS,
+    dueAt,
     lastReviewedAt: now,
   };
-}
-
-export function previewKnowIntervalDays(prev: SrsState | undefined): number {
-  if (!prev || prev.reps === 0) return 1;
-  if (prev.reps === 1) return 3;
-  return Math.max(4, Math.round(prev.intervalDays * prev.ease));
 }
 
 export function formatIntervalRu(days: number): string {
@@ -64,6 +115,11 @@ export function formatIntervalRu(days: number): string {
   if (mod10 === 1 && mod100 !== 11) return `${days} день`;
   if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${days} дня`;
   return `${days} дней`;
+}
+
+export function formatIntervalShortRu(days: number): string {
+  if (days <= 0) return 'сейчас';
+  return `${days} дн.`;
 }
 
 export function isCardDue(state: SrsState | undefined, now = Date.now()): boolean {
@@ -77,55 +133,94 @@ export function isCardLearned(state: SrsState | undefined): boolean {
 
 export interface DeckStats {
   total: number;
-  newCount: number;
+  unseenCount: number;
+  newTodayRemaining: number;
   dueReviewCount: number;
-  dueTotal: number;
+  dueTodayTotal: number;
   learnedCount: number;
+  nextDueDays: number | null;
 }
 
 export function computeDeckStats(
   cards: Pick<Flashcard, 'id'>[],
   srsCards: Record<string, SrsState>,
-  now = Date.now()
+  options: {
+    dailyNewLimit?: number;
+    introducedTodayIds?: string[];
+    extraNewBudget?: number;
+    now?: number;
+  } = {}
 ): DeckStats {
-  let newCount = 0;
+  const {
+    dailyNewLimit = 15,
+    introducedTodayIds = [],
+    extraNewBudget = 0,
+    now = Date.now(),
+  } = options;
+
+  const deckIds = new Set(cards.map((c) => c.id));
+  const introducedInDeckToday = introducedTodayIds.filter((id) => deckIds.has(id)).length;
+
+  let unseenCount = 0;
   let dueReviewCount = 0;
   let learnedCount = 0;
+  let earliestFutureDue: number | null = null;
 
   for (const card of cards) {
     const state = srsCards[card.id];
     if (!state) {
-      newCount++;
+      unseenCount++;
     } else {
       if (state.reps > 0) learnedCount++;
-      if (state.dueAt <= now) dueReviewCount++;
+      if (state.dueAt <= now) {
+        dueReviewCount++;
+      } else if (earliestFutureDue === null || state.dueAt < earliestFutureDue) {
+        earliestFutureDue = state.dueAt;
+      }
     }
   }
 
+  const allowedNewToday = Math.max(0, dailyNewLimit + extraNewBudget - introducedInDeckToday);
+  const newTodayRemaining = Math.min(unseenCount, allowedNewToday);
+
+  const nextDueDays =
+    earliestFutureDue !== null
+      ? Math.max(1, Math.ceil((earliestFutureDue - now) / DAY_MS))
+      : null;
+
   return {
     total: cards.length,
-    newCount,
+    unseenCount,
+    newTodayRemaining,
     dueReviewCount,
-    dueTotal: newCount + dueReviewCount,
+    dueTodayTotal: dueReviewCount + newTodayRemaining,
     learnedCount,
+    nextDueDays,
   };
 }
 
 /**
- * Builds an Anki review queue: due review cards first (oldest due first), then new cards.
+ * Builds an Anki review queue: due review cards first (oldest due first),
+ * followed by up to `newCardLimit` unseen cards.
  */
 export function buildDueQueue<T extends { id: string }>(
   cards: T[],
   srsCards: Record<string, SrsState>,
-  now = Date.now()
+  options: {
+    newCardLimit?: number;
+    now?: number;
+  } = {}
 ): T[] {
+  const { newCardLimit = 15, now = Date.now() } = options;
   const dueReviews: { card: T; dueAt: number }[] = [];
   const newCards: T[] = [];
 
   for (const card of cards) {
     const state = srsCards[card.id];
     if (!state) {
-      newCards.push(card);
+      if (newCards.length < newCardLimit) {
+        newCards.push(card);
+      }
     } else if (state.dueAt <= now) {
       dueReviews.push({ card, dueAt: state.dueAt });
     }
