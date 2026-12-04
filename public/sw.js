@@ -1,4 +1,4 @@
-const CACHE_NAME = 'schritte-a12-ch-v1';
+const CACHE_NAME = 'schritte-a12-ch-v2';
 const APP_SHELL = [
   './',
   './index.html',
