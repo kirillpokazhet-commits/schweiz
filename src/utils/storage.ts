@@ -7,12 +7,14 @@ import type {
 } from '../types/lesson';
 import { formatLocalDateKey, getStudyDayKey } from './srs.ts';
 
-const STORAGE_KEY_V4 = 'schritte_a12_ch_state_v4';
-const LEGACY_KEYS = [
-  'schritte_a12_ch_state_v3',
-  'schritte_a12_ch_state_v2',
-  'schritte_a12_ch_state_v1',
-];
+export const STORAGE_KEY_V5 = 'schritte_a1_ch_state_v5';
+const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+let lastSaveFailed = false;
+
+export function hasStorageWriteError(): boolean {
+  return lastSaveFailed;
+}
 
 export const DEFAULT_SETTINGS: AppSettings = {
   dailyNewLimit: 10,
@@ -20,10 +22,10 @@ export const DEFAULT_SETTINGS: AppSettings = {
   hideArticleOnFront: false,
 };
 
-function createEmptyState(): AppStorageState {
+export function createEmptyState(): AppStorageState {
   return {
-    version: 4,
-    activeLessonId: 8,
+    version: 5,
+    activeLessonId: null,
     lessonProgress: {},
     srsCards: {},
     dailyNewLog: {},
@@ -32,13 +34,13 @@ function createEmptyState(): AppStorageState {
   };
 }
 
-function createEmptyLessonProgress(): LessonProgress {
+export function createEmptyLessonProgress(): LessonProgress {
   return {
     completedExerciseIds: [],
-    mistakenExerciseIds: [],
     completedStepIds: [],
     practiceCompletedIds: [],
     practiceMistakenIds: [],
+    knownWordIds: [],
   };
 }
 
@@ -72,12 +74,15 @@ function strArray(val: unknown): string[] {
 function sanitizeLessonProgress(raw: unknown): LessonProgress {
   if (!raw || typeof raw !== 'object') return createEmptyLessonProgress();
   const r = raw as Record<string, unknown>;
+  const practiceMistakenIds = strArray(r.practiceMistakenIds);
+  const mistakenSet = new Set(practiceMistakenIds);
+  const practiceCompletedIds = strArray(r.practiceCompletedIds).filter((id) => !mistakenSet.has(id));
   return {
     completedExerciseIds: strArray(r.completedExerciseIds),
-    mistakenExerciseIds: strArray(r.mistakenExerciseIds),
     completedStepIds: strArray(r.completedStepIds),
-    practiceCompletedIds: strArray(r.practiceCompletedIds),
-    practiceMistakenIds: strArray(r.practiceMistakenIds),
+    practiceCompletedIds,
+    practiceMistakenIds,
+    knownWordIds: strArray(r.knownWordIds),
   };
 }
 
@@ -93,14 +98,17 @@ function sanitizeSettings(raw: unknown): AppSettings {
   return { dailyNewLimit, cardDirection, hideArticleOnFront };
 }
 
-function sanitizeActivityLog(raw: unknown): Record<string, DayActivity> {
+function sanitizeActivityLog(raw: unknown, now = Date.now()): Record<string, DayActivity> {
   if (!raw || typeof raw !== 'object') return {};
+  const cutoffDate = new Date(now);
+  cutoffDate.setDate(cutoffDate.getDate() - 400);
+  const cutoffKey = formatLocalDateKey(cutoffDate);
+
   const result: Record<string, DayActivity> = {};
   for (const [key, val] of Object.entries(raw as Record<string, unknown>)) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(key) || !val || typeof val !== 'object') continue;
+    if (!DATE_KEY_RE.test(key) || key < cutoffKey || !val || typeof val !== 'object') continue;
     const v = val as Record<string, unknown>;
     result[key] = {
-      exercises: typeof v.exercises === 'number' ? Math.max(0, Math.floor(v.exercises)) : 0,
       practice: typeof v.practice === 'number' ? Math.max(0, Math.floor(v.practice)) : 0,
       cards: typeof v.cards === 'number' ? Math.max(0, Math.floor(v.cards)) : 0,
       steps: typeof v.steps === 'number' ? Math.max(0, Math.floor(v.steps)) : 0,
@@ -118,7 +126,7 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
     Number.isInteger(obj.activeLessonId) &&
     obj.activeLessonId > 0
       ? obj.activeLessonId
-      : 8;
+      : null;
 
   const lessonProgress: Record<number, LessonProgress> = {};
   if (obj.lessonProgress && typeof obj.lessonProgress === 'object') {
@@ -142,14 +150,14 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
   if (obj.dailyNewLog && typeof obj.dailyNewLog === 'object') {
     const todayKey = getStudyDayKey();
     for (const [dayKey, ids] of Object.entries(obj.dailyNewLog as Record<string, unknown>)) {
-      if (dayKey >= todayKey.slice(0, 7) && Array.isArray(ids)) {
+      if (DATE_KEY_RE.test(dayKey) && dayKey >= todayKey.slice(0, 7) && Array.isArray(ids)) {
         dailyNewLog[dayKey] = strArray(ids);
       }
     }
   }
 
   return {
-    version: 4,
+    version: 5,
     activeLessonId,
     lessonProgress,
     srsCards,
@@ -161,28 +169,22 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
 
 export function loadStorageState(): AppStorageState {
   try {
-    const rawV4 = window.localStorage.getItem(STORAGE_KEY_V4);
-    if (rawV4) return parseAndSanitize(JSON.parse(rawV4));
-
-    for (const legacyKey of LEGACY_KEYS) {
-      const rawLegacy = window.localStorage.getItem(legacyKey);
-      if (rawLegacy) {
-        const migrated = parseAndSanitize(JSON.parse(rawLegacy));
-        saveStorageState(migrated);
-        return migrated;
-      }
-    }
+    const rawV5 = window.localStorage.getItem(STORAGE_KEY_V5);
+    if (rawV5) return parseAndSanitize(JSON.parse(rawV5));
     return createEmptyState();
   } catch {
     return createEmptyState();
   }
 }
 
-export function saveStorageState(state: AppStorageState): void {
+export function saveStorageState(state: AppStorageState): boolean {
   try {
-    window.localStorage.setItem(STORAGE_KEY_V4, JSON.stringify(state));
+    window.localStorage.setItem(STORAGE_KEY_V5, JSON.stringify(state));
+    lastSaveFailed = false;
+    return true;
   } catch {
-    // Ignore quota errors in restricted browsing contexts.
+    lastSaveFailed = true;
+    return false;
   }
 }
 
@@ -196,11 +198,10 @@ function bumpTodayActivity(
   now = Date.now()
 ): Record<string, DayActivity> {
   const key = getStudyDayKey(now);
-  const cur = log[key] ?? { exercises: 0, practice: 0, cards: 0, steps: 0 };
+  const cur = log[key] ?? { practice: 0, cards: 0, steps: 0 };
   return {
     ...log,
     [key]: {
-      exercises: cur.exercises + (delta.exercises ?? 0),
       practice: cur.practice + (delta.practice ?? 0),
       cards: cur.cards + (delta.cards ?? 0),
       steps: cur.steps + (delta.steps ?? 0),
@@ -209,8 +210,8 @@ function bumpTodayActivity(
 }
 
 /**
- * A calendar day counts toward the streak when at least ONE goal of "План на сегодня" is met:
- * 1 theory step completed, OR >= 5 practice exercises, OR >= 10 word reviews.
+ * A calendar day counts toward the streak when at least ONE goal is met:
+ * 1 theory step completed, OR >= 5 correct practice answers, OR >= 10 flashcards reviewed.
  */
 export function isDayActive(activity: DayActivity | undefined): boolean {
   if (!activity) return false;
@@ -248,7 +249,7 @@ export function computeStreak(
     }
   }
 
-  const jsDay = todayDate.getDay(); // 0=Sun..6=Sat
+  const jsDay = todayDate.getDay();
   const mondayDelta = jsDay === 0 ? -6 : 1 - jsDay;
   const labels = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
   const weekDays = labels.map((label, idx) => {
@@ -274,49 +275,17 @@ export function setActiveLesson(state: AppStorageState, lessonId: number): AppSt
 export function markExerciseCompleted(
   state: AppStorageState,
   lessonId: number,
-  exerciseId: string,
-  options: { clearMistake?: boolean } = {},
-  now = Date.now()
-): AppStorageState {
-  const prog = getLessonProg(state, lessonId);
-  const alreadyCompleted = prog.completedExerciseIds.includes(exerciseId);
-  const shouldClearMistake =
-    Boolean(options.clearMistake) && prog.mistakenExerciseIds.includes(exerciseId);
-
-  const next: AppStorageState = {
-    ...state,
-    lessonProgress: {
-      ...state.lessonProgress,
-      [lessonId]: {
-        ...prog,
-        completedExerciseIds: alreadyCompleted
-          ? prog.completedExerciseIds
-          : [...prog.completedExerciseIds, exerciseId],
-        mistakenExerciseIds: shouldClearMistake
-          ? prog.mistakenExerciseIds.filter((id) => id !== exerciseId)
-          : prog.mistakenExerciseIds,
-      },
-    },
-    activityLog: bumpTodayActivity(state.activityLog, { exercises: 1 }, now),
-  };
-  saveStorageState(next);
-  return next;
-}
-
-export function markExerciseMistake(
-  state: AppStorageState,
-  lessonId: number,
   exerciseId: string
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
-  if (prog.mistakenExerciseIds.includes(exerciseId)) return state;
+  if (prog.completedExerciseIds.includes(exerciseId)) return state;
   const next: AppStorageState = {
     ...state,
     lessonProgress: {
       ...state.lessonProgress,
       [lessonId]: {
         ...prog,
-        mistakenExerciseIds: [...prog.mistakenExerciseIds, exerciseId],
+        completedExerciseIds: [...prog.completedExerciseIds, exerciseId],
       },
     },
   };
@@ -332,9 +301,11 @@ export function markPracticeCompleted(
   now = Date.now()
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
+  const shouldClearMistake = options.clearMistake !== false;
+  const nextMistakes = shouldClearMistake
+    ? prog.practiceMistakenIds.filter((id) => id !== exerciseId)
+    : prog.practiceMistakenIds;
   const alreadyCompleted = prog.practiceCompletedIds.includes(exerciseId);
-  const shouldClearMistake =
-    Boolean(options.clearMistake) && prog.practiceMistakenIds.includes(exerciseId);
 
   const next: AppStorageState = {
     ...state,
@@ -345,9 +316,7 @@ export function markPracticeCompleted(
         practiceCompletedIds: alreadyCompleted
           ? prog.practiceCompletedIds
           : [...prog.practiceCompletedIds, exerciseId],
-        practiceMistakenIds: shouldClearMistake
-          ? prog.practiceMistakenIds.filter((id) => id !== exerciseId)
-          : prog.practiceMistakenIds,
+        practiceMistakenIds: nextMistakes,
       },
     },
     activityLog: bumpTodayActivity(state.activityLog, { practice: 1 }, now),
@@ -362,14 +331,22 @@ export function markPracticeMistake(
   exerciseId: string
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
-  if (prog.practiceMistakenIds.includes(exerciseId)) return state;
+  const alreadyMistaken = prog.practiceMistakenIds.includes(exerciseId);
+  const wasCompleted = prog.practiceCompletedIds.includes(exerciseId);
+  if (alreadyMistaken && !wasCompleted) return state;
+
   const next: AppStorageState = {
     ...state,
     lessonProgress: {
       ...state.lessonProgress,
       [lessonId]: {
         ...prog,
-        practiceMistakenIds: [...prog.practiceMistakenIds, exerciseId],
+        practiceCompletedIds: wasCompleted
+          ? prog.practiceCompletedIds.filter((id) => id !== exerciseId)
+          : prog.practiceCompletedIds,
+        practiceMistakenIds: alreadyMistaken
+          ? prog.practiceMistakenIds
+          : [...prog.practiceMistakenIds, exerciseId],
       },
     },
   };
@@ -421,6 +398,63 @@ export function markStepCompleted(
   return next;
 }
 
+/**
+ * Independent per-lesson word mastery (strictly decoupled from Global Anki SRS).
+ */
+export function markLessonWordStatus(
+  state: AppStorageState,
+  lessonId: number,
+  cardId: string,
+  known: boolean,
+  now = Date.now()
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  const hasKnown = prog.knownWordIds.includes(cardId);
+  const nextKnown = known
+    ? hasKnown
+      ? prog.knownWordIds
+      : [...prog.knownWordIds, cardId]
+    : hasKnown
+      ? prog.knownWordIds.filter((id) => id !== cardId)
+      : prog.knownWordIds;
+
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        knownWordIds: nextKnown,
+      },
+    },
+    activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now),
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function resetLessonWords(
+  state: AppStorageState,
+  lessonId: number
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        knownWordIds: [],
+      },
+    },
+  };
+  saveStorageState(next);
+  return next;
+}
+
+/**
+ * Global Anki SRS update (strictly decoupled from per-lesson word mastery).
+ */
 export function updateCardSrs(
   state: AppStorageState,
   cardId: string,
@@ -486,7 +520,7 @@ export function updateSettings(
 export function exportStorageJson(state: AppStorageState): string {
   return JSON.stringify(
     {
-      app: 'schritte-plus-neu-a12-ch',
+      app: 'schritte-plus-neu-a1-ch',
       exportedAt: new Date().toISOString(),
       state,
     },

@@ -11,12 +11,12 @@ import {
 
 interface PracticeHubViewProps {
   lessons: LessonData[];
-  selectedLesson: LessonData;
+  selectedLesson?: LessonData;
   storage: AppStorageState;
-  onSelectLesson: (lessonId: number) => void;
-  onStartAllPractice: (lessonId: number) => void;
+  onSelectLesson: (lessonId?: number) => void;
+  onStartAllPractice: (lessonId?: number) => void;
   onStartTopicPractice: (lessonId: number, topicId: string) => void;
-  onStartMistakes: (lessonId: number) => void;
+  onStartMistakes: (lessonId?: number) => void;
   onResetPractice: (lessonId: number) => void;
 }
 
@@ -27,8 +27,20 @@ function getLessonPracticePct(lesson: LessonData, storage: AppStorageState): num
   return Math.round((done / lesson.practiceExercises.length) * 100);
 }
 
+function getAllLessonsPracticePct(lessons: LessonData[], storage: AppStorageState): number {
+  let total = 0;
+  let done = 0;
+  for (const l of lessons) {
+    total += l.practiceExercises.length;
+    const doneSet = new Set(storage.lessonProgress[l.id]?.practiceCompletedIds ?? []);
+    done += l.practiceExercises.filter((e) => doneSet.has(e.id)).length;
+  }
+  return total > 0 ? Math.round((done / total) * 100) : 0;
+}
+
 /**
- * Minimalist Practice tab across all open lessons (equal peers, scales 1..14).
+ * Practice tab supporting both "Все" (global interleaved practice across all open lessons)
+ * and per-lesson tabs (`L8 · %`, `L9 · %`...).
  * Progress is strictly displayed in percentages (never raw exercise counts).
  */
 export function PracticeHubView({
@@ -43,43 +55,45 @@ export function PracticeHubView({
 }: PracticeHubViewProps) {
   const [confirmReset, setConfirmReset] = useState(false);
 
-  const prog = storage.lessonProgress[selectedLesson.id];
-  const completedSet = useMemo(
-    () => new Set(prog?.practiceCompletedIds ?? []),
-    [prog?.practiceCompletedIds]
-  );
-  const validExerciseIds = useMemo(
-    () => new Set(selectedLesson.practiceExercises.map((e) => e.id)),
-    [selectedLesson.practiceExercises]
+  const allPct = useMemo(
+    () => getAllLessonsPracticePct(lessons, storage),
+    [lessons, storage]
   );
 
-  const totalPct = useMemo(
-    () => getLessonPracticePct(selectedLesson, storage),
-    [selectedLesson, storage]
+  const selectedPct = useMemo(
+    () => (selectedLesson ? getLessonPracticePct(selectedLesson, storage) : allPct),
+    [selectedLesson, storage, allPct]
   );
 
-  const hasMistakes = useMemo(
-    () => (prog?.practiceMistakenIds ?? []).some((id) => validExerciseIds.has(id)),
-    [prog?.practiceMistakenIds, validExerciseIds]
-  );
+  const hasMistakes = useMemo(() => {
+    const scope = selectedLesson ? [selectedLesson] : lessons;
+    return scope.some((l) => {
+      const validIds = new Set(l.practiceExercises.map((e) => e.id));
+      const mistaken = storage.lessonProgress[l.id]?.practiceMistakenIds ?? [];
+      return mistaken.some((id) => validIds.has(id));
+    });
+  }, [selectedLesson, lessons, storage.lessonProgress]);
 
-  const handleReset = () => {
-    if (!confirmReset) {
-      setConfirmReset(true);
-      return;
-    }
-    onResetPractice(selectedLesson.id);
-    setConfirmReset(false);
-  };
+  const lessonsToList = selectedLesson ? [selectedLesson] : lessons;
 
   return (
     <div className="page-stack">
-      {/* Equal Lesson Pills (compact L8 · 18% format scales cleanly up to 14 lessons) */}
+      {/* Lesson Scope Tabs: Все + per-lesson tabs */}
       {lessons.length > 1 && (
-        <div className="chip-scroller" aria-label="Выбор лекции для практики">
+        <div className="chip-scroller" aria-label="Выбор раздела практики">
+          <button
+            type="button"
+            className={`filter-chip ${!selectedLesson ? 'active' : ''}`}
+            onClick={() => {
+              setConfirmReset(false);
+              onSelectLesson(undefined);
+            }}
+          >
+            Все · {allPct}%
+          </button>
           {lessons.map((l) => {
             const pct = getLessonPracticePct(l, storage);
-            const isSelected = l.id === selectedLesson.id;
+            const isSelected = selectedLesson?.id === l.id;
             return (
               <button
                 key={l.id}
@@ -97,70 +111,110 @@ export function PracticeHubView({
         </div>
       )}
 
-      {/* Photographic Practice Summary Card */}
-      <section className="card-block card-photo-shell" aria-label="Практика лекции">
-        {selectedLesson.coverImage ? (
-          <div className="hub-photo-head">
-            <img
-              src={selectedLesson.coverImage}
-              alt=""
-              className="hub-photo-img"
-              style={{ objectPosition: selectedLesson.coverPosition ?? 'center' }}
-              loading="eager"
-              decoding="async"
-            />
-            <div className="hub-photo-scrim" aria-hidden="true" />
-            <div className="hub-photo-row">
-              <div className="hub-photo-texts">
-                <span className="lesson-glass-pill">
+      {/* Practice Launch Card */}
+      {selectedLesson ? (
+        <section className="card-block card-photo-shell" aria-label="Практика лекции">
+          {selectedLesson.coverImage ? (
+            <div className="hub-photo-head">
+              <img
+                src={selectedLesson.coverImage}
+                alt=""
+                className="hub-photo-img"
+                style={{ objectPosition: selectedLesson.coverPosition ?? 'center' }}
+                loading="eager"
+                decoding="async"
+              />
+              <div className="hub-photo-scrim" aria-hidden="true" />
+              <div className="hub-photo-row">
+                <div className="hub-photo-texts">
+                  <span className="lesson-glass-pill">
+                    Lektion {selectedLesson.id} · {selectedLesson.level}
+                  </span>
+                  <h1 className="hub-photo-title" lang="de">
+                    {selectedLesson.titleDe}
+                  </h1>
+                  <p className="hub-photo-sub">{selectedLesson.titleRu}</p>
+                </div>
+                <ProgressRing percent={selectedPct} size={50} strokeWidth={4.5} glass />
+              </div>
+            </div>
+          ) : (
+            <div className="practice-head-row hub-fallback-pad">
+              <div className="practice-head-texts">
+                <span className="quiet-kicker">
                   Lektion {selectedLesson.id} · {selectedLesson.level}
                 </span>
-                <h1 className="hub-photo-title">{selectedLesson.titleDe}</h1>
-                <p className="hub-photo-sub">{selectedLesson.titleRu}</p>
+                <h1 className="hub-card-title" lang="de">
+                  {selectedLesson.titleDe}
+                </h1>
+                <p className="hub-card-sub">{selectedLesson.titleRu}</p>
               </div>
-              <ProgressRing percent={totalPct} size={50} strokeWidth={4.5} glass />
+              <ProgressRing percent={selectedPct} size={54} strokeWidth={4.5} />
             </div>
+          )}
+
+          <div className="hub-card-body">
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => onStartAllPractice(selectedLesson.id)}
+            >
+              <IconPlay size={15} />
+              <span>
+                {selectedPct === 0
+                  ? 'Начать практику'
+                  : selectedPct < 100
+                    ? `Продолжить практику (${selectedPct}%)`
+                    : 'Пройти практику заново'}
+              </span>
+            </button>
+
+            <p className="quiet-footnote">
+              Прогресс сохраняется после каждого ответа · шпаргалка «?» внутри заданий
+            </p>
           </div>
-        ) : (
-          <div className="practice-head-row hub-fallback-pad">
+        </section>
+      ) : (
+        <section className="card-block" aria-label="Общая практика">
+          <div className="practice-head-row">
             <div className="practice-head-texts">
               <span className="quiet-kicker">
-                Lektion {selectedLesson.id} · {selectedLesson.level}
+                Глобальная практика · {lessons.map((l) => `L${l.id}`).join(', ')}
               </span>
-              <h1 className="hub-card-title">{selectedLesson.titleDe}</h1>
-              <p className="hub-card-sub">{selectedLesson.titleRu}</p>
+              <h1 className="hub-card-title">Практика по всем темам</h1>
+              <p className="hub-card-sub">Задания из всех открытых лекций вперемешку</p>
             </div>
-            <ProgressRing percent={totalPct} size={56} strokeWidth={5} />
+            <ProgressRing percent={allPct} size={54} strokeWidth={4.5} />
           </div>
-        )}
 
-        <div className="hub-card-body">
-          <button
-            type="button"
-            className="btn-primary btn-brand"
-            onClick={() => onStartAllPractice(selectedLesson.id)}
-          >
-            <IconPlay size={16} />
-            <span>
-              {totalPct === 0
-                ? 'Начать практику'
-                : totalPct < 100
-                  ? `Продолжить практику (${totalPct}%)`
-                  : 'Пройти практику заново'}
-            </span>
-          </button>
+          <div className="hub-card-body hub-card-body-flush">
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => onStartAllPractice(undefined)}
+            >
+              <IconPlay size={15} />
+              <span>
+                {allPct === 0
+                  ? 'Начать практику'
+                  : allPct < 100
+                    ? `Продолжить практику (${allPct}%)`
+                    : 'Пройти практику заново'}
+              </span>
+            </button>
 
-          <p className="quiet-footnote">
-            Без клавиатуры · шпаргалка «?» открывается внутри заданий
-          </p>
-        </div>
-      </section>
+            <p className="quiet-footnote">
+              Без клавиатуры · шпаргалка «?» открывается внутри заданий
+            </p>
+          </div>
+        </section>
+      )}
 
       {hasMistakes && (
         <button
           type="button"
           className="mistake-banner-btn"
-          onClick={() => onStartMistakes(selectedLesson.id)}
+          onClick={() => onStartMistakes(selectedLesson?.id)}
         >
           <span className="task-check err">
             <IconWarning />
@@ -173,59 +227,96 @@ export function PracticeHubView({
         </button>
       )}
 
-      {/* Grouped Minimalist Topic List with Thin Hairline Dividers (strictly %) */}
-      <section className="grouped-list-card" aria-label="Темы практики">
-        {selectedLesson.practiceTopics.map((topic) => {
-          const items = selectedLesson.practiceExercises.filter(
-            (ex) => ex.practiceTopicId === topic.id
-          );
-          const done = items.filter((ex) => completedSet.has(ex.id)).length;
-          const pct = items.length > 0 ? Math.round((done / items.length) * 100) : 0;
-          const isComplete = pct === 100;
+      {/* Grouped Minimalist Topic List (strictly %) */}
+      {lessonsToList.map((lessonItem) => {
+        const completedSet = new Set(
+          storage.lessonProgress[lessonItem.id]?.practiceCompletedIds ?? []
+        );
 
-          return (
-            <button
-              key={topic.id}
-              type="button"
-              className="grouped-topic-row"
-              onClick={() => onStartTopicPractice(selectedLesson.id, topic.id)}
-            >
-              <div className="grouped-topic-body">
-                <div className="practice-topic-top">
-                  <span className={`path-badge ${isComplete ? 'done' : ''}`}>
-                    {isComplete && <IconCheck size={12} />}
-                    <span>{topic.badge}</span>
-                  </span>
-                  <span className={`practice-pct-label ${isComplete ? 'done' : ''}`}>
-                    {pct}%
-                  </span>
-                </div>
-                <div className="grouped-topic-title">{topic.title}</div>
-                <div className="progress-track grouped-topic-track">
-                  <div className="progress-fill" style={{ width: `${pct}%` }} />
-                </div>
-              </div>
-              <IconChevronRight />
-            </button>
-          );
-        })}
-      </section>
-
-      {totalPct > 0 && (
-        <div className="practice-reset-row">
-          <button
-            type="button"
-            className="btn-ghost"
-            onClick={handleReset}
-            onBlur={() => setConfirmReset(false)}
+        return (
+          <section
+            key={lessonItem.id}
+            className="grouped-list-card"
+            aria-label={`Темы практики Lektion ${lessonItem.id}`}
           >
-            <IconReset />
-            <span>
-              {confirmReset
-                ? 'Нажми ещё раз, чтобы сбросить на 0%'
-                : `Сбросить практику Lektion ${selectedLesson.id}`}
-            </span>
-          </button>
+            {!selectedLesson && lessons.length > 1 && (
+              <div className="practice-lesson-group-head">
+                <span className="practice-lesson-group-kicker">Lektion {lessonItem.id}</span>
+                <span className="practice-lesson-group-title" lang="de">
+                  {lessonItem.titleDe}
+                </span>
+              </div>
+            )}
+
+            {lessonItem.practiceTopics.map((topic) => {
+              const items = lessonItem.practiceExercises.filter(
+                (ex) => ex.practiceTopicId === topic.id
+              );
+              const done = items.filter((ex) => completedSet.has(ex.id)).length;
+              const pct = items.length > 0 ? Math.round((done / items.length) * 100) : 0;
+              const isComplete = pct === 100;
+
+              return (
+                <button
+                  key={`${lessonItem.id}-${topic.id}`}
+                  type="button"
+                  className="grouped-topic-row"
+                  onClick={() => onStartTopicPractice(lessonItem.id, topic.id)}
+                >
+                  <div className="grouped-topic-body">
+                    <div className="practice-topic-top">
+                      <span className={`path-badge ${isComplete ? 'done' : ''}`}>
+                        {isComplete && <IconCheck size={12} />}
+                        <span>{topic.badge}</span>
+                      </span>
+                      <span className={`practice-pct-label ${isComplete ? 'done' : ''}`}>
+                        {pct}%
+                      </span>
+                    </div>
+                    <div className="grouped-topic-title">{topic.title}</div>
+                    <div className="progress-track grouped-topic-track">
+                      <div className="progress-fill" style={{ width: `${pct}%` }} />
+                    </div>
+                  </div>
+                  <IconChevronRight />
+                </button>
+              );
+            })}
+          </section>
+        );
+      })}
+
+      {selectedLesson && selectedPct > 0 && (
+        <div className="practice-reset-row">
+          {confirmReset ? (
+            <div className="reset-confirm-bar">
+              <span>Сбросить практику Lektion {selectedLesson.id} на 0%?</span>
+              <div className="confirm-bar-actions">
+                <button
+                  type="button"
+                  className="btn-ghost-sm"
+                  onClick={() => setConfirmReset(false)}
+                >
+                  Отмена
+                </button>
+                <button
+                  type="button"
+                  className="btn-danger-sm"
+                  onClick={() => {
+                    onResetPractice(selectedLesson.id);
+                    setConfirmReset(false);
+                  }}
+                >
+                  Сбросить
+                </button>
+              </div>
+            </div>
+          ) : (
+            <button type="button" className="btn-ghost" onClick={() => setConfirmReset(true)}>
+              <IconReset />
+              <span>Сбросить практику Lektion {selectedLesson.id}</span>
+            </button>
+          )}
         </div>
       )}
     </div>

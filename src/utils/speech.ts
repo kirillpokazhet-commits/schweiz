@@ -1,3 +1,5 @@
+import type { Article } from '../types/lesson';
+
 let cachedVoice: SpeechSynthesisVoice | null = null;
 
 function pickGermanVoice(): SpeechSynthesisVoice | null {
@@ -15,8 +17,23 @@ function pickGermanVoice(): SpeechSynthesisVoice | null {
   return anyDe ?? null;
 }
 
+if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+  window.speechSynthesis.onvoiceschanged = () => {
+    cachedVoice = pickGermanVoice();
+  };
+}
+
 export function isSpeechSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window;
+}
+
+/**
+ * Formats a flashcard headword + article naturally for TTS (including `die` for `die (Pl.)`).
+ */
+export function formatCardSpeechText(article: Article | null | undefined, word: string): string {
+  if (!article) return word;
+  const spokenArticle = article === 'die (Pl.)' ? 'die' : article;
+  return `${spokenArticle} ${word}`;
 }
 
 /**
@@ -26,6 +43,7 @@ export function speakGerman(rawText: string, onEnd?: () => void): void {
   if (!isSpeechSupported()) return;
 
   const cleanText = rawText
+    .replace(/\u200B/g, '')
     .replace(/\*\*|\*/g, '')
     .replace(/[«»]/g, '')
     .replace(/_{2,}/g, ' ')

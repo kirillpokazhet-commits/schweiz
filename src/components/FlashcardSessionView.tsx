@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { AppSettings, Flashcard, SrsRating, SrsState } from '../types/lesson';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
-import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
+import { formatCardSpeechText, isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
 import {
   buildDueQueue,
   computeDeckStats,
@@ -38,21 +38,28 @@ interface FlashcardSessionViewProps {
 }
 
 function getPosBadge(card: Flashcard): { label: string; cls: string } {
-  if (card.article === 'der') return { label: 'der · м. р.', cls: 'der' };
-  if (card.article === 'die') return { label: 'die · ж. р.', cls: 'die' };
-  if (card.article === 'das') return { label: 'das · ср. р.', cls: 'das' };
-  if (card.article === 'die (Pl.)') return { label: 'die · мн. ч.', cls: 'die' };
+  if (card.partOfSpeech === 'noun') {
+    if (card.article === 'der') return { label: 'der · м. р.', cls: 'der' };
+    if (card.article === 'die') return { label: 'die · ж. р.', cls: 'die' };
+    if (card.article === 'das') return { label: 'das · ср. р.', cls: 'das' };
+    if (card.article === 'die (Pl.)') return { label: 'die · мн. ч.', cls: 'die' };
+  }
 
   const map: Record<Flashcard['partOfSpeech'], string> = {
     noun: 'сущ.',
     verb: 'глагол',
     adj: 'прилаг.',
     adv: 'наречие',
+    prep: 'предлог',
+    pron: 'местоим.',
     phrase: 'фраза',
   };
   return { label: map[card.partOfSpeech], cls: 'neutral' };
 }
 
+/**
+ * Global Anki (SM-2) session view — completely independent from per-lesson word study.
+ */
 export function FlashcardSessionView({
   cards,
   initialMode,
@@ -71,6 +78,7 @@ export function FlashcardSessionView({
   const [sessionInitialLen, setSessionInitialLen] = useState(0);
   const [allOrderIds, setAllOrderIds] = useState<string[]>([]);
   const [allIdx, setAllIdx] = useState(0);
+  const [turnId, setTurnId] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
 
@@ -92,10 +100,13 @@ export function FlashcardSessionView({
     [cards, srsCards, settings.dailyNewLimit, introducedTodayIds, extraNewBudget, dayTick]
   );
 
+  // Build queue on mount, mode switch, deck switch, or explicit "+10 new" budget bump
+  // (never wipes an in-progress queue mid-session on midnight dayTick!)
   useEffect(() => {
     stopSpeaking();
     setRevealed(false);
     setConfirmReset(false);
+    setTurnId((t) => t + 1);
     if (mode === 'review') {
       const q = buildDueQueue(cards, srsCards, {
         newCardLimit: stats.newTodayRemaining,
@@ -108,7 +119,7 @@ export function FlashcardSessionView({
       setAllIdx(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, cards, settings.dailyNewLimit, extraNewBudget, dayTick]);
+  }, [mode, cards, extraNewBudget]);
 
   const currentCard =
     mode === 'review'
@@ -124,11 +135,7 @@ export function FlashcardSessionView({
   const hideArticle = settings.hideArticleOnFront && Boolean(currentCard?.article);
 
   const fullGermanText = currentCard
-    ? `${
-        currentCard.article && currentCard.article !== 'die (Pl.)'
-          ? `${currentCard.article} `
-          : ''
-      }${currentCard.word}`
+    ? formatCardSpeechText(currentCard.article, currentCard.word)
     : '';
 
   const handleRating = (rating: SrsRating) => {
@@ -138,6 +145,7 @@ export function FlashcardSessionView({
     const nextSrs = reviewCard(currentSrs, rating);
     onReviewCard(currentCard.id, nextSrs, wasNew);
     setRevealed(false);
+    setTurnId((t) => t + 1);
 
     setQueueIds((prev) => {
       const [head, ...rest] = prev;
@@ -156,19 +164,17 @@ export function FlashcardSessionView({
     if (cards.length === 0) return;
     stopSpeaking();
     setRevealed(false);
+    setTurnId((t) => t + 1);
     setAllIdx((prev) => (prev + delta + cards.length) % cards.length);
   };
 
-  const handleReset = () => {
-    if (!confirmReset) {
-      setConfirmReset(true);
-      return;
-    }
+  const handleConfirmReset = () => {
     onResetCards(cards.map((c) => c.id));
     setConfirmReset(false);
     setExtraNewBudget(0);
     setRevealed(false);
     setMode('review');
+    setTurnId((t) => t + 1);
     const q = buildDueQueue(cards, {}, { newCardLimit: settings.dailyNewLimit, shuffle: true }).map(
       (c) => c.id
     );
@@ -202,13 +208,15 @@ export function FlashcardSessionView({
 
         <div className="focus-progress-col">
           <div className="focus-progress-meta">
-            <span>{mode === 'review' ? 'Умное повторение' : 'Свободный просмотр'}</span>
+            <span>{mode === 'review' ? 'Anki · повторение' : 'Свободный просмотр'}</span>
             <span>
               {mode === 'review'
                 ? queueIds.length > 0
                   ? `Осталось: ${queueIds.length}`
                   : 'Готово'
-                : `${allIdx + 1} / ${cards.length}`}
+                : cards.length > 0
+                  ? `${allIdx + 1} / ${cards.length}`
+                  : '0 / 0'}
             </span>
           </div>
           <div className="progress-track focus-track">
@@ -219,10 +227,9 @@ export function FlashcardSessionView({
         <button
           type="button"
           className="icon-circle-btn"
-          onClick={handleReset}
-          onBlur={() => setConfirmReset(false)}
-          aria-label="Сбросить прогресс по словам"
-          title={confirmReset ? 'Нажми ещё раз для сброса' : 'Сброс'}
+          onClick={() => setConfirmReset((v) => !v)}
+          aria-label="Сбросить прогресс Anki"
+          title="Сбросить прогресс Anki"
         >
           <IconReset />
         </button>
@@ -231,10 +238,19 @@ export function FlashcardSessionView({
       <main className="focus-main">
         {confirmReset && (
           <div className="reset-confirm-bar">
-            <span>Точно сбросить прогресс по словам?</span>
-            <button type="button" className="btn-danger-sm" onClick={handleReset}>
-              Сбросить
-            </button>
+            <span>Сбросить историю Anki для этих слов?</span>
+            <div className="confirm-bar-actions">
+              <button
+                type="button"
+                className="btn-ghost-sm"
+                onClick={() => setConfirmReset(false)}
+              >
+                Отмена
+              </button>
+              <button type="button" className="btn-danger-sm" onClick={handleConfirmReset}>
+                Сбросить
+              </button>
+            </div>
           </div>
         )}
 
@@ -277,29 +293,35 @@ export function FlashcardSessionView({
         </div>
 
         {mode === 'all' && (
-          <div className="browse-notice">
-            Свободный режим: график повторений не меняется.
-          </div>
+          <div className="browse-notice">Свободный режим: график Anki не меняется.</div>
         )}
 
-        {!currentCard ? (
+        {cards.length === 0 ? (
+          <div className="empty-state-card">
+            <h1 className="victory-title">В этом разделе пока нет слов</h1>
+            <p className="victory-sub">Выбери открытую лекцию или весь курс.</p>
+            <button type="button" className="btn-primary" onClick={onClose}>
+              Вернуться к словам
+            </button>
+          </div>
+        ) : !currentCard ? (
           <div className="victory-card victory-card-photo">
-            <SwissVictoryBanner badge="Раунд слов завершён" />
+            <SwissVictoryBanner badge="Anki · раунд завершён" />
             <div className="victory-card-body">
-              <h1 className="victory-title">Раунд завершён!</h1>
+              <h1 className="victory-title">На сегодня всё повторено!</h1>
               <p className="victory-sub">
-                Изучено слов: {stats.learnedCount} из {stats.total}.
+                В памяти Anki: {stats.learnedCount} из {stats.total}.
                 {stats.unseenCount > 0
                   ? ` В запасе ещё ${stats.unseenCount} новых слов.`
                   : stats.nextDueDays !== null
-                    ? ` Следующее повторение примерно через ${formatIntervalRu(stats.nextDueDays)}.`
+                    ? ` Следующее повторение через ${formatIntervalRu(stats.nextDueDays)}.`
                     : ''}
               </p>
               <div className="victory-actions">
                 {stats.unseenCount > 0 && (
                   <button
                     type="button"
-                    className="btn-primary btn-brand"
+                    className="btn-primary"
                     onClick={() => setExtraNewBudget((prev) => prev + 10)}
                   >
                     Учить ещё +{Math.min(10, stats.unseenCount)} новых слов
@@ -312,7 +334,7 @@ export function FlashcardSessionView({
             </div>
           </div>
         ) : (
-          <div key={currentCard.id} className="flip-scene">
+          <div key={`${currentCard.id}-${turnId}`} className="flip-scene">
             <div
               className={`flip-card ${revealed ? 'is-flipped' : ''}`}
               onClick={() => setRevealed((r) => !r)}
@@ -327,7 +349,10 @@ export function FlashcardSessionView({
               }}
             >
               {/* FRONT FACE */}
-              <article className="study-card flip-face flip-face-front">
+              <article
+                className={`study-card flip-face flip-face-front ${revealed ? 'face-inactive' : ''}`}
+                aria-hidden={revealed}
+              >
                 <div className="study-card-top">
                   <div className="study-card-badges">
                     {(() => {
@@ -388,7 +413,10 @@ export function FlashcardSessionView({
               </article>
 
               {/* BACK FACE */}
-              <article className="study-card flip-face flip-face-back">
+              <article
+                className={`study-card flip-face flip-face-back ${!revealed ? 'face-inactive' : ''}`}
+                aria-hidden={!revealed}
+              >
                 <div className="study-card-top">
                   <div className="study-card-badges">
                     {(() => {
@@ -433,7 +461,9 @@ export function FlashcardSessionView({
 
                 <div className="example-card" onClick={(e) => e.stopPropagation()}>
                   <div className="example-main">
-                    <div className="example-de" lang="de">{currentCard.exampleDe}</div>
+                    <div className="example-de" lang="de">
+                      {currentCard.exampleDe}
+                    </div>
                     <div className="example-ru">{currentCard.exampleRu}</div>
                   </div>
                   {canSpeak && (
@@ -488,11 +518,7 @@ export function FlashcardSessionView({
               )}
             </div>
           ) : !revealed ? (
-            <button
-              type="button"
-              className="btn-primary"
-              onClick={() => setRevealed(true)}
-            >
+            <button type="button" className="btn-primary" onClick={() => setRevealed(true)}>
               Показать ответ
             </button>
           ) : (

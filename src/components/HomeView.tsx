@@ -1,5 +1,6 @@
-import { useMemo, useState } from 'react';
-import type { AppStorageState, LearningStep, LessonData, LessonsIndex } from '../types/lesson';
+import { useEffect, useMemo, useState } from 'react';
+import type { AppStorageState, LessonData, LessonsIndex } from '../types/lesson';
+import { computeLessonMetrics } from '../utils/lessonMetrics';
 import { computeStreak } from '../utils/storage';
 import { ProgressRing } from './BannerArtwork';
 import {
@@ -15,8 +16,9 @@ import {
 function getSwissGreeting(): string {
   const hour = new Date().getHours();
   if (hour >= 5 && hour < 12) return 'Guten Morgen!';
+  if (hour >= 12 && hour < 18) return 'Grüezi!';
   if (hour >= 18 && hour < 23) return 'Guten Abend!';
-  return 'Grüezi!';
+  return 'Gute Nacht!';
 }
 
 interface HomeViewProps {
@@ -32,52 +34,6 @@ interface HomeViewProps {
   onRetryLoad: () => void;
 }
 
-function getStepExerciseIds(step: LearningStep): string[] {
-  return step.items
-    .filter((i): i is { kind: 'exercise'; exerciseId: string } => i.kind === 'exercise')
-    .map((i) => i.exerciseId);
-}
-
-function computeLessonMetrics(lesson: LessonData, storage: AppStorageState) {
-  const prog = storage.lessonProgress[lesson.id];
-  const completedEx = new Set(prog?.completedExerciseIds ?? []);
-  const completedSteps = new Set(prog?.completedStepIds ?? []);
-  const completedPractice = new Set(prog?.practiceCompletedIds ?? []);
-
-  let doneSteps = 0;
-  let nextStep: LearningStep | undefined;
-
-  for (const step of lesson.steps) {
-    const exIds = getStepExerciseIds(step);
-    const doneInStep = exIds.filter((id) => completedEx.has(id)).length;
-    const isDone = completedSteps.has(step.id) || (exIds.length > 0 && doneInStep === exIds.length);
-    if (isDone) {
-      doneSteps += 1;
-    } else if (!nextStep) {
-      nextStep = step;
-    }
-  }
-
-  const practiceDone = lesson.practiceExercises.filter((e) => completedPractice.has(e.id)).length;
-  const practicePct =
-    lesson.practiceExercises.length > 0
-      ? Math.round((practiceDone / lesson.practiceExercises.length) * 100)
-      : 0;
-
-  const totalItems = lesson.exercises.length + lesson.practiceExercises.length;
-  const doneStepsEx = lesson.exercises.filter((e) => completedEx.has(e.id)).length;
-  const combinedPct =
-    totalItems > 0 ? Math.round(((doneStepsEx + practiceDone) / totalItems) * 100) : 0;
-
-  return {
-    doneSteps,
-    totalSteps: lesson.steps.length,
-    nextStep,
-    practicePct,
-    combinedPct,
-  };
-}
-
 export function HomeView({
   index,
   availableLessons,
@@ -91,6 +47,12 @@ export function HomeView({
   onRetryLoad,
 }: HomeViewProps) {
   const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2'>(activeLesson.level);
+
+  useEffect(() => {
+    setSelectedLevel(activeLesson.level);
+  }, [activeLesson.level]);
+
+  const greeting = useMemo(() => getSwissGreeting(), [dayTick]);
 
   const streakInfo = useMemo(
     () => computeStreak(storage.activityLog),
@@ -135,11 +97,11 @@ export function HomeView({
         </div>
       )}
 
-      {/* 1. SWISS GREETING + COLLAPSIBLE STREAK + PRIMARY CONTINUE CARD */}
+      {/* 1. GREETING + WEEK STRIP + CONTINUE CARD */}
       <section className="home-hero-group" aria-label="Приветствие и продолжение обучения">
         <div className="home-greeting-block">
           <h1 className="home-greeting-title" lang="de">
-            {getSwissGreeting()}
+            {greeting}
           </h1>
         </div>
 
@@ -156,7 +118,7 @@ export function HomeView({
             ))}
           </div>
           <p className="week-drawer-note">
-            1 шаг теории, раунд практики или 10 слов сохраняют серию дней.
+            1 шаг теории, 5 верных ответов в практике или 10 карточек сохраняют серию дней.
           </p>
         </div>
 
@@ -184,7 +146,7 @@ export function HomeView({
         </button>
       </section>
 
-      {/* 2. EQUAL LESSONS LIST WITH A1.1 / A1.2 SEGMENT SWITCH */}
+      {/* 2. LESSONS LIST WITH A1.1 / A1.2 SEGMENT SWITCH */}
       <section className="lessons-section" aria-label="Лекции курса">
         <div className="segmented-control" role="tablist" aria-label="Уровень курса">
           <button
@@ -221,7 +183,7 @@ export function HomeView({
                   <button
                     key={meta.id}
                     type="button"
-                    className={`lesson-photo-card accent-${meta.accent ?? 'blue'}`}
+                    className="lesson-photo-card"
                     onClick={() => onOpenLesson(meta.id)}
                   >
                     <img
@@ -241,7 +203,9 @@ export function HomeView({
 
                     <div className="lesson-photo-bottom">
                       <div className="lesson-photo-texts">
-                        <span className="lesson-photo-de" lang="de">{meta.titleDe}</span>
+                        <span className="lesson-photo-de" lang="de">
+                          {meta.titleDe}
+                        </span>
                         <span className="lesson-photo-ru">{meta.titleRu}</span>
                       </div>
                     </div>
@@ -263,12 +227,12 @@ export function HomeView({
                   className="lesson-peer-card"
                   onClick={() => onOpenLesson(meta.id)}
                 >
-                  <span className={`lesson-num-badge accent-${meta.accent ?? 'teal'}`}>
-                    {numLabel}
-                  </span>
+                  <span className="lesson-num-badge">{numLabel}</span>
 
                   <span className="lesson-peer-body">
-                    <span className="lesson-peer-de">{meta.titleDe}</span>
+                    <span className="lesson-peer-de" lang="de">
+                      {meta.titleDe}
+                    </span>
                     <span className="lesson-peer-ru">{meta.titleRu}</span>
                     <span className="lesson-peer-meta">
                       Теория {m.doneSteps}/{m.totalSteps} · Практика {m.practicePct}%
@@ -289,8 +253,8 @@ export function HomeView({
           <div className="soon-grouped-card" aria-label="Скоро в курсе">
             {soonInLevel.map((meta) => (
               <div key={meta.id} className="soon-grouped-row">
-                <span className={`soon-topic-icon tone-${meta.accent ?? 'slate'}`} aria-hidden="true">
-                  <LessonTopicIcon lessonId={meta.id} size={19} />
+                <span className="soon-topic-icon" aria-hidden="true">
+                  <LessonTopicIcon icon={meta.icon} size={19} />
                 </span>
                 <span className="soon-texts">
                   <span className="soon-title">

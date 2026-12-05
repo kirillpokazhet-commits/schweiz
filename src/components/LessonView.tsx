@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
-import type { AppStorageState, LearningStep, LessonData } from '../types/lesson';
+import type { AppStorageState, LessonData } from '../types/lesson';
+import { computeLessonMetrics } from '../utils/lessonMetrics';
 import {
   IconArrowLeft,
   IconCards,
@@ -21,17 +22,6 @@ interface LessonViewProps {
   onOpenLessonWords: () => void;
 }
 
-function getStepExerciseIds(step: LearningStep): string[] {
-  return step.items
-    .filter((i): i is { kind: 'exercise'; exerciseId: string } => i.kind === 'exercise')
-    .map((i) => i.exerciseId);
-}
-
-/**
- * Level 2 screen — airy soft-bento view inside a single lesson (no bottom tabbar).
- * Houses the unobstructed photo hero + segmented step dots, clean grouped step rows
- * with internal circular badges, and 2-column bento cards for Practice & Words.
- */
 export function LessonView({
   lesson,
   storage,
@@ -41,56 +31,10 @@ export function LessonView({
   onOpenPractice,
   onOpenLessonWords,
 }: LessonViewProps) {
-  const prog = storage.lessonProgress[lesson.id];
-  const completedExSet = useMemo(
-    () => new Set(prog?.completedExerciseIds ?? []),
-    [prog?.completedExerciseIds]
-  );
-  const completedStepSet = useMemo(
-    () => new Set(prog?.completedStepIds ?? []),
-    [prog?.completedStepIds]
-  );
-  const practiceCompletedSet = useMemo(
-    () => new Set(prog?.practiceCompletedIds ?? []),
-    [prog?.practiceCompletedIds]
-  );
-
-  const stepStates = useMemo(() => {
-    return lesson.steps.map((step) => {
-      const exIds = getStepExerciseIds(step);
-      const doneEx = exIds.filter((id) => completedExSet.has(id)).length;
-      const isDone =
-        completedStepSet.has(step.id) || (exIds.length > 0 && doneEx === exIds.length);
-      return {
-        step,
-        totalEx: exIds.length,
-        doneEx,
-        isDone,
-      };
-    });
-  }, [lesson.steps, completedExSet, completedStepSet]);
-
-  const doneStepsCount = stepStates.filter((s) => s.isDone).length;
-  const nextStepState = stepStates.find((s) => !s.isDone);
-
-  const practicePct = useMemo(() => {
-    if (lesson.practiceExercises.length === 0) return 0;
-    const done = lesson.practiceExercises.filter((e) => practiceCompletedSet.has(e.id)).length;
-    return Math.round((done / lesson.practiceExercises.length) * 100);
-  }, [lesson.practiceExercises, practiceCompletedSet]);
-
-  const combinedPct = useMemo(() => {
-    const total = lesson.exercises.length + lesson.practiceExercises.length;
-    if (total === 0) return 0;
-    const doneSteps = lesson.exercises.filter((e) => completedExSet.has(e.id)).length;
-    const donePractice = lesson.practiceExercises.filter((e) =>
-      practiceCompletedSet.has(e.id)
-    ).length;
-    return Math.round(((doneSteps + donePractice) / total) * 100);
-  }, [lesson.exercises, lesson.practiceExercises, completedExSet, practiceCompletedSet]);
+  const metrics = useMemo(() => computeLessonMetrics(lesson, storage), [lesson, storage]);
 
   return (
-    <div className="lesson-shell lesson-theme-blue">
+    <div className="lesson-shell">
       <header className="lesson-topbar">
         <button
           type="button"
@@ -107,12 +51,12 @@ export function LessonView({
           </span>
         </div>
 
-        <span className="lesson-topbar-pct">{combinedPct}%</span>
+        <span className="lesson-topbar-pct">{metrics.combinedPct}%</span>
       </header>
 
       <main className="main-scroll">
         <div className="page-stack">
-          {/* 1. AIRY BENTO HERO CARD (Clean photo + segmented step dots + cobalt CTA) */}
+          {/* 1. PHOTO HERO CARD + STEP DOTS + BLACK CTA */}
           <section className="bento-hero-card" aria-label={lesson.titleDe}>
             {lesson.coverImage && (
               <div className="bento-hero-media">
@@ -136,9 +80,12 @@ export function LessonView({
 
             <div className="bento-hero-footer">
               <div className="bento-hero-progress">
-                <div className="bento-step-dots" aria-label={`Пройдено шагов: ${doneStepsCount} из ${lesson.steps.length}`}>
-                  {stepStates.map(({ step, isDone }) => {
-                    const isCur = nextStepState?.step.id === step.id && !isDone;
+                <div
+                  className="bento-step-dots"
+                  aria-label={`Пройдено шагов: ${metrics.doneSteps} из ${metrics.totalSteps}`}
+                >
+                  {metrics.stepStates.map(({ step, isDone }) => {
+                    const isCur = metrics.nextStep?.id === step.id && !isDone;
                     return (
                       <span
                         key={step.id}
@@ -148,7 +95,7 @@ export function LessonView({
                   })}
                 </div>
                 <span className="bento-hero-caption">
-                  Теория {doneStepsCount}/{lesson.steps.length} · Практика {practicePct}%
+                  Теория {metrics.doneSteps}/{metrics.totalSteps} · Практика {metrics.practicePct}%
                 </span>
               </div>
 
@@ -156,33 +103,33 @@ export function LessonView({
                 type="button"
                 className="bento-hero-cta"
                 onClick={() =>
-                  nextStepState ? onStartStep(nextStepState.step.id) : onOpenPractice()
+                  metrics.nextStep ? onStartStep(metrics.nextStep.id) : onOpenPractice()
                 }
               >
-                <IconPlay size={14} />
+                <IconPlay size={13} />
                 <span>
-                  {doneStepsCount === 0 && nextStepState
+                  {metrics.doneSteps === 0 && metrics.nextStep
                     ? 'Начать'
-                    : nextStepState
-                      ? nextStepState.step.badge
+                    : metrics.nextStep
+                      ? metrics.nextStep.badge
                       : 'Практика'}
                 </span>
               </button>
             </div>
           </section>
 
-          {/* 2. SOFT-WHITE BENTO STEPS CONTAINER (Internal circular badges, no external wire) */}
+          {/* 2. LESSON STEPS */}
           <section className="bento-group-card" aria-label="Шаги лекции">
             <div className="bento-group-head">
               <h2 className="bento-group-title">Программа лекции</h2>
               <span className="bento-group-meta">
-                {doneStepsCount} из {lesson.steps.length}
+                {metrics.doneSteps} из {metrics.totalSteps}
               </span>
             </div>
 
             <div className="bento-step-list">
-              {stepStates.map(({ step, totalEx, doneEx, isDone }) => {
-                const isCurrent = nextStepState?.step.id === step.id && !isDone;
+              {metrics.stepStates.map(({ step, totalEx, doneEx, isDone }) => {
+                const isCurrent = metrics.nextStep?.id === step.id && !isDone;
                 const pct = totalEx > 0 ? Math.round((doneEx / totalEx) * 100) : 0;
 
                 return (
@@ -199,7 +146,7 @@ export function LessonView({
                       aria-hidden="true"
                     >
                       {isDone ? (
-                        <IconCheck size={16} />
+                        <IconCheck size={15} />
                       ) : step.isTest ? (
                         <IconExam />
                       ) : (
@@ -225,40 +172,42 @@ export function LessonView({
             </div>
           </section>
 
-          {/* 3. 2-COLUMN BENTO BRIDGE CARDS (Practice & Words) */}
+          {/* 3. PRACTICE & INDEPENDENT LESSON WORDS */}
           <section className="bento-bridge-grid" aria-label="Закрепление лекции">
             <button type="button" className="bento-mini-card" onClick={onOpenPractice}>
               <div className="bento-mini-top">
-                <span className="bento-mini-icon blue" aria-hidden="true">
+                <span className="bento-mini-icon" aria-hidden="true">
                   <IconPractice />
                 </span>
-                <span className={`bento-mini-pill ${practicePct > 0 ? 'ok' : ''}`}>
-                  {practicePct}%
+                <span className={`bento-mini-pill ${metrics.practicePct > 0 ? 'ok' : ''}`}>
+                  {metrics.practicePct}%
                 </span>
               </div>
               <div className="bento-mini-title">Практика</div>
-              <div className="bento-mini-sub">Все темы лекции</div>
+              <div className="bento-mini-sub">Отработка всех тем</div>
             </button>
 
             <button type="button" className="bento-mini-card" onClick={onOpenLessonWords}>
               <div className="bento-mini-top">
-                <span className="bento-mini-icon slate" aria-hidden="true">
+                <span className="bento-mini-icon" aria-hidden="true">
                   <IconCards />
                 </span>
-                <span className="bento-mini-pill">{lesson.cards.length}</span>
+                <span className={`bento-mini-pill ${metrics.knownWordsCount > 0 ? 'ok' : ''}`}>
+                  {metrics.knownWordsCount}/{metrics.totalWordsCount}
+                </span>
               </div>
-              <div className="bento-mini-title">Слова</div>
-              <div className="bento-mini-sub">Карточки с озвучкой</div>
+              <div className="bento-mini-title">Слова лекции</div>
+              <div className="bento-mini-sub">Список и карточки</div>
             </button>
           </section>
 
           <button type="button" className="bento-theory-link" onClick={onOpenTheory}>
-            <span className="bento-mini-icon slate" aria-hidden="true">
+            <span className="bento-mini-icon" aria-hidden="true">
               <IconGuide />
             </span>
             <span className="bento-theory-link-body">
               <span className="bento-mini-title">Конспект и правила</span>
-              <span className="bento-mini-sub">Вся теория, таблицы и заметки</span>
+              <span className="bento-mini-sub">Вся теория, термины, таблицы и 10 фраз</span>
             </span>
             <IconChevronRight />
           </button>

@@ -1,57 +1,61 @@
-import type { StepInsight, TheoryBlock } from '../types/lesson';
+import type {
+  InsightCompareCard,
+  InsightExample,
+  InsightTable,
+  LessonCheatsheet,
+  StepInsight,
+} from '../types/lesson';
 import { isSpeechSupported, speakGerman } from '../utils/speech';
 import { FormattedSubline, FormattedText, isLikelyGerman, parseInline } from './FormattedText';
 import { IconLightbulb, IconSpeaker, SwissFlagBadge } from './Icons';
 
-type TableData = NonNullable<StepInsight['table']>;
-type CompareCardItem = NonNullable<StepInsight['cards']>[number];
-type ExampleItem = NonNullable<StepInsight['examples']>[number];
-
-export function ArticleTable({ table }: { table: TableData }) {
+export function ArticleTable({ table }: { table: InsightTable }) {
   return (
     <div className="article-table-wrap">
-      {table.caption && <h2 className="article-subcaption">{table.caption}</h2>}
-      <table className="guide-table">
-        <thead>
-          <tr>
-            {table.headers.map((head, hIdx) => (
-              <th key={hIdx}>{head}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {table.rows.map((row, rIdx) => (
-            <tr key={rIdx}>
-              {row.map((cell, cIdx) => {
-                const lines = cell.split('\n');
-                if (lines.length === 1) {
+      {table.caption && <h3 className="article-subcaption">{table.caption}</h3>}
+      <div className="table-scroll-wrap">
+        <table className="guide-table">
+          <thead>
+            <tr>
+              {table.headers.map((head, hIdx) => (
+                <th key={hIdx}>{head}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {table.rows.map((row, rIdx) => (
+              <tr key={rIdx}>
+                {row.map((cell, cIdx) => {
+                  const lines = cell.split('\n');
+                  if (lines.length === 1) {
+                    return (
+                      <td key={cIdx} lang={isLikelyGerman(cell) ? 'de' : undefined}>
+                        {parseInline(cell, `tc-${rIdx}-${cIdx}`)}
+                      </td>
+                    );
+                  }
+                  const [main, ...rest] = lines;
                   return (
-                    <td key={cIdx} lang={isLikelyGerman(cell) ? 'de' : undefined}>
-                      {parseInline(cell, `tc-${rIdx}-${cIdx}`)}
+                    <td key={cIdx}>
+                      <div
+                        className="table-cell-main"
+                        lang={isLikelyGerman(main) ? 'de' : undefined}
+                      >
+                        {parseInline(main, `tcm-${rIdx}-${cIdx}`)}
+                      </div>
+                      {rest.map((sub, sIdx) => (
+                        <div key={sIdx} className="table-cell-sub">
+                          <FormattedSubline text={sub} keyPrefix={`tcs-${rIdx}-${cIdx}-${sIdx}`} />
+                        </div>
+                      ))}
                     </td>
                   );
-                }
-                const [main, ...rest] = lines;
-                return (
-                  <td key={cIdx}>
-                    <div
-                      className="table-cell-main"
-                      lang={isLikelyGerman(main) ? 'de' : undefined}
-                    >
-                      {parseInline(main, `tcm-${rIdx}-${cIdx}`)}
-                    </div>
-                    {rest.map((sub, sIdx) => (
-                      <div key={sIdx} className="table-cell-sub">
-                        <FormattedSubline text={sub} keyPrefix={`tcs-${rIdx}-${cIdx}-${sIdx}`} />
-                      </div>
-                    ))}
-                  </td>
-                );
-              })}
-            </tr>
-          ))}
-        </tbody>
-      </table>
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }
@@ -61,17 +65,17 @@ export function ArticleCompareCards({
   items,
 }: {
   caption?: string;
-  items: CompareCardItem[];
+  items: InsightCompareCard[];
 }) {
   return (
     <div className="guide-cards-wrap">
-      {caption && <h2 className="article-subcaption">{caption}</h2>}
+      {caption && <h3 className="article-subcaption">{caption}</h3>}
       <div className="guide-cards-stack">
         {items.map((item, cIdx) => (
           <section key={cIdx} className="compare-card">
             <div className="compare-card-head">
               <div className="compare-card-title-row">
-                <h3 className="compare-card-title">{item.title}</h3>
+                <h4 className="compare-card-title">{item.title}</h4>
                 {item.badge && <span className="compare-badge">{item.badge}</span>}
               </div>
               {item.subtitle && <div className="compare-card-sub">{item.subtitle}</div>}
@@ -129,7 +133,7 @@ export function ArticleExamples({
   items,
   heading,
 }: {
-  items: ExampleItem[];
+  items: InsightExample[];
   heading?: string;
 }) {
   const canSpeak = isSpeechSupported();
@@ -170,19 +174,15 @@ export function ArticleExamples({
   );
 }
 
-export function ArticleCheatsheet({
-  block,
-}: {
-  block: Extract<TheoryBlock, { type: 'cheatsheet' }>;
-}) {
+export function ArticleCheatsheet({ cheatsheet }: { cheatsheet: LessonCheatsheet }) {
   const canSpeak = isSpeechSupported();
 
   return (
     <div className="cheatsheet-card">
-      <h2 className="cheatsheet-title">{block.title}</h2>
-      {block.intro && <p className="cheatsheet-intro">{block.intro}</p>}
+      <h3 className="cheatsheet-title">{cheatsheet.title}</h3>
+      {cheatsheet.intro && <p className="cheatsheet-intro">{cheatsheet.intro}</p>}
       <div className="cheatsheet-list">
-        {block.items.map((item, iIdx) => (
+        {cheatsheet.items.map((item, iIdx) => (
           <div key={iIdx} className="cheatsheet-row">
             <div className="cheatsheet-texts">
               <div className="cheatsheet-de" lang="de">
@@ -204,5 +204,59 @@ export function ArticleCheatsheet({
         ))}
       </div>
     </div>
+  );
+}
+
+/**
+ * Unified single-source-of-truth renderer for a StepInsight (used inside guided steps,
+ * full lesson conspectus, and contextual "?" cheat-sheet).
+ */
+export function InsightArticle({
+  insight,
+  headingLevel = 'h1',
+  showExamples = true,
+}: {
+  insight: StepInsight;
+  headingLevel?: 'h1' | 'h3';
+  showExamples?: boolean;
+}) {
+  const HeadingTag = headingLevel;
+
+  return (
+    <article className={`insight-screen variant-${insight.variant}`}>
+      <header className="insight-header">
+        <div className="insight-badge-row">
+          <span className={`insight-badge variant-${insight.variant}`}>
+            {insight.variant === 'swiss' ? <SwissFlagBadge size={14} /> : <IconLightbulb />}
+            <span>{insight.badge}</span>
+          </span>
+        </div>
+        <HeadingTag className={headingLevel === 'h1' ? 'insight-title' : 'insight-subtitle'}>
+          {insight.title}
+        </HeadingTag>
+      </header>
+
+      <div className="insight-body">
+        <FormattedText text={insight.body} />
+      </div>
+
+      {insight.table && <ArticleTable table={insight.table} />}
+
+      {insight.cards && insight.cards.length > 0 && (
+        <ArticleCompareCards items={insight.cards} />
+      )}
+
+      {insight.tip && (
+        <ArticleCallout
+          variant={insight.variant}
+          title={insight.tip.title}
+          text={insight.tip.text}
+        />
+      )}
+
+      {showExamples && insight.examples && insight.examples.length > 0 && (
+        <ArticleExamples items={insight.examples} heading="Примеры с озвучкой" />
+      )}
+    </article>
   );
 }

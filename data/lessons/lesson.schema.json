@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schritte-plus-neu-a1-ch/schemas/lesson.schema.json",
+  "title": "Schritte PLUS NEU A1 (Schweiz) Lesson Payload",
+  "description": "Single source of truth for a lesson's theory (insights + cheatsheet), guided steps, practice bank (>=50 exercises), and vocabulary cards. Catalog metadata lives exclusively in index.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "insights",
+    "cheatsheet",
+    "steps",
+    "exercises",
+    "practiceTopics",
+    "practiceExercises",
+    "cards"
+  ],
+  "properties": {
+    "id": { "type": "integer", "minimum": 1, "maximum": 14 },
+    "insights": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "variant", "badge", "title", "body"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^ins-\\d{2}-[1-9][a-z]$" },
+          "variant": { "enum": ["rule", "swiss", "tip"] },
+          "badge": { "type": "string", "minLength": 2 },
+          "title": { "type": "string", "minLength": 3 },
+          "body": { "type": "string", "minLength": 20 },
+          "table": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["headers", "rows"],
+            "properties": {
+              "caption": { "type": "string" },
+              "headers": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+              "rows": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          },
+          "cards": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["title", "lines"],
+              "properties": {
+                "title": { "type": "string" },
+                "badge": { "type": "string" },
+                "subtitle": { "type": "string" },
+                "lines": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+              }
+            }
+          },
+          "tip": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "text"],
+            "properties": {
+              "title": { "type": "string" },
+              "text": { "type": "string" }
+            }
+          },
+          "examples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["de", "ru"],
+              "properties": {
+                "de": { "type": "string" },
+                "ru": { "type": "string" },
+                "note": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "cheatsheet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "items"],
+      "properties": {
+        "title": { "type": "string" },
+        "intro": { "type": "string" },
+        "items": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["de", "ru"],
+            "properties": {
+              "de": { "type": "string" },
+              "ru": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "order", "badge", "title", "subtitle", "minutes", "items"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^step-[1-9]$" },
+          "order": { "type": "integer", "minimum": 1 },
+          "badge": { "type": "string" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "minutes": { "type": "integer", "minimum": 1, "maximum": 20 },
+          "isTest": { "type": "boolean" },
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["kind", "insightId"],
+                  "properties": {
+                    "kind": { "const": "insight" },
+                    "insightId": { "type": "string" }
+                  }
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["kind", "exerciseId"],
+                  "properties": {
+                    "kind": { "const": "exercise" },
+                    "exerciseId": { "type": "string" }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "practiceTopics": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "badge", "title", "subtitle", "stepId"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^pt-\\d{2}-[a-z0-9-]+$" },
+          "badge": { "type": "string" },
+          "title": { "type": "string" },
+          "subtitle": { "type": "string" },
+          "stepId": { "type": "string", "pattern": "^step-[1-9]$" }
+        }
+      }
+    },
+    "exercises": {
+      "type": "array",
+      "minItems": 16,
+      "items": { "$ref": "#/$defs/exercise" }
+    },
+    "practiceExercises": {
+      "type": "array",
+      "minItems": 50,
+      "items": { "$ref": "#/$defs/exercise" }
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 40,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "section", "article", "word", "partOfSpeech", "translationRu", "exampleDe", "exampleRu"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^l\\d{2}-[a-z0-9-]+$" },
+          "section": { "enum": ["Foto", "A", "B", "C", "D", "E"] },
+          "article": { "enum": ["der", "die", "das", "die (Pl.)", null] },
+          "word": { "type": "string", "minLength": 1 },
+          "wordNote": { "type": "string" },
+          "partOfSpeech": { "enum": ["noun", "verb", "adj", "adv", "prep", "pron", "phrase"] },
+          "isSwiss": { "type": "boolean" },
+          "translationRu": { "type": "string", "minLength": 1 },
+          "exampleDe": { "type": "string", "minLength": 3 },
+          "exampleRu": { "type": "string", "minLength": 3 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "exercise": {
+      "type": "object",
+      "required": ["id", "stepId", "topic", "type", "explanationRu"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^l\\d{2}-(s[1-9]-\\d{2}|p-\\d{2})$" },
+        "stepId": { "type": "string", "pattern": "^step-[1-9]$" },
+        "practiceTopicId": { "type": "string", "pattern": "^pt-\\d{2}-[a-z0-9-]+$" },
+        "topic": { "type": "string" },
+        "type": { "enum": ["choice", "dialogue", "cloze", "builder", "match"] },
+        "explanationRu": { "type": "string", "minLength": 10 },
+        "allowEszettInDistractors": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,4 +1,10 @@
-import type { Flashcard, LessonData, LessonsIndex } from '../types/lesson';
+import type {
+  Flashcard,
+  LessonData,
+  LessonMeta,
+  LessonPayload,
+  LessonsIndex,
+} from '../types/lesson';
 
 export interface GlobalFlashcard extends Flashcard {
   lessonId: number;
@@ -25,18 +31,20 @@ export async function fetchLessonsIndex(): Promise<LessonsIndex> {
   return data;
 }
 
-export async function fetchLessonData(lessonId: number, fileName?: string): Promise<LessonData> {
-  const cached = lessonCache.get(lessonId);
+export async function fetchLessonData(meta: LessonMeta): Promise<LessonData> {
+  const cached = lessonCache.get(meta.id);
   if (cached) return cached;
 
-  const targetFile = fileName ?? `lesson-${lessonId}.json`;
+  const padded = String(meta.id).padStart(2, '0');
+  const targetFile = meta.file ?? `lesson-${padded}.json`;
   const res = await fetch(`./data/lessons/${targetFile}`);
   if (!res.ok) {
-    throw new Error(`Не удалось загрузить лекцию ${lessonId} (${res.status})`);
+    throw new Error(`Не удалось загрузить лекцию ${meta.id} (${res.status})`);
   }
-  const data = (await res.json()) as LessonData;
-  lessonCache.set(lessonId, data);
-  return data;
+  const payload = (await res.json()) as LessonPayload;
+  const merged: LessonData = { ...meta, ...payload };
+  lessonCache.set(meta.id, merged);
+  return merged;
 }
 
 /**
@@ -47,9 +55,7 @@ export async function fetchAllAvailableLessons(
   index: LessonsIndex
 ): Promise<{ loaded: LessonData[]; failedIds: number[] }> {
   const available = index.lessons.filter((l) => l.status === 'available' && l.file);
-  const settled = await Promise.allSettled(
-    available.map((l) => fetchLessonData(l.id, l.file))
-  );
+  const settled = await Promise.allSettled(available.map((meta) => fetchLessonData(meta)));
 
   const loaded: LessonData[] = [];
   const failedIds: number[] = [];

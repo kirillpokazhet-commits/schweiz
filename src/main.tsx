@@ -1,15 +1,32 @@
-import '@fontsource-variable/inter';
+import './styles/fonts.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { registerSW } from 'virtual:pwa-register';
 import { App } from './App';
 import './styles/main.css';
 
+declare global {
+  interface Window {
+    __applyPwaUpdate?: () => Promise<void>;
+  }
+}
+
 if (import.meta.env.PROD) {
-  registerSW({
+  const updateSW = registerSW({
     immediate: true,
-    onOfflineReady() {
-      // App shell and lesson JSON files are precached by Workbox.
+    onNeedRefresh() {
+      window.__applyPwaUpdate = () => updateSW(true);
+      window.dispatchEvent(new CustomEvent('pwa:update-available'));
+    },
+    onRegisteredSW(_swUrl, registration) {
+      if (!registration) return;
+      const checkUpdate = () => {
+        if (document.visibilityState === 'visible') {
+          void registration.update().catch(() => {});
+        }
+      };
+      document.addEventListener('visibilitychange', checkUpdate);
+      window.addEventListener('focus', checkUpdate);
     },
   });
 }

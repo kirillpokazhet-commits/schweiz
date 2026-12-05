@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
-import type { AppSettings, SrsState } from '../types/lesson';
+import type { AppSettings, CardSection, SrsState } from '../types/lesson';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
-import { isSpeechSupported, speakGerman } from '../utils/speech';
+import type { WordsScope } from '../utils/router';
+import { formatCardSpeechText, isSpeechSupported, speakGerman } from '../utils/speech';
 import { computeDeckStats } from '../utils/srs';
 import { IconPlay, IconSearch, IconSpeaker, SwissFlagBadge } from './Icons';
 
@@ -11,12 +12,24 @@ interface WordsHubViewProps {
   introducedTodayIds: string[];
   settings: AppSettings;
   dayTick: number;
-  onStartWords: (mode: 'review' | 'all', lessonId?: number) => void;
+  onStartWords: (mode: 'review' | 'all', scope: WordsScope) => void;
 }
 
-type LessonScope = 'ALL' | 'A1.1' | 'A1.2' | number;
-type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | 'Foto' | 'A' | 'B' | 'C' | 'D' | 'E';
+type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | CardSection;
 
+const SECTION_ORDER: CardSection[] = ['Foto', 'A', 'B', 'C', 'D', 'E'];
+const SECTION_LABELS: Record<CardSection, string> = {
+  Foto: 'История',
+  A: 'A',
+  B: 'B',
+  C: 'C',
+  D: 'D',
+  E: 'E',
+};
+
+/**
+ * Global Anki (SM-2) vocabulary tab — completely independent from per-lesson word study.
+ */
 export function WordsHubView({
   globalCards,
   srsCards,
@@ -27,7 +40,7 @@ export function WordsHubView({
 }: WordsHubViewProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<DictFilter>('ALL');
-  const [lessonScope, setLessonScope] = useState<LessonScope>('ALL');
+  const [lessonScope, setLessonScope] = useState<WordsScope>('all');
   const canSpeak = isSpeechSupported();
 
   const availableLessons = useMemo(() => {
@@ -45,18 +58,18 @@ export function WordsHubView({
     return levels.has('A1.1') && levels.has('A1.2');
   }, [availableLessons]);
 
-  const effectiveScope: LessonScope = useMemo(() => {
+  const effectiveScope: WordsScope = useMemo(() => {
     if (typeof lessonScope === 'number') {
-      return availableLessons.some((l) => l.id === lessonScope) ? lessonScope : 'ALL';
+      return availableLessons.some((l) => l.id === lessonScope) ? lessonScope : 'all';
     }
     if ((lessonScope === 'A1.1' || lessonScope === 'A1.2') && !hasBothLevels) {
-      return 'ALL';
+      return 'all';
     }
     return lessonScope;
   }, [lessonScope, availableLessons, hasBothLevels]);
 
   const scopedCards = useMemo(() => {
-    if (effectiveScope === 'ALL') return globalCards;
+    if (effectiveScope === 'all') return globalCards;
     if (effectiveScope === 'A1.1' || effectiveScope === 'A1.2') {
       return globalCards.filter((c) => c.lessonLevel === effectiveScope);
     }
@@ -68,12 +81,16 @@ export function WordsHubView({
       ? availableLessons.find((l) => l.id === effectiveScope)
       : undefined;
 
-  const hasSectionE = useMemo(
-    () => scopedCards.some((c) => c.section === 'E'),
-    [scopedCards]
-  );
+  const availableSections = useMemo(() => {
+    const present = new Set(scopedCards.map((c) => c.section));
+    return SECTION_ORDER.filter((sec) => present.has(sec));
+  }, [scopedCards]);
 
-  const activeFilter: DictFilter = filter === 'E' && !hasSectionE ? 'ALL' : filter;
+  const activeFilter: DictFilter =
+    SECTION_ORDER.includes(filter as CardSection) &&
+    !availableSections.includes(filter as CardSection)
+      ? 'ALL'
+      : filter;
 
   const stats = useMemo(
     () =>
@@ -92,36 +109,27 @@ export function WordsHubView({
         const st = srsCards[card.id];
         if (!st || st.reps > 0) return false;
       }
-      if (
-        (activeFilter === 'Foto' ||
-          activeFilter === 'A' ||
-          activeFilter === 'B' ||
-          activeFilter === 'C' ||
-          activeFilter === 'D' ||
-          activeFilter === 'E') &&
-        card.section !== activeFilter
-      ) {
+      if (SECTION_ORDER.includes(activeFilter as CardSection) && card.section !== activeFilter) {
         return false;
       }
       if (!q) return true;
       return (
         card.word.toLowerCase().includes(q) ||
-        card.translationRu.toLowerCase().includes(q)
+        card.translationRu.toLowerCase().includes(q) ||
+        (card.wordNote?.toLowerCase().includes(q) ?? false)
       );
     });
   }, [scopedCards, srsCards, activeFilter, query]);
 
-  const sessionLessonId = typeof effectiveScope === 'number' ? effectiveScope : undefined;
-
   return (
     <div className="page-stack">
-      {/* Equal Lesson Scope Selector (scales smoothly up to 14 lessons) */}
+      {/* Scope Filter: Все / A1.1 / A1.2 / L8 / L9 */}
       {availableLessons.length > 1 && (
-        <div className="chip-scroller" aria-label="Фильтр слов по лекции">
+        <div className="chip-scroller" aria-label="Фильтр Anki по лекции">
           <button
             type="button"
-            className={`filter-chip ${effectiveScope === 'ALL' ? 'active' : ''}`}
-            onClick={() => setLessonScope('ALL')}
+            className={`filter-chip ${effectiveScope === 'all' ? 'active' : ''}`}
+            onClick={() => setLessonScope('all')}
           >
             Все ({globalCards.length})
           </button>
@@ -156,20 +164,21 @@ export function WordsHubView({
         </div>
       )}
 
-      {/* Clean Spaced-Repetition Launch Card */}
-      <section className="card-block" aria-label="Повторение слов">
+      {/* Global Anki Launch Card */}
+      <section className="card-block" aria-label="Интервальное повторение Anki">
         <div className="words-hero-head">
           <div className="words-hero-texts">
+            <span className="quiet-kicker">Интервальное повторение · Anki</span>
             <h1 className="words-hero-title">
               {selectedLessonMeta
                 ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
                 : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
                   ? `Слова · ${effectiveScope}`
-                  : 'Повторение слов'}
+                  : 'Все слова курса'}
             </h1>
             <p className="words-hero-sub">
               {stats.dueTodayTotal > 0
-                ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
+                ? `На сегодня готово ${stats.dueTodayTotal} слов · в памяти ${stats.learnedCount} из ${stats.total}`
                 : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
             </p>
           </div>
@@ -179,14 +188,14 @@ export function WordsHubView({
         <div className="hub-actions-stack">
           <button
             type="button"
-            className="btn-primary btn-brand"
-            onClick={() => onStartWords('review', sessionLessonId)}
+            className="btn-primary"
+            onClick={() => onStartWords('review', effectiveScope)}
             disabled={scopedCards.length === 0}
           >
-            <IconPlay size={16} />
+            <IconPlay size={15} />
             <span>
               {stats.dueTodayTotal > 0
-                ? `Учить слова (${stats.dueTodayTotal})`
+                ? `Повторить слова (${stats.dueTodayTotal})`
                 : 'Открыть повторение'}
             </span>
           </button>
@@ -194,16 +203,20 @@ export function WordsHubView({
           <button
             type="button"
             className="btn-secondary"
-            onClick={() => onStartWords('all', sessionLessonId)}
+            onClick={() => onStartWords('all', effectiveScope)}
             disabled={scopedCards.length === 0}
           >
             Полистать все ({scopedCards.length})
           </button>
         </div>
+
+        <p className="quiet-footnote">
+          Независимый график Anki · не связан со словами внутри лекций
+        </p>
       </section>
 
-      {/* Searchable Dictionary Card */}
-      <section className="card-block" aria-label="Словарь">
+      {/* Searchable Course Dictionary */}
+      <section className="card-block" aria-label="Словарь курса">
         <label className="search-field">
           <IconSearch />
           <input
@@ -221,13 +234,10 @@ export function WordsHubView({
             [
               ['ALL', 'Все'],
               ['SWISS', 'CH'],
-              ['WEAK', 'Слабые'],
-              ['Foto', 'История'],
-              ['A', 'A'],
-              ['B', 'B'],
-              ['C', 'C'],
-              ['D', 'D'],
-              ...(hasSectionE ? ([['E', 'E']] as [DictFilter, string][]) : []),
+              ['WEAK', 'Сложные'],
+              ...availableSections.map(
+                (sec) => [sec, SECTION_LABELS[sec]] as [DictFilter, string]
+              ),
             ] as [DictFilter, string][]
           ).map(([key, label]) => (
             <button
@@ -246,9 +256,7 @@ export function WordsHubView({
         ) : (
           <div className="dict-list">
             {filteredDict.map((card) => {
-              const speakText = `${
-                card.article && card.article !== 'die (Pl.)' ? `${card.article} ` : ''
-              }${card.word}`;
+              const speakText = formatCardSpeechText(card.article, card.word);
 
               return (
                 <div key={card.id} className="dict-row">
@@ -267,7 +275,9 @@ export function WordsHubView({
                           {card.article}
                         </span>
                       )}
-                      <span className="dict-word" lang="de">{card.word}</span>
+                      <span className="dict-word" lang="de">
+                        {card.word}
+                      </span>
                       {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
                       {card.isSwiss && <SwissFlagBadge size={13} />}
                     </div>

@@ -5,20 +5,16 @@ import type {
   Exercise,
   LearningStep,
   LessonData,
+  LessonProgress,
   MatchExercise,
   StepInsight,
   StepItemRef,
 } from '../types/lesson';
+import { getStepInsights } from '../utils/lessonMetrics';
 import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
-import {
-  ArticleCallout,
-  ArticleCompareCards,
-  ArticleExamples,
-  ArticleTable,
-} from './ArticleBlocks';
+import { ArticleCheatsheet, InsightArticle } from './ArticleBlocks';
 import { SwissVictoryBanner } from './BannerArtwork';
 import { FormattedText } from './FormattedText';
-import { TheoryBlocksRenderer } from './GuideView';
 import {
   IconArrowRight,
   IconChat,
@@ -27,26 +23,31 @@ import {
   IconChevronRight,
   IconCircleOutline,
   IconClose,
-  IconLightbulb,
   IconQuestion,
   IconSpeaker,
   IconXCircle,
-  SwissFlagBadge,
 } from './Icons';
 
 interface StepRunnerViewProps {
   lesson: LessonData;
+  allLessons?: LessonData[];
+  lessonProgress?: Record<number, LessonProgress>;
   mode: 'step' | 'practice' | 'practice-mistakes';
   step?: LearningStep;
   practiceTopicId?: string;
   practiceCompletedIds?: string[];
   practiceMistakenIds?: string[];
   onClose: () => void;
-  onCompleteExercise: (exerciseId: string, options?: { clearMistake?: boolean }) => void;
-  onMistakeExercise: (exerciseId: string) => void;
+  onCompleteExercise: (
+    exerciseId: string,
+    options?: { clearMistake?: boolean; lessonId?: number }
+  ) => void;
+  onMistakeExercise: (exerciseId: string, lessonId?: number) => void;
   onCompleteStep: (stepId: string) => void;
   onStartNextStep?: (nextStepId: string) => void;
 }
+
+type QueueItem = StepItemRef & { isRetry?: boolean };
 
 interface CheckedStep {
   isCorrect: boolean;
@@ -75,11 +76,7 @@ function seededShuffle<T>(items: T[], seedStr: string): T[] {
 }
 
 /**
- * Builds a fresh, varied practice queue:
- * - Deduplicates by exercise ID
- * - Shuffles within each exercise type using a session seed
- * - Interleaves exercise types (choice / cloze / builder / match / dialogue)
- *   and topics so consecutive exercises do not repeat the same format or topic.
+ * Builds an interleaved practice queue across exercise formats and topics.
  */
 function buildVariedPracticeQueue(exercises: Exercise[], seedStr: string): Exercise[] {
   const seen = new Set<string>();
@@ -103,7 +100,6 @@ function buildVariedPracticeQueue(exercises: Exercise[], seedStr: string): Exerc
   let lastType: Exercise['type'] | null = null;
   let lastTopic: string | undefined;
 
-  // First pass: guarantee an opening burst showing every available exercise type once
   const openingTypes = seededShuffle([...buckets.keys()], `${seedStr}-open`);
   for (const type of openingTypes) {
     const list = buckets.get(type);
@@ -116,7 +112,6 @@ function buildVariedPracticeQueue(exercises: Exercise[], seedStr: string): Exerc
     lastTopic = picked.practiceTopicId;
   }
 
-  // Remaining items: always pick from the largest bucket whose type !== lastType
   while (result.length < unique.length) {
     const nonEmpty = [...buckets.entries()].filter(([, list]) => list.length > 0);
     if (nonEmpty.length === 0) break;
@@ -154,6 +149,8 @@ function getTypeLabel(type: Exercise['type']): string {
 
 export function StepRunnerView({
   lesson,
+  allLessons,
+  lessonProgress,
   mode,
   step,
   practiceTopicId,
@@ -166,11 +163,40 @@ export function StepRunnerView({
   onStartNextStep,
 }: StepRunnerViewProps) {
   const isPracticeMode = mode === 'practice' || mode === 'practice-mistakes';
+  const isGlobalPractice = isPracticeMode && Boolean(allLessons && allLessons.length > 0);
 
-  const exercisePool = useMemo(
-    () => (isPracticeMode ? lesson.practiceExercises : lesson.exercises),
-    [isPracticeMode, lesson.practiceExercises, lesson.exercises]
+  const sourceLessons = useMemo(
+    () => (isGlobalPractice && allLessons ? allLessons : [lesson]),
+    [isGlobalPractice, allLessons, lesson]
   );
+
+  const lessonByExerciseId = useMemo(() => {
+    const map = new Map<string, LessonData>();
+    for (const l of sourceLessons) {
+      const list = isPracticeMode ? l.practiceExercises : l.exercises;
+      for (const ex of list) map.set(ex.id, l);
+    }
+    return map;
+  }, [sourceLessons, isPracticeMode]);
+
+  const exercisePool = useMemo(() => {
+    if (!isPracticeMode) return lesson.exercises;
+    return sourceLessons.flatMap((l) => l.practiceExercises);
+  }, [isPracticeMode, lesson.exercises, sourceLessons]);
+
+  const effectiveCompletedIds = useMemo(() => {
+    if (isGlobalPractice && lessonProgress) {
+      return sourceLessons.flatMap((l) => lessonProgress[l.id]?.practiceCompletedIds ?? []);
+    }
+    return practiceCompletedIds;
+  }, [isGlobalPractice, lessonProgress, sourceLessons, practiceCompletedIds]);
+
+  const effectiveMistakenIds = useMemo(() => {
+    if (isGlobalPractice && lessonProgress) {
+      return sourceLessons.flatMap((l) => lessonProgress[l.id]?.practiceMistakenIds ?? []);
+    }
+    return practiceMistakenIds;
+  }, [isGlobalPractice, lessonProgress, sourceLessons, practiceMistakenIds]);
 
   const exerciseMap = useMemo(() => {
     const map = new Map<string, Exercise>();
@@ -184,54 +210,69 @@ export function StepRunnerView({
     return map;
   }, [lesson.insights]);
 
-  // For full practice, calculate overall baseline so percentage reflects true progress
   const scopedPracticePool = useMemo(() => {
     if (!isPracticeMode) return [];
     if (mode === 'practice-mistakes') {
-      const mSet = new Set(practiceMistakenIds);
-      return lesson.practiceExercises.filter((e) => mSet.has(e.id));
+      const mSet = new Set(effectiveMistakenIds);
+      return exercisePool.filter((e) => mSet.has(e.id));
     }
-    if (practiceTopicId) {
-      return lesson.practiceExercises.filter((e) => e.practiceTopicId === practiceTopicId);
+    if (practiceTopicId && !isGlobalPractice) {
+      return exercisePool.filter((e) => e.practiceTopicId === practiceTopicId);
     }
-    return lesson.practiceExercises;
-  }, [isPracticeMode, mode, practiceTopicId, practiceMistakenIds, lesson.practiceExercises]);
+    return exercisePool;
+  }, [
+    isPracticeMode,
+    mode,
+    effectiveMistakenIds,
+    exercisePool,
+    practiceTopicId,
+    isGlobalPractice,
+  ]);
 
   const [nonce] = useState(() => Date.now());
 
   const { initialQueue, isReplayPractice } = useMemo(() => {
-    if (mode === 'step' && step) return { initialQueue: step.items, isReplayPractice: false };
-    const sessionSeed = `${nonce}-${lesson.id}-${practiceTopicId ?? 'all'}-${mode}`;
+    if (mode === 'step' && step) {
+      return {
+        initialQueue: step.items.map((it) => ({ ...it, isRetry: false })),
+        isReplayPractice: false,
+      };
+    }
+    const sessionSeed = `${nonce}-${isGlobalPractice ? 'all' : lesson.id}-${practiceTopicId ?? 'all'}-${mode}`;
     if (mode === 'practice-mistakes') {
       const varied = buildVariedPracticeQueue(scopedPracticePool, sessionSeed);
       return {
         initialQueue: varied.map((e) => ({
           kind: 'exercise' as const,
           exerciseId: e.id,
+          isRetry: false,
         })),
         isReplayPractice: false,
       };
     }
-    // Practice mode: run uncompleted exercises first (or replay full pool if already 100%),
-    // interleaved by exercise type & topic so tasks stay varied and never feel repetitive.
-    const doneSet = new Set(practiceCompletedIds);
+    const doneSet = new Set(effectiveCompletedIds);
     const pending = scopedPracticePool.filter((e) => !doneSet.has(e.id));
     const list = pending.length > 0 ? pending : scopedPracticePool;
     const varied = buildVariedPracticeQueue(list, sessionSeed);
     return {
-      initialQueue: varied.map((e) => ({ kind: 'exercise' as const, exerciseId: e.id })),
-      isReplayPractice: pending.length === 0,
+      initialQueue: varied.map((e) => ({
+        kind: 'exercise' as const,
+        exerciseId: e.id,
+        isRetry: false,
+      })),
+      isReplayPractice: pending.length === 0 && scopedPracticePool.length > 0,
     };
+    // Build queue once per session mount
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const [queue, setQueue] = useState<StepItemRef[]>(initialQueue);
+  const [queue, setQueue] = useState<QueueItem[]>(initialQueue);
   const [cursor, setCursor] = useState(0);
   const [stepsOutcome, setStepsOutcome] = useState<Record<number, CheckedStep>>({});
   const [requeuedExIds, setRequeuedExIds] = useState<Record<string, boolean>>({});
   const [stepMarkedDone, setStepMarkedDone] = useState(false);
   const [hintOpen, setHintOpen] = useState(false);
-  const [hintSectionId, setHintSectionId] = useState<string | null>(null);
+  const [hintTabId, setHintTabId] = useState<string | null>(null);
 
   const [clozeBankIndices, setClozeBankIndices] = useState<(number | null)[]>(() => {
     const first = initialQueue[0];
@@ -250,7 +291,7 @@ export function StepRunnerView({
 
   const canSpeak = isSpeechSupported();
 
-  const resetDraftForRef = (ref: StepItemRef | undefined) => {
+  const resetDraftForRef = (ref: QueueItem | undefined) => {
     setBuilderSelectedIndices([]);
     setMatchSelected(null);
     setMatchPairs({});
@@ -264,13 +305,15 @@ export function StepRunnerView({
     setClozeBankIndices([]);
   };
 
-  const isFinished = cursor >= queue.length;
-  const currentRef = !isFinished ? queue[cursor] : undefined;
+  const isEmptySession = initialQueue.length === 0;
+  const isFinished = !isEmptySession && cursor >= queue.length;
+  const currentRef = !isEmptySession && !isFinished ? queue[cursor] : undefined;
   const currentInsight =
     currentRef?.kind === 'insight' ? insightMap.get(currentRef.insightId) : undefined;
   const currentEx =
     currentRef?.kind === 'exercise' ? exerciseMap.get(currentRef.exerciseId) : undefined;
   const currentOutcome = stepsOutcome[cursor];
+  const isRetryStep = Boolean(currentRef?.isRetry);
 
   const shuffleSeed = `${nonce}-${cursor}-${currentEx?.id ?? ''}`;
 
@@ -297,23 +340,28 @@ export function StepRunnerView({
   const activeBuilderIndices = currentOutcome?.builderSelectedIndices ?? builderSelectedIndices;
   const activeMatchPairs = currentOutcome?.matchPairs ?? matchPairs;
 
-  const defaultHintSectionId = useMemo(() => {
-    if (step?.theorySectionId) return step.theorySectionId;
-    if (currentEx?.practiceTopicId) {
-      const pt = lesson.practiceTopics.find((t) => t.id === currentEx.practiceTopicId);
-      if (pt) return pt.theorySectionId;
-    }
-    if (currentEx) {
-      const st = lesson.steps.find((s) => s.id === currentEx.stepId);
-      if (st) return st.theorySectionId;
-    }
-    return lesson.theory[0]?.id ?? '';
-  }, [lesson.theory, lesson.steps, lesson.practiceTopics, step, currentEx]);
+  const activeLessonForCurrentEx =
+    (currentEx ? lessonByExerciseId.get(currentEx.id) : undefined) ?? lesson;
 
-  const activeHintSection = useMemo(() => {
-    const id = hintSectionId ?? defaultHintSectionId;
-    return lesson.theory.find((t) => t.id === id) ?? lesson.theory[0];
-  }, [lesson.theory, hintSectionId, defaultHintSectionId]);
+  const defaultHintTabId = useMemo(() => {
+    if (step) return step.id;
+    if (currentEx?.practiceTopicId) {
+      const pt = activeLessonForCurrentEx.practiceTopics.find(
+        (t) => t.id === currentEx.practiceTopicId
+      );
+      if (pt) return pt.stepId;
+    }
+    if (currentEx?.stepId) return currentEx.stepId;
+    return activeLessonForCurrentEx.steps[0]?.id ?? 'CHEAT';
+  }, [activeLessonForCurrentEx, step, currentEx]);
+
+  const effectiveHintTabId = hintTabId ?? defaultHintTabId;
+  const activeHintStep = useMemo(
+    () =>
+      activeLessonForCurrentEx.steps.find((s) => s.id === effectiveHintTabId) ??
+      activeLessonForCurrentEx.steps[0],
+    [activeLessonForCurrentEx.steps, effectiveHintTabId]
+  );
 
   const nextStep = useMemo(() => {
     if (mode !== 'step' || !step) return undefined;
@@ -323,14 +371,16 @@ export function StepRunnerView({
 
   const recordOutcome = (outcome: CheckedStep) => {
     if (!currentEx) return;
+    const targetLessonId = lessonByExerciseId.get(currentEx.id)?.id ?? lesson.id;
 
     if (outcome.isCorrect) {
       const wasMissedEarlier = Boolean(requeuedExIds[currentEx.id]);
       onCompleteExercise(currentEx.id, {
-        clearMistake: mode === 'practice-mistakes' && !wasMissedEarlier,
+        clearMistake: !wasMissedEarlier,
+        lessonId: targetLessonId,
       });
     } else {
-      onMistakeExercise(currentEx.id);
+      onMistakeExercise(currentEx.id, targetLessonId);
     }
 
     setStepsOutcome((prev) => ({ ...prev, [cursor]: outcome }));
@@ -344,7 +394,11 @@ export function StepRunnerView({
         if (alreadyAhead) return prev;
         const next = [...prev];
         const insertAt = Math.min(cursor + 3, next.length);
-        next.splice(insertAt, 0, { kind: 'exercise', exerciseId: currentEx.id });
+        next.splice(insertAt, 0, {
+          kind: 'exercise',
+          exerciseId: currentEx.id,
+          isRetry: true,
+        });
         return next;
       });
     }
@@ -516,50 +570,72 @@ export function StepRunnerView({
     window.scrollTo({ top: 0 });
   };
 
-  // Compute progress percentage:
-  // In Practice mode: STRICTLY percentage of the scoped practice pool (never shows total count!)
+  // Monotonic progress percentage (strictly % — never raw counts in Practice)
   const progressPct = useMemo(() => {
+    if (isEmptySession) return 0;
     if (mode === 'practice' && !isReplayPractice) {
       const total = scopedPracticePool.length;
       if (total === 0) return 100;
-      const doneSet = new Set(practiceCompletedIds);
+      const doneSet = new Set(effectiveCompletedIds);
       const done = scopedPracticePool.filter((e) => doneSet.has(e.id)).length;
       return Math.min(100, Math.round((done / total) * 100));
     }
     if (mode === 'practice-mistakes' || (mode === 'practice' && isReplayPractice)) {
-      if (initialQueue.length === 0) return 100;
-      const solved = Object.values(stepsOutcome).filter((o) => o.isCorrect).length;
-      return Math.min(100, Math.round((solved / initialQueue.length) * 100));
+      const uniqueSolved = new Set<string>();
+      for (const [idxStr, out] of Object.entries(stepsOutcome)) {
+        const item = queue[Number(idxStr)];
+        if (out.isCorrect && item?.kind === 'exercise') {
+          uniqueSolved.add(item.exerciseId);
+        }
+      }
+      return Math.min(100, Math.round((uniqueSolved.size / initialQueue.length) * 100));
     }
-    if (queue.length === 0) return 100;
-    return Math.min(
-      100,
-      Math.round(((isFinished ? queue.length : cursor + (currentOutcome ? 1 : 0)) / queue.length) * 100)
-    );
+    // Step mode: count unique initial items completed/viewed so retries never push bar backwards
+    if (isFinished) return 100;
+    const completedUnique = new Set<string>();
+    for (let i = 0; i < queue.length; i++) {
+      const item = queue[i];
+      if (item.kind === 'insight' && i < cursor) {
+        completedUnique.add(`i:${item.insightId}`);
+      } else if (item.kind === 'exercise' && stepsOutcome[i]?.isCorrect) {
+        completedUnique.add(`e:${item.exerciseId}`);
+      }
+    }
+    return Math.min(100, Math.round((completedUnique.size / initialQueue.length) * 100));
   }, [
+    isEmptySession,
     mode,
     isReplayPractice,
     scopedPracticePool,
-    practiceCompletedIds,
-    queue.length,
+    effectiveCompletedIds,
     stepsOutcome,
+    queue,
     initialQueue.length,
     isFinished,
     cursor,
-    currentOutcome,
   ]);
-
-  const isRetryStep = cursor >= initialQueue.length;
 
   const headerLabel = useMemo(() => {
     if (mode === 'step' && step) return step.badge;
     if (mode === 'practice-mistakes') return 'Работа над ошибками';
+    if (isGlobalPractice) {
+      return currentEx ? `Практика · Lektion ${activeLessonForCurrentEx.id}` : 'Практика · Все лекции';
+    }
     if (practiceTopicId) {
       const t = lesson.practiceTopics.find((p) => p.id === practiceTopicId);
       if (t) return `Практика · ${t.badge}`;
     }
     return `Практика · Lektion ${lesson.id}`;
-  }, [mode, step, practiceTopicId, lesson.practiceTopics, lesson.id]);
+  }, [
+    mode,
+    step,
+    isGlobalPractice,
+    currentEx,
+    activeLessonForCurrentEx.id,
+    practiceTopicId,
+    lesson.practiceTopics,
+    lesson.id,
+  ]);
 
   return (
     <div className="focus-shell">
@@ -579,13 +655,7 @@ export function StepRunnerView({
         <div className="focus-progress-col">
           <div className="focus-progress-meta">
             <span>{headerLabel}</span>
-            <span>
-              {isPracticeMode
-                ? `${progressPct}%`
-                : isFinished
-                  ? '100%'
-                  : `${progressPct}%`}
-            </span>
+            <span>{isFinished ? '100%' : `${progressPct}%`}</span>
           </div>
           <div className="progress-track focus-track">
             <div className="progress-fill" style={{ width: `${progressPct}%` }} />
@@ -596,7 +666,7 @@ export function StepRunnerView({
           type="button"
           className="icon-circle-btn"
           onClick={() => {
-            setHintSectionId(defaultHintSectionId);
+            setHintTabId(defaultHintTabId);
             setHintOpen(true);
           }}
           aria-label="Подсмотреть шпаргалку"
@@ -607,12 +677,26 @@ export function StepRunnerView({
       </header>
 
       <main className="focus-main">
-        {isFinished ? (
+        {isEmptySession ? (
+          <div className="empty-state-card">
+            <h1 className="victory-title">
+              {mode === 'practice-mistakes' ? 'Ошибок нет!' : 'Заданий нет'}
+            </h1>
+            <p className="victory-sub">
+              {mode === 'practice-mistakes'
+                ? 'Все сложные задания уже разобраны без промахов.'
+                : 'В этом разделе пока нет заданий.'}
+            </p>
+            <button type="button" className="btn-primary" onClick={onClose}>
+              {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
+            </button>
+          </div>
+        ) : isFinished ? (
           <div className="victory-card victory-card-photo">
             <SwissVictoryBanner
               badge={
                 mode === 'step' && step
-                  ? `${step.badge} · вершина пройдена`
+                  ? `${step.badge} · пройден`
                   : mode === 'practice-mistakes'
                     ? 'Ошибки закрыты'
                     : 'Практика · 100%'
@@ -630,7 +714,7 @@ export function StepRunnerView({
                 {mode === 'step' && step
                   ? `Ты разобрал(а) теорию и закрепил(а) тему «${step.title}».`
                   : mode === 'practice-mistakes'
-                    ? 'Сложные задания успешно закрыты. Отличная работа!'
+                    ? 'Сложные задания успешно закрыты.'
                     : 'Все задания этого блока пройдены без пропусков.'}
               </p>
               {(() => {
@@ -640,7 +724,7 @@ export function StepRunnerView({
                 return (
                   <div className="victory-stats">
                     <div className="victory-stat">
-                      <span className="victory-stat-num">{progressPct}%</span>
+                      <span className="victory-stat-num">100%</span>
                       <span className="victory-stat-label">Прогресс</span>
                     </div>
                     <div className="victory-stat">
@@ -654,7 +738,7 @@ export function StepRunnerView({
                 {nextStep && onStartNextStep && (
                   <button
                     type="button"
-                    className="btn-primary btn-brand"
+                    className="btn-primary"
                     onClick={() => onStartNextStep(nextStep.id)}
                   >
                     <span>Дальше: {nextStep.badge}</span>
@@ -663,7 +747,7 @@ export function StepRunnerView({
                 )}
                 <button
                   type="button"
-                  className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary btn-brand'}
+                  className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary'}
                   onClick={onClose}
                 >
                   {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
@@ -672,47 +756,8 @@ export function StepRunnerView({
             </div>
           </div>
         ) : currentInsight ? (
-          /* RICH, CLEAR, HUMAN-FRIENDLY THEORY SCREEN */
-          <article className={`insight-screen variant-${currentInsight.variant}`}>
-            <header className="insight-header">
-              <div className="insight-badge-row">
-                <span className={`insight-badge variant-${currentInsight.variant}`}>
-                  {currentInsight.variant === 'swiss' ? (
-                    <SwissFlagBadge size={14} />
-                  ) : (
-                    <IconLightbulb />
-                  )}
-                  <span>{currentInsight.badge}</span>
-                </span>
-              </div>
-
-              <h1 className="insight-title">{currentInsight.title}</h1>
-            </header>
-
-            <div className="insight-body">
-              <FormattedText text={currentInsight.body} />
-            </div>
-
-            {currentInsight.table && <ArticleTable table={currentInsight.table} />}
-
-            {currentInsight.cards && currentInsight.cards.length > 0 && (
-              <ArticleCompareCards items={currentInsight.cards} />
-            )}
-
-            {currentInsight.tip && (
-              <ArticleCallout
-                variant={currentInsight.variant}
-                title={currentInsight.tip.title}
-                text={currentInsight.tip.text}
-              />
-            )}
-
-            {currentInsight.examples && currentInsight.examples.length > 0 && (
-              <ArticleExamples items={currentInsight.examples} heading="Примеры с озвучкой" />
-            )}
-          </article>
+          <InsightArticle insight={currentInsight} headingLevel="h1" showExamples={true} />
         ) : currentEx ? (
-          /* EXERCISE SCREEN */
           <article className="exercise-stage">
             <div className="exercise-stage-meta">
               <span className="stage-type-pill">{getTypeLabel(currentEx.type)}</span>
@@ -732,7 +777,7 @@ export function StepRunnerView({
                     {canSpeak && (
                       <button
                         type="button"
-                        className="speak-icon-btn speak-compact"
+                        className="speak-icon-btn"
                         onClick={() => speakGerman(currentEx.speakerLineDe)}
                         aria-label="Озвучить реплику"
                       >
@@ -740,7 +785,9 @@ export function StepRunnerView({
                       </button>
                     )}
                   </div>
-                  <div className="chat-line-de">{currentEx.speakerLineDe}</div>
+                  <div className="chat-line-de" lang="de">
+                    {currentEx.speakerLineDe}
+                  </div>
                   {currentEx.speakerLineRu && (
                     <div className="chat-line-ru">{currentEx.speakerLineRu}</div>
                   )}
@@ -769,7 +816,9 @@ export function StepRunnerView({
                         onClick={() => handleInstantChoice(idx)}
                         disabled={isChecked}
                       >
-                        <span className="option-text">{opt}</span>
+                        <span className="option-text" lang="de">
+                          {opt}
+                        </span>
                         <span className="option-indicator" aria-hidden="true">
                           {isCorrectOpt ? (
                             <IconCheckCircle />
@@ -791,7 +840,7 @@ export function StepRunnerView({
                 {currentEx.contextDe ? (
                   <>
                     <div className="prompt-with-audio">
-                      <h1 className="exercise-prompt exercise-prompt-de">
+                      <h1 className="exercise-prompt exercise-prompt-de" lang="de">
                         {currentEx.contextDe}
                       </h1>
                       {canSpeak && (
@@ -856,7 +905,7 @@ export function StepRunnerView({
             {currentEx.type === 'cloze' && (
               <>
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
-                <div className="cloze-sentence">
+                <div className="cloze-sentence" lang="de">
                   {currentEx.parts.map((part, idx) => (
                     <span key={idx}>
                       {part}
@@ -1052,7 +1101,7 @@ export function StepRunnerView({
                 </div>
 
                 {!currentOutcome.isCorrect && currentEx.type === 'cloze' && (
-                  <div className="feedback-answer">
+                  <div className="feedback-answer" lang="de">
                     {currentEx.parts.map((part, idx) => (
                       <span key={idx}>
                         {part}
@@ -1067,7 +1116,7 @@ export function StepRunnerView({
                 )}
 
                 {!currentOutcome.isCorrect && currentEx.type === 'builder' && (
-                  <div className="feedback-answer">
+                  <div className="feedback-answer" lang="de">
                     Правильно: {currentEx.correctTokens.join(' ')}
                   </div>
                 )}
@@ -1095,7 +1144,7 @@ export function StepRunnerView({
         ) : null}
       </main>
 
-      {!isFinished && (
+      {!isEmptySession && !isFinished && (
         <footer className="focus-dock">
           <button
             type="button"
@@ -1138,8 +1187,8 @@ export function StepRunnerView({
         </footer>
       )}
 
-      {/* Contextual "?" Cheat-Sheet Bottom Sheet (only accessible during Practice / Steps!) */}
-      {hintOpen && activeHintSection && (
+      {/* Contextual "?" Cheat-Sheet Bottom Sheet (powered by single-source insights + cheatsheet) */}
+      {hintOpen && (
         <div
           className="sheet-backdrop"
           role="dialog"
@@ -1150,7 +1199,7 @@ export function StepRunnerView({
           <div className="sheet-panel sheet-panel-tall" onClick={(e) => e.stopPropagation()}>
             <div className="sheet-handle" aria-hidden="true" />
             <div className="sheet-header">
-              <h2 className="sheet-title">Шпаргалка · Lektion {lesson.id}</h2>
+              <h2 className="sheet-title">Шпаргалка · Lektion {activeLessonForCurrentEx.id}</h2>
               <button
                 type="button"
                 className="icon-circle-btn"
@@ -1162,21 +1211,40 @@ export function StepRunnerView({
             </div>
 
             <div className="chip-scroller sheet-chips">
-              {lesson.theory.map((sec) => (
+              {activeLessonForCurrentEx.steps.map((st) => (
                 <button
-                  key={sec.id}
+                  key={st.id}
                   type="button"
-                  className={`filter-chip ${sec.id === activeHintSection.id ? 'active' : ''}`}
-                  onClick={() => setHintSectionId(sec.id)}
+                  className={`filter-chip filter-chip-sm ${effectiveHintTabId === st.id ? 'active' : ''}`}
+                  onClick={() => setHintTabId(st.id)}
                 >
-                  {sec.badge}
+                  {st.badge}
                 </button>
               ))}
+              <button
+                type="button"
+                className={`filter-chip filter-chip-sm ${effectiveHintTabId === 'CHEAT' ? 'active' : ''}`}
+                onClick={() => setHintTabId('CHEAT')}
+              >
+                10 фраз
+              </button>
             </div>
 
             <div className="sheet-scroll-body">
-              <h3 className="guide-section-title">{activeHintSection.title}</h3>
-              <TheoryBlocksRenderer section={activeHintSection} />
+              {effectiveHintTabId === 'CHEAT' ? (
+                <ArticleCheatsheet cheatsheet={activeLessonForCurrentEx.cheatsheet} />
+              ) : activeHintStep ? (
+                <div className="theory-chapter-insights">
+                  {getStepInsights(activeLessonForCurrentEx, activeHintStep).map((ins) => (
+                    <InsightArticle
+                      key={ins.id}
+                      insight={ins}
+                      headingLevel="h3"
+                      showExamples={false}
+                    />
+                  ))}
+                </div>
+              ) : null}
             </div>
           </div>
         </div>

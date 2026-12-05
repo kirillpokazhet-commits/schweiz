@@ -1,5 +1,6 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { AppSettings, AppStorageState } from '../types/lesson';
+import { getStudyDayKey } from '../utils/srs';
 import { exportStorageJson, importStorageJson } from '../utils/storage';
 import { IconClose, IconDownload, IconUpload } from './Icons';
 
@@ -19,7 +20,16 @@ export function SettingsSheet({
   onImportState,
 }: SettingsSheetProps) {
   const [backupMsg, setBackupMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
+  const [pendingImportText, setPendingImportText] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [onClose]);
 
   const handleExport = () => {
     try {
@@ -28,9 +38,11 @@ export function SettingsSheet({
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `schritte-a12-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `schritte-a1-backup-${getStudyDayKey()}.json`;
+      document.body.appendChild(a);
       a.click();
-      URL.revokeObjectURL(url);
+      a.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1500);
       setBackupMsg({ kind: 'ok', text: 'Резервная копия сохранена в файл.' });
     } catch {
       setBackupMsg({ kind: 'err', text: 'Не удалось сохранить файл.' });
@@ -42,16 +54,29 @@ export function SettingsSheet({
     if (!file) return;
     try {
       const text = await file.text();
-      const restored = importStorageJson(text);
+      JSON.parse(text);
+      setPendingImportText(text);
+      setBackupMsg(null);
+    } catch {
+      setBackupMsg({ kind: 'err', text: 'Файл повреждён или не является JSON.' });
+    } finally {
+      e.target.value = '';
+    }
+  };
+
+  const confirmImport = () => {
+    if (!pendingImportText) return;
+    try {
+      const restored = importStorageJson(pendingImportText);
       onImportState(restored);
-      setBackupMsg({ kind: 'ok', text: 'Прогресс успешно восстановлен!' });
+      setPendingImportText(null);
+      setBackupMsg({ kind: 'ok', text: 'Прогресс успешно восстановлен.' });
     } catch (err) {
+      setPendingImportText(null);
       setBackupMsg({
         kind: 'err',
         text: err instanceof Error ? err.message : 'Файл повреждён или неверного формата.',
       });
-    } finally {
-      e.target.value = '';
     }
   };
 
@@ -78,9 +103,9 @@ export function SettingsSheet({
         </div>
 
         <div className="sheet-section">
-          <div className="sheet-label">Новых слов в день</div>
+          <div className="sheet-label">Новых слов в день (общий Anki)</div>
           <p className="sheet-hint">
-            Счётчик дней и план обновляются по локальному календарю. В любой момент можно добавить +10 слов прямо в раунде.
+            Лимит действует только для вкладки «Слова» (интервальное повторение). Карточки внутри лекций не ограничены и не связаны с Anki.
           </p>
           <div className="limit-chips">
             {DAILY_LIMIT_OPTIONS.map((num) => (
@@ -99,7 +124,7 @@ export function SettingsSheet({
         <div className="sheet-section">
           <div className="sheet-label">Резервная копия прогресса</div>
           <p className="sheet-hint">
-            Сохрани JSON-файл, чтобы не потерять историю повторения слов, серию дней и прогресс практики при смене телефона.
+            Сохрани JSON-файл, чтобы перенести прогресс лекций, практики и интервального повторения на другое устройство.
           </p>
           <div className="backup-actions">
             <button type="button" className="btn-secondary" onClick={handleExport}>
@@ -122,6 +147,25 @@ export function SettingsSheet({
               style={{ display: 'none' }}
             />
           </div>
+
+          {pendingImportText && (
+            <div className="reset-confirm-bar" style={{ marginTop: 12 }}>
+              <span>Текущий прогресс будет заменён файлом. Продолжить?</span>
+              <div className="confirm-bar-actions">
+                <button
+                  type="button"
+                  className="btn-ghost-sm"
+                  onClick={() => setPendingImportText(null)}
+                >
+                  Отмена
+                </button>
+                <button type="button" className="btn-danger-sm" onClick={confirmImport}>
+                  Заменить
+                </button>
+              </div>
+            </div>
+          )}
+
           {backupMsg && <p className={`backup-status ${backupMsg.kind}`}>{backupMsg.text}</p>}
         </div>
       </div>

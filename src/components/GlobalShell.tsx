@@ -41,10 +41,10 @@ export function GlobalShell({
           onClick={onGoHome}
           aria-label="На главную — Schritte Plus"
         >
-          <AppLogoMark size={34} />
+          <AppLogoMark size={32} />
           <div className="brand-logo-text">
             <span className="brand-logo-name">Schritte Plus</span>
-            <span className="brand-logo-region">Schweiz</span>
+            <span className="brand-logo-region">Schweiz · A1</span>
           </div>
         </button>
 
@@ -53,8 +53,8 @@ export function GlobalShell({
             type="button"
             className={`streak-pill ${activeToday ? 'active' : ''}`}
             onClick={onToggleStreak}
-            aria-label="Показать календарь серии дней"
-            title="Календарь серии дней"
+            aria-label={`Серия дней: ${streakDays}`}
+            title="Серия дней"
           >
             <IconFlame active={activeToday} />
             <span>{streakDays}</span>
@@ -97,7 +97,7 @@ export function GlobalShell({
             </span>
             <span className="gtab-label">Слова</span>
             {wordsDueBadge > 0 && (
-              <span className="gtab-badge" aria-label={`Готово слов: ${wordsDueBadge}`}>
+              <span className="gtab-badge" aria-label={`Готово слов в Anki: ${wordsDueBadge}`}>
                 {wordsDueBadge > 99 ? '99+' : wordsDueBadge}
               </span>
             )}

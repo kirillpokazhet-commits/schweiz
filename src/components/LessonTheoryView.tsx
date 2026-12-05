@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { LessonData } from '../types/lesson';
-import { TheoryBlocksRenderer } from './GuideView';
+import { getStepInsights } from '../utils/lessonMetrics';
+import { ArticleCheatsheet, InsightArticle } from './ArticleBlocks';
 import { IconArrowLeft } from './Icons';
 
 interface LessonTheoryViewProps {
@@ -9,16 +10,20 @@ interface LessonTheoryViewProps {
 }
 
 /**
- * Calm, book-like reader view for all theory sections of a lesson (`#/lesson/N/theory`).
- * Allows reading grammar rules, tables, and Swiss notes continuously without entering exercises.
+ * Full-lesson theory reader (`#/lesson/N/theory`) rendered directly from the single
+ * source of truth (`lesson.steps` -> `lesson.insights` + `lesson.cheatsheet`).
  */
 export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
-  const [activeSectionId, setActiveSectionId] = useState<string>('ALL');
+  const [activeTab, setActiveTab] = useState<string>('ALL');
 
-  const visibleSections =
-    activeSectionId === 'ALL'
-      ? lesson.theory
-      : lesson.theory.filter((s) => s.id === activeSectionId);
+  const visibleSteps =
+    activeTab === 'ALL'
+      ? lesson.steps
+      : activeTab === 'CHEAT'
+        ? []
+        : lesson.steps.filter((s) => s.id === activeTab);
+
+  const showCheatsheet = activeTab === 'ALL' || activeTab === 'CHEAT';
 
   return (
     <div className="focus-shell theory-reader-shell">
@@ -33,9 +38,7 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
         </button>
 
         <div className="lesson-topbar-title lesson-topbar-centered">
-          <span className="lesson-topbar-kicker">
-            Lektion {lesson.id} · Конспект
-          </span>
+          <span className="lesson-topbar-kicker">Lektion {lesson.id} · Конспект</span>
         </div>
 
         <span className="theory-reader-spacer" aria-hidden="true" />
@@ -45,21 +48,28 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
         <div className="chip-scroller" aria-label="Разделы конспекта">
           <button
             type="button"
-            className={`filter-chip filter-chip-sm ${activeSectionId === 'ALL' ? 'active' : ''}`}
-            onClick={() => setActiveSectionId('ALL')}
+            className={`filter-chip filter-chip-sm ${activeTab === 'ALL' ? 'active' : ''}`}
+            onClick={() => setActiveTab('ALL')}
           >
             Все темы
           </button>
-          {lesson.theory.map((sec) => (
+          {lesson.steps.map((step) => (
             <button
-              key={sec.id}
+              key={step.id}
               type="button"
-              className={`filter-chip filter-chip-sm ${activeSectionId === sec.id ? 'active' : ''}`}
-              onClick={() => setActiveSectionId(sec.id)}
+              className={`filter-chip filter-chip-sm ${activeTab === step.id ? 'active' : ''}`}
+              onClick={() => setActiveTab(step.id)}
             >
-              {sec.badge}
+              {step.badge}
             </button>
           ))}
+          <button
+            type="button"
+            className={`filter-chip filter-chip-sm ${activeTab === 'CHEAT' ? 'active' : ''}`}
+            onClick={() => setActiveTab('CHEAT')}
+          >
+            10 фраз
+          </button>
         </div>
       </div>
 
@@ -70,8 +80,8 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
               {lesson.titleDe}
             </h1>
             <p className="theory-reader-sub">{lesson.titleRu}</p>
-            {lesson.goalsRu && lesson.goalsRu.length > 0 && activeSectionId === 'ALL' && (
-              <ul className="theory-goals-list" aria-label="Темы лекции">
+            {lesson.goalsRu && lesson.goalsRu.length > 0 && activeTab === 'ALL' && (
+              <ul className="theory-goals-list" aria-label="Цели лекции">
                 {lesson.goalsRu.map((goal, idx) => (
                   <li key={idx}>{goal}</li>
                 ))}
@@ -79,15 +89,38 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
             )}
           </header>
 
-          {visibleSections.map((section) => (
-            <section key={section.id} className="theory-chapter">
+          {visibleSteps.map((step) => {
+            const insights = getStepInsights(lesson, step);
+            if (insights.length === 0) return null;
+            return (
+              <section key={step.id} className="theory-chapter">
+                <div className="theory-chapter-head">
+                  <span className="theory-chapter-badge">{step.badge}</span>
+                  <h2 className="theory-chapter-title">{step.title}</h2>
+                </div>
+                <div className="theory-chapter-insights">
+                  {insights.map((ins) => (
+                    <InsightArticle
+                      key={ins.id}
+                      insight={ins}
+                      headingLevel="h3"
+                      showExamples={true}
+                    />
+                  ))}
+                </div>
+              </section>
+            );
+          })}
+
+          {showCheatsheet && (
+            <section className="theory-chapter">
               <div className="theory-chapter-head">
-                <span className="theory-chapter-badge">{section.badge}</span>
-                <h2 className="theory-chapter-title">{section.title}</h2>
+                <span className="theory-chapter-badge">Шпаргалка</span>
+                <h2 className="theory-chapter-title">Главные конструкции Lektion {lesson.id}</h2>
               </div>
-              <TheoryBlocksRenderer section={section} />
+              <ArticleCheatsheet cheatsheet={lesson.cheatsheet} />
             </section>
-          ))}
+          )}
         </article>
       </main>
     </div>

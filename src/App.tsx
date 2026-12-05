@@ -4,6 +4,8 @@ import { GlobalShell } from './components/GlobalShell';
 import { HomeView } from './components/HomeView';
 import { LessonTheoryView } from './components/LessonTheoryView';
 import { LessonView } from './components/LessonView';
+import { LessonWordsSessionView } from './components/LessonWordsSessionView';
+import { LessonWordsView } from './components/LessonWordsView';
 import { PracticeHubView } from './components/PracticeHubView';
 import { SettingsSheet } from './components/SettingsSheet';
 import { StepRunnerView } from './components/StepRunnerView';
@@ -26,20 +28,24 @@ import {
   navigateToRoute,
   parseHashRoute,
   type PrimaryTab,
+  type WordsScope,
 } from './utils/router';
 import { stopSpeaking } from './utils/speech';
 import { computeDeckStats, getStudyDayKey } from './utils/srs';
 import {
   computeStreak,
+  hasStorageWriteError,
   loadStorageState,
   markExerciseCompleted,
-  markExerciseMistake,
+  markLessonWordStatus,
   markPracticeCompleted,
   markPracticeMistake,
   markStepCompleted,
   resetCardsSrs,
+  resetLessonWords,
   resetPracticeProgress,
   setActiveLesson,
+  STORAGE_KEY_V5,
   updateCardSrs,
   updateSettings,
 } from './utils/storage';
@@ -50,8 +56,10 @@ export function App() {
   const [availableLessons, setAvailableLessons] = useState<Record<number, LessonData>>({});
   const [failedLessonIds, setFailedLessonIds] = useState<number[]>([]);
   const [storage, setStorage] = useState<AppStorageState>(() => loadStorageState());
+  const [storageError, setStorageError] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [pwaUpdateReady, setPwaUpdateReady] = useState(false);
   const [dayTick, setDayTick] = useState(0);
 
   const loadData = useCallback(async (forceRefresh = false) => {
@@ -60,6 +68,9 @@ export function App() {
     try {
       const idx = await fetchLessonsIndex();
       const { loaded, failedIds } = await fetchAllAvailableLessons(idx);
+      if (loaded.length === 0) {
+        throw new Error('Не удалось загрузить ни одной лекции. Проверь сеть и попробуй снова.');
+      }
       const map: Record<number, LessonData> = {};
       for (const lesson of loaded) {
         map[lesson.id] = lesson;
@@ -86,7 +97,23 @@ export function App() {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  // Keep calendar day, streak, and daily word queue fresh on resume / focus / midnight
+  // Listen for PWA update events & cross-tab storage sync
+  useEffect(() => {
+    const onPwaUpdate = () => setPwaUpdateReady(true);
+    const onStorageSync = (e: StorageEvent) => {
+      if (e.key === STORAGE_KEY_V5) {
+        setStorage(loadStorageState());
+      }
+    };
+    window.addEventListener('pwa:update-available', onPwaUpdate);
+    window.addEventListener('storage', onStorageSync);
+    return () => {
+      window.removeEventListener('pwa:update-available', onPwaUpdate);
+      window.removeEventListener('storage', onStorageSync);
+    };
+  }, []);
+
+  // Keep calendar day, greeting, streak, and daily word queue fresh on resume / midnight
   useEffect(() => {
     let lastKey = getStudyDayKey();
     const checkDayRollover = () => {
@@ -101,19 +128,21 @@ export function App() {
     };
     window.addEventListener('focus', checkDayRollover);
     document.addEventListener('visibilitychange', onVisibility);
-    const interval = window.setInterval(() => {
-      const curKey = getStudyDayKey();
-      if (curKey !== lastKey) {
-        lastKey = curKey;
-        setDayTick((t) => t + 1);
-      }
-    }, 60_000);
+    const interval = window.setInterval(checkDayRollover, 60_000);
 
     return () => {
       window.removeEventListener('focus', checkDayRollover);
       document.removeEventListener('visibilitychange', onVisibility);
       window.clearInterval(interval);
     };
+  }, []);
+
+  const updateStorage = useCallback((updater: (prev: AppStorageState) => AppStorageState) => {
+    setStorage((prev) => {
+      const next = updater(prev);
+      setStorageError(hasStorageWriteError());
+      return next;
+    });
   }, []);
 
   const sortedAvailableLessons = useMemo(
@@ -146,41 +175,41 @@ export function App() {
   );
 
   const activeLesson: LessonData | undefined = useMemo(() => {
-    if (availableLessons[storage.activeLessonId]) {
+    if (storage.activeLessonId !== null && availableLessons[storage.activeLessonId]) {
       return availableLessons[storage.activeLessonId];
     }
     return sortedAvailableLessons[0];
   }, [availableLessons, storage.activeLessonId, sortedAvailableLessons]);
 
-  const wordsSessionLessonId = route.view === 'words-session' ? route.lessonId : undefined;
-  const wordsSessionCards = useMemo(
-    () =>
-      wordsSessionLessonId
-        ? globalCards.filter((c) => c.lessonId === wordsSessionLessonId)
-        : globalCards,
-    [globalCards, wordsSessionLessonId]
-  );
+  const wordsSessionScope: WordsScope =
+    route.view === 'words-session' ? route.scope : 'all';
 
-  const go = (next: AppRoute, replace = false) => {
+  const wordsSessionCards = useMemo(() => {
+    if (wordsSessionScope === 'all') return globalCards;
+    if (wordsSessionScope === 'A1.1' || wordsSessionScope === 'A1.2') {
+      return globalCards.filter((c) => c.lessonLevel === wordsSessionScope);
+    }
+    return globalCards.filter((c) => c.lessonId === wordsSessionScope);
+  }, [globalCards, wordsSessionScope]);
+
+  const go = useCallback((next: AppRoute, replace = false) => {
     stopSpeaking();
     navigateToRoute(next, { replace });
     setRoute(next);
     window.scrollTo({ top: 0 });
-  };
+  }, []);
 
-  const rememberLesson = (lessonId: number) => {
-    setStorage((prev) =>
-      prev.activeLessonId === lessonId ? prev : setActiveLesson(prev, lessonId)
-    );
-  };
+  const rememberLesson = useCallback(
+    (lessonId: number) => {
+      updateStorage((prev) =>
+        prev.activeLessonId === lessonId ? prev : setActiveLesson(prev, lessonId)
+      );
+    },
+    [updateStorage]
+  );
 
-  const handleGoHome = () => {
-    go({ view: 'tab', tab: 'home' });
-  };
-
-  const handleSelectTab = (tab: PrimaryTab) => {
-    go({ view: 'tab', tab });
-  };
+  const handleGoHome = () => go({ view: 'tab', tab: 'home' });
+  const handleSelectTab = (tab: PrimaryTab) => go({ view: 'tab', tab });
 
   const handleOpenLesson = (lessonId: number) => {
     rememberLesson(lessonId);
@@ -193,15 +222,24 @@ export function App() {
   };
 
   const handleReviewCard = (cardId: string, nextState: SrsState, isNewCard: boolean) => {
-    setStorage((prev) => updateCardSrs(prev, cardId, nextState, isNewCard));
+    updateStorage((prev) => updateCardSrs(prev, cardId, nextState, isNewCard));
   };
 
   const handleResetCards = (cardIds: string[]) => {
-    setStorage((prev) => resetCardsSrs(prev, cardIds));
+    updateStorage((prev) => resetCardsSrs(prev, cardIds));
   };
 
   const handleUpdateSettings = (partial: Partial<AppSettings>) => {
-    setStorage((prev) => updateSettings(prev, partial));
+    updateStorage((prev) => updateSettings(prev, partial));
+  };
+
+  const handleApplyPwaUpdate = () => {
+    clearLoaderCaches();
+    if (window.__applyPwaUpdate) {
+      void window.__applyPwaUpdate();
+    } else {
+      window.location.reload();
+    }
   };
 
   if (error) {
@@ -231,7 +269,25 @@ export function App() {
     );
   }
 
-  // --- LEVEL 3: FOCUS SESSIONS (No bottom tabbar, distraction-free) ---
+  const topBanners = (
+    <>
+      {pwaUpdateReady && (
+        <div className="system-banner">
+          <span>Доступна обновлённая версия курса.</span>
+          <button type="button" className="btn-banner-action" onClick={handleApplyPwaUpdate}>
+            Обновить
+          </button>
+        </div>
+      )}
+      {storageError && (
+        <div className="retry-banner" role="alert">
+          <span>Не удалось сохранить прогресс в память браузера (возможно, включён приватный режим).</span>
+        </div>
+      )}
+    </>
+  );
+
+  // --- LEVEL 3: FOCUS SESSIONS ---
   if (route.view === 'step') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
     const step = lesson.steps.find((s) => s.id === route.stepId) ?? lesson.steps[0];
@@ -244,13 +300,11 @@ export function App() {
           step={step}
           onClose={() => go({ view: 'lesson', lessonId: lesson.id })}
           onCompleteExercise={(exId) =>
-            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId))
+            updateStorage((prev) => markExerciseCompleted(prev, lesson.id, exId))
           }
-          onMistakeExercise={(exId) =>
-            setStorage((prev) => markExerciseMistake(prev, lesson.id, exId))
-          }
+          onMistakeExercise={() => {}}
           onCompleteStep={(stepId) =>
-            setStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
+            updateStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
           }
           onStartNextStep={(nextId) => go({ view: 'step', lessonId: lesson.id, stepId: nextId })}
         />
@@ -259,26 +313,61 @@ export function App() {
   }
 
   if (route.view === 'practice-session') {
-    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    const isGlobal = !route.lessonId;
+    const lesson = (route.lessonId && availableLessons[route.lessonId]) || activeLesson;
     const prog = storage.lessonProgress[lesson.id];
     const runnerMode = route.mode === 'mistakes' ? 'practice-mistakes' : 'practice';
     return (
       <div className="app-shell">
         <StepRunnerView
-          key={`practice-${lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
+          key={`practice-${isGlobal ? 'all' : lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
           lesson={lesson}
+          allLessons={isGlobal ? sortedAvailableLessons : undefined}
+          lessonProgress={isGlobal ? storage.lessonProgress : undefined}
           mode={runnerMode}
           practiceTopicId={route.topicId}
           practiceCompletedIds={prog?.practiceCompletedIds ?? []}
           practiceMistakenIds={prog?.practiceMistakenIds ?? []}
-          onClose={() => go({ view: 'tab', tab: 'practice', lessonId: lesson.id })}
-          onCompleteExercise={(exId, opts) =>
-            setStorage((prev) => markPracticeCompleted(prev, lesson.id, exId, opts))
+          onClose={() =>
+            go({
+              view: 'tab',
+              tab: 'practice',
+              lessonId: isGlobal ? undefined : lesson.id,
+            })
           }
-          onMistakeExercise={(exId) =>
-            setStorage((prev) => markPracticeMistake(prev, lesson.id, exId))
+          onCompleteExercise={(exId, opts) =>
+            updateStorage((prev) =>
+              markPracticeCompleted(prev, opts?.lessonId ?? lesson.id, exId, opts)
+            )
+          }
+          onMistakeExercise={(exId, targetLessonId) =>
+            updateStorage((prev) =>
+              markPracticeMistake(prev, targetLessonId ?? lesson.id, exId)
+            )
           }
           onCompleteStep={() => {}}
+        />
+      </div>
+    );
+  }
+
+  if (route.view === 'lesson-words-session') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    const knownWordIds = storage.lessonProgress[lesson.id]?.knownWordIds ?? [];
+    return (
+      <div className="app-shell">
+        <LessonWordsSessionView
+          key={`lwords-${lesson.id}-${route.mode}`}
+          lesson={lesson}
+          initialMode={route.mode}
+          knownWordIds={knownWordIds}
+          settings={storage.settings}
+          onClose={() => go({ view: 'lesson-words', lessonId: lesson.id })}
+          onMarkWord={(cardId, known) =>
+            updateStorage((prev) => markLessonWordStatus(prev, lesson.id, cardId, known))
+          }
+          onResetLessonWords={() => updateStorage((prev) => resetLessonWords(prev, lesson.id))}
+          onUpdateSettings={handleUpdateSettings}
         />
       </div>
     );
@@ -288,9 +377,9 @@ export function App() {
     return (
       <div className="app-shell">
         <FlashcardSessionView
-          key={`words-${route.mode ?? 'review'}-${route.lessonId ?? 'all'}`}
+          key={`words-${route.mode}-${String(route.scope)}`}
           cards={wordsSessionCards}
-          initialMode={route.mode ?? 'review'}
+          initialMode={route.mode}
           srsCards={storage.srsCards}
           introducedTodayIds={introducedTodayIds}
           settings={storage.settings}
@@ -304,7 +393,7 @@ export function App() {
     );
   }
 
-  // --- LEVEL 2: INSIDE A LESSON (Back button to Home, no bottom tabbar) ---
+  // --- LEVEL 2: INSIDE A LESSON ---
   if (route.view === 'lesson-theory') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
     return (
@@ -312,6 +401,27 @@ export function App() {
         <LessonTheoryView
           lesson={lesson}
           onBack={() => go({ view: 'lesson', lessonId: lesson.id })}
+        />
+      </div>
+    );
+  }
+
+  if (route.view === 'lesson-words') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    const knownWordIds = storage.lessonProgress[lesson.id]?.knownWordIds ?? [];
+    return (
+      <div className="app-shell">
+        <LessonWordsView
+          lesson={lesson}
+          knownWordIds={knownWordIds}
+          onBack={() => go({ view: 'lesson', lessonId: lesson.id })}
+          onStartStudy={() =>
+            go({ view: 'lesson-words-session', lessonId: lesson.id, mode: 'study' })
+          }
+          onStartBrowse={() =>
+            go({ view: 'lesson-words-session', lessonId: lesson.id, mode: 'browse' })
+          }
+          onResetLessonWords={() => updateStorage((prev) => resetLessonWords(prev, lesson.id))}
         />
       </div>
     );
@@ -336,17 +446,16 @@ export function App() {
           onOpenPractice={() => handleOpenPracticeTab(lesson.id)}
           onOpenLessonWords={() => {
             rememberLesson(lesson.id);
-            go({ view: 'words-session', mode: 'review', lessonId: lesson.id });
+            go({ view: 'lesson-words', lessonId: lesson.id });
           }}
         />
       </div>
     );
   }
 
-  // --- LEVEL 1: PRIMARY 3-TAB SHELL (Главная / Слова / Практика) ---
+  // --- LEVEL 1: PRIMARY 3-TAB SHELL ---
   const activeTab: PrimaryTab = route.tab;
-  const practiceLesson =
-    (route.lessonId && availableLessons[route.lessonId]) || activeLesson;
+  const practiceLesson = route.lessonId ? availableLessons[route.lessonId] : undefined;
 
   return (
     <div className="app-shell">
@@ -362,6 +471,8 @@ export function App() {
         }}
         onOpenSettings={() => setSettingsOpen(true)}
       >
+        {topBanners}
+
         {activeTab === 'home' && (
           <HomeView
             index={index}
@@ -387,7 +498,7 @@ export function App() {
             introducedTodayIds={introducedTodayIds}
             settings={storage.settings}
             dayTick={dayTick}
-            onStartWords={(mode, lessonId) => go({ view: 'words-session', mode, lessonId })}
+            onStartWords={(mode, scope) => go({ view: 'words-session', mode, scope })}
           />
         )}
 
@@ -397,11 +508,11 @@ export function App() {
             selectedLesson={practiceLesson}
             storage={storage}
             onSelectLesson={(lessonId) => {
-              rememberLesson(lessonId);
+              if (lessonId) rememberLesson(lessonId);
               go({ view: 'tab', tab: 'practice', lessonId }, true);
             }}
             onStartAllPractice={(lessonId) => {
-              rememberLesson(lessonId);
+              if (lessonId) rememberLesson(lessonId);
               go({ view: 'practice-session', lessonId, mode: 'all' });
             }}
             onStartTopicPractice={(lessonId, topicId) => {
@@ -409,11 +520,11 @@ export function App() {
               go({ view: 'practice-session', lessonId, mode: 'all', topicId });
             }}
             onStartMistakes={(lessonId) => {
-              rememberLesson(lessonId);
+              if (lessonId) rememberLesson(lessonId);
               go({ view: 'practice-session', lessonId, mode: 'mistakes' });
             }}
             onResetPractice={(lessonId) =>
-              setStorage((prev) => resetPracticeProgress(prev, lessonId))
+              updateStorage((prev) => resetPracticeProgress(prev, lessonId))
             }
           />
         )}

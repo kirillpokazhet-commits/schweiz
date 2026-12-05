@@ -1,13 +1,15 @@
 {
-  "name": "schritte-plus-neu-a12-ch",
+  "name": "schritte-plus-neu-a1-ch",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate-data": "node scripts/validate-data.mjs",
+    "verify": "node scripts/verify-app.mjs",
+    "check": "npm run validate-data && npm run build && npm run verify",
     "deploy": "node scripts/deploy-gh-pages.mjs"
   },
   "dependencies": {

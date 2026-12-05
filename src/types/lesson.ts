@@ -1,12 +1,29 @@
 export type LessonStatus = 'available' | 'soon';
 
+export type LessonIconKey =
+  | 'hand-waving'
+  | 'users'
+  | 'shopping-bag'
+  | 'armchair'
+  | 'clock'
+  | 'mountains'
+  | 'backpack'
+  | 'briefcase'
+  | 'buildings'
+  | 'first-aid'
+  | 'train'
+  | 'bank'
+  | 'tshirt'
+  | 'confetti'
+  | 'book';
+
 export interface LessonMeta {
   id: number;
   level: 'A1.1' | 'A1.2';
+  icon?: LessonIconKey;
   titleDe: string;
   titleRu: string;
   subtitleRu: string;
-  accent?: string;
   coverImage?: string;
   coverPosition?: string;
   goalsRu?: string[];
@@ -20,60 +37,28 @@ export interface LessonsIndex {
   lessons: LessonMeta[];
 }
 
-export type TheoryBlock =
-  | {
-      type: 'paragraph';
-      text: string;
-    }
-  | {
-      type: 'callout';
-      variant: 'tip' | 'swiss' | 'rule';
-      title: string;
-      text: string;
-    }
-  | {
-      type: 'table';
-      caption?: string;
-      headers: string[];
-      rows: string[][];
-    }
-  | {
-      type: 'cards';
-      caption?: string;
-      items: {
-        title: string;
-        badge?: string;
-        subtitle?: string;
-        lines: string[];
-      }[];
-    }
-  | {
-      type: 'examples';
-      items: {
-        de: string;
-        ru: string;
-        note?: string;
-      }[];
-    }
-  | {
-      type: 'cheatsheet';
-      title: string;
-      intro?: string;
-      items: {
-        de: string;
-        ru: string;
-      }[];
-    };
+export interface InsightTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
 
-export interface TheorySection {
-  id: string;
-  badge: string;
+export interface InsightCompareCard {
   title: string;
-  blocks: TheoryBlock[];
+  badge?: string;
+  subtitle?: string;
+  lines: string[];
+}
+
+export interface InsightExample {
+  de: string;
+  ru: string;
+  note?: string;
 }
 
 /**
- * Rich, clear, human-friendly theory screen inside a guided step.
+ * Single source of truth for theory screens (used in guided Steps, full Lesson Theory reader,
+ * and contextual "?" cheat-sheet).
  */
 export interface StepInsight {
   id: string;
@@ -81,25 +66,21 @@ export interface StepInsight {
   badge: string;
   title: string;
   body: string;
-  table?: {
-    caption?: string;
-    headers: string[];
-    rows: string[][];
-  };
-  cards?: {
-    title: string;
-    badge?: string;
-    subtitle?: string;
-    lines: string[];
-  }[];
+  table?: InsightTable;
+  cards?: InsightCompareCard[];
   tip?: {
     title: string;
     text: string;
   };
-  examples?: {
+  examples?: InsightExample[];
+}
+
+export interface LessonCheatsheet {
+  title: string;
+  intro?: string;
+  items: {
     de: string;
     ru: string;
-    note?: string;
   }[];
 }
 
@@ -114,7 +95,6 @@ export interface LearningStep {
   title: string;
   subtitle: string;
   minutes: number;
-  theorySectionId: string;
   isTest?: boolean;
   items: StepItemRef[];
 }
@@ -124,7 +104,8 @@ export interface PracticeTopic {
   badge: string;
   title: string;
   subtitle: string;
-  theorySectionId: string;
+  /** Maps directly to a LearningStep so "?" cheat-sheet opens its full insights */
+  stepId: string;
 }
 
 interface ExerciseBase {
@@ -133,6 +114,7 @@ interface ExerciseBase {
   practiceTopicId?: string;
   topic: string;
   explanationRu: string;
+  allowEszettInDistractors?: boolean;
 }
 
 export interface ChoiceExercise extends ExerciseBase {
@@ -190,40 +172,38 @@ export type Exercise =
   | MatchExercise;
 
 export type Article = 'der' | 'die' | 'das' | 'die (Pl.)';
+export type CardSection = 'Foto' | 'A' | 'B' | 'C' | 'D' | 'E';
+export type PartOfSpeech = 'noun' | 'verb' | 'adj' | 'adv' | 'prep' | 'pron' | 'phrase';
 
 export interface Flashcard {
   id: string;
-  section?: string;
-  article?: Article | null;
+  section: CardSection;
+  article: Article | null;
   word: string;
   wordNote?: string;
-  partOfSpeech: 'noun' | 'verb' | 'adj' | 'adv' | 'phrase';
+  partOfSpeech: PartOfSpeech;
   isSwiss?: boolean;
   translationRu: string;
   exampleDe: string;
   exampleRu: string;
 }
 
-export interface LessonData {
+/** Raw JSON stored in data/lessons/lesson-XX.json (no duplicated catalog metadata). */
+export interface LessonPayload {
   id: number;
-  level: 'A1.1' | 'A1.2';
-  titleDe: string;
-  titleRu: string;
-  subtitleRu: string;
-  accent?: string;
-  coverImage?: string;
-  coverPosition?: string;
-  goalsRu?: string[];
-  theory: TheorySection[];
   insights: StepInsight[];
+  cheatsheet: LessonCheatsheet;
   steps: LearningStep[];
-  /** Exercises used for quick reinforcement inside guided theory steps */
+  /** Quick reinforcement exercises embedded inside guided theory steps */
   exercises: Exercise[];
   /** Dedicated full lesson practice bank (>= 50 unique exercises, percent-based) */
   practiceTopics: PracticeTopic[];
   practiceExercises: Exercise[];
   cards: Flashcard[];
 }
+
+/** Merged runtime LessonData (index.json metadata + lesson-XX.json payload). */
+export type LessonData = LessonMeta & LessonPayload;
 
 export type SrsRating = 'again' | 'hard' | 'good' | 'easy';
 
@@ -237,7 +217,6 @@ export interface SrsState {
 }
 
 export interface DayActivity {
-  exercises: number;
   practice: number;
   cards: number;
   steps: number;
@@ -245,10 +224,11 @@ export interface DayActivity {
 
 export interface LessonProgress {
   completedExerciseIds: string[];
-  mistakenExerciseIds: string[];
   completedStepIds: string[];
   practiceCompletedIds: string[];
   practiceMistakenIds: string[];
+  /** Independent per-lesson word mastery (completely decoupled from Global Anki SRS) */
+  knownWordIds: string[];
 }
 
 export interface AppSettings {
@@ -258,11 +238,12 @@ export interface AppSettings {
 }
 
 export interface AppStorageState {
-  version: 4;
-  activeLessonId: number;
+  version: 5;
+  activeLessonId: number | null;
   lessonProgress: Record<number, LessonProgress>;
+  /** Global Anki spaced-repetition state (strictly independent from lesson word study) */
   srsCards: Record<string, SrsState>;
-  /** Calendar day key (YYYY-MM-DD, local midnight) -> newly introduced card IDs */
+  /** Calendar day key (YYYY-MM-DD, local midnight) -> newly introduced Global Anki card IDs */
   dailyNewLog: Record<string, string[]>;
   /** Calendar day key (YYYY-MM-DD, local midnight) -> daily study activity */
   activityLog: Record<string, DayActivity>;

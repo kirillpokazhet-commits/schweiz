@@ -5,90 +5,118 @@
     {
       "id": 1,
       "level": "A1.1",
+      "icon": "hand-waving",
       "titleDe": "Guten Tag. Mein Name ist …",
       "titleRu": "Знакомство и приветствие",
       "subtitleRu": "Приветствия, представление, алфавит, числа до 20 и глагол sein",
-      "accent": "teal",
+      "goalsRu": [
+        "Знакомиться, приветствовать и представляться на ты и на Вы",
+        "Называть страну, языки и считать до 20"
+      ],
       "status": "soon"
     },
     {
       "id": 2,
       "level": "A1.1",
+      "icon": "users",
       "titleDe": "Meine Familie",
       "titleRu": "Моя семья",
       "subtitleRu": "Семья, числа до 100, притяжательные артикли и отрицание kein",
-      "accent": "amber",
+      "goalsRu": [
+        "Рассказывать о семье и возрасте",
+        "Использовать притяжательные артикли (mein/dein) и отрицание kein"
+      ],
       "status": "soon"
     },
     {
       "id": 3,
       "level": "A1.1",
+      "icon": "shopping-bag",
       "titleDe": "Einkaufen",
       "titleRu": "Покупки и продукты",
       "subtitleRu": "Продукты, цены в франках и раппенах, множественное число и Akkusativ",
-      "accent": "emerald",
+      "goalsRu": [
+        "Покупать продукты и понимать цены во франках и раппенах",
+        "Использовать множественное число и Akkusativ"
+      ],
       "status": "soon"
     },
     {
       "id": 4,
       "level": "A1.1",
+      "icon": "armchair",
       "titleDe": "Meine Wohnung",
       "titleRu": "Моя квартира",
       "subtitleRu": "Комнаты, мебель, прилагательные и объявления об аренде",
-      "accent": "blue",
+      "goalsRu": [
+        "Описывать квартиру, комнаты и мебель",
+        "Понимать объявления об аренде жилья в Швейцарии"
+      ],
       "status": "soon"
     },
     {
       "id": 5,
       "level": "A1.1",
+      "icon": "clock",
       "titleDe": "Mein Tag",
       "titleRu": "Мой день и время",
       "subtitleRu": "Распорядок дня, часы, дни недели и отделяемые приставки",
-      "accent": "violet",
+      "goalsRu": [
+        "Называть время и рассказывать о распорядке дня",
+        "Использовать глаголы с отделяемыми приставками (trennbare Verben)"
+      ],
       "status": "soon"
     },
     {
       "id": 6,
       "level": "A1.1",
+      "icon": "mountains",
       "titleDe": "Freizeit",
       "titleRu": "Свободное время и погода",
       "subtitleRu": "Хобби, погода, киоск, ответ doch и вежливые просьбы",
-      "accent": "rose",
+      "goalsRu": [
+        "Говорить о погоде, хобби и планах на выходные",
+        "Отвечать через ja / nein / doch"
+      ],
       "status": "soon"
     },
     {
       "id": 7,
       "level": "A1.1",
+      "icon": "backpack",
       "titleDe": "Kinder und Schule",
       "titleRu": "Дети и школа",
       "subtitleRu": "Школа в Швейцарии, модальные können / wollen и Perfekt",
-      "accent": "slate",
+      "goalsRu": [
+        "Говорить о школе, умениях и планах (können / wollen)",
+        "Рассказывать о прошедших событиях в Perfekt"
+      ],
       "status": "soon"
     },
     {
       "id": 8,
       "level": "A1.2",
+      "icon": "briefcase",
       "titleDe": "Beruf und Arbeit",
       "titleRu": "Профессия и работа",
       "subtitleRu": "Профессии, vor / seit / für, Präteritum sein и haben, вакансии",
-      "accent": "blue",
       "coverImage": "./photos/l08-beruf.jpg",
       "coverPosition": "center 45%",
       "goalsRu": [
-        "Рассказывать о своей профессии и прошлом опыте",
+        "Рассказывать о своей профессии и прошлом опыте (Präteritum + Perfekt)",
         "Уверенно различать vor, seit, für и длительность без предлога",
         "Понимать швейцарские вакансии (Inserate) и звонить работодателю"
       ],
       "status": "available",
-      "file": "lesson-8.json"
+      "file": "lesson-08.json"
     },
     {
       "id": 9,
       "level": "A1.2",
+      "icon": "buildings",
       "titleDe": "Ämter",
       "titleRu": "Ведомства и документы",
       "subtitleRu": "müssen и dürfen, Imperativ, безличное man, переспросы и документы",
-      "accent": "blue",
       "coverImage": "./photos/l09-amter.jpg",
       "coverPosition": "center 38%",
       "goalsRu": [
@@ -97,15 +125,15 @@
         "Общаться в швейцарских ведомствах, переспрашивать и понимать документы"
       ],
       "status": "available",
-      "file": "lesson-9.json"
+      "file": "lesson-09.json"
     },
     {
       "id": 10,
       "level": "A1.2",
+      "icon": "first-aid",
       "titleDe": "Gesundheit, Krankheit und Unfall",
       "titleRu": "Здоровье и болезни",
       "subtitleRu": "Части тела, визит к врачу, инструкции к лекарствам",
-      "accent": "emerald",
       "goalsRu": [
         "Описывать симптомы у врача и в аптеке",
         "Понимать инструкции к лекарствам и советы с sollen"
@@ -115,10 +143,10 @@
     {
       "id": 11,
       "level": "A1.2",
+      "icon": "train",
       "titleDe": "In der Stadt unterwegs",
       "titleRu": "В городе и в дороге",
       "subtitleRu": "Ориентация в городе, транспорт, предлоги места",
-      "accent": "violet",
       "goalsRu": [
         "Спрашивать и объяснять дорогу в городе",
         "Использовать предлоги места (mit, zu, bei, neben, hinter)"
@@ -128,10 +156,10 @@
     {
       "id": 12,
       "level": "A1.2",
+      "icon": "bank",
       "titleDe": "Kundenservice",
       "titleRu": "Клиентский сервис",
       "subtitleRu": "Банк, услуги, вежливые просьбы и предложения",
-      "accent": "amber",
       "goalsRu": [
         "Решать бытовые вопросы в банке и сервисах",
         "Формулировать вежливые просьбы с könnten / würden"
@@ -141,10 +169,10 @@
     {
       "id": 13,
       "level": "A1.2",
+      "icon": "tshirt",
       "titleDe": "Neue Kleider",
       "titleRu": "Новая одежда",
       "subtitleRu": "Покупка одежды, цвета, размеры и скидки",
-      "accent": "rose",
       "goalsRu": [
         "Выбирать одежду, обсуждать размер, цвет и скидки",
         "Использовать указательные артикли dieser / welcher"
@@ -154,10 +182,10 @@
     {
       "id": 14,
       "level": "A1.2",
+      "icon": "confetti",
       "titleDe": "Feste",
       "titleRu": "Праздники",
       "subtitleRu": "Приглашения, поздравления, мероприятия",
-      "accent": "teal",
       "goalsRu": [
         "Писать приглашения и поздравления на праздники",
         "Использовать порядковые числительные и даты"

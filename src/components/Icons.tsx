@@ -19,7 +19,6 @@ import {
   CheckSquareOffset,
   Circle,
   Clock,
-  Compass,
   Confetti,
   DownloadSimple,
   Eye,
@@ -39,7 +38,6 @@ import {
   SlidersHorizontal,
   SpeakerHigh,
   Train,
-  Trophy,
   TShirt,
   UploadSimple,
   UsersThree,
@@ -48,15 +46,12 @@ import {
   XCircle,
   type IconWeight,
 } from '@phosphor-icons/react';
+import type { LessonIconKey } from '../types/lesson';
 
 export const ICON_WEIGHT: IconWeight = 'regular';
 
 export function IconHome({ active = false }: { active?: boolean }) {
   return <House size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
-}
-
-export function IconCourse({ active = false }: { active?: boolean }) {
-  return <Compass size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconCards({ active = false }: { active?: boolean }) {
@@ -70,19 +65,19 @@ export function IconPractice({ active = false }: { active?: boolean }) {
 }
 
 export function IconGuide({ active = false }: { active?: boolean }) {
-  return <BookOpen size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
+  return <BookOpen size={20} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconFlame({ active = false }: { active?: boolean }) {
   return <Flame size={17} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
-export function IconPlay({ size = 18 }: { size?: number }) {
+export function IconPlay({ size = 16 }: { size?: number }) {
   return <Play size={size} weight="fill" aria-hidden="true" />;
 }
 
 export function IconArrowLeft() {
-  return <CaretLeft size={22} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <CaretLeft size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconChevronLeft() {
@@ -110,47 +105,39 @@ export function IconReset() {
 }
 
 export function IconCircleOutline() {
-  return <Circle size={22} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <Circle size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconCheckCircle() {
-  return <CheckCircle size={22} weight="fill" aria-hidden="true" />;
+  return <CheckCircle size={20} weight="fill" aria-hidden="true" />;
 }
 
 export function IconXCircle() {
-  return <XCircle size={22} weight="fill" aria-hidden="true" />;
+  return <XCircle size={20} weight="fill" aria-hidden="true" />;
 }
 
-export function IconCheck({ size = 16 }: { size?: number }) {
+export function IconCheck({ size = 15 }: { size?: number }) {
   return <Check size={size} weight="bold" aria-hidden="true" />;
 }
 
-export function IconTrophy({ size = 36 }: { size?: number }) {
-  return <Trophy size={size} weight="fill" aria-hidden="true" />;
-}
-
-export function IconDoneCheck({ size = 36 }: { size?: number }) {
-  return <CheckCircle size={size} weight="fill" aria-hidden="true" />;
-}
-
-export function IconSpeaker({ size = 20 }: { size?: number }) {
+export function IconSpeaker({ size = 19 }: { size?: number }) {
   return <SpeakerHigh size={size} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconSettings() {
-  return <SlidersHorizontal size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <SlidersHorizontal size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconClose() {
-  return <X size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <X size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconQuestion() {
-  return <Question size={21} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <Question size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconLightbulb() {
-  return <Lightbulb size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <Lightbulb size={17} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconChat() {
@@ -158,11 +145,7 @@ export function IconChat() {
 }
 
 export function IconExam() {
-  return <GraduationCap size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
-}
-
-export function IconBriefcase() {
-  return <Briefcase size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <GraduationCap size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconSearch() {
@@ -170,70 +153,76 @@ export function IconSearch() {
 }
 
 export function IconSwap() {
-  return <ArrowsLeftRight size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <ArrowsLeftRight size={17} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconEye({ hidden = false }: { hidden?: boolean }) {
   return hidden ? (
-    <EyeSlash size={18} weight={ICON_WEIGHT} aria-hidden="true" />
+    <EyeSlash size={17} weight={ICON_WEIGHT} aria-hidden="true" />
   ) : (
-    <Eye size={18} weight={ICON_WEIGHT} aria-hidden="true" />
+    <Eye size={17} weight={ICON_WEIGHT} aria-hidden="true" />
   );
 }
 
 export function IconDownload() {
-  return <DownloadSimple size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <DownloadSimple size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconUpload() {
-  return <UploadSimple size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <UploadSimple size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconWarning() {
-  return <WarningCircle size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <WarningCircle size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconLock() {
   return <LockSimple size={14} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
-export function LessonTopicIcon({ lessonId, size = 19 }: { lessonId: number; size?: number }) {
+export function LessonTopicIcon({
+  icon = 'book',
+  size = 19,
+}: {
+  icon?: LessonIconKey;
+  size?: number;
+}) {
   const props = { size, weight: ICON_WEIGHT, 'aria-hidden': true as const };
-  switch (lessonId) {
-    case 1:
+  switch (icon) {
+    case 'hand-waving':
       return <HandWaving {...props} />;
-    case 2:
+    case 'users':
       return <UsersThree {...props} />;
-    case 3:
+    case 'shopping-bag':
       return <ShoppingBag {...props} />;
-    case 4:
+    case 'armchair':
       return <Armchair {...props} />;
-    case 5:
+    case 'clock':
       return <Clock {...props} />;
-    case 6:
+    case 'mountains':
       return <Mountains {...props} />;
-    case 7:
+    case 'backpack':
       return <Backpack {...props} />;
-    case 8:
+    case 'briefcase':
       return <Briefcase {...props} />;
-    case 9:
+    case 'buildings':
       return <Buildings {...props} />;
-    case 10:
+    case 'first-aid':
       return <FirstAidKit {...props} />;
-    case 11:
+    case 'train':
       return <Train {...props} />;
-    case 12:
+    case 'bank':
       return <Bank {...props} />;
-    case 13:
+    case 'tshirt':
       return <TShirt {...props} />;
-    case 14:
+    case 'confetti':
       return <Confetti {...props} />;
     default:
       return <BookOpen {...props} />;
   }
 }
 
-export function SwissFlagBadge({ size = 16 }: { size?: number }) {
+export function SwissFlagBadge({ size = 15 }: { size?: number }) {
   return (
     <svg
       width={size}

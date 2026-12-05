@@ -2,8 +2,8 @@ import { SwissFlagBadge } from './Icons';
 
 export function ProgressRing({
   percent,
-  size = 56,
-  strokeWidth = 5,
+  size = 54,
+  strokeWidth = 4.5,
   darkBg = false,
   glass = false,
 }: {
@@ -31,7 +31,7 @@ export function ProgressRing({
           cy={size / 2}
           r={r}
           fill="none"
-          stroke={isLightText ? 'rgba(255,255,255,0.26)' : '#E5E7EB'}
+          stroke={isLightText ? 'rgba(255,255,255,0.28)' : '#E5E7EB'}
           strokeWidth={strokeWidth}
         />
         <circle
@@ -39,7 +39,7 @@ export function ProgressRing({
           cy={size / 2}
           r={r}
           fill="none"
-          stroke={isLightText ? '#4ADE80' : '#16A34A'}
+          stroke={isLightText ? '#4ADE80' : '#15803D'}
           strokeWidth={strokeWidth}
           strokeDasharray={circ}
           strokeDashoffset={offset}
@@ -53,31 +53,13 @@ export function ProgressRing({
 }
 
 /**
- * Subtle atmospheric sheen fallback for lessons that do not yet define a cover photo.
- * Kept minimal so it never collides with ProgressRing or text.
- */
-export function BannerArtwork() {
-  return (
-    <svg
-      className="banner-artwork"
-      viewBox="0 0 220 140"
-      fill="none"
-      aria-hidden="true"
-    >
-      <circle cx="192" cy="18" r="72" fill="white" fillOpacity="0.06" />
-      <circle cx="204" cy="128" r="54" fill="white" fillOpacity="0.05" />
-    </svg>
-  );
-}
-
-/**
- * Lush Matterhorn sunset celebration photo used on step, practice, and flashcard victory cards.
+ * Alpine Lake Oeschinensee celebration photo used on step, practice, and flashcard victory cards.
  */
 export function SwissVictoryBanner({ badge = 'Швейцарская вершина' }: { badge?: string }) {
   return (
     <div className="victory-photo-wrap">
       <img
-        src="./photos/swiss-matterhorn.jpg"
+        src="./photos/swiss-oeschinensee.jpg"
         alt=""
         className="victory-photo-img"
         loading="eager"

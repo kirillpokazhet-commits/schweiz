@@ -5,8 +5,6 @@ const DEFAULT_EASE = 2.5;
 
 /**
  * Formats a local Date into YYYY-MM-DD using true local calendar boundaries (00:00).
- * Using true local midnight ensures late-night (00:05) and morning (09:29) of the same
- * calendar date count as ONE day instead of inflating streaks to 2 days.
  */
 export function formatLocalDateKey(date: Date): string {
   const y = date.getFullYear();
@@ -21,7 +19,7 @@ export function getStudyDayKey(now = Date.now()): string {
 
 /**
  * Returns local midnight (00:00:00.000) timestamp `offsetDays` calendar days from `now`.
- * DST-safe because it uses Date(year, month, day + offsetDays) instead of adding 86400000ms.
+ * DST-safe via Date(year, month, day + offsetDays).
  */
 export function getStudyDayStartMs(offsetDays: number, now = Date.now()): number {
   const cur = new Date(now);
@@ -65,7 +63,11 @@ export function previewRatingIntervalDays(
 }
 
 /**
- * Computes the next spaced-repetition state for 4 ratings: again / hard / good / easy.
+ * Standard SM-2 4-rating update:
+ * - again: reset reps, lapse++, ease -0.20, due immediately
+ * - hard:  ease -0.15
+ * - good:  ease unchanged (prevents runaway ease inflation)
+ * - easy:  ease +0.15
  */
 export function reviewCard(
   prev: SrsState | undefined,
@@ -86,7 +88,7 @@ export function reviewCard(
   }
 
   const nextInterval = previewRatingIntervalDays(base, rating);
-  let easeDelta = 0.05;
+  let easeDelta = 0;
   if (rating === 'hard') easeDelta = -0.15;
   if (rating === 'easy') easeDelta = 0.15;
 
@@ -136,6 +138,11 @@ export interface DeckStats {
   nextDueDays: number | null;
 }
 
+/**
+ * Computes Global Anki deck stats.
+ * The daily new-card budget is enforced GLOBALLY across the entire Anki deck
+ * (using total `introducedTodayIds.length`), keeping badge and scoped filters consistent.
+ */
 export function computeDeckStats(
   cards: Pick<Flashcard, 'id'>[],
   srsCards: Record<string, SrsState>,
@@ -153,8 +160,7 @@ export function computeDeckStats(
     now = Date.now(),
   } = options;
 
-  const deckIds = new Set(cards.map((c) => c.id));
-  const introducedInDeckToday = introducedTodayIds.filter((id) => deckIds.has(id)).length;
+  const globalIntroducedToday = introducedTodayIds.length;
 
   let unseenCount = 0;
   let dueReviewCount = 0;
@@ -175,13 +181,16 @@ export function computeDeckStats(
     }
   }
 
-  const allowedNewToday = Math.max(0, dailyNewLimit + extraNewBudget - introducedInDeckToday);
+  const allowedNewToday = Math.max(0, dailyNewLimit + extraNewBudget - globalIntroducedToday);
   const newTodayRemaining = Math.min(unseenCount, allowedNewToday);
 
-  const nextDueDays =
-    earliestFutureDue !== null
-      ? Math.max(1, Math.ceil((earliestFutureDue - now) / DAY_MS))
-      : null;
+  let nextDueDays: number | null = null;
+  if (earliestFutureDue !== null) {
+    const todayMidnight = getStudyDayStartMs(0, now);
+    const dueMidnight = getStudyDayStartMs(0, earliestFutureDue);
+    const diffDays = Math.round((dueMidnight - todayMidnight) / DAY_MS);
+    nextDueDays = Math.max(1, diffDays);
+  }
 
   return {
     total: cards.length,
@@ -207,9 +216,10 @@ export function shuffleItems<T>(items: readonly T[]): T[] {
 }
 
 /**
- * Builds the spaced-repetition queue: due review cards first (oldest due first),
- * followed by up to `newCardLimit` unseen cards. When `shuffle` is enabled,
- * unseen cards are sampled across the deck and the round order is randomized.
+ * Builds the Global Anki queue:
+ * Due review cards ALWAYS come first (oldest due first so overdue items are never buried
+ * behind new cards), followed by up to `newCardLimit` unseen cards (sampled randomly when
+ * `shuffle` is enabled).
  */
 export function buildDueQueue<T extends { id: string }>(
   cards: T[],
@@ -234,44 +244,10 @@ export function buildDueQueue<T extends { id: string }>(
   }
 
   dueReviews.sort((a, b) => a.dueAt - b.dueAt);
+  const orderedDue = dueReviews.map((item) => item.card);
+  const pickedNew = shuffle
+    ? shuffleItems(unseenCards).slice(0, newCardLimit)
+    : unseenCards.slice(0, newCardLimit);
 
-  if (!shuffle) {
-    return [...dueReviews.map((item) => item.card), ...unseenCards.slice(0, newCardLimit)];
-  }
-
-  const pickedNew = shuffleItems(unseenCards).slice(0, newCardLimit);
-  return shuffleItems([...dueReviews.map((item) => item.card), ...pickedNew]);
-}
-
-export interface WordStrengthStats {
-  total: number;
-  strongCount: number;
-  learningCount: number;
-  weakCount: number;
-  newCount: number;
-}
-
-export function computeStrengthStats(
-  cards: Pick<Flashcard, 'id'>[],
-  srsCards: Record<string, SrsState>
-): WordStrengthStats {
-  let strongCount = 0;
-  let learningCount = 0;
-  let weakCount = 0;
-  let newCount = 0;
-
-  for (const card of cards) {
-    const st = srsCards[card.id];
-    if (!st) {
-      newCount++;
-    } else if (st.reps === 0) {
-      weakCount++;
-    } else if (st.reps >= 2 || st.intervalDays >= 4) {
-      strongCount++;
-    } else {
-      learningCount++;
-    }
-  }
-
-  return { total: cards.length, strongCount, learningCount, weakCount, newCount };
+  return [...orderedDue, ...pickedNew];
 }

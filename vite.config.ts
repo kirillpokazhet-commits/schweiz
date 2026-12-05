@@ -4,9 +4,6 @@ import { VitePWA } from 'vite-plugin-pwa';
 import fs from 'node:fs';
 import path from 'node:path';
 
-/**
- * Recursively collects relative file paths inside a directory.
- */
 function walkFiles(dir: string, baseDir = dir): string[] {
   if (!fs.existsSync(dir)) return [];
   const results: string[] = [];
@@ -14,7 +11,7 @@ function walkFiles(dir: string, baseDir = dir): string[] {
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       results.push(...walkFiles(full, baseDir));
-    } else if (entry.isFile()) {
+    } else if (entry.isFile() && !entry.name.endsWith('.schema.json')) {
       results.push(path.relative(baseDir, full).replace(/\\/g, '/'));
     }
   }
@@ -22,9 +19,8 @@ function walkFiles(dir: string, baseDir = dir): string[] {
 }
 
 /**
- * Serves root `data/` in dev mode and emits all files into `dist/data/` during
- * generateBundle so VitePWA / Workbox automatically precaches every lesson JSON
- * with content revisions for true offline support.
+ * Serves root `data/` in dev mode and emits lesson JSONs into `dist/data/` during
+ * generateBundle so Workbox automatically precaches them with content revisions.
  */
 function serveAndEmitDataDir(): Plugin {
   const rootDataDir = path.resolve(__dirname, 'data');
@@ -70,21 +66,22 @@ export default defineConfig({
     react(),
     serveAndEmitDataDir(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       injectRegister: false,
+      includeManifestIcons: false,
       manifestFilename: 'manifest.webmanifest',
       manifest: {
         name: 'Schritte PLUS NEU A1 (Schweiz)',
         short_name: 'Schritte Plus',
         description:
-          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1 (Schweiz): подробная теория простым языком, практика по темам и умное повторение слов.',
+          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1 (Schweiz): понятная теория, практика и слова.',
         lang: 'ru',
         start_url: './',
         scope: './',
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#F5F6F8',
-        theme_color: '#F5F6F8',
+        background_color: '#FFFFFF',
+        theme_color: '#FFFFFF',
         icons: [
           {
             src: './icons/icon-192.png',
@@ -113,10 +110,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2,ico,json,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2,ico,json}'],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
-        skipWaiting: true,
         navigateFallback: 'index.html',
       },
     }),
