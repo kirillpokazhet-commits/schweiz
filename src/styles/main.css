@@ -132,6 +132,9 @@ body {
 
 [lang='de'] {
   overflow-wrap: break-word;
+}
+
+.guide-table [lang='de'] {
   hyphens: auto;
   -webkit-hyphens: auto;
 }
@@ -3363,11 +3366,12 @@ button:disabled {
 }
 
 .card-back-term {
-  font-size: 20px;
-  font-weight: 800;
+  font-size: 19px;
+  font-weight: 700;
   color: var(--text);
-  letter-spacing: -0.02em;
-  line-height: 1.25;
+  letter-spacing: -0.015em;
+  line-height: 1.28;
+  text-wrap: balance;
 }
 
 .study-card-top {
@@ -3426,20 +3430,27 @@ button:disabled {
 }
 
 .card-article-inline {
-  font-size: 20px;
-  font-weight: 600;
-  margin-right: var(--s2);
+  font-size: 1em;
+  font-weight: 500;
+  margin-right: 0.28em;
   color: var(--text-secondary);
 }
 
 .card-word {
   margin: 0;
-  font-size: 28px;
-  font-weight: 800;
-  line-height: 1.2;
+  font-size: clamp(22px, 6.4vw, 28px);
+  font-weight: 700;
+  line-height: 1.22;
   letter-spacing: -0.02em;
   color: var(--text);
   overflow-wrap: break-word;
+}
+
+.flip-face-back .example-card {
+  background: var(--surface-subtle);
+  border: none;
+  border-radius: var(--r-md);
+  padding: 12px 14px;
 }
 
 .card-word-ru {
@@ -4525,8 +4536,7 @@ button:disabled {
 .path-card-title,
 .grouped-topic-title,
 .bridge-title,
-.dict-word,
-.card-back-term {
+.dict-word {
   font-size: var(--fs-title);
   font-weight: 600;
   line-height: var(--lh-snug);
@@ -4580,10 +4590,10 @@ button:disabled {
 }
 
 .card-word {
-  font-size: var(--fs-display);
+  font-size: clamp(22px, 6.4vw, 28px);
   font-weight: 700;
-  line-height: var(--lh-tight);
-  letter-spacing: -0.025em;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
