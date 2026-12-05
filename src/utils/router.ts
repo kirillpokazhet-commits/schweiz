@@ -3,6 +3,7 @@ export type PrimaryTab = 'home' | 'words' | 'practice';
 export type AppRoute =
   | { view: 'tab'; tab: PrimaryTab; lessonId?: number }
   | { view: 'lesson'; lessonId: number }
+  | { view: 'lesson-theory'; lessonId: number }
   | { view: 'step'; lessonId: number; stepId: string }
   | { view: 'practice-session'; lessonId: number; topicId?: string; mode?: 'all' | 'mistakes' }
   | { view: 'words-session'; lessonId?: number; mode?: 'review' | 'all' };
@@ -30,6 +31,9 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
   if (head === 'lesson' && parts[1]) {
     const lessonId = Number(parts[1]);
     if (Number.isInteger(lessonId) && lessonId > 0) {
+      if (parts[2] === 'theory') {
+        return { view: 'lesson-theory', lessonId };
+      }
       return { view: 'lesson', lessonId };
     }
   }
@@ -74,6 +78,7 @@ export function routeToHash(route: AppRoute): string {
     return `#/${route.tab}`;
   }
   if (route.view === 'lesson') return `#/lesson/${route.lessonId}`;
+  if (route.view === 'lesson-theory') return `#/lesson/${route.lessonId}/theory`;
   if (route.view === 'step') return `#/step/${route.lessonId}/${route.stepId}`;
   if (route.view === 'practice-session') {
     if (route.mode === 'mistakes') return `#/practice-session/${route.lessonId}/mistakes`;

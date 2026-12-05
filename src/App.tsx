@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { FlashcardSessionView } from './components/FlashcardSessionView';
 import { GlobalShell } from './components/GlobalShell';
 import { HomeView } from './components/HomeView';
+import { LessonTheoryView } from './components/LessonTheoryView';
 import { LessonView } from './components/LessonView';
 import { PracticeHubView } from './components/PracticeHubView';
 import { SettingsSheet } from './components/SettingsSheet';
@@ -297,6 +298,18 @@ export function App() {
   }
 
   // --- LEVEL 2: INSIDE A LESSON (Back button to Home, no bottom tabbar) ---
+  if (route.view === 'lesson-theory') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    return (
+      <div className="app-shell">
+        <LessonTheoryView
+          lesson={lesson}
+          onBack={() => go({ view: 'lesson', lessonId: lesson.id })}
+        />
+      </div>
+    );
+  }
+
   if (route.view === 'lesson') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
     return (
@@ -308,6 +321,10 @@ export function App() {
           onStartStep={(stepId) => {
             rememberLesson(lesson.id);
             go({ view: 'step', lessonId: lesson.id, stepId });
+          }}
+          onOpenTheory={() => {
+            rememberLesson(lesson.id);
+            go({ view: 'lesson-theory', lessonId: lesson.id });
           }}
           onOpenPractice={() => handleOpenPracticeTab(lesson.id)}
           onOpenLessonWords={() => {

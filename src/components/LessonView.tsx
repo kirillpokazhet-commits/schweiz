@@ -4,7 +4,9 @@ import {
   IconArrowLeft,
   IconCards,
   IconCheck,
+  IconChevronRight,
   IconExam,
+  IconGuide,
   IconPlay,
   IconPractice,
 } from './Icons';
@@ -14,6 +16,7 @@ interface LessonViewProps {
   storage: AppStorageState;
   onBack: () => void;
   onStartStep: (stepId: string) => void;
+  onOpenTheory: () => void;
   onOpenPractice: () => void;
   onOpenLessonWords: () => void;
 }
@@ -34,6 +37,7 @@ export function LessonView({
   storage,
   onBack,
   onStartStep,
+  onOpenTheory,
   onOpenPractice,
   onOpenLessonWords,
 }: LessonViewProps) {
@@ -247,6 +251,17 @@ export function LessonView({
               <div className="bento-mini-sub">Карточки с озвучкой</div>
             </button>
           </section>
+
+          <button type="button" className="bento-theory-link" onClick={onOpenTheory}>
+            <span className="bento-mini-icon slate" aria-hidden="true">
+              <IconGuide />
+            </span>
+            <span className="bento-theory-link-body">
+              <span className="bento-mini-title">Конспект и правила</span>
+              <span className="bento-mini-sub">Вся теория, таблицы и заметки</span>
+            </span>
+            <IconChevronRight />
+          </button>
         </div>
       </main>
     </div>

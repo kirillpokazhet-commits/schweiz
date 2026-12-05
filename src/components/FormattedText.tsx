@@ -1,5 +1,12 @@
 import React from 'react';
 
+const CYRILLIC_RE = /[а-яА-ЯёЁ]/;
+const LATIN_RE = /[a-zA-ZäöüÄÖÜß]/;
+
+export function isLikelyGerman(text: string): boolean {
+  return !CYRILLIC_RE.test(text) && LATIN_RE.test(text);
+}
+
 /**
  * Finds the matching closing delimiter (`***`, `**`, or `*`) starting at `from`,
  * safely skipping over backtick code spans (`...`) and nested `**...**` pairs when
@@ -44,7 +51,7 @@ function findClosingDelimiter(text: string, from: number, delim: '***' | '**' | 
  * Single-pass recursive inline parser for `code`, ***bold italic***, **bold**, and *italic*.
  * Handles nested formatting (e.g. *(`als` = «...»)* or *Monat**en***) without leaking raw markers.
  */
-function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
+export function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
   let i = 0;
   let buf = '';
@@ -67,6 +74,7 @@ function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
         nodes.push(
           <code
             key={`${keyPrefix}-c-${seq++}`}
+            lang={isLikelyGerman(codeText) ? 'de' : undefined}
             className={codeText.length <= 24 ? 'inline-chip inline-chip-nowrap' : 'inline-chip'}
           >
             {codeText}
@@ -116,7 +124,12 @@ function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
       if (end !== -1) {
         flush();
         const k = `${keyPrefix}-i-${seq++}`;
-        nodes.push(<em key={k}>{parseInline(text.slice(i + 1, end), k)}</em>);
+        const inner = text.slice(i + 1, end);
+        nodes.push(
+          <em key={k} lang={isLikelyGerman(inner) ? 'de' : undefined}>
+            {parseInline(inner, k)}
+          </em>
+        );
         i = end + 1;
         continue;
       }
@@ -130,27 +143,108 @@ function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
   return nodes;
 }
 
+function stripBalancedOuterItalic(sub: string): string {
+  const trimmed = sub.trim();
+  if (
+    trimmed.startsWith('*') &&
+    !trimmed.startsWith('**') &&
+    trimmed.endsWith('*') &&
+    trimmed.length > 2 &&
+    findClosingDelimiter(trimmed, 1, '*') === trimmed.length - 1
+  ) {
+    return trimmed.slice(1, -1);
+  }
+  return trimmed;
+}
+
+function splitExamplePairs(sub: string): string[] | null {
+  if (!sub.includes(' · ')) return null;
+  const cleanSub = stripBalancedOuterItalic(sub);
+  const parts = cleanSub
+    .split(' · ')
+    .map((p) => p.trim())
+    .filter(Boolean);
+  if (parts.length < 2) return null;
+
+  const hasArrows = cleanSub.includes('→');
+  const hasMultiWordPhrases = parts.some((p) => p.split(/\s+/).length >= 3);
+  if (!hasArrows && !hasMultiWordPhrases) return null;
+
+  return parts;
+}
+
+/**
+ * Renders an example/explanation sub-line uniformly across bullet lists and compare cards,
+ * splitting multi-example strings (`a · b · c`) into crisp separate lines.
+ */
+export function FormattedSubline({
+  text,
+  keyPrefix = 'sub',
+}: {
+  text: string;
+  keyPrefix?: string;
+}) {
+  const pairs = splitExamplePairs(text);
+  if (pairs) {
+    return (
+      <div className="fmt-item-sub-pairs">
+        {pairs.map((part, pIdx) => (
+          <span
+            key={pIdx}
+            className="fmt-ex-pair"
+            lang={isLikelyGerman(part) ? 'de' : undefined}
+          >
+            {parseInline(part, `${keyPrefix}-${pIdx}`)}
+          </span>
+        ))}
+      </div>
+    );
+  }
+
+  const clean = stripBalancedOuterItalic(text);
+  const wasWrappedItalic = clean !== text.trim();
+  if (wasWrappedItalic) {
+    return (
+      <span className="fmt-sub-upright" lang={isLikelyGerman(clean) ? 'de' : undefined}>
+        {parseInline(clean, keyPrefix)}
+      </span>
+    );
+  }
+
+  return <>{parseInline(text, keyPrefix)}</>;
+}
+
 interface BulletItem {
   main: string;
   subLines: string[];
 }
 
 type TextBlock =
+  | { kind: 'heading'; text: string }
   | { kind: 'para'; lines: string[] }
-  | { kind: 'list'; items: BulletItem[] };
+  | { kind: 'list'; ordered: boolean; items: BulletItem[] };
+
+const ORDERED_ITEM_RE = /^\d+\.\s+(.+)$/;
 
 /**
  * Safely renders **bold**, *italic*, ***bold italic***, `inline code` chips,
- * paragraphs separated by blank lines, and semantic bullet lists ("• ")
+ * `## ` subheadings, paragraphs separated by blank lines, and semantic bullet/numbered lists
  * with optional indented sub-lines ("  ...").
  */
 export function FormattedText({ text }: { text: string }) {
   const rawLines = text.split('\n');
-  const hasBullets = rawLines.some((l) => l.trimStart().startsWith('• '));
-  const hasBlankLines = rawLines.some((l) => l.trim() === '');
+  const hasStructuredSyntax = rawLines.some((l) => {
+    const t = l.trimStart();
+    return (
+      t === '' ||
+      t.startsWith('• ') ||
+      t.startsWith('## ') ||
+      ORDERED_ITEM_RE.test(t)
+    );
+  });
 
   // Compact single-block text (e.g. table cells or short 1-2 line labels)
-  if (!hasBullets && !hasBlankLines) {
+  if (!hasStructuredSyntax) {
     if (rawLines.length === 1) {
       return <>{parseInline(rawLines[0])}</>;
     }
@@ -166,13 +260,11 @@ export function FormattedText({ text }: { text: string }) {
     );
   }
 
-  // Group into paragraphs and bullet lists (supporting "  subline" continuations under a bullet)
   const blocks: TextBlock[] = [];
 
   for (const raw of rawLines) {
     const trimmed = raw.trim();
     if (!trimmed) {
-      // Blank line terminates current paragraph; list stays closed on next non-bullet
       const last = blocks[blocks.length - 1];
       if (last && last.kind === 'para') {
         blocks.push({ kind: 'para', lines: [] });
@@ -180,18 +272,35 @@ export function FormattedText({ text }: { text: string }) {
       continue;
     }
 
+    if (trimmed.startsWith('## ')) {
+      blocks.push({ kind: 'heading', text: trimmed.slice(3).trim() });
+      continue;
+    }
+
     if (trimmed.startsWith('• ')) {
       const content = trimmed.slice(2).trim();
       const last = blocks[blocks.length - 1];
-      if (last && last.kind === 'list') {
+      if (last && last.kind === 'list' && !last.ordered) {
         last.items.push({ main: content, subLines: [] });
       } else {
-        blocks.push({ kind: 'list', items: [{ main: content, subLines: [] }] });
+        blocks.push({ kind: 'list', ordered: false, items: [{ main: content, subLines: [] }] });
       }
       continue;
     }
 
-    // Two-space indented subline right after a bullet belongs to that bullet item
+    const orderedMatch = ORDERED_ITEM_RE.exec(trimmed);
+    if (orderedMatch) {
+      const content = orderedMatch[1].trim();
+      const last = blocks[blocks.length - 1];
+      if (last && last.kind === 'list' && last.ordered) {
+        last.items.push({ main: content, subLines: [] });
+      } else {
+        blocks.push({ kind: 'list', ordered: true, items: [{ main: content, subLines: [] }] });
+      }
+      continue;
+    }
+
+    // Two-space indented subline right after a list item belongs to that item
     if (raw.startsWith('  ')) {
       const last = blocks[blocks.length - 1];
       if (last && last.kind === 'list' && last.items.length > 0) {
@@ -208,42 +317,43 @@ export function FormattedText({ text }: { text: string }) {
     }
   }
 
-  const cleanBlocks = blocks.filter((b) => (b.kind === 'para' ? b.lines.length > 0 : b.items.length > 0));
+  const cleanBlocks = blocks.filter((b) =>
+    b.kind === 'para' ? b.lines.length > 0 : b.kind === 'list' ? b.items.length > 0 : Boolean(b.text)
+  );
 
   return (
     <div className="fmt-blocks">
       {cleanBlocks.map((block, bIdx) => {
+        if (block.kind === 'heading') {
+          return (
+            <h3 key={bIdx} className="fmt-subheading">
+              {parseInline(block.text, `h-${bIdx}`)}
+            </h3>
+          );
+        }
+
         if (block.kind === 'list') {
           const hasSubLines = block.items.some((it) => it.subLines.length > 0);
+          const ListTag = block.ordered ? 'ol' : 'ul';
+          const listClass = block.ordered
+            ? 'fmt-list fmt-list-ordered'
+            : hasSubLines
+              ? 'fmt-list fmt-list-points'
+              : 'fmt-list';
+
           return (
-            <ul key={bIdx} className={hasSubLines ? 'fmt-list fmt-list-points' : 'fmt-list'}>
+            <ListTag key={bIdx} className={listClass}>
               {block.items.map((item, iIdx) => (
                 <li key={iIdx} className={hasSubLines ? 'fmt-point-item' : undefined}>
                   <div className="fmt-item-main">{parseInline(item.main, `li-${bIdx}-${iIdx}`)}</div>
-                  {item.subLines.map((sub, sIdx) => {
-                    const hasMiddleDotPairs = sub.includes(' · ') && sub.includes('→');
-                    if (hasMiddleDotPairs) {
-                      const cleanSub = sub.replace(/^\*|\*$/g, '');
-                      const parts = cleanSub.split(' · ');
-                      return (
-                        <div key={sIdx} className="fmt-item-sub fmt-item-sub-pairs">
-                          {parts.map((part, pIdx) => (
-                            <span key={pIdx} className="fmt-ex-pair">
-                              {parseInline(part.trim(), `sub-${bIdx}-${iIdx}-${sIdx}-${pIdx}`)}
-                            </span>
-                          ))}
-                        </div>
-                      );
-                    }
-                    return (
-                      <div key={sIdx} className="fmt-item-sub">
-                        {parseInline(sub, `sub-${bIdx}-${iIdx}-${sIdx}`)}
-                      </div>
-                    );
-                  })}
+                  {item.subLines.map((sub, sIdx) => (
+                    <div key={sIdx} className="fmt-item-sub">
+                      <FormattedSubline text={sub} keyPrefix={`sub-${bIdx}-${iIdx}-${sIdx}`} />
+                    </div>
+                  ))}
                 </li>
               ))}
-            </ul>
+            </ListTag>
           );
         }
 

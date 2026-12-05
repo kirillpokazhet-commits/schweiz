@@ -10,6 +10,12 @@ import type {
   StepItemRef,
 } from '../types/lesson';
 import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
+import {
+  ArticleCallout,
+  ArticleCompareCards,
+  ArticleExamples,
+  ArticleTable,
+} from './ArticleBlocks';
 import { SwissVictoryBanner } from './BannerArtwork';
 import { FormattedText } from './FormattedText';
 import { TheoryBlocksRenderer } from './GuideView';
@@ -687,109 +693,22 @@ export function StepRunnerView({
               <FormattedText text={currentInsight.body} />
             </div>
 
-            {currentInsight.table && (
-              <div className="insight-table-box">
-                  {currentInsight.table.caption && (
-                    <div className="guide-subcaption">{currentInsight.table.caption}</div>
-                  )}
-                  <table className="guide-table">
-                    <thead>
-                      <tr>
-                        {currentInsight.table.headers.map((head, hIdx) => (
-                          <th key={hIdx}>{head}</th>
-                        ))}
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {currentInsight.table.rows.map((row, rIdx) => (
-                        <tr key={rIdx}>
-                          {row.map((cell, cIdx) => (
-                            <td key={cIdx}>
-                              <FormattedText text={cell} />
-                            </td>
-                          ))}
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-            )}
+            {currentInsight.table && <ArticleTable table={currentInsight.table} />}
 
             {currentInsight.cards && currentInsight.cards.length > 0 && (
-              <div className="guide-cards-stack">
-                  {currentInsight.cards.map((card, cIdx) => (
-                    <div key={cIdx} className="compare-card compare-card-white">
-                      <div className="compare-card-head">
-                        {card.badge && <span className="compare-badge">{card.badge}</span>}
-                        <span className="compare-card-title">{card.title}</span>
-                        {card.subtitle && (
-                          <div className="compare-card-sub">{card.subtitle}</div>
-                        )}
-                      </div>
-                      <div className="compare-items">
-                        {card.lines.map((line, lIdx) => {
-                          const [mainLine, ...subLines] = line.split('\n');
-                          return (
-                            <div key={lIdx} className="compare-item">
-                              <div className="compare-item-main">
-                                <FormattedText text={mainLine} />
-                              </div>
-                              {subLines.map((sub, sIdx) => (
-                                <div key={sIdx} className="compare-item-note">
-                                  <FormattedText text={sub} />
-                                </div>
-                              ))}
-                            </div>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  ))}
-                </div>
+              <ArticleCompareCards items={currentInsight.cards} />
             )}
 
             {currentInsight.tip && (
-              <div className="insight-tip-box">
-                <div className="insight-tip-head">
-                  {currentInsight.variant === 'swiss' ? (
-                    <SwissFlagBadge size={15} />
-                  ) : (
-                    <IconLightbulb />
-                  )}
-                  <span className="insight-tip-title">{currentInsight.tip.title}</span>
-                </div>
-                <div className="insight-tip-text">
-                  <FormattedText text={currentInsight.tip.text} />
-                </div>
-              </div>
+              <ArticleCallout
+                variant={currentInsight.variant}
+                title={currentInsight.tip.title}
+                text={currentInsight.tip.text}
+              />
             )}
 
             {currentInsight.examples && currentInsight.examples.length > 0 && (
-              <div className="insight-examples-section">
-                <div className="insight-section-divider">
-                  <span>Примеры с озвучкой</span>
-                </div>
-                <div className="example-stack insight-examples">
-                  {currentInsight.examples.map((ex, i) => (
-                    <div key={i} className="example-card">
-                      <div className="example-main">
-                        <div className="example-de">{ex.de}</div>
-                        <div className="example-ru">{ex.ru}</div>
-                      </div>
-                      {canSpeak && (
-                        <button
-                          type="button"
-                          className="speak-icon-btn"
-                          onClick={() => speakGerman(ex.de)}
-                          aria-label={`Озвучить: ${ex.de}`}
-                        >
-                          <IconSpeaker size={19} />
-                        </button>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <ArticleExamples items={currentInsight.examples} heading="Примеры с озвучкой" />
             )}
           </article>
         ) : currentEx ? (
