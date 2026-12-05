@@ -6,7 +6,6 @@ import {
   IconArrowUpRight,
   IconCheck,
   IconChevronRight,
-  IconFlame,
   IconLock,
   IconPlay,
   IconPractice,
@@ -20,14 +19,6 @@ function getSwissGreeting(): string {
   return 'Grüezi!';
 }
 
-function formatDaysRu(n: number): string {
-  const mod10 = n % 10;
-  const mod100 = n % 100;
-  if (mod10 === 1 && mod100 !== 11) return `${n} день`;
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${n} дня`;
-  return `${n} дней`;
-}
-
 interface HomeViewProps {
   index: LessonsIndex;
   availableLessons: Record<number, LessonData>;
@@ -35,8 +26,6 @@ interface HomeViewProps {
   failedLessonIds: number[];
   storage: AppStorageState;
   dayTick: number;
-  streakOpen: boolean;
-  onToggleStreak: () => void;
   onOpenLesson: (lessonId: number) => void;
   onStartStep: (lessonId: number, stepId: string) => void;
   onOpenPractice: (lessonId: number) => void;
@@ -96,8 +85,6 @@ export function HomeView({
   failedLessonIds,
   storage,
   dayTick,
-  streakOpen,
-  onToggleStreak,
   onOpenLesson,
   onStartStep,
   onOpenPractice,
@@ -154,44 +141,24 @@ export function HomeView({
           <h1 className="home-greeting-title" lang="de">
             {getSwissGreeting()}
           </h1>
-          <button
-            type="button"
-            className={`home-streak-trigger ${streakInfo.activeToday ? 'active' : ''}`}
-            onClick={onToggleStreak}
-            aria-expanded={streakOpen}
-          >
-            <IconFlame active={streakInfo.activeToday} />
-            <span>
-              {streakInfo.streakDays > 0
-                ? streakInfo.activeToday
-                  ? `${formatDaysRu(streakInfo.streakDays)} подряд · сегодня засчитан`
-                  : `${formatDaysRu(streakInfo.streakDays)} подряд · закрой сегодня`
-                : 'Начни серию сегодня · 1 шаг или 10 слов'}
-            </span>
-            <span className={`home-streak-caret ${streakOpen ? 'open' : ''}`} aria-hidden="true">
-              <IconChevronRight />
-            </span>
-          </button>
         </div>
 
-        {streakOpen && (
-          <div className="week-drawer" aria-label="Активность за неделю">
-            <div className="week-strip">
-              {streakInfo.weekDays.map((d) => (
-                <div
-                  key={d.key}
-                  className={`week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''}`}
-                >
-                  <span className="week-dot">{d.active ? <IconCheck size={12} /> : ''}</span>
-                  <span className="week-label">{d.label}</span>
-                </div>
-              ))}
-            </div>
-            <p className="week-drawer-note">
-              1 шаг теории, раунд практики или 10 слов сохраняют серию дней.
-            </p>
+        <div className="week-drawer" aria-label="Активность за неделю">
+          <div className="week-strip">
+            {streakInfo.weekDays.map((d) => (
+              <div
+                key={d.key}
+                className={`week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''}`}
+              >
+                <span className="week-dot">{d.active ? <IconCheck size={12} /> : ''}</span>
+                <span className="week-label">{d.label}</span>
+              </div>
+            ))}
           </div>
-        )}
+          <p className="week-drawer-note">
+            1 шаг теории, раунд практики или 10 слов сохраняют серию дней.
+          </p>
+        </div>
 
         <button type="button" className="continue-hero-card" onClick={handleResume}>
           <span className="resume-play-badge" aria-hidden="true">

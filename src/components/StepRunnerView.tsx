@@ -668,27 +668,27 @@ export function StepRunnerView({
         ) : currentInsight ? (
           /* RICH, CLEAR, HUMAN-FRIENDLY THEORY SCREEN */
           <article className={`insight-screen variant-${currentInsight.variant}`}>
-            <div className="insight-badge-row">
-              <span className={`insight-badge variant-${currentInsight.variant}`}>
-                {currentInsight.variant === 'swiss' ? (
-                  <SwissFlagBadge size={14} />
-                ) : (
-                  <IconLightbulb />
-                )}
-                <span>{currentInsight.badge}</span>
-              </span>
-            </div>
+            <header className="insight-header">
+              <div className="insight-badge-row">
+                <span className={`insight-badge variant-${currentInsight.variant}`}>
+                  {currentInsight.variant === 'swiss' ? (
+                    <SwissFlagBadge size={14} />
+                  ) : (
+                    <IconLightbulb />
+                  )}
+                  <span>{currentInsight.badge}</span>
+                </span>
+              </div>
 
-            <h1 className="insight-title">{currentInsight.title}</h1>
+              <h1 className="insight-title">{currentInsight.title}</h1>
+            </header>
 
             <div className="insight-body">
               <FormattedText text={currentInsight.body} />
             </div>
 
             {currentInsight.table && (
-              <>
-                <div className="insight-divider" aria-hidden="true" />
-                <div className="insight-table-box">
+              <div className="insight-table-box">
                   {currentInsight.table.caption && (
                     <div className="guide-subcaption">{currentInsight.table.caption}</div>
                   )}
@@ -713,13 +713,10 @@ export function StepRunnerView({
                     </tbody>
                   </table>
                 </div>
-              </>
             )}
 
             {currentInsight.cards && currentInsight.cards.length > 0 && (
-              <>
-                <div className="insight-divider" aria-hidden="true" />
-                <div className="guide-cards-stack">
+              <div className="guide-cards-stack">
                   {currentInsight.cards.map((card, cIdx) => (
                     <div key={cIdx} className="compare-card compare-card-white">
                       <div className="compare-card-head">
@@ -749,7 +746,6 @@ export function StepRunnerView({
                     </div>
                   ))}
                 </div>
-              </>
             )}
 
             {currentInsight.tip && (

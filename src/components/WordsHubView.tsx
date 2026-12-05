@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import type { AppSettings, SrsState } from '../types/lesson';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
 import { isSpeechSupported, speakGerman } from '../utils/speech';
-import { computeDeckStats, computeStrengthStats } from '../utils/srs';
+import { computeDeckStats } from '../utils/srs';
 import { IconPlay, IconSearch, IconSpeaker, SwissFlagBadge } from './Icons';
 
 interface WordsHubViewProps {
@@ -84,11 +84,6 @@ export function WordsHubView({
     [scopedCards, srsCards, settings.dailyNewLimit, introducedTodayIds, dayTick]
   );
 
-  const strength = useMemo(
-    () => computeStrengthStats(scopedCards, srsCards),
-    [scopedCards, srsCards]
-  );
-
   const filteredDict = useMemo(() => {
     const q = query.trim().toLowerCase();
     return scopedCards.filter((card) => {
@@ -115,11 +110,6 @@ export function WordsHubView({
       );
     });
   }, [scopedCards, srsCards, activeFilter, query]);
-
-  const totalSafe = Math.max(1, strength.total);
-  const strongPct = (strength.strongCount / totalSafe) * 100;
-  const learningPct = (strength.learningCount / totalSafe) * 100;
-  const weakPct = (strength.weakCount / totalSafe) * 100;
 
   const sessionLessonId = typeof effectiveScope === 'number' ? effectiveScope : undefined;
 
@@ -166,97 +156,54 @@ export function WordsHubView({
         </div>
       )}
 
-      {/* Photographic Spaced-Repetition Launch Card */}
-      <section className="card-block card-photo-shell" aria-label="Повторение слов">
-        <div className="hub-photo-head hub-photo-words">
-          <img
-            src="./photos/swiss-matterhorn.jpg"
-            alt=""
-            className="hub-photo-img"
-            style={{ objectPosition: 'center 46%' }}
-            loading="eager"
-            decoding="async"
-          />
-          <div className="hub-photo-scrim" aria-hidden="true" />
-          <div className="hub-photo-row">
-            <div className="hub-photo-texts">
-              <h1 className="hub-photo-title">
-                {selectedLessonMeta
-                  ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
-                  : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
-                    ? `Слова · ${effectiveScope}`
-                    : 'Повторение слов'}
-              </h1>
-              <p className="hub-photo-sub">
-                {stats.dueTodayTotal > 0
-                  ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
-                  : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
-              </p>
-            </div>
-            <span className="lesson-glass-pill">{settings.dailyNewLimit}/день</span>
+      {/* Clean Spaced-Repetition Launch Card */}
+      <section className="card-block" aria-label="Повторение слов">
+        <div className="words-hero-head">
+          <div className="words-hero-texts">
+            <h1 className="words-hero-title">
+              {selectedLessonMeta
+                ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
+                : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
+                  ? `Слова · ${effectiveScope}`
+                  : 'Повторение слов'}
+            </h1>
+            <p className="words-hero-sub">
+              {stats.dueTodayTotal > 0
+                ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
+                : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
+            </p>
           </div>
+          <span className="words-limit-pill">{settings.dailyNewLimit}/день</span>
         </div>
 
-        <div className="hub-card-body">
-          <div className="hub-actions-stack">
-            <button
-              type="button"
-              className="btn-primary btn-brand"
-              onClick={() => onStartWords('review', sessionLessonId)}
-              disabled={scopedCards.length === 0}
-            >
-              <IconPlay size={16} />
-              <span>
-                {stats.dueTodayTotal > 0
-                  ? `Учить слова (${stats.dueTodayTotal})`
-                  : 'Открыть повторение'}
-              </span>
-            </button>
+        <div className="hub-actions-stack">
+          <button
+            type="button"
+            className="btn-primary btn-brand"
+            onClick={() => onStartWords('review', sessionLessonId)}
+            disabled={scopedCards.length === 0}
+          >
+            <IconPlay size={16} />
+            <span>
+              {stats.dueTodayTotal > 0
+                ? `Учить слова (${stats.dueTodayTotal})`
+                : 'Открыть повторение'}
+            </span>
+          </button>
 
-            <button
-              type="button"
-              className="btn-secondary"
-              onClick={() => onStartWords('all', sessionLessonId)}
-              disabled={scopedCards.length === 0}
-            >
-              Полистать все ({scopedCards.length})
-            </button>
-          </div>
+          <button
+            type="button"
+            className="btn-secondary"
+            onClick={() => onStartWords('all', sessionLessonId)}
+            disabled={scopedCards.length === 0}
+          >
+            Полистать все ({scopedCards.length})
+          </button>
         </div>
       </section>
 
-      {/* Unified Memory Strength + Searchable Dictionary Card */}
+      {/* Searchable Dictionary Card */}
       <section className="card-block" aria-label="Словарь">
-        <div className="memory-compact-block">
-          <div className="strength-bar" aria-hidden="true">
-            {strongPct > 0 && (
-              <div className="strength-seg strong" style={{ width: `${strongPct}%` }} />
-            )}
-            {learningPct > 0 && (
-              <div className="strength-seg learning" style={{ width: `${learningPct}%` }} />
-            )}
-            {weakPct > 0 && (
-              <div className="strength-seg weak" style={{ width: `${weakPct}%` }} />
-            )}
-          </div>
-          <div className="memory-inline-legend">
-            <span>
-              <i className="str-dot strong" /> {strength.strongCount} знаю
-            </span>
-            <span>
-              <i className="str-dot learning" /> {strength.learningCount} учу
-            </span>
-            <span>
-              <i className="str-dot weak" /> {strength.weakCount} слаб.
-            </span>
-            <span>
-              <i className="str-dot unseen" /> {strength.newCount} нов.
-            </span>
-          </div>
-        </div>
-
-        <div className="card-divider" aria-hidden="true" />
-
         <label className="search-field">
           <IconSearch />
           <input
@@ -299,21 +246,12 @@ export function WordsHubView({
         ) : (
           <div className="dict-list">
             {filteredDict.map((card) => {
-              const st = srsCards[card.id];
-              const statusCls = !st
-                ? 'unseen'
-                : st.reps === 0
-                  ? 'weak'
-                  : st.reps >= 2 || st.intervalDays >= 4
-                    ? 'strong'
-                    : 'learning';
               const speakText = `${
                 card.article && card.article !== 'die (Pl.)' ? `${card.article} ` : ''
               }${card.word}`;
 
               return (
                 <div key={card.id} className="dict-row">
-                  <span className={`str-dot ${statusCls}`} aria-hidden="true" />
                   <div className="dict-main">
                     <div className="dict-de-line">
                       {card.article && (

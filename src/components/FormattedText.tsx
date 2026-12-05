@@ -63,9 +63,13 @@ function parseInline(text: string, keyPrefix = 'in'): React.ReactNode[] {
       const end = text.indexOf('`', i + 1);
       if (end > i + 1) {
         flush();
+        const codeText = text.slice(i + 1, end);
         nodes.push(
-          <code key={`${keyPrefix}-c-${seq++}`} className="inline-chip">
-            {text.slice(i + 1, end)}
+          <code
+            key={`${keyPrefix}-c-${seq++}`}
+            className={codeText.length <= 24 ? 'inline-chip inline-chip-nowrap' : 'inline-chip'}
+          >
+            {codeText}
           </code>
         );
         i = end + 1;
@@ -210,16 +214,33 @@ export function FormattedText({ text }: { text: string }) {
     <div className="fmt-blocks">
       {cleanBlocks.map((block, bIdx) => {
         if (block.kind === 'list') {
+          const hasSubLines = block.items.some((it) => it.subLines.length > 0);
           return (
-            <ul key={bIdx} className="fmt-list">
+            <ul key={bIdx} className={hasSubLines ? 'fmt-list fmt-list-points' : 'fmt-list'}>
               {block.items.map((item, iIdx) => (
-                <li key={iIdx}>
+                <li key={iIdx} className={hasSubLines ? 'fmt-point-item' : undefined}>
                   <div className="fmt-item-main">{parseInline(item.main, `li-${bIdx}-${iIdx}`)}</div>
-                  {item.subLines.map((sub, sIdx) => (
-                    <div key={sIdx} className="fmt-item-sub">
-                      {parseInline(sub, `sub-${bIdx}-${iIdx}-${sIdx}`)}
-                    </div>
-                  ))}
+                  {item.subLines.map((sub, sIdx) => {
+                    const hasMiddleDotPairs = sub.includes(' · ') && sub.includes('→');
+                    if (hasMiddleDotPairs) {
+                      const cleanSub = sub.replace(/^\*|\*$/g, '');
+                      const parts = cleanSub.split(' · ');
+                      return (
+                        <div key={sIdx} className="fmt-item-sub fmt-item-sub-pairs">
+                          {parts.map((part, pIdx) => (
+                            <span key={pIdx} className="fmt-ex-pair">
+                              {parseInline(part.trim(), `sub-${bIdx}-${iIdx}-${sIdx}-${pIdx}`)}
+                            </span>
+                          ))}
+                        </div>
+                      );
+                    }
+                    return (
+                      <div key={sIdx} className="fmt-item-sub">
+                        {parseInline(sub, `sub-${bIdx}-${iIdx}-${sIdx}`)}
+                      </div>
+                    );
+                  })}
                 </li>
               ))}
             </ul>
