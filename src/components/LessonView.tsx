@@ -3,7 +3,7 @@ import type { AppStorageState, LearningStep, LessonData } from '../types/lesson'
 import { BannerArtwork, ProgressRing } from './BannerArtwork';
 import {
   IconArrowLeft,
-  IconArrowRight,
+  IconArrowUpRight,
   IconCards,
   IconCheck,
   IconChevronRight,
@@ -88,8 +88,10 @@ export function LessonView({
     return Math.round(((doneSteps + donePractice) / total) * 100);
   }, [lesson.exercises, lesson.practiceExercises, completedExSet, practiceCompletedSet]);
 
+  const lessonAccent = 'blue';
+
   return (
-    <div className="lesson-shell">
+    <div className={`lesson-shell lesson-theme-${lessonAccent}`}>
       <header className="lesson-topbar">
         <button
           type="button"
@@ -100,11 +102,10 @@ export function LessonView({
           <IconArrowLeft />
         </button>
 
-        <div className="lesson-topbar-title">
+        <div className="lesson-topbar-title lesson-topbar-centered">
           <span className="lesson-topbar-kicker">
             Lektion {lesson.id} · {lesson.level}
           </span>
-          <span className="lesson-topbar-name">{lesson.titleDe}</span>
         </div>
 
         <span className="lesson-topbar-pct">{combinedPct}%</span>
@@ -112,19 +113,38 @@ export function LessonView({
 
       <main className="main-scroll">
         <div className="page-stack">
-          {/* Compact Lesson Header Banner */}
-          <section className={`hero-banner hero-compact accent-${lesson.accent ?? 'slate'}`}>
-            <BannerArtwork />
+          {/* Lush Photographic Lesson Hero Banner */}
+          <section
+            className={`hero-banner hero-compact accent-${lessonAccent} ${
+              lesson.coverImage ? 'has-cover-photo' : ''
+            }`}
+          >
+            {lesson.coverImage ? (
+              <>
+                <img
+                  src={lesson.coverImage}
+                  alt=""
+                  className="hero-cover-img"
+                  style={{ objectPosition: lesson.coverPosition ?? 'center' }}
+                  loading="eager"
+                  decoding="async"
+                />
+                <div className="hero-cover-scrim" aria-hidden="true" />
+              </>
+            ) : (
+              <BannerArtwork />
+            )}
+
             <div className="hero-banner-top">
               <div className="hero-banner-row">
                 <div className="hero-banner-titles">
                   <h1 className="hero-title">{lesson.titleDe}</h1>
                   <p className="hero-subtitle">{lesson.titleRu}</p>
-                  <p className="hero-steps-meta">
-                    Теория: {doneStepsCount} из {lesson.steps.length} · Практика: {practicePct}%
-                  </p>
+                  <span className="hero-meta-pill">
+                    Теория {doneStepsCount}/{lesson.steps.length} · Практика {practicePct}%
+                  </span>
                 </div>
-                <ProgressRing percent={combinedPct} size={58} strokeWidth={5} darkBg />
+                <ProgressRing percent={combinedPct} size={52} strokeWidth={4.5} glass />
               </div>
             </div>
 
@@ -136,7 +156,9 @@ export function LessonView({
               }
             >
               <span className="hero-cta-main">
-                <IconPlay size={16} />
+                <span className="hero-cta-play" aria-hidden="true">
+                  <IconPlay size={14} />
+                </span>
                 <span>
                   {doneStepsCount === 0 && nextStepState
                     ? `Начать: ${nextStepState.step.badge}`
@@ -184,33 +206,32 @@ export function LessonView({
                       className={`path-card ${isCurrent ? 'current' : ''} ${isDone ? 'done' : ''}`}
                       onClick={() => onStartStep(step.id)}
                     >
-                      <div className="path-card-head">
+                      <div className="path-card-top">
+                        <div className="path-card-main">
+                          <div className="path-card-title">{step.title}</div>
+                          <div className="path-card-sub">{step.subtitle}</div>
+                        </div>
                         <span
-                          className={`path-badge ${isDone ? 'done' : ''} ${
-                            isCurrent ? 'current' : ''
+                          className={`path-card-arrow ${isCurrent ? 'current' : ''} ${
+                            isDone ? 'done' : ''
                           }`}
+                          aria-hidden="true"
                         >
-                          {step.badge}
+                          {isDone ? <IconCheck size={15} /> : <IconArrowUpRight size={16} />}
                         </span>
+                      </div>
+
+                      <div className="path-card-meta-row">
                         <span className="path-time">~{step.minutes} мин</span>
+                        {pct > 0 && (
+                          <>
+                            <div className="progress-track path-track">
+                              <div className="progress-fill" style={{ width: `${pct}%` }} />
+                            </div>
+                            <span className="path-count">{pct}%</span>
+                          </>
+                        )}
                       </div>
-
-                      <div className="path-card-title">{step.title}</div>
-                      <div className="path-card-sub">{step.subtitle}</div>
-
-                      <div className="path-card-footer">
-                        <div className="progress-track path-track">
-                          <div className="progress-fill" style={{ width: `${pct}%` }} />
-                        </div>
-                        <span className="path-count">{pct}%</span>
-                      </div>
-
-                      {isCurrent && (
-                        <div className="path-start-cta">
-                          <span>Открыть шаг</span>
-                          <IconArrowRight />
-                        </div>
-                      )}
                     </button>
                   </div>
                 );

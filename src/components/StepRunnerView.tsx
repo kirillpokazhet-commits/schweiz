@@ -10,6 +10,7 @@ import type {
   StepItemRef,
 } from '../types/lesson';
 import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
+import { SwissVictoryBanner } from './BannerArtwork';
 import { FormattedText } from './FormattedText';
 import { TheoryBlocksRenderer } from './GuideView';
 import {
@@ -23,7 +24,6 @@ import {
   IconLightbulb,
   IconQuestion,
   IconSpeaker,
-  IconTrophy,
   IconXCircle,
   SwissFlagBadge,
 } from './Icons';
@@ -66,6 +66,69 @@ function seededShuffle<T>(items: T[], seedStr: string): T[] {
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
+}
+
+/**
+ * Builds a fresh, varied practice queue:
+ * - Deduplicates by exercise ID
+ * - Shuffles within each exercise type using a session seed
+ * - Interleaves exercise types (choice / cloze / builder / match / dialogue)
+ *   and topics so consecutive exercises do not repeat the same format or topic.
+ */
+function buildVariedPracticeQueue(exercises: Exercise[], seedStr: string): Exercise[] {
+  const seen = new Set<string>();
+  const unique = exercises.filter((ex) => {
+    if (seen.has(ex.id)) return false;
+    seen.add(ex.id);
+    return true;
+  });
+
+  const buckets = new Map<Exercise['type'], Exercise[]>();
+  for (const ex of unique) {
+    const list = buckets.get(ex.type) ?? [];
+    list.push(ex);
+    buckets.set(ex.type, list);
+  }
+  for (const [type, list] of buckets.entries()) {
+    buckets.set(type, seededShuffle(list, `${seedStr}-${type}`));
+  }
+
+  const result: Exercise[] = [];
+  let lastType: Exercise['type'] | null = null;
+  let lastTopic: string | undefined;
+
+  // First pass: guarantee an opening burst showing every available exercise type once
+  const openingTypes = seededShuffle([...buckets.keys()], `${seedStr}-open`);
+  for (const type of openingTypes) {
+    const list = buckets.get(type);
+    if (!list || list.length === 0) continue;
+    const diffTopicIdx = list.findIndex((e) => e.practiceTopicId !== lastTopic);
+    const pickIdx = diffTopicIdx !== -1 ? diffTopicIdx : 0;
+    const [picked] = list.splice(pickIdx, 1);
+    result.push(picked);
+    lastType = picked.type;
+    lastTopic = picked.practiceTopicId;
+  }
+
+  // Remaining items: always pick from the largest bucket whose type !== lastType
+  while (result.length < unique.length) {
+    const nonEmpty = [...buckets.entries()].filter(([, list]) => list.length > 0);
+    if (nonEmpty.length === 0) break;
+
+    const preferred = nonEmpty.filter(([type]) => type !== lastType);
+    const candidates = preferred.length > 0 ? preferred : nonEmpty;
+    candidates.sort((a, b) => b[1].length - a[1].length);
+
+    const [, chosenList] = candidates[0];
+    const diffTopicIdx = chosenList.findIndex((e) => e.practiceTopicId !== lastTopic);
+    const pickIdx = diffTopicIdx !== -1 ? diffTopicIdx : 0;
+    const [picked] = chosenList.splice(pickIdx, 1);
+    result.push(picked);
+    lastType = picked.type;
+    lastTopic = picked.practiceTopicId;
+  }
+
+  return result;
 }
 
 function getTypeLabel(type: Exercise['type']): string {
@@ -128,29 +191,34 @@ export function StepRunnerView({
     return lesson.practiceExercises;
   }, [isPracticeMode, mode, practiceTopicId, practiceMistakenIds, lesson.practiceExercises]);
 
+  const [nonce] = useState(() => Date.now());
+
   const { initialQueue, isReplayPractice } = useMemo(() => {
     if (mode === 'step' && step) return { initialQueue: step.items, isReplayPractice: false };
+    const sessionSeed = `${nonce}-${lesson.id}-${practiceTopicId ?? 'all'}-${mode}`;
     if (mode === 'practice-mistakes') {
+      const varied = buildVariedPracticeQueue(scopedPracticePool, sessionSeed);
       return {
-        initialQueue: scopedPracticePool.map((e) => ({
+        initialQueue: varied.map((e) => ({
           kind: 'exercise' as const,
           exerciseId: e.id,
         })),
         isReplayPractice: false,
       };
     }
-    // Practice mode: run uncompleted exercises first (or replay full pool if already 100%)
+    // Practice mode: run uncompleted exercises first (or replay full pool if already 100%),
+    // interleaved by exercise type & topic so tasks stay varied and never feel repetitive.
     const doneSet = new Set(practiceCompletedIds);
     const pending = scopedPracticePool.filter((e) => !doneSet.has(e.id));
     const list = pending.length > 0 ? pending : scopedPracticePool;
+    const varied = buildVariedPracticeQueue(list, sessionSeed);
     return {
-      initialQueue: list.map((e) => ({ kind: 'exercise' as const, exerciseId: e.id })),
+      initialQueue: varied.map((e) => ({ kind: 'exercise' as const, exerciseId: e.id })),
       isReplayPractice: pending.length === 0,
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const [nonce] = useState(() => Date.now());
   const [queue, setQueue] = useState<StepItemRef[]>(initialQueue);
   const [cursor, setCursor] = useState(0);
   const [stepsOutcome, setStepsOutcome] = useState<Record<number, CheckedStep>>({});
@@ -534,59 +602,67 @@ export function StepRunnerView({
 
       <main className="focus-main">
         {isFinished ? (
-          <div className="victory-card">
-            <div className="victory-icon">
-              <IconTrophy size={40} />
-            </div>
-            <h1 className="victory-title">
-              {mode === 'step' && step
-                ? `${step.badge} пройден!`
-                : mode === 'practice-mistakes'
-                  ? 'Ошибки отработаны!'
-                  : '100% — практика пройдена!'}
-            </h1>
-            <p className="victory-sub">
-              {mode === 'step' && step
-                ? `Ты разобрал(а) теорию и закрепил(а) тему «${step.title}».`
-                : mode === 'practice-mistakes'
-                  ? 'Сложные задания успешно закрыты. Отличная работа!'
-                  : 'Все задания этого блока пройдены без пропусков.'}
-            </p>
-            {(() => {
-              const answered = Object.values(stepsOutcome);
-              const okCount = answered.filter((o) => o.isCorrect).length;
-              const acc = answered.length > 0 ? Math.round((okCount / answered.length) * 100) : 100;
-              return (
-                <div className="victory-stats">
-                  <div className="victory-stat">
-                    <span className="victory-stat-num">{progressPct}%</span>
-                    <span className="victory-stat-label">Прогресс</span>
+          <div className="victory-card victory-card-photo">
+            <SwissVictoryBanner
+              badge={
+                mode === 'step' && step
+                  ? `${step.badge} · вершина пройдена`
+                  : mode === 'practice-mistakes'
+                    ? 'Ошибки закрыты'
+                    : 'Практика · 100%'
+              }
+            />
+            <div className="victory-card-body">
+              <h1 className="victory-title">
+                {mode === 'step' && step
+                  ? `${step.badge} пройден!`
+                  : mode === 'practice-mistakes'
+                    ? 'Ошибки отработаны!'
+                    : '100% — практика пройдена!'}
+              </h1>
+              <p className="victory-sub">
+                {mode === 'step' && step
+                  ? `Ты разобрал(а) теорию и закрепил(а) тему «${step.title}».`
+                  : mode === 'practice-mistakes'
+                    ? 'Сложные задания успешно закрыты. Отличная работа!'
+                    : 'Все задания этого блока пройдены без пропусков.'}
+              </p>
+              {(() => {
+                const answered = Object.values(stepsOutcome);
+                const okCount = answered.filter((o) => o.isCorrect).length;
+                const acc = answered.length > 0 ? Math.round((okCount / answered.length) * 100) : 100;
+                return (
+                  <div className="victory-stats">
+                    <div className="victory-stat">
+                      <span className="victory-stat-num">{progressPct}%</span>
+                      <span className="victory-stat-label">Прогресс</span>
+                    </div>
+                    <div className="victory-stat">
+                      <span className="victory-stat-num">{acc}%</span>
+                      <span className="victory-stat-label">Точность</span>
+                    </div>
                   </div>
-                  <div className="victory-stat">
-                    <span className="victory-stat-num">{acc}%</span>
-                    <span className="victory-stat-label">Точность</span>
-                  </div>
-                </div>
-              );
-            })()}
-            <div className="victory-actions">
-              {nextStep && onStartNextStep && (
+                );
+              })()}
+              <div className="victory-actions">
+                {nextStep && onStartNextStep && (
+                  <button
+                    type="button"
+                    className="btn-primary btn-brand"
+                    onClick={() => onStartNextStep(nextStep.id)}
+                  >
+                    <span>Дальше: {nextStep.badge}</span>
+                    <IconArrowRight />
+                  </button>
+                )}
                 <button
                   type="button"
-                  className="btn-primary"
-                  onClick={() => onStartNextStep(nextStep.id)}
+                  className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary btn-brand'}
+                  onClick={onClose}
                 >
-                  <span>Дальше: {nextStep.badge}</span>
-                  <IconArrowRight />
+                  {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
                 </button>
-              )}
-              <button
-                type="button"
-                className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary'}
-                onClick={onClose}
-              >
-                {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
-              </button>
+              </div>
             </div>
           </div>
         ) : currentInsight ? (

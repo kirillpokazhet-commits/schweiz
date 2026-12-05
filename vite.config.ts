@@ -75,7 +75,7 @@ export default defineConfig({
       manifestFilename: 'manifest.webmanifest',
       manifest: {
         name: 'Schritte PLUS NEU A1 (Schweiz)',
-        short_name: 'Schritte A1',
+        short_name: 'Schritte Plus',
         description:
           'Мобильный тренажёр по учебнику Schritte PLUS NEU A1 (Schweiz): подробная теория простым языком, практика по темам и умное повторение слов.',
         lang: 'ru',
@@ -113,7 +113,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico,json,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2,ico,json,webmanifest}'],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,

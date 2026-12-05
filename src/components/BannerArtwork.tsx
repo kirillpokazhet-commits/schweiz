@@ -1,23 +1,28 @@
+import { SwissFlagBadge } from './Icons';
+
 export function ProgressRing({
   percent,
   size = 56,
   strokeWidth = 5,
   darkBg = false,
+  glass = false,
 }: {
   percent: number;
   size?: number;
   strokeWidth?: number;
   darkBg?: boolean;
+  glass?: boolean;
 }) {
   const clamped = Math.max(0, Math.min(100, percent));
   const r = (size - strokeWidth) / 2;
   const circ = 2 * Math.PI * r;
   const offset = circ - (clamped / 100) * circ;
+  const isLightText = darkBg || glass;
 
   return (
     <div
-      className="progress-ring"
-      style={{ width: size, height: size }}
+      className={`progress-ring ${glass ? 'progress-ring-glass' : ''}`}
+      style={{ width: glass ? size + 8 : size, height: glass ? size + 8 : size }}
       aria-label={`Прогресс ${clamped}%`}
     >
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
@@ -26,7 +31,7 @@ export function ProgressRing({
           cy={size / 2}
           r={r}
           fill="none"
-          stroke={darkBg ? 'rgba(255,255,255,0.2)' : '#E5E7EB'}
+          stroke={isLightText ? 'rgba(255,255,255,0.26)' : '#E5E7EB'}
           strokeWidth={strokeWidth}
         />
         <circle
@@ -34,7 +39,7 @@ export function ProgressRing({
           cy={size / 2}
           r={r}
           fill="none"
-          stroke={darkBg ? '#4ADE80' : '#16A34A'}
+          stroke={isLightText ? '#4ADE80' : '#16A34A'}
           strokeWidth={strokeWidth}
           strokeDasharray={circ}
           strokeDashoffset={offset}
@@ -42,28 +47,47 @@ export function ProgressRing({
           transform={`rotate(-90 ${size / 2} ${size / 2})`}
         />
       </svg>
-      <span className={`progress-ring-label ${darkBg ? 'on-dark' : ''}`}>{clamped}%</span>
+      <span className={`progress-ring-label ${isLightText ? 'on-dark' : ''}`}>{clamped}%</span>
     </div>
   );
 }
 
 /**
- * Decorative subtle geometric vector pattern for Hero & Course banners (EF / Babbel style).
+ * Subtle atmospheric sheen fallback for lessons that do not yet define a cover photo.
+ * Kept minimal so it never collides with ProgressRing or text.
  */
 export function BannerArtwork() {
   return (
     <svg
       className="banner-artwork"
-      viewBox="0 0 180 140"
+      viewBox="0 0 220 140"
       fill="none"
       aria-hidden="true"
     >
-      <circle cx="144" cy="24" r="64" fill="white" fillOpacity="0.06" />
-      <circle cx="152" cy="116" r="46" fill="white" fillOpacity="0.05" />
-      <rect x="92" y="34" width="62" height="44" rx="10" fill="white" fillOpacity="0.09" />
-      <rect x="102" y="46" width="28" height="5" rx="2.5" fill="white" fillOpacity="0.28" />
-      <rect x="102" y="57" width="40" height="4" rx="2" fill="white" fillOpacity="0.16" />
-      <rect x="102" y="66" width="18" height="4" rx="2" fill="#4ADE80" fillOpacity="0.65" />
+      <circle cx="192" cy="18" r="72" fill="white" fillOpacity="0.06" />
+      <circle cx="204" cy="128" r="54" fill="white" fillOpacity="0.05" />
     </svg>
+  );
+}
+
+/**
+ * Lush Matterhorn sunset celebration photo used on step, practice, and flashcard victory cards.
+ */
+export function SwissVictoryBanner({ badge = 'Швейцарская вершина' }: { badge?: string }) {
+  return (
+    <div className="victory-photo-wrap">
+      <img
+        src="./photos/swiss-matterhorn.jpg"
+        alt=""
+        className="victory-photo-img"
+        loading="eager"
+        decoding="async"
+      />
+      <div className="victory-photo-scrim" aria-hidden="true" />
+      <span className="victory-photo-pill">
+        <SwissFlagBadge size={14} />
+        <span>{badge}</span>
+      </span>
+    </div>
   );
 }

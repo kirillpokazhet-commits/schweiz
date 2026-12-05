@@ -7,6 +7,8 @@ export interface LessonMeta {
   titleRu: string;
   subtitleRu: string;
   accent?: string;
+  coverImage?: string;
+  coverPosition?: string;
   goalsRu?: string[];
   status: LessonStatus;
   file?: string;
@@ -209,6 +211,8 @@ export interface LessonData {
   titleRu: string;
   subtitleRu: string;
   accent?: string;
+  coverImage?: string;
+  coverPosition?: string;
   goalsRu?: string[];
   theory: TheorySection[];
   insights: StepInsight[];

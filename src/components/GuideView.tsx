@@ -111,7 +111,7 @@ export function TheoryBlocksRenderer({ section }: { section: TheorySection }) {
               {block.items.map((item, iIdx) => (
                 <div key={iIdx} className="example-card">
                   <div className="example-main">
-                    <div className="example-de">
+                    <div className="example-de" lang="de">
                       <FormattedText text={item.de} />
                     </div>
                     <div className="example-ru">
@@ -144,7 +144,7 @@ export function TheoryBlocksRenderer({ section }: { section: TheorySection }) {
                 {block.items.map((item, iIdx) => (
                   <div key={iIdx} className="cheatsheet-row">
                     <div className="cheatsheet-texts">
-                      <div className="cheatsheet-de">{item.de}</div>
+                      <div className="cheatsheet-de" lang="de">{item.de}</div>
                       <div className="cheatsheet-ru">{item.ru}</div>
                     </div>
                     {canSpeak && (

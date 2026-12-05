@@ -166,49 +166,62 @@ export function WordsHubView({
         </div>
       )}
 
-      {/* Calm, Minimalist Spaced-Repetition Launch Card */}
-      <section className="card-block" aria-label="Повторение слов">
-        <div className="card-block-head">
-          <div>
-            <h1 className="hub-card-title">
-              {selectedLessonMeta
-                ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
-                : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
-                  ? `Слова · ${effectiveScope}`
-                  : 'Повторение слов'}
-            </h1>
-            <p className="hub-card-sub">
-              {stats.dueTodayTotal > 0
-                ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
-                : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
-            </p>
+      {/* Photographic Spaced-Repetition Launch Card */}
+      <section className="card-block card-photo-shell" aria-label="Повторение слов">
+        <div className="hub-photo-head hub-photo-words">
+          <img
+            src="./photos/swiss-matterhorn.jpg"
+            alt=""
+            className="hub-photo-img"
+            style={{ objectPosition: 'center 46%' }}
+            loading="eager"
+            decoding="async"
+          />
+          <div className="hub-photo-scrim" aria-hidden="true" />
+          <div className="hub-photo-row">
+            <div className="hub-photo-texts">
+              <h1 className="hub-photo-title">
+                {selectedLessonMeta
+                  ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
+                  : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
+                    ? `Слова · ${effectiveScope}`
+                    : 'Повторение слов'}
+              </h1>
+              <p className="hub-photo-sub">
+                {stats.dueTodayTotal > 0
+                  ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
+                  : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
+              </p>
+            </div>
+            <span className="lesson-glass-pill">{settings.dailyNewLimit}/день</span>
           </div>
-          <span className="quiet-pill">{settings.dailyNewLimit}/день</span>
         </div>
 
-        <div className="hub-actions-stack">
-          <button
-            type="button"
-            className="btn-primary"
-            onClick={() => onStartWords('review', sessionLessonId)}
-            disabled={scopedCards.length === 0}
-          >
-            <IconPlay size={16} />
-            <span>
-              {stats.dueTodayTotal > 0
-                ? `Учить слова (${stats.dueTodayTotal})`
-                : 'Открыть повторение'}
-            </span>
-          </button>
+        <div className="hub-card-body">
+          <div className="hub-actions-stack">
+            <button
+              type="button"
+              className="btn-primary btn-brand"
+              onClick={() => onStartWords('review', sessionLessonId)}
+              disabled={scopedCards.length === 0}
+            >
+              <IconPlay size={16} />
+              <span>
+                {stats.dueTodayTotal > 0
+                  ? `Учить слова (${stats.dueTodayTotal})`
+                  : 'Открыть повторение'}
+              </span>
+            </button>
 
-          <button
-            type="button"
-            className="btn-secondary"
-            onClick={() => onStartWords('all', sessionLessonId)}
-            disabled={scopedCards.length === 0}
-          >
-            Полистать все ({scopedCards.length})
-          </button>
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => onStartWords('all', sessionLessonId)}
+              disabled={scopedCards.length === 0}
+            >
+              Полистать все ({scopedCards.length})
+            </button>
+          </div>
         </div>
       </section>
 
@@ -316,7 +329,7 @@ export function WordsHubView({
                           {card.article}
                         </span>
                       )}
-                      <span className="dict-word">{card.word}</span>
+                      <span className="dict-word" lang="de">{card.word}</span>
                       {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
                       {card.isSwiss && <SwissFlagBadge size={13} />}
                     </div>

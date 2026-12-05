@@ -16,6 +16,7 @@ interface GlobalShellProps {
   wordsDueBadge: number;
   onGoHome: () => void;
   onSelectTab: (tab: PrimaryTab) => void;
+  onToggleStreak: () => void;
   onOpenSettings: () => void;
   children: React.ReactNode;
 }
@@ -27,6 +28,7 @@ export function GlobalShell({
   wordsDueBadge,
   onGoHome,
   onSelectTab,
+  onToggleStreak,
   onOpenSettings,
   children,
 }: GlobalShellProps) {
@@ -37,23 +39,26 @@ export function GlobalShell({
           type="button"
           className="brand-logo-btn"
           onClick={onGoHome}
-          aria-label="На главную — Schritte A1"
+          aria-label="На главную — Schritte Plus"
         >
           <AppLogoMark size={34} />
           <div className="brand-logo-text">
-            <span className="brand-logo-name">Schritte A1</span>
+            <span className="brand-logo-name">Schritte Plus</span>
             <span className="brand-logo-region">Schweiz</span>
           </div>
         </button>
 
         <div className="brand-topbar-right">
-          <div
+          <button
+            type="button"
             className={`streak-pill ${activeToday ? 'active' : ''}`}
-            title="Серия календарных дней подряд"
+            onClick={onToggleStreak}
+            aria-label="Показать календарь серии дней"
+            title="Календарь серии дней"
           >
             <IconFlame active={activeToday} />
             <span>{streakDays}</span>
-          </div>
+          </button>
           <button
             type="button"
             className="icon-circle-btn"
@@ -67,42 +72,49 @@ export function GlobalShell({
 
       <main className="main-scroll with-global-tabbar">{children}</main>
 
-      <nav className="global-tabbar global-tabbar-3" aria-label="Основная навигация">
-        <button
-          type="button"
-          className={`gtab-btn ${activeTab === 'home' ? 'active' : ''}`}
-          onClick={() => onSelectTab('home')}
-        >
-          <span className="gtab-icon-wrap">
-            <IconHome active={activeTab === 'home'} />
-          </span>
-          <span className="gtab-label">Главная</span>
-        </button>
+      <nav className="global-tabbar-dock" aria-label="Основная навигация">
+        <div className="global-tabbar-capsule">
+          <button
+            type="button"
+            className={`gtab-btn ${activeTab === 'home' ? 'active' : ''}`}
+            onClick={() => onSelectTab('home')}
+            aria-current={activeTab === 'home' ? 'page' : undefined}
+          >
+            <span className="gtab-icon-wrap">
+              <IconHome active={activeTab === 'home'} />
+            </span>
+            <span className="gtab-label">Главная</span>
+          </button>
 
-        <button
-          type="button"
-          className={`gtab-btn ${activeTab === 'words' ? 'active' : ''}`}
-          onClick={() => onSelectTab('words')}
-        >
-          <span className="gtab-icon-wrap">
-            <IconCards active={activeTab === 'words'} />
+          <button
+            type="button"
+            className={`gtab-btn ${activeTab === 'words' ? 'active' : ''}`}
+            onClick={() => onSelectTab('words')}
+            aria-current={activeTab === 'words' ? 'page' : undefined}
+          >
+            <span className="gtab-icon-wrap">
+              <IconCards active={activeTab === 'words'} />
+            </span>
+            <span className="gtab-label">Слова</span>
             {wordsDueBadge > 0 && (
-              <span className="gtab-badge">{wordsDueBadge > 99 ? '99+' : wordsDueBadge}</span>
+              <span className="gtab-badge" aria-label={`Готово слов: ${wordsDueBadge}`}>
+                {wordsDueBadge > 99 ? '99+' : wordsDueBadge}
+              </span>
             )}
-          </span>
-          <span className="gtab-label">Слова</span>
-        </button>
+          </button>
 
-        <button
-          type="button"
-          className={`gtab-btn ${activeTab === 'practice' ? 'active' : ''}`}
-          onClick={() => onSelectTab('practice')}
-        >
-          <span className="gtab-icon-wrap">
-            <IconPractice active={activeTab === 'practice'} />
-          </span>
-          <span className="gtab-label">Практика</span>
-        </button>
+          <button
+            type="button"
+            className={`gtab-btn ${activeTab === 'practice' ? 'active' : ''}`}
+            onClick={() => onSelectTab('practice')}
+            aria-current={activeTab === 'practice' ? 'page' : undefined}
+          >
+            <span className="gtab-icon-wrap">
+              <IconPractice active={activeTab === 'practice'} />
+            </span>
+            <span className="gtab-label">Практика</span>
+          </button>
+        </div>
       </nav>
     </>
   );

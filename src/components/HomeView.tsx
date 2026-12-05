@@ -2,7 +2,31 @@ import { useMemo, useState } from 'react';
 import type { AppStorageState, LearningStep, LessonData, LessonsIndex } from '../types/lesson';
 import { computeStreak } from '../utils/storage';
 import { ProgressRing } from './BannerArtwork';
-import { IconCheck, IconChevronRight, IconLock, IconPlay, IconPractice } from './Icons';
+import {
+  IconArrowUpRight,
+  IconCheck,
+  IconChevronRight,
+  IconFlame,
+  IconLock,
+  IconPlay,
+  IconPractice,
+  LessonTopicIcon,
+} from './Icons';
+
+function getSwissGreeting(): string {
+  const hour = new Date().getHours();
+  if (hour >= 5 && hour < 12) return 'Guten Morgen!';
+  if (hour >= 18 && hour < 23) return 'Guten Abend!';
+  return 'Grüezi!';
+}
+
+function formatDaysRu(n: number): string {
+  const mod10 = n % 10;
+  const mod100 = n % 100;
+  if (mod10 === 1 && mod100 !== 11) return `${n} день`;
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${n} дня`;
+  return `${n} дней`;
+}
 
 interface HomeViewProps {
   index: LessonsIndex;
@@ -11,6 +35,8 @@ interface HomeViewProps {
   failedLessonIds: number[];
   storage: AppStorageState;
   dayTick: number;
+  streakOpen: boolean;
+  onToggleStreak: () => void;
   onOpenLesson: (lessonId: number) => void;
   onStartStep: (lessonId: number, stepId: string) => void;
   onOpenPractice: (lessonId: number) => void;
@@ -70,6 +96,8 @@ export function HomeView({
   failedLessonIds,
   storage,
   dayTick,
+  streakOpen,
+  onToggleStreak,
   onOpenLesson,
   onStartStep,
   onOpenPractice,
@@ -120,30 +148,52 @@ export function HomeView({
         </div>
       )}
 
-      {/* 1. COMPACT TODAY CARD (Week rhythm + 1 smart Continue row) */}
-      <section className="card-block day-compact-card" aria-label="Сегодня">
-        <div className="card-block-head">
-          <h2 className="card-block-title">Сегодня</h2>
-          <span className={`card-block-meta ${streakInfo.activeToday ? 'meta-ok' : ''}`}>
-            {streakInfo.activeToday
-              ? `День засчитан · серия ${streakInfo.streakDays}`
-              : '1 шаг, практика или 10 слов'}
-          </span>
+      {/* 1. SWISS GREETING + COLLAPSIBLE STREAK + PRIMARY CONTINUE CARD */}
+      <section className="home-hero-group" aria-label="Приветствие и продолжение обучения">
+        <div className="home-greeting-block">
+          <h1 className="home-greeting-title" lang="de">
+            {getSwissGreeting()}
+          </h1>
+          <button
+            type="button"
+            className={`home-streak-trigger ${streakInfo.activeToday ? 'active' : ''}`}
+            onClick={onToggleStreak}
+            aria-expanded={streakOpen}
+          >
+            <IconFlame active={streakInfo.activeToday} />
+            <span>
+              {streakInfo.streakDays > 0
+                ? streakInfo.activeToday
+                  ? `${formatDaysRu(streakInfo.streakDays)} подряд · сегодня засчитан`
+                  : `${formatDaysRu(streakInfo.streakDays)} подряд · закрой сегодня`
+                : 'Начни серию сегодня · 1 шаг или 10 слов'}
+            </span>
+            <span className={`home-streak-caret ${streakOpen ? 'open' : ''}`} aria-hidden="true">
+              <IconChevronRight />
+            </span>
+          </button>
         </div>
 
-        <div className="week-strip" aria-label="Активность за неделю">
-          {streakInfo.weekDays.map((d) => (
-            <div
-              key={d.key}
-              className={`week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''}`}
-            >
-              <span className="week-dot">{d.active ? <IconCheck size={12} /> : ''}</span>
-              <span className="week-label">{d.label}</span>
+        {streakOpen && (
+          <div className="week-drawer" aria-label="Активность за неделю">
+            <div className="week-strip">
+              {streakInfo.weekDays.map((d) => (
+                <div
+                  key={d.key}
+                  className={`week-day ${d.active ? 'active' : ''} ${d.isToday ? 'today' : ''}`}
+                >
+                  <span className="week-dot">{d.active ? <IconCheck size={12} /> : ''}</span>
+                  <span className="week-label">{d.label}</span>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
+            <p className="week-drawer-note">
+              1 шаг теории, раунд практики или 10 слов сохраняют серию дней.
+            </p>
+          </div>
+        )}
 
-        <button type="button" className="resume-row-btn" onClick={handleResume}>
+        <button type="button" className="continue-hero-card" onClick={handleResume}>
           <span className="resume-play-badge" aria-hidden="true">
             {resumeInfo.nextStep ? <IconPlay size={13} /> : <IconPractice />}
           </span>
@@ -152,14 +202,18 @@ export function HomeView({
               {resumeInfo.doneSteps === 0 && resumeInfo.practicePct === 0
                 ? 'Начать'
                 : 'Продолжить'}
+              {' · '}Lektion {activeLesson.id}
+              {resumeInfo.nextStep ? ` · ${resumeInfo.nextStep.badge}` : ''}
             </span>
             <span className="resume-row-title">
               {resumeInfo.nextStep
-                ? `Lektion ${activeLesson.id} · ${resumeInfo.nextStep.badge}: ${resumeInfo.nextStep.title}`
-                : `Lektion ${activeLesson.id} · Практика (${resumeInfo.practicePct}%)`}
+                ? resumeInfo.nextStep.title
+                : `Практика (${resumeInfo.practicePct}%)`}
             </span>
           </span>
-          <IconChevronRight />
+          <span className="resume-row-arrow" aria-hidden="true">
+            <IconArrowUpRight size={17} />
+          </span>
         </button>
       </section>
 
@@ -192,6 +246,48 @@ export function HomeView({
               const lesson = availableLessons[meta.id]!;
               const m = computeLessonMetrics(lesson, storage);
               const numLabel = String(meta.id).padStart(2, '0');
+              const coverSrc = meta.coverImage ?? lesson.coverImage;
+              const coverPos = meta.coverPosition ?? lesson.coverPosition ?? 'center';
+
+              if (coverSrc) {
+                return (
+                  <button
+                    key={meta.id}
+                    type="button"
+                    className={`lesson-photo-card accent-${meta.accent ?? 'blue'}`}
+                    onClick={() => onOpenLesson(meta.id)}
+                  >
+                    <img
+                      src={coverSrc}
+                      alt=""
+                      className="lesson-photo-img"
+                      style={{ objectPosition: coverPos }}
+                      loading="eager"
+                      decoding="async"
+                    />
+                    <div className="lesson-photo-scrim" aria-hidden="true" />
+
+                    <div className="lesson-photo-top">
+                      <span className="lesson-photo-kicker">Lektion {numLabel}</span>
+                      <span className="lesson-pct-chip">{m.combinedPct}%</span>
+                    </div>
+
+                    <div className="lesson-photo-bottom">
+                      <div className="lesson-photo-texts">
+                        <span className="lesson-photo-de" lang="de">{meta.titleDe}</span>
+                        <span className="lesson-photo-ru">{meta.titleRu}</span>
+                      </div>
+                    </div>
+
+                    <div className="lesson-photo-bar" aria-hidden="true">
+                      <div
+                        className="lesson-photo-bar-fill"
+                        style={{ width: `${m.combinedPct}%` }}
+                      />
+                    </div>
+                  </button>
+                );
+              }
 
               return (
                 <button
@@ -200,7 +296,7 @@ export function HomeView({
                   className="lesson-peer-card"
                   onClick={() => onOpenLesson(meta.id)}
                 >
-                  <span className={`lesson-num-badge accent-${meta.accent ?? 'slate'}`}>
+                  <span className={`lesson-num-badge accent-${meta.accent ?? 'teal'}`}>
                     {numLabel}
                   </span>
 
@@ -226,9 +322,14 @@ export function HomeView({
           <div className="soon-grouped-card" aria-label="Скоро в курсе">
             {soonInLevel.map((meta) => (
               <div key={meta.id} className="soon-grouped-row">
-                <span className="soon-num">{String(meta.id).padStart(2, '0')}</span>
+                <span className={`soon-topic-icon tone-${meta.accent ?? 'slate'}`} aria-hidden="true">
+                  <LessonTopicIcon lessonId={meta.id} size={19} />
+                </span>
                 <span className="soon-texts">
-                  <span className="soon-title">{meta.titleDe}</span>
+                  <span className="soon-title">
+                    <span className="soon-num-inline">{String(meta.id).padStart(2, '0')}</span>
+                    <span lang="de">{meta.titleDe}</span>
+                  </span>
                   <span className="soon-sub">{meta.titleRu}</span>
                 </span>
                 <span className="soon-pill">

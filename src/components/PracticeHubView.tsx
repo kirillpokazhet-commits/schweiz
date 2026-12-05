@@ -97,37 +97,63 @@ export function PracticeHubView({
         </div>
       )}
 
-      {/* Calm Minimalist Practice Summary Card */}
-      <section className="card-block" aria-label="Практика лекции">
-        <div className="practice-head-row">
-          <div className="practice-head-texts">
-            <span className="quiet-kicker">
-              Lektion {selectedLesson.id} · {selectedLesson.level}
-            </span>
-            <h1 className="hub-card-title">{selectedLesson.titleDe}</h1>
-            <p className="hub-card-sub">{selectedLesson.titleRu}</p>
+      {/* Photographic Practice Summary Card */}
+      <section className="card-block card-photo-shell" aria-label="Практика лекции">
+        {selectedLesson.coverImage ? (
+          <div className="hub-photo-head">
+            <img
+              src={selectedLesson.coverImage}
+              alt=""
+              className="hub-photo-img"
+              style={{ objectPosition: selectedLesson.coverPosition ?? 'center' }}
+              loading="eager"
+              decoding="async"
+            />
+            <div className="hub-photo-scrim" aria-hidden="true" />
+            <div className="hub-photo-row">
+              <div className="hub-photo-texts">
+                <span className="lesson-glass-pill">
+                  Lektion {selectedLesson.id} · {selectedLesson.level}
+                </span>
+                <h1 className="hub-photo-title">{selectedLesson.titleDe}</h1>
+                <p className="hub-photo-sub">{selectedLesson.titleRu}</p>
+              </div>
+              <ProgressRing percent={totalPct} size={50} strokeWidth={4.5} glass />
+            </div>
           </div>
-          <ProgressRing percent={totalPct} size={56} strokeWidth={5} />
+        ) : (
+          <div className="practice-head-row hub-fallback-pad">
+            <div className="practice-head-texts">
+              <span className="quiet-kicker">
+                Lektion {selectedLesson.id} · {selectedLesson.level}
+              </span>
+              <h1 className="hub-card-title">{selectedLesson.titleDe}</h1>
+              <p className="hub-card-sub">{selectedLesson.titleRu}</p>
+            </div>
+            <ProgressRing percent={totalPct} size={56} strokeWidth={5} />
+          </div>
+        )}
+
+        <div className="hub-card-body">
+          <button
+            type="button"
+            className="btn-primary btn-brand"
+            onClick={() => onStartAllPractice(selectedLesson.id)}
+          >
+            <IconPlay size={16} />
+            <span>
+              {totalPct === 0
+                ? 'Начать практику'
+                : totalPct < 100
+                  ? `Продолжить практику (${totalPct}%)`
+                  : 'Пройти практику заново'}
+            </span>
+          </button>
+
+          <p className="quiet-footnote">
+            Без клавиатуры · шпаргалка «?» открывается внутри заданий
+          </p>
         </div>
-
-        <button
-          type="button"
-          className="btn-primary"
-          onClick={() => onStartAllPractice(selectedLesson.id)}
-        >
-          <IconPlay size={16} />
-          <span>
-            {totalPct === 0
-              ? 'Начать практику'
-              : totalPct < 100
-                ? `Продолжить практику (${totalPct}%)`
-                : 'Пройти практику заново'}
-          </span>
-        </button>
-
-        <p className="quiet-footnote">
-          Без клавиатуры · шпаргалка «?» открывается внутри заданий
-        </p>
       </section>
 
       {hasMistakes && (

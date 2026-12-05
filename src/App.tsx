@@ -51,6 +51,7 @@ export function App() {
   const [storage, setStorage] = useState<AppStorageState>(() => loadStorageState());
   const [error, setError] = useState<string | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [streakOpen, setStreakOpen] = useState(false);
   const [dayTick, setDayTick] = useState(0);
 
   const loadData = useCallback(async (forceRefresh = false) => {
@@ -333,6 +334,14 @@ export function App() {
         wordsDueBadge={globalDeckStats.dueTodayTotal}
         onGoHome={handleGoHome}
         onSelectTab={handleSelectTab}
+        onToggleStreak={() => {
+          if (activeTab !== 'home') {
+            go({ view: 'tab', tab: 'home' });
+            setStreakOpen(true);
+          } else {
+            setStreakOpen((prev) => !prev);
+          }
+        }}
         onOpenSettings={() => setSettingsOpen(true)}
       >
         {activeTab === 'home' && (
@@ -343,6 +352,8 @@ export function App() {
             failedLessonIds={failedLessonIds}
             storage={storage}
             dayTick={dayTick}
+            streakOpen={streakOpen}
+            onToggleStreak={() => setStreakOpen((prev) => !prev)}
             onOpenLesson={handleOpenLesson}
             onStartStep={(lessonId, stepId) => {
               rememberLesson(lessonId);

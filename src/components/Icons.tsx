@@ -1,9 +1,15 @@
 import {
+  Armchair,
   ArrowCounterClockwise,
   ArrowRight,
+  ArrowsClockwise,
   ArrowsLeftRight,
+  ArrowUpRight,
+  Backpack,
+  Bank,
   BookOpen,
   Briefcase,
+  Buildings,
   Cards,
   CaretLeft,
   CaretRight,
@@ -12,22 +18,31 @@ import {
   CheckCircle,
   CheckSquareOffset,
   Circle,
+  Clock,
   Compass,
+  Confetti,
   DownloadSimple,
   Eye,
   EyeSlash,
+  FirstAidKit,
   Flame,
   GraduationCap,
+  HandWaving,
   House,
   Lightbulb,
   LockSimple,
   MagnifyingGlass,
+  Mountains,
   Play,
   Question,
+  ShoppingBag,
   SlidersHorizontal,
   SpeakerHigh,
+  Train,
   Trophy,
+  TShirt,
   UploadSimple,
+  UsersThree,
   WarningCircle,
   X,
   XCircle,
@@ -37,20 +52,20 @@ import {
 export const ICON_WEIGHT: IconWeight = 'regular';
 
 export function IconHome({ active = false }: { active?: boolean }) {
-  return <House size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
+  return <House size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconCourse({ active = false }: { active?: boolean }) {
-  return <Compass size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
+  return <Compass size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconCards({ active = false }: { active?: boolean }) {
-  return <Cards size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
+  return <Cards size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconPractice({ active = false }: { active?: boolean }) {
   return (
-    <CheckSquareOffset size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />
+    <CheckSquareOffset size={19} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />
   );
 }
 
@@ -79,7 +94,15 @@ export function IconChevronRight() {
 }
 
 export function IconArrowRight() {
-  return <ArrowRight size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <ArrowRight size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
+}
+
+export function IconArrowUpRight({ size = 17 }: { size?: number }) {
+  return <ArrowUpRight size={size} weight={ICON_WEIGHT} aria-hidden="true" />;
+}
+
+export function IconFlip({ size = 15 }: { size?: number }) {
+  return <ArrowsClockwise size={size} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconReset() {
@@ -127,19 +150,19 @@ export function IconQuestion() {
 }
 
 export function IconLightbulb() {
-  return <Lightbulb size={18} weight="fill" aria-hidden="true" />;
+  return <Lightbulb size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconChat() {
-  return <ChatCircleDots size={18} weight="fill" aria-hidden="true" />;
+  return <ChatCircleDots size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconExam() {
-  return <GraduationCap size={20} weight="fill" aria-hidden="true" />;
+  return <GraduationCap size={19} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconBriefcase() {
-  return <Briefcase size={18} weight="fill" aria-hidden="true" />;
+  return <Briefcase size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconSearch() {
@@ -167,11 +190,47 @@ export function IconUpload() {
 }
 
 export function IconWarning() {
-  return <WarningCircle size={20} weight="fill" aria-hidden="true" />;
+  return <WarningCircle size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconLock() {
-  return <LockSimple size={16} weight={ICON_WEIGHT} aria-hidden="true" />;
+  return <LockSimple size={14} weight={ICON_WEIGHT} aria-hidden="true" />;
+}
+
+export function LessonTopicIcon({ lessonId, size = 19 }: { lessonId: number; size?: number }) {
+  const props = { size, weight: ICON_WEIGHT, 'aria-hidden': true as const };
+  switch (lessonId) {
+    case 1:
+      return <HandWaving {...props} />;
+    case 2:
+      return <UsersThree {...props} />;
+    case 3:
+      return <ShoppingBag {...props} />;
+    case 4:
+      return <Armchair {...props} />;
+    case 5:
+      return <Clock {...props} />;
+    case 6:
+      return <Mountains {...props} />;
+    case 7:
+      return <Backpack {...props} />;
+    case 8:
+      return <Briefcase {...props} />;
+    case 9:
+      return <Buildings {...props} />;
+    case 10:
+      return <FirstAidKit {...props} />;
+    case 11:
+      return <Train {...props} />;
+    case 12:
+      return <Bank {...props} />;
+    case 13:
+      return <TShirt {...props} />;
+    case 14:
+      return <Confetti {...props} />;
+    default:
+      return <BookOpen {...props} />;
+  }
 }
 
 export function SwissFlagBadge({ size = 16 }: { size?: number }) {

@@ -10,12 +10,13 @@ import {
   previewRatingIntervalDays,
   reviewCard,
 } from '../utils/srs';
+import { SwissVictoryBanner } from './BannerArtwork';
 import {
   IconChevronLeft,
   IconChevronRight,
   IconClose,
-  IconDoneCheck,
   IconEye,
+  IconFlip,
   IconReset,
   IconSpeaker,
   IconSwap,
@@ -274,126 +275,176 @@ export function FlashcardSessionView({
         )}
 
         {!currentCard ? (
-          <div className="victory-card">
-            <div className="victory-icon">
-              <IconDoneCheck size={40} />
-            </div>
-            <h1 className="victory-title">Раунд завершён!</h1>
-            <p className="victory-sub">
-              Изучено слов: {stats.learnedCount} из {stats.total}.
-              {stats.unseenCount > 0
-                ? ` В запасе ещё ${stats.unseenCount} новых слов.`
-                : stats.nextDueDays !== null
-                  ? ` Следующее повторение примерно через ${formatIntervalRu(stats.nextDueDays)}.`
-                  : ''}
-            </p>
-            <div className="victory-actions">
-              {stats.unseenCount > 0 && (
-                <button
-                  type="button"
-                  className="btn-primary"
-                  onClick={() => setExtraNewBudget((prev) => prev + 10)}
-                >
-                  Учить ещё +{Math.min(10, stats.unseenCount)} новых слов
+          <div className="victory-card victory-card-photo">
+            <SwissVictoryBanner badge="Раунд слов завершён" />
+            <div className="victory-card-body">
+              <h1 className="victory-title">Раунд завершён!</h1>
+              <p className="victory-sub">
+                Изучено слов: {stats.learnedCount} из {stats.total}.
+                {stats.unseenCount > 0
+                  ? ` В запасе ещё ${stats.unseenCount} новых слов.`
+                  : stats.nextDueDays !== null
+                    ? ` Следующее повторение примерно через ${formatIntervalRu(stats.nextDueDays)}.`
+                    : ''}
+              </p>
+              <div className="victory-actions">
+                {stats.unseenCount > 0 && (
+                  <button
+                    type="button"
+                    className="btn-primary btn-brand"
+                    onClick={() => setExtraNewBudget((prev) => prev + 10)}
+                  >
+                    Учить ещё +{Math.min(10, stats.unseenCount)} новых слов
+                  </button>
+                )}
+                <button type="button" className="btn-secondary" onClick={onClose}>
+                  Вернуться к словам
                 </button>
-              )}
-              <button type="button" className="btn-secondary" onClick={onClose}>
-                Вернуться к словам
-              </button>
+              </div>
             </div>
           </div>
         ) : (
-          <article className="study-card" onClick={() => setRevealed((r) => !r)}>
-            <div className="study-card-top">
-              <div className="study-card-badges">
-                {(() => {
-                  const badge = getPosBadge(currentCard);
-                  if (hideArticle && !revealed && !isRuToDe) {
-                    return <span className="pos-pill neutral">артикль скрыт</span>;
-                  }
-                  if (isRuToDe && !revealed) {
-                    return <span className="pos-pill neutral">переведи на DE</span>;
-                  }
-                  return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
-                })()}
-                {currentCard.isSwiss && (
-                  <span className="swiss-mini-pill">
-                    <SwissFlagBadge size={13} />
-                    <span>CH</span>
-                  </span>
-                )}
-              </div>
+          <div key={currentCard.id} className="flip-scene">
+            <div
+              className={`flip-card ${revealed ? 'is-flipped' : ''}`}
+              onClick={() => setRevealed((r) => !r)}
+              role="button"
+              tabIndex={0}
+              aria-label={revealed ? 'Перевернуть карточку обратно' : 'Перевернуть карточку'}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  setRevealed((r) => !r);
+                }
+              }}
+            >
+              {/* FRONT FACE */}
+              <article className="study-card flip-face flip-face-front">
+                <div className="study-card-top">
+                  <div className="study-card-badges">
+                    {(() => {
+                      const badge = getPosBadge(currentCard);
+                      if (hideArticle && !isRuToDe) {
+                        return <span className="pos-pill neutral">артикль скрыт</span>;
+                      }
+                      if (isRuToDe) {
+                        return <span className="pos-pill neutral">переведи на DE</span>;
+                      }
+                      return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
+                    })()}
+                    {currentCard.isSwiss && (
+                      <span className="swiss-mini-pill">
+                        <SwissFlagBadge size={13} />
+                        <span>CH</span>
+                      </span>
+                    )}
+                  </div>
 
-              {canSpeak && (!isRuToDe || revealed) && (
-                <button
-                  type="button"
-                  className="speak-icon-btn"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    speakGerman(fullGermanText);
-                  }}
-                  aria-label={`Произнести ${fullGermanText}`}
-                >
-                  <IconSpeaker size={20} />
-                </button>
-              )}
-            </div>
+                  {canSpeak && !isRuToDe && (
+                    <button
+                      type="button"
+                      className="speak-icon-btn"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakGerman(fullGermanText);
+                      }}
+                      aria-label={`Произнести ${fullGermanText}`}
+                    >
+                      <IconSpeaker size={20} />
+                    </button>
+                  )}
+                </div>
 
-            <div className="study-card-front">
-              {!isRuToDe ? (
-                <>
-                  <h2 className="card-word">
-                    {currentCard.article && (!hideArticle || revealed) && (
+                <div className="study-card-front">
+                  {!isRuToDe ? (
+                    <>
+                      <h2 className="card-word" lang="de">
+                        {currentCard.article && !hideArticle && (
+                          <span className="card-article-inline">{currentCard.article}</span>
+                        )}
+                        {currentCard.word}
+                      </h2>
+                      {currentCard.wordNote && (
+                        <div className="card-word-note">{currentCard.wordNote}</div>
+                      )}
+                    </>
+                  ) : (
+                    <h2 className="card-word card-word-ru">{currentCard.translationRu}</h2>
+                  )}
+                </div>
+
+                <div className="card-tap-hint">
+                  <IconFlip size={15} />
+                  <span>Нажми, чтобы перевернуть</span>
+                </div>
+              </article>
+
+              {/* BACK FACE */}
+              <article className="study-card flip-face flip-face-back">
+                <div className="study-card-top">
+                  <div className="study-card-badges">
+                    {(() => {
+                      const badge = getPosBadge(currentCard);
+                      return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
+                    })()}
+                    {currentCard.isSwiss && (
+                      <span className="swiss-mini-pill">
+                        <SwissFlagBadge size={13} />
+                        <span>CH</span>
+                      </span>
+                    )}
+                  </div>
+
+                  {canSpeak && (
+                    <button
+                      type="button"
+                      className="speak-icon-btn"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakGerman(fullGermanText);
+                      }}
+                      aria-label={`Произнести ${fullGermanText}`}
+                    >
+                      <IconSpeaker size={20} />
+                    </button>
+                  )}
+                </div>
+
+                <div className="study-card-back-main">
+                  <div className="card-back-term" lang="de">
+                    {currentCard.article && (
                       <span className="card-article-inline">{currentCard.article}</span>
                     )}
-                    {currentCard.word}
-                  </h2>
+                    <span>{currentCard.word}</span>
+                  </div>
                   {currentCard.wordNote && (
                     <div className="card-word-note">{currentCard.wordNote}</div>
                   )}
-                </>
-              ) : (
-                <h2 className="card-word card-word-ru">{currentCard.translationRu}</h2>
-              )}
-            </div>
-
-            {!revealed ? (
-              <div className="card-tap-hint">Нажми на карточку, чтобы увидеть ответ</div>
-            ) : (
-              <div className="study-card-reveal" onClick={(e) => e.stopPropagation()}>
-                {!isRuToDe ? (
                   <p className="card-translation">{currentCard.translationRu}</p>
-                ) : (
-                  <div className="card-translation-de-wrap">
-                    <p className="card-translation">
-                      {currentCard.article ? `${currentCard.article} ` : ''}
-                      {currentCard.word}
-                    </p>
-                    {currentCard.wordNote && (
-                      <div className="card-word-note">{currentCard.wordNote}</div>
-                    )}
-                  </div>
-                )}
+                </div>
 
-                <div className="example-card">
+                <div className="example-card" onClick={(e) => e.stopPropagation()}>
                   <div className="example-main">
-                    <div className="example-de">{currentCard.exampleDe}</div>
+                    <div className="example-de" lang="de">{currentCard.exampleDe}</div>
                     <div className="example-ru">{currentCard.exampleRu}</div>
                   </div>
                   {canSpeak && (
                     <button
                       type="button"
                       className="speak-icon-btn"
-                      onClick={() => speakGerman(currentCard.exampleDe)}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        speakGerman(currentCard.exampleDe);
+                      }}
                       aria-label={`Озвучить пример: ${currentCard.exampleDe}`}
                     >
                       <IconSpeaker size={19} />
                     </button>
                   )}
                 </div>
-              </div>
-            )}
-          </article>
+              </article>
+            </div>
+          </div>
         )}
       </main>
 
