@@ -1,7 +1,8 @@
-export type PrimaryTab = 'home' | 'course' | 'words' | 'practice';
+export type PrimaryTab = 'home' | 'words' | 'practice';
 
 export type AppRoute =
-  | { view: 'tab'; tab: PrimaryTab }
+  | { view: 'tab'; tab: PrimaryTab; lessonId?: number }
+  | { view: 'lesson'; lessonId: number }
   | { view: 'step'; lessonId: number; stepId: string }
   | { view: 'practice-session'; lessonId: number; topicId?: string; mode?: 'all' | 'mistakes' }
   | { view: 'words-session'; lessonId?: number; mode?: 'review' | 'all' };
@@ -13,9 +14,25 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
   const parts = clean.split('/').filter(Boolean);
   const head = parts[0];
 
-  if (head === 'course') return { view: 'tab', tab: 'course' };
+  // Legacy `#/course` cleanly maps to root Home where all lessons live equally
+  if (head === 'course') return { view: 'tab', tab: 'home' };
   if (head === 'words') return { view: 'tab', tab: 'words' };
-  if (head === 'practice') return { view: 'tab', tab: 'practice' };
+
+  if (head === 'practice') {
+    const lessonId = parts[1] ? Number(parts[1]) : undefined;
+    return {
+      view: 'tab',
+      tab: 'practice',
+      lessonId: lessonId && Number.isInteger(lessonId) && lessonId > 0 ? lessonId : undefined,
+    };
+  }
+
+  if (head === 'lesson' && parts[1]) {
+    const lessonId = Number(parts[1]);
+    if (Number.isInteger(lessonId) && lessonId > 0) {
+      return { view: 'lesson', lessonId };
+    }
+  }
 
   if (head === 'step' && parts[1] && parts[2]) {
     const lessonId = Number(parts[1]);
@@ -41,7 +58,7 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
     return {
       view: 'words-session',
       mode,
-      lessonId: lessonId && Number.isInteger(lessonId) ? lessonId : undefined,
+      lessonId: lessonId && Number.isInteger(lessonId) && lessonId > 0 ? lessonId : undefined,
     };
   }
 
@@ -50,8 +67,13 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
 
 export function routeToHash(route: AppRoute): string {
   if (route.view === 'tab') {
-    return route.tab === 'home' ? '#/' : `#/${route.tab}`;
+    if (route.tab === 'home') return '#/';
+    if (route.tab === 'practice' && route.lessonId) {
+      return `#/practice/${route.lessonId}`;
+    }
+    return `#/${route.tab}`;
   }
+  if (route.view === 'lesson') return `#/lesson/${route.lessonId}`;
   if (route.view === 'step') return `#/step/${route.lessonId}/${route.stepId}`;
   if (route.view === 'practice-session') {
     if (route.mode === 'mistakes') return `#/practice-session/${route.lessonId}/mistakes`;

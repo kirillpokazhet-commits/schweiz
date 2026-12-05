@@ -2,6 +2,7 @@ import type { Flashcard, LessonData, LessonsIndex } from '../types/lesson';
 
 export interface GlobalFlashcard extends Flashcard {
   lessonId: number;
+  lessonLevel: 'A1.1' | 'A1.2';
   lessonTitleDe: string;
 }
 
@@ -72,6 +73,7 @@ export function collectGlobalCards(lessons: LessonData[]): GlobalFlashcard[] {
       result.push({
         ...card,
         lessonId: lesson.id,
+        lessonLevel: lesson.level,
         lessonTitleDe: lesson.titleDe,
       });
     }
