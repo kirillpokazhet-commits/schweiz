@@ -9,6 +9,7 @@ import {
   formatIntervalShortRu,
   previewRatingIntervalDays,
   reviewCard,
+  shuffleItems,
 } from '../utils/srs';
 import { SwissVictoryBanner } from './BannerArtwork';
 import {
@@ -68,6 +69,7 @@ export function FlashcardSessionView({
   const [extraNewBudget, setExtraNewBudget] = useState(0);
   const [queueIds, setQueueIds] = useState<string[]>([]);
   const [sessionInitialLen, setSessionInitialLen] = useState(0);
+  const [allOrderIds, setAllOrderIds] = useState<string[]>([]);
   const [allIdx, setAllIdx] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
@@ -97,10 +99,12 @@ export function FlashcardSessionView({
     if (mode === 'review') {
       const q = buildDueQueue(cards, srsCards, {
         newCardLimit: stats.newTodayRemaining,
+        shuffle: true,
       }).map((c) => c.id);
       setQueueIds(q);
       setSessionInitialLen(q.length);
     } else {
+      setAllOrderIds(shuffleItems(cards).map((c) => c.id));
       setAllIdx(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -111,7 +115,9 @@ export function FlashcardSessionView({
       ? queueIds.length > 0
         ? cardMap.get(queueIds[0])
         : undefined
-      : cards[allIdx];
+      : allOrderIds.length > 0
+        ? cardMap.get(allOrderIds[allIdx])
+        : cards[allIdx];
 
   const currentSrs = currentCard ? srsCards[currentCard.id] : undefined;
   const isRuToDe = settings.cardDirection === 'ru-de';
@@ -163,7 +169,9 @@ export function FlashcardSessionView({
     setExtraNewBudget(0);
     setRevealed(false);
     setMode('review');
-    const q = buildDueQueue(cards, {}, { newCardLimit: settings.dailyNewLimit }).map((c) => c.id);
+    const q = buildDueQueue(cards, {}, { newCardLimit: settings.dailyNewLimit, shuffle: true }).map(
+      (c) => c.id
+    );
     setQueueIds(q);
     setSessionInitialLen(q.length);
   };

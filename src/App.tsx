@@ -93,8 +93,8 @@ export function App() {
       const curKey = getStudyDayKey();
       if (curKey !== lastKey) {
         lastKey = curKey;
+        setDayTick((t) => t + 1);
       }
-      setDayTick((t) => t + 1);
     };
     const onVisibility = () => {
       if (document.visibilityState === 'visible') checkDayRollover();
@@ -151,6 +151,15 @@ export function App() {
     }
     return sortedAvailableLessons[0];
   }, [availableLessons, storage.activeLessonId, sortedAvailableLessons]);
+
+  const wordsSessionLessonId = route.view === 'words-session' ? route.lessonId : undefined;
+  const wordsSessionCards = useMemo(
+    () =>
+      wordsSessionLessonId
+        ? globalCards.filter((c) => c.lessonId === wordsSessionLessonId)
+        : globalCards,
+    [globalCards, wordsSessionLessonId]
+  );
 
   const go = (next: AppRoute, replace = false) => {
     stopSpeaking();
@@ -276,13 +285,11 @@ export function App() {
   }
 
   if (route.view === 'words-session') {
-    const sessionCards = route.lessonId
-      ? globalCards.filter((c) => c.lessonId === route.lessonId)
-      : globalCards;
     return (
       <div className="app-shell">
         <FlashcardSessionView
-          cards={sessionCards}
+          key={`words-${route.mode ?? 'review'}-${route.lessonId ?? 'all'}`}
+          cards={wordsSessionCards}
           initialMode={route.mode ?? 'review'}
           srsCards={storage.srsCards}
           introducedTodayIds={introducedTodayIds}

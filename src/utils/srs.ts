@@ -195,8 +195,21 @@ export function computeDeckStats(
 }
 
 /**
+ * Fisher-Yates shuffle returning a new array without mutating the input.
+ */
+export function shuffleItems<T>(items: readonly T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/**
  * Builds the spaced-repetition queue: due review cards first (oldest due first),
- * followed by up to `newCardLimit` unseen cards.
+ * followed by up to `newCardLimit` unseen cards. When `shuffle` is enabled,
+ * unseen cards are sampled across the deck and the round order is randomized.
  */
 export function buildDueQueue<T extends { id: string }>(
   cards: T[],
@@ -204,25 +217,30 @@ export function buildDueQueue<T extends { id: string }>(
   options: {
     newCardLimit?: number;
     now?: number;
+    shuffle?: boolean;
   } = {}
 ): T[] {
-  const { newCardLimit = 10, now = Date.now() } = options;
+  const { newCardLimit = 10, now = Date.now(), shuffle = false } = options;
   const dueReviews: { card: T; dueAt: number }[] = [];
-  const newCards: T[] = [];
+  const unseenCards: T[] = [];
 
   for (const card of cards) {
     const state = srsCards[card.id];
     if (!state) {
-      if (newCards.length < newCardLimit) {
-        newCards.push(card);
-      }
+      unseenCards.push(card);
     } else if (state.dueAt <= now) {
       dueReviews.push({ card, dueAt: state.dueAt });
     }
   }
 
   dueReviews.sort((a, b) => a.dueAt - b.dueAt);
-  return [...dueReviews.map((item) => item.card), ...newCards];
+
+  if (!shuffle) {
+    return [...dueReviews.map((item) => item.card), ...unseenCards.slice(0, newCardLimit)];
+  }
+
+  const pickedNew = shuffleItems(unseenCards).slice(0, newCardLimit);
+  return shuffleItems([...dueReviews.map((item) => item.card), ...pickedNew]);
 }
 
 export interface WordStrengthStats {
