@@ -49,11 +49,11 @@
   --brand-grad-active: linear-gradient(135deg, #c41b12 0%, #991b1b 100%);
   --brand-shadow: 0 5px 16px rgba(213, 43, 30, 0.24);
 
-  /* Unified Lesson Accent (Swiss Red) */
-  --lesson-accent: #d52b1e;
-  --lesson-accent-soft: #fff1f0;
-  --lesson-accent-border: rgba(213, 43, 30, 0.22);
-  --lesson-accent-glow: rgba(213, 43, 30, 0.12);
+  /* Unified Lesson Accent */
+  --lesson-accent: #111827;
+  --lesson-accent-soft: #f1f5f9;
+  --lesson-accent-border: rgba(17, 24, 39, 0.16);
+  --lesson-accent-glow: rgba(17, 24, 39, 0.08);
 
   /* Semantic Accents */
   --ok: #15803d;
@@ -1002,8 +1002,8 @@ button:disabled {
 }
 
 .week-day.today .week-dot {
-  border-color: var(--action-bg);
-  background: var(--lesson-accent-soft);
+  border-color: #111827;
+  background: #f1f5f9;
 }
 
 .week-day.active .week-dot {
@@ -1018,7 +1018,7 @@ button:disabled {
 }
 
 .week-day.today .week-label {
-  color: var(--action-bg);
+  color: #111827;
   font-weight: 700;
 }
 
@@ -1801,10 +1801,10 @@ button:disabled {
   --lesson-accent-glow: rgba(15, 92, 110, 0.13);
 }
 .lesson-theme-blue {
-  --lesson-accent: #d52b1e;
-  --lesson-accent-soft: #fff1f0;
-  --lesson-accent-border: rgba(213, 43, 30, 0.22);
-  --lesson-accent-glow: rgba(213, 43, 30, 0.12);
+  --lesson-accent: #111827;
+  --lesson-accent-soft: #f1f5f9;
+  --lesson-accent-border: rgba(17, 24, 39, 0.16);
+  --lesson-accent-glow: rgba(17, 24, 39, 0.08);
 }
 .lesson-theme-emerald {
   --lesson-accent: #047857;
@@ -2210,8 +2210,14 @@ button:disabled {
 }
 
 .filter-chip.active {
-  background: var(--action-bg);
-  border-color: var(--action-bg);
+  background: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+
+.filter-chip-sm.active {
+  background: #334155;
+  border-color: #334155;
   color: #ffffff;
 }
 
@@ -2995,7 +3001,7 @@ button:disabled {
 
 .cloze-gap.filled {
   border-style: solid;
-  border-color: var(--action-bg);
+  border-color: #111827;
   color: var(--text);
 }
 
@@ -3043,7 +3049,7 @@ button:disabled {
 }
 
 .word-chip.in-answer {
-  border-color: var(--action-bg);
+  border-color: #111827;
 }
 .word-chip.in-answer.correct {
   border-color: var(--ok-accent);
@@ -3115,7 +3121,7 @@ button:disabled {
 }
 
 .match-item.active {
-  border: 2px solid var(--action-bg);
+  border: 2px solid #111827;
   background: var(--surface-subtle);
 }
 
@@ -3299,8 +3305,8 @@ button:disabled {
 }
 
 .option-pill-btn.active {
-  background: var(--action-bg);
-  border-color: var(--action-bg);
+  background: #111827;
+  border-color: #111827;
   color: #ffffff;
 }
 
@@ -3757,8 +3763,8 @@ button:disabled {
 }
 
 .limit-chip.active {
-  background: var(--action-bg);
-  border-color: var(--action-bg);
+  background: #111827;
+  border-color: #111827;
   color: #ffffff;
 }
 
@@ -4722,8 +4728,8 @@ button:disabled {
 }
 
 .bento-step-dot.current {
-  background: var(--action-bg);
-  box-shadow: 0 0 0 3px var(--lesson-accent-glow);
+  background: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.14);
 }
 
 .bento-hero-caption {
@@ -4813,8 +4819,8 @@ button:disabled {
 }
 
 .bento-step-row.current {
-  border-color: var(--lesson-accent-border);
-  box-shadow: 0 4px 16px var(--lesson-accent-glow);
+  border-color: rgba(17, 24, 39, 0.14);
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.07);
 }
 
 .bento-step-circle {
@@ -4833,9 +4839,9 @@ button:disabled {
 }
 
 .bento-step-circle.current {
-  background: var(--brand-grad);
+  background: #111827;
   color: #ffffff;
-  box-shadow: var(--brand-shadow);
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.2);
 }
 
 .bento-step-circle.done {
@@ -4880,7 +4886,7 @@ button:disabled {
 }
 
 .bento-step-right.active {
-  color: var(--action-bg);
+  color: #111827;
 }
 
 .bento-step-right.done {
@@ -4929,8 +4935,8 @@ button:disabled {
 }
 
 .bento-mini-icon.blue {
-  background: var(--lesson-accent-soft);
-  color: var(--action-bg);
+  background: #f1f5f9;
+  color: #111827;
 }
 
 .bento-mini-icon.slate {
