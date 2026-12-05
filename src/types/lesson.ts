@@ -231,10 +231,21 @@ export interface LessonProgress {
   knownWordIds: string[];
 }
 
+export type CardDirection = 'de-ru' | 'ru-de' | 'mixed';
+export type SpeechLangPref = 'auto' | 'de-CH' | 'de-DE' | 'de-AT';
+export type SpeechRate = 0.7 | 0.92 | 1.1;
+export type DayCutoffHour = 0 | 3 | 5;
+
 export interface AppSettings {
   dailyNewLimit: number;
-  cardDirection: 'de-ru' | 'ru-de';
+  cardDirection: CardDirection;
   hideArticleOnFront: boolean;
+  colorizeArticles: boolean;
+  speechLang: SpeechLangPref;
+  speechVoiceURI: string | null;
+  speechRate: SpeechRate;
+  autoSpeakCards: boolean;
+  dayCutoffHour: DayCutoffHour;
 }
 
 export interface AppStorageState {
@@ -243,9 +254,11 @@ export interface AppStorageState {
   lessonProgress: Record<number, LessonProgress>;
   /** Global Anki spaced-repetition state (strictly independent from lesson word study) */
   srsCards: Record<string, SrsState>;
-  /** Calendar day key (YYYY-MM-DD, local midnight) -> newly introduced Global Anki card IDs */
+  /** Calendar day key (YYYY-MM-DD, respecting dayCutoffHour) -> newly introduced Global Anki card IDs */
   dailyNewLog: Record<string, string[]>;
-  /** Calendar day key (YYYY-MM-DD, local midnight) -> daily study activity */
+  /** Calendar day key (YYYY-MM-DD, respecting dayCutoffHour) -> daily study activity */
   activityLog: Record<string, DayActivity>;
   settings: AppSettings;
+  /** Timestamp (ms) of the last exported JSON backup */
+  lastBackupAt?: number;
 }

@@ -97,8 +97,16 @@ export function WordsHubView({
       computeDeckStats(scopedCards, srsCards, {
         dailyNewLimit: settings.dailyNewLimit,
         introducedTodayIds,
+        cutoffHour: settings.dayCutoffHour,
       }),
-    [scopedCards, srsCards, settings.dailyNewLimit, introducedTodayIds, dayTick]
+    [
+      scopedCards,
+      srsCards,
+      settings.dailyNewLimit,
+      settings.dayCutoffHour,
+      introducedTodayIds,
+      dayTick,
+    ]
   );
 
   const filteredDict = useMemo(() => {
@@ -265,11 +273,13 @@ export function WordsHubView({
                       {card.article && (
                         <span
                           className={`dict-art ${
-                            card.article === 'der'
-                              ? 'der'
-                              : card.article === 'das'
-                                ? 'das'
-                                : 'die'
+                            !settings.colorizeArticles
+                              ? 'neutral'
+                              : card.article === 'der'
+                                ? 'der'
+                                : card.article === 'das'
+                                  ? 'das'
+                                  : 'die'
                           }`}
                         >
                           {card.article}

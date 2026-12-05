@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import type { AppSettings, Flashcard, LessonData } from '../types/lesson';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { AppSettings, CardDirection, Flashcard, LessonData } from '../types/lesson';
 import { formatCardSpeechText, isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
 import { shuffleItems } from '../utils/srs';
 import { SwissVictoryBanner } from './BannerArtwork';
@@ -26,12 +26,33 @@ interface LessonWordsSessionViewProps {
   onUpdateSettings: (patch: Partial<AppSettings>) => void;
 }
 
-function getPosBadge(card: Flashcard): { label: string; cls: string } {
+function getArticleColorClass(article: Flashcard['article'], colorize: boolean): string {
+  if (!colorize || !article) return '';
+  if (article === 'der') return 'der';
+  if (article === 'das') return 'das';
+  return 'die';
+}
+
+function nextCardDirection(cur: CardDirection): CardDirection {
+  if (cur === 'de-ru') return 'ru-de';
+  if (cur === 'ru-de') return 'mixed';
+  return 'de-ru';
+}
+
+function getDirectionLabel(dir: CardDirection): string {
+  if (dir === 'ru-de') return 'RU → DE';
+  if (dir === 'mixed') return 'Смешанно';
+  return 'DE → RU';
+}
+
+function getPosBadge(card: Flashcard, colorize: boolean): { label: string; cls: string } {
   if (card.partOfSpeech === 'noun') {
-    if (card.article === 'der') return { label: 'der · м. р.', cls: 'der' };
-    if (card.article === 'die') return { label: 'die · ж. р.', cls: 'die' };
-    if (card.article === 'das') return { label: 'das · ср. р.', cls: 'das' };
-    if (card.article === 'die (Pl.)') return { label: 'die · мн. ч.', cls: 'die' };
+    if (card.article === 'der') return { label: 'der · м. р.', cls: colorize ? 'der' : 'neutral' };
+    if (card.article === 'die') return { label: 'die · ж. р.', cls: colorize ? 'die' : 'neutral' };
+    if (card.article === 'das') return { label: 'das · ср. р.', cls: colorize ? 'das' : 'neutral' };
+    if (card.article === 'die (Pl.)') {
+      return { label: 'die · мн. ч.', cls: colorize ? 'die' : 'neutral' };
+    }
   }
   const map: Record<Flashcard['partOfSpeech'], string> = {
     noun: 'сущ.',
@@ -67,6 +88,8 @@ export function LessonWordsSessionView({
   const [turnId, setTurnId] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [mixedIsRuToDe, setMixedIsRuToDe] = useState(() => Math.random() < 0.5);
+  const spokenTurnRef = useRef(-1);
 
   const canSpeak = isSpeechSupported();
 
@@ -80,6 +103,8 @@ export function LessonWordsSessionView({
     stopSpeaking();
     setRevealed(false);
     setConfirmReset(false);
+    setMixedIsRuToDe(Math.random() < 0.5);
+    spokenTurnRef.current = -1;
     setTurnId((t) => t + 1);
 
     if (mode === 'study') {
@@ -106,38 +131,98 @@ export function LessonWordsSessionView({
         ? cardMap.get(browseIds[browseIdx])
         : lesson.cards[browseIdx];
 
-  const isRuToDe = settings.cardDirection === 'ru-de';
+  const isRuToDe =
+    settings.cardDirection === 'ru-de'
+      ? true
+      : settings.cardDirection === 'mixed'
+        ? mixedIsRuToDe
+        : false;
   const hideArticle = settings.hideArticleOnFront && Boolean(currentCard?.article);
   const fullGermanText = currentCard
     ? formatCardSpeechText(currentCard.article, currentCard.word)
     : '';
 
+  useEffect(() => {
+    if (!settings.autoSpeakCards || !canSpeak || !currentCard || isRuToDe) return;
+    if (spokenTurnRef.current === turnId) return;
+    spokenTurnRef.current = turnId;
+    speakGerman(formatCardSpeechText(currentCard.article, currentCard.word));
+  }, [currentCard, isRuToDe, turnId, settings.autoSpeakCards, canSpeak]);
+
+  const triggerFlip = (nextRevealed: boolean) => {
+    setRevealed(nextRevealed);
+    if (nextRevealed && settings.autoSpeakCards && canSpeak && currentCard) {
+      if (isRuToDe || spokenTurnRef.current !== turnId) {
+        spokenTurnRef.current = turnId;
+        speakGerman(fullGermanText);
+      }
+    }
+  };
+
   const handleDecision = (known: boolean) => {
     if (!currentCard || mode !== 'study') return;
-    stopSpeaking();
     onMarkWord(currentCard.id, known);
-    setRevealed(false);
-    setTurnId((t) => t + 1);
 
-    setQueueIds((prev) => {
-      const [head, ...rest] = prev;
-      if (!head) return [];
-      if (!known) {
-        const insertAt = Math.min(3, rest.length);
-        const updated = [...rest];
-        updated.splice(insertAt, 0, head);
-        return updated;
-      }
-      return rest;
-    });
+    const [head, ...rest] = queueIds;
+    const nextQueue = !head
+      ? []
+      : !known
+        ? (() => {
+            const insertAt = Math.min(3, rest.length);
+            const updated = [...rest];
+            updated.splice(insertAt, 0, head);
+            return updated;
+          })()
+        : rest;
+
+    const nextMixed = Math.random() < 0.5;
+    const nextIsRu =
+      settings.cardDirection === 'ru-de'
+        ? true
+        : settings.cardDirection === 'mixed'
+          ? nextMixed
+          : false;
+    const nextTurn = turnId + 1;
+    const nextCard = nextQueue.length > 0 ? cardMap.get(nextQueue[0]) : undefined;
+
+    setMixedIsRuToDe(nextMixed);
+    setRevealed(false);
+    setTurnId(nextTurn);
+    setQueueIds(nextQueue);
+
+    if (settings.autoSpeakCards && canSpeak && nextCard && !nextIsRu) {
+      spokenTurnRef.current = nextTurn;
+      speakGerman(formatCardSpeechText(nextCard.article, nextCard.word));
+    } else {
+      stopSpeaking();
+    }
   };
 
   const handleBrowseStep = (delta: number) => {
     if (lesson.cards.length === 0) return;
-    stopSpeaking();
+    const nextIdx = (browseIdx + delta + lesson.cards.length) % lesson.cards.length;
+    const nextMixed = Math.random() < 0.5;
+    const nextIsRu =
+      settings.cardDirection === 'ru-de'
+        ? true
+        : settings.cardDirection === 'mixed'
+          ? nextMixed
+          : false;
+    const nextTurn = turnId + 1;
+    const nextCard =
+      browseIds.length > 0 ? cardMap.get(browseIds[nextIdx]) : lesson.cards[nextIdx];
+
+    setMixedIsRuToDe(nextMixed);
     setRevealed(false);
-    setTurnId((t) => t + 1);
-    setBrowseIdx((prev) => (prev + delta + lesson.cards.length) % lesson.cards.length);
+    setTurnId(nextTurn);
+    setBrowseIdx(nextIdx);
+
+    if (settings.autoSpeakCards && canSpeak && nextCard && !nextIsRu) {
+      spokenTurnRef.current = nextTurn;
+      speakGerman(formatCardSpeechText(nextCard.article, nextCard.word));
+    } else {
+      stopSpeaking();
+    }
   };
 
   const handleConfirmReset = () => {
@@ -232,12 +317,14 @@ export function LessonWordsSessionView({
           <button
             type="button"
             className="option-pill-btn"
-            onClick={() =>
-              onUpdateSettings({ cardDirection: isRuToDe ? 'de-ru' : 'ru-de' })
-            }
+            onClick={() => {
+              const nextDir = nextCardDirection(settings.cardDirection);
+              if (nextDir === 'mixed') setMixedIsRuToDe(Math.random() < 0.5);
+              onUpdateSettings({ cardDirection: nextDir });
+            }}
           >
             <IconSwap />
-            <span>{isRuToDe ? 'RU → DE' : 'DE → RU'}</span>
+            <span>{getDirectionLabel(settings.cardDirection)}</span>
           </button>
 
           {!isRuToDe && (
@@ -296,14 +383,14 @@ export function LessonWordsSessionView({
           <div key={`${currentCard.id}-${turnId}`} className="flip-scene">
             <div
               className={`flip-card ${revealed ? 'is-flipped' : ''}`}
-              onClick={() => setRevealed((r) => !r)}
+              onClick={() => triggerFlip(!revealed)}
               role="button"
               tabIndex={0}
               aria-label={revealed ? 'Перевернуть карточку обратно' : 'Перевернуть карточку'}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                   e.preventDefault();
-                  setRevealed((r) => !r);
+                  triggerFlip(!revealed);
                 }
               }}
             >
@@ -315,7 +402,7 @@ export function LessonWordsSessionView({
                 <div className="study-card-top">
                   <div className="study-card-badges">
                     {(() => {
-                      const badge = getPosBadge(currentCard);
+                      const badge = getPosBadge(currentCard, settings.colorizeArticles);
                       if (hideArticle && !isRuToDe) {
                         return <span className="pos-pill neutral">артикль скрыт</span>;
                       }
@@ -352,7 +439,14 @@ export function LessonWordsSessionView({
                     <>
                       <h2 className="card-word" lang="de">
                         {currentCard.article && !hideArticle && (
-                          <span className="card-article-inline">{currentCard.article}</span>
+                          <span
+                            className={`card-article-inline ${getArticleColorClass(
+                              currentCard.article,
+                              settings.colorizeArticles
+                            )}`}
+                          >
+                            {currentCard.article}
+                          </span>
                         )}
                         {currentCard.word}
                       </h2>
@@ -379,7 +473,7 @@ export function LessonWordsSessionView({
                 <div className="study-card-top">
                   <div className="study-card-badges">
                     {(() => {
-                      const badge = getPosBadge(currentCard);
+                      const badge = getPosBadge(currentCard, settings.colorizeArticles);
                       return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
                     })()}
                     {currentCard.isSwiss && (
@@ -408,7 +502,14 @@ export function LessonWordsSessionView({
                 <div className="study-card-back-main">
                   <div className="card-back-term" lang="de">
                     {currentCard.article && (
-                      <span className="card-article-inline">{currentCard.article}</span>
+                      <span
+                        className={`card-article-inline ${getArticleColorClass(
+                          currentCard.article,
+                          settings.colorizeArticles
+                        )}`}
+                      >
+                        {currentCard.article}
+                      </span>
                     )}
                     <span>{currentCard.word}</span>
                   </div>
@@ -461,7 +562,7 @@ export function LessonWordsSessionView({
                 <button
                   type="button"
                   className="btn-primary"
-                  onClick={() => setRevealed(true)}
+                  onClick={() => triggerFlip(true)}
                 >
                   Показать ответ
                 </button>
@@ -477,7 +578,7 @@ export function LessonWordsSessionView({
               )}
             </div>
           ) : !revealed ? (
-            <button type="button" className="btn-primary" onClick={() => setRevealed(true)}>
+            <button type="button" className="btn-primary" onClick={() => triggerFlip(true)}>
               Показать ответ
             </button>
           ) : (

@@ -13,10 +13,15 @@ import {
 import {
   computeStreak,
   createEmptyState,
+  markBackupSaved,
   markLessonWordStatus,
   markPracticeCompleted,
   markPracticeMistake,
+  resetAllAnki,
+  resetAllProgress,
+  resetLessonAllProgress,
   resetLessonWords,
+  updateSettings,
 } from '../src/utils/storage.ts';
 
 // 1. Verify calendar-accurate day key & streak (no same-day inflation)
@@ -25,8 +30,21 @@ const sameDayMorning = new Date(2026, 11, 5, 9, 29, 0).getTime(); // Dec 5, 09:2
 const nextMorning = new Date(2026, 11, 6, 8, 30, 0).getTime(); // Dec 6, 08:30
 
 assert.equal(getStudyDayKey(earlyMorning), '2026-12-05');
+assert.equal(getStudyDayKey(earlyMorning, 5), '2026-12-04', '00:05 with 05:00 cutoff belongs to previous day');
+assert.equal(getStudyDayKey(sameDayMorning, 5), '2026-12-05', '09:29 with 05:00 cutoff belongs to current day');
 assert.equal(getStudyDayKey(sameDayMorning), '2026-12-05');
 assert.equal(getStudyDayKey(nextMorning), '2026-12-06');
+
+const lateNightCutoffStreak = computeStreak(
+  {
+    '2026-12-04': { practice: 5, cards: 0, steps: 0 },
+  },
+  earlyMorning,
+  5
+);
+assert.equal(lateNightCutoffStreak.activeToday, true, 'Late night study at 00:05 with 05:00 cutoff stays active');
+assert.equal(lateNightCutoffStreak.streakDays, 1);
+assert.equal(lateNightCutoffStreak.totalActiveDays, 1);
 
 const sameDayStreak = computeStreak(
   {
@@ -130,6 +148,36 @@ assert.ok(state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
 state = markPracticeCompleted(state, 8, 'l08-p-01', { clearMistake: true });
 assert.ok(state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
 assert.ok(!state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
+
+// Verify settings updates, backup timestamp, and targeted resets preserve user settings
+state = updateSettings(state, {
+  speechLang: 'de-DE',
+  speechRate: 0.7,
+  cardDirection: 'mixed',
+  autoSpeakCards: true,
+  dayCutoffHour: 5,
+  colorizeArticles: false,
+});
+assert.equal(state.settings.speechLang, 'de-DE');
+assert.equal(state.settings.speechRate, 0.7);
+assert.equal(state.settings.cardDirection, 'mixed');
+assert.equal(state.settings.autoSpeakCards, true);
+assert.equal(state.settings.dayCutoffHour, 5);
+assert.equal(state.settings.colorizeArticles, false);
+
+state = markBackupSaved(state, sameDayMorning);
+assert.equal(state.lastBackupAt, sameDayMorning);
+
+state = resetLessonAllProgress(state, 8);
+assert.equal(state.lessonProgress[8], undefined);
+
+state = resetAllAnki({ ...state, srsCards: { a: sGood1 }, dailyNewLog: { '2026-12-05': ['a'] } });
+assert.equal(Object.keys(state.srsCards).length, 0);
+assert.equal(Object.keys(state.dailyNewLog).length, 0);
+
+state = resetAllProgress(state);
+assert.equal(state.settings.speechRate, 0.7, 'resetAllProgress must preserve user settings');
+assert.equal(state.settings.dayCutoffHour, 5, 'resetAllProgress must preserve dayCutoffHour');
 
 console.log('✓ Calendar streak, SM-2 neutrality, global daily cap, and v5 storage invariants passed');
 

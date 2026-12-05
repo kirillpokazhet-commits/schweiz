@@ -13,17 +13,39 @@ export function formatLocalDateKey(date: Date): string {
   return `${y}-${m}-${d}`;
 }
 
-export function getStudyDayKey(now = Date.now()): string {
-  return formatLocalDateKey(new Date(now));
+/**
+ * Returns the logical study calendar Date (DST-safe) applying the user's day cutoff hour
+ * (e.g. cutoffHour = 5 means 00:30 still belongs to the previous study day).
+ */
+export function getStudyDayDate(now = Date.now(), cutoffHour = 0): Date {
+  const cur = new Date(now);
+  const shift = cutoffHour > 0 && cur.getHours() < cutoffHour ? -1 : 0;
+  return new Date(cur.getFullYear(), cur.getMonth(), cur.getDate() + shift, 0, 0, 0, 0);
+}
+
+export function getStudyDayKey(now = Date.now(), cutoffHour = 0): string {
+  return formatLocalDateKey(getStudyDayDate(now, cutoffHour));
 }
 
 /**
- * Returns local midnight (00:00:00.000) timestamp `offsetDays` calendar days from `now`.
- * DST-safe via Date(year, month, day + offsetDays).
+ * Returns local study-day start timestamp (cutoffHour:00:00.000) `offsetDays` days from `now`.
+ * DST-safe via Date(year, month, day + offsetDays, cutoffHour).
  */
-export function getStudyDayStartMs(offsetDays: number, now = Date.now()): number {
-  const cur = new Date(now);
-  return new Date(cur.getFullYear(), cur.getMonth(), cur.getDate() + offsetDays, 0, 0, 0, 0).getTime();
+export function getStudyDayStartMs(
+  offsetDays: number,
+  now = Date.now(),
+  cutoffHour = 0
+): number {
+  const base = getStudyDayDate(now, cutoffHour);
+  return new Date(
+    base.getFullYear(),
+    base.getMonth(),
+    base.getDate() + offsetDays,
+    cutoffHour,
+    0,
+    0,
+    0
+  ).getTime();
 }
 
 export function createInitialSrsState(now = Date.now()): SrsState {
@@ -72,7 +94,8 @@ export function previewRatingIntervalDays(
 export function reviewCard(
   prev: SrsState | undefined,
   rating: SrsRating,
-  now = Date.now()
+  now = Date.now(),
+  cutoffHour = 0
 ): SrsState {
   const base = prev ?? createInitialSrsState(now);
 
@@ -93,7 +116,7 @@ export function reviewCard(
   if (rating === 'easy') easeDelta = 0.15;
 
   const nextEase = Math.min(3.0, Math.max(1.3, Number((base.ease + easeDelta).toFixed(2))));
-  const dueAt = Math.max(now + 60 * 1000, getStudyDayStartMs(nextInterval, now));
+  const dueAt = Math.max(now + 60 * 1000, getStudyDayStartMs(nextInterval, now, cutoffHour));
 
   return {
     reps: base.reps + 1,
@@ -151,6 +174,7 @@ export function computeDeckStats(
     introducedTodayIds?: string[];
     extraNewBudget?: number;
     now?: number;
+    cutoffHour?: number;
   } = {}
 ): DeckStats {
   const {
@@ -158,6 +182,7 @@ export function computeDeckStats(
     introducedTodayIds = [],
     extraNewBudget = 0,
     now = Date.now(),
+    cutoffHour = 0,
   } = options;
 
   const globalIntroducedToday = introducedTodayIds.length;
@@ -186,9 +211,9 @@ export function computeDeckStats(
 
   let nextDueDays: number | null = null;
   if (earliestFutureDue !== null) {
-    const todayMidnight = getStudyDayStartMs(0, now);
-    const dueMidnight = getStudyDayStartMs(0, earliestFutureDue);
-    const diffDays = Math.round((dueMidnight - todayMidnight) / DAY_MS);
+    const todayStart = getStudyDayStartMs(0, now, cutoffHour);
+    const dueStart = getStudyDayStartMs(0, earliestFutureDue, cutoffHour);
+    const diffDays = Math.round((dueStart - todayStart) / DAY_MS);
     nextDueDays = Math.max(1, diffDays);
   }
 

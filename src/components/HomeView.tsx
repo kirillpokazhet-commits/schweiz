@@ -55,8 +55,8 @@ export function HomeView({
   const greeting = useMemo(() => getSwissGreeting(), [dayTick]);
 
   const streakInfo = useMemo(
-    () => computeStreak(storage.activityLog),
-    [storage.activityLog, dayTick]
+    () => computeStreak(storage.activityLog, Date.now(), storage.settings.dayCutoffHour),
+    [storage.activityLog, storage.settings.dayCutoffHour, dayTick]
   );
 
   const resumeInfo = useMemo(

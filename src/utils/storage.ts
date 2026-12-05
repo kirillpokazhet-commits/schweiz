@@ -1,11 +1,15 @@
 import type {
   AppSettings,
   AppStorageState,
+  CardDirection,
   DayActivity,
+  DayCutoffHour,
   LessonProgress,
+  SpeechLangPref,
+  SpeechRate,
   SrsState,
 } from '../types/lesson';
-import { formatLocalDateKey, getStudyDayKey } from './srs.ts';
+import { formatLocalDateKey, getStudyDayDate, getStudyDayKey } from './srs.ts';
 
 export const STORAGE_KEY_V5 = 'schritte_a1_ch_state_v5';
 const DATE_KEY_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -20,6 +24,12 @@ export const DEFAULT_SETTINGS: AppSettings = {
   dailyNewLimit: 10,
   cardDirection: 'de-ru',
   hideArticleOnFront: false,
+  colorizeArticles: true,
+  speechLang: 'auto',
+  speechVoiceURI: null,
+  speechRate: 0.92,
+  autoSpeakCards: false,
+  dayCutoffHour: 0,
 };
 
 export function createEmptyState(): AppStorageState {
@@ -93,9 +103,40 @@ function sanitizeSettings(raw: unknown): AppSettings {
     typeof r.dailyNewLimit === 'number' && r.dailyNewLimit >= 5 && r.dailyNewLimit <= 100
       ? Math.round(r.dailyNewLimit)
       : DEFAULT_SETTINGS.dailyNewLimit;
-  const cardDirection = r.cardDirection === 'ru-de' ? 'ru-de' : 'de-ru';
+  const cardDirection: CardDirection =
+    r.cardDirection === 'ru-de' || r.cardDirection === 'mixed' ? r.cardDirection : 'de-ru';
   const hideArticleOnFront = Boolean(r.hideArticleOnFront);
-  return { dailyNewLimit, cardDirection, hideArticleOnFront };
+  const colorizeArticles =
+    typeof r.colorizeArticles === 'boolean'
+      ? r.colorizeArticles
+      : DEFAULT_SETTINGS.colorizeArticles;
+  const speechLang: SpeechLangPref =
+    r.speechLang === 'de-CH' || r.speechLang === 'de-DE' || r.speechLang === 'de-AT'
+      ? r.speechLang
+      : 'auto';
+  const speechVoiceURI =
+    typeof r.speechVoiceURI === 'string' && r.speechVoiceURI.trim().length > 0
+      ? r.speechVoiceURI.trim()
+      : null;
+  const speechRate: SpeechRate =
+    r.speechRate === 0.7 || r.speechRate === 0.92 || r.speechRate === 1.1
+      ? r.speechRate
+      : DEFAULT_SETTINGS.speechRate;
+  const autoSpeakCards = Boolean(r.autoSpeakCards);
+  const dayCutoffHour: DayCutoffHour =
+    r.dayCutoffHour === 3 || r.dayCutoffHour === 5 ? r.dayCutoffHour : 0;
+
+  return {
+    dailyNewLimit,
+    cardDirection,
+    hideArticleOnFront,
+    colorizeArticles,
+    speechLang,
+    speechVoiceURI,
+    speechRate,
+    autoSpeakCards,
+    dayCutoffHour,
+  };
 }
 
 function sanitizeActivityLog(raw: unknown, now = Date.now()): Record<string, DayActivity> {
@@ -146,15 +187,21 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
     }
   }
 
+  const settings = sanitizeSettings(obj.settings);
   const dailyNewLog: Record<string, string[]> = {};
   if (obj.dailyNewLog && typeof obj.dailyNewLog === 'object') {
-    const todayKey = getStudyDayKey();
+    const todayKey = getStudyDayKey(Date.now(), settings.dayCutoffHour);
     for (const [dayKey, ids] of Object.entries(obj.dailyNewLog as Record<string, unknown>)) {
       if (DATE_KEY_RE.test(dayKey) && dayKey >= todayKey.slice(0, 7) && Array.isArray(ids)) {
         dailyNewLog[dayKey] = strArray(ids);
       }
     }
   }
+
+  const lastBackupAt =
+    typeof obj.lastBackupAt === 'number' && Number.isFinite(obj.lastBackupAt) && obj.lastBackupAt > 0
+      ? obj.lastBackupAt
+      : undefined;
 
   return {
     version: 5,
@@ -163,7 +210,8 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
     srsCards,
     dailyNewLog,
     activityLog: sanitizeActivityLog(obj.activityLog),
-    settings: sanitizeSettings(obj.settings),
+    settings,
+    ...(lastBackupAt !== undefined ? { lastBackupAt } : {}),
   };
 }
 
@@ -195,9 +243,10 @@ function getLessonProg(state: AppStorageState, lessonId: number): LessonProgress
 function bumpTodayActivity(
   log: Record<string, DayActivity>,
   delta: Partial<DayActivity>,
-  now = Date.now()
+  now = Date.now(),
+  cutoffHour = 0
 ): Record<string, DayActivity> {
-  const key = getStudyDayKey(now);
+  const key = getStudyDayKey(now, cutoffHour);
   const cur = log[key] ?? { practice: 0, cards: 0, steps: 0 };
   return {
     ...log,
@@ -223,13 +272,15 @@ export function isDayActive(activity: DayActivity | undefined): boolean {
  */
 export function computeStreak(
   activityLog: Record<string, DayActivity>,
-  now = Date.now()
+  now = Date.now(),
+  cutoffHour = 0
 ): {
   streakDays: number;
   activeToday: boolean;
+  totalActiveDays: number;
   weekDays: { key: string; label: string; active: boolean; isToday: boolean }[];
 } {
-  const todayDate = new Date(now);
+  const todayDate = getStudyDayDate(now, cutoffHour);
   const y = todayDate.getFullYear();
   const m = todayDate.getMonth();
   const d = todayDate.getDate();
@@ -249,6 +300,11 @@ export function computeStreak(
     }
   }
 
+  let totalActiveDays = 0;
+  for (const act of Object.values(activityLog)) {
+    if (isDayActive(act)) totalActiveDays++;
+  }
+
   const jsDay = todayDate.getDay();
   const mondayDelta = jsDay === 0 ? -6 : 1 - jsDay;
   const labels = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
@@ -262,7 +318,7 @@ export function computeStreak(
     };
   });
 
-  return { streakDays, activeToday, weekDays };
+  return { streakDays, activeToday, totalActiveDays, weekDays };
 }
 
 export function setActiveLesson(state: AppStorageState, lessonId: number): AppStorageState {
@@ -319,7 +375,12 @@ export function markPracticeCompleted(
         practiceMistakenIds: nextMistakes,
       },
     },
-    activityLog: bumpTodayActivity(state.activityLog, { practice: 1 }, now),
+    activityLog: bumpTodayActivity(
+      state.activityLog,
+      { practice: 1 },
+      now,
+      state.settings.dayCutoffHour
+    ),
   };
   saveStorageState(next);
   return next;
@@ -392,7 +453,12 @@ export function markStepCompleted(
           : [...prog.completedStepIds, stepId],
       },
     },
-    activityLog: bumpTodayActivity(state.activityLog, { steps: 1 }, now),
+    activityLog: bumpTodayActivity(
+      state.activityLog,
+      { steps: 1 },
+      now,
+      state.settings.dayCutoffHour
+    ),
   };
   saveStorageState(next);
   return next;
@@ -427,7 +493,12 @@ export function markLessonWordStatus(
         knownWordIds: nextKnown,
       },
     },
-    activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now),
+    activityLog: bumpTodayActivity(
+      state.activityLog,
+      { cards: 1 },
+      now,
+      state.settings.dayCutoffHour
+    ),
   };
   saveStorageState(next);
   return next;
@@ -462,7 +533,8 @@ export function updateCardSrs(
   wasNewCard: boolean,
   now = Date.now()
 ): AppStorageState {
-  const dayKey = getStudyDayKey(now);
+  const cutoff = state.settings.dayCutoffHour;
+  const dayKey = getStudyDayKey(now, cutoff);
   const prevToday = state.dailyNewLog[dayKey] ?? [];
   const nextDailyLog =
     wasNewCard && !prevToday.includes(cardId)
@@ -479,7 +551,7 @@ export function updateCardSrs(
       [cardId]: cardState,
     },
     dailyNewLog: nextDailyLog,
-    activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now),
+    activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now, cutoff),
   };
   saveStorageState(next);
   return next;
@@ -500,6 +572,45 @@ export function resetCardsSrs(state: AppStorageState, cardIds: string[]): AppSto
     ...state,
     srsCards: nextCards,
     dailyNewLog: nextDailyLog,
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function resetAllAnki(state: AppStorageState): AppStorageState {
+  const next: AppStorageState = {
+    ...state,
+    srsCards: {},
+    dailyNewLog: {},
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function resetLessonAllProgress(state: AppStorageState, lessonId: number): AppStorageState {
+  const nextLessons = { ...state.lessonProgress };
+  delete nextLessons[lessonId];
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: nextLessons,
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function resetAllProgress(state: AppStorageState): AppStorageState {
+  const next: AppStorageState = {
+    ...createEmptyState(),
+    settings: { ...state.settings },
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function markBackupSaved(state: AppStorageState, now = Date.now()): AppStorageState {
+  const next: AppStorageState = {
+    ...state,
+    lastBackupAt: now,
   };
   saveStorageState(next);
   return next;

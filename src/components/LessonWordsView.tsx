@@ -14,6 +14,7 @@ import {
 interface LessonWordsViewProps {
   lesson: LessonData;
   knownWordIds: string[];
+  colorizeArticles: boolean;
   onBack: () => void;
   onStartStudy: () => void;
   onStartBrowse: () => void;
@@ -39,6 +40,7 @@ const SECTION_LABELS: Record<CardSection, string> = {
 export function LessonWordsView({
   lesson,
   knownWordIds,
+  colorizeArticles,
   onBack,
   onStartStudy,
   onStartBrowse,
@@ -204,11 +206,13 @@ export function LessonWordsView({
                           {card.article && (
                             <span
                               className={`dict-art ${
-                                card.article === 'der'
-                                  ? 'der'
-                                  : card.article === 'das'
-                                    ? 'das'
-                                    : 'die'
+                                !colorizeArticles
+                                  ? 'neutral'
+                                  : card.article === 'der'
+                                    ? 'der'
+                                    : card.article === 'das'
+                                      ? 'das'
+                                      : 'die'
                               }`}
                             >
                               {card.article}

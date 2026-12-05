@@ -30,18 +30,22 @@ import {
   type PrimaryTab,
   type WordsScope,
 } from './utils/router';
-import { stopSpeaking } from './utils/speech';
+import { configureSpeech, stopSpeaking } from './utils/speech';
 import { computeDeckStats, getStudyDayKey } from './utils/srs';
 import {
   computeStreak,
   hasStorageWriteError,
   loadStorageState,
+  markBackupSaved,
   markExerciseCompleted,
   markLessonWordStatus,
   markPracticeCompleted,
   markPracticeMistake,
   markStepCompleted,
+  resetAllAnki,
+  resetAllProgress,
   resetCardsSrs,
+  resetLessonAllProgress,
   resetLessonWords,
   resetPracticeProgress,
   setActiveLesson,
@@ -113,11 +117,25 @@ export function App() {
     };
   }, []);
 
-  // Keep calendar day, greeting, streak, and daily word queue fresh on resume / midnight
+  // Sync active speech synthesis settings globally across all screens
   useEffect(() => {
-    let lastKey = getStudyDayKey();
+    configureSpeech({
+      speechLang: storage.settings.speechLang,
+      speechVoiceURI: storage.settings.speechVoiceURI,
+      speechRate: storage.settings.speechRate,
+    });
+  }, [
+    storage.settings.speechLang,
+    storage.settings.speechVoiceURI,
+    storage.settings.speechRate,
+  ]);
+
+  // Keep calendar day, greeting, streak, and daily word queue fresh on resume / day rollover
+  useEffect(() => {
+    const cutoff = storage.settings.dayCutoffHour;
+    let lastKey = getStudyDayKey(Date.now(), cutoff);
     const checkDayRollover = () => {
-      const curKey = getStudyDayKey();
+      const curKey = getStudyDayKey(Date.now(), cutoff);
       if (curKey !== lastKey) {
         lastKey = curKey;
         setDayTick((t) => t + 1);
@@ -135,7 +153,7 @@ export function App() {
       document.removeEventListener('visibilitychange', onVisibility);
       window.clearInterval(interval);
     };
-  }, []);
+  }, [storage.settings.dayCutoffHour]);
 
   const updateStorage = useCallback((updater: (prev: AppStorageState) => AppStorageState) => {
     setStorage((prev) => {
@@ -156,22 +174,30 @@ export function App() {
   );
 
   const introducedTodayIds = useMemo(() => {
-    const key = getStudyDayKey();
+    const key = getStudyDayKey(Date.now(), storage.settings.dayCutoffHour);
     return storage.dailyNewLog[key] ?? [];
-  }, [storage.dailyNewLog, dayTick]);
+  }, [storage.dailyNewLog, storage.settings.dayCutoffHour, dayTick]);
 
   const globalDeckStats = useMemo(
     () =>
       computeDeckStats(globalCards, storage.srsCards, {
         dailyNewLimit: storage.settings.dailyNewLimit,
         introducedTodayIds,
+        cutoffHour: storage.settings.dayCutoffHour,
       }),
-    [globalCards, storage.srsCards, storage.settings.dailyNewLimit, introducedTodayIds, dayTick]
+    [
+      globalCards,
+      storage.srsCards,
+      storage.settings.dailyNewLimit,
+      storage.settings.dayCutoffHour,
+      introducedTodayIds,
+      dayTick,
+    ]
   );
 
   const streakInfo = useMemo(
-    () => computeStreak(storage.activityLog),
-    [storage.activityLog, dayTick]
+    () => computeStreak(storage.activityLog, Date.now(), storage.settings.dayCutoffHour),
+    [storage.activityLog, storage.settings.dayCutoffHour, dayTick]
   );
 
   const activeLesson: LessonData | undefined = useMemo(() => {
@@ -414,6 +440,7 @@ export function App() {
         <LessonWordsView
           lesson={lesson}
           knownWordIds={knownWordIds}
+          colorizeArticles={storage.settings.colorizeArticles}
           onBack={() => go({ view: 'lesson', lessonId: lesson.id })}
           onStartStudy={() =>
             go({ view: 'lesson-words-session', lessonId: lesson.id, mode: 'study' })
@@ -533,9 +560,20 @@ export function App() {
       {settingsOpen && (
         <SettingsSheet
           storage={storage}
+          availableLessons={sortedAvailableLessons}
+          streakDays={streakInfo.streakDays}
+          totalActiveDays={streakInfo.totalActiveDays}
+          ankiLearnedCount={globalDeckStats.learnedCount}
+          ankiTotalCount={globalDeckStats.total}
           onClose={() => setSettingsOpen(false)}
           onUpdateSettings={handleUpdateSettings}
           onImportState={(restored) => setStorage(restored)}
+          onMarkBackupSaved={() => updateStorage((prev) => markBackupSaved(prev))}
+          onResetAllAnki={() => updateStorage((prev) => resetAllAnki(prev))}
+          onResetLessonAll={(lessonId) =>
+            updateStorage((prev) => resetLessonAllProgress(prev, lessonId))
+          }
+          onResetAllProgress={() => updateStorage((prev) => resetAllProgress(prev))}
         />
       )}
     </div>
