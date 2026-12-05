@@ -610,59 +610,82 @@ export function StepRunnerView({
             </div>
 
             {currentInsight.table && (
-              <div className="insight-table-box">
-                {currentInsight.table.caption && (
-                  <div className="guide-subcaption">{currentInsight.table.caption}</div>
-                )}
-                <table className="guide-table">
-                  <thead>
-                    <tr>
-                      {currentInsight.table.headers.map((head, hIdx) => (
-                        <th key={hIdx}>{head}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {currentInsight.table.rows.map((row, rIdx) => (
-                      <tr key={rIdx}>
-                        {row.map((cell, cIdx) => (
-                          <td key={cIdx}>
-                            <FormattedText text={cell} />
-                          </td>
+              <>
+                <div className="insight-divider" aria-hidden="true" />
+                <div className="insight-table-box">
+                  {currentInsight.table.caption && (
+                    <div className="guide-subcaption">{currentInsight.table.caption}</div>
+                  )}
+                  <table className="guide-table">
+                    <thead>
+                      <tr>
+                        {currentInsight.table.headers.map((head, hIdx) => (
+                          <th key={hIdx}>{head}</th>
                         ))}
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+                    </thead>
+                    <tbody>
+                      {currentInsight.table.rows.map((row, rIdx) => (
+                        <tr key={rIdx}>
+                          {row.map((cell, cIdx) => (
+                            <td key={cIdx}>
+                              <FormattedText text={cell} />
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </>
             )}
 
             {currentInsight.cards && currentInsight.cards.length > 0 && (
-              <div className="guide-cards-stack">
-                {currentInsight.cards.map((card, cIdx) => (
-                  <div key={cIdx} className="compare-card compare-card-white">
-                    <div className="compare-card-head">
-                      <span className="compare-card-title">{card.title}</span>
-                      {card.badge && <span className="compare-badge">{card.badge}</span>}
+              <>
+                <div className="insight-divider" aria-hidden="true" />
+                <div className="guide-cards-stack">
+                  {currentInsight.cards.map((card, cIdx) => (
+                    <div key={cIdx} className="compare-card compare-card-white">
+                      <div className="compare-card-head">
+                        {card.badge && <span className="compare-badge">{card.badge}</span>}
+                        <span className="compare-card-title">{card.title}</span>
+                        {card.subtitle && (
+                          <div className="compare-card-sub">{card.subtitle}</div>
+                        )}
+                      </div>
+                      <div className="compare-items">
+                        {card.lines.map((line, lIdx) => {
+                          const [mainLine, ...subLines] = line.split('\n');
+                          return (
+                            <div key={lIdx} className="compare-item">
+                              <div className="compare-item-main">
+                                <FormattedText text={mainLine} />
+                              </div>
+                              {subLines.map((sub, sIdx) => (
+                                <div key={sIdx} className="compare-item-note">
+                                  <FormattedText text={sub} />
+                                </div>
+                              ))}
+                            </div>
+                          );
+                        })}
+                      </div>
                     </div>
-                    {card.subtitle && (
-                      <div className="compare-card-sub">{card.subtitle}</div>
-                    )}
-                    <ul className="fmt-list compare-lines">
-                      {card.lines.map((line, lIdx) => (
-                        <li key={lIdx}>
-                          <FormattedText text={line} />
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
+                  ))}
+                </div>
+              </>
             )}
 
             {currentInsight.tip && (
               <div className="insight-tip-box">
-                <div className="insight-tip-title">{currentInsight.tip.title}</div>
+                <div className="insight-tip-head">
+                  {currentInsight.variant === 'swiss' ? (
+                    <SwissFlagBadge size={15} />
+                  ) : (
+                    <IconLightbulb />
+                  )}
+                  <span className="insight-tip-title">{currentInsight.tip.title}</span>
+                </div>
                 <div className="insight-tip-text">
                   <FormattedText text={currentInsight.tip.text} />
                 </div>
@@ -670,25 +693,30 @@ export function StepRunnerView({
             )}
 
             {currentInsight.examples && currentInsight.examples.length > 0 && (
-              <div className="example-stack insight-examples">
-                {currentInsight.examples.map((ex, i) => (
-                  <div key={i} className="example-card">
-                    <div className="example-main">
-                      <div className="example-de">{ex.de}</div>
-                      <div className="example-ru">{ex.ru}</div>
+              <div className="insight-examples-section">
+                <div className="insight-section-divider">
+                  <span>Примеры с озвучкой</span>
+                </div>
+                <div className="example-stack insight-examples">
+                  {currentInsight.examples.map((ex, i) => (
+                    <div key={i} className="example-card">
+                      <div className="example-main">
+                        <div className="example-de">{ex.de}</div>
+                        <div className="example-ru">{ex.ru}</div>
+                      </div>
+                      {canSpeak && (
+                        <button
+                          type="button"
+                          className="speak-icon-btn"
+                          onClick={() => speakGerman(ex.de)}
+                          aria-label={`Озвучить: ${ex.de}`}
+                        >
+                          <IconSpeaker size={19} />
+                        </button>
+                      )}
                     </div>
-                    {canSpeak && (
-                      <button
-                        type="button"
-                        className="speak-icon-btn"
-                        onClick={() => speakGerman(ex.de)}
-                        aria-label={`Озвучить: ${ex.de}`}
-                      >
-                        <IconSpeaker size={19} />
-                      </button>
-                    )}
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
             )}
           </article>

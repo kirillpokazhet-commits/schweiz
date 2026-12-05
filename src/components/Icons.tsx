@@ -199,13 +199,15 @@ export function AppLogoMark({ size = 32 }: { size?: number }) {
       aria-hidden="true"
       style={{ display: 'block', flexShrink: 0 }}
     >
-      <rect width="36" height="36" rx="10" fill="#111827" />
-      <rect x="7" y="12" width="17" height="14" rx="3.5" fill="#FFFFFF" />
-      <rect x="10" y="16" width="8" height="2" rx="1" fill="#111827" />
-      <rect x="10" y="20" width="5" height="2" rx="1" fill="#16A34A" />
-      <rect x="20" y="6" width="11" height="11" rx="3" fill="#D52B1E" />
-      <rect x="24.4" y="8.4" width="2.2" height="6.2" rx="0.5" fill="#FFFFFF" />
-      <rect x="22.4" y="10.4" width="6.2" height="2.2" rx="0.5" fill="#FFFFFF" />
+      <defs>
+        <linearGradient id="appLogoSwissBg" x1="0" y1="0" x2="0.85" y2="1">
+          <stop offset="0%" stopColor="#E53226" />
+          <stop offset="100%" stopColor="#C41B12" />
+        </linearGradient>
+      </defs>
+      <rect width="36" height="36" rx="10" fill="url(#appLogoSwissBg)" />
+      <rect x="14.6" y="7" width="6.8" height="22" rx="1.2" fill="#FFFFFF" />
+      <rect x="7" y="14.6" width="22" height="6.8" rx="1.2" fill="#FFFFFF" />
     </svg>
   );
 }

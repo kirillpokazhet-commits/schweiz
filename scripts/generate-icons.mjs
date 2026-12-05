@@ -73,11 +73,10 @@ function cov(dist, pxScale) {
 }
 
 /**
- * Renders the minimalist ChatGPT-inspired icon with a dark obsidian base,
- * crisp white study card, subtle green progress accent, and a true Swiss flag
- * badge (white cross on red).
+ * Renders the Swiss flag app icon: bold Swiss crimson background (#E53226 -> #C41B12)
+ * with a crisp centered white Swiss cross in authentic 20:6 proportions.
  */
-function renderIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
+function renderSwissFlagIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
   const rgba = Buffer.alloc(size * size * 4);
   const scale = size / 512;
   const aaScale = scale * contentScale;
@@ -88,11 +87,11 @@ function renderIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
       const rawU = (x + 0.5) / scale;
       const rawV = (y + 0.5) / scale;
 
-      // Subtle obsidian vertical gradient (#1E1E22 -> #0D0D0F)
-      const t = Math.min(1, Math.max(0, (rawV * 0.85 + rawU * 0.15) / 512));
-      const bgR = Math.round(30 * (1 - t) + 13 * t);
-      const bgG = Math.round(30 * (1 - t) + 13 * t);
-      const bgB = Math.round(34 * (1 - t) + 15 * t);
+      // Authentic vibrant Swiss red subtle diagonal gradient (#E53226 -> #C41B12)
+      const t = Math.min(1, Math.max(0, (rawV * 0.72 + rawU * 0.28) / 512));
+      const bgR = Math.round(229 * (1 - t) + 196 * t);
+      const bgG = Math.round(50 * (1 - t) + 27 * t);
+      const bgB = Math.round(38 * (1 - t) + 18 * t);
 
       if (fullBleed) {
         rgba[idx] = bgR;
@@ -109,39 +108,20 @@ function renderIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
         if (bgAlpha <= 0) continue;
       }
 
-      // Scaled coordinates for content inside maskable safe zone
+      // Scaled coordinates for cross inside safe zone
       const u = 256 + (rawU - 256) / contentScale;
       const v = 256 + (rawV - 256) / contentScale;
 
-      // Back layered flashcard (centered deck perspective)
-      const backDist = sdRoundedRect(u, v, 246, 236, 104, 88, 28);
-      blend(rgba, idx, 255, 255, 255, cov(backDist, aaScale) * 0.16);
+      // Subtle soft drop shadow beneath cross for iOS depth
+      const shV = sdRoundedRect(u, v - 5, 256, 256, 48, 160, 12);
+      const shH = sdRoundedRect(u, v - 5, 256, 256, 160, 48, 12);
+      const shDist = Math.min(shV, shH);
+      const shAlpha = Math.max(0, 1 - Math.max(0, shDist) / 18) * 0.16;
+      blend(rgba, idx, 105, 10, 6, shAlpha);
 
-      // Main crisp white study card
-      const cardDist = sdRoundedRect(u, v, 246, 270, 122, 98, 30);
-      blend(rgba, idx, 255, 255, 255, cov(cardDist, aaScale));
-
-      // Minimalist text & progress bars inside white card
-      const bar1 = sdRoundedRect(u, v, 217, 237, 55, 9, 9);
-      blend(rgba, idx, 13, 13, 13, cov(bar1, aaScale));
-
-      const bar2 = sdRoundedRect(u, v, 239, 275, 77, 7, 7);
-      blend(rgba, idx, 161, 161, 170, cov(bar2, aaScale));
-
-      const bar3 = sdRoundedRect(u, v, 200, 313, 38, 7, 7);
-      blend(rgba, idx, 22, 163, 74, cov(bar3, aaScale));
-
-      // Dark cutout ring behind Swiss flag badge
-      const ringDist = sdRoundedRect(u, v, 348, 180, 56, 56, 26);
-      blend(rgba, idx, 21, 21, 24, cov(ringDist, aaScale));
-
-      // Swiss red flag square
-      const flagDist = sdRoundedRect(u, v, 348, 180, 46, 46, 18);
-      blend(rgba, idx, 213, 43, 30, cov(flagDist, aaScale));
-
-      // Crisp WHITE Swiss cross
-      const vBar = sdRoundedRect(u, v, 348, 180, 9, 26, 3);
-      const hBar = sdRoundedRect(u, v, 348, 180, 26, 9, 3);
+      // Pure white Swiss cross (320x96 bars, 12px gentle rounding)
+      const vBar = sdRoundedRect(u, v, 256, 256, 48, 160, 12);
+      const hBar = sdRoundedRect(u, v, 256, 256, 160, 48, 12);
       const crossDist = Math.min(vBar, hBar);
       blend(rgba, idx, 255, 255, 255, cov(crossDist, aaScale));
     }
@@ -150,15 +130,15 @@ function renderIcon(size, { fullBleed = false, contentScale = 1 } = {}) {
   return encodePng(size, size, rgba);
 }
 
-fs.writeFileSync(path.join(outDir, 'icon-192.png'), renderIcon(192, { fullBleed: false }));
-fs.writeFileSync(path.join(outDir, 'icon-512.png'), renderIcon(512, { fullBleed: false }));
+fs.writeFileSync(path.join(outDir, 'icon-192.png'), renderSwissFlagIcon(192, { fullBleed: false }));
+fs.writeFileSync(path.join(outDir, 'icon-512.png'), renderSwissFlagIcon(512, { fullBleed: false }));
 fs.writeFileSync(
   path.join(outDir, 'icon-512-maskable.png'),
-  renderIcon(512, { fullBleed: true, contentScale: 0.9 })
+  renderSwissFlagIcon(512, { fullBleed: true, contentScale: 0.82 })
 );
 fs.writeFileSync(
   path.join(outDir, 'apple-touch-icon-180.png'),
-  renderIcon(180, { fullBleed: true, contentScale: 0.96 })
+  renderSwissFlagIcon(180, { fullBleed: true, contentScale: 0.94 })
 );
 
-console.log('Generated minimalist icons in public/icons');
+console.log('Generated Swiss flag icons in public/icons');

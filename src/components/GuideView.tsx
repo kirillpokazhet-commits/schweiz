@@ -75,19 +75,29 @@ export function TheoryBlocksRenderer({ section }: { section: TheorySection }) {
                 {block.items.map((item, iIdx) => (
                   <div key={iIdx} className="compare-card">
                     <div className="compare-card-head">
-                      <span className="compare-card-title">{item.title}</span>
                       {item.badge && <span className="compare-badge">{item.badge}</span>}
+                      <span className="compare-card-title">{item.title}</span>
+                      {item.subtitle && (
+                        <div className="compare-card-sub">{item.subtitle}</div>
+                      )}
                     </div>
-                    {item.subtitle && (
-                      <div className="compare-card-sub">{item.subtitle}</div>
-                    )}
-                    <ul className="fmt-list compare-lines">
-                      {item.lines.map((line, lIdx) => (
-                        <li key={lIdx}>
-                          <FormattedText text={line} />
-                        </li>
-                      ))}
-                    </ul>
+                    <div className="compare-items">
+                      {item.lines.map((line, lIdx) => {
+                        const [mainLine, ...subLines] = line.split('\n');
+                        return (
+                          <div key={lIdx} className="compare-item">
+                            <div className="compare-item-main">
+                              <FormattedText text={mainLine} />
+                            </div>
+                            {subLines.map((sub, sIdx) => (
+                              <div key={sIdx} className="compare-item-note">
+                                <FormattedText text={sub} />
+                              </div>
+                            ))}
+                          </div>
+                        );
+                      })}
+                    </div>
                   </div>
                 ))}
               </div>
