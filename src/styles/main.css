@@ -38,22 +38,22 @@
   --text-secondary: #475569;
   --text-muted: #64748b;
 
-  /* Unified Primary Action (matches floating bottom dock #111827) */
-  --action-bg: #111827;
-  --action-bg-active: #1f2937;
+  /* Unified Swiss Red Primary Action */
+  --action-bg: #d52b1e;
+  --action-bg-active: #b91c1c;
   --action-fg: #ffffff;
   --action-disabled-bg: #e5e7eb;
   --action-disabled-fg: #6b7280;
 
-  --brand-grad: #111827;
-  --brand-grad-active: #1f2937;
-  --brand-shadow: 0 5px 16px rgba(17, 24, 39, 0.2);
+  --brand-grad: linear-gradient(135deg, #e53226 0%, #c41b12 100%);
+  --brand-grad-active: linear-gradient(135deg, #c41b12 0%, #991b1b 100%);
+  --brand-shadow: 0 5px 16px rgba(213, 43, 30, 0.24);
 
-  /* Unified Lesson Accent */
-  --lesson-accent: #111827;
-  --lesson-accent-soft: #f1f5f9;
-  --lesson-accent-border: rgba(17, 24, 39, 0.16);
-  --lesson-accent-glow: rgba(17, 24, 39, 0.08);
+  /* Unified Lesson Accent (Swiss Red) */
+  --lesson-accent: #d52b1e;
+  --lesson-accent-soft: #fff1f0;
+  --lesson-accent-border: rgba(213, 43, 30, 0.22);
+  --lesson-accent-glow: rgba(213, 43, 30, 0.12);
 
   /* Semantic Accents */
   --ok: #15803d;
@@ -1002,8 +1002,8 @@ button:disabled {
 }
 
 .week-day.today .week-dot {
-  border-color: #111827;
-  background: #f1f5f9;
+  border-color: var(--action-bg);
+  background: var(--lesson-accent-soft);
 }
 
 .week-day.active .week-dot {
@@ -1018,7 +1018,7 @@ button:disabled {
 }
 
 .week-day.today .week-label {
-  color: #111827;
+  color: var(--action-bg);
   font-weight: 700;
 }
 
@@ -1801,10 +1801,10 @@ button:disabled {
   --lesson-accent-glow: rgba(15, 92, 110, 0.13);
 }
 .lesson-theme-blue {
-  --lesson-accent: #111827;
-  --lesson-accent-soft: #f1f5f9;
-  --lesson-accent-border: rgba(17, 24, 39, 0.16);
-  --lesson-accent-glow: rgba(17, 24, 39, 0.08);
+  --lesson-accent: #d52b1e;
+  --lesson-accent-soft: #fff1f0;
+  --lesson-accent-border: rgba(213, 43, 30, 0.22);
+  --lesson-accent-glow: rgba(213, 43, 30, 0.12);
 }
 .lesson-theme-emerald {
   --lesson-accent: #047857;
@@ -3526,8 +3526,8 @@ button:disabled {
   color: var(--ok);
 }
 .srs-rate-btn.easy {
-  background: var(--action-bg);
-  border-color: var(--action-bg);
+  background: #111827;
+  border-color: #111827;
   color: #ffffff;
 }
 
@@ -4722,8 +4722,8 @@ button:disabled {
 }
 
 .bento-step-dot.current {
-  background: #111827;
-  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.14);
+  background: var(--action-bg);
+  box-shadow: 0 0 0 3px var(--lesson-accent-glow);
 }
 
 .bento-hero-caption {
@@ -4738,20 +4738,20 @@ button:disabled {
   height: 40px;
   padding: 0 16px;
   border-radius: var(--r-pill);
-  background: #111827;
+  background: var(--brand-grad);
   color: #ffffff;
   font-size: 14px;
   font-weight: 600;
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.22);
-  transition: transform 0.12s ease, background-color 0.15s ease;
+  box-shadow: var(--brand-shadow);
+  transition: transform 0.12s ease, background 0.15s ease;
 }
 
 .bento-hero-cta:active {
   transform: scale(0.96);
-  background: #1f2937;
+  background: var(--brand-grad-active);
 }
 
 /* Grouped soft-white steps container */
@@ -4813,8 +4813,8 @@ button:disabled {
 }
 
 .bento-step-row.current {
-  border-color: rgba(17, 24, 39, 0.14);
-  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.07);
+  border-color: var(--lesson-accent-border);
+  box-shadow: 0 4px 16px var(--lesson-accent-glow);
 }
 
 .bento-step-circle {
@@ -4833,9 +4833,9 @@ button:disabled {
 }
 
 .bento-step-circle.current {
-  background: #111827;
+  background: var(--brand-grad);
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.2);
+  box-shadow: var(--brand-shadow);
 }
 
 .bento-step-circle.done {
@@ -4880,7 +4880,7 @@ button:disabled {
 }
 
 .bento-step-right.active {
-  color: #111827;
+  color: var(--action-bg);
 }
 
 .bento-step-right.done {
@@ -4929,8 +4929,8 @@ button:disabled {
 }
 
 .bento-mini-icon.blue {
-  background: #f1f5f9;
-  color: #111827;
+  background: var(--lesson-accent-soft);
+  color: var(--action-bg);
 }
 
 .bento-mini-icon.slate {
