@@ -2,8 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { CourseView } from './components/CourseView';
 import { FlashcardSessionView } from './components/FlashcardSessionView';
 import { GlobalShell } from './components/GlobalShell';
-import { GuideView } from './components/GuideView';
 import { HomeView } from './components/HomeView';
+import { PracticeHubView } from './components/PracticeHubView';
 import { SettingsSheet } from './components/SettingsSheet';
 import { StepRunnerView } from './components/StepRunnerView';
 import { WordsHubView } from './components/WordsHubView';
@@ -33,8 +33,11 @@ import {
   loadStorageState,
   markExerciseCompleted,
   markExerciseMistake,
+  markPracticeCompleted,
+  markPracticeMistake,
   markStepCompleted,
   resetCardsSrs,
+  resetPracticeProgress,
   setActiveLesson,
   updateCardSrs,
   updateSettings,
@@ -82,14 +85,34 @@ export function App() {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
+  // Keep calendar day, streak, and daily word queue fresh on resume / focus / midnight
   useEffect(() => {
+    let lastKey = getStudyDayKey();
+    const checkDayRollover = () => {
+      const curKey = getStudyDayKey();
+      if (curKey !== lastKey) {
+        lastKey = curKey;
+      }
+      setDayTick((t) => t + 1);
+    };
     const onVisibility = () => {
-      if (document.visibilityState === 'visible') {
+      if (document.visibilityState === 'visible') checkDayRollover();
+    };
+    window.addEventListener('focus', checkDayRollover);
+    document.addEventListener('visibilitychange', onVisibility);
+    const interval = window.setInterval(() => {
+      const curKey = getStudyDayKey();
+      if (curKey !== lastKey) {
+        lastKey = curKey;
         setDayTick((t) => t + 1);
       }
+    }, 60_000);
+
+    return () => {
+      window.removeEventListener('focus', checkDayRollover);
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.clearInterval(interval);
     };
-    document.addEventListener('visibilitychange', onVisibility);
-    return () => document.removeEventListener('visibilitychange', onVisibility);
   }, []);
 
   const globalCards = useMemo(
@@ -178,14 +201,14 @@ export function App() {
     );
   }
 
-  // --- FOCUS SESSIONS (NO Global Tab Bar) ---
+  // --- FOCUS SESSIONS (NO bottom tabbar) ---
   if (route.view === 'step') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
     const step = lesson.steps.find((s) => s.id === route.stepId) ?? lesson.steps[0];
     return (
       <div className="app-shell">
         <StepRunnerView
-          key={`${lesson.id}-${step.id}`}
+          key={`step-${lesson.id}-${step.id}`}
           lesson={lesson}
           mode="step"
           step={step}
@@ -207,22 +230,25 @@ export function App() {
     );
   }
 
-  if (route.view === 'mistakes') {
+  if (route.view === 'practice-session') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
-    const mistakenIds = storage.lessonProgress[lesson.id]?.mistakenExerciseIds ?? [];
+    const prog = storage.lessonProgress[lesson.id];
+    const runnerMode = route.mode === 'mistakes' ? 'practice-mistakes' : 'practice';
     return (
       <div className="app-shell">
         <StepRunnerView
-          key={`mistakes-${lesson.id}`}
+          key={`practice-${lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
           lesson={lesson}
-          mode="mistakes"
-          mistakenExerciseIds={mistakenIds}
-          onClose={() => go({ view: 'tab', tab: 'home' })}
+          mode={runnerMode}
+          practiceTopicId={route.topicId}
+          practiceCompletedIds={prog?.practiceCompletedIds ?? []}
+          practiceMistakenIds={prog?.practiceMistakenIds ?? []}
+          onClose={() => go({ view: 'tab', tab: 'practice' })}
           onCompleteExercise={(exId, opts) =>
-            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId, opts))
+            setStorage((prev) => markPracticeCompleted(prev, lesson.id, exId, opts))
           }
           onMistakeExercise={(exId) =>
-            setStorage((prev) => markExerciseMistake(prev, lesson.id, exId))
+            setStorage((prev) => markPracticeMistake(prev, lesson.id, exId))
           }
           onCompleteStep={() => {}}
         />
@@ -230,7 +256,7 @@ export function App() {
     );
   }
 
-  if (route.view === 'anki-session') {
+  if (route.view === 'words-session') {
     const sessionCards = route.lessonId
       ? globalCards.filter((c) => c.lessonId === route.lessonId)
       : globalCards;
@@ -238,7 +264,7 @@ export function App() {
       <div className="app-shell">
         <FlashcardSessionView
           cards={sessionCards}
-          initialMode={route.mode ?? 'anki'}
+          initialMode={route.mode ?? 'review'}
           srsCards={storage.srsCards}
           introducedTodayIds={introducedTodayIds}
           settings={storage.settings}
@@ -252,12 +278,9 @@ export function App() {
     );
   }
 
-  // --- PRIMARY 4-TAB SHELL ---
+  // --- PRIMARY 4-TAB SHELL (Главная / Курс / Слова / Практика) ---
   const activeTab: PrimaryTab = route.tab;
-  const guideLesson =
-    route.lessonId && availableLessons[route.lessonId]
-      ? availableLessons[route.lessonId]
-      : activeLesson;
+  const activeProg = storage.lessonProgress[activeLesson.id];
 
   return (
     <div className="app-shell">
@@ -279,9 +302,8 @@ export function App() {
             introducedTodayIds={introducedTodayIds}
             dayTick={dayTick}
             onStartStep={(lessonId, stepId) => go({ view: 'step', lessonId, stepId })}
-            onStartMistakes={(lessonId) => go({ view: 'mistakes', lessonId })}
-            onStartAnkiRound={() => go({ view: 'anki-session', mode: 'anki' })}
-            onOpenGuide={(lessonId) => go({ view: 'tab', tab: 'guide', lessonId })}
+            onOpenPractice={() => go({ view: 'tab', tab: 'practice' })}
+            onStartWordsRound={() => go({ view: 'words-session', mode: 'review' })}
             onOpenCourse={() => go({ view: 'tab', tab: 'course' })}
             onRetryLoad={() => void loadData(true)}
           />
@@ -296,7 +318,10 @@ export function App() {
               setStorage((prev) => setActiveLesson(prev, lessonId));
               go({ view: 'tab', tab: 'home' });
             }}
-            onOpenGuide={(lessonId) => go({ view: 'tab', tab: 'guide', lessonId })}
+            onOpenPractice={(lessonId) => {
+              setStorage((prev) => setActiveLesson(prev, lessonId));
+              go({ view: 'tab', tab: 'practice' });
+            }}
           />
         )}
 
@@ -307,14 +332,27 @@ export function App() {
             introducedTodayIds={introducedTodayIds}
             settings={storage.settings}
             dayTick={dayTick}
-            onStartAnki={(mode) => go({ view: 'anki-session', mode })}
+            onStartWords={(mode) => go({ view: 'words-session', mode })}
           />
         )}
 
-        {activeTab === 'guide' && (
-          <GuideView
-            lesson={guideLesson}
-            initialSectionId={route.sectionId}
+        {activeTab === 'practice' && (
+          <PracticeHubView
+            lesson={activeLesson}
+            completedIds={activeProg?.practiceCompletedIds ?? []}
+            mistakenIds={activeProg?.practiceMistakenIds ?? []}
+            onStartAllPractice={() =>
+              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'all' })
+            }
+            onStartTopicPractice={(topicId) =>
+              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'all', topicId })
+            }
+            onStartMistakes={() =>
+              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'mistakes' })
+            }
+            onResetPractice={() =>
+              setStorage((prev) => resetPracticeProgress(prev, activeLesson.id))
+            }
           />
         )}
       </GlobalShell>

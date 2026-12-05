@@ -5,8 +5,8 @@ import {
   IconCards,
   IconCourse,
   IconFlame,
-  IconGuide,
   IconHome,
+  IconPractice,
   IconSettings,
 } from './Icons';
 
@@ -50,7 +50,7 @@ export function GlobalShell({
         <div className="brand-topbar-right">
           <div
             className={`streak-pill ${activeToday ? 'active' : ''}`}
-            title="Серия учебных дней подряд"
+            title="Серия календарных дней подряд"
           >
             <IconFlame active={activeToday} />
             <span>{streakDays}</span>
@@ -107,13 +107,13 @@ export function GlobalShell({
 
         <button
           type="button"
-          className={`gtab-btn ${activeTab === 'guide' ? 'active' : ''}`}
-          onClick={() => onSelectTab('guide')}
+          className={`gtab-btn ${activeTab === 'practice' ? 'active' : ''}`}
+          onClick={() => onSelectTab('practice')}
         >
           <span className="gtab-icon-wrap">
-            <IconGuide active={activeTab === 'guide'} />
+            <IconPractice active={activeTab === 'practice'} />
           </span>
-          <span className="gtab-label">Шпаргалка</span>
+          <span className="gtab-label">Практика</span>
         </button>
       </nav>
     </>

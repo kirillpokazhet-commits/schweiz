@@ -77,7 +77,7 @@ export default defineConfig({
         name: 'Schritte PLUS NEU A1.2 (Schweiz)',
         short_name: 'Schritte A1.2',
         description:
-          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1.2 (Schweiz): теория простым языком, практика по темам и карточки Anki.',
+          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1.2 (Schweiz): подробная теория простым языком, практика по темам и умное повторение слов.',
         lang: 'ru',
         start_url: './',
         scope: './',

@@ -18,7 +18,7 @@ interface WordsHubViewProps {
   introducedTodayIds: string[];
   settings: AppSettings;
   dayTick: number;
-  onStartAnki: (mode: 'anki' | 'all') => void;
+  onStartWords: (mode: 'review' | 'all') => void;
 }
 
 type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | 'Foto' | 'A' | 'B' | 'C' | 'D';
@@ -29,7 +29,7 @@ export function WordsHubView({
   introducedTodayIds,
   settings,
   dayTick,
-  onStartAnki,
+  onStartWords,
 }: WordsHubViewProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<DictFilter>('ALL');
@@ -78,21 +78,21 @@ export function WordsHubView({
 
   return (
     <div className="page-stack">
-      {/* Anki Hero Banner */}
+      {/* Spaced-repetition Hero Banner (no "Anki" jargon) */}
       <section className="hero-banner accent-emerald">
         <BannerArtwork />
         <div className="hero-banner-top">
           <div className="hero-banner-meta">
             <span className="hero-pill">
               <IconCards />
-              <span>Anki · SM-2</span>
+              <span>Умное повторение</span>
             </span>
             <span className="hero-pill">лимит {settings.dailyNewLimit}/день</span>
           </div>
-          <h1 className="hero-title">Тренажёр слов</h1>
+          <h1 className="hero-title">Тренировка слов</h1>
           <p className="hero-subtitle">
             {stats.dueTodayTotal > 0
-              ? `На сегодня готово ${stats.dueTodayTotal} слов. Учим короткими раундами.`
+              ? `На сегодня готово ${stats.dueTodayTotal} слов. Учим короткими раундами с озвучкой.`
               : `Все слова на сегодня повторены! В запасе ещё ${stats.unseenCount} новых.`}
           </p>
         </div>
@@ -101,7 +101,7 @@ export function WordsHubView({
           <button
             type="button"
             className="hero-cta-btn"
-            onClick={() => onStartAnki('anki')}
+            onClick={() => onStartWords('review')}
             disabled={globalCards.length === 0}
           >
             <span className="hero-cta-main">
@@ -109,7 +109,7 @@ export function WordsHubView({
               <span>
                 {stats.dueTodayTotal > 0
                   ? `Учить слова (${stats.dueTodayTotal})`
-                  : 'Открыть Anki'}
+                  : 'Открыть повторение'}
               </span>
             </span>
             <span className="hero-cta-time">~3 мин</span>
@@ -118,7 +118,7 @@ export function WordsHubView({
           <button
             type="button"
             className="hero-secondary-btn"
-            onClick={() => onStartAnki('all')}
+            onClick={() => onStartWords('all')}
             disabled={globalCards.length === 0}
           >
             Свободно полистать все ({globalCards.length})
@@ -126,7 +126,7 @@ export function WordsHubView({
         </div>
       </section>
 
-      {/* Busuu-style Word Strength Card */}
+      {/* Memory Strength Card */}
       <section className="card-block" aria-label="Прочность памяти">
         <div className="card-block-head">
           <h2 className="card-block-title">Прочность памяти</h2>

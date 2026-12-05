@@ -10,9 +10,8 @@ import {
   IconCheck,
   IconChevronRight,
   IconExam,
-  IconGuide,
   IconPlay,
-  IconWarning,
+  IconPractice,
   SwissFlagBadge,
 } from './Icons';
 
@@ -24,9 +23,8 @@ interface HomeViewProps {
   introducedTodayIds: string[];
   dayTick: number;
   onStartStep: (lessonId: number, stepId: string) => void;
-  onStartMistakes: (lessonId: number) => void;
-  onStartAnkiRound: () => void;
-  onOpenGuide: (lessonId: number) => void;
+  onOpenPractice: () => void;
+  onStartWordsRound: () => void;
   onOpenCourse: () => void;
   onRetryLoad: () => void;
 }
@@ -45,9 +43,8 @@ export function HomeView({
   introducedTodayIds,
   dayTick,
   onStartStep,
-  onStartMistakes,
-  onStartAnkiRound,
-  onOpenGuide,
+  onOpenPractice,
+  onStartWordsRound,
   onOpenCourse,
   onRetryLoad,
 }: HomeViewProps) {
@@ -60,10 +57,10 @@ export function HomeView({
     () => new Set(prog?.completedStepIds ?? []),
     [prog?.completedStepIds]
   );
-  const validMistakenCount = useMemo(() => {
-    const valid = new Set(lesson.exercises.map((e) => e.id));
-    return (prog?.mistakenExerciseIds ?? []).filter((id) => valid.has(id)).length;
-  }, [lesson.exercises, prog?.mistakenExerciseIds]);
+  const practiceCompletedSet = useMemo(
+    () => new Set(prog?.practiceCompletedIds ?? []),
+    [prog?.practiceCompletedIds]
+  );
 
   const stepStates = useMemo(() => {
     return lesson.steps.map((step) => {
@@ -81,18 +78,24 @@ export function HomeView({
   }, [lesson.steps, completedExSet, completedStepSet]);
 
   const doneStepsCount = stepStates.filter((s) => s.isDone).length;
-  const lessonPct =
-    lesson.exercises.length > 0
-      ? Math.round(
-          (lesson.exercises.filter((e) => completedExSet.has(e.id)).length /
-            lesson.exercises.length) *
-            100
-        )
-      : 0;
 
-  // Recommend first unfinished step (or step 1 if all done)
-  const nextStepState =
-    stepStates.find((s) => !s.isDone) ?? stepStates[0];
+  const practicePct = useMemo(() => {
+    if (lesson.practiceExercises.length === 0) return 0;
+    const done = lesson.practiceExercises.filter((e) => practiceCompletedSet.has(e.id)).length;
+    return Math.round((done / lesson.practiceExercises.length) * 100);
+  }, [lesson.practiceExercises, practiceCompletedSet]);
+
+  const combinedPct = useMemo(() => {
+    const total = lesson.exercises.length + lesson.practiceExercises.length;
+    if (total === 0) return 0;
+    const doneSteps = lesson.exercises.filter((e) => completedExSet.has(e.id)).length;
+    const donePractice = lesson.practiceExercises.filter((e) =>
+      practiceCompletedSet.has(e.id)
+    ).length;
+    return Math.round(((doneSteps + donePractice) / total) * 100);
+  }, [lesson.exercises, lesson.practiceExercises, completedExSet, practiceCompletedSet]);
+
+  const nextStepState = stepStates.find((s) => !s.isDone) ?? stepStates[0];
 
   const deckStats = useMemo(
     () =>
@@ -110,10 +113,12 @@ export function HomeView({
 
   const todayActivity = storage.activityLog[getStudyDayKey()] ?? {
     exercises: 0,
+    practice: 0,
     cards: 0,
     steps: 0,
   };
-  const stepGoalDone = todayActivity.steps > 0;
+  const stepGoalDone = todayActivity.steps >= 1;
+  const practiceGoalDone = todayActivity.practice >= 5 || practicePct === 100;
   const wordsGoalDone = deckStats.dueTodayTotal === 0 || todayActivity.cards >= 10;
 
   return (
@@ -127,20 +132,18 @@ export function HomeView({
         </div>
       )}
 
-      {/* 1. HERO BANNER — Preply / EF / Duolingo style primary focus */}
+      {/* 1. HERO BANNER */}
       <section className={`hero-banner accent-${lesson.accent ?? 'slate'}`}>
         <BannerArtwork />
         <div className="hero-banner-top">
           <div className="hero-banner-meta">
             <span className="hero-pill">
               <SwissFlagBadge size={13} />
-              <span>Lektion {lesson.id} · {lesson.level}</span>
+              <span>
+                Lektion {lesson.id} · {lesson.level}
+              </span>
             </span>
-            <button
-              type="button"
-              className="hero-switch-link"
-              onClick={onOpenCourse}
-            >
+            <button type="button" className="hero-switch-link" onClick={onOpenCourse}>
               Все лекции
             </button>
           </div>
@@ -150,10 +153,10 @@ export function HomeView({
               <h1 className="hero-title">{lesson.titleDe}</h1>
               <p className="hero-subtitle">{lesson.titleRu}</p>
               <p className="hero-steps-meta">
-                Пройдено {doneStepsCount} из {lesson.steps.length} шагов
+                Теория: {doneStepsCount} из {lesson.steps.length} · Практика: {practicePct}%
               </p>
             </div>
-            <ProgressRing percent={lessonPct} size={62} strokeWidth={5.5} darkBg />
+            <ProgressRing percent={combinedPct} size={62} strokeWidth={5.5} darkBg />
           </div>
         </div>
 
@@ -161,7 +164,11 @@ export function HomeView({
           <button
             type="button"
             className="hero-cta-btn"
-            onClick={() => onStartStep(lesson.id, nextStepState.step.id)}
+            onClick={() =>
+              doneStepsCount >= lesson.steps.length
+                ? onOpenPractice()
+                : onStartStep(lesson.id, nextStepState.step.id)
+            }
           >
             <span className="hero-cta-main">
               <IconPlay size={16} />
@@ -169,21 +176,27 @@ export function HomeView({
                 {doneStepsCount === 0
                   ? `Начать: ${nextStepState.step.badge}`
                   : doneStepsCount >= lesson.steps.length
-                    ? 'Повторить итоговый тест'
+                    ? 'Перейти к практике'
                     : `Продолжить: ${nextStepState.step.badge}`}
               </span>
             </span>
-            <span className="hero-cta-time">~{nextStepState.step.minutes} мин</span>
+            <span className="hero-cta-time">
+              {doneStepsCount >= lesson.steps.length
+                ? `${practicePct}%`
+                : `~${nextStepState.step.minutes} мин`}
+            </span>
           </button>
         )}
       </section>
 
-      {/* 2. TODAY'S PLAN CARD — Busuu / italki rhythm & daily goals */}
+      {/* 2. TODAY'S PLAN (calendar-accurate Streak & synced daily goals) */}
       <section className="card-block" aria-label="План на сегодня">
         <div className="card-block-head">
           <h2 className="card-block-title">План на сегодня</h2>
-          <span className="card-block-meta">
-            {streakInfo.activeToday ? 'День засчитан' : '5 минут до серии'}
+          <span className={`card-block-meta ${streakInfo.activeToday ? 'meta-ok' : ''}`}>
+            {streakInfo.activeToday
+              ? `День засчитан · серия ${streakInfo.streakDays}`
+              : 'Выполни любую цель'}
           </span>
         </div>
 
@@ -213,7 +226,9 @@ export function HomeView({
                 <span className="task-title">
                   {nextStepState.step.badge}: {nextStepState.step.title}
                 </span>
-                <span className="task-sub">~{nextStepState.step.minutes} мин · теория + практика</span>
+                <span className="task-sub">
+                  Подробная теория + короткое закрепление · ~{nextStepState.step.minutes} мин
+                </span>
               </span>
               <IconChevronRight />
             </button>
@@ -221,53 +236,52 @@ export function HomeView({
 
           <button
             type="button"
+            className={`today-task-row ${practiceGoalDone ? 'done' : ''}`}
+            onClick={onOpenPractice}
+          >
+            <span className={`task-check ${practiceGoalDone ? 'done' : ''}`}>
+              {practiceGoalDone ? <IconCheck size={14} /> : <IconPractice />}
+            </span>
+            <span className="task-body">
+              <span className="task-title">Практика лекции ({practicePct}%)</span>
+              <span className="task-sub">
+                {practiceGoalDone
+                  ? 'Дневная норма выполнена'
+                  : 'Отработка всех правил этой лекции'}
+              </span>
+            </span>
+            <IconChevronRight />
+          </button>
+
+          <button
+            type="button"
             className={`today-task-row ${wordsGoalDone ? 'done' : ''}`}
-            onClick={onStartAnkiRound}
+            onClick={onStartWordsRound}
           >
             <span className={`task-check ${wordsGoalDone ? 'done' : ''}`}>
               {wordsGoalDone ? <IconCheck size={14} /> : <IconCards />}
             </span>
             <span className="task-body">
               <span className="task-title">
-                Слова Anki {deckStats.dueTodayTotal > 0 ? `(${deckStats.dueTodayTotal} на сегодня)` : '· готово'}
+                Повторение слов{' '}
+                {deckStats.dueTodayTotal > 0 ? `(${deckStats.dueTodayTotal})` : '· готово'}
               </span>
               <span className="task-sub">
-                Короткий раунд на 10 слов · изучено {deckStats.learnedCount}/{deckStats.total}
+                Изучено {deckStats.learnedCount} из {deckStats.total} слов
               </span>
             </span>
             <IconChevronRight />
           </button>
-
-          {validMistakenCount > 0 && (
-            <button
-              type="button"
-              className="today-task-row mistake"
-              onClick={() => onStartMistakes(lesson.id)}
-            >
-              <span className="task-check err">
-                <IconWarning />
-              </span>
-              <span className="task-body">
-                <span className="task-title">Разобрать ошибки ({validMistakenCount})</span>
-                <span className="task-sub">Закрыть слабые места этой лекции</span>
-              </span>
-              <IconChevronRight />
-            </button>
-          )}
         </div>
       </section>
 
-      {/* 3. GUIDED LEARNING PATH — Duolingo / Babbel step-by-step route */}
-      <section className="path-section" aria-label="Путь лекции">
+      {/* 3. GUIDED THEORY PATH (6 detailed steps) */}
+      <section className="path-section" aria-label="Теория и шаги лекции">
         <div className="section-header-row">
-          <h2 className="section-title">Путь лекции {lesson.id}</h2>
-          <button
-            type="button"
-            className="text-link-btn"
-            onClick={() => onOpenGuide(lesson.id)}
-          >
-            <IconGuide />
-            <span>Шпаргалка</span>
+          <h2 className="section-title">Теория лекции {lesson.id}</h2>
+          <button type="button" className="text-link-btn" onClick={onOpenPractice}>
+            <IconPractice />
+            <span>Практика</span>
           </button>
         </div>
 
@@ -303,7 +317,9 @@ export function HomeView({
                   onClick={() => onStartStep(lesson.id, step.id)}
                 >
                   <div className="path-card-head">
-                    <span className={`path-badge ${isDone ? 'done' : ''} ${isCurrent ? 'current' : ''}`}>
+                    <span
+                      className={`path-badge ${isDone ? 'done' : ''} ${isCurrent ? 'current' : ''}`}
+                    >
                       {step.badge}
                     </span>
                     <span className="path-time">~{step.minutes} мин</span>
@@ -316,14 +332,12 @@ export function HomeView({
                     <div className="progress-track path-track">
                       <div className="progress-fill" style={{ width: `${pct}%` }} />
                     </div>
-                    <span className="path-count">
-                      {doneEx}/{totalEx}
-                    </span>
+                    <span className="path-count">{pct}%</span>
                   </div>
 
                   {isCurrent && (
                     <div className="path-start-cta">
-                      <span>Начать шаг</span>
+                      <span>Открыть шаг</span>
                       <IconArrowRight />
                     </div>
                   )}

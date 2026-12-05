@@ -10,6 +10,7 @@ import {
   ChatCircleDots,
   Check,
   CheckCircle,
+  CheckSquareOffset,
   Circle,
   Compass,
   DownloadSimple,
@@ -45,6 +46,12 @@ export function IconCourse({ active = false }: { active?: boolean }) {
 
 export function IconCards({ active = false }: { active?: boolean }) {
   return <Cards size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
+}
+
+export function IconPractice({ active = false }: { active?: boolean }) {
+  return (
+    <CheckSquareOffset size={22} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />
+  );
 }
 
 export function IconGuide({ active = false }: { active?: boolean }) {
@@ -167,9 +174,6 @@ export function IconLock() {
   return <LockSimple size={16} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
-/**
- * Authentic Swiss flag badge (white cross on red square).
- */
 export function SwissFlagBadge({ size = 16 }: { size?: number }) {
   return (
     <svg
@@ -186,9 +190,6 @@ export function SwissFlagBadge({ size = 16 }: { size?: number }) {
   );
 }
 
-/**
- * Compact app brand mark matching the home screen icon (dark card + Swiss flag).
- */
 export function AppLogoMark({ size = 32 }: { size?: number }) {
   return (
     <svg

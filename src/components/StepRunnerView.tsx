@@ -30,9 +30,11 @@ import {
 
 interface StepRunnerViewProps {
   lesson: LessonData;
-  mode: 'step' | 'mistakes';
+  mode: 'step' | 'practice' | 'practice-mistakes';
   step?: LearningStep;
-  mistakenExerciseIds?: string[];
+  practiceTopicId?: string;
+  practiceCompletedIds?: string[];
+  practiceMistakenIds?: string[];
   onClose: () => void;
   onCompleteExercise: (exerciseId: string, options?: { clearMistake?: boolean }) => void;
   onMistakeExercise: (exerciseId: string) => void;
@@ -85,18 +87,27 @@ export function StepRunnerView({
   lesson,
   mode,
   step,
-  mistakenExerciseIds = [],
+  practiceTopicId,
+  practiceCompletedIds = [],
+  practiceMistakenIds = [],
   onClose,
   onCompleteExercise,
   onMistakeExercise,
   onCompleteStep,
   onStartNextStep,
 }: StepRunnerViewProps) {
+  const isPracticeMode = mode === 'practice' || mode === 'practice-mistakes';
+
+  const exercisePool = useMemo(
+    () => (isPracticeMode ? lesson.practiceExercises : lesson.exercises),
+    [isPracticeMode, lesson.practiceExercises, lesson.exercises]
+  );
+
   const exerciseMap = useMemo(() => {
     const map = new Map<string, Exercise>();
-    for (const ex of lesson.exercises) map.set(ex.id, ex);
+    for (const ex of exercisePool) map.set(ex.id, ex);
     return map;
-  }, [lesson.exercises]);
+  }, [exercisePool]);
 
   const insightMap = useMemo(() => {
     const map = new Map<string, StepInsight>();
@@ -104,12 +115,40 @@ export function StepRunnerView({
     return map;
   }, [lesson.insights]);
 
-  const initialQueue: StepItemRef[] = useMemo(() => {
-    if (mode === 'step' && step) return step.items;
-    return mistakenExerciseIds
-      .filter((id) => exerciseMap.has(id))
-      .map((exerciseId) => ({ kind: 'exercise' as const, exerciseId }));
-  }, [mode, step, mistakenExerciseIds, exerciseMap]);
+  // For full practice, calculate overall baseline so percentage reflects true progress
+  const scopedPracticePool = useMemo(() => {
+    if (!isPracticeMode) return [];
+    if (mode === 'practice-mistakes') {
+      const mSet = new Set(practiceMistakenIds);
+      return lesson.practiceExercises.filter((e) => mSet.has(e.id));
+    }
+    if (practiceTopicId) {
+      return lesson.practiceExercises.filter((e) => e.practiceTopicId === practiceTopicId);
+    }
+    return lesson.practiceExercises;
+  }, [isPracticeMode, mode, practiceTopicId, practiceMistakenIds, lesson.practiceExercises]);
+
+  const { initialQueue, isReplayPractice } = useMemo(() => {
+    if (mode === 'step' && step) return { initialQueue: step.items, isReplayPractice: false };
+    if (mode === 'practice-mistakes') {
+      return {
+        initialQueue: scopedPracticePool.map((e) => ({
+          kind: 'exercise' as const,
+          exerciseId: e.id,
+        })),
+        isReplayPractice: false,
+      };
+    }
+    // Practice mode: run uncompleted exercises first (or replay full pool if already 100%)
+    const doneSet = new Set(practiceCompletedIds);
+    const pending = scopedPracticePool.filter((e) => !doneSet.has(e.id));
+    const list = pending.length > 0 ? pending : scopedPracticePool;
+    return {
+      initialQueue: list.map((e) => ({ kind: 'exercise' as const, exerciseId: e.id })),
+      isReplayPractice: pending.length === 0,
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const [nonce] = useState(() => Date.now());
   const [queue, setQueue] = useState<StepItemRef[]>(initialQueue);
@@ -118,8 +157,8 @@ export function StepRunnerView({
   const [requeuedExIds, setRequeuedExIds] = useState<Record<string, boolean>>({});
   const [stepMarkedDone, setStepMarkedDone] = useState(false);
   const [hintOpen, setHintOpen] = useState(false);
+  const [hintSectionId, setHintSectionId] = useState<string | null>(null);
 
-  // Draft input state for current unchecked manual exercise
   const [clozeBankIndices, setClozeBankIndices] = useState<(number | null)[]>(() => {
     const first = initialQueue[0];
     if (first?.kind === 'exercise') {
@@ -184,18 +223,24 @@ export function StepRunnerView({
   const activeBuilderIndices = currentOutcome?.builderSelectedIndices ?? builderSelectedIndices;
   const activeMatchPairs = currentOutcome?.matchPairs ?? matchPairs;
 
-  // Resolve matching hint theory section for "?" button
-  const hintTheorySection = useMemo(() => {
-    const targetId =
-      step?.theorySectionId ??
-      (currentEx
-        ? lesson.steps.find((s) => s.id === currentEx.stepId)?.theorySectionId
-        : undefined) ??
-      lesson.theory[0]?.id;
-    return lesson.theory.find((t) => t.id === targetId) ?? lesson.theory[0];
-  }, [lesson.theory, lesson.steps, step, currentEx]);
+  const defaultHintSectionId = useMemo(() => {
+    if (step?.theorySectionId) return step.theorySectionId;
+    if (currentEx?.practiceTopicId) {
+      const pt = lesson.practiceTopics.find((t) => t.id === currentEx.practiceTopicId);
+      if (pt) return pt.theorySectionId;
+    }
+    if (currentEx) {
+      const st = lesson.steps.find((s) => s.id === currentEx.stepId);
+      if (st) return st.theorySectionId;
+    }
+    return lesson.theory[0]?.id ?? '';
+  }, [lesson.theory, lesson.steps, lesson.practiceTopics, step, currentEx]);
 
-  // Next step in lesson path
+  const activeHintSection = useMemo(() => {
+    const id = hintSectionId ?? defaultHintSectionId;
+    return lesson.theory.find((t) => t.id === id) ?? lesson.theory[0];
+  }, [lesson.theory, hintSectionId, defaultHintSectionId]);
+
   const nextStep = useMemo(() => {
     if (mode !== 'step' || !step) return undefined;
     const idx = lesson.steps.findIndex((s) => s.id === step.id);
@@ -208,7 +253,7 @@ export function StepRunnerView({
     if (outcome.isCorrect) {
       const wasMissedEarlier = Boolean(requeuedExIds[currentEx.id]);
       onCompleteExercise(currentEx.id, {
-        clearMistake: mode === 'mistakes' && !wasMissedEarlier,
+        clearMistake: mode === 'practice-mistakes' && !wasMissedEarlier,
       });
     } else {
       onMistakeExercise(currentEx.id);
@@ -397,17 +442,53 @@ export function StepRunnerView({
     window.scrollTo({ top: 0 });
   };
 
-  const progressPct =
-    queue.length > 0
-      ? Math.min(100, Math.round(((isFinished ? queue.length : cursor + (currentOutcome ? 1 : 0)) / queue.length) * 100))
-      : 100;
+  // Compute progress percentage:
+  // In Practice mode: STRICTLY percentage of the scoped practice pool (never shows total count!)
+  const progressPct = useMemo(() => {
+    if (mode === 'practice' && !isReplayPractice) {
+      const total = scopedPracticePool.length;
+      if (total === 0) return 100;
+      const doneSet = new Set(practiceCompletedIds);
+      const done = scopedPracticePool.filter((e) => doneSet.has(e.id)).length;
+      return Math.min(100, Math.round((done / total) * 100));
+    }
+    if (mode === 'practice-mistakes' || (mode === 'practice' && isReplayPractice)) {
+      if (initialQueue.length === 0) return 100;
+      const solved = Object.values(stepsOutcome).filter((o) => o.isCorrect).length;
+      return Math.min(100, Math.round((solved / initialQueue.length) * 100));
+    }
+    if (queue.length === 0) return 100;
+    return Math.min(
+      100,
+      Math.round(((isFinished ? queue.length : cursor + (currentOutcome ? 1 : 0)) / queue.length) * 100)
+    );
+  }, [
+    mode,
+    isReplayPractice,
+    scopedPracticePool,
+    practiceCompletedIds,
+    queue.length,
+    stepsOutcome,
+    initialQueue.length,
+    isFinished,
+    cursor,
+    currentOutcome,
+  ]);
 
   const isRetryStep = cursor >= initialQueue.length;
-  const headerLabel = mode === 'step' && step ? step.badge : 'Ошибки';
+
+  const headerLabel = useMemo(() => {
+    if (mode === 'step' && step) return step.badge;
+    if (mode === 'practice-mistakes') return 'Работа над ошибками';
+    if (practiceTopicId) {
+      const t = lesson.practiceTopics.find((p) => p.id === practiceTopicId);
+      if (t) return `Практика · ${t.badge}`;
+    }
+    return `Практика · Lektion ${lesson.id}`;
+  }, [mode, step, practiceTopicId, lesson.practiceTopics, lesson.id]);
 
   return (
     <div className="focus-shell">
-      {/* Focused Distraction-Free Top Bar (Duolingo / Babbel) */}
       <header className="focus-topbar">
         <button
           type="button"
@@ -416,7 +497,7 @@ export function StepRunnerView({
             stopSpeaking();
             onClose();
           }}
-          aria-label="Выйти на главную"
+          aria-label="Выйти"
         >
           <IconClose />
         </button>
@@ -425,11 +506,11 @@ export function StepRunnerView({
           <div className="focus-progress-meta">
             <span>{headerLabel}</span>
             <span>
-              {isFinished
-                ? 'Готово'
-                : isRetryStep
-                  ? 'Повтор'
-                  : `${cursor + 1} / ${initialQueue.length}`}
+              {isPracticeMode
+                ? `${progressPct}%`
+                : isFinished
+                  ? '100%'
+                  : `${progressPct}%`}
             </span>
           </div>
           <div className="progress-track focus-track">
@@ -440,14 +521,17 @@ export function StepRunnerView({
         <button
           type="button"
           className="icon-circle-btn"
-          onClick={() => setHintOpen(true)}
-          aria-label="Открыть шпаргалку по теме"
+          onClick={() => {
+            setHintSectionId(defaultHintSectionId);
+            setHintOpen(true);
+          }}
+          aria-label="Подсмотреть шпаргалку"
+          title="Шпаргалка по правилу"
         >
           <IconQuestion />
         </button>
       </header>
 
-      {/* Main Content */}
       <main className="focus-main">
         {isFinished ? (
           <div className="victory-card">
@@ -455,12 +539,18 @@ export function StepRunnerView({
               <IconTrophy size={40} />
             </div>
             <h1 className="victory-title">
-              {mode === 'step' && step ? `${step.badge} пройден!` : 'Ошибки разобраны!'}
+              {mode === 'step' && step
+                ? `${step.badge} пройден!`
+                : mode === 'practice-mistakes'
+                  ? 'Ошибки отработаны!'
+                  : '100% — практика пройдена!'}
             </h1>
             <p className="victory-sub">
               {mode === 'step' && step
-                ? `Отличная работа: «${step.title}» в копилке.`
-                : 'Ты закрепил(а) сложные задания. Так держать!'}
+                ? `Ты разобрал(а) теорию и закрепил(а) тему «${step.title}».`
+                : mode === 'practice-mistakes'
+                  ? 'Сложные задания успешно закрыты. Отличная работа!'
+                  : 'Все задания этого блока пройдены без пропусков.'}
             </p>
             {(() => {
               const answered = Object.values(stepsOutcome);
@@ -469,8 +559,8 @@ export function StepRunnerView({
               return (
                 <div className="victory-stats">
                   <div className="victory-stat">
-                    <span className="victory-stat-num">{okCount}/{answered.length}</span>
-                    <span className="victory-stat-label">Верно</span>
+                    <span className="victory-stat-num">{progressPct}%</span>
+                    <span className="victory-stat-label">Прогресс</span>
                   </div>
                   <div className="victory-stat">
                     <span className="victory-stat-num">{acc}%</span>
@@ -495,12 +585,12 @@ export function StepRunnerView({
                 className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary'}
                 onClick={onClose}
               >
-                Вернуться к пути
+                {isPracticeMode ? 'Вернуться в практику' : 'Вернуться на главную'}
               </button>
             </div>
           </div>
         ) : currentInsight ? (
-          /* BITE-SIZED INSIGHT SCREEN (Babbel / Busuu style) */
+          /* RICH, CLEAR, HUMAN-FRIENDLY THEORY SCREEN */
           <article className={`insight-screen variant-${currentInsight.variant}`}>
             <div className="insight-badge-row">
               <span className={`insight-badge variant-${currentInsight.variant}`}>
@@ -518,6 +608,66 @@ export function StepRunnerView({
             <div className="insight-body">
               <FormattedText text={currentInsight.body} />
             </div>
+
+            {currentInsight.table && (
+              <div className="insight-table-box">
+                {currentInsight.table.caption && (
+                  <div className="guide-subcaption">{currentInsight.table.caption}</div>
+                )}
+                <table className="guide-table">
+                  <thead>
+                    <tr>
+                      {currentInsight.table.headers.map((head, hIdx) => (
+                        <th key={hIdx}>{head}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {currentInsight.table.rows.map((row, rIdx) => (
+                      <tr key={rIdx}>
+                        {row.map((cell, cIdx) => (
+                          <td key={cIdx}>
+                            <FormattedText text={cell} />
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+
+            {currentInsight.cards && currentInsight.cards.length > 0 && (
+              <div className="guide-cards-stack">
+                {currentInsight.cards.map((card, cIdx) => (
+                  <div key={cIdx} className="compare-card compare-card-white">
+                    <div className="compare-card-head">
+                      <span className="compare-card-title">{card.title}</span>
+                      {card.badge && <span className="compare-badge">{card.badge}</span>}
+                    </div>
+                    {card.subtitle && (
+                      <div className="compare-card-sub">{card.subtitle}</div>
+                    )}
+                    <ul className="fmt-list compare-lines">
+                      {card.lines.map((line, lIdx) => (
+                        <li key={lIdx}>
+                          <FormattedText text={line} />
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {currentInsight.tip && (
+              <div className="insight-tip-box">
+                <div className="insight-tip-title">{currentInsight.tip.title}</div>
+                <div className="insight-tip-text">
+                  <FormattedText text={currentInsight.tip.text} />
+                </div>
+              </div>
+            )}
 
             {currentInsight.examples && currentInsight.examples.length > 0 && (
               <div className="example-stack insight-examples">
@@ -550,7 +700,6 @@ export function StepRunnerView({
               {isRetryStep && <span className="stage-retry-pill">Повтор</span>}
             </div>
 
-            {/* DIALOGUE (Berlitz / Babbel live chat bubbles!) */}
             {currentEx.type === 'dialogue' && (
               <>
                 <div className="dialogue-situation">
@@ -618,7 +767,6 @@ export function StepRunnerView({
               </>
             )}
 
-            {/* CHOICE */}
             {currentEx.type === 'choice' && (
               <>
                 {currentEx.contextDe ? (
@@ -686,7 +834,6 @@ export function StepRunnerView({
               </>
             )}
 
-            {/* CLOZE */}
             {currentEx.type === 'cloze' && (
               <>
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
@@ -743,7 +890,6 @@ export function StepRunnerView({
               </>
             )}
 
-            {/* BUILDER */}
             {currentEx.type === 'builder' && (
               <>
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
@@ -794,7 +940,6 @@ export function StepRunnerView({
               </>
             )}
 
-            {/* MATCH */}
             {currentEx.type === 'match' && (
               <>
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
@@ -881,7 +1026,6 @@ export function StepRunnerView({
               </>
             )}
 
-            {/* FEEDBACK */}
             {currentOutcome && (
               <div className={`feedback-box ${currentOutcome.isCorrect ? 'ok' : 'err'}`}>
                 <div className="feedback-head">
@@ -932,7 +1076,6 @@ export function StepRunnerView({
         ) : null}
       </main>
 
-      {/* Fixed Thumb-Zone Bottom Dock (zero tabbar conflict!) */}
       {!isFinished && (
         <footer className="focus-dock">
           <button
@@ -976,19 +1119,19 @@ export function StepRunnerView({
         </footer>
       )}
 
-      {/* Contextual "?" Rule Bottom Sheet */}
-      {hintOpen && hintTheorySection && (
+      {/* Contextual "?" Cheat-Sheet Bottom Sheet (only accessible during Practice / Steps!) */}
+      {hintOpen && activeHintSection && (
         <div
           className="sheet-backdrop"
           role="dialog"
           aria-modal="true"
-          aria-label="Шпаргалка по теме"
+          aria-label="Шпаргалка по лекции"
           onClick={() => setHintOpen(false)}
         >
           <div className="sheet-panel sheet-panel-tall" onClick={(e) => e.stopPropagation()}>
             <div className="sheet-handle" aria-hidden="true" />
             <div className="sheet-header">
-              <h2 className="sheet-title">{hintTheorySection.badge}</h2>
+              <h2 className="sheet-title">Шпаргалка · Lektion {lesson.id}</h2>
               <button
                 type="button"
                 className="icon-circle-btn"
@@ -998,9 +1141,23 @@ export function StepRunnerView({
                 <IconClose />
               </button>
             </div>
+
+            <div className="chip-scroller sheet-chips">
+              {lesson.theory.map((sec) => (
+                <button
+                  key={sec.id}
+                  type="button"
+                  className={`filter-chip ${sec.id === activeHintSection.id ? 'active' : ''}`}
+                  onClick={() => setHintSectionId(sec.id)}
+                >
+                  {sec.badge}
+                </button>
+              ))}
+            </div>
+
             <div className="sheet-scroll-body">
-              <h3 className="guide-section-title">{hintTheorySection.title}</h3>
-              <TheoryBlocksRenderer section={hintTheorySection} />
+              <h3 className="guide-section-title">{activeHintSection.title}</h3>
+              <TheoryBlocksRenderer section={activeHintSection} />
             </div>
           </div>
         </div>

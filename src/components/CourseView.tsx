@@ -3,8 +3,8 @@ import { BannerArtwork, ProgressRing } from './BannerArtwork';
 import {
   IconArrowRight,
   IconCheck,
-  IconGuide,
   IconLock,
+  IconPractice,
   SwissFlagBadge,
 } from './Icons';
 
@@ -13,7 +13,7 @@ interface CourseViewProps {
   availableLessons: Record<number, LessonData>;
   storage: AppStorageState;
   onSelectLesson: (lessonId: number) => void;
-  onOpenGuide: (lessonId: number) => void;
+  onOpenPractice: (lessonId: number) => void;
 }
 
 export function CourseView({
@@ -21,10 +21,8 @@ export function CourseView({
   availableLessons,
   storage,
   onSelectLesson,
-  onOpenGuide,
+  onOpenPractice,
 }: CourseViewProps) {
-  const openCount = index.lessons.filter((l) => l.status === 'available').length;
-
   return (
     <div className="page-stack">
       <section className="page-intro">
@@ -33,9 +31,7 @@ export function CourseView({
           <span>Schritte PLUS NEU A1.2 · Schweiz</span>
         </span>
         <h1 className="page-heading">Программа курса</h1>
-        <p className="page-sub">
-          7 лекций уровня A1.2 (8–14). Открыто сейчас: {openCount} из {index.lessons.length}.
-        </p>
+        <p className="page-sub">Лекции 8–14 · уровень A1.2</p>
       </section>
 
       <div className="course-list">
@@ -43,11 +39,18 @@ export function CourseView({
           const isAvailable = meta.status === 'available';
           const lesson = availableLessons[meta.id];
           const prog = storage.lessonProgress[meta.id];
-          const totalEx = lesson?.exercises.length ?? 0;
-          const doneEx = lesson
+
+          const totalItems =
+            (lesson?.exercises.length ?? 0) + (lesson?.practiceExercises.length ?? 0);
+          const doneStepEx = lesson
             ? lesson.exercises.filter((e) => prog?.completedExerciseIds.includes(e.id)).length
             : 0;
-          const pct = totalEx > 0 ? Math.round((doneEx / totalEx) * 100) : 0;
+          const donePracticeEx = lesson
+            ? lesson.practiceExercises.filter((e) => prog?.practiceCompletedIds.includes(e.id))
+                .length
+            : 0;
+          const pct =
+            totalItems > 0 ? Math.round(((doneStepEx + donePracticeEx) / totalItems) * 100) : 0;
           const isSelected = storage.activeLessonId === meta.id;
 
           if (!isAvailable) {
@@ -102,19 +105,19 @@ export function CourseView({
                 <div className="course-card-actions">
                   <button
                     type="button"
-                    className="btn-primary"
+                    className="btn-primary btn-nowrap"
                     onClick={() => onSelectLesson(meta.id)}
                   >
-                    <span>Открыть путь</span>
+                    <span>Учиться</span>
                     <IconArrowRight />
                   </button>
                   <button
                     type="button"
-                    className="btn-secondary"
-                    onClick={() => onOpenGuide(meta.id)}
+                    className="btn-secondary btn-nowrap"
+                    onClick={() => onOpenPractice(meta.id)}
                   >
-                    <IconGuide />
-                    <span>Шпаргалка</span>
+                    <IconPractice />
+                    <span>Практика</span>
                   </button>
                 </div>
               </div>

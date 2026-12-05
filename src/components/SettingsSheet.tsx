@@ -78,9 +78,9 @@ export function SettingsSheet({
         </div>
 
         <div className="sheet-section">
-          <div className="sheet-label">Новых слов Anki в день</div>
+          <div className="sheet-label">Новых слов в день</div>
           <p className="sheet-hint">
-            Новый учебный день начинается в 04:00. Если захочешь больше, можно добавить +10 слов прямо в раунде.
+            Счётчик дней и план обновляются по локальному календарю. В любой момент можно добавить +10 слов прямо в раунде.
           </p>
           <div className="limit-chips">
             {DAILY_LIMIT_OPTIONS.map((num) => (
@@ -99,7 +99,7 @@ export function SettingsSheet({
         <div className="sheet-section">
           <div className="sheet-label">Резервная копия прогресса</div>
           <p className="sheet-hint">
-            Сохрани JSON-файл, чтобы не потерять историю Anki, серию дней и пройденные шаги при смене телефона.
+            Сохрани JSON-файл, чтобы не потерять историю повторения слов, серию дней и прогресс практики при смене телефона.
           </p>
           <div className="backup-actions">
             <button type="button" className="btn-secondary" onClick={handleExport}>

@@ -1,14 +1,12 @@
-import { useEffect, useState } from 'react';
-import type { LessonData, TheorySection } from '../types/lesson';
+import type { TheorySection } from '../types/lesson';
 import { isSpeechSupported, speakGerman } from '../utils/speech';
 import { FormattedText } from './FormattedText';
 import { IconLightbulb, IconSpeaker, SwissFlagBadge } from './Icons';
 
-interface GuideViewProps {
-  lesson: LessonData;
-  initialSectionId?: string;
-}
-
+/**
+ * Renders a reference section inside the contextual "?" cheat-sheet bottom sheet
+ * during guided steps and practice sessions.
+ */
 export function TheoryBlocksRenderer({ section }: { section: TheorySection }) {
   const canSpeak = isSpeechSupported();
 
@@ -158,60 +156,6 @@ export function TheoryBlocksRenderer({ section }: { section: TheorySection }) {
 
         return null;
       })}
-    </div>
-  );
-}
-
-export function GuideView({ lesson, initialSectionId }: GuideViewProps) {
-  const [selectedId, setSelectedId] = useState<string>(
-    () =>
-      initialSectionId && lesson.theory.some((s) => s.id === initialSectionId)
-        ? initialSectionId
-        : lesson.theory[0]?.id ?? ''
-  );
-
-  useEffect(() => {
-    if (initialSectionId && lesson.theory.some((s) => s.id === initialSectionId)) {
-      setSelectedId(initialSectionId);
-    }
-  }, [initialSectionId, lesson.theory]);
-
-  const activeSection =
-    lesson.theory.find((s) => s.id === selectedId) ?? lesson.theory[0];
-
-  return (
-    <div className="page-stack">
-      <section className="page-intro">
-        <span className="page-eyebrow">
-          <span>Справочник · Лекция {lesson.id}</span>
-        </span>
-        <h1 className="page-heading">{lesson.titleDe}</h1>
-        <p className="page-sub">
-          Выбери тему — откроется короткая карточка правил без длинных простыней.
-        </p>
-      </section>
-
-      <div className="chip-scroller" role="tablist" aria-label="Темы шпаргалки">
-        {lesson.theory.map((sec) => (
-          <button
-            key={sec.id}
-            type="button"
-            role="tab"
-            aria-selected={sec.id === activeSection?.id}
-            className={`filter-chip ${sec.id === activeSection?.id ? 'active' : ''}`}
-            onClick={() => setSelectedId(sec.id)}
-          >
-            {sec.badge}
-          </button>
-        ))}
-      </div>
-
-      {activeSection && (
-        <article className="card-block guide-article-card">
-          <h2 className="guide-section-title">{activeSection.title}</h2>
-          <TheoryBlocksRenderer section={activeSection} />
-        </article>
-      )}
     </div>
   );
 }

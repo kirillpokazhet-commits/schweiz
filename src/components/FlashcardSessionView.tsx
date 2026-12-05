@@ -24,7 +24,7 @@ import {
 
 interface FlashcardSessionViewProps {
   cards: GlobalFlashcard[];
-  initialMode: 'anki' | 'all';
+  initialMode: 'review' | 'all';
   srsCards: Record<string, SrsState>;
   introducedTodayIds: string[];
   settings: AppSettings;
@@ -63,7 +63,7 @@ export function FlashcardSessionView({
   onResetCards,
   onUpdateSettings,
 }: FlashcardSessionViewProps) {
-  const [mode, setMode] = useState<'anki' | 'all'>(initialMode);
+  const [mode, setMode] = useState<'review' | 'all'>(initialMode);
   const [extraNewBudget, setExtraNewBudget] = useState(0);
   const [queueIds, setQueueIds] = useState<string[]>([]);
   const [sessionInitialLen, setSessionInitialLen] = useState(0);
@@ -93,7 +93,7 @@ export function FlashcardSessionView({
     stopSpeaking();
     setRevealed(false);
     setConfirmReset(false);
-    if (mode === 'anki') {
+    if (mode === 'review') {
       const q = buildDueQueue(cards, srsCards, {
         newCardLimit: stats.newTodayRemaining,
       }).map((c) => c.id);
@@ -106,7 +106,7 @@ export function FlashcardSessionView({
   }, [mode, cards, settings.dailyNewLimit, extraNewBudget, dayTick]);
 
   const currentCard =
-    mode === 'anki'
+    mode === 'review'
       ? queueIds.length > 0
         ? cardMap.get(queueIds[0])
         : undefined
@@ -124,8 +124,8 @@ export function FlashcardSessionView({
       }${currentCard.word}`
     : '';
 
-  const handleAnkiRating = (rating: SrsRating) => {
-    if (!currentCard || mode !== 'anki') return;
+  const handleRating = (rating: SrsRating) => {
+    if (!currentCard || mode !== 'review') return;
     stopSpeaking();
     const wasNew = !currentSrs;
     const nextSrs = reviewCard(currentSrs, rating);
@@ -161,14 +161,14 @@ export function FlashcardSessionView({
     setConfirmReset(false);
     setExtraNewBudget(0);
     setRevealed(false);
-    setMode('anki');
+    setMode('review');
     const q = buildDueQueue(cards, {}, { newCardLimit: settings.dailyNewLimit }).map((c) => c.id);
     setQueueIds(q);
     setSessionInitialLen(q.length);
   };
 
   const progressPct =
-    mode === 'anki'
+    mode === 'review'
       ? sessionInitialLen > 0
         ? Math.min(100, Math.round(((sessionInitialLen - queueIds.length) / sessionInitialLen) * 100))
         : 100
@@ -193,9 +193,9 @@ export function FlashcardSessionView({
 
         <div className="focus-progress-col">
           <div className="focus-progress-meta">
-            <span>{mode === 'anki' ? 'Anki · Повторение' : 'Свободный просмотр'}</span>
+            <span>{mode === 'review' ? 'Умное повторение' : 'Свободный просмотр'}</span>
             <span>
-              {mode === 'anki'
+              {mode === 'review'
                 ? queueIds.length > 0
                   ? `Осталось: ${queueIds.length}`
                   : 'Готово'
@@ -212,8 +212,8 @@ export function FlashcardSessionView({
           className="icon-circle-btn"
           onClick={handleReset}
           onBlur={() => setConfirmReset(false)}
-          aria-label="Сбросить прогресс карточек"
-          title={confirmReset ? 'Нажми ещё раз для сброса' : 'Сброс Anki'}
+          aria-label="Сбросить прогресс по словам"
+          title={confirmReset ? 'Нажми ещё раз для сброса' : 'Сброс'}
         >
           <IconReset />
         </button>
@@ -222,14 +222,13 @@ export function FlashcardSessionView({
       <main className="focus-main">
         {confirmReset && (
           <div className="reset-confirm-bar">
-            <span>Точно сбросить весь прогресс Anki?</span>
+            <span>Точно сбросить прогресс по словам?</span>
             <button type="button" className="btn-danger-sm" onClick={handleReset}>
               Сбросить
             </button>
           </div>
         )}
 
-        {/* Quick controls */}
         <div className="cards-options-row">
           <button
             type="button"
@@ -258,15 +257,19 @@ export function FlashcardSessionView({
           <button
             type="button"
             className="option-pill-btn"
-            onClick={() => setMode((m) => (m === 'anki' ? 'all' : 'anki'))}
+            onClick={() => setMode((m) => (m === 'review' ? 'all' : 'review'))}
           >
-            <span>{mode === 'anki' ? `Все (${cards.length})` : `Anki (${stats.dueTodayTotal})`}</span>
+            <span>
+              {mode === 'review'
+                ? `Все (${cards.length})`
+                : `Повторение (${stats.dueTodayTotal})`}
+            </span>
           </button>
         </div>
 
         {mode === 'all' && (
           <div className="browse-notice">
-            Свободный режим: расписание Anki не изменяется.
+            Свободный режим: график повторений не меняется.
           </div>
         )}
 
@@ -438,7 +441,7 @@ export function FlashcardSessionView({
               <button
                 type="button"
                 className="srs-rate-btn again"
-                onClick={() => handleAnkiRating('again')}
+                onClick={() => handleRating('again')}
               >
                 <span className="srs-rate-title">Снова</span>
                 <span className="srs-rate-sub">сейчас</span>
@@ -446,7 +449,7 @@ export function FlashcardSessionView({
               <button
                 type="button"
                 className="srs-rate-btn hard"
-                onClick={() => handleAnkiRating('hard')}
+                onClick={() => handleRating('hard')}
               >
                 <span className="srs-rate-title">Трудно</span>
                 <span className="srs-rate-sub">
@@ -456,7 +459,7 @@ export function FlashcardSessionView({
               <button
                 type="button"
                 className="srs-rate-btn good"
-                onClick={() => handleAnkiRating('good')}
+                onClick={() => handleRating('good')}
               >
                 <span className="srs-rate-title">Хорошо</span>
                 <span className="srs-rate-sub">
@@ -466,7 +469,7 @@ export function FlashcardSessionView({
               <button
                 type="button"
                 className="srs-rate-btn easy"
-                onClick={() => handleAnkiRating('easy')}
+                onClick={() => handleRating('easy')}
               >
                 <span className="srs-rate-title">Легко</span>
                 <span className="srs-rate-sub">
