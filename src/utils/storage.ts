@@ -5,11 +5,14 @@ import type {
   LessonProgress,
   SrsState,
 } from '../types/lesson';
-import { getStudyDayKey } from './srs';
+import { formatLocalDateKey, getStudyDayKey } from './srs.ts';
 
-const STORAGE_KEY_V3 = 'schritte_a12_ch_state_v3';
-const LEGACY_STORAGE_KEY_V2 = 'schritte_a12_ch_state_v2';
-const LEGACY_STORAGE_KEY_V1 = 'schritte_a12_ch_state_v1';
+const STORAGE_KEY_V4 = 'schritte_a12_ch_state_v4';
+const LEGACY_KEYS = [
+  'schritte_a12_ch_state_v3',
+  'schritte_a12_ch_state_v2',
+  'schritte_a12_ch_state_v1',
+];
 
 export const DEFAULT_SETTINGS: AppSettings = {
   dailyNewLimit: 10,
@@ -19,13 +22,23 @@ export const DEFAULT_SETTINGS: AppSettings = {
 
 function createEmptyState(): AppStorageState {
   return {
-    version: 3,
+    version: 4,
     activeLessonId: 8,
     lessonProgress: {},
     srsCards: {},
     dailyNewLog: {},
     activityLog: {},
     settings: { ...DEFAULT_SETTINGS },
+  };
+}
+
+function createEmptyLessonProgress(): LessonProgress {
+  return {
+    completedExerciseIds: [],
+    mistakenExerciseIds: [],
+    completedStepIds: [],
+    practiceCompletedIds: [],
+    practiceMistakenIds: [],
   };
 }
 
@@ -51,25 +64,20 @@ function sanitizeSrsState(raw: unknown): SrsState | null {
   };
 }
 
-function sanitizeLessonProgress(raw: unknown): LessonProgress {
-  if (!raw || typeof raw !== 'object') {
-    return { completedExerciseIds: [], mistakenExerciseIds: [], completedStepIds: [] };
-  }
-  const r = raw as Record<string, unknown>;
-  const completed = Array.isArray(r.completedExerciseIds)
-    ? r.completedExerciseIds.filter((v): v is string => typeof v === 'string')
-    : [];
-  const mistaken = Array.isArray(r.mistakenExerciseIds)
-    ? r.mistakenExerciseIds.filter((v): v is string => typeof v === 'string')
-    : [];
-  const steps = Array.isArray(r.completedStepIds)
-    ? r.completedStepIds.filter((v): v is string => typeof v === 'string')
-    : [];
+function strArray(val: unknown): string[] {
+  if (!Array.isArray(val)) return [];
+  return Array.from(new Set(val.filter((v): v is string => typeof v === 'string')));
+}
 
+function sanitizeLessonProgress(raw: unknown): LessonProgress {
+  if (!raw || typeof raw !== 'object') return createEmptyLessonProgress();
+  const r = raw as Record<string, unknown>;
   return {
-    completedExerciseIds: Array.from(new Set(completed)),
-    mistakenExerciseIds: Array.from(new Set(mistaken)),
-    completedStepIds: Array.from(new Set(steps)),
+    completedExerciseIds: strArray(r.completedExerciseIds),
+    mistakenExerciseIds: strArray(r.mistakenExerciseIds),
+    completedStepIds: strArray(r.completedStepIds),
+    practiceCompletedIds: strArray(r.practiceCompletedIds),
+    practiceMistakenIds: strArray(r.practiceMistakenIds),
   };
 }
 
@@ -93,6 +101,7 @@ function sanitizeActivityLog(raw: unknown): Record<string, DayActivity> {
     const v = val as Record<string, unknown>;
     result[key] = {
       exercises: typeof v.exercises === 'number' ? Math.max(0, Math.floor(v.exercises)) : 0,
+      practice: typeof v.practice === 'number' ? Math.max(0, Math.floor(v.practice)) : 0,
       cards: typeof v.cards === 'number' ? Math.max(0, Math.floor(v.cards)) : 0,
       steps: typeof v.steps === 'number' ? Math.max(0, Math.floor(v.steps)) : 0,
     };
@@ -105,7 +114,9 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
   const obj = parsed as Record<string, unknown>;
 
   const activeLessonId =
-    typeof obj.activeLessonId === 'number' && Number.isInteger(obj.activeLessonId) && obj.activeLessonId > 0
+    typeof obj.activeLessonId === 'number' &&
+    Number.isInteger(obj.activeLessonId) &&
+    obj.activeLessonId > 0
       ? obj.activeLessonId
       : 8;
 
@@ -132,15 +143,13 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
     const todayKey = getStudyDayKey();
     for (const [dayKey, ids] of Object.entries(obj.dailyNewLog as Record<string, unknown>)) {
       if (dayKey >= todayKey.slice(0, 7) && Array.isArray(ids)) {
-        dailyNewLog[dayKey] = Array.from(
-          new Set(ids.filter((v): v is string => typeof v === 'string'))
-        );
+        dailyNewLog[dayKey] = strArray(ids);
       }
     }
   }
 
   return {
-    version: 3,
+    version: 4,
     activeLessonId,
     lessonProgress,
     srsCards,
@@ -152,16 +161,16 @@ function parseAndSanitize(parsed: unknown): AppStorageState {
 
 export function loadStorageState(): AppStorageState {
   try {
-    const rawV3 = window.localStorage.getItem(STORAGE_KEY_V3);
-    if (rawV3) return parseAndSanitize(JSON.parse(rawV3));
+    const rawV4 = window.localStorage.getItem(STORAGE_KEY_V4);
+    if (rawV4) return parseAndSanitize(JSON.parse(rawV4));
 
-    const rawLegacy =
-      window.localStorage.getItem(LEGACY_STORAGE_KEY_V2) ??
-      window.localStorage.getItem(LEGACY_STORAGE_KEY_V1);
-    if (rawLegacy) {
-      const migrated = parseAndSanitize(JSON.parse(rawLegacy));
-      saveStorageState(migrated);
-      return migrated;
+    for (const legacyKey of LEGACY_KEYS) {
+      const rawLegacy = window.localStorage.getItem(legacyKey);
+      if (rawLegacy) {
+        const migrated = parseAndSanitize(JSON.parse(rawLegacy));
+        saveStorageState(migrated);
+        return migrated;
+      }
     }
     return createEmptyState();
   } catch {
@@ -171,20 +180,14 @@ export function loadStorageState(): AppStorageState {
 
 export function saveStorageState(state: AppStorageState): void {
   try {
-    window.localStorage.setItem(STORAGE_KEY_V3, JSON.stringify(state));
+    window.localStorage.setItem(STORAGE_KEY_V4, JSON.stringify(state));
   } catch {
     // Ignore quota errors in restricted browsing contexts.
   }
 }
 
 function getLessonProg(state: AppStorageState, lessonId: number): LessonProgress {
-  return (
-    state.lessonProgress[lessonId] ?? {
-      completedExerciseIds: [],
-      mistakenExerciseIds: [],
-      completedStepIds: [],
-    }
-  );
+  return state.lessonProgress[lessonId] ?? createEmptyLessonProgress();
 }
 
 function bumpTodayActivity(
@@ -193,38 +196,51 @@ function bumpTodayActivity(
   now = Date.now()
 ): Record<string, DayActivity> {
   const key = getStudyDayKey(now);
-  const cur = log[key] ?? { exercises: 0, cards: 0, steps: 0 };
+  const cur = log[key] ?? { exercises: 0, practice: 0, cards: 0, steps: 0 };
   return {
     ...log,
     [key]: {
       exercises: cur.exercises + (delta.exercises ?? 0),
+      practice: cur.practice + (delta.practice ?? 0),
       cards: cur.cards + (delta.cards ?? 0),
       steps: cur.steps + (delta.steps ?? 0),
     },
   };
 }
 
+/**
+ * A calendar day counts toward the streak when at least ONE goal of "План на сегодня" is met:
+ * 1 theory step completed, OR >= 5 practice exercises, OR >= 10 word reviews.
+ */
 export function isDayActive(activity: DayActivity | undefined): boolean {
   if (!activity) return false;
-  return activity.steps > 0 || activity.exercises >= 3 || activity.cards >= 5;
+  return activity.steps >= 1 || activity.practice >= 5 || activity.cards >= 10;
 }
 
 /**
- * Computes consecutive active study days (ending today or yesterday so streak stays alive during the day).
+ * DST-safe, true local-calendar streak and Mon–Sun week tracker.
  */
 export function computeStreak(
   activityLog: Record<string, DayActivity>,
   now = Date.now()
-): { streakDays: number; activeToday: boolean; weekDays: { key: string; label: string; active: boolean; isToday: boolean }[] } {
-  const DAY_MS = 24 * 60 * 60 * 1000;
-  const todayKey = getStudyDayKey(now);
+): {
+  streakDays: number;
+  activeToday: boolean;
+  weekDays: { key: string; label: string; active: boolean; isToday: boolean }[];
+} {
+  const todayDate = new Date(now);
+  const y = todayDate.getFullYear();
+  const m = todayDate.getMonth();
+  const d = todayDate.getDate();
+
+  const todayKey = formatLocalDateKey(todayDate);
   const activeToday = isDayActive(activityLog[todayKey]);
 
   let streakDays = 0;
   let offset = activeToday ? 0 : 1;
   while (offset < 365) {
-    const k = getStudyDayKey(now - offset * DAY_MS);
-    if (isDayActive(activityLog[k])) {
+    const probeKey = formatLocalDateKey(new Date(y, m, d - offset));
+    if (isDayActive(activityLog[probeKey])) {
       streakDays++;
       offset++;
     } else {
@@ -232,21 +248,11 @@ export function computeStreak(
     }
   }
 
-  // Current week Mon -> Sun based on study day
-  const shifted = new Date(now - 4 * 60 * 60 * 1000);
-  const jsDay = shifted.getDay(); // 0=Sun..6=Sat
-  const mondayOffset = jsDay === 0 ? -6 : 1 - jsDay;
+  const jsDay = todayDate.getDay(); // 0=Sun..6=Sat
+  const mondayDelta = jsDay === 0 ? -6 : 1 - jsDay;
   const labels = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
   const weekDays = labels.map((label, idx) => {
-    const d = new Date(
-      shifted.getFullYear(),
-      shifted.getMonth(),
-      shifted.getDate() + mondayOffset + idx,
-      12,
-      0,
-      0
-    );
-    const key = getStudyDayKey(d.getTime());
+    const key = formatLocalDateKey(new Date(y, m, d + mondayDelta + idx));
     return {
       key,
       label,
@@ -318,6 +324,79 @@ export function markExerciseMistake(
   return next;
 }
 
+export function markPracticeCompleted(
+  state: AppStorageState,
+  lessonId: number,
+  exerciseId: string,
+  options: { clearMistake?: boolean } = {},
+  now = Date.now()
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  const alreadyCompleted = prog.practiceCompletedIds.includes(exerciseId);
+  const shouldClearMistake =
+    Boolean(options.clearMistake) && prog.practiceMistakenIds.includes(exerciseId);
+
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        practiceCompletedIds: alreadyCompleted
+          ? prog.practiceCompletedIds
+          : [...prog.practiceCompletedIds, exerciseId],
+        practiceMistakenIds: shouldClearMistake
+          ? prog.practiceMistakenIds.filter((id) => id !== exerciseId)
+          : prog.practiceMistakenIds,
+      },
+    },
+    activityLog: bumpTodayActivity(state.activityLog, { practice: 1 }, now),
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function markPracticeMistake(
+  state: AppStorageState,
+  lessonId: number,
+  exerciseId: string
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  if (prog.practiceMistakenIds.includes(exerciseId)) return state;
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        practiceMistakenIds: [...prog.practiceMistakenIds, exerciseId],
+      },
+    },
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function resetPracticeProgress(
+  state: AppStorageState,
+  lessonId: number
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        practiceCompletedIds: [],
+        practiceMistakenIds: [],
+      },
+    },
+  };
+  saveStorageState(next);
+  return next;
+}
+
 export function markStepCompleted(
   state: AppStorageState,
   lessonId: number,
@@ -337,22 +416,6 @@ export function markStepCompleted(
       },
     },
     activityLog: bumpTodayActivity(state.activityLog, { steps: 1 }, now),
-  };
-  saveStorageState(next);
-  return next;
-}
-
-export function resetLessonProgress(state: AppStorageState, lessonId: number): AppStorageState {
-  const next: AppStorageState = {
-    ...state,
-    lessonProgress: {
-      ...state.lessonProgress,
-      [lessonId]: {
-        completedExerciseIds: [],
-        mistakenExerciseIds: [],
-        completedStepIds: [],
-      },
-    },
   };
   saveStorageState(next);
   return next;

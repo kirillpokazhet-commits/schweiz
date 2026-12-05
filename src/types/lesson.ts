@@ -71,8 +71,7 @@ export interface TheorySection {
 }
 
 /**
- * A bite-sized interactive insight card shown inside a guided learning step
- * (Babbel / Busuu style: 15-20 seconds reading, then immediate practice).
+ * Rich, clear, human-friendly theory screen inside a guided step.
  */
 export interface StepInsight {
   id: string;
@@ -80,6 +79,21 @@ export interface StepInsight {
   badge: string;
   title: string;
   body: string;
+  table?: {
+    caption?: string;
+    headers: string[];
+    rows: string[][];
+  };
+  cards?: {
+    title: string;
+    badge?: string;
+    subtitle?: string;
+    lines: string[];
+  }[];
+  tip?: {
+    title: string;
+    text: string;
+  };
   examples?: {
     de: string;
     ru: string;
@@ -103,9 +117,18 @@ export interface LearningStep {
   items: StepItemRef[];
 }
 
+export interface PracticeTopic {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  theorySectionId: string;
+}
+
 interface ExerciseBase {
   id: string;
   stepId: string;
+  practiceTopicId?: string;
   topic: string;
   explanationRu: string;
 }
@@ -119,10 +142,6 @@ export interface ChoiceExercise extends ExerciseBase {
   correctIndex: number;
 }
 
-/**
- * Interactive Berlitz/Babbel-style chat dialogue exercise:
- * speaker bubble on left -> pick your natural reply on right.
- */
 export interface DialogueExercise extends ExerciseBase {
   type: 'dialogue';
   situationRu: string;
@@ -194,7 +213,11 @@ export interface LessonData {
   theory: TheorySection[];
   insights: StepInsight[];
   steps: LearningStep[];
+  /** Exercises used for quick reinforcement inside guided theory steps */
   exercises: Exercise[];
+  /** Dedicated full lesson practice bank (>= 50 unique exercises, percent-based) */
+  practiceTopics: PracticeTopic[];
+  practiceExercises: Exercise[];
   cards: Flashcard[];
 }
 
@@ -211,6 +234,7 @@ export interface SrsState {
 
 export interface DayActivity {
   exercises: number;
+  practice: number;
   cards: number;
   steps: number;
 }
@@ -219,6 +243,8 @@ export interface LessonProgress {
   completedExerciseIds: string[];
   mistakenExerciseIds: string[];
   completedStepIds: string[];
+  practiceCompletedIds: string[];
+  practiceMistakenIds: string[];
 }
 
 export interface AppSettings {
@@ -228,13 +254,13 @@ export interface AppSettings {
 }
 
 export interface AppStorageState {
-  version: 3;
+  version: 4;
   activeLessonId: number;
   lessonProgress: Record<number, LessonProgress>;
   srsCards: Record<string, SrsState>;
-  /** Study day key (YYYY-MM-DD, 04:00 rollover) -> newly introduced card IDs */
+  /** Calendar day key (YYYY-MM-DD, local midnight) -> newly introduced card IDs */
   dailyNewLog: Record<string, string[]>;
-  /** Study day key (YYYY-MM-DD) -> activity metrics for Streak & Daily Goal */
+  /** Calendar day key (YYYY-MM-DD, local midnight) -> daily study activity */
   activityLog: Record<string, DayActivity>;
   settings: AppSettings;
 }

@@ -1,36 +1,31 @@
 import type { Flashcard, SrsRating, SrsState } from '../types/lesson';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
-const STUDY_DAY_ROLLOVER_HOUR = 4; // New study day starts at 04:00 local time (like Anki)
 const DEFAULT_EASE = 2.5;
 
 /**
- * Returns local study day key (YYYY-MM-DD) where the day flips at 04:00 local time.
+ * Formats a local Date into YYYY-MM-DD using true local calendar boundaries (00:00).
+ * Using true local midnight ensures late-night (00:05) and morning (09:29) of the same
+ * calendar date count as ONE day instead of inflating streaks to 2 days.
  */
-export function getStudyDayKey(now = Date.now()): string {
-  const shifted = new Date(now - STUDY_DAY_ROLLOVER_HOUR * 60 * 60 * 1000);
-  const y = shifted.getFullYear();
-  const m = String(shifted.getMonth() + 1).padStart(2, '0');
-  const d = String(shifted.getDate()).padStart(2, '0');
+export function formatLocalDateKey(date: Date): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
   return `${y}-${m}-${d}`;
 }
 
+export function getStudyDayKey(now = Date.now()): string {
+  return formatLocalDateKey(new Date(now));
+}
+
 /**
- * Returns the timestamp (ms) of 04:00 local time `offsetDays` days from the current study day.
- * This ensures cards scheduled for "1 day" are ready the next morning instead of drifting to late night.
+ * Returns local midnight (00:00:00.000) timestamp `offsetDays` calendar days from `now`.
+ * DST-safe because it uses Date(year, month, day + offsetDays) instead of adding 86400000ms.
  */
 export function getStudyDayStartMs(offsetDays: number, now = Date.now()): number {
-  const shifted = new Date(now - STUDY_DAY_ROLLOVER_HOUR * 60 * 60 * 1000);
-  const start = new Date(
-    shifted.getFullYear(),
-    shifted.getMonth(),
-    shifted.getDate() + offsetDays,
-    STUDY_DAY_ROLLOVER_HOUR,
-    0,
-    0,
-    0
-  );
-  return start.getTime();
+  const cur = new Date(now);
+  return new Date(cur.getFullYear(), cur.getMonth(), cur.getDate() + offsetDays, 0, 0, 0, 0).getTime();
 }
 
 export function createInitialSrsState(now = Date.now()): SrsState {
@@ -70,7 +65,7 @@ export function previewRatingIntervalDays(
 }
 
 /**
- * Computes the next SM-2 state for 4 ratings: again / hard / good / easy.
+ * Computes the next spaced-repetition state for 4 ratings: again / hard / good / easy.
  */
 export function reviewCard(
   prev: SrsState | undefined,
@@ -152,7 +147,7 @@ export function computeDeckStats(
   } = {}
 ): DeckStats {
   const {
-    dailyNewLimit = 15,
+    dailyNewLimit = 10,
     introducedTodayIds = [],
     extraNewBudget = 0,
     now = Date.now(),
@@ -200,7 +195,7 @@ export function computeDeckStats(
 }
 
 /**
- * Builds an Anki review queue: due review cards first (oldest due first),
+ * Builds the spaced-repetition queue: due review cards first (oldest due first),
  * followed by up to `newCardLimit` unseen cards.
  */
 export function buildDueQueue<T extends { id: string }>(
@@ -211,7 +206,7 @@ export function buildDueQueue<T extends { id: string }>(
     now?: number;
   } = {}
 ): T[] {
-  const { newCardLimit = 15, now = Date.now() } = options;
+  const { newCardLimit = 10, now = Date.now() } = options;
   const dueReviews: { card: T; dueAt: number }[] = [];
   const newCards: T[] = [];
 
@@ -238,9 +233,6 @@ export interface WordStrengthStats {
   newCount: number;
 }
 
-/**
- * Busuu-inspired memory strength distribution for the Words Hub.
- */
 export function computeStrengthStats(
   cards: Pick<Flashcard, 'id'>[],
   srsCards: Record<string, SrsState>
@@ -265,4 +257,3 @@ export function computeStrengthStats(
 
   return { total: cards.length, strongCount, learningCount, weakCount, newCount };
 }
-

@@ -10,21 +10,43 @@ import {
   previewRatingIntervalDays,
   reviewCard,
 } from '../src/utils/srs.ts';
+import { computeStreak } from '../src/utils/storage.ts';
 
-// 1. Verify 4-rating SM-2 logic and 04:00 study day boundary
-const lateNight = new Date(2026, 11, 4, 23, 15, 0).getTime(); // Dec 4, 23:15
-const nextMorning = new Date(2026, 11, 5, 8, 30, 0).getTime(); // Dec 5, 08:30
+// 1. Verify calendar-accurate day key & streak (fixes 00:05 + 09:29 same-day inflation!)
+const earlyMorning = new Date(2026, 11, 5, 0, 5, 0).getTime(); // Dec 5, 00:05
+const sameDayMorning = new Date(2026, 11, 5, 9, 29, 0).getTime(); // Dec 5, 09:29
+const nextMorning = new Date(2026, 11, 6, 8, 30, 0).getTime(); // Dec 6, 08:30
 
-assert.equal(getStudyDayKey(lateNight), '2026-12-04');
-assert.equal(getStudyDayKey(nextMorning), '2026-12-05');
+assert.equal(getStudyDayKey(earlyMorning), '2026-12-05');
+assert.equal(getStudyDayKey(sameDayMorning), '2026-12-05');
+assert.equal(getStudyDayKey(nextMorning), '2026-12-06');
 
-const sGood1 = reviewCard(undefined, 'good', lateNight);
+const sameDayStreak = computeStreak(
+  {
+    '2026-12-05': { exercises: 4, practice: 5, cards: 0, steps: 1 },
+  },
+  sameDayMorning
+);
+assert.equal(sameDayStreak.streakDays, 1, 'Activity at 00:05 and 09:29 on Dec 5 must be 1 day, not 2');
+assert.equal(sameDayStreak.activeToday, true);
+
+const twoDayStreak = computeStreak(
+  {
+    '2026-12-04': { exercises: 0, practice: 5, cards: 0, steps: 0 },
+    '2026-12-05': { exercises: 0, practice: 0, cards: 10, steps: 0 },
+  },
+  sameDayMorning
+);
+assert.equal(twoDayStreak.streakDays, 2);
+
+// 2. Verify 4-rating spaced repetition logic
+const sGood1 = reviewCard(undefined, 'good', sameDayMorning);
 assert.equal(sGood1.reps, 1);
 assert.equal(sGood1.intervalDays, 1);
-assert.equal(sGood1.dueAt, getStudyDayStartMs(1, lateNight));
+assert.equal(sGood1.dueAt, getStudyDayStartMs(1, sameDayMorning));
 assert.ok(
   sGood1.dueAt <= nextMorning,
-  'Card reviewed late at night (1 day) must be due the next morning'
+  'Card reviewed on Dec 5 (1 day) must be due on Dec 6 morning'
 );
 
 const sGood2 = reviewCard(sGood1, 'good', nextMorning);
@@ -34,7 +56,7 @@ assert.equal(previewRatingIntervalDays(sGood2, 'good'), 8);
 assert.equal(previewRatingIntervalDays(sGood2, 'hard'), 4);
 assert.ok(previewRatingIntervalDays(sGood2, 'easy') >= 10);
 
-const sEasyNew = reviewCard(undefined, 'easy', lateNight);
+const sEasyNew = reviewCard(undefined, 'easy', sameDayMorning);
 assert.equal(sEasyNew.intervalDays, 4);
 
 const sLapsed = reviewCard(sGood2, 'again', nextMorning);
@@ -47,18 +69,13 @@ assert.equal(formatIntervalRu(1), '1 день');
 assert.equal(formatIntervalRu(3), '3 дня');
 assert.equal(formatIntervalRu(8), '8 дней');
 
-// Verify daily new limit & queue order
 const cards = [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }];
 const srsMap = {
-  a: sGood2, // due in 3 days
-  b: sLapsed, // due now
+  a: sGood2,
+  b: sLapsed,
 };
 const queue = buildDueQueue(cards, srsMap, { newCardLimit: 1, now: nextMorning });
-assert.deepEqual(
-  queue.map((c) => c.id),
-  ['b', 'c'],
-  'Due card precedes new cards; daily new limit caps unseen cards'
-);
+assert.deepEqual(queue.map((c) => c.id), ['b', 'c']);
 
 const stats = computeDeckStats(cards, srsMap, {
   dailyNewLimit: 1,
@@ -70,9 +87,9 @@ assert.equal(stats.unseenCount, 2);
 assert.equal(stats.newTodayRemaining, 1);
 assert.equal(stats.dueTodayTotal, 2);
 assert.equal(stats.learnedCount, 1);
-console.log('✓ 4-rating SM-2, 04:00 day rollover, and daily new limit checks passed');
+console.log('✓ Calendar-accurate streak, 4-rating SRS, and daily new limit checks passed');
 
-// 2. Verify built PWA output in dist/
+// 3. Verify built PWA output in dist/
 const distDir = path.resolve(process.cwd(), 'dist');
 const html = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
 assert.ok(html.includes('manifest.webmanifest'), 'dist/index.html must reference manifest.webmanifest');
