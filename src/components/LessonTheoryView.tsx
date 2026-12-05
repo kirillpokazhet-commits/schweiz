@@ -38,7 +38,7 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
         </button>
 
         <div className="lesson-topbar-title lesson-topbar-centered">
-          <span className="lesson-topbar-kicker">Lektion {lesson.id} · Конспект</span>
+          <span className="lesson-topbar-kicker">Лекция {lesson.id} · Конспект</span>
         </div>
 
         <span className="theory-reader-spacer" aria-hidden="true" />
@@ -116,7 +116,7 @@ export function LessonTheoryView({ lesson, onBack }: LessonTheoryViewProps) {
             <section className="theory-chapter">
               <div className="theory-chapter-head">
                 <span className="theory-chapter-badge">Шпаргалка</span>
-                <h2 className="theory-chapter-title">Главные конструкции Lektion {lesson.id}</h2>
+                <h2 className="theory-chapter-title">Главные конструкции Лекции {lesson.id}</h2>
               </div>
               <ArticleCheatsheet cheatsheet={lesson.cheatsheet} />
             </section>

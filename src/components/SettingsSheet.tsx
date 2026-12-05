@@ -46,9 +46,9 @@ const SPEECH_LANG_OPTIONS: { value: SpeechLangPref; label: string; sample: strin
 ];
 
 const SPEECH_RATE_OPTIONS: { value: SpeechRate; label: string }[] = [
-  { value: 0.7, label: '0.7× медленно' },
-  { value: 0.92, label: '0.92× обычно' },
-  { value: 1.1, label: '1.1× быстро' },
+  { value: 0.7, label: 'Медленно' },
+  { value: 0.92, label: 'Обычно' },
+  { value: 1.1, label: 'Быстро' },
 ];
 
 const DIRECTION_OPTIONS: { value: CardDirection; label: string }[] = [
@@ -208,12 +208,12 @@ export function SettingsSheet({
     if (!pendingReset) return;
     if (pendingReset.kind === 'anki') {
       onResetAllAnki();
-      setBackupMsg({ kind: 'ok', text: 'История глобального Anki сброшена.' });
+      setBackupMsg({ kind: 'ok', text: 'История общего Anki сброшена.' });
     } else if (pendingReset.kind === 'lesson') {
       onResetLessonAll(pendingReset.lessonId);
       setBackupMsg({
         kind: 'ok',
-        text: `Прогресс Lektion ${pendingReset.lessonId} сброшен.`,
+        text: `Прогресс Лекции ${pendingReset.lessonId} сброшен.`,
       });
     } else {
       onResetAllProgress();
@@ -224,10 +224,10 @@ export function SettingsSheet({
 
   const resetConfirmText = pendingReset
     ? pendingReset.kind === 'anki'
-      ? 'Сбросить всю историю повторения во вкладке «Слова» (Anki)?'
+      ? 'Сбросить всю историю повторений во вкладке «Слова» (общий Anki)?'
       : pendingReset.kind === 'lesson'
-        ? `Сбросить теорию, практику и слова внутри Lektion ${pendingReset.lessonId}?`
-        : 'Удалить весь прогресс по курсу (настройки озвучки сохранятся)?'
+        ? `Сбросить теорию, практику и слова Лекции ${pendingReset.lessonId}?`
+        : 'Удалить весь прогресс по курсу? Настройки сохранятся.'
     : '';
 
   return (
@@ -286,11 +286,9 @@ export function SettingsSheet({
               </p>
             ) : (
               <>
-                <p className="sheet-hint">
-                  Выбери немецкий регион или конкретный системный голос и скорость чтения.
-                </p>
-
-                <div className="setting-sublabel">Регион немецкого</div>
+                <div className="setting-sublabel" style={{ marginTop: 10 }}>
+                  Регион немецкого
+                </div>
                 <div className="seg-grid-4">
                   {SPEECH_LANG_OPTIONS.map((opt) => (
                     <button
@@ -340,7 +338,7 @@ export function SettingsSheet({
                       }}
                     >
                       <option value="">
-                        Авто по региону ({settings.speechLang === 'auto' ? 'CH → DE' : settings.speechLang})
+                        Авто ({settings.speechLang === 'auto' ? 'CH → DE' : settings.speechLang})
                       </option>
                       {voices.map((v) => (
                         <option key={v.voiceURI} value={v.voiceURI}>
@@ -456,7 +454,7 @@ export function SettingsSheet({
 
             <div className="setting-row-toggle" style={{ marginTop: 14 }}>
               <div className="setting-toggle-texts">
-                <span className="setting-toggle-title">Скрывать артикль на лицевой</span>
+                <span className="setting-toggle-title">Скрывать артикль до ответа</span>
                 <span className="setting-toggle-sub">
                   Тренируй род (der / die / das) до переворота карточки
                 </span>
@@ -551,7 +549,7 @@ export function SettingsSheet({
 
             {pendingImportText && (
               <div className="reset-confirm-bar" style={{ marginTop: 12 }}>
-                <span>Текущий прогресс будет заменён файлом. Продолжить?</span>
+                <span>Данные из файла заменят текущий прогресс. Продолжить?</span>
                 <div className="confirm-bar-actions">
                   <button
                     type="button"
@@ -587,7 +585,7 @@ export function SettingsSheet({
                   onClick={() => setPendingReset({ kind: 'lesson', lessonId: lesson.id })}
                 >
                   <IconReset />
-                  <span>Lektion {lesson.id}</span>
+                  <span>Лекция {lesson.id}</span>
                 </button>
               ))}
               <button

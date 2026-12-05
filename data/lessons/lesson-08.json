@@ -4,12 +4,12 @@
     {
       "id": "ins-08-1a",
       "variant": "rule",
-      "badge": "Теория · Профессии",
+      "badge": "Профессии",
       "title": "Мужские и женские названия профессий",
-      "body": "В немецком почти у каждой профессии есть мужская форма с артиклем `der` (мужской род, *Maskulinum*) и женская с артиклем `die` (женский род, *Femininum*). Запомни три правила образования:\n• **Базовое правило** — к мужской форме добавляется суффикс `-in`\n  *der Polizist → die Polizistin · der Mechatroniker → die Mechatronikerin*\n• **Короткие слова с `a / o / u`** часто получают умлаут `ä / ö / ü`\n  *der Arzt → die Ärztin · der Koch → die Köchin*\n• **Слова на `-mann`** меняют его на `-frau`, а для смешанной группы используют `-leute`\n  *der Pflegefachmann → die Pflegefachfrau → die Pflegefachleute*",
+      "body": "Почти у каждой профессии в немецком две формы: мужская с артиклем `der` (*Maskulinum*) и женская с артиклем `die` (*Femininum*).\n\n## Как меняется слово\n• **Большинство слов** получают суффикс `-in`\n  *der Polizist → die Polizistin · der Mechatroniker → die Mechatronikerin*\n• **Короткие слова с a и o** получают суффикс `-in` и умлаут (`ä / ö`)\n  *der Arzt → die Ärztin · der Koch → die Köchin*\n• **Слова на -mann** меняют окончание на `-frau`, а для смешанной группы — на `-leute`\n  *der Pflegefachmann → die Pflegefachfrau → die Pflegefachleute*",
       "table": {
-        "caption": "Главные профессии из 8-й лекции",
-        "headers": ["Мужской → женский род", "Перевод"],
+        "caption": "Профессии урока",
+        "headers": ["Мужской → женский род", "Перевод и пометки"],
         "rows": [
           ["der Arzt\n→ **die Ärztin**", "врач\n*a → ä*"],
           ["der Koch\n→ **die Köchin**", "повар\n*o → ö*"],
@@ -23,7 +23,7 @@
       },
       "tip": {
         "title": "Множественное число (Plural) для женщин",
-        "text": "Когда женщин-специалистов несколько, к женской форме `-in` добавляется `-nen` — получается **`-innen`** (обязательно с двумя `n`!).\n\n*die Mechatronikerinnen · die Ärztinnen · die Verkäuferinnen*"
+        "text": "Если речь о нескольких женщинах, к суффиксу `-in` добавляется `-nen` — получается `-innen` с двумя `n`.\n\n*die Mechatronikerinnen · die Ärztinnen · die Verkäuferinnen*"
       },
       "examples": [
         { "de": "Ida ist Ärztin und hat eine eigene Praxis.", "ru": "Ида — врач, у неё свой частный кабинет." },
@@ -34,9 +34,9 @@
     {
       "id": "ins-08-1b",
       "variant": "rule",
-      "badge": "Теория · Предлоги и артикль",
+      "badge": "Предлоги и артикль",
       "title": "Как сказать, кем и где ты работаешь: als, bei, in",
-      "body": "В русском мы говорим «я работаю врачом в больнице», а в немецком важно не перепутать артикль и три предлога (`Präpositionen`) — `als`, `bei` и `in`. Вот простая схема:",
+      "body": "В русском мы говорим «я работаю врачом в больнице», а в немецком важно правильно выбрать артикль и предлог (*Präposition*): `als`, `bei` или `in`.",
       "cards": [
         {
           "title": "Профессия — без артикля",
@@ -50,10 +50,10 @@
         {
           "title": "Место и учёба — с артиклем",
           "badge": "Job / Stelle / Ausbildung",
-          "subtitle": "Артикль нужен перед Job, Stelle и Ausbildung",
+          "subtitle": "Перед Job, Stelle и Ausbildung артикль нужен",
           "lines": [
             "Ich habe **eine Stelle** als Ärztin.\nдолжность / рабочее место",
-            "Ich mache **eine Ausbildung als** Köchin.\nили **eine Ausbildung zur** Köchin / **zum** Koch *(оба варианта встречаются в учебнике и тесте!)*",
+            "Ich mache **eine Ausbildung als** Köchin.\nили **eine Ausbildung zur** Köchin / **zum** Koch *(оба варианта правильные)*",
             "Ich habe **einen Job** als Pizza-Kurier.\nработа / подработка"
           ]
         },
@@ -61,14 +61,14 @@
           "title": "Где работаешь: bei или in?",
           "badge": "фирма vs место",
           "lines": [
-            "**`bei`** + название фирмы или работодатель\n*bei «Immowohl» · bei Rüegg & Partner · bei einem Paketdienst*",
-            "**`in`** + помещение, учреждение или тип места\n*in einer Praxis · im Spital · in einem Café · im Büro*"
+            "**bei** + название фирмы или работодатель\n*bei «Immowohl» · bei Rüegg & Partner · bei einem Paketdienst*",
+            "**in** + помещение, учреждение или тип места\n*in einer Praxis · im Spital · in einem Café · im Büro*"
           ]
         }
       ],
       "tip": {
-        "title": "Статус занятости и швейцарские слова",
-        "text": "• **selbstständig** — самозанятый, работает на себя\n  допустимы оба написания (`selbstständig` и `selbständig`), учебник использует `selbstständig`\n• **angestellt** — работает по найму\n  *Ich bin bei «Immowohl» angestellt.*\n• **arbeitslos** — безработный / **nicht berufstätig** — сейчас не работаю\n• **die Praxisassistentin** — ассистентка в клинике (CH)\n  в Германии чаще говорят *Arzthelferin*"
+        "title": "Статус занятости и клиника в Швейцарии",
+        "text": "• **selbstständig** — самозанятый, работает на себя\n  допустимы оба написания (`selbstständig` и `selbständig`), в учебнике используется `selbstständig`\n• **angestellt** — работает по найму\n  *Ich bin bei «Immowohl» angestellt.*\n• **arbeitslos** — безработный / **nicht berufstätig** — сейчас не работаю\n• **die Praxisassistentin** — ассистентка в клинике в Швейцарии\n  в Германии чаще говорят *Arzthelferin*"
       },
       "examples": [
         { "de": "Ich arbeite als Hauswart bei «Immowohl».", "ru": "Я работаю управляющим домом в компании «Immowohl»." },
@@ -79,9 +79,9 @@
     {
       "id": "ins-08-2a",
       "variant": "rule",
-      "badge": "Теория · vor и seit",
+      "badge": "Предлоги · vor и seit",
       "title": "Когда vor («назад»), а когда seit («уже»)?",
-      "body": "Эти два предлога путают чаще всего, потому что по-русски мы говорим «живу здесь год» без предлога. В немецком выбор зависит от смысла и **времени глагола**:\n• **Событие уже случилось и закончилось** → `vor` («… назад»)\n  глагол стоит в прошедшем времени — **Perfekt** (разговорное прошедшее из двух слов: *bin gekommen*) или **Präteritum** (короткое прошедшее: *war*)\n• **Ситуация началась в прошлом и продолжается сейчас** → `seit` («уже / с тех пор»)\n  глагол стоит в настоящем времени — **Präsens** (*wohne*, *arbeite*)",
+      "body": "По-русски мы часто говорим «живу здесь год» без предлога, поэтому в немецком `vor` и `seit` легко перепутать. Выбор зависит от смысла и времени глагола.\n\n## Как выбрать предлог\n• **Событие уже закончилось** → `vor` («… назад»)\n  глагол стоит в прошедшем времени — **Perfekt** (разговорное прошедшее из двух слов: *bin gekommen*) или **Präteritum** (короткое прошедшее: *war*)\n• **Ситуация продолжается сейчас** → `seit` («уже / с тех пор»)\n  глагол стоит в настоящем времени — **Präsens** (*wohne*, *arbeite*)",
       "cards": [
         {
           "title": "vor + Dativ",
@@ -105,8 +105,8 @@
         }
       ],
       "tip": {
-        "title": "Что такое Dativ Plural и особый случай с «nicht gesehen»",
-        "text": "• **Dativ** (дательный падеж) всегда стоит после `vor` и `seit`. В **Dativ Plural** (дательном падеже множественного числа) к существительному добавляется **`-n`**: *zwei Monate → vor zwei Monat**en***, *drei Jahre → seit drei Jahr**en***. У *Wochen* буква `n` уже есть, второе `n` не нужно.\n• **Особый случай из теста (AB стр. 105)**: с отрицанием в Perfekt тоже ставят `seit`, если ситуация длится до сих пор:\n  *Wie lange hast du deine Familie nicht gesehen? — **Seit einem Jahr.*** (Не видел и до сих пор не вижу.)"
+        "title": "Dativ Plural и случай с «nicht gesehen»",
+        "text": "• **Dativ** (дательный падеж) всегда стоит после `vor` и `seit`. В **Dativ Plural** (множественное число) к существительному добавляется `-n`: *zwei Monate → vor zwei Monat**en***, *drei Jahre → seit drei Jahr**en***. У *Wochen* буква `n` уже есть, вторая не нужна.\n• **С отрицанием в Perfekt** тоже ставят `seit`, если ситуация длится до сих пор:\n  *Wie lange hast du deine Familie nicht gesehen? — **Seit einem Jahr.*** (Не видел и до сих пор не вижу.)"
       },
       "examples": [
         { "de": "Wann haben Sie die Ausbildung gemacht? — Vor 40 Jahren.", "ru": "Когда Вы прошли обучение? — 40 лет назад." },
@@ -117,9 +117,9 @@
     {
       "id": "ins-08-2b",
       "variant": "tip",
-      "badge": "Теория · für и без предлога",
+      "badge": "Предлоги · für и без предлога",
       "title": "Срок с für и случаи, когда предлог не нужен",
-      "body": "Кроме `vor` и `seit`, в 8-й лекции есть ещё два сценария времени. Именно на их отличии строятся самые частые ловушки контрольной работы. Здесь появляется **Akkusativ** (винительный падеж — отвечает на вопрос «кого? что? на какой срок?»):",
+      "body": "Кроме `vor` и `seit`, есть ещё два способа назвать отрезок времени — с предлогом `für` или без предлога. Здесь нужен **Akkusativ** (винительный падеж — отвечает на вопрос «на какой срок?»).",
       "cards": [
         {
           "title": "für + Akkusativ",
@@ -128,13 +128,13 @@
           "lines": [
             "für **einen** Monat / **einen** Tag\nмужской род в Akkusativ: `der → einen`",
             "für **ein** Jahr / **eine** Woche\nсредний и женский род не меняются",
-            "für zwei Monat**e** / zwei Jahr**e**\nв Akkusativ Plural окончания `-n` НЕТ"
+            "für zwei Monat**e** / zwei Jahr**e**\nв Akkusativ Plural окончания `-n` нет"
           ]
         },
         {
           "title": "Без предлога (—)",
           "badge": "длительность",
-          "subtitle": "Завершённый отрезок в прошлом ИЛИ с глаголом dauern",
+          "subtitle": "Завершённый отрезок в прошлом или глагол dauern",
           "lines": [
             "Zuerst habe ich **ein Jahr** einen Deutschkurs gemacht.\nкурс уже закончился в прошлом — предлог не ставится",
             "Wie lange hat die Ausbildung gedauert? — **Drei Jahre.**\nдлительность завершённого события",
@@ -144,7 +144,7 @@
       ],
       "tip": {
         "title": "Повторение предлогов времени из A1.1",
-        "text": "• **`am`** — дни недели, части дня и выходные (*am Freitag · am Vormittag · am Wochenende*)\n• **`um`** — точное время (*um 12 Uhr*)\n• **`im`** — месяцы и времена года (*im Januar · im Sommer*)\n• **`von … bis …`** — интервал (*von acht bis vierzehn Uhr*)"
+        "text": "• **am** — дни недели, части дня и выходные (*am Freitag · am Vormittag · am Wochenende*)\n• **um** — точное время (*um 12 Uhr*)\n• **im** — месяцы и времена года (*im Januar · im Sommer*)\n• **von … bis …** — интервал (*von acht bis vierzehn Uhr*)"
       },
       "examples": [
         { "de": "Anna möchte für ein Jahr im Ausland arbeiten.", "ru": "Анна хочет поработать за границей один год." },
@@ -154,9 +154,9 @@
     {
       "id": "ins-08-3a",
       "variant": "rule",
-      "badge": "Теория · Биография и годы",
+      "badge": "Биография и годы",
       "title": "Как рассказывать о себе и читать годы",
-      "body": "В русском мы говорим «я родился **в** 1989 году», поэтому хочется добавить `in`. В немецком это ошибка: **перед годом предлог `in` не ставится!** Просто назови число.\n\nИ ещё одна важная деталь: фраза «родиться» (`geboren`) всегда строится со вспомогательным глаголом **`sein`** (*Ich **bin** 1989 geboren*), а не `haben`!",
+      "body": "По-русски мы говорим «в 1989 году», но в немецком **перед годом предлог `in` не ставится** — достаточно назвать число.\n\n## Глагол для слова geboren\nФраза «родиться» всегда строится с `sein`, а не с `haben`: *Ich **bin** 1989 geboren*.",
       "cards": [
         {
           "title": "Годы до 2000 → по сотням",
@@ -196,7 +196,7 @@
       "variant": "swiss",
       "badge": "В Швейцарии · Деловое письмо",
       "title": "Отклик на вакансию (Bewerbung) и das E-Mail",
-      "body": "В 8-й лекции мы впервые пишем деловое письмо работодателю — отклик на практику или работу (`die Bewerbung`). В Швейцарии есть три важных правила:\n• Слово **E-Mail** в Швейцарии **среднего рода** — **`das E-Mail`** *(в Германии — die E-Mail)*\n• Буква **`ß`** в Швейцарии **не используется вообще** — всегда пишется **`ss`** (*Freundliche Grüsse · ich heisse · Spass · gross*)\n• После прощальной фразы **`Freundliche Grüsse`** **не ставится** ни запятая, ни восклицательный знак!",
+      "body": "Отклик работодателю на практику или вакансию называется `die Bewerbung`. В деловой переписке в Швейцарии действуют три особенности.\n\n## Швейцарские правила письма\n• **Средний род у E-Mail** — в Швейцарии пишут `das E-Mail` *(в Германии — die E-Mail)*\n• **Всегда ss вместо ß** — буква `ß` в Швейцарии не используется (*Freundliche Grüsse · ich heisse · Spass · gross*)\n• **Без знаков после подписи** — после `Freundliche Grüsse` не ставят ни запятую, ни восклицательный знак",
       "cards": [
         {
           "title": "1. Тема и обращение",
@@ -219,7 +219,7 @@
           "title": "3. Подпись по-швейцарски",
           "badge": "Швейцария · ss",
           "lines": [
-            "**Freundliche Grüsse**\nс двумя `s` вместо `ß` и **без знака препинания** в конце строки"
+            "**Freundliche Grüsse**\nчерез `ss` вместо `ß` и без знака препинания в конце"
           ]
         }
       ],
@@ -231,11 +231,11 @@
     {
       "id": "ins-08-4a",
       "variant": "rule",
-      "badge": "Теория · Прошедшее время",
+      "badge": "Прошедшее время",
       "title": "Präteritum глаголов sein («был») и haben («имел»)",
-      "body": "В немецком есть два прошедших времени. Обычные действия в разговоре называют через **Perfekt** (из двух слов: *ich habe gearbeitet*), но для двух самых частых глаголов — `sein` (быть) и `haben` (иметь) — почти всегда используют короткое прошедшее **Präteritum** (из одного слова: `war` и `hatte`).\n\nВ таблице сверху — прошедшее время (**Präteritum**), а под ним курсивом — знакомое настоящее (**Präsens**):",
+      "body": "Обычные действия в разговоре называют через **Perfekt** из двух слов (*ich habe gearbeitet*). Но для `sein` (быть) и `haben` (иметь) почти всегда используют короткое прошедшее **Präteritum** — `war` и `hatte`.\n\nВ таблице ниже сверху стоит прошедшее время (**Präteritum**), а под ним — знакомое настоящее (**Präsens**).",
       "table": {
-        "caption": "Полная таблица спряжения",
+        "caption": "Спряжение sein и haben",
         "headers": ["Кто", "sein (был)", "haben (имел)"],
         "rows": [
           ["ich\n*я*", "**war**\n*bin*", "**hatte**\n*habe*"],
@@ -247,8 +247,8 @@
         ]
       },
       "tip": {
-        "title": "Как запомнить таблицу за 1 минуту",
-        "text": "• **ich** и **er / es / sie** всегда одинаковые — **`war`** и **`hatte`**\n• **wir** и **sie / Sie** тоже совпадают — **`waren`** и **`hatten`**\n• Отдельно запомни только **`du`** и **`ihr`**: *du warst / hattest · ihr wart / hattet*"
+        "title": "Как запомнить таблицу за минуту",
+        "text": "• **ich** и **er / es / sie** всегда совпадают — `war` и `hatte`\n• **wir** и **sie / Sie** тоже одинаковые — `waren` и `hatten`\n• Отдельно стоит выучить только `du` и `ihr`: *du warst / hattest · ihr wart / hattet*"
       },
       "examples": [
         { "de": "Mein erster Job war nicht einfach, aber meine Kollegen waren super.", "ru": "Моя первая работа была непростой, но коллеги были супер." },
@@ -258,12 +258,12 @@
     {
       "id": "ins-08-4b",
       "variant": "swiss",
-      "badge": "Теория · Живой рассказ + CH",
+      "badge": "Рассказ о прошлом · CH",
       "title": "Связка Perfekt + war/hatte и «an der Party»",
-      "body": "Когда ты рассказываешь о прошлой работе или выходных, оба прошедших времени работают вместе:\n• **Что ты делал(а)** (события и действия) → **Perfekt** (вспомогательный глагол на 2-м месте, а причастие **Partizip II** — в самом конце; в немецком это называют **рамочной конструкцией / Satzklammer**)\n  *Ich **habe** in einem Café **gearbeitet**. Ich **habe** Touristen die Stadt **gezeigt**.*\n• **Глаголы движения** (`kommen`, `fahren`, `gehen`) → Perfekt через **`sein`**\n  *Vor einem Jahr **bin** ich nach London **gekommen**.*\n• **Какая была работа и что у тебя было** (описания и состояния) → **`war / hatte`**\n  *Ich hatte oft Stress. Mein Chef war gar nicht nett.*",
+      "body": "В рассказе о прошлой работе или выходных оба прошедших времени работают в паре.\n\n## Как распределить времена\n• **События и действия** → **Perfekt**: вспомогательный глагол стоит на 2-м месте, а причастие **Partizip II** — в самом конце (рамочная конструкция, *Satzklammer*)\n  *Ich **habe** in einem Café **gearbeitet**. Ich **habe** Touristen die Stadt **gezeigt**.*\n• **Глаголы движения** (`kommen`, `fahren`, `gehen`) → **Perfekt** с `sein`\n  *Vor einem Jahr **bin** ich nach London **gekommen**.*\n• **Описания и состояния** → `war` и `hatte`\n  *Ich hatte oft Stress. Mein Chef war gar nicht nett.*",
       "tip": {
         "title": "Швейцарский предлог: an der Party",
-        "text": "В Германии говорят *auf der Party*, а в Швейцарии (и в контрольной 8-й лекции на стр. 105!) говорят **`an der Party`**:\n\n*Ich war an der Party bei Tobi.*"
+        "text": "В Германии говорят *auf der Party*, а в Швейцарии — `an der Party`:\n\n*Ich war an der Party bei Tobi.*"
       },
       "examples": [
         { "de": "Vor einem Jahr habe ich in einem Café gearbeitet. Ich hatte total viel Arbeit.", "ru": "Год назад я работала в кафе. У меня было очень много работы." },
@@ -275,10 +275,10 @@
       "variant": "swiss",
       "badge": "В Швейцарии · Вакансии и фонетика",
       "title": "Как читать швейцарские объявления (Inserate)",
-      "body": "В швейцарских объявлениях о работе (`das Inserat` — вакансия от фирмы, `das Stellengesuch` — твоё объявление о поиске работы) постоянно встречаются короткие слова-сигналы.\n\nЗапомни **правило регулярности**: когда действие повторяется каждую неделю или каждый день, слово пишется **с маленькой буквы с `-s` на конце** (и без `am`!):\n• **Дни недели**: `montags`, `dienstags`, `mittwochs`, `donnerstags`, `freitags`, `samstags`, `sonntags`\n  *jeden Samstag = samstags (по субботам)*\n• **Части дня**: `vormittags`, `nachmittags`, `abends`\n  *jeden Vormittag = vormittags (по утрам до обеда)*",
+      "body": "В швейцарских объявлениях о работе (`das Inserat` — вакансия от фирмы, `das Stellengesuch` — объявление о поиске работы) часто встречаются короткие слова-сигналы.\n\n## Как показать регулярность\nКогда действие повторяется каждую неделю или каждый день, слово пишется с маленькой буквы, с окончанием `-s` и без предлога `am`.\n• **Дни недели** — `montags`, `dienstags`, `mittwochs`, `donnerstags`, `freitags`, `samstags`, `sonntags`\n  *jeden Samstag = samstags (по субботам)*\n• **Части дня** — `vormittags`, `nachmittags`, `abends`\n  *jeden Vormittag = vormittags (по утрам до обеда)*",
       "table": {
-        "caption": "Главные слова из швейцарских вакансий",
-        "headers": ["Немецкий", "Что значит"],
+        "caption": "Слова из швейцарских вакансий",
+        "headers": ["Немецкий", "Перевод и пометки"],
         "rows": [
           ["**das Inserat**\n*= Stellenanzeige*", "объявление о вакансии\n*Швейцария*"],
           ["**das Stellengesuch**", "объявление о поиске работы"],
@@ -291,7 +291,7 @@
         ]
       },
       "tip": {
-        "title": "Швейцарские реалии и фонетика урока (AB стр. 97)",
+        "title": "Швейцарские реалии и фонетика",
         "text": "• **das Spital** (`¨-er`) — больница · **die Spitex** — служба ухода за пациентами на дому · **die Primarschule** — начальная школа (вместо *Grundschule*) · **der Hauswart** — управляющий домом\n• **Фонетика (Phonetik)**: буква `e` в закрытом слоге звучит открыто, почти как `ä` (*lernen, selbstständig, Pflegefachfrau*), а конечное `-er` в словах вроде *Fahrer, Kellner, Leiter* произносится как короткое мягкое «а» (*Фара*, а не твёрдое русское «р»)."
       },
       "examples": [
@@ -302,9 +302,9 @@
     {
       "id": "ins-08-5b",
       "variant": "rule",
-      "badge": "Теория · Телефонный звонок",
+      "badge": "Телефонный звонок",
       "title": "Как позвонить работодателю в Швейцарии",
-      "body": "В учебнике дан готовый сценарий звонка по объявлению (KB стр. 17 и AB стр. 104–105). В нём встречается глагол с отделяемой приставкой (**trennbares Verb**) `vorbeikommen` (зайти / заглянуть): сама основа стоит на 2-м месте, а приставка `vorbei-` уходит в самый конец предложения.",
+      "body": "Ниже — готовый сценарий звонка по вакансии. В нём встречается глагол с отделяемой приставкой (*trennbares Verb*) `vorbeikommen` (зайти): основа стоит на 2-м месте, а приставка `vorbei-` уходит в самый конец предложения.",
       "cards": [
         {
           "title": "1. Начало звонка",
@@ -332,38 +332,38 @@
         }
       ],
       "tip": {
-        "title": "Типичный вопрос на собеседовании в Швейцарии",
-        "text": "В Швейцарии часто спрашивают:\n*«Verstehen Sie auch **Schweizerdeutsch**?»*\n\nСамый спокойный и честный ответ из учебника:\n***«Ja, aber ich spreche nur Hochdeutsch.»***"
+        "title": "Частый вопрос на собеседовании в Швейцарии",
+        "text": "В Швейцарии часто спрашивают:\n*«Verstehen Sie auch **Schweizerdeutsch**?»*\n\nСпокойный и честный ответ:\n**«Ja, aber ich spreche nur Hochdeutsch.»**"
       },
       "examples": [
-        { "de": "Guten Tag, ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?", "ru": "Добрый день, я прочитал(а) Ваше объявление. Место ещё свободно?" },
+        { "de": "Guten Tag, ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?", "ru": "Добрый день, я прочитал Ваше объявление. Место ещё свободно?" },
         { "de": "Verstehen Sie auch Schweizerdeutsch? — Ja, aber ich spreche nur Hochdeutsch.", "ru": "Вы понимаете швейцарский немецкий? — Да, но говорю только на литературном." }
       ]
     },
     {
       "id": "ins-08-6a",
       "variant": "tip",
-      "badge": "Итог лекции · Разбор ловушек",
+      "badge": "Итог · Главные ловушки",
       "title": "На чём чаще всего ошибаются в контрольной",
-      "body": "Перед большой практикой пробеги глазами 5 главных ловушек экзамена Лекции 8 (AB стр. 105):\n• **`seit` vs `vor` vs без предлога**\n  если курс уже закончился (*habe gemacht*) или есть глагол `dauern` — предлог не ставится; а с отрицанием (*nicht gesehen*) до сих пор — `seit`\n• **`für` + Akkusativ vs `vor / seit` + Dativ**\n  *für einen Monat / zwei Monate* (без `-n`), но *seit einem Monat / zwei Monaten* (в Dativ Plural появляется `-n`!)\n• **Ошибки с `ihr` в Präteritum**\n  *ihr **wart*** и *ihr **hattet*** — не путай с `waren / hatten`\n• **Швейцарские детали**\n  `das E-Mail` (ср. род), `an der Party`, `ss` вместо `ß` (*Spass, Grüsse* без запятой и `!`), `das Inserat`, `Spitex`\n• **Рамка глагола (Satzklammer)**\n  глагол на 2-м месте, а приставка `vorbei-` или причастие Perfekt — в самом конце",
+      "body": "Сводка моментов, на которых чаще всего теряют баллы перед итоговой практикой.\n\n## Пять частых ошибок\n• **seit, vor и длительность без предлога**\n  если курс уже закончился (*habe gemacht*) или есть глагол `dauern`, предлог не ставится; с отрицанием (*nicht gesehen*), которое длится до сих пор, нужен `seit`\n• **für + Akkusativ и vor / seit + Dativ**\n  *für einen Monat / zwei Monate* (без `-n`), но *seit einem Monat / zwei Monaten* (в Dativ Plural добавляется `-n`)\n• **Формы ihr в Präteritum**\n  *ihr **wart*** и *ihr **hattet*** — не путать с `waren / hatten`\n• **Швейцарские особенности**\n  `das E-Mail` (средний род), `an der Party`, `ss` вместо `ß` (*Spass, Grüsse* без запятой и знаков в конце), `das Inserat`, `Spitex`\n• **Рамка глагола (Satzklammer)**\n  спрягаемый глагол стоит на 2-м месте, а приставка `vorbei-` или причастие Perfekt — в самом конце",
       "examples": [
-        { "de": "Vor zwei Jahren bin ich in die Schweiz gekommen. Seit einem Jahr arbeite ich hier.", "ru": "Два года назад я приехал(а) в Швейцарию. Уже год я работаю здесь." },
+        { "de": "Vor zwei Jahren bin ich in die Schweiz gekommen. Seit einem Jahr arbeite ich hier.", "ru": "Два года назад я приехала в Швейцарию. Уже год я работаю здесь." },
         { "de": "Die Ausbildung dauert noch zwei Monate. Dann fahre ich für einen Monat nach Hause.", "ru": "Обучение длится ещё два месяца. Потом я поеду на один месяц домой." }
       ]
     }
   ],
   "cheatsheet": {
     "title": "10 главных конструкций Лекции 8",
-    "intro": "Короткая шпаргалка фраз, которые покрывают все темы главы.",
+    "intro": "Опорные фразы по всем темам урока.",
     "items": [
       { "de": "Ich arbeite als Hauswart bei «Immowohl».", "ru": "Я работаю управляющим домом в «Immowohl»." },
       { "de": "Ich mache eine Ausbildung als Pflegefachfrau.", "ru": "Я учусь на медсестру (или: zur Pflegefachfrau)." },
-      { "de": "Vor zwei Jahren bin ich in die Schweiz gekommen.", "ru": "Два года назад я приехал(а) в Швейцарию." },
+      { "de": "Vor zwei Jahren bin ich in die Schweiz gekommen.", "ru": "Два года назад я приехала в Швейцарию." },
       { "de": "Ich wohne seit einem Jahr in Zürich.", "ru": "Я живу в Цюрихе уже год." },
       { "de": "Ich suche für einen Monat einen Job.", "ru": "Я ищу работу на один месяц." },
-      { "de": "Die Ausbildung dauert noch zwei Monate.", "ru": "Обучение длится ещё два месяца (после dauern без für!)." },
+      { "de": "Die Ausbildung dauert noch zwei Monate.", "ru": "Обучение длится ещё два месяца (после dauern без für)." },
       { "de": "Früher hatte ich viel Stress. Mein Chef war gar nicht nett.", "ru": "Раньше у меня было много стресса. Начальник был совсем недружелюбным." },
-      { "de": "Ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?", "ru": "Я прочитал(а) Ваше объявление. Место ещё свободно?" },
+      { "de": "Ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?", "ru": "Я прочитал Ваше объявление. Место ещё свободно?" },
       { "de": "Ich verstehe Schweizerdeutsch, aber ich spreche nur Hochdeutsch.", "ru": "Я понимаю швейцарский немецкий, но говорю только на Hochdeutsch." },
       { "de": "Dann kommen Sie morgen um 12 Uhr vorbei. Auf Wiederhören!", "ru": "Тогда заходите завтра в 12. До свидания (по телефону)!" }
     ]
@@ -454,7 +454,7 @@
       "order": 6,
       "badge": "Итог",
       "title": "Главные ловушки Лекции 8",
-      "subtitle": "Разбор 5 типовых ошибок контрольной работы (AB стр. 105)",
+      "subtitle": "Разбор 5 типовых ошибок контрольной работы",
       "minutes": 4,
       "isTest": true,
       "items": [
@@ -831,7 +831,7 @@
     {
       "id": "pt-08-test",
       "badge": "Итог",
-      "title": "Итоговая тренировка (по AB стр. 105)",
+      "title": "Итоговая тренировка",
       "subtitle": "Смешанная отработка всех правил 8-й лекции",
       "stepId": "step-6"
     }
