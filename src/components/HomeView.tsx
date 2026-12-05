@@ -1,31 +1,19 @@
-import { useMemo } from 'react';
-import type { AppStorageState, LearningStep, LessonData } from '../types/lesson';
-import type { GlobalFlashcard } from '../utils/lessonLoader';
-import { computeDeckStats, getStudyDayKey } from '../utils/srs';
+import { useMemo, useState } from 'react';
+import type { AppStorageState, LearningStep, LessonData, LessonsIndex } from '../types/lesson';
 import { computeStreak } from '../utils/storage';
-import { BannerArtwork, ProgressRing } from './BannerArtwork';
-import {
-  IconArrowRight,
-  IconCards,
-  IconCheck,
-  IconChevronRight,
-  IconExam,
-  IconPlay,
-  IconPractice,
-  SwissFlagBadge,
-} from './Icons';
+import { ProgressRing } from './BannerArtwork';
+import { IconCheck, IconChevronRight, IconLock, IconPlay, IconPractice } from './Icons';
 
 interface HomeViewProps {
-  lesson: LessonData;
+  index: LessonsIndex;
+  availableLessons: Record<number, LessonData>;
+  activeLesson: LessonData;
   failedLessonIds: number[];
-  globalCards: GlobalFlashcard[];
   storage: AppStorageState;
-  introducedTodayIds: string[];
   dayTick: number;
+  onOpenLesson: (lessonId: number) => void;
   onStartStep: (lessonId: number, stepId: string) => void;
-  onOpenPractice: () => void;
-  onStartWordsRound: () => void;
-  onOpenCourse: () => void;
+  onOpenPractice: (lessonId: number) => void;
   onRetryLoad: () => void;
 }
 
@@ -35,91 +23,91 @@ function getStepExerciseIds(step: LearningStep): string[] {
     .map((i) => i.exerciseId);
 }
 
+function computeLessonMetrics(lesson: LessonData, storage: AppStorageState) {
+  const prog = storage.lessonProgress[lesson.id];
+  const completedEx = new Set(prog?.completedExerciseIds ?? []);
+  const completedSteps = new Set(prog?.completedStepIds ?? []);
+  const completedPractice = new Set(prog?.practiceCompletedIds ?? []);
+
+  let doneSteps = 0;
+  let nextStep: LearningStep | undefined;
+
+  for (const step of lesson.steps) {
+    const exIds = getStepExerciseIds(step);
+    const doneInStep = exIds.filter((id) => completedEx.has(id)).length;
+    const isDone = completedSteps.has(step.id) || (exIds.length > 0 && doneInStep === exIds.length);
+    if (isDone) {
+      doneSteps += 1;
+    } else if (!nextStep) {
+      nextStep = step;
+    }
+  }
+
+  const practiceDone = lesson.practiceExercises.filter((e) => completedPractice.has(e.id)).length;
+  const practicePct =
+    lesson.practiceExercises.length > 0
+      ? Math.round((practiceDone / lesson.practiceExercises.length) * 100)
+      : 0;
+
+  const totalItems = lesson.exercises.length + lesson.practiceExercises.length;
+  const doneStepsEx = lesson.exercises.filter((e) => completedEx.has(e.id)).length;
+  const combinedPct =
+    totalItems > 0 ? Math.round(((doneStepsEx + practiceDone) / totalItems) * 100) : 0;
+
+  return {
+    doneSteps,
+    totalSteps: lesson.steps.length,
+    nextStep,
+    practicePct,
+    combinedPct,
+  };
+}
+
 export function HomeView({
-  lesson,
+  index,
+  availableLessons,
+  activeLesson,
   failedLessonIds,
-  globalCards,
   storage,
-  introducedTodayIds,
   dayTick,
+  onOpenLesson,
   onStartStep,
   onOpenPractice,
-  onStartWordsRound,
-  onOpenCourse,
   onRetryLoad,
 }: HomeViewProps) {
-  const prog = storage.lessonProgress[lesson.id];
-  const completedExSet = useMemo(
-    () => new Set(prog?.completedExerciseIds ?? []),
-    [prog?.completedExerciseIds]
-  );
-  const completedStepSet = useMemo(
-    () => new Set(prog?.completedStepIds ?? []),
-    [prog?.completedStepIds]
-  );
-  const practiceCompletedSet = useMemo(
-    () => new Set(prog?.practiceCompletedIds ?? []),
-    [prog?.practiceCompletedIds]
-  );
-
-  const stepStates = useMemo(() => {
-    return lesson.steps.map((step) => {
-      const exIds = getStepExerciseIds(step);
-      const doneEx = exIds.filter((id) => completedExSet.has(id)).length;
-      const isDone =
-        completedStepSet.has(step.id) || (exIds.length > 0 && doneEx === exIds.length);
-      return {
-        step,
-        totalEx: exIds.length,
-        doneEx,
-        isDone,
-      };
-    });
-  }, [lesson.steps, completedExSet, completedStepSet]);
-
-  const doneStepsCount = stepStates.filter((s) => s.isDone).length;
-
-  const practicePct = useMemo(() => {
-    if (lesson.practiceExercises.length === 0) return 0;
-    const done = lesson.practiceExercises.filter((e) => practiceCompletedSet.has(e.id)).length;
-    return Math.round((done / lesson.practiceExercises.length) * 100);
-  }, [lesson.practiceExercises, practiceCompletedSet]);
-
-  const combinedPct = useMemo(() => {
-    const total = lesson.exercises.length + lesson.practiceExercises.length;
-    if (total === 0) return 0;
-    const doneSteps = lesson.exercises.filter((e) => completedExSet.has(e.id)).length;
-    const donePractice = lesson.practiceExercises.filter((e) =>
-      practiceCompletedSet.has(e.id)
-    ).length;
-    return Math.round(((doneSteps + donePractice) / total) * 100);
-  }, [lesson.exercises, lesson.practiceExercises, completedExSet, practiceCompletedSet]);
-
-  const nextStepState = stepStates.find((s) => !s.isDone) ?? stepStates[0];
-
-  const deckStats = useMemo(
-    () =>
-      computeDeckStats(globalCards, storage.srsCards, {
-        dailyNewLimit: storage.settings.dailyNewLimit,
-        introducedTodayIds,
-      }),
-    [globalCards, storage.srsCards, storage.settings.dailyNewLimit, introducedTodayIds, dayTick]
-  );
+  const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2'>(activeLesson.level);
 
   const streakInfo = useMemo(
     () => computeStreak(storage.activityLog),
     [storage.activityLog, dayTick]
   );
 
-  const todayActivity = storage.activityLog[getStudyDayKey()] ?? {
-    exercises: 0,
-    practice: 0,
-    cards: 0,
-    steps: 0,
+  const resumeInfo = useMemo(
+    () => computeLessonMetrics(activeLesson, storage),
+    [activeLesson, storage]
+  );
+
+  const levelLessons = useMemo(
+    () => index.lessons.filter((meta) => meta.level === selectedLevel),
+    [index.lessons, selectedLevel]
+  );
+
+  const openInLevel = useMemo(
+    () => levelLessons.filter((m) => m.status === 'available' && availableLessons[m.id]),
+    [levelLessons, availableLessons]
+  );
+  const soonInLevel = useMemo(
+    () => levelLessons.filter((m) => m.status !== 'available' || !availableLessons[m.id]),
+    [levelLessons, availableLessons]
+  );
+
+  const handleResume = () => {
+    if (resumeInfo.nextStep) {
+      onStartStep(activeLesson.id, resumeInfo.nextStep.id);
+    } else {
+      onOpenPractice(activeLesson.id);
+    }
   };
-  const stepGoalDone = todayActivity.steps >= 1;
-  const practiceGoalDone = todayActivity.practice >= 5 || practicePct === 100;
-  const wordsGoalDone = deckStats.dueTodayTotal === 0 || todayActivity.cards >= 10;
 
   return (
     <div className="page-stack">
@@ -132,71 +120,14 @@ export function HomeView({
         </div>
       )}
 
-      {/* 1. HERO BANNER */}
-      <section className={`hero-banner accent-${lesson.accent ?? 'slate'}`}>
-        <BannerArtwork />
-        <div className="hero-banner-top">
-          <div className="hero-banner-meta">
-            <span className="hero-pill">
-              <SwissFlagBadge size={13} />
-              <span>
-                Lektion {lesson.id} · {lesson.level}
-              </span>
-            </span>
-            <button type="button" className="hero-switch-link" onClick={onOpenCourse}>
-              Все лекции
-            </button>
-          </div>
-
-          <div className="hero-banner-row">
-            <div className="hero-banner-titles">
-              <h1 className="hero-title">{lesson.titleDe}</h1>
-              <p className="hero-subtitle">{lesson.titleRu}</p>
-              <p className="hero-steps-meta">
-                Теория: {doneStepsCount} из {lesson.steps.length} · Практика: {practicePct}%
-              </p>
-            </div>
-            <ProgressRing percent={combinedPct} size={62} strokeWidth={5.5} darkBg />
-          </div>
-        </div>
-
-        {nextStepState && (
-          <button
-            type="button"
-            className="hero-cta-btn"
-            onClick={() =>
-              doneStepsCount >= lesson.steps.length
-                ? onOpenPractice()
-                : onStartStep(lesson.id, nextStepState.step.id)
-            }
-          >
-            <span className="hero-cta-main">
-              <IconPlay size={16} />
-              <span>
-                {doneStepsCount === 0
-                  ? `Начать: ${nextStepState.step.badge}`
-                  : doneStepsCount >= lesson.steps.length
-                    ? 'Перейти к практике'
-                    : `Продолжить: ${nextStepState.step.badge}`}
-              </span>
-            </span>
-            <span className="hero-cta-time">
-              {doneStepsCount >= lesson.steps.length
-                ? `${practicePct}%`
-                : `~${nextStepState.step.minutes} мин`}
-            </span>
-          </button>
-        )}
-      </section>
-
-      {/* 2. TODAY'S PLAN (calendar-accurate Streak & synced daily goals) */}
-      <section className="card-block" aria-label="План на сегодня">
+      {/* 1. COMPACT TODAY CARD (Week rhythm + 1 smart Continue row) */}
+      <section className="card-block day-compact-card" aria-label="Сегодня">
         <div className="card-block-head">
-          <h2 className="card-block-title">План на сегодня</h2>
+          <h2 className="card-block-title">Сегодня</h2>
           <span className={`card-block-meta ${streakInfo.activeToday ? 'meta-ok' : ''}`}>
             {streakInfo.activeToday
               ? `День засчитан · серия ${streakInfo.streakDays}`
-              : 'Выполни любую цель'}
+              : '1 шаг, практика или 10 слов'}
           </span>
         </div>
 
@@ -212,140 +143,102 @@ export function HomeView({
           ))}
         </div>
 
-        <div className="today-tasks">
-          {nextStepState && (
-            <button
-              type="button"
-              className={`today-task-row ${stepGoalDone ? 'done' : ''}`}
-              onClick={() => onStartStep(lesson.id, nextStepState.step.id)}
-            >
-              <span className={`task-check ${stepGoalDone ? 'done' : ''}`}>
-                {stepGoalDone ? <IconCheck size={14} /> : <IconPlay size={12} />}
-              </span>
-              <span className="task-body">
-                <span className="task-title">
-                  {nextStepState.step.badge}: {nextStepState.step.title}
-                </span>
-                <span className="task-sub">
-                  Подробная теория + короткое закрепление · ~{nextStepState.step.minutes} мин
-                </span>
-              </span>
-              <IconChevronRight />
-            </button>
-          )}
-
-          <button
-            type="button"
-            className={`today-task-row ${practiceGoalDone ? 'done' : ''}`}
-            onClick={onOpenPractice}
-          >
-            <span className={`task-check ${practiceGoalDone ? 'done' : ''}`}>
-              {practiceGoalDone ? <IconCheck size={14} /> : <IconPractice />}
+        <button type="button" className="resume-row-btn" onClick={handleResume}>
+          <span className="resume-play-badge" aria-hidden="true">
+            {resumeInfo.nextStep ? <IconPlay size={13} /> : <IconPractice />}
+          </span>
+          <span className="resume-row-body">
+            <span className="resume-row-kicker">
+              {resumeInfo.doneSteps === 0 && resumeInfo.practicePct === 0
+                ? 'Начать'
+                : 'Продолжить'}
             </span>
-            <span className="task-body">
-              <span className="task-title">Практика лекции ({practicePct}%)</span>
-              <span className="task-sub">
-                {practiceGoalDone
-                  ? 'Дневная норма выполнена'
-                  : 'Отработка всех правил этой лекции'}
-              </span>
+            <span className="resume-row-title">
+              {resumeInfo.nextStep
+                ? `Lektion ${activeLesson.id} · ${resumeInfo.nextStep.badge}: ${resumeInfo.nextStep.title}`
+                : `Lektion ${activeLesson.id} · Практика (${resumeInfo.practicePct}%)`}
             </span>
-            <IconChevronRight />
-          </button>
-
-          <button
-            type="button"
-            className={`today-task-row ${wordsGoalDone ? 'done' : ''}`}
-            onClick={onStartWordsRound}
-          >
-            <span className={`task-check ${wordsGoalDone ? 'done' : ''}`}>
-              {wordsGoalDone ? <IconCheck size={14} /> : <IconCards />}
-            </span>
-            <span className="task-body">
-              <span className="task-title">
-                Повторение слов{' '}
-                {deckStats.dueTodayTotal > 0 ? `(${deckStats.dueTodayTotal})` : '· готово'}
-              </span>
-              <span className="task-sub">
-                Изучено {deckStats.learnedCount} из {deckStats.total} слов
-              </span>
-            </span>
-            <IconChevronRight />
-          </button>
-        </div>
+          </span>
+          <IconChevronRight />
+        </button>
       </section>
 
-      {/* 3. GUIDED THEORY PATH (6 detailed steps) */}
-      <section className="path-section" aria-label="Теория и шаги лекции">
-        <div className="section-header-row">
-          <h2 className="section-title">Теория лекции {lesson.id}</h2>
-          <button type="button" className="text-link-btn" onClick={onOpenPractice}>
-            <IconPractice />
-            <span>Практика</span>
+      {/* 2. EQUAL LESSONS LIST WITH A1.1 / A1.2 SEGMENT SWITCH */}
+      <section className="lessons-section" aria-label="Лекции курса">
+        <div className="segmented-control" role="tablist" aria-label="Уровень курса">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.1'}
+            className={`seg-btn ${selectedLevel === 'A1.1' ? 'active' : ''}`}
+            onClick={() => setSelectedLevel('A1.1')}
+          >
+            A1.1 · 1–7
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.2'}
+            className={`seg-btn ${selectedLevel === 'A1.2' ? 'active' : ''}`}
+            onClick={() => setSelectedLevel('A1.2')}
+          >
+            A1.2 · 8–14
           </button>
         </div>
 
-        <div className="path-timeline">
-          {stepStates.map(({ step, totalEx, doneEx, isDone }, idx) => {
-            const isCurrent = nextStepState?.step.id === step.id && !isDone;
-            const pct = totalEx > 0 ? Math.round((doneEx / totalEx) * 100) : 0;
+        {openInLevel.length > 0 && (
+          <div className="equal-lesson-list">
+            {openInLevel.map((meta) => {
+              const lesson = availableLessons[meta.id]!;
+              const m = computeLessonMetrics(lesson, storage);
+              const numLabel = String(meta.id).padStart(2, '0');
 
-            return (
-              <div key={step.id} className="path-row">
-                <div className="path-rail" aria-hidden="true">
-                  <div
-                    className={`path-node ${isDone ? 'done' : ''} ${isCurrent ? 'current' : ''} ${
-                      step.isTest ? 'exam' : ''
-                    }`}
-                  >
-                    {isDone ? (
-                      <IconCheck size={16} />
-                    ) : step.isTest ? (
-                      <IconExam />
-                    ) : (
-                      <span>{step.order}</span>
-                    )}
-                  </div>
-                  {idx < stepStates.length - 1 && (
-                    <div className={`path-line ${isDone ? 'done' : ''}`} />
-                  )}
-                </div>
-
+              return (
                 <button
+                  key={meta.id}
                   type="button"
-                  className={`path-card ${isCurrent ? 'current' : ''} ${isDone ? 'done' : ''}`}
-                  onClick={() => onStartStep(lesson.id, step.id)}
+                  className="lesson-peer-card"
+                  onClick={() => onOpenLesson(meta.id)}
                 >
-                  <div className="path-card-head">
-                    <span
-                      className={`path-badge ${isDone ? 'done' : ''} ${isCurrent ? 'current' : ''}`}
-                    >
-                      {step.badge}
+                  <span className={`lesson-num-badge accent-${meta.accent ?? 'slate'}`}>
+                    {numLabel}
+                  </span>
+
+                  <span className="lesson-peer-body">
+                    <span className="lesson-peer-de">{meta.titleDe}</span>
+                    <span className="lesson-peer-ru">{meta.titleRu}</span>
+                    <span className="lesson-peer-meta">
+                      Теория {m.doneSteps}/{m.totalSteps} · Практика {m.practicePct}%
                     </span>
-                    <span className="path-time">~{step.minutes} мин</span>
-                  </div>
+                  </span>
 
-                  <div className="path-card-title">{step.title}</div>
-                  <div className="path-card-sub">{step.subtitle}</div>
-
-                  <div className="path-card-footer">
-                    <div className="progress-track path-track">
-                      <div className="progress-fill" style={{ width: `${pct}%` }} />
-                    </div>
-                    <span className="path-count">{pct}%</span>
-                  </div>
-
-                  {isCurrent && (
-                    <div className="path-start-cta">
-                      <span>Открыть шаг</span>
-                      <IconArrowRight />
-                    </div>
-                  )}
+                  <span className="lesson-peer-right">
+                    <ProgressRing percent={m.combinedPct} size={44} strokeWidth={4} />
+                    <IconChevronRight />
+                  </span>
                 </button>
+              );
+            })}
+          </div>
+        )}
+
+        {soonInLevel.length > 0 && (
+          <div className="soon-grouped-card" aria-label="Скоро в курсе">
+            {soonInLevel.map((meta) => (
+              <div key={meta.id} className="soon-grouped-row">
+                <span className="soon-num">{String(meta.id).padStart(2, '0')}</span>
+                <span className="soon-texts">
+                  <span className="soon-title">{meta.titleDe}</span>
+                  <span className="soon-sub">{meta.titleRu}</span>
+                </span>
+                <span className="soon-pill">
+                  <IconLock />
+                  <span>Скоро</span>
+                </span>
               </div>
-            );
-          })}
-        </div>
+            ))}
+          </div>
+        )}
       </section>
     </div>
   );

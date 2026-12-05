@@ -585,7 +585,7 @@ export function StepRunnerView({
                 className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary'}
                 onClick={onClose}
               >
-                {isPracticeMode ? 'Вернуться в практику' : 'Вернуться на главную'}
+                {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
               </button>
             </div>
           </div>

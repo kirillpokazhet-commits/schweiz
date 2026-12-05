@@ -3,7 +3,6 @@ import type { PrimaryTab } from '../utils/router';
 import {
   AppLogoMark,
   IconCards,
-  IconCourse,
   IconFlame,
   IconHome,
   IconPractice,
@@ -38,11 +37,11 @@ export function GlobalShell({
           type="button"
           className="brand-logo-btn"
           onClick={onGoHome}
-          aria-label="На главную — Schritte A1.2"
+          aria-label="На главную — Schritte A1"
         >
           <AppLogoMark size={34} />
           <div className="brand-logo-text">
-            <span className="brand-logo-name">Schritte A1.2</span>
+            <span className="brand-logo-name">Schritte A1</span>
             <span className="brand-logo-region">Schweiz</span>
           </div>
         </button>
@@ -68,7 +67,7 @@ export function GlobalShell({
 
       <main className="main-scroll with-global-tabbar">{children}</main>
 
-      <nav className="global-tabbar" aria-label="Основная навигация">
+      <nav className="global-tabbar global-tabbar-3" aria-label="Основная навигация">
         <button
           type="button"
           className={`gtab-btn ${activeTab === 'home' ? 'active' : ''}`}
@@ -78,17 +77,6 @@ export function GlobalShell({
             <IconHome active={activeTab === 'home'} />
           </span>
           <span className="gtab-label">Главная</span>
-        </button>
-
-        <button
-          type="button"
-          className={`gtab-btn ${activeTab === 'course' ? 'active' : ''}`}
-          onClick={() => onSelectTab('course')}
-        >
-          <span className="gtab-icon-wrap">
-            <IconCourse active={activeTab === 'course'} />
-          </span>
-          <span className="gtab-label">Курс</span>
         </button>
 
         <button

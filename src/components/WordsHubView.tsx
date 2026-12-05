@@ -3,18 +3,10 @@ import type { AppSettings, SrsState } from '../types/lesson';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
 import { isSpeechSupported, speakGerman } from '../utils/speech';
 import { computeDeckStats, computeStrengthStats } from '../utils/srs';
-import { BannerArtwork } from './BannerArtwork';
-import {
-  IconCards,
-  IconPlay,
-  IconSearch,
-  IconSpeaker,
-  SwissFlagBadge,
-} from './Icons';
+import { IconPlay, IconSearch, IconSpeaker, SwissFlagBadge } from './Icons';
 
 interface WordsHubViewProps {
   globalCards: GlobalFlashcard[];
-  activeLessonId: number;
   srsCards: Record<string, SrsState>;
   introducedTodayIds: string[];
   settings: AppSettings;
@@ -22,11 +14,11 @@ interface WordsHubViewProps {
   onStartWords: (mode: 'review' | 'all', lessonId?: number) => void;
 }
 
+type LessonScope = 'ALL' | 'A1.1' | 'A1.2' | number;
 type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | 'Foto' | 'A' | 'B' | 'C' | 'D' | 'E';
 
 export function WordsHubView({
   globalCards,
-  activeLessonId,
   srsCards,
   introducedTodayIds,
   settings,
@@ -35,27 +27,53 @@ export function WordsHubView({
 }: WordsHubViewProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<DictFilter>('ALL');
-  const [lessonScope, setLessonScope] = useState<'ALL' | number>(activeLessonId);
+  const [lessonScope, setLessonScope] = useState<LessonScope>('ALL');
   const canSpeak = isSpeechSupported();
 
-  const availableLessonIds = useMemo(() => {
-    const ids = new Set<number>();
-    for (const c of globalCards) ids.add(c.lessonId);
-    return [...ids].sort((a, b) => a - b);
+  const availableLessons = useMemo(() => {
+    const map = new Map<number, { id: number; level: 'A1.1' | 'A1.2'; titleDe: string }>();
+    for (const c of globalCards) {
+      if (!map.has(c.lessonId)) {
+        map.set(c.lessonId, { id: c.lessonId, level: c.lessonLevel, titleDe: c.lessonTitleDe });
+      }
+    }
+    return [...map.values()].sort((a, b) => a.id - b.id);
   }, [globalCards]);
 
-  const effectiveScope =
-    lessonScope !== 'ALL' && !availableLessonIds.includes(lessonScope) ? 'ALL' : lessonScope;
+  const hasBothLevels = useMemo(() => {
+    const levels = new Set(availableLessons.map((l) => l.level));
+    return levels.has('A1.1') && levels.has('A1.2');
+  }, [availableLessons]);
+
+  const effectiveScope: LessonScope = useMemo(() => {
+    if (typeof lessonScope === 'number') {
+      return availableLessons.some((l) => l.id === lessonScope) ? lessonScope : 'ALL';
+    }
+    if ((lessonScope === 'A1.1' || lessonScope === 'A1.2') && !hasBothLevels) {
+      return 'ALL';
+    }
+    return lessonScope;
+  }, [lessonScope, availableLessons, hasBothLevels]);
 
   const scopedCards = useMemo(() => {
     if (effectiveScope === 'ALL') return globalCards;
+    if (effectiveScope === 'A1.1' || effectiveScope === 'A1.2') {
+      return globalCards.filter((c) => c.lessonLevel === effectiveScope);
+    }
     return globalCards.filter((c) => c.lessonId === effectiveScope);
   }, [globalCards, effectiveScope]);
+
+  const selectedLessonMeta =
+    typeof effectiveScope === 'number'
+      ? availableLessons.find((l) => l.id === effectiveScope)
+      : undefined;
 
   const hasSectionE = useMemo(
     () => scopedCards.some((c) => c.section === 'E'),
     [scopedCards]
   );
+
+  const activeFilter: DictFilter = filter === 'E' && !hasSectionE ? 'ALL' : filter;
 
   const stats = useMemo(
     () =>
@@ -70,8 +88,6 @@ export function WordsHubView({
     () => computeStrengthStats(scopedCards, srsCards),
     [scopedCards, srsCards]
   );
-
-  const activeFilter: DictFilter = filter === 'E' && !hasSectionE ? 'ALL' : filter;
 
   const filteredDict = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -105,131 +121,128 @@ export function WordsHubView({
   const learningPct = (strength.learningCount / totalSafe) * 100;
   const weakPct = (strength.weakCount / totalSafe) * 100;
 
+  const sessionLessonId = typeof effectiveScope === 'number' ? effectiveScope : undefined;
+
   return (
     <div className="page-stack">
-      {/* Spaced-repetition Hero Banner (no "Anki" jargon) */}
-      <section className="hero-banner accent-emerald">
-        <BannerArtwork />
-        <div className="hero-banner-top">
-          <div className="hero-banner-meta">
-            <span className="hero-pill">
-              <IconCards />
-              <span>Умное повторение</span>
-            </span>
-            <span className="hero-pill">лимит {settings.dailyNewLimit}/день</span>
-          </div>
-          <h1 className="hero-title">Тренировка слов</h1>
-          <p className="hero-subtitle">
-            {stats.dueTodayTotal > 0
-              ? `На сегодня готово ${stats.dueTodayTotal} слов. Учим короткими раундами с озвучкой.`
-              : `Все слова на сегодня повторены! В запасе ещё ${stats.unseenCount} новых.`}
-          </p>
-        </div>
-
-        <div className="words-banner-actions">
-          <button
-            type="button"
-            className="hero-cta-btn"
-            onClick={() =>
-              onStartWords('review', effectiveScope === 'ALL' ? undefined : effectiveScope)
-            }
-            disabled={scopedCards.length === 0}
-          >
-            <span className="hero-cta-main">
-              <IconPlay size={16} />
-              <span>
-                {stats.dueTodayTotal > 0
-                  ? `Учить слова (${stats.dueTodayTotal})`
-                  : 'Открыть повторение'}
-              </span>
-            </span>
-            <span className="hero-cta-time">~3 мин</span>
-          </button>
-
-          <button
-            type="button"
-            className="hero-secondary-btn"
-            onClick={() =>
-              onStartWords('all', effectiveScope === 'ALL' ? undefined : effectiveScope)
-            }
-            disabled={scopedCards.length === 0}
-          >
-            Свободно полистать все ({scopedCards.length})
-          </button>
-        </div>
-      </section>
-
-      {availableLessonIds.length > 1 && (
-        <div className="chip-scroller" aria-label="Фильтр по лекции">
+      {/* Equal Lesson Scope Selector (scales smoothly up to 14 lessons) */}
+      {availableLessons.length > 1 && (
+        <div className="chip-scroller" aria-label="Фильтр слов по лекции">
           <button
             type="button"
             className={`filter-chip ${effectiveScope === 'ALL' ? 'active' : ''}`}
             onClick={() => setLessonScope('ALL')}
           >
-            Все лекции ({globalCards.length})
+            Все ({globalCards.length})
           </button>
-          {availableLessonIds.map((lid) => (
+          {hasBothLevels && (
+            <>
+              <button
+                type="button"
+                className={`filter-chip ${effectiveScope === 'A1.1' ? 'active' : ''}`}
+                onClick={() => setLessonScope('A1.1')}
+              >
+                A1.1
+              </button>
+              <button
+                type="button"
+                className={`filter-chip ${effectiveScope === 'A1.2' ? 'active' : ''}`}
+                onClick={() => setLessonScope('A1.2')}
+              >
+                A1.2
+              </button>
+            </>
+          )}
+          {availableLessons.map((l) => (
             <button
-              key={lid}
+              key={l.id}
               type="button"
-              className={`filter-chip ${effectiveScope === lid ? 'active' : ''}`}
-              onClick={() => setLessonScope(lid)}
+              className={`filter-chip ${effectiveScope === l.id ? 'active' : ''}`}
+              onClick={() => setLessonScope(l.id)}
             >
-              Lektion {lid}
+              L{l.id}
             </button>
           ))}
         </div>
       )}
 
-      {/* Memory Strength Card */}
-      <section className="card-block" aria-label="Прочность памяти">
+      {/* Calm, Minimalist Spaced-Repetition Launch Card */}
+      <section className="card-block" aria-label="Повторение слов">
         <div className="card-block-head">
-          <h2 className="card-block-title">Прочность памяти</h2>
-          <span className="card-block-meta">{strength.total} слов</span>
+          <div>
+            <h1 className="hub-card-title">
+              {selectedLessonMeta
+                ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
+                : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
+                  ? `Слова · ${effectiveScope}`
+                  : 'Повторение слов'}
+            </h1>
+            <p className="hub-card-sub">
+              {stats.dueTodayTotal > 0
+                ? `На сегодня готово ${stats.dueTodayTotal} слов · короткие раунды`
+                : `На сегодня всё повторено · в запасе ${stats.unseenCount} новых`}
+            </p>
+          </div>
+          <span className="quiet-pill">{settings.dailyNewLimit}/день</span>
         </div>
 
-        <div className="strength-bar" aria-hidden="true">
-          {strongPct > 0 && (
-            <div className="strength-seg strong" style={{ width: `${strongPct}%` }} />
-          )}
-          {learningPct > 0 && (
-            <div className="strength-seg learning" style={{ width: `${learningPct}%` }} />
-          )}
-          {weakPct > 0 && (
-            <div className="strength-seg weak" style={{ width: `${weakPct}%` }} />
-          )}
-        </div>
+        <div className="hub-actions-stack">
+          <button
+            type="button"
+            className="btn-primary"
+            onClick={() => onStartWords('review', sessionLessonId)}
+            disabled={scopedCards.length === 0}
+          >
+            <IconPlay size={16} />
+            <span>
+              {stats.dueTodayTotal > 0
+                ? `Учить слова (${stats.dueTodayTotal})`
+                : 'Открыть повторение'}
+            </span>
+          </button>
 
-        <div className="strength-legend">
-          <div className="strength-item">
-            <span className="str-dot strong" />
-            <span className="str-name">Знаю</span>
-            <span className="str-val">{strength.strongCount}</span>
-          </div>
-          <div className="strength-item">
-            <span className="str-dot learning" />
-            <span className="str-name">Учу</span>
-            <span className="str-val">{strength.learningCount}</span>
-          </div>
-          <div className="strength-item">
-            <span className="str-dot weak" />
-            <span className="str-name">Слабые</span>
-            <span className="str-val">{strength.weakCount}</span>
-          </div>
-          <div className="strength-item">
-            <span className="str-dot unseen" />
-            <span className="str-name">Новые</span>
-            <span className="str-val">{strength.newCount}</span>
-          </div>
+          <button
+            type="button"
+            className="btn-secondary"
+            onClick={() => onStartWords('all', sessionLessonId)}
+            disabled={scopedCards.length === 0}
+          >
+            Полистать все ({scopedCards.length})
+          </button>
         </div>
       </section>
 
-      {/* Searchable Dictionary */}
-      <section className="card-block" aria-label="Словарь урока">
-        <div className="card-block-head">
-          <h2 className="card-block-title">Словарь (Lernwortschatz)</h2>
-          <span className="card-block-meta">{filteredDict.length}</span>
+      {/* Unified Memory Strength + Searchable Dictionary Card */}
+      <section className="card-block" aria-label="Словарь">
+        <div className="memory-compact-block">
+          <div className="strength-bar" aria-hidden="true">
+            {strongPct > 0 && (
+              <div className="strength-seg strong" style={{ width: `${strongPct}%` }} />
+            )}
+            {learningPct > 0 && (
+              <div className="strength-seg learning" style={{ width: `${learningPct}%` }} />
+            )}
+            {weakPct > 0 && (
+              <div className="strength-seg weak" style={{ width: `${weakPct}%` }} />
+            )}
+          </div>
+          <div className="memory-inline-legend">
+            <span>
+              <i className="str-dot strong" /> {strength.strongCount} знаю
+            </span>
+            <span>
+              <i className="str-dot learning" /> {strength.learningCount} учу
+            </span>
+            <span>
+              <i className="str-dot weak" /> {strength.weakCount} слаб.
+            </span>
+            <span>
+              <i className="str-dot unseen" /> {strength.newCount} нов.
+            </span>
+          </div>
         </div>
+
+        <div className="card-divider" aria-hidden="true" />
 
         <label className="search-field">
           <IconSearch />
@@ -240,26 +253,27 @@ export function WordsHubView({
             placeholder="Найти слово (DE или RU)…"
             aria-label="Поиск по словарю"
           />
+          <span className="search-count">{filteredDict.length}</span>
         </label>
 
         <div className="chip-scroller">
           {(
             [
               ['ALL', 'Все'],
-              ['SWISS', 'Швейцария CH'],
+              ['SWISS', 'CH'],
               ['WEAK', 'Слабые'],
               ['Foto', 'История'],
-              ['A', 'Раздел A'],
-              ['B', 'Раздел B'],
-              ['C', 'Раздел C'],
-              ['D', 'Раздел D'],
-              ...(hasSectionE ? ([['E', 'Раздел E']] as [DictFilter, string][]) : []),
+              ['A', 'A'],
+              ['B', 'B'],
+              ['C', 'C'],
+              ['D', 'D'],
+              ...(hasSectionE ? ([['E', 'E']] as [DictFilter, string][]) : []),
             ] as [DictFilter, string][]
           ).map(([key, label]) => (
             <button
               key={key}
               type="button"
-              className={`filter-chip ${activeFilter === key ? 'active' : ''}`}
+              className={`filter-chip filter-chip-sm ${activeFilter === key ? 'active' : ''}`}
               onClick={() => setFilter(key)}
             >
               {label}

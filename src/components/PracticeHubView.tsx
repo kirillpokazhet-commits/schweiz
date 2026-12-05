@@ -1,33 +1,41 @@
 import { useMemo, useState } from 'react';
-import type { LessonData } from '../types/lesson';
-import { BannerArtwork, ProgressRing } from './BannerArtwork';
+import type { AppStorageState, LessonData } from '../types/lesson';
+import { ProgressRing } from './BannerArtwork';
 import {
   IconCheck,
   IconChevronRight,
   IconPlay,
-  IconPractice,
   IconReset,
   IconWarning,
 } from './Icons';
 
 interface PracticeHubViewProps {
-  lesson: LessonData;
-  completedIds: string[];
-  mistakenIds: string[];
-  onStartAllPractice: () => void;
-  onStartTopicPractice: (topicId: string) => void;
-  onStartMistakes: () => void;
-  onResetPractice: () => void;
+  lessons: LessonData[];
+  selectedLesson: LessonData;
+  storage: AppStorageState;
+  onSelectLesson: (lessonId: number) => void;
+  onStartAllPractice: (lessonId: number) => void;
+  onStartTopicPractice: (lessonId: number, topicId: string) => void;
+  onStartMistakes: (lessonId: number) => void;
+  onResetPractice: (lessonId: number) => void;
+}
+
+function getLessonPracticePct(lesson: LessonData, storage: AppStorageState): number {
+  if (lesson.practiceExercises.length === 0) return 0;
+  const doneSet = new Set(storage.lessonProgress[lesson.id]?.practiceCompletedIds ?? []);
+  const done = lesson.practiceExercises.filter((e) => doneSet.has(e.id)).length;
+  return Math.round((done / lesson.practiceExercises.length) * 100);
 }
 
 /**
- * Dedicated full Practice tab for the active lesson (>= 50 unique exercises).
- * Tracks progress strictly in percentages without exposing raw exercise counts.
+ * Minimalist Practice tab across all open lessons (equal peers, scales 1..14).
+ * Progress is strictly displayed in percentages (never raw exercise counts).
  */
 export function PracticeHubView({
-  lesson,
-  completedIds,
-  mistakenIds,
+  lessons,
+  selectedLesson,
+  storage,
+  onSelectLesson,
   onStartAllPractice,
   onStartTopicPractice,
   onStartMistakes,
@@ -35,24 +43,24 @@ export function PracticeHubView({
 }: PracticeHubViewProps) {
   const [confirmReset, setConfirmReset] = useState(false);
 
-  const completedSet = useMemo(() => new Set(completedIds), [completedIds]);
+  const prog = storage.lessonProgress[selectedLesson.id];
+  const completedSet = useMemo(
+    () => new Set(prog?.practiceCompletedIds ?? []),
+    [prog?.practiceCompletedIds]
+  );
   const validExerciseIds = useMemo(
-    () => new Set(lesson.practiceExercises.map((e) => e.id)),
-    [lesson.practiceExercises]
+    () => new Set(selectedLesson.practiceExercises.map((e) => e.id)),
+    [selectedLesson.practiceExercises]
   );
 
-  const doneCount = useMemo(
-    () => lesson.practiceExercises.filter((e) => completedSet.has(e.id)).length,
-    [lesson.practiceExercises, completedSet]
+  const totalPct = useMemo(
+    () => getLessonPracticePct(selectedLesson, storage),
+    [selectedLesson, storage]
   );
-  const totalPct =
-    lesson.practiceExercises.length > 0
-      ? Math.round((doneCount / lesson.practiceExercises.length) * 100)
-      : 0;
 
   const hasMistakes = useMemo(
-    () => mistakenIds.some((id) => validExerciseIds.has(id)),
-    [mistakenIds, validExerciseIds]
+    () => (prog?.practiceMistakenIds ?? []).some((id) => validExerciseIds.has(id)),
+    [prog?.practiceMistakenIds, validExerciseIds]
   );
 
   const handleReset = () => {
@@ -60,103 +68,121 @@ export function PracticeHubView({
       setConfirmReset(true);
       return;
     }
-    onResetPractice();
+    onResetPractice(selectedLesson.id);
     setConfirmReset(false);
   };
 
   return (
     <div className="page-stack">
-      <section className={`hero-banner accent-${lesson.accent ?? 'slate'}`}>
-        <BannerArtwork />
-        <div className="hero-banner-top">
-          <div className="hero-banner-meta">
-            <span className="hero-pill">
-              <IconPractice />
-              <span>Практика · Lektion {lesson.id}</span>
-            </span>
-          </div>
+      {/* Equal Lesson Pills (compact L8 · 18% format scales cleanly up to 14 lessons) */}
+      {lessons.length > 1 && (
+        <div className="chip-scroller" aria-label="Выбор лекции для практики">
+          {lessons.map((l) => {
+            const pct = getLessonPracticePct(l, storage);
+            const isSelected = l.id === selectedLesson.id;
+            return (
+              <button
+                key={l.id}
+                type="button"
+                className={`filter-chip ${isSelected ? 'active' : ''}`}
+                onClick={() => {
+                  setConfirmReset(false);
+                  onSelectLesson(l.id);
+                }}
+              >
+                L{l.id} · {pct}%
+              </button>
+            );
+          })}
+        </div>
+      )}
 
-          <div className="hero-banner-row">
-            <div className="hero-banner-titles">
-              <h1 className="hero-title">{lesson.titleDe}</h1>
-              <p className="hero-subtitle">
-                Полная отработка всей лекции без клавиатуры. Во время практики доступна шпаргалка «?».
-              </p>
-            </div>
-            <ProgressRing percent={totalPct} size={62} strokeWidth={5.5} darkBg />
+      {/* Calm Minimalist Practice Summary Card */}
+      <section className="card-block" aria-label="Практика лекции">
+        <div className="practice-head-row">
+          <div className="practice-head-texts">
+            <span className="quiet-kicker">
+              Lektion {selectedLesson.id} · {selectedLesson.level}
+            </span>
+            <h1 className="hub-card-title">{selectedLesson.titleDe}</h1>
+            <p className="hub-card-sub">{selectedLesson.titleRu}</p>
           </div>
+          <ProgressRing percent={totalPct} size={56} strokeWidth={5} />
         </div>
 
-        <button type="button" className="hero-cta-btn" onClick={onStartAllPractice}>
-          <span className="hero-cta-main">
-            <IconPlay size={16} />
-            <span>
-              {totalPct === 0
-                ? 'Начать практику'
-                : totalPct < 100
-                  ? 'Продолжить практику'
-                  : 'Пройти практику заново'}
-            </span>
+        <button
+          type="button"
+          className="btn-primary"
+          onClick={() => onStartAllPractice(selectedLesson.id)}
+        >
+          <IconPlay size={16} />
+          <span>
+            {totalPct === 0
+              ? 'Начать практику'
+              : totalPct < 100
+                ? `Продолжить практику (${totalPct}%)`
+                : 'Пройти практику заново'}
           </span>
-          <span className="hero-cta-time">{totalPct}%</span>
         </button>
+
+        <p className="quiet-footnote">
+          Без клавиатуры · шпаргалка «?» открывается внутри заданий
+        </p>
       </section>
 
       {hasMistakes && (
-        <button type="button" className="mistake-banner-btn" onClick={onStartMistakes}>
+        <button
+          type="button"
+          className="mistake-banner-btn"
+          onClick={() => onStartMistakes(selectedLesson.id)}
+        >
           <span className="task-check err">
             <IconWarning />
           </span>
           <span className="task-body">
             <span className="task-title">Работа над ошибками</span>
-            <span className="task-sub">Отработать задания, в которых были промахи</span>
+            <span className="task-sub">Отработать задания с промахами</span>
           </span>
           <IconChevronRight />
         </button>
       )}
 
-      <section className="path-section" aria-label="Темы практики">
-        <div className="section-header-row">
-          <h2 className="section-title">Темы лекции {lesson.id}</h2>
-        </div>
+      {/* Grouped Minimalist Topic List with Thin Hairline Dividers (strictly %) */}
+      <section className="grouped-list-card" aria-label="Темы практики">
+        {selectedLesson.practiceTopics.map((topic) => {
+          const items = selectedLesson.practiceExercises.filter(
+            (ex) => ex.practiceTopicId === topic.id
+          );
+          const done = items.filter((ex) => completedSet.has(ex.id)).length;
+          const pct = items.length > 0 ? Math.round((done / items.length) * 100) : 0;
+          const isComplete = pct === 100;
 
-        <div className="practice-topic-list">
-          {lesson.practiceTopics.map((topic) => {
-            const items = lesson.practiceExercises.filter(
-              (ex) => ex.practiceTopicId === topic.id
-            );
-            const done = items.filter((ex) => completedSet.has(ex.id)).length;
-            const pct = items.length > 0 ? Math.round((done / items.length) * 100) : 0;
-            const isComplete = pct === 100;
-
-            return (
-              <button
-                key={topic.id}
-                type="button"
-                className={`practice-topic-card ${isComplete ? 'complete' : ''}`}
-                onClick={() => onStartTopicPractice(topic.id)}
-              >
-                <div className="practice-topic-body">
-                  <div className="practice-topic-top">
-                    <span className={`path-badge ${isComplete ? 'done' : ''}`}>
-                      {isComplete && <IconCheck size={12} />}
-                      <span>{topic.badge}</span>
-                    </span>
-                    <span className={`practice-pct-label ${isComplete ? 'done' : ''}`}>
-                      {pct}%
-                    </span>
-                  </div>
-                  <div className="path-card-title">{topic.title}</div>
-                  <div className="path-card-sub">{topic.subtitle}</div>
-                  <div className="progress-track practice-topic-track">
-                    <div className="progress-fill" style={{ width: `${pct}%` }} />
-                  </div>
+          return (
+            <button
+              key={topic.id}
+              type="button"
+              className="grouped-topic-row"
+              onClick={() => onStartTopicPractice(selectedLesson.id, topic.id)}
+            >
+              <div className="grouped-topic-body">
+                <div className="practice-topic-top">
+                  <span className={`path-badge ${isComplete ? 'done' : ''}`}>
+                    {isComplete && <IconCheck size={12} />}
+                    <span>{topic.badge}</span>
+                  </span>
+                  <span className={`practice-pct-label ${isComplete ? 'done' : ''}`}>
+                    {pct}%
+                  </span>
                 </div>
-                <IconChevronRight />
-              </button>
-            );
-          })}
-        </div>
+                <div className="grouped-topic-title">{topic.title}</div>
+                <div className="progress-track grouped-topic-track">
+                  <div className="progress-fill" style={{ width: `${pct}%` }} />
+                </div>
+              </div>
+              <IconChevronRight />
+            </button>
+          );
+        })}
       </section>
 
       {totalPct > 0 && (
@@ -171,7 +197,7 @@ export function PracticeHubView({
             <span>
               {confirmReset
                 ? 'Нажми ещё раз, чтобы сбросить на 0%'
-                : 'Сбросить прогресс практики'}
+                : `Сбросить практику Lektion ${selectedLesson.id}`}
             </span>
           </button>
         </div>

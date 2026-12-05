@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { CourseView } from './components/CourseView';
 import { FlashcardSessionView } from './components/FlashcardSessionView';
 import { GlobalShell } from './components/GlobalShell';
 import { HomeView } from './components/HomeView';
+import { LessonView } from './components/LessonView';
 import { PracticeHubView } from './components/PracticeHubView';
 import { SettingsSheet } from './components/SettingsSheet';
 import { StepRunnerView } from './components/StepRunnerView';
@@ -115,9 +115,14 @@ export function App() {
     };
   }, []);
 
-  const globalCards = useMemo(
-    () => collectGlobalCards(Object.values(availableLessons)),
+  const sortedAvailableLessons = useMemo(
+    () => Object.values(availableLessons).sort((a, b) => a.id - b.id),
     [availableLessons]
+  );
+
+  const globalCards = useMemo(
+    () => collectGlobalCards(sortedAvailableLessons),
+    [sortedAvailableLessons]
   );
 
   const introducedTodayIds = useMemo(() => {
@@ -143,15 +148,20 @@ export function App() {
     if (availableLessons[storage.activeLessonId]) {
       return availableLessons[storage.activeLessonId];
     }
-    const list = Object.values(availableLessons).sort((a, b) => a.id - b.id);
-    return list[0];
-  }, [availableLessons, storage.activeLessonId]);
+    return sortedAvailableLessons[0];
+  }, [availableLessons, storage.activeLessonId, sortedAvailableLessons]);
 
   const go = (next: AppRoute, replace = false) => {
     stopSpeaking();
     navigateToRoute(next, { replace });
     setRoute(next);
     window.scrollTo({ top: 0 });
+  };
+
+  const rememberLesson = (lessonId: number) => {
+    setStorage((prev) =>
+      prev.activeLessonId === lessonId ? prev : setActiveLesson(prev, lessonId)
+    );
   };
 
   const handleGoHome = () => {
@@ -162,16 +172,26 @@ export function App() {
     go({ view: 'tab', tab });
   };
 
-  const handleReviewCard = (cardId: string, nextState: SrsState, wasNew: boolean) => {
-    setStorage((prev) => updateCardSrs(prev, cardId, nextState, wasNew));
+  const handleOpenLesson = (lessonId: number) => {
+    rememberLesson(lessonId);
+    go({ view: 'lesson', lessonId });
+  };
+
+  const handleOpenPracticeTab = (lessonId: number) => {
+    rememberLesson(lessonId);
+    go({ view: 'tab', tab: 'practice', lessonId });
+  };
+
+  const handleReviewCard = (cardId: string, nextState: SrsState, isNewCard: boolean) => {
+    setStorage((prev) => updateCardSrs(prev, cardId, nextState, isNewCard));
   };
 
   const handleResetCards = (cardIds: string[]) => {
     setStorage((prev) => resetCardsSrs(prev, cardIds));
   };
 
-  const handleUpdateSettings = (patch: Partial<AppSettings>) => {
-    setStorage((prev) => updateSettings(prev, patch));
+  const handleUpdateSettings = (partial: Partial<AppSettings>) => {
+    setStorage((prev) => updateSettings(prev, partial));
   };
 
   if (error) {
@@ -182,7 +202,7 @@ export function App() {
             <strong>Ошибка загрузки:</strong> {error}
             <div style={{ marginTop: 16 }}>
               <button type="button" className="btn-primary" onClick={() => void loadData(true)}>
-                Повторить загрузку
+                Повторить
               </button>
             </div>
           </div>
@@ -195,13 +215,13 @@ export function App() {
     return (
       <div className="app-shell">
         <main className="main-scroll">
-          <div className="loading-card">Загружаем курс Schritte A1.2…</div>
+          <div className="loading-card">Загружаем Schritte PLUS NEU A1…</div>
         </main>
       </div>
     );
   }
 
-  // --- FOCUS SESSIONS (NO bottom tabbar) ---
+  // --- LEVEL 3: FOCUS SESSIONS (No bottom tabbar, distraction-free) ---
   if (route.view === 'step') {
     const lesson = availableLessons[route.lessonId] ?? activeLesson;
     const step = lesson.steps.find((s) => s.id === route.stepId) ?? lesson.steps[0];
@@ -212,9 +232,9 @@ export function App() {
           lesson={lesson}
           mode="step"
           step={step}
-          onClose={() => go({ view: 'tab', tab: 'home' })}
-          onCompleteExercise={(exId, opts) =>
-            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId, opts))
+          onClose={() => go({ view: 'lesson', lessonId: lesson.id })}
+          onCompleteExercise={(exId) =>
+            setStorage((prev) => markExerciseCompleted(prev, lesson.id, exId))
           }
           onMistakeExercise={(exId) =>
             setStorage((prev) => markExerciseMistake(prev, lesson.id, exId))
@@ -222,9 +242,7 @@ export function App() {
           onCompleteStep={(stepId) =>
             setStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
           }
-          onStartNextStep={(nextStepId) =>
-            go({ view: 'step', lessonId: lesson.id, stepId: nextStepId }, true)
-          }
+          onStartNextStep={(nextId) => go({ view: 'step', lessonId: lesson.id, stepId: nextId })}
         />
       </div>
     );
@@ -243,7 +261,7 @@ export function App() {
           practiceTopicId={route.topicId}
           practiceCompletedIds={prog?.practiceCompletedIds ?? []}
           practiceMistakenIds={prog?.practiceMistakenIds ?? []}
-          onClose={() => go({ view: 'tab', tab: 'practice' })}
+          onClose={() => go({ view: 'tab', tab: 'practice', lessonId: lesson.id })}
           onCompleteExercise={(exId, opts) =>
             setStorage((prev) => markPracticeCompleted(prev, lesson.id, exId, opts))
           }
@@ -278,9 +296,33 @@ export function App() {
     );
   }
 
-  // --- PRIMARY 4-TAB SHELL (Главная / Курс / Слова / Практика) ---
+  // --- LEVEL 2: INSIDE A LESSON (Back button to Home, no bottom tabbar) ---
+  if (route.view === 'lesson') {
+    const lesson = availableLessons[route.lessonId] ?? activeLesson;
+    return (
+      <div className="app-shell">
+        <LessonView
+          lesson={lesson}
+          storage={storage}
+          onBack={handleGoHome}
+          onStartStep={(stepId) => {
+            rememberLesson(lesson.id);
+            go({ view: 'step', lessonId: lesson.id, stepId });
+          }}
+          onOpenPractice={() => handleOpenPracticeTab(lesson.id)}
+          onOpenLessonWords={() => {
+            rememberLesson(lesson.id);
+            go({ view: 'words-session', mode: 'review', lessonId: lesson.id });
+          }}
+        />
+      </div>
+    );
+  }
+
+  // --- LEVEL 1: PRIMARY 3-TAB SHELL (Главная / Слова / Практика) ---
   const activeTab: PrimaryTab = route.tab;
-  const activeProg = storage.lessonProgress[activeLesson.id];
+  const practiceLesson =
+    (route.lessonId && availableLessons[route.lessonId]) || activeLesson;
 
   return (
     <div className="app-shell">
@@ -295,40 +337,25 @@ export function App() {
       >
         {activeTab === 'home' && (
           <HomeView
-            lesson={activeLesson}
-            failedLessonIds={failedLessonIds}
-            globalCards={globalCards}
-            storage={storage}
-            introducedTodayIds={introducedTodayIds}
-            dayTick={dayTick}
-            onStartStep={(lessonId, stepId) => go({ view: 'step', lessonId, stepId })}
-            onOpenPractice={() => go({ view: 'tab', tab: 'practice' })}
-            onStartWordsRound={() => go({ view: 'words-session', mode: 'review' })}
-            onOpenCourse={() => go({ view: 'tab', tab: 'course' })}
-            onRetryLoad={() => void loadData(true)}
-          />
-        )}
-
-        {activeTab === 'course' && (
-          <CourseView
             index={index}
             availableLessons={availableLessons}
+            activeLesson={activeLesson}
+            failedLessonIds={failedLessonIds}
             storage={storage}
-            onSelectLesson={(lessonId) => {
-              setStorage((prev) => setActiveLesson(prev, lessonId));
-              go({ view: 'tab', tab: 'home' });
+            dayTick={dayTick}
+            onOpenLesson={handleOpenLesson}
+            onStartStep={(lessonId, stepId) => {
+              rememberLesson(lessonId);
+              go({ view: 'step', lessonId, stepId });
             }}
-            onOpenPractice={(lessonId) => {
-              setStorage((prev) => setActiveLesson(prev, lessonId));
-              go({ view: 'tab', tab: 'practice' });
-            }}
+            onOpenPractice={handleOpenPracticeTab}
+            onRetryLoad={() => void loadData(true)}
           />
         )}
 
         {activeTab === 'words' && (
           <WordsHubView
             globalCards={globalCards}
-            activeLessonId={activeLesson.id}
             srsCards={storage.srsCards}
             introducedTodayIds={introducedTodayIds}
             settings={storage.settings}
@@ -339,20 +366,27 @@ export function App() {
 
         {activeTab === 'practice' && (
           <PracticeHubView
-            lesson={activeLesson}
-            completedIds={activeProg?.practiceCompletedIds ?? []}
-            mistakenIds={activeProg?.practiceMistakenIds ?? []}
-            onStartAllPractice={() =>
-              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'all' })
-            }
-            onStartTopicPractice={(topicId) =>
-              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'all', topicId })
-            }
-            onStartMistakes={() =>
-              go({ view: 'practice-session', lessonId: activeLesson.id, mode: 'mistakes' })
-            }
-            onResetPractice={() =>
-              setStorage((prev) => resetPracticeProgress(prev, activeLesson.id))
+            lessons={sortedAvailableLessons}
+            selectedLesson={practiceLesson}
+            storage={storage}
+            onSelectLesson={(lessonId) => {
+              rememberLesson(lessonId);
+              go({ view: 'tab', tab: 'practice', lessonId }, true);
+            }}
+            onStartAllPractice={(lessonId) => {
+              rememberLesson(lessonId);
+              go({ view: 'practice-session', lessonId, mode: 'all' });
+            }}
+            onStartTopicPractice={(lessonId, topicId) => {
+              rememberLesson(lessonId);
+              go({ view: 'practice-session', lessonId, mode: 'all', topicId });
+            }}
+            onStartMistakes={(lessonId) => {
+              rememberLesson(lessonId);
+              go({ view: 'practice-session', lessonId, mode: 'mistakes' });
+            }}
+            onResetPractice={(lessonId) =>
+              setStorage((prev) => resetPracticeProgress(prev, lessonId))
             }
           />
         )}

@@ -74,10 +74,10 @@ export default defineConfig({
       injectRegister: false,
       manifestFilename: 'manifest.webmanifest',
       manifest: {
-        name: 'Schritte PLUS NEU A1.2 (Schweiz)',
-        short_name: 'Schritte A1.2',
+        name: 'Schritte PLUS NEU A1 (Schweiz)',
+        short_name: 'Schritte A1',
         description:
-          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1.2 (Schweiz): подробная теория простым языком, практика по темам и умное повторение слов.',
+          'Мобильный тренажёр по учебнику Schritte PLUS NEU A1 (Schweiz): подробная теория простым языком, практика по темам и умное повторение слов.',
         lang: 'ru',
         start_url: './',
         scope: './',
