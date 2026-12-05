@@ -14,17 +14,19 @@ import {
 
 interface WordsHubViewProps {
   globalCards: GlobalFlashcard[];
+  activeLessonId: number;
   srsCards: Record<string, SrsState>;
   introducedTodayIds: string[];
   settings: AppSettings;
   dayTick: number;
-  onStartWords: (mode: 'review' | 'all') => void;
+  onStartWords: (mode: 'review' | 'all', lessonId?: number) => void;
 }
 
-type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | 'Foto' | 'A' | 'B' | 'C' | 'D';
+type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | 'Foto' | 'A' | 'B' | 'C' | 'D' | 'E';
 
 export function WordsHubView({
   globalCards,
+  activeLessonId,
   srsCards,
   introducedTodayIds,
   settings,
@@ -33,33 +35,60 @@ export function WordsHubView({
 }: WordsHubViewProps) {
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<DictFilter>('ALL');
+  const [lessonScope, setLessonScope] = useState<'ALL' | number>(activeLessonId);
   const canSpeak = isSpeechSupported();
+
+  const availableLessonIds = useMemo(() => {
+    const ids = new Set<number>();
+    for (const c of globalCards) ids.add(c.lessonId);
+    return [...ids].sort((a, b) => a - b);
+  }, [globalCards]);
+
+  const effectiveScope =
+    lessonScope !== 'ALL' && !availableLessonIds.includes(lessonScope) ? 'ALL' : lessonScope;
+
+  const scopedCards = useMemo(() => {
+    if (effectiveScope === 'ALL') return globalCards;
+    return globalCards.filter((c) => c.lessonId === effectiveScope);
+  }, [globalCards, effectiveScope]);
+
+  const hasSectionE = useMemo(
+    () => scopedCards.some((c) => c.section === 'E'),
+    [scopedCards]
+  );
 
   const stats = useMemo(
     () =>
-      computeDeckStats(globalCards, srsCards, {
+      computeDeckStats(scopedCards, srsCards, {
         dailyNewLimit: settings.dailyNewLimit,
         introducedTodayIds,
       }),
-    [globalCards, srsCards, settings.dailyNewLimit, introducedTodayIds, dayTick]
+    [scopedCards, srsCards, settings.dailyNewLimit, introducedTodayIds, dayTick]
   );
 
   const strength = useMemo(
-    () => computeStrengthStats(globalCards, srsCards),
-    [globalCards, srsCards]
+    () => computeStrengthStats(scopedCards, srsCards),
+    [scopedCards, srsCards]
   );
+
+  const activeFilter: DictFilter = filter === 'E' && !hasSectionE ? 'ALL' : filter;
 
   const filteredDict = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return globalCards.filter((card) => {
-      if (filter === 'SWISS' && !card.isSwiss) return false;
-      if (filter === 'WEAK') {
+    return scopedCards.filter((card) => {
+      if (activeFilter === 'SWISS' && !card.isSwiss) return false;
+      if (activeFilter === 'WEAK') {
         const st = srsCards[card.id];
         if (!st || st.reps > 0) return false;
       }
       if (
-        (filter === 'Foto' || filter === 'A' || filter === 'B' || filter === 'C' || filter === 'D') &&
-        card.section !== filter
+        (activeFilter === 'Foto' ||
+          activeFilter === 'A' ||
+          activeFilter === 'B' ||
+          activeFilter === 'C' ||
+          activeFilter === 'D' ||
+          activeFilter === 'E') &&
+        card.section !== activeFilter
       ) {
         return false;
       }
@@ -69,7 +98,7 @@ export function WordsHubView({
         card.translationRu.toLowerCase().includes(q)
       );
     });
-  }, [globalCards, srsCards, filter, query]);
+  }, [scopedCards, srsCards, activeFilter, query]);
 
   const totalSafe = Math.max(1, strength.total);
   const strongPct = (strength.strongCount / totalSafe) * 100;
@@ -101,8 +130,10 @@ export function WordsHubView({
           <button
             type="button"
             className="hero-cta-btn"
-            onClick={() => onStartWords('review')}
-            disabled={globalCards.length === 0}
+            onClick={() =>
+              onStartWords('review', effectiveScope === 'ALL' ? undefined : effectiveScope)
+            }
+            disabled={scopedCards.length === 0}
           >
             <span className="hero-cta-main">
               <IconPlay size={16} />
@@ -118,13 +149,37 @@ export function WordsHubView({
           <button
             type="button"
             className="hero-secondary-btn"
-            onClick={() => onStartWords('all')}
-            disabled={globalCards.length === 0}
+            onClick={() =>
+              onStartWords('all', effectiveScope === 'ALL' ? undefined : effectiveScope)
+            }
+            disabled={scopedCards.length === 0}
           >
-            Свободно полистать все ({globalCards.length})
+            Свободно полистать все ({scopedCards.length})
           </button>
         </div>
       </section>
+
+      {availableLessonIds.length > 1 && (
+        <div className="chip-scroller" aria-label="Фильтр по лекции">
+          <button
+            type="button"
+            className={`filter-chip ${effectiveScope === 'ALL' ? 'active' : ''}`}
+            onClick={() => setLessonScope('ALL')}
+          >
+            Все лекции ({globalCards.length})
+          </button>
+          {availableLessonIds.map((lid) => (
+            <button
+              key={lid}
+              type="button"
+              className={`filter-chip ${effectiveScope === lid ? 'active' : ''}`}
+              onClick={() => setLessonScope(lid)}
+            >
+              Lektion {lid}
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* Memory Strength Card */}
       <section className="card-block" aria-label="Прочность памяти">
@@ -198,12 +253,13 @@ export function WordsHubView({
               ['B', 'Раздел B'],
               ['C', 'Раздел C'],
               ['D', 'Раздел D'],
+              ...(hasSectionE ? ([['E', 'Раздел E']] as [DictFilter, string][]) : []),
             ] as [DictFilter, string][]
           ).map(([key, label]) => (
             <button
               key={key}
               type="button"
-              className={`filter-chip ${filter === key ? 'active' : ''}`}
+              className={`filter-chip ${activeFilter === key ? 'active' : ''}`}
               onClick={() => setFilter(key)}
             >
               {label}

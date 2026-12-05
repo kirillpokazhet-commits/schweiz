@@ -328,11 +328,12 @@ export function App() {
         {activeTab === 'words' && (
           <WordsHubView
             globalCards={globalCards}
+            activeLessonId={activeLesson.id}
             srsCards={storage.srsCards}
             introducedTodayIds={introducedTodayIds}
             settings={storage.settings}
             dayTick={dayTick}
-            onStartWords={(mode) => go({ view: 'words-session', mode })}
+            onStartWords={(mode, lessonId) => go({ view: 'words-session', mode, lessonId })}
           />
         )}
 
