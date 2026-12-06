@@ -150,7 +150,9 @@ assert.ok(state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
 assert.ok(!state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
 
 // Verify settings updates, backup timestamp, and targeted resets preserve user settings
+assert.equal(state.settings.speechEngine, 'swiss', 'Default speechEngine must be swiss (Leni)');
 state = updateSettings(state, {
+  speechEngine: 'system',
   speechLang: 'de-DE',
   speechRate: 0.7,
   cardDirection: 'mixed',
@@ -158,6 +160,7 @@ state = updateSettings(state, {
   dayCutoffHour: 5,
   colorizeArticles: false,
 });
+assert.equal(state.settings.speechEngine, 'system');
 assert.equal(state.settings.speechLang, 'de-DE');
 assert.equal(state.settings.speechRate, 0.7);
 assert.equal(state.settings.cardDirection, 'mixed');
@@ -253,6 +256,22 @@ assert.ok(
 assert.ok(
   swContent.includes('photos/swiss-oeschinensee.jpg'),
   'Workbox sw.js must precache photos/swiss-oeschinensee.jpg'
+);
+assert.ok(
+  fs.existsSync(path.join(distDir, 'audio/leni/manifest.json')),
+  'Missing audio/leni/manifest.json in dist/'
+);
+assert.ok(
+  swContent.includes('audio/leni/manifest.json'),
+  'Workbox sw.js must precache audio/leni/manifest.json'
+);
+assert.ok(
+  swContent.includes('swiss-audio-leni-v1'),
+  'Workbox sw.js must configure runtime CacheFirst caching for Swiss MP3 audio'
+);
+assert.ok(
+  !precacheUrls.some((u) => u.endsWith('.mp3')),
+  'MP3 audio files must be runtime-cached, not bloated into Workbox precache'
 );
 
 const index = JSON.parse(

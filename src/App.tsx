@@ -120,11 +120,13 @@ export function App() {
   // Sync active speech synthesis settings globally across all screens
   useEffect(() => {
     configureSpeech({
+      speechEngine: storage.settings.speechEngine,
       speechLang: storage.settings.speechLang,
       speechVoiceURI: storage.settings.speechVoiceURI,
       speechRate: storage.settings.speechRate,
     });
   }, [
+    storage.settings.speechEngine,
     storage.settings.speechLang,
     storage.settings.speechVoiceURI,
     storage.settings.speechRate,

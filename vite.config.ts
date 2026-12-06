@@ -114,6 +114,22 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         navigateFallback: 'index.html',
+        runtimeCaching: [
+          {
+            urlPattern: /\/audio\/.+\.mp3$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'swiss-audio-leni-v1',
+              expiration: {
+                maxEntries: 4000,
+                maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+        ],
       },
     }),
   ],

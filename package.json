@@ -8,6 +8,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "validate-data": "node scripts/validate-data.mjs",
+    "generate-audio": "node scripts/generate-audio.mjs",
     "verify": "node scripts/verify-app.mjs",
     "check": "npm run validate-data && npm run build && npm run verify",
     "deploy": "node scripts/deploy-gh-pages.mjs"
@@ -22,6 +23,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
+    "msedge-tts": "^2.1.1",
     "typescript": "^5.7.2",
     "vite": "^6.0.11",
     "vite-plugin-pwa": "^2.0.0"

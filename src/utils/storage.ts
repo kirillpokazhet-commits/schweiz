@@ -5,6 +5,7 @@ import type {
   DayActivity,
   DayCutoffHour,
   LessonProgress,
+  SpeechEngine,
   SpeechLangPref,
   SpeechRate,
   SrsState,
@@ -25,6 +26,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   cardDirection: 'de-ru',
   hideArticleOnFront: false,
   colorizeArticles: true,
+  speechEngine: 'swiss',
   speechLang: 'auto',
   speechVoiceURI: null,
   speechRate: 0.92,
@@ -110,6 +112,7 @@ function sanitizeSettings(raw: unknown): AppSettings {
     typeof r.colorizeArticles === 'boolean'
       ? r.colorizeArticles
       : DEFAULT_SETTINGS.colorizeArticles;
+  const speechEngine: SpeechEngine = r.speechEngine === 'system' ? 'system' : 'swiss';
   const speechLang: SpeechLangPref =
     r.speechLang === 'de-CH' || r.speechLang === 'de-DE' || r.speechLang === 'de-AT'
       ? r.speechLang
@@ -131,6 +134,7 @@ function sanitizeSettings(raw: unknown): AppSettings {
     cardDirection,
     hideArticleOnFront,
     colorizeArticles,
+    speechEngine,
     speechLang,
     speechVoiceURI,
     speechRate,

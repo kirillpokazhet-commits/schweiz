@@ -1,4 +1,5 @@
-import type { Article, SpeechLangPref, SpeechRate } from '../types/lesson';
+import type { Article, SpeechEngine, SpeechLangPref, SpeechRate } from '../types/lesson';
+import { hashSpeechText, normalizeSpeechText } from './speechHash';
 
 export interface GermanVoiceOption {
   voiceURI: string;
@@ -8,16 +9,44 @@ export interface GermanVoiceOption {
 }
 
 interface SpeechConfig {
+  speechEngine: SpeechEngine;
   speechLang: SpeechLangPref;
   speechVoiceURI: string | null;
   speechRate: SpeechRate;
 }
 
 let activeConfig: SpeechConfig = {
+  speechEngine: 'swiss',
   speechLang: 'auto',
   speechVoiceURI: null,
   speechRate: 0.92,
 };
+
+const AUDIO_BASE_PATH = './audio/leni/';
+let knownSwissHashes: Set<string> | null = null;
+let manifestLoadStarted = false;
+
+let activeAudio: HTMLAudioElement | null = null;
+let playbackToken = 0;
+
+function ensureAudioManifestLoaded(): void {
+  if (manifestLoadStarted || typeof window === 'undefined' || typeof fetch !== 'function') {
+    return;
+  }
+  manifestLoadStarted = true;
+  fetch(`${AUDIO_BASE_PATH}manifest.json`)
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data: { hashes?: unknown } | null) => {
+      if (data && Array.isArray(data.hashes)) {
+        knownSwissHashes = new Set(
+          data.hashes.filter((h): h is string => typeof h === 'string')
+        );
+      }
+    })
+    .catch(() => {
+      // Offline or missing manifest: speech engine still tries MP3 and falls back on error
+    });
+}
 
 const voiceListeners = new Set<() => void>();
 
@@ -38,12 +67,22 @@ if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
   }
 }
 
-export function isSpeechSupported(): boolean {
+export function isSystemSpeechSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window;
+}
+
+export function isSpeechSupported(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    (typeof Audio !== 'undefined' || 'speechSynthesis' in window)
+  );
 }
 
 export function configureSpeech(patch: Partial<SpeechConfig>): void {
   activeConfig = { ...activeConfig, ...patch };
+  if (activeConfig.speechEngine === 'swiss') {
+    ensureAudioManifestLoaded();
+  }
 }
 
 export function subscribeVoicesChanged(cb: () => void): () => void {
@@ -66,7 +105,7 @@ function langSortRank(lang: string): number {
  * Returns all German system voices sorted by CH → DE → AT → other, then by name.
  */
 export function getGermanVoices(): GermanVoiceOption[] {
-  if (!isSpeechSupported()) return [];
+  if (!isSystemSpeechSupported()) return [];
   const voices = window.speechSynthesis.getVoices();
   if (!voices.length) return [];
 
@@ -99,7 +138,7 @@ function resolveVoice(
   prefLang: SpeechLangPref,
   prefVoiceURI: string | null
 ): { voice: SpeechSynthesisVoice | null; lang: string } {
-  if (!isSpeechSupported()) {
+  if (!isSystemSpeechSupported()) {
     return { voice: null, lang: prefLang === 'auto' ? 'de-CH' : prefLang };
   }
 
@@ -152,37 +191,36 @@ export function formatCardSpeechText(article: Article | null | undefined, word: 
 
 export interface SpeakOptions {
   onEnd?: () => void;
+  engine?: SpeechEngine;
   rate?: SpeechRate;
   lang?: SpeechLangPref;
   voiceURI?: string | null;
 }
 
-/**
- * Pronounces German text using Web Speech API, honoring active user voice/lang/rate settings.
- */
-export function speakGerman(
-  rawText: string,
-  optionsOrOnEnd?: SpeakOptions | (() => void)
+function stopActiveAudio(): void {
+  if (!activeAudio) return;
+  try {
+    activeAudio.onended = null;
+    activeAudio.onerror = null;
+    activeAudio.pause();
+    activeAudio.currentTime = 0;
+  } catch {
+    // Ignore audio stop errors
+  }
+}
+
+function speakViaSystem(
+  cleanText: string,
+  prefLang: SpeechLangPref,
+  prefVoiceURI: string | null,
+  rate: SpeechRate,
+  token: number,
+  onEnd?: () => void
 ): void {
-  if (!isSpeechSupported()) return;
-
-  const opts: SpeakOptions =
-    typeof optionsOrOnEnd === 'function' ? { onEnd: optionsOrOnEnd } : (optionsOrOnEnd ?? {});
-
-  const cleanText = rawText
-    .replace(/\u200B/g, '')
-    .replace(/\*\*|\*/g, '')
-    .replace(/[«»]/g, '')
-    .replace(/_{2,}/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-  if (!cleanText) return;
-
-  const prefLang = opts.lang ?? activeConfig.speechLang;
-  const prefVoiceURI =
-    opts.voiceURI !== undefined ? opts.voiceURI : activeConfig.speechVoiceURI;
-  const rate = opts.rate ?? activeConfig.speechRate;
+  if (!isSystemSpeechSupported()) {
+    if (token === playbackToken) onEnd?.();
+    return;
+  }
 
   try {
     window.speechSynthesis.cancel();
@@ -193,21 +231,102 @@ export function speakGerman(
     }
     utterance.lang = lang;
     utterance.rate = rate;
-    if (opts.onEnd) {
-      utterance.onend = opts.onEnd;
-      utterance.onerror = opts.onEnd;
+    if (onEnd) {
+      const done = () => {
+        if (token === playbackToken) onEnd();
+      };
+      utterance.onend = done;
+      utterance.onerror = done;
     }
     window.speechSynthesis.speak(utterance);
   } catch {
-    opts.onEnd?.();
+    if (token === playbackToken) onEnd?.();
   }
 }
 
-export function stopSpeaking(): void {
+/**
+ * Pronounces German text using bundled Swiss neural audio (de-CH-LeniNeural) by default,
+ * with automatic fallback to Web Speech API when offline/uncached or when system voice is selected.
+ */
+export function speakGerman(
+  rawText: string,
+  optionsOrOnEnd?: SpeakOptions | (() => void)
+): void {
   if (!isSpeechSupported()) return;
-  try {
-    window.speechSynthesis.cancel();
-  } catch {
-    // Ignore
+
+  const opts: SpeakOptions =
+    typeof optionsOrOnEnd === 'function' ? { onEnd: optionsOrOnEnd } : (optionsOrOnEnd ?? {});
+
+  const cleanText = normalizeSpeechText(rawText);
+  if (!cleanText) return;
+
+  const engine = opts.engine ?? activeConfig.speechEngine;
+  const prefLang = opts.lang ?? activeConfig.speechLang;
+  const prefVoiceURI =
+    opts.voiceURI !== undefined ? opts.voiceURI : activeConfig.speechVoiceURI;
+  const rate = opts.rate ?? activeConfig.speechRate;
+
+  const token = ++playbackToken;
+  stopActiveAudio();
+  if (isSystemSpeechSupported()) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // Ignore
+    }
+  }
+
+  if (engine === 'swiss' && typeof Audio !== 'undefined') {
+    ensureAudioManifestLoaded();
+    const hash = hashSpeechText(cleanText);
+
+    // If manifest is loaded and doesn't contain this text, fall back immediately without a 404
+    if (knownSwissHashes && !knownSwissHashes.has(hash)) {
+      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+      return;
+    }
+
+    const audio = activeAudio ?? new Audio();
+    activeAudio = audio;
+
+    let settled = false;
+    const fallbackToSystem = () => {
+      if (settled || token !== playbackToken) return;
+      settled = true;
+      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+    };
+
+    audio.onended = () => {
+      if (settled || token !== playbackToken) return;
+      settled = true;
+      opts.onEnd?.();
+    };
+    audio.onerror = fallbackToSystem;
+
+    audio.src = `${AUDIO_BASE_PATH}${hash}.mp3`;
+    audio.playbackRate = rate;
+    if ('preservesPitch' in audio) {
+      audio.preservesPitch = true;
+    }
+
+    const playPromise = audio.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(fallbackToSystem);
+    }
+    return;
+  }
+
+  speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+}
+
+export function stopSpeaking(): void {
+  playbackToken++;
+  stopActiveAudio();
+  if (isSystemSpeechSupported()) {
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // Ignore
+    }
   }
 }

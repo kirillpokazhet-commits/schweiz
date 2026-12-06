@@ -5,6 +5,7 @@ import type {
   CardDirection,
   DayCutoffHour,
   LessonData,
+  SpeechEngine,
   SpeechLangPref,
   SpeechRate,
 } from '../types/lesson';
@@ -12,6 +13,7 @@ import {
   getGermanVoices,
   type GermanVoiceOption,
   isSpeechSupported,
+  isSystemSpeechSupported,
   speakGerman,
   stopSpeaking,
   subscribeVoicesChanged,
@@ -37,6 +39,11 @@ interface SettingsSheetProps {
 }
 
 const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
+
+const SPEECH_ENGINE_OPTIONS: { value: SpeechEngine; label: string }[] = [
+  { value: 'swiss', label: 'Швейцарский (Leni)' },
+  { value: 'system', label: 'Голос устройства' },
+];
 
 const SPEECH_LANG_OPTIONS: { value: SpeechLangPref; label: string; sample: string }[] = [
   { value: 'auto', label: 'Авто', sample: 'Grüezi! Ich wohne in der Schweiz.' },
@@ -102,6 +109,7 @@ export function SettingsSheet({
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const canSpeak = isSpeechSupported();
+  const canSystemSpeak = isSystemSpeechSupported();
   const { settings } = storage;
 
   useEffect(() => {
@@ -116,12 +124,12 @@ export function SettingsSheet({
   }, [onClose]);
 
   useEffect(() => {
-    if (!canSpeak) return;
+    if (!canSystemSpeak) return;
     setVoices(getGermanVoices());
     return subscribeVoicesChanged(() => {
       setVoices(getGermanVoices());
     });
-  }, [canSpeak]);
+  }, [canSystemSpeak]);
 
   const hasAnyProgress = useMemo(() => {
     if (Object.keys(storage.srsCards).length > 0) return true;
@@ -141,11 +149,14 @@ export function SettingsSheet({
     hasAnyProgress && (backupAgeDays === null || backupAgeDays >= 14);
 
   const sampleText =
-    SPEECH_LANG_OPTIONS.find((o) => o.value === settings.speechLang)?.sample ??
-    'Grüezi! Ich wohne in der Schweiz.';
+    settings.speechEngine === 'swiss'
+      ? 'Grüezi! Ich fahre mit dem Velo auf das Amt.'
+      : (SPEECH_LANG_OPTIONS.find((o) => o.value === settings.speechLang)?.sample ??
+        'Grüezi! Ich wohne in der Schweiz.');
 
   const handleTestSpeech = () => {
     speakGerman(sampleText, {
+      engine: settings.speechEngine,
       lang: settings.speechLang,
       voiceURI: settings.speechVoiceURI,
       rate: settings.speechRate,
@@ -282,80 +293,128 @@ export function SettingsSheet({
             <div className="sheet-label">Озвучка</div>
             {!canSpeak ? (
               <p className="voice-warning">
-                Этот браузер не поддерживает встроенный синтез речи.
+                Этот браузер не поддерживает воспроизведение озвучки.
               </p>
             ) : (
               <>
                 <div className="setting-sublabel" style={{ marginTop: 10 }}>
-                  Регион немецкого
+                  Голос
                 </div>
-                <div className="seg-grid-4">
-                  {SPEECH_LANG_OPTIONS.map((opt) => (
+                <div className="seg-grid-2">
+                  {SPEECH_ENGINE_OPTIONS.map((opt) => (
                     <button
                       key={opt.value}
                       type="button"
-                      className={`limit-chip ${settings.speechLang === opt.value ? 'active' : ''}`}
-                      onClick={() =>
-                        onUpdateSettings({ speechLang: opt.value, speechVoiceURI: null })
-                      }
+                      className={`limit-chip limit-chip-sm ${
+                        settings.speechEngine === opt.value ? 'active' : ''
+                      }`}
+                      onClick={() => onUpdateSettings({ speechEngine: opt.value })}
                     >
                       {opt.label}
                     </button>
                   ))}
                 </div>
 
-                <div className="setting-sublabel" style={{ marginTop: 14 }}>
-                  Голос устройства
-                </div>
-                {voices.length === 0 ? (
-                  <p className="voice-warning">
-                    В системе не найдены немецкие голоса (de). На iPhone: Настройки →
-                    Универсальный доступ → Устный контент → Голоса → Немецкий. На Android:
-                    Настройки → Синтез речи Google → Установить голосовые данные (Deutsch).
+                {settings.speechEngine === 'swiss' ? (
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    style={{ marginTop: 10 }}
+                    onClick={handleTestSpeech}
+                  >
+                    <IconPlay size={14} />
+                    <span>Проверить голос Leni</span>
+                  </button>
+                ) : !canSystemSpeak ? (
+                  <p className="voice-warning" style={{ marginTop: 10 }}>
+                    Этот браузер не поддерживает системный синтез речи.
                   </p>
                 ) : (
-                  <div className="voice-select-row">
-                    <select
-                      className="voice-select"
-                      aria-label="Выбор голоса озвучки"
-                      value={settings.speechVoiceURI ?? ''}
-                      onChange={(e) => {
-                        const val = e.target.value || null;
-                        const picked = val ? voices.find((v) => v.voiceURI === val) : null;
-                        const matchedLang: SpeechLangPref | undefined = picked
-                          ? picked.lang.toLowerCase() === 'de-ch'
-                            ? 'de-CH'
-                            : picked.lang.toLowerCase() === 'de-de'
-                              ? 'de-DE'
-                              : picked.lang.toLowerCase() === 'de-at'
-                                ? 'de-AT'
-                                : undefined
-                          : undefined;
-                        onUpdateSettings({
-                          speechVoiceURI: val,
-                          ...(matchedLang ? { speechLang: matchedLang } : {}),
-                        });
-                      }}
-                    >
-                      <option value="">
-                        Авто ({settings.speechLang === 'auto' ? 'CH → DE' : settings.speechLang})
-                      </option>
-                      {voices.map((v) => (
-                        <option key={v.voiceURI} value={v.voiceURI}>
-                          {v.name} ({v.lang})
-                        </option>
+                  <>
+                    <div className="setting-sublabel" style={{ marginTop: 14 }}>
+                      Регион немецкого
+                    </div>
+                    <div className="seg-grid-4">
+                      {SPEECH_LANG_OPTIONS.map((opt) => (
+                        <button
+                          key={opt.value}
+                          type="button"
+                          className={`limit-chip ${settings.speechLang === opt.value ? 'active' : ''}`}
+                          onClick={() =>
+                            onUpdateSettings({ speechLang: opt.value, speechVoiceURI: null })
+                          }
+                        >
+                          {opt.label}
+                        </button>
                       ))}
-                    </select>
-                    <button
-                      type="button"
-                      className="voice-test-btn"
-                      onClick={handleTestSpeech}
-                      aria-label="Проверить выбранный голос"
-                    >
-                      <IconPlay size={14} />
-                      <span>Тест</span>
-                    </button>
-                  </div>
+                    </div>
+
+                    <div className="setting-sublabel" style={{ marginTop: 14 }}>
+                      Голос устройства
+                    </div>
+                    {voices.length === 0 ? (
+                      <p className="voice-warning">
+                        В системе не найдены немецкие голоса (de). На iPhone: Настройки →
+                        Универсальный доступ → Устный контент → Голоса → Немецкий. На Android:
+                        Настройки → Синтез речи Google → Установить голосовые данные (Deutsch).
+                      </p>
+                    ) : (
+                      <div className="voice-select-row">
+                        <select
+                          className="voice-select"
+                          aria-label="Выбор голоса озвучки"
+                          value={settings.speechVoiceURI ?? ''}
+                          onChange={(e) => {
+                            const val = e.target.value || null;
+                            const picked = val ? voices.find((v) => v.voiceURI === val) : null;
+                            const matchedLang: SpeechLangPref | undefined = picked
+                              ? picked.lang.toLowerCase() === 'de-ch'
+                                ? 'de-CH'
+                                : picked.lang.toLowerCase() === 'de-de'
+                                  ? 'de-DE'
+                                  : picked.lang.toLowerCase() === 'de-at'
+                                    ? 'de-AT'
+                                    : undefined
+                              : undefined;
+                            onUpdateSettings({
+                              speechVoiceURI: val,
+                              ...(matchedLang ? { speechLang: matchedLang } : {}),
+                            });
+                          }}
+                        >
+                          <option value="">
+                            Авто ({settings.speechLang === 'auto' ? 'CH → DE' : settings.speechLang})
+                          </option>
+                          {voices.map((v) => (
+                            <option key={v.voiceURI} value={v.voiceURI}>
+                              {v.name} ({v.lang})
+                            </option>
+                          ))}
+                        </select>
+                        <button
+                          type="button"
+                          className="voice-test-btn"
+                          onClick={handleTestSpeech}
+                          aria-label="Проверить выбранный голос"
+                        >
+                          <IconPlay size={14} />
+                          <span>Тест</span>
+                        </button>
+                      </div>
+                    )}
+
+                    {voices.length === 0 && (
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        style={{ marginTop: 10 }}
+                        onClick={handleTestSpeech}
+                      >
+                        <IconPlay size={14} />
+                        <span>Проверить озвучку</span>
+                      </button>
+                    )}
+                  </>
                 )}
 
                 <div className="setting-sublabel" style={{ marginTop: 14 }}>
@@ -375,18 +434,6 @@ export function SettingsSheet({
                     </button>
                   ))}
                 </div>
-
-                {voices.length === 0 && (
-                  <button
-                    type="button"
-                    className="btn-secondary"
-                    style={{ marginTop: 10 }}
-                    onClick={handleTestSpeech}
-                  >
-                    <IconPlay size={14} />
-                    <span>Проверить озвучку</span>
-                  </button>
-                )}
 
                 <div className="setting-row-toggle" style={{ marginTop: 14 }}>
                   <div className="setting-toggle-texts">

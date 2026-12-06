@@ -236,6 +236,7 @@ export interface LessonProgress {
 }
 
 export type CardDirection = 'de-ru' | 'ru-de' | 'mixed';
+export type SpeechEngine = 'swiss' | 'system';
 export type SpeechLangPref = 'auto' | 'de-CH' | 'de-DE' | 'de-AT';
 export type SpeechRate = 0.7 | 0.92 | 1.1;
 export type DayCutoffHour = 0 | 3 | 5;
@@ -245,6 +246,7 @@ export interface AppSettings {
   cardDirection: CardDirection;
   hideArticleOnFront: boolean;
   colorizeArticles: boolean;
+  speechEngine: SpeechEngine;
   speechLang: SpeechLangPref;
   speechVoiceURI: string | null;
   speechRate: SpeechRate;
