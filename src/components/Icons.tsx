@@ -1,6 +1,7 @@
 import {
   Armchair,
   ArrowCounterClockwise,
+  ArrowLeft,
   ArrowRight,
   ArrowsClockwise,
   ArrowsLeftRight,
@@ -76,8 +77,8 @@ export function IconPlay({ size = 16 }: { size?: number }) {
   return <Play size={size} weight="fill" aria-hidden="true" />;
 }
 
-export function IconArrowLeft() {
-  return <CaretLeft size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
+export function IconArrowLeft({ size = 18 }: { size?: number }) {
+  return <ArrowLeft size={size} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconChevronLeft() {
@@ -88,8 +89,8 @@ export function IconChevronRight() {
   return <CaretRight size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
-export function IconArrowRight() {
-  return <ArrowRight size={18} weight={ICON_WEIGHT} aria-hidden="true" />;
+export function IconArrowRight({ size = 18 }: { size?: number }) {
+  return <ArrowRight size={size} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
 export function IconArrowUpRight({ size = 17 }: { size?: number }) {
@@ -136,8 +137,12 @@ export function IconQuestion() {
   return <Question size={20} weight={ICON_WEIGHT} aria-hidden="true" />;
 }
 
-export function IconLightbulb() {
-  return <Lightbulb size={17} weight={ICON_WEIGHT} aria-hidden="true" />;
+export function IconLightbulb({ size = 17 }: { size?: number }) {
+  return <Lightbulb size={size} weight="duotone" aria-hidden="true" />;
+}
+
+export function IconSwiss({ size = 17 }: { size?: number }) {
+  return <Mountains size={size} weight="duotone" aria-hidden="true" />;
 }
 
 export function IconChat() {

@@ -16,11 +16,10 @@ import { ArticleCheatsheet, InsightArticle } from './ArticleBlocks';
 import { SwissVictoryBanner } from './BannerArtwork';
 import { FormattedText } from './FormattedText';
 import {
+  IconArrowLeft,
   IconArrowRight,
   IconChat,
   IconCheckCircle,
-  IconChevronLeft,
-  IconChevronRight,
   IconCircleOutline,
   IconClose,
   IconQuestion,
@@ -712,7 +711,7 @@ export function StepRunnerView({
               </h1>
               <p className="victory-sub">
                 {mode === 'step' && step
-                  ? `Ты разобрал(а) теорию и закрепил(а) тему «${step.title}».`
+                  ? `Теория и задания по теме «${step.title}» пройдены.`
                   : mode === 'practice-mistakes'
                     ? 'Сложные задания успешно закрыты.'
                     : 'Все задания этого блока пройдены без пропусков.'}
@@ -1152,14 +1151,14 @@ export function StepRunnerView({
             onClick={handlePrev}
             disabled={cursor === 0}
           >
-            <IconChevronLeft />
+            <IconArrowLeft size={17} />
             <span>Назад</span>
           </button>
 
           {currentInsight ? (
             <button type="button" className="btn-primary btn-nav-next" onClick={handleNext}>
               <span>Понятно, дальше</span>
-              <IconChevronRight />
+              <IconArrowRight size={17} />
             </button>
           ) : currentEx &&
             !currentOutcome &&
@@ -1181,7 +1180,7 @@ export function StepRunnerView({
               disabled={!currentOutcome}
             >
               <span>{cursor + 1 >= queue.length ? 'Завершить' : 'Далее'}</span>
-              <IconChevronRight />
+              <IconArrowRight size={17} />
             </button>
           )}
         </footer>
@@ -1199,7 +1198,7 @@ export function StepRunnerView({
           <div className="sheet-panel sheet-panel-tall" onClick={(e) => e.stopPropagation()}>
             <div className="sheet-handle" aria-hidden="true" />
             <div className="sheet-header">
-              <h2 className="sheet-title">Шпаргалка · Lektion {activeLessonForCurrentEx.id}</h2>
+              <h2 className="sheet-title">Шпаргалка · Лекция {activeLessonForCurrentEx.id}</h2>
               <button
                 type="button"
                 className="icon-circle-btn"

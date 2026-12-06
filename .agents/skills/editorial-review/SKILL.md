@@ -23,8 +23,8 @@ Act as a senior Russian-language editor and mobile UX copywriter for a German A1
    - `## Заголовок` renders `<h3 class="fmt-subheading">` (aligned with `.article-subcaption`).
    - `` `code` `` renders `.inline-chip` (`font-weight: 600`, no background box).
    - `• ` lines with two-space indented sublines render vertical-bar point items; ` · ` pairs with `→` split onto separate lines.
-   - `tip` renders a neutral/amber practical callout (strictly one topic: exception, pitfall, or phonetics).
-   - `swissNote` renders a dedicated Swiss-flag red-bar callout (`variant="swiss"`) for Swiss words, forms, prepositions, and `ss` spelling — never mix Swiss notes with phonetics or general grammar in one `tip`.
+   - `tip` renders a soft rounded neutral/warm practical callout (no heavy left stripe, strictly one topic: exception, pitfall, or phonetics; no inline `↘ / ↗` arrows inside running text).
+   - `swissNote` renders a dedicated soft rose-tinted rounded card with a `Mountains` icon from `@phosphor-icons/react` — never mix Swiss notes with phonetics or general grammar in one `tip`, and never clutter individual words in tables with repeated `Швейцария` sub-labels.
 3. Verify pedagogical and Swiss requirements from `CONTENT_SPEC.md` so edits never drop required German grammar terms or Swiss vocabulary.
 
 ## Step 2: Run the 9-Point Editorial Checklist

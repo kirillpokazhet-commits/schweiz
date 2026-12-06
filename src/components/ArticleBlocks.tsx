@@ -7,14 +7,16 @@ import type {
 } from '../types/lesson';
 import { isSpeechSupported, speakGerman } from '../utils/speech';
 import { FormattedSubline, FormattedText, isLikelyGerman, parseInline } from './FormattedText';
-import { IconLightbulb, IconSpeaker, SwissFlagBadge } from './Icons';
+import { IconLightbulb, IconSpeaker, IconSwiss } from './Icons';
 
 export function ArticleTable({ table }: { table: InsightTable }) {
+  const isTwoCol = table.headers.length === 2;
+
   return (
     <div className="article-table-wrap">
       {table.caption && <h3 className="article-subcaption">{table.caption}</h3>}
-      <div className="table-scroll-wrap">
-        <table className="guide-table">
+      <div className={`table-scroll-wrap ${isTwoCol ? 'table-wrap-2col' : 'table-wrap-multi'}`}>
+        <table className={`guide-table ${isTwoCol ? 'guide-table-2col' : 'guide-table-multi'}`}>
           <thead>
             <tr>
               {table.headers.map((head, hIdx) => (
@@ -119,8 +121,10 @@ export function ArticleCallout({
   return (
     <aside className={`callout-card ${variant}`}>
       <div className="callout-card-head">
-        {variant === 'swiss' ? <SwissFlagBadge size={15} /> : <IconLightbulb />}
-        <span>{title}</span>
+        <span className={`callout-icon-badge ${variant}`} aria-hidden="true">
+          {variant === 'swiss' ? <IconSwiss size={16} /> : <IconLightbulb size={16} />}
+        </span>
+        <span className="callout-card-title">{title}</span>
       </div>
       <div className="callout-card-body">
         <FormattedText text={text} />
@@ -140,11 +144,7 @@ export function ArticleExamples({
 
   return (
     <div className="article-examples-section">
-      {heading && (
-        <div className="insight-section-divider">
-          <span>{heading}</span>
-        </div>
-      )}
+      {heading && <h3 className="article-subcaption">{heading}</h3>}
       <div className="example-stack">
         {items.map((item, iIdx) => (
           <div key={iIdx} className="example-card">
@@ -227,7 +227,7 @@ export function InsightArticle({
       <header className="insight-header">
         <div className="insight-badge-row">
           <span className={`insight-badge variant-${insight.variant}`}>
-            {insight.variant === 'swiss' ? <SwissFlagBadge size={14} /> : <IconLightbulb />}
+            {insight.variant === 'swiss' ? <IconSwiss size={15} /> : <IconLightbulb size={15} />}
             <span>{insight.badge}</span>
           </span>
         </div>
