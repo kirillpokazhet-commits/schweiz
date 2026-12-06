@@ -118,7 +118,7 @@ export function HomeView({
             ))}
           </div>
           <p className="week-drawer-note">
-            1 шаг теории, 5 верных ответов в практике или 10 карточек сохраняют серию дней.
+            1 урок теории, 5 верных ответов в практике или 10 карточек сохраняют серию дней.
           </p>
         </div>
 
@@ -131,7 +131,7 @@ export function HomeView({
               {resumeInfo.doneSteps === 0 && resumeInfo.practicePct === 0
                 ? 'Начать'
                 : 'Продолжить'}
-              {' · '}Lektion {activeLesson.id}
+              {' · '}Лекция {activeLesson.id}
               {resumeInfo.nextStep ? ` · ${resumeInfo.nextStep.badge}` : ''}
             </span>
             <span className="resume-row-title">
@@ -197,7 +197,7 @@ export function HomeView({
                     <div className="lesson-photo-scrim" aria-hidden="true" />
 
                     <div className="lesson-photo-top">
-                      <span className="lesson-photo-kicker">Lektion {numLabel}</span>
+                      <span className="lesson-photo-kicker">Лекция {numLabel}</span>
                       <span className="lesson-pct-chip">{m.combinedPct}%</span>
                     </div>
 

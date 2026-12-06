@@ -466,10 +466,6 @@ export function App() {
             rememberLesson(lesson.id);
             go({ view: 'step', lessonId: lesson.id, stepId });
           }}
-          onOpenTheory={() => {
-            rememberLesson(lesson.id);
-            go({ view: 'lesson-theory', lessonId: lesson.id });
-          }}
           onOpenPractice={() => handleOpenPracticeTab(lesson.id)}
           onOpenLessonWords={() => {
             rememberLesson(lesson.id);

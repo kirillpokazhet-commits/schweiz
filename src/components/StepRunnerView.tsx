@@ -618,13 +618,13 @@ export function StepRunnerView({
     if (mode === 'step' && step) return step.badge;
     if (mode === 'practice-mistakes') return 'Работа над ошибками';
     if (isGlobalPractice) {
-      return currentEx ? `Практика · Lektion ${activeLessonForCurrentEx.id}` : 'Практика · Все лекции';
+      return currentEx ? `Практика · Лекция ${activeLessonForCurrentEx.id}` : 'Практика · Все лекции';
     }
     if (practiceTopicId) {
       const t = lesson.practiceTopics.find((p) => p.id === practiceTopicId);
       if (t) return `Практика · ${t.badge}`;
     }
-    return `Практика · Lektion ${lesson.id}`;
+    return `Практика · Лекция ${lesson.id}`;
   }, [
     mode,
     step,

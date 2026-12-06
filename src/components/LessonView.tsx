@@ -5,9 +5,7 @@ import {
   IconArrowLeft,
   IconCards,
   IconCheck,
-  IconChevronRight,
   IconExam,
-  IconGuide,
   IconPlay,
   IconPractice,
 } from './Icons';
@@ -17,7 +15,6 @@ interface LessonViewProps {
   storage: AppStorageState;
   onBack: () => void;
   onStartStep: (stepId: string) => void;
-  onOpenTheory: () => void;
   onOpenPractice: () => void;
   onOpenLessonWords: () => void;
 }
@@ -27,7 +24,6 @@ export function LessonView({
   storage,
   onBack,
   onStartStep,
-  onOpenTheory,
   onOpenPractice,
   onOpenLessonWords,
 }: LessonViewProps) {
@@ -47,7 +43,7 @@ export function LessonView({
 
         <div className="lesson-topbar-title lesson-topbar-centered">
           <span className="lesson-topbar-kicker">
-            Lektion {lesson.id} · {lesson.level}
+            Лекция {lesson.id} · {lesson.level}
           </span>
         </div>
 
@@ -82,7 +78,7 @@ export function LessonView({
               <div className="bento-hero-progress">
                 <div
                   className="bento-step-dots"
-                  aria-label={`Пройдено шагов: ${metrics.doneSteps} из ${metrics.totalSteps}`}
+                  aria-label={`Пройдено уроков: ${metrics.doneSteps} из ${metrics.totalSteps}`}
                 >
                   {metrics.stepStates.map(({ step, isDone }) => {
                     const isCur = metrics.nextStep?.id === step.id && !isDone;
@@ -119,7 +115,7 @@ export function LessonView({
           </section>
 
           {/* 2. LESSON STEPS */}
-          <section className="bento-group-card" aria-label="Шаги лекции">
+          <section className="bento-group-card" aria-label="Уроки лекции">
             <div className="bento-group-head">
               <h2 className="bento-group-title">Программа лекции</h2>
               <span className="bento-group-meta">
@@ -200,17 +196,6 @@ export function LessonView({
               <div className="bento-mini-sub">Список и карточки</div>
             </button>
           </section>
-
-          <button type="button" className="bento-theory-link" onClick={onOpenTheory}>
-            <span className="bento-mini-icon" aria-hidden="true">
-              <IconGuide />
-            </span>
-            <span className="bento-theory-link-body">
-              <span className="bento-mini-title">Конспект и правила</span>
-              <span className="bento-mini-sub">Вся теория, термины, таблицы и 10 фраз</span>
-            </span>
-            <IconChevronRight />
-          </button>
         </div>
       </main>
     </div>

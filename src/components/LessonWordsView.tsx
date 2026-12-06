@@ -95,7 +95,7 @@ export function LessonWordsView({
         </button>
 
         <div className="lesson-topbar-title lesson-topbar-centered">
-          <span className="lesson-topbar-kicker">Lektion {lesson.id} · Слова лекции</span>
+          <span className="lesson-topbar-kicker">Лекция {lesson.id} · Слова лекции</span>
         </div>
 
         <span className="lesson-topbar-pct">{pct}%</span>
@@ -252,7 +252,7 @@ export function LessonWordsView({
             <div className="practice-reset-row">
               {confirmReset ? (
                 <div className="reset-confirm-bar">
-                  <span>Сбросить отметки слов в Lektion {lesson.id}?</span>
+                  <span>Сбросить отметки слов в Лекции {lesson.id}?</span>
                   <div className="confirm-bar-actions">
                     <button
                       type="button"
@@ -280,7 +280,7 @@ export function LessonWordsView({
                   onClick={() => setConfirmReset(true)}
                 >
                   <IconReset />
-                  <span>Сбросить слова Lektion {lesson.id}</span>
+                  <span>Сбросить слова Лекции {lesson.id}</span>
                 </button>
               )}
             </div>

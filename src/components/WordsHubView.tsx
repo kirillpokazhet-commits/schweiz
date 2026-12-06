@@ -179,7 +179,7 @@ export function WordsHubView({
             <span className="quiet-kicker">Интервальное повторение · Anki</span>
             <h1 className="words-hero-title">
               {selectedLessonMeta
-                ? `Lektion ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
+                ? `Лекция ${selectedLessonMeta.id} · ${selectedLessonMeta.titleDe}`
                 : effectiveScope === 'A1.1' || effectiveScope === 'A1.2'
                   ? `Слова · ${effectiveScope}`
                   : 'Все слова курса'}

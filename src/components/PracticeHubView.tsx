@@ -128,7 +128,7 @@ export function PracticeHubView({
               <div className="hub-photo-row">
                 <div className="hub-photo-texts">
                   <span className="lesson-glass-pill">
-                    Lektion {selectedLesson.id} · {selectedLesson.level}
+                    Лекция {selectedLesson.id} · {selectedLesson.level}
                   </span>
                   <h1 className="hub-photo-title" lang="de">
                     {selectedLesson.titleDe}
@@ -142,7 +142,7 @@ export function PracticeHubView({
             <div className="practice-head-row hub-fallback-pad">
               <div className="practice-head-texts">
                 <span className="quiet-kicker">
-                  Lektion {selectedLesson.id} · {selectedLesson.level}
+                  Лекция {selectedLesson.id} · {selectedLesson.level}
                 </span>
                 <h1 className="hub-card-title" lang="de">
                   {selectedLesson.titleDe}
@@ -237,11 +237,11 @@ export function PracticeHubView({
           <section
             key={lessonItem.id}
             className="grouped-list-card"
-            aria-label={`Темы практики Lektion ${lessonItem.id}`}
+            aria-label={`Темы практики Лекции ${lessonItem.id}`}
           >
             {!selectedLesson && lessons.length > 1 && (
               <div className="practice-lesson-group-head">
-                <span className="practice-lesson-group-kicker">Lektion {lessonItem.id}</span>
+                <span className="practice-lesson-group-kicker">Лекция {lessonItem.id}</span>
                 <span className="practice-lesson-group-title" lang="de">
                   {lessonItem.titleDe}
                 </span>
@@ -290,7 +290,7 @@ export function PracticeHubView({
         <div className="practice-reset-row">
           {confirmReset ? (
             <div className="reset-confirm-bar">
-              <span>Сбросить практику Lektion {selectedLesson.id} на 0%?</span>
+              <span>Сбросить практику Лекции {selectedLesson.id} на 0%?</span>
               <div className="confirm-bar-actions">
                 <button
                   type="button"
@@ -314,7 +314,7 @@ export function PracticeHubView({
           ) : (
             <button type="button" className="btn-ghost" onClick={() => setConfirmReset(true)}>
               <IconReset />
-              <span>Сбросить практику Lektion {selectedLesson.id}</span>
+              <span>Сбросить практику Лекции {selectedLesson.id}</span>
             </button>
           )}
         </div>

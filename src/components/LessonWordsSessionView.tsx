@@ -268,7 +268,7 @@ export function LessonWordsSessionView({
         <div className="focus-progress-col">
           <div className="focus-progress-meta">
             <span>
-              Lektion {lesson.id} · {mode === 'study' ? 'Карточки лекции' : 'Просмотр'}
+              Лекция {lesson.id} · {mode === 'study' ? 'Карточки лекции' : 'Просмотр'}
             </span>
             <span>
               {mode === 'study'
@@ -297,7 +297,7 @@ export function LessonWordsSessionView({
       <main className="focus-main">
         {confirmReset && (
           <div className="reset-confirm-bar">
-            <span>Сбросить прогресс карточек Lektion {lesson.id}?</span>
+            <span>Сбросить прогресс карточек Лекции {lesson.id}?</span>
             <div className="confirm-bar-actions">
               <button
                 type="button"
@@ -353,11 +353,11 @@ export function LessonWordsSessionView({
 
         {!currentCard ? (
           <div className="victory-card victory-card-photo">
-            <SwissVictoryBanner badge={`Lektion ${lesson.id} · слова пройдены`} />
+            <SwissVictoryBanner badge={`Лекция ${lesson.id} · слова пройдены`} />
             <div className="victory-card-body">
               <h1 className="victory-title">Карточки лекции пройдены!</h1>
               <p className="victory-sub">
-                В Lektion {lesson.id} отмечено как изученные: {knownCount} из {lesson.cards.length}.
+                В Лекции {lesson.id} отмечено как изученные: {knownCount} из {lesson.cards.length}.
               </p>
               <div className="victory-actions">
                 <button
