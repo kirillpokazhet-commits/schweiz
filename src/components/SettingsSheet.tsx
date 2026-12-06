@@ -41,7 +41,7 @@ interface SettingsSheetProps {
 const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
 
 const SPEECH_ENGINE_OPTIONS: { value: SpeechEngine; label: string }[] = [
-  { value: 'swiss', label: 'Швейцарский (Leni)' },
+  { value: 'swiss', label: 'Встроенный (Katja)' },
   { value: 'system', label: 'Голос устройства' },
 ];
 
@@ -323,7 +323,7 @@ export function SettingsSheet({
                     onClick={handleTestSpeech}
                   >
                     <IconPlay size={14} />
-                    <span>Проверить голос Leni</span>
+                    <span>Проверить голос Katja</span>
                   </button>
                 ) : !canSystemSpeak ? (
                   <p className="voice-warning" style={{ marginTop: 10 }}>

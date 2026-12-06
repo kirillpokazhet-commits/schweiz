@@ -3,12 +3,12 @@ import path from 'node:path';
 import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
 import { hashSpeechText, normalizeSpeechText } from '../src/utils/speechHash.ts';
 
-const VOICE_NAME = 'de-CH-LeniNeural';
+const VOICE_NAME = 'de-DE-KatjaNeural';
 const LESSONS_DIR = path.resolve(process.cwd(), 'data/lessons');
-const OUT_DIR = path.resolve(process.cwd(), 'public/audio/leni');
+const OUT_DIR = path.resolve(process.cwd(), 'public/audio/katja');
 const MANIFEST_PATH = path.join(OUT_DIR, 'manifest.json');
 
-const CONCURRENCY = 5;
+const CONCURRENCY = 6;
 const MAX_RETRIES = 5;
 const shouldPrune = process.argv.includes('--prune');
 

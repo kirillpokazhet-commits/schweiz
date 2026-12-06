@@ -22,7 +22,7 @@ let activeConfig: SpeechConfig = {
   speechRate: 0.92,
 };
 
-const AUDIO_BASE_PATH = './audio/leni/';
+const AUDIO_BASE_PATH = './audio/katja/';
 let knownSwissHashes: Set<string> | null = null;
 let manifestLoadStarted = false;
 

@@ -258,16 +258,20 @@ assert.ok(
   'Workbox sw.js must precache photos/swiss-oeschinensee.jpg'
 );
 assert.ok(
-  fs.existsSync(path.join(distDir, 'audio/leni/manifest.json')),
-  'Missing audio/leni/manifest.json in dist/'
+  fs.existsSync(path.join(distDir, 'audio/katja/manifest.json')),
+  'Missing audio/katja/manifest.json in dist/'
 );
 assert.ok(
-  swContent.includes('audio/leni/manifest.json'),
-  'Workbox sw.js must precache audio/leni/manifest.json'
+  !fs.existsSync(path.join(distDir, 'audio/leni')),
+  'Old audio/leni directory must not be shipped in dist/'
 );
 assert.ok(
-  swContent.includes('swiss-audio-leni-v1'),
-  'Workbox sw.js must configure runtime CacheFirst caching for Swiss MP3 audio'
+  swContent.includes('audio/katja/manifest.json'),
+  'Workbox sw.js must precache audio/katja/manifest.json'
+);
+assert.ok(
+  swContent.includes('audio-katja-v1'),
+  'Workbox sw.js must configure runtime CacheFirst caching for Katja MP3 audio'
 );
 assert.ok(
   !precacheUrls.some((u) => u.endsWith('.mp3')),

@@ -119,7 +119,7 @@ export default defineConfig({
             urlPattern: /\/audio\/.+\.mp3$/i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'swiss-audio-leni-v1',
+              cacheName: 'audio-katja-v1',
               expiration: {
                 maxEntries: 4000,
                 maxAgeSeconds: 60 * 60 * 24 * 365,
