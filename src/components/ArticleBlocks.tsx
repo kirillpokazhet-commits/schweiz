@@ -248,9 +248,17 @@ export function InsightArticle({
 
       {insight.tip && (
         <ArticleCallout
-          variant={insight.variant}
+          variant={insight.variant === 'swiss' ? 'tip' : insight.variant}
           title={insight.tip.title}
           text={insight.tip.text}
+        />
+      )}
+
+      {insight.swissNote && (
+        <ArticleCallout
+          variant="swiss"
+          title={insight.swissNote.title}
+          text={insight.swissNote.text}
         />
       )}
 

@@ -72,6 +72,10 @@ export interface StepInsight {
     title: string;
     text: string;
   };
+  swissNote?: {
+    title: string;
+    text: string;
+  };
   examples?: InsightExample[];
 }
 

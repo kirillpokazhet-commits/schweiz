@@ -295,6 +295,10 @@ for (const meta of available) {
       assertNoGermanEszett(ins.tip.title, `${ins.id}.tip.title`);
       assertNoGermanEszett(ins.tip.text, `${ins.id}.tip.text`);
     }
+    if (ins.swissNote) {
+      assertNoGermanEszett(ins.swissNote.title, `${ins.id}.swissNote.title`);
+      assertNoGermanEszett(ins.swissNote.text, `${ins.id}.swissNote.text`);
+    }
     for (const ex of ins.examples ?? []) {
       assertNoGermanEszett(ex.de, `${ins.id}.examples.de`);
     }
