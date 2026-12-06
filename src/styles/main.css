@@ -3951,3 +3951,117 @@ button:disabled {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==========================================================================
+   IA REFRESH — HOME GLOBAL SEARCH & 3-SEGMENT CONTROL
+   ========================================================================== */
+.segmented-control-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.home-search-field {
+  background: var(--surface);
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
+}
+
+.home-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.search-result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: var(--s2);
+}
+
+.search-topic-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--border);
+}
+
+.search-topic-row:first-child {
+  border-top: none;
+  padding-top: var(--s1);
+}
+
+.search-topic-row:last-child {
+  padding-bottom: 0;
+}
+
+.search-topic-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.search-topic-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.search-topic-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.search-topic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.btn-chip-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-chip-action.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.search-lesson-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  width: 100%;
+  text-align: left;
+  padding: var(--s3) 0;
+  border: none;
+  border-top: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.search-lesson-row:first-child {
+  border-top: none;
+  padding-top: var(--s1);
+}
+
+.search-lesson-row:last-child {
+  padding-bottom: 0;
+}

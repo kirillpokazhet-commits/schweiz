@@ -1,0 +1,4051 @@
+{
+  "id": 4,
+  "insights": [
+    {
+      "id": "ins-04-1a",
+      "variant": "rule",
+      "badge": "Кімнати і квартира",
+      "title": "Кімнати у квартирі та складні слова (Komposita)",
+      "body": "Назви кімнат у німецькій майже завжди складаються з двох слів — це складні іменники (*Komposita*). Головне правило просте: рід і множину всього слова завжди визначає **остання частина**.\n\n## Чому всі кімнати на -zimmer середнього роду\nСлово `das Zimmer` (кімната) — середнього роду, тому будь-яке слово з ним у кінці автоматично отримує артикль `das`:\n• `wohnen` (жити) + `das Zimmer` → **das Wohnzimmer** (вітальня)\n• `schlafen` (спати) + `das Zimmer` → **das Schlafzimmer** (спальня)\n• `die Kinder` (діти) + `das Zimmer` → **das Kinderzimmer** (дитяча)\n• `die Arbeit` (робота) + `das Zimmer` → **das Arbeitszimmer** (робочий кабінет)",
+      "table": {
+        "caption": "Кімнати та приміщення квартири",
+        "headers": [
+          "Слово і множина",
+          "Переклад"
+        ],
+        "rows": [
+          [
+            "**die Wohnung, -en**",
+            "квартира"
+          ],
+          [
+            "**das Haus, ¨-er**",
+            "будинок"
+          ],
+          [
+            "**das Zimmer, -**",
+            "кімната"
+          ],
+          [
+            "**das Wohnzimmer, -**",
+            "вітальня"
+          ],
+          [
+            "**das Schlafzimmer, -**",
+            "спальня"
+          ],
+          [
+            "**das Kinderzimmer, -**",
+            "дитяча кімната"
+          ],
+          [
+            "**das Arbeitszimmer, -**",
+            "робочий кабінет"
+          ],
+          [
+            "**das Bad, ¨-er**\n*das Badezimmer, -*",
+            "ванна кімната"
+          ],
+          [
+            "**die Küche, -n**",
+            "кухня"
+          ],
+          [
+            "**die Toilette, -n**",
+            "туалет"
+          ],
+          [
+            "**der Balkon, -e**",
+            "балкон"
+          ],
+          [
+            "**der Gang, ¨-e**",
+            "коридор, передпокій"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Наголос у складних словах (Wortakzent)",
+        "text": "Артикль береться за останньою частиною, а головний наголос (*Wortakzent*) завжди падає на **першу частину** складного слова:\n• *das **Wohn**zimmer* (вітальня) · *das **Schlaf**zimmer* (спальня) · *das **Kin**derzimmer* (дитяча)\n• *der **Kü**chenschrank* (кухонна шафа) · *der **Kühl**schrank* (холодильник)\n• *der O**ran**gensaft* (апельсиновий сік) · *die **Wein**flasche* (пляшка вина) · *das **But**terbrot* (бутерброд)"
+      },
+      "swissNote": {
+        "title": "Коридор у Швейцарії — der Gang",
+        "text": "У Швейцарії коридор або передпокій у квартирі називають **der Gang** (множина `die Gänge`), тоді як у Німеччині частіше кажуть *der Flur*."
+      },
+      "examples": [
+        {
+          "de": "Meine Traumwohnung hat fünf Zimmer.",
+          "ru": "У моїй квартирі мрії п'ять кімнат."
+        },
+        {
+          "de": "Das Schlafzimmer ist gross und das Bad ist klein.",
+          "ru": "Спальня велика, а ванна маленька."
+        },
+        {
+          "de": "Der Gang ist gross. Die Toilette ist klein.",
+          "ru": "Коридор великий. Туалет маленький."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-1b",
+      "variant": "rule",
+      "badge": "Артиклі · ein → der",
+      "title": "Неозначений та означений артикль: ein / eine → der / das / die",
+      "body": "Артикль показує співрозмовнику, новий це предмет у розмові чи вже відомий. Неозначений артикль (*indefiniter Artikel*: `ein / eine`) ставлять при першій згадці — коли йдеться про «якийсь» предмет. Означений (*definiter Artikel*: `der / das / die`) — коли предмет уже назвали, він стоїть перед очима або він єдиний у своєму роді.\n\n## Що відбувається з речовинами та множиною\nУ незлічуваних продуктів (`Mineralwasser`, `Gemüse`, `Fleisch`, `Brot`) та в множині немає артикля `ein / eine`, тому при першій згадці артикль опускають, а при повторі ставлять означений:\n• **Перша згадка** — *Ist noch Mineralwasser da?* (Є ще мінералка?)\n• **Повтор** — *Das Mineralwasser kostet 50 Rappen.* (Ця мінералка коштує 50 рапенів.)",
+      "cards": [
+        {
+          "title": "Перша згадка → повтор",
+          "badge": "ein/eine → der/das/die",
+          "lines": [
+            "Ist hier auch **ein** Balkon? — Ja, **der** Balkon ist dort.\nТут є і балкон? — Так, балкон там (`der` — чоловічий рід).",
+            "Ist hier auch **ein** Bad? — Ja, **das** Bad ist hier.\nТут є і ванна? — Так, ванна тут (`das` — середній рід).",
+            "Haben Sie auch **eine** Küche? — Ja, **die** Küche ist dort.\nУ Вас є і кухня? — Так, кухня там (`die` — жіночий рід).",
+            "Wien ist **eine** Stadt. Wien ist **die** Hauptstadt von Österreich.\nВідень — місто. Відень — столиця Австрії (столиця одна → `die`)."
+          ]
+        },
+        {
+          "title": "Як позначають рід у словнику",
+          "badge": "m. · n. · f.",
+          "lines": [
+            "**m.** (*maskulin* — чоловічий рід) = `der / ein`: *der Balkon* (балкон), *der Gang* (коридор)",
+            "**n.** (*neutral* — середній рід) = `das / ein`: *das Bad* (ванна), *das Haus* (будинок)",
+            "**f.** (*feminin* — жіночий рід) = `die / eine`: *die Küche* (кухня), *die Stadt* (місто)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Вчи іменники одразу з артиклем і кольором",
+        "text": "У зошиті зручно позначати рід кольором: синій — `der`, зелений — `das`, червоний — `die`, жовтий — множина `die`. Тоді згодом не доведеться вгадувати займенники `er / es / sie`."
+      },
+      "examples": [
+        {
+          "de": "St. Gallen ist eine Stadt in der Ostschweiz. Die Stadt ist sehr schön.",
+          "ru": "Санкт-Галлен — місто у Східній Швейцарії. Місто дуже гарне."
+        },
+        {
+          "de": "Ich wohne in Rapperswil. Ist das eine schöne Stadt? — Ja, die Stadt ist schön.",
+          "ru": "Я живу в Рапперсвілі. Це гарне місто? — Так, місто гарне."
+        },
+        {
+          "de": "Aber ist hier auch ein Arbeitszimmer? — Ja, natürlich! Das Arbeitszimmer ist dort.",
+          "ru": "А тут є і робочий кабінет? — Так, звісно! Кабінет там."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-1c",
+      "variant": "rule",
+      "badge": "Розташування · hier, dort",
+      "title": "Де розташована кімната: Wo ist …?, hier, dort і ist / sind",
+      "body": "Щоб показати квартиру гостю або запитати дорогу по дому, достатньо зв'язки `Wo ist …?` / `Wo sind …?` і двох слів місця: `hier` (тут, поруч) і `dort` (там, трохи далі).\n\n## Однина та множина з hier / dort\nДієслово підлаштовується під кількість предметів:\n• **Один предмет (Singular)** — `Hier ist …` / `Wo ist …?`: *Hier ist der Gang.* (Тут коридор.) · *Das Bad ist dort.* (Ванна там.)\n• **Кілька предметів (Plural)** — `Hier sind …` / `Wo sind …?`: *Hier sind die Kinderzimmer.* (Тут дитячі кімнати.)",
+      "cards": [
+        {
+          "title": "Як запитати про кімнату",
+          "badge": "Wo? · Ist …?",
+          "lines": [
+            "*Wo ist denn die Küche?* — А де кухня?\nЧастка `denn` пом'якшує питання і робить його доброзичливим, як українське «а …?».",
+            "*Ist hier auch ein Arbeitszimmer?* — А тут є робочий кабінет?\nВідповідь: *Ja, natürlich! Das Arbeitszimmer ist dort.* (Так, звісно! Кабінет там.)",
+            "*Ist das hier der Balkon?* — Це тут балкон?\nВідповідь: *Ja, das hier ist der Balkon.* (Так, ось це балкон.)"
+          ]
+        },
+        {
+          "title": "Близько і далі",
+          "badge": "hier ↔ dort",
+          "lines": [
+            "**hier** (тут, поруч із мовцем): *Das Joghurt ist hier.* (Йогурт тут.)",
+            "**dort** (там, на відстані): *Das Brot finden Sie dort.* (Хліб Ви знайдете там.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Порядок слів у питанні з Wo",
+        "text": "Питальне слово `Wo` завжди стоїть на 1-му місці, дієслово `ist` або `sind` — строго на 2-му: *Wo **ist** denn die Küche?* (А де кухня?) · *Wo **sind** denn die Betten?* (А де ліжка?)"
+      },
+      "examples": [
+        {
+          "de": "Das ist meine Wohnung. — Oh, schön! Wo ist denn die Küche?",
+          "ru": "Це моя квартира. — О, гарно! А де кухня?"
+        },
+        {
+          "de": "Hier ist der Gang. Und dort ist das Badezimmer.",
+          "ru": "Тут коридор. А там ванна кімната."
+        },
+        {
+          "de": "Ist das hier der Balkon? — Ja, das hier ist der Balkon.",
+          "ru": "Це тут балкон? — Так, ось це балкон."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2a",
+      "variant": "rule",
+      "badge": "Опис · Прикметники",
+      "title": "Як описати житло: прикметники, sehr і aber",
+      "body": "Прикметники (*Adjektive* — слова, що називають ознаку) після дієслова `ist` або `sind` **не змінюють закінчення** ні в чоловічому, ні в жіночому, ні в множині: `Der Balkon ist gross`, `Die Küche ist gross`, `Die Zimmer sind gross`.\n\n## Як підсилити, пом'якшити або протиставити оцінку\n• **Підсилення (sehr)** — став прямо перед прикметником: *Das Zimmer ist sehr schön.* (Кімната дуже гарна.)\n• **Заперечення ознаки (nicht)** — теж перед прикметником: *Das Zimmer ist nicht teuer.* (Кімната недорога.)\n• **Протиставлення (aber)** — поєднує плюс і мінус, перед `aber` завжди ставлять кому: *Sie ist gross, aber sehr dunkel.* (Вона велика, але дуже темна.)",
+      "table": {
+        "caption": "Шість пар антонімів для житла",
+        "headers": [
+          "Пара прикметників",
+          "Переклад"
+        ],
+        "rows": [
+          [
+            "**alt ↔ neu**",
+            "старий ↔ новий"
+          ],
+          [
+            "**gross ↔ klein**",
+            "великий ↔ маленький"
+          ],
+          [
+            "**hell ↔ dunkel**",
+            "світлий ↔ темний"
+          ],
+          [
+            "**teuer ↔ billig**",
+            "дорогий ↔ дешевий"
+          ],
+          [
+            "**schön ↔ hässlich**",
+            "гарний ↔ негарний"
+          ],
+          [
+            "**breit ↔ schmal**",
+            "широкий ↔ вузький"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Слова ruhig і modern для оголошень",
+        "text": "В описах квартир і кімнат часто трапляються ще два зручні слова: **ruhig** (тихий, спокійний — *Das Schlafzimmer ist sehr ruhig*) і **modern** (сучасний — *Die Lampe ist sehr modern*)."
+      },
+      "swissNote": {
+        "title": "Завжди ss у gross і hässlich, оренда у франках",
+        "text": "• У Швейцарії літери `ß` немає, тому **gross** (великий) і **hässlich** (негарний) завжди пишуться з `ss`.\n• Орендну плату називають у франках на місяць (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+          "ru": "Кімната дуже гарна, але дорога."
+        },
+        {
+          "de": "550 Franken? Das ist aber sehr billig. Mein Zimmer kostet 1'100 Franken im Monat.",
+          "ru": "550 франків? Це ж дуже дешево. Моя кімната коштує 1'100 франків на місяць."
+        },
+        {
+          "de": "Mein Haus ist sehr schmal. Es ist nicht teuer und es ist schön.",
+          "ru": "Мій будинок дуже вузький. Він недорогий і гарний."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2b",
+      "variant": "rule",
+      "badge": "Займенники · er, es, sie",
+      "title": "Займенники er, es, sie замість повтору слова",
+      "body": "Щоб не повторювати назву кімнати або предмета меблів у кожному реченні, його замінюють особовим займенником (*Personalpronomen*). У німецькій він залежить **лише від німецького артикля**, а не від роду в українській мові.\n\n## Як відрізнити sie (вона) від sie (вони)\nУ жіночого роду в однині та в будь-якої множини займенник однаковий — `sie`. Різницю одразу показує дієслово:\n• **Одна річ (die, Singular)** → `sie ist / sie kostet`: *Die Küche ist klein. Sie ist dunkel.* (Кухня маленька. Вона темна.)\n• **Кілька речей (die, Plural)** → `sie sind / sie kosten`: *Wo sind die Kinderzimmer? Sie sind dort.* (Де дитячі? Вони там.)",
+      "table": {
+        "caption": "Відповідність артикля та займенника",
+        "headers": [
+          "Артикль",
+          "Займенник",
+          "Приклад із перекладом"
+        ],
+        "rows": [
+          [
+            "**der** (m.)",
+            "**er**",
+            "*Wo ist der Balkon? — **Er** ist dort.*\nДе балкон? — Він там."
+          ],
+          [
+            "**das** (n.)",
+            "**es**",
+            "*Wie ist das Zimmer? — **Es** ist hell.*\nЯка кімната? — Вона світла."
+          ],
+          [
+            "**die** (f.)",
+            "**sie** (+ ist)",
+            "*Wie ist die Wohnung? — **Sie** ist neu.*\nЯка квартира? — Вона нова."
+          ],
+          [
+            "**die** (Pl.)",
+            "**sie** (+ sind)",
+            "*Wo sind die Stühle? — **Sie** sind alt.*\nДе стільці? — Вони старі."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Пастка українського роду",
+        "text": "Не перенось рід з української напряму: `das Zimmer` українською «кімната» (жіночий рід), а `das Haus` — «будинок» (чоловічий рід), але в німецькій обидва слова середнього роду (`das`), тому про них завжди кажуть **es**: *Das Zimmer in Chur ist klein, aber **es** ist sehr hell.*"
+      },
+      "examples": [
+        {
+          "de": "Und? Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+          "ru": "Ну як твоя кімната в Курі? — Вона маленька, але дуже світла."
+        },
+        {
+          "de": "Der Balkon ist schön. Er ist sehr gross. Die Küche ist klein, sie ist dunkel.",
+          "ru": "Балкон гарний. Він дуже великий. Кухня маленька, вона темна."
+        },
+        {
+          "de": "Was kostet die Wohnung? — Sie kostet 1'600 Franken.",
+          "ru": "Скільки коштує квартира? — Вона коштує 1'600 франків."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2c",
+      "variant": "rule",
+      "badge": "Заперечення · nicht vs kein",
+      "title": "Заперечення (Negation): коли ставити nicht, а коли kein / keine",
+      "body": "У німецькій заперечення (*Negation*) передають двома словами: `nicht` і `kein / keine`. Вибір залежить від того, **яку частину мови ти заперечуєш**.\n\n## Навіщо взагалі потрібне слово kein\nСлово `kein / keine` влаштоване як `k-` + неозначений артикль `ein / eine` і буквально означає «жоден, ніякий». Воно замінює `ein / eine` або нульовий артикль перед іменником. В усіх інших випадках працює `nicht`.",
+      "cards": [
+        {
+          "title": "Став kein / keine (перед іменником)",
+          "badge": "замість ein / eine / Ø",
+          "lines": [
+            "**kein** + іменник `der / das`: *Das ist **kein** Apfel.* (Це не яблуко.) · *Ich habe **kein** Arbeitszimmer.* (У мене немає кабінету.)",
+            "**keine** + іменник `die` (жіночий рід): *Ich habe **keine** Wohnung.* (У мене немає квартири.) · *Ich habe **keine** Tochter.* (У мене немає доньки.)",
+            "**keine** + множина без артикля: *Sie haben **keine** Möbel.* (У них немає меблів.) · *Sie hat **keine** Kinder.* (У неї немає дітей.)"
+          ]
+        },
+        {
+          "title": "Став nicht (усе інше)",
+          "badge": "ознака · місце · ім'я · дієслово",
+          "lines": [
+            "Перед **прикметником**: *Der Stuhl ist **nicht** schön.* (Стілець негарний.) · *Das Zimmer ist **nicht** teuer.* (Кімната недорога.)",
+            "Перед **місцем, країною чи статусом**: *Walter wohnt **nicht** hier.* (Вальтер тут не живе.) · *Sie kommt **nicht** aus der Schweiz.* (Вона не зі Швейцарії.) · *Sie ist **nicht** verheiratet.* (Вона незаміжня.)",
+            "Перед **ім'ям, віком чи мовою**: *Ich bin **nicht** 35.* (Мені не 35.) · *Ich spreche **nicht** Englisch.* (Я не розмовляю англійською.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Швидка перевірка в один крок",
+        "text": "Подивися на слово після заперечення. Якщо це іменник, перед яким у ствердженні стояло б `ein / eine` або нічого (у множині) — бери **kein / keine**. Перед прикметником, дієсловом, ім'ям, містом або країною завжди бери **nicht**."
+      },
+      "examples": [
+        {
+          "de": "Das ist Alina. Sie kommt nicht aus der Schweiz. Sie kommt aus Österreich.",
+          "ru": "Це Аліна. Вона не зі Швейцарії. Вона з Австрії."
+        },
+        {
+          "de": "Sie ist nicht verheiratet und sie hat keine Kinder.",
+          "ru": "Вона незаміжня, і в неї немає дітей."
+        },
+        {
+          "de": "Ich habe kein Haus und wohne nicht in Zug.",
+          "ru": "У мене немає будинку, і я живу не в Цузі."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3a",
+      "variant": "rule",
+      "badge": "Меблі та техніка",
+      "title": "Меблі, електроприлади та ванна",
+      "body": "Предмети обстановки простіше запам'ятовувати не довгим списком, а за трьома зонами квартири: меблі (`die Möbel`), електроприлади (`die Elektrogeräte`) і сантехніка у ванній (`das Bad`).\n\n## Складні слова в обстановці\nТут діє те саме правило: артикль визначає остання частина — `der Schreibtisch` (письмовий стіл, від `der Tisch`), `der Kühlschrank` (холодильник, від `der Schrank`), `die Waschmaschine` (пральна машина, від `die Maschine`), `das Waschbecken` (умивальник, від `das Becken`).",
+      "cards": [
+        {
+          "title": "Меблі (die Möbel)",
+          "badge": "9 слів",
+          "lines": [
+            "**der Schrank, ¨-e** (шафа) · **der Tisch, -e** (стіл) · **der Schreibtisch, -e** (письмовий стіл)",
+            "**der Stuhl, ¨-e** (стілець) · **der Sessel, -** (крісло) · **der Teppich, -e** (килим)",
+            "**das Sofa, -s** (диван) · **das Bett, -en** (ліжко) · **das Regal, -e** (стелаж, полиця)"
+          ]
+        },
+        {
+          "title": "Електроприлади (die Elektrogeräte)",
+          "badge": "5 слів",
+          "lines": [
+            "**die Lampe, -n** (лампа) · **die Waschmaschine, -n** (пральна машина)",
+            "**der Kühlschrank, ¨-e** (холодильник) · **der Herd, -e** (плита) · **der Fernseher, -** (телевізор)"
+          ]
+        },
+        {
+          "title": "Ванна (das Bad)",
+          "badge": "3 слова",
+          "lines": [
+            "**die Dusche, -n** (душ) · **die Badewanne, -n** (ванна) · **das Waschbecken, -** (умивальник, раковина)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Слово die Möbel буває лише у множині",
+        "text": "У німецькій у слова `die Möbel` (меблі) немає однини — з ним завжди стоять дієслово `sind` і займенник `sie`: *Die Möbel **sind** sehr schön. **Sie** sind neu.* (Меблі дуже гарні. Вони нові.)"
+      },
+      "examples": [
+        {
+          "de": "Die Möbel sind sehr schön und nicht teuer.",
+          "ru": "Меблі дуже гарні й недорогі."
+        },
+        {
+          "de": "In der Wohnung ist ein Bad mit Dusche und Badewanne.",
+          "ru": "У квартирі є ванна кімната з душем і ванною."
+        },
+        {
+          "de": "Im Zimmer stehen ein Bett, ein Schrank, ein Schreibtisch, ein Tisch und zwei Stühle.",
+          "ru": "У кімнаті стоять ліжко, шафа, письмовий стіл, стіл і два стільці."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3b",
+      "variant": "rule",
+      "badge": "Граматика · Plural",
+      "title": "П'ять моделей множини (Plural)",
+      "body": "У множині (*Plural* — форма для двох і більше предметів) в усіх іменників один спільний артикль `die`, незалежно від роду в однині. А от закінчення буває п'яти типів, тому в німецькій слово завжди вчать разом із формою Plural.\n\n## Як читати позначки у словнику\nУ словнику після слова через кому подають закінчення Plural, а умлаут позначають двома крапками `¨`:\n• **der Stuhl, ¨-e** → `die Stühle` (голосний отримує умлаут + закінчення `-e`)\n• **das Bett, -en** → `die Betten` (додається `-en`)\n• **der Sessel, -** → `die Sessel` (форма не змінюється, змінюється лише артикль `der → die`)",
+      "table": {
+        "caption": "П'ять моделей множини (Plural)",
+        "headers": [
+          "Модель",
+          "Приклади з перекладом"
+        ],
+        "rows": [
+          [
+            "**- / ¨-**\n(без закінчення)",
+            "das Zimmer → **die Zimmer** (кімнати)\nder Sessel → **die Sessel** (крісла)\nder Fernseher → **die Fernseher** (телевізори)\ndas Waschbecken → **die Waschbecken** (умивальники)"
+          ],
+          [
+            "**-(e)n**",
+            "die Lampe → **die Lampen** (лампи)\ndas Bett → **die Betten** (ліжка)\ndie Dusche → **die Duschen** (душі)\ndie Wohnung → **die Wohnungen** (квартири)"
+          ],
+          [
+            "**-e / ¨-e**",
+            "der Tisch → **die Tische** (столи)\ndas Regal → **die Regale** (полиці)\nder Stuhl → **die Stühle** (стільці)\nder Schrank → **die Schränke** (шафи)"
+          ],
+          [
+            "**-er / ¨-er**",
+            "das Bad → **die Bäder** (ванні)\ndas Haus → **die Häuser** (будинки)"
+          ],
+          [
+            "**-s**",
+            "das Sofa → **die Sofas** (дивани)\ndas Handy → **die Handys** (мобільні)\ndas Büro → **die Büros** (офіси)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "У множині немає артикля ein",
+        "text": "В однині кажуть *ein Stuhl* (стілець), а в множині при першій згадці артикль просто опускають: *Hier sind Stühle und Tische.* (Тут стільці й столи.) При повторі додають `die`: *Die Stühle sind modern.* (Стільці сучасні.)"
+      },
+      "examples": [
+        {
+          "de": "Haben Sie Schränke, Sofas und auch Waschmaschinen?",
+          "ru": "У Вас є шафи, дивани і пральні машини?"
+        },
+        {
+          "de": "Die Schränke und die Sofas sind hier, die Waschmaschinen sind dort.",
+          "ru": "Шафи й дивани тут, а пральні машини там."
+        },
+        {
+          "de": "Hier ist eine Waschmaschine für 70 Franken und die Waschmaschine dort kostet 250 Franken.",
+          "ru": "Тут пральна машина за 70 франків, а та пральна машина коштує 250 франків."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3c",
+      "variant": "rule",
+      "badge": "Оцінка · gefallen",
+      "title": "Як запитати, чи подобається річ: gefallen і шкала оцінок",
+      "body": "Щоб запитати «Як тобі / Вам подобається …?», використовують дієслово `gefallen`. Підмет у такій фразі — сам предмет, тому дієслово змінюється за числом предмета: для одного предмета — `gefällt` (голосний `a → ä`), для кількох — `gefallen`.\n\n## Кому подобається: dir чи Ihnen\n• **На «ти»** — `dir` (тобі): *Wie gefällt **dir** der Tisch?* (Як тобі стіл?)\n• **На «Ви»** — `Ihnen` (Вам, завжди з великої): *Wie gefallen **Ihnen** die Stühle?* (Як Вам стільці?)\n• **Привернути увагу і погодитися** — *Schau mal!* (Подивися!) · *Schauen Sie mal!* (Подивіться!) · *Das finde ich auch.* (Я теж так вважаю.)",
+      "cards": [
+        {
+          "title": "gefällt (один предмет) vs gefallen (кілька)",
+          "badge": "dir · Ihnen",
+          "lines": [
+            "Один предмет: *Wie **gefällt** dir / Ihnen der Tisch?*\nЯк тобі / Вам подобається стіл? (`der Tisch` — один → `gefällt`)",
+            "Кілька предметів: *Wie **gefallen** dir / Ihnen die Stühle?*\nЯк тобі / Вам подобаються стільці? (`die Stühle` — багато → `gefallen`)",
+            "На «Ви» про один предмет: *Wie **gefällt** Ihnen das Bett hier?*\nЯк Вам це ліжко? (`das Bett` — одне → `gefällt`, навіть із `Ihnen`)"
+          ]
+        },
+        {
+          "title": "Шкала оцінок від найкращої до найгіршої",
+          "badge": "5 щаблів",
+          "lines": [
+            "**Sehr gut.** — Дуже добре. · **Gut.** — Добре.",
+            "**Nicht schlecht.** — Непогано.",
+            "**Es geht.** — Так собі (нормально). · **Nicht so gut.** — Не дуже. · **Schlecht.** — Погано."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не плутай Ihnen із підметом",
+        "text": "Слово `Ihnen` (Вам) не впливає на закінчення дієслова. Дивися лише на річ у питанні: *Wie **gefällt** Ihnen das Sofa?* (диван один → `gefällt`), але *Wie **gefallen** dir die Sessel?* (крісел багато → `gefallen`)."
+      },
+      "examples": [
+        {
+          "de": "Wie gefallen Ihnen denn die Stühle? — Sehr gut. Die Farbe ist sehr schön.",
+          "ru": "Як Вам стільці? — Дуже подобаються. Колір дуже гарний."
+        },
+        {
+          "de": "Schau mal! Wie gefällt dir die Lampe dort? — Nicht schlecht. Sie ist sehr modern!",
+          "ru": "Подивися! Як тобі та лампа? — Непогано. Вона дуже сучасна!"
+        },
+        {
+          "de": "Wie gefällt dir der Teppich? — Nicht so gut. Er ist hässlich.",
+          "ru": "Як тобі килим? — Не дуже. Він негарний."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3d",
+      "variant": "rule",
+      "badge": "Словник · Кольори",
+      "title": "Кольори та відтінки: hell- і dunkel-",
+      "body": "Назви кольорів поводяться як звичайні прикметники: після `ist` або `sind` вони не змінюють закінчення (*Mein Tisch ist grau*, *Meine Stühle sind schwarz*). Запитати про колір можна готовою фразою *Welche Farbe hat …?* (Якого кольору …?).\n\n## Як зробити відтінок світлішим або темнішим\nПрефікси `hell-` і `dunkel-` пишуться з кольором разом в одне слово:\n• **Світліше (hell-)** — `hellrot` (світло-червоний), `hellgrün` (світло-зелений), `hellblau` (блакитний, світло-синій)\n• **Темніше (dunkel-)** — `dunkelrot` (темно-червоний), `dunkelbraun` (темно-коричневий), `dunkelblau` (темно-синій)",
+      "table": {
+        "caption": "Вісім базових кольорів",
+        "headers": [
+          "Колір",
+          "Переклад",
+          "Приклад із перекладом"
+        ],
+        "rows": [
+          [
+            "**schwarz**",
+            "чорний",
+            "*Meine Stühle sind schwarz.* (Мої стільці чорні.)"
+          ],
+          [
+            "**grau**",
+            "сірий",
+            "*Mein Tisch ist grau.* (Мій стіл сірий.)"
+          ],
+          [
+            "**weiss**",
+            "білий",
+            "*Mein Kühlschrank ist weiss.* (Мій холодильник білий.)"
+          ],
+          [
+            "**grün**",
+            "зелений",
+            "*Die Lampe ist grün.* (Лампа зелена.)"
+          ],
+          [
+            "**braun**",
+            "коричневий",
+            "*Meine Sessel sind braun.* (Мої крісла коричневі.)"
+          ],
+          [
+            "**blau**",
+            "синій",
+            "*Mein Sofa ist blau.* (Мій диван синій.)"
+          ],
+          [
+            "**rot**",
+            "червоний",
+            "*Mein Schrank ist rot.* (Моя шафа червона.)"
+          ],
+          [
+            "**gelb**",
+            "жовтий",
+            "*Der Teppich ist gelb.* (Килим жовтий.)"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Білий колір у Швейцарії — weiss",
+        "text": "Слово `weiss` (білий) у Швейцарії завжди пишеться з `ss`: *Mein Kühlschrank ist **weiss**.* · *Das Sofa ist **weiss**.*"
+      },
+      "examples": [
+        {
+          "de": "Mein Kühlschrank ist dunkelrot. Und dein Kühlschrank? — Mein Kühlschrank ist weiss.",
+          "ru": "Мій холодильник темно-червоний. А твій? — Мій холодильник білий."
+        },
+        {
+          "de": "Mein Regal ist hellrot und mein Sofa ist dunkelblau.",
+          "ru": "Мій стелаж світло-червоний, а диван темно-синій."
+        },
+        {
+          "de": "Welche Farbe hat der Tisch? — Also, er ist dunkelbraun.",
+          "ru": "Якого кольору стіл? — Ну, він темно-коричневий."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4a",
+      "variant": "rule",
+      "badge": "Числа · 100–1'000'000",
+      "title": "Сотні, тисячі, мільйон, ціни та розміри",
+      "body": "Числа від ста до мільйона потрібні для оренди, цін на меблі й розмірів кімнат. Усі складені числа до мільйона пишуться **разом в одне слово**, а `eine Million` — окремо й з великої літери, бо це іменник жіночого роду.\n\n## Як читати довгі числа і ціни\n• **Сотні й тисячі** — `ein` на початку часто опускають: `100` = `(ein-)hundert`, `1'000` = `(ein-)tausend`, `120` = `hundertzwanzig`.\n• **Десятки в кінці** — як і до ста, спочатку одиниці, потім десятки через `und`: `299` = `zweihundertneunundneunzig`.\n• **Розміри і площа** — `1 Meter (m) = 100 Zentimeter (cm)`, знак `×` читають `mal` («на»): `60 × 120 cm` = *sechzig mal hundertzwanzig Zentimeter*; `1 m² / 1 qm` = *ein Quadratmeter*.",
+      "table": {
+        "caption": "Великі числа, ціни та розміри",
+        "headers": [
+          "Запис",
+          "Як читати і перекладати"
+        ],
+        "rows": [
+          [
+            "**100** / **200** / **300**",
+            "(ein-)hundert / zweihundert / dreihundert"
+          ],
+          [
+            "**400** / **500** / **600**",
+            "vierhundert / fünfhundert / sechshundert"
+          ],
+          [
+            "**700** / **800** / **900**",
+            "siebenhundert / achthundert / neunhundert"
+          ],
+          [
+            "**1'000** / **10'000**",
+            "(ein-)tausend / zehntausend"
+          ],
+          [
+            "**100'000** / **1'000'000**",
+            "hunderttausend / eine Million"
+          ],
+          [
+            "**Fr. 299.–**",
+            "zweihundertneunundneunzig Franken"
+          ],
+          [
+            "**Fr. 9.50**",
+            "neun Franken fünfzig (9 франків 50 рапенів)"
+          ],
+          [
+            "**60 × 120 cm**",
+            "sechzig mal hundertzwanzig Zentimeter"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Як читають ціни з рапенами",
+        "text": "У ціні з рапенами слово `Rappen` зазвичай опускають, називаючи `Franken` посередині: `Fr. 9.50` читають *neun Franken fünfzig* (дев'ять франків п'ятдесят), `Fr. 10.20` — *zehn Franken zwanzig*."
+      },
+      "swissNote": {
+        "title": "Апостроф у тисячах, запис франків і мобільні номери",
+        "text": "• Тисячі у Швейцарії відокремлюють апострофом: `1'000`, `1'600`, `1'000'000`.\n• Ціну пишуть із `Fr.` попереду, а рівну суму без рапенів закривають крапкою й тире: **Fr. 299.–**, **Fr. 1'200.–** (з рапенами ставлять крапку: **Fr. 9.50**).\n• Швейцарські мобільні номери (`Handynummer`) починаються з `076 / 077 / 078 / 079` і діляться на блоки: `077 701 10 80`."
+      },
+      "examples": [
+        {
+          "de": "Was kostet das Sofa? — Fr. 299.–.",
+          "ru": "Скільки коштує диван? — 299 франків."
+        },
+        {
+          "de": "Wie gross ist das Kinderbett? — 60 mal 120 Zentimeter.",
+          "ru": "Якого розміру дитяче ліжко? — 60 на 120 сантиметрів."
+        },
+        {
+          "de": "Meine Handynummer ist 076 666 77 00.",
+          "ru": "Мій номер мобільного: 076 666 77 00."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4b",
+      "variant": "swiss",
+      "badge": "У Швейцарії · Оголошення",
+      "title": "Як читати оголошення про житло (Wohnungsinserate)",
+      "body": "В оголошеннях про оренду майже кожне друге слово скорочене, щоб текст помістився у кілька рядків. Спочатку дивися на дієслово — `suchen` (шукаю житло) чи `vermieten` (здаю житло), а потім перевіряй, чи входять у ціну комунальні витрати (`NK`).\n\n## Часті фрази з оголошень\n• **ab sofort** — одразу, відтепер (*suche ab sofort eine 2-Zi.-Whg.* — шукаю 2-кімнатну квартиру відтепер)\n• **von privat** — від приватної особи, без агентства\n• **3. Stock** — 3-й поверх · **Einbauküche** — вбудована кухня · **Tiefgarage** — підземний гараж\n• **2–3 Monatsmieten Kaution** — завдаток у розмірі 2–3 місячних орендних плат\n• **Ich freue mich auf Ihren Anruf.** — Чекаю на Ваш дзвінок (ввічливе завершення оголошення, буквально «радію Вашому дзвінку»)",
+      "table": {
+        "caption": "Скорочення в оголошеннях про житло",
+        "headers": [
+          "Скорочення",
+          "Розшифровка і переклад"
+        ],
+        "rows": [
+          [
+            "**Zi.**",
+            "das Zimmer (кімната: `2-Zi.-Whg.`)"
+          ],
+          [
+            "**Whg.**",
+            "die Wohnung (квартира)"
+          ],
+          [
+            "**m² / qm**",
+            "der Quadratmeter (квадратний метр)"
+          ],
+          [
+            "**NK**",
+            "die Nebenkosten (комунальні витрати)"
+          ],
+          [
+            "**inkl.**",
+            "inklusive (включаючи: `inkl. NK`)"
+          ],
+          [
+            "**ca.**",
+            "circa (близько, приблизно)"
+          ],
+          [
+            "**möbl.**",
+            "möbliert (мебльований)"
+          ],
+          [
+            "**max.**",
+            "maximal (максимум, не більше)"
+          ],
+          [
+            "**Fr.**",
+            "der Franken (франк)"
+          ],
+          [
+            "**Tel.**",
+            "das Telefon (телефон)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "suchen (шукати) vs vermieten (здавати)",
+        "text": "У першому рядку оголошення одразу видно, хто його подав:\n• **Ehepaar sucht eine 3-4-Zimmer-Wohnung** — подружня пара шукає квартиру.\n• **Vermiete möbliertes Appartement, 36 m²** — здаю мебльовану студію, 36 м²."
+      },
+      "swissNote": {
+        "title": "Оголошення на ринку житла Швейцарії",
+        "text": "• Оголошення у Швейцарії називають **das Inserat** (множина `die Inserate`).\n• У швейцарських оголошеннях майже завжди пишуть `Fr. 1'600.– inkl. NK` (включаючи комунальні) і зазначають завдаток `Kaution`.\n• Оголошення про кімнату у спільній квартирі часто називають **Zimmer frei!** («Вільна кімната!»): *Es ist 21 Quadratmeter gross, hell, ruhig und kostet 650 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Vermiete möbliertes Appartement, 36 m², neue Küche, Fr. 1'600.– inkl. NK.",
+          "ru": "Здаю мебльовану студію, 36 м², нова кухня, 1'600 франків включаючи комунальні."
+        },
+        {
+          "de": "Frau sucht ab sofort 2-Zi.-Whg. mit Balkon in Uster bis max. Fr. 1'300.– inkl. NK.",
+          "ru": "Жінка шукає відтепер 2-кімнатну квартиру з балконом в Устері до макс. 1'300 франків вкл. комунальні."
+        },
+        {
+          "de": "Ich freue mich auf Ihren Anruf. Tel. 078 788 67 67.",
+          "ru": "Чекаю на Ваш дзвінок. Тел. 078 788 67 67."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5a",
+      "variant": "rule",
+      "badge": "Дзвінок за оголошенням",
+      "title": "Телефонна розмова: колір, розміри H / B / T і перегляд",
+      "body": "Коли телефонуєш за оголошенням про продаж меблів (`verkaufen` — продавати), розмова йде за зрозумілою схемою: представитися, перевірити наявність, уточнити колір і габарити та домовитися про перегляд (`anschauen`).\n\n## Живі розмовні зв'язки\nЩоб діалог звучав природно, додавай короткі реакції:\n• **Перевірити факт** — `…, richtig?` / `…, oder?` (правильно? / чи не так?) → відповідь `Ja, genau.` (Так, точно.)\n• **Підтримати бесіду** — `Aha, gut!` (Ага, добре!) · `Also, …` (Отже / ну, …) · `Ah ja, danke.` (А, так, дякую.)",
+      "cards": [
+        {
+          "title": "П'ять кроків дзвінка за оголошенням",
+          "badge": "Am Telefon",
+          "lines": [
+            "1. **Початок**: *Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?* / *Ist das Sofa noch da?*\nДобрий день, це Гюслер. Ви ж продаєте письмовий стіл, правильно? / Диван ще є?",
+            "2. **Колір**: *Welche Farbe hat der Tisch?* — *Also, er ist dunkelbraun.*\nЯкого кольору стіл? — Ну, він темно-коричневий.",
+            "3. **Розміри і вік**: *Wie lang / breit / hoch / alt ist er denn?*\nЯкої він довжини / ширини / висоти / скільки йому років?",
+            "4. **Перегляд**: *Ich möchte den Tisch gern anschauen. Sind Sie heute / morgen zu Hause?*\nЯ хочу подивитися стіл. Ви сьогодні / завтра вдома?",
+            "5. **Адреса**: *Ja, ich bin da.* — *Und wo wohnen Sie?* — *An der Brunnaustrasse 76.*\nТак, я вдома. — А де Ви живете? — На Бруннауштрассе, 76."
+          ]
+        },
+        {
+          "title": "Позначення розмірів і точність",
+          "badge": "H · B · T",
+          "lines": [
+            "**H / h** = Höhe / **hoch** (висота / високий) · **B / b** = Breite / **breit** (ширина / широкий) · **T / t** = Tiefe / **tief** (глибина / глибокий)",
+            "**ungefähr** (`ca.`) — приблизно: *ungefähr zwei Meter lang* (близько двох метрів завдовжки, наприклад `2,02 m`)",
+            "**(ganz) genau** — точно, рівно: *Ganz genau ist er zwei Meter und zwei Zentimeter lang.* (Якщо точно, він два метри і два сантиметри завдовжки.)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Вулиця з прийменником «an»: An der Brunnaustrasse 76",
+        "text": "У Швейцарії у відповіді на питання *Wo wohnen Sie?* перед назвою вулиці кажуть **an der**: *An der Brunnaustrasse 76.* (у Німеччині частіше *In der …-strasse*). Слово `Strasse` завжди пишеться з `ss`."
+      },
+      "examples": [
+        {
+          "de": "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+          "ru": "Добрий день, це Гюслер. Ви ж продаєте письмовий стіл, правильно? — Так, точно."
+        },
+        {
+          "de": "Wie breit ist das Sofa ungefähr? — Es ist genau 2,50 Meter breit.",
+          "ru": "Якої ширини приблизно диван? — Він рівно 2,50 метра завширшки."
+        },
+        {
+          "de": "Ich möchte das Sofa gern anschauen. Sind Sie heute zu Hause? — Ja, ich bin da.",
+          "ru": "Я хочу подивитися диван. Ви сьогодні вдома? — Так, я вдома."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5b",
+      "variant": "rule",
+      "badge": "Фонетика · e та i",
+      "title": "Довгі й короткі голосні e та i (Phonetik)",
+      "body": "У німецькій довжина голосного — частина правильного звучання слова. На щастя, орфографія майже завжди сама підказує, тягнути голосний чи вимовляти його коротко.\n\n## Як визначити довжину голосного за написанням\n• **Довгий звук** — коли голосний подвоєний (`ee`), за ним стоїть німе `h` (`eh`), написано сполучення `ie` або після голосного йде лише один приголосний.\n• **Короткий звук** — коли після голосного стоять два однакові приголосні (`tt`, `ss`, `mm`, `ll`) або група приголосних (`sch`, `cht`, `xt`, `tz`).",
+      "table": {
+        "caption": "Довгі й короткі e та i",
+        "headers": [
+          "Звук і підказка",
+          "Приклади з перекладом"
+        ],
+        "rows": [
+          [
+            "**Довге e**\n`ee`, `eh`, один приголосний",
+            "**der Tee** (чай) · **das Ehepaar** (подружня пара) · **zehn** (десять) · **Meter** (метр) · **lesen** (читати) · **wenig** (трохи)"
+          ],
+          [
+            "**Коротке e**\nподвійний приголосний, група",
+            "**das Bett** (ліжко) · **die Adresse** (адреса) · **sechzig** (шістдесят) · **jetzt** (зараз) · **der Text** (текст)"
+          ],
+          [
+            "**Довге i**\n`ie`, `ih`, один приголосний",
+            "**die Miete** (оренда) · **hier** (тут) · **die Musik** (музика) · **die Familie** (сім'я) · **Liter** (літр) · **Kilo** (кілограм)"
+          ],
+          [
+            "**Коротке i**\nподвійний приголосний, група",
+            "**der Tisch** (стіл) · **das Zimmer** (кімната) · **billig** (дешево) · **richtig** (правильно) · **Milch** (молоко) · **Fisch** (риба)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Слухай контраст у парі",
+        "text": "Довге `ie` (`die Miete` — оренда) звучить плавно й протяжно, як чисте довге «і», а коротке `i` (`billig` — дешево, `richtig` — правильно) — уривчасто, з чітким упором на приголосні після нього."
+      },
+      "examples": [
+        {
+          "de": "Ich lebe jetzt in England. Möchten Sie ein wenig Tee? Lesen Sie bitte den Text.",
+          "ru": "Я живу зараз в Англії. Хочете трохи чаю? Прочитайте, будь ласка, текст."
+        },
+        {
+          "de": "Die Miete ist billig. — Das ist richtig. Wo ist das Kinderzimmer? — Hier.",
+          "ru": "Оренда дешева. — Це правильно. Де дитяча кімната? — Тут."
+        },
+        {
+          "de": "Zwei Liter Milch und ein Kilo Fisch, gern.",
+          "ru": "Два літри молока і кілограм риби, будь ласка."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5c",
+      "variant": "rule",
+      "badge": "Робота · Правила в офісі",
+      "title": "Що дозволено і заборонено в офісі: erlaubt і verboten",
+      "body": "У німецьких офісних правилах (*Regeln im Büro*) зазвичай обходяться без довгих заборон — достатньо пари антонімів `erlaubt` (дозволено) і `verboten` (заборонено), а також ввічливих прохань на «Ви».\n\n## Три способи назвати правило\n• **Пряма заборона** — `… ist verboten`: *Essen und Rauchen am Schreibtisch ist verboten.* (Їсти й курити за робочим столом заборонено.)\n• **М'яка заборона** — `… ist / sind nicht erlaubt`: *Hunde sind im Büro nicht erlaubt.* (Собаки в офісі не дозволені.)\n• **Ввічливе прохання** — `Bitte … Sie (nicht) …`: *Bitte telefonieren Sie nicht privat.* (Будь ласка, не телефонуйте в особистих справах.)",
+      "cards": [
+        {
+          "title": "Дозволено (erlaubt)",
+          "badge": "Золоті правила",
+          "lines": [
+            "Їсти на кухні й виходити на балкон: *Wir haben eine Küche und einen Balkon.* (У нас є кухня і балкон.)",
+            "Говорити тихо: *Sprechen Sie leise.* (Говоріть тихо.)",
+            "Телефонувати по роботі: *Das Telefon ist nur für die Arbeit.* (Телефон лише для роботи.)"
+          ]
+        },
+        {
+          "title": "Заборонено (verboten / nicht erlaubt)",
+          "badge": "Обмеження",
+          "lines": [
+            "Шум, музика і мобільні: *Bitte keine Musik und keine Handys!* (Будь ласка, жодної музики і мобільних!)",
+            "Їжа й куріння за столом: *Essen und Rauchen am Schreibtisch ist verboten.* (Їсти й курити за робочим столом заборонено.)",
+            "Домашні тварини: *Hunde sind im Büro nicht erlaubt.* (Собаки в офісі не дозволені.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Коротка заборона без дієслова через Bitte keine …",
+        "text": "На табличках і в пам'ятках часто опускають дієслово і ставлять `Bitte kein / keine` прямо перед іменником: *Bitte keine Musik!* (Будь ласка, без музики!) · *Bitte kein Rauchen!* (Будь ласка, не курити!)"
+      },
+      "examples": [
+        {
+          "de": "Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche.",
+          "ru": "Їсти й курити за робочим столом заборонено. Але в нас є кухня."
+        },
+        {
+          "de": "Hunde sind im Büro nicht erlaubt. Bitte telefonieren Sie nicht privat.",
+          "ru": "Собаки в офісі не дозволені. Будь ласка, не телефонуйте в особистих справах."
+        },
+        {
+          "de": "Sprechen Sie leise. Bitte keine Musik und keine Handys.",
+          "ru": "Говоріть тихо. Будь ласка, жодної музики і мобільних."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5d",
+      "variant": "swiss",
+      "badge": "У Швейцарії · Договір і рахунок",
+      "title": "Договір оренди (Mietvertrag) і банківська виписка (Kontoauszug)",
+      "body": "Після переїзду в нову квартиру надходять два головні документи — договір оренди (`der Mietvertrag`) і виписка з рахунку (`der Kontoauszug`). У них важливо швидко відрізняти регулярні витрати від надходжень.\n\n## Із чого складається плата за житло\n• **Miete + Nebenkosten (NK) = Monatsmiete gesamt** — чиста оренда плюс комунальні витрати дають підсумкову суму на місяць (наприклад, `Fr. 1'090.– + Fr. 110.– = Fr. 1'200.–`).\n• **Окремі рахунки** — електрику (`der Strom`) і телебачення (`TV`) часто списують окремими рядками.",
+      "table": {
+        "caption": "Ключові слова договору та виписки",
+        "headers": [
+          "Слово",
+          "Що означає"
+        ],
+        "rows": [
+          [
+            "**der Mietvertrag, ¨-e**",
+            "договір оренди"
+          ],
+          [
+            "**die Miete / die Nebenkosten**",
+            "оренда / комунальні витрати (NK)"
+          ],
+          [
+            "**die Heizung / der Strom**",
+            "опалення / електрика"
+          ],
+          [
+            "**die Lastschrift, -en**",
+            "списання з рахунку (мінус у виписці)"
+          ],
+          [
+            "**die Gutschrift, -en**",
+            "зарахування на рахунок (плюс у виписці)"
+          ],
+          [
+            "**der Lohn / der Bargeldbezug**",
+            "зарплата / зняття готівки"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Слова зі швейцарської виписки та листування",
+        "text": "• У швейцарських банківських виписках зарплату називають **der Lohn**, а зняття готівки в банкоматі — **der Bargeldbezug**.\n• У коротких повідомленнях друзям у Швейцарії вітаються **Hoi!**: *Hoi Maria, im Internet sind heute Inserate: Schreibtisch, Sofa schwarz, nicht teuer!*"
+      },
+      "examples": [
+        {
+          "de": "Die Miete beträgt Fr. 1'090.– und die Nebenkosten Fr. 110.–.",
+          "ru": "Оренда становить 1'090 франків, а комунальні витрати — 110 франків."
+        },
+        {
+          "de": "Hoi Maria, im Internet sind heute Inserate: Schreibtisch, Sofa schwarz, nicht teuer!",
+          "ru": "Привіт, Маріє, в інтернеті сьогодні є оголошення: письмовий стіл, чорний диван, недорого!"
+        }
+      ]
+    },
+    {
+      "id": "ins-04-6a",
+      "variant": "tip",
+      "badge": "Підсумок · Чекліст",
+      "title": "П'ять частих помилок перед перевіркою",
+      "body": "Коротка звірка п'яти правил, де найчастіше помиляються в темі житла.\n\n## На що дивитися\n• **Займенник залежить від німецького артикля**\n  `der Balkon / der Schrank → er` · `das Zimmer / das Bad / das Sofa → es` · `die Wohnung / die Küche → sie` · множина (`die Stühle` — стільці) → `sie`\n• **Вибір nicht чи kein / keine**\n  із прикметником, місцем або країною ставлять `nicht` (*nicht teuer* — недорого, *nicht verheiratet* — не у шлюбі, *nicht aus der Schweiz* — не зі Швейцарії), а з іменником без означеного артикля — `kein / keine` (*kein Haus* — немає будинку, *keine Wohnung* — немає квартири, *keine Kinder* — немає дітей)\n• **gefällt (один предмет) vs gefallen (кілька)**\n  *Wie gefällt dir das Bett?* (Як тобі ліжко?) · *Wie gefallen Ihnen die Stühle?* (Як Вам стільці?)\n• **Множина і слово die Möbel**\n  `die Möbel` завжди у множині (*Die Möbel sind neu* — Меблі нові); у складних слів рід і Plural беруть за останнім словом (`das Wohnzimmer → die Wohnzimmer`, `der Kühlschrank → die Kühlschränke`)\n• **Розміри, скорочення і дзвінок**\n  `H / B / T` (`hoch` — висота, `breit` — ширина, `tief` — глибина), `1,40 mal 2,00 Meter`, `inkl. NK` (вкл. комунальні), `ca.` (близько), `möbl.` (мебльована), *Ich möchte das Bett gern anschauen.* (Я хочу подивитися ліжко.)",
+      "swissNote": {
+        "title": "Швейцарські маркери уроку",
+        "text": "`der Gang` (коридор) · `das Inserat` (оголошення) · `An der …-strasse` (адреса вулиці) · `Fr. 1'200.– inkl. NK` (франки, апостроф у тисячах, комунальні) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!` · завжди `ss` (`gross`, `hässlich`, `weiss`, `Strasse`)"
+      },
+      "examples": [
+        {
+          "de": "Der Schrank ist sehr schön. Was kostet er? — Er kostet 500 Franken.",
+          "ru": "Шафа дуже гарна. Скільки вона коштує? — Вона коштує 500 франків."
+        },
+        {
+          "de": "Sie hat keine Wohnung und sie ist nicht verheiratet.",
+          "ru": "У неї немає квартири, і вона незаміжня."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 головних конструкцій Лекції 4",
+    "intro": "Опорні фрази з усіх тем уроку.",
+    "items": [
+      {
+        "de": "Das ist meine Wohnung. Hier ist der Gang und dort ist die Küche.",
+        "ru": "Це моя квартира. Тут коридор, а там кухня."
+      },
+      {
+        "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+        "ru": "Кімната дуже гарна, але дорога."
+      },
+      {
+        "de": "Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+        "ru": "Як твоя кімната в Курі? — Вона маленька, але дуже світла."
+      },
+      {
+        "de": "Der Stuhl ist nicht schön. Sie haben keine Möbel.",
+        "ru": "Стілець негарний. У них немає меблів."
+      },
+      {
+        "de": "Wie gefällt dir der Tisch? — Nicht so gut. Und wie gefallen Ihnen die Stühle? — Sehr gut!",
+        "ru": "Як тобі стіл? — Не дуже. А як Вам стільці? — Дуже подобаються!"
+      },
+      {
+        "de": "Mein Kühlschrank ist weiss und mein Sofa ist dunkelblau.",
+        "ru": "Мій холодильник білий, а диван темно-синій."
+      },
+      {
+        "de": "Vermiete möbliertes Appartement, ca. 36 m², Fr. 1'600.– inkl. NK.",
+        "ru": "Здаю мебльовану студію, бл. 36 м², 1'600 франків вкл. комунальні."
+      },
+      {
+        "de": "Guten Tag. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+        "ru": "Добрий день. Ви ж продаєте письмовий стіл, правильно? — Так, точно."
+      },
+      {
+        "de": "Wie gross ist das Bett? — 1,40 mal 2,00 Meter. Ich möchte es gern anschauen.",
+        "ru": "Якого розміру ліжко? — 1,40 на 2,00 метра. Я хочу його подивитися."
+      },
+      {
+        "de": "Sind Sie heute zu Hause? Und wo wohnen Sie? — Ja, ich bin da. An der Brunnaustrasse 76.",
+        "ru": "Ви сьогодні вдома? І де Ви живете? — Так, я вдома. На Бруннауштрассе, 76."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Кімнати та означений артикль",
+      "subtitle": "Кімнати квартири, der Gang, ein → der / das / die і hier / dort",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Опис житла, er / es / sie і заперечення",
+      "subtitle": "Прикметники-антоніми, займенники за артиклем і nicht vs kein / keine",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Меблі, множина, gefallen і кольори",
+      "subtitle": "Меблі й die Möbel, 5 моделей Plural, подобається / не подобається та відтінки",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Числа до мільйона та оголошення",
+      "subtitle": "Сотні, тисячі з апострофом, ціни в Fr. і скорочення в Inseraten",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Дзвінок, фонетика, офіс і договір оренди",
+      "subtitle": "Розмова за оголошенням, довгі й короткі e / i, правила в офісі та виписка",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Підсумок",
+      "title": "П'ять частих помилок",
+      "subtitle": "Перевірка головних правил перед практикою",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l04-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Швейцарська лексика",
+      "type": "choice",
+      "promptRu": "Як у Швейцарії називають коридор або передпокій у квартирі?",
+      "options": [
+        "der Gang",
+        "das Bad",
+        "der Balkon",
+        "die Küche"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії коридор у квартирі називають **der Gang** (множина `die Gänge`)."
+    },
+    {
+      "id": "l04-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Кімнати",
+      "type": "match",
+      "promptRu": "З'єднай німецьку назву кімнати з перекладом:",
+      "pairs": [
+        {
+          "left": "das Schlafzimmer",
+          "right": "спальня"
+        },
+        {
+          "left": "das Wohnzimmer",
+          "right": "вітальня"
+        },
+        {
+          "left": "das Arbeitszimmer",
+          "right": "робочий кабінет"
+        },
+        {
+          "left": "die Küche",
+          "right": "кухня"
+        }
+      ],
+      "explanationRu": "Усі складні слова на `-zimmer` середнього роду (`das`), а `die Küche` — жіночого роду."
+    },
+    {
+      "id": "l04-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Означений артикль",
+      "type": "cloze",
+      "promptRu": "Доповни діалог: при першій згадці став ein / eine, при другій — der / die:",
+      "parts": [
+        "Ist hier auch ",
+        " Balkon? — Ja, ",
+        " Balkon ist dort. Und ist hier ",
+        " Küche? — Ja, ",
+        " Küche ist hier."
+      ],
+      "bank": [
+        "ein",
+        "der",
+        "eine",
+        "die",
+        "das"
+      ],
+      "answers": [
+        "ein",
+        "der",
+        "eine",
+        "die"
+      ],
+      "translationRu": "Тут є і балкон? — Так, балкон там. А тут є кухня? — Так, кухня тут.",
+      "explanationRu": "Уперше називаємо предмет через `ein / eine` (`ein Balkon`, `eine Küche`), а при повторі переходимо на `der / die` (`der Balkon`, `die Küche`)."
+    },
+    {
+      "id": "l04-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Питання про кімнату",
+      "type": "builder",
+      "promptRu": "Збери питання про те, де розташована кухня:",
+      "translationRu": "А де кухня?",
+      "correctTokens": [
+        "Wo",
+        "ist",
+        "denn",
+        "die",
+        "Küche"
+      ],
+      "distractors": [
+        "der",
+        "sind"
+      ],
+      "explanationRu": "На 1-му місці питальне слово `Wo`, на 2-му — дієслово **ist**, а `die Küche` жіночого роду."
+    },
+    {
+      "id": "l04-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Антоніми",
+      "type": "match",
+      "promptRu": "З'єднай прикметники з протилежним значенням:",
+      "pairs": [
+        {
+          "left": "alt",
+          "right": "neu"
+        },
+        {
+          "left": "hell",
+          "right": "dunkel"
+        },
+        {
+          "left": "teuer",
+          "right": "billig"
+        },
+        {
+          "left": "breit",
+          "right": "schmal"
+        }
+      ],
+      "explanationRu": "Базові пари антонімів: `alt ↔ neu` (старий/новий), `hell ↔ dunkel` (світлий/темний), `teuer ↔ billig` (дорогий/дешевий), `breit ↔ schmal` (широкий/вузький)."
+    },
+    {
+      "id": "l04-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · sehr, aber, nicht",
+      "type": "cloze",
+      "promptRu": "Встав слова sehr, aber і nicht за змістом:",
+      "parts": [
+        "Das Zimmer ist ",
+        " schön, ",
+        " es ist ",
+        " billig."
+      ],
+      "bank": [
+        "sehr",
+        "aber",
+        "nicht",
+        "kein"
+      ],
+      "answers": [
+        "sehr",
+        "aber",
+        "nicht"
+      ],
+      "translationRu": "Кімната дуже гарна, але вона недешева.",
+      "explanationRu": "`sehr` підсилює ознаку (`sehr schön`), `aber` протиставляє, а перед прикметником `billig` завжди стоїть **nicht**."
+    },
+    {
+      "id": "l04-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Займенник er / es / sie",
+      "type": "choice",
+      "promptRu": "Який займенник замінює слово «das Zimmer»?",
+      "contextDe": "Wie ist dein Zimmer in Chur? — ___ ist klein, aber sehr hell.",
+      "options": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`das Zimmer` середнього роду (`das`), тому його замінює займенник **Es** (а не `Sie`)."
+    },
+    {
+      "id": "l04-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · nicht vs kein / keine",
+      "type": "cloze",
+      "promptRu": "Вибери правильне заперечення: nicht, kein чи keine:",
+      "parts": [
+        "Das Bad ist ",
+        " gross, und die Wohnung hat ",
+        " Arbeitszimmer und ",
+        " Möbel."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "translationRu": "Ванна невелика, і у квартирі немає кабінету та немає меблів.",
+      "explanationRu": "Перед прикметником `gross` стоїть **nicht**, перед `das Arbeitszimmer` — **kein**, а перед множиною `die Möbel` — **keine**."
+    },
+    {
+      "id": "l04-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Множина",
+      "type": "match",
+      "promptRu": "З'єднай предмет меблів із його формою множини:",
+      "pairs": [
+        {
+          "left": "der Stuhl",
+          "right": "die Stühle"
+        },
+        {
+          "left": "das Bett",
+          "right": "die Betten"
+        },
+        {
+          "left": "der Schrank",
+          "right": "die Schränke"
+        },
+        {
+          "left": "das Sofa",
+          "right": "die Sofas"
+        }
+      ],
+      "explanationRu": "Різні моделі Plural: `¨-e` (`Stühle`, `Schränke`), `-en` (`Betten`) і `-s` (`Sofas`)."
+    },
+    {
+      "id": "l04-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Слово die Möbel",
+      "type": "choice",
+      "promptRu": "Вибери правильне дієслово для слова «die Möbel»:",
+      "contextDe": "Die Möbel ___ sehr modern und nicht teuer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Слово `die Möbel` вживається лише у множині, тому завжди потрібне **sind**."
+    },
+    {
+      "id": "l04-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Діалог із gefallen",
+      "type": "dialogue",
+      "situationRu": "У меблевому магазині продавець запитує на «Ви» про стільці, і вони тобі дуже подобаються",
+      "speakerName": "Продавець",
+      "speakerLineDe": "Hier sind Stühle und Tische. Wie gefallen Ihnen denn die Stühle?",
+      "speakerLineRu": "Тут стільці й столи. Як Вам стільці?",
+      "options": [
+        "Sehr gut! Sie sind sehr modern und die Farbe ist schön.",
+        "Sehr gut! Er ist sehr modern.",
+        "Es geht. Ich habe keine Möbel.",
+        "Nein, das Zimmer ist dunkel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Stühle` у множині → займенник **Sie** і дієслово **sind**. «Дуже подобаються» — **Sehr gut!**"
+    },
+    {
+      "id": "l04-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Питання з gefallen",
+      "type": "builder",
+      "promptRu": "Збери питання на «ти» про один стіл:",
+      "translationRu": "Як тобі подобається стіл?",
+      "correctTokens": [
+        "Wie",
+        "gefällt",
+        "dir",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "gefallen",
+        "die"
+      ],
+      "explanationRu": "`der Tisch` в однині, тому дієслово стоїть у формі **gefällt**."
+    },
+    {
+      "id": "l04-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Розміри",
+      "type": "choice",
+      "promptRu": "Як правильно прочитати розмір дитячого ліжка «60 × 120 cm»?",
+      "options": [
+        "sechzig mal hundertzwanzig Zentimeter",
+        "sechzehn mal zweihundert Zentimeter",
+        "sechzig und hundertzwanzig Meter",
+        "sechshundert mal zwanzig Zentimeter"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Знак `×` у розмірах читають **mal**, `60` — `sechzig`, `120` — `hundertzwanzig`, `cm` — `Zentimeter`."
+    },
+    {
+      "id": "l04-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Великі числа",
+      "type": "match",
+      "promptRu": "З'єднай число у швейцарському записі з його читанням:",
+      "pairs": [
+        {
+          "left": "1'000",
+          "right": "tausend"
+        },
+        {
+          "left": "10'000",
+          "right": "zehntausend"
+        },
+        {
+          "left": "100'000",
+          "right": "hunderttausend"
+        },
+        {
+          "left": "1'000'000",
+          "right": "eine Million"
+        }
+      ],
+      "explanationRu": "У Швейцарії тисячі відокремлюють апострофом; `1'000`–`100'000` пишуться в одне слово, а `eine Million` — окремо з великої."
+    },
+    {
+      "id": "l04-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Скорочення в оголошеннях",
+      "type": "match",
+      "promptRu": "З'єднай скорочення з оголошення про квартиру з його значенням:",
+      "pairs": [
+        {
+          "left": "NK",
+          "right": "комунальні витрати"
+        },
+        {
+          "left": "inkl.",
+          "right": "включаючи"
+        },
+        {
+          "left": "möbl.",
+          "right": "мебльований"
+        },
+        {
+          "left": "ca.",
+          "right": "приблизно, близько"
+        }
+      ],
+      "explanationRu": "`NK` = `die Nebenkosten`, `inkl.` = `inklusive`, `möbl.` = `möbliert`, `ca.` = `circa`."
+    },
+    {
+      "id": "l04-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Оголошення про оренду",
+      "type": "choice",
+      "promptRu": "Що означає оголошення: «Vermiete möbliertes Appartement, 36 m², Fr. 1'600.– inkl. NK»?",
+      "options": [
+        "Здається мебльована студія 36 м², 1'600 франків включаючи комунальні",
+        "Шукають квартиру 36 м² без меблів і без комунальних",
+        "Продаються меблі за 1'600 франків",
+        "Здається 3-кімнатна квартира із садом за 1'600 франків"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Vermiete` — здаю в оренду, `möbliertes Appartement` — мебльована студія, `inkl. NK` — включаючи комунальні витрати."
+    },
+    {
+      "id": "l04-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Дзвінок за оголошенням",
+      "type": "dialogue",
+      "situationRu": "Ти телефонуєш пану Шмідгаузеру за оголошенням про продаж письмового столу",
+      "speakerName": "Пан Шмідгаузер",
+      "speakerLineDe": "Schmidhauser.",
+      "speakerLineRu": "Шмідгаузер (слухаю).",
+      "options": [
+        "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?",
+        "Hoi! Wo ist denn die Küche?",
+        "Auf Wiederhören! Das Zimmer ist sehr klein.",
+        "Guten Tag. Ich habe keine Möbel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Ввічливий початок дзвінка за оголошенням: представитися (`hier ist …`) і уточнити предмет через **Sie verkaufen doch …, richtig?**"
+    },
+    {
+      "id": "l04-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Питання про колір",
+      "type": "builder",
+      "promptRu": "Збери питання про колір столу:",
+      "translationRu": "Якого кольору стіл?",
+      "correctTokens": [
+        "Welche",
+        "Farbe",
+        "hat",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "Was",
+        "sind"
+      ],
+      "explanationRu": "Стале питання про колір — **Welche Farbe hat …?** (`Welche Farbe` стоїть на 1-му місці, дієслово `hat` — на 2-му)."
+    },
+    {
+      "id": "l04-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Швейцарська адреса вулиці",
+      "type": "choice",
+      "promptRu": "Як у Швейцарії відповідають на питання «Und wo wohnen Sie?» із назвою вулиці?",
+      "contextDe": "Und wo wohnen Sie? — ___ Brunnaustrasse 76.",
+      "options": [
+        "An der",
+        "Aus dem",
+        "Mit die",
+        "Bei das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії з назвою вулиці кажуть **An der …-strasse**: *An der Brunnaustrasse 76.*"
+    },
+    {
+      "id": "l04-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Виписка й оренда",
+      "type": "match",
+      "promptRu": "З'єднай термін із договору оренди та банківської виписки з перекладом:",
+      "pairs": [
+        {
+          "left": "die Miete",
+          "right": "орендна плата"
+        },
+        {
+          "left": "die Lastschrift",
+          "right": "списання з рахунку"
+        },
+        {
+          "left": "die Gutschrift",
+          "right": "зарахування на рахунок"
+        },
+        {
+          "left": "der Bargeldbezug",
+          "right": "зняття готівки"
+        }
+      ],
+      "explanationRu": "У швейцарській виписці (`Kontoauszug`) витрати йдуть як `Lastschrift`, надходження (наприклад, `Lohn`) — як `Gutschrift`, а зняття готівки — `Bargeldbezug`."
+    },
+    {
+      "id": "l04-s6-01",
+      "stepId": "step-6",
+      "topic": "Підсумок · Займенники er / es / sie",
+      "type": "cloze",
+      "promptRu": "Встав правильні займенники Er, Es і Sie:",
+      "parts": [
+        "Der Schrank ist schön. ",
+        " kostet 500 Franken. Das Regal ist modern. ",
+        " kostet 50 Franken. Und die Stühle? ",
+        " sind sehr alt."
+      ],
+      "bank": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "answers": [
+        "Er",
+        "Es",
+        "Sie"
+      ],
+      "translationRu": "Шафа гарна. Вона коштує 500 франків. Стелаж сучасний. Він коштує 50 франків. А стільці? Вони дуже старі.",
+      "explanationRu": "`der Schrank → Er`, `das Regal → Es`, `die Stühle (Plural) → Sie`."
+    },
+    {
+      "id": "l04-s6-02",
+      "stepId": "step-6",
+      "topic": "Підсумок · Швейцарська орфографія",
+      "type": "choice",
+      "promptRu": "Вибери варіант, написаний за швейцарським стандартом (без «ß»):",
+      "contextDe": "Das Wohnzimmer ist sehr ___ und der Kühlschrank ist ___.",
+      "options": [
+        "groß / weiß",
+        "gross / weiss",
+        "gross / weiß",
+        "groß / weiss"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "У Швейцарії літери `ß` немає — завжди пишуть `ss`: **gross** і **weiss**.",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l04-s6-03",
+      "stepId": "step-6",
+      "topic": "Підсумок · Дзвінок щодо ліжка",
+      "type": "dialogue",
+      "situationRu": "Продавець щойно назвав розміри ліжка, і ти хочеш прийти його подивитися",
+      "speakerName": "Пан Відлер",
+      "speakerLineDe": "Es ist weiss und 1,40 mal 2,00 Meter gross.",
+      "speakerLineRu": "Воно біле й розміром 1,40 на 2,00 метра.",
+      "options": [
+        "Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?",
+        "Aha, gut. Wie gefallen dir die Betten?",
+        "Nein, ich komme nicht aus der Schweiz.",
+        "Hoi! Das Bett ist kein gross."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Природний наступний крок у дзвінку: **Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?**"
+    },
+    {
+      "id": "l04-s6-04",
+      "stepId": "step-6",
+      "topic": "Підсумок · Заперечення",
+      "type": "builder",
+      "promptRu": "Збери фразу з правильним запереченням:",
+      "translationRu": "Кімната недорога.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "nicht",
+        "teuer"
+      ],
+      "distractors": [
+        "kein",
+        "keine"
+      ],
+      "explanationRu": "Перед прикметником `teuer` завжди ставлять **nicht** (не `kein`)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-04-a",
+      "badge": "Розділ A",
+      "title": "Кімнати та означений артикль",
+      "subtitle": "Кімнати квартири, der / das / die, hier / dort і наголос",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-04-b",
+      "badge": "Розділ B",
+      "title": "Прикметники, er / es / sie і заперечення",
+      "subtitle": "Антоніми, sehr / aber, займенники й nicht vs kein / keine",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-04-c",
+      "badge": "Розділ C",
+      "title": "Меблі, множина, gefallen і кольори",
+      "subtitle": "Меблі, 5 моделей Plural, оцінки та відтінки кольорів",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-04-d",
+      "badge": "Розділ D",
+      "title": "Числа до мільйона та оголошення",
+      "subtitle": "Сотні, тисячі, ціни у франках і скорочення в Inseraten",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-04-e",
+      "badge": "Розділ E і підсумок",
+      "title": "Дзвінок, договір оренди, офіс і мікс",
+      "subtitle": "Телефонний діалог, фонетика, банківська виписка і правила в офісі",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l04-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Кімнати",
+      "type": "choice",
+      "promptRu": "Яка кімната призначена для роботи вдома?",
+      "options": [
+        "das Schlafzimmer",
+        "das Arbeitszimmer",
+        "das Kinderzimmer",
+        "das Badezimmer"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Arbeit` (робота) + `das Zimmer` (кімната) = **das Arbeitszimmer** (робочий кабінет)."
+    },
+    {
+      "id": "l04-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · ein / eine → der / das / die",
+      "type": "cloze",
+      "promptRu": "Постав спочатку неозначений, а потім означений артикль:",
+      "parts": [
+        "St. Gallen ist ",
+        " Stadt in der Ostschweiz. ",
+        " Stadt ist sehr schön."
+      ],
+      "bank": [
+        "eine",
+        "Die",
+        "ein",
+        "Der"
+      ],
+      "answers": [
+        "eine",
+        "Die"
+      ],
+      "translationRu": "Санкт-Галлен — місто у Східній Швейцарії. Місто дуже гарне.",
+      "explanationRu": "`die Stadt` жіночого роду: при першій згадці — **eine Stadt**, при повторі — **Die Stadt**."
+    },
+    {
+      "id": "l04-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Singular vs Plural",
+      "type": "choice",
+      "promptRu": "Вибери правильне дієслово для фрази у множині:",
+      "contextDe": "Hier ___ die Kinderzimmer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Артикль `die` зі словом `Kinderzimmer` (в одн. `das Kinderzimmer`) вказує на множину → потрібне дієслово **sind**."
+    },
+    {
+      "id": "l04-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Порядок слів",
+      "type": "builder",
+      "promptRu": "Збери підтвердження, показуючи на балкон:",
+      "translationRu": "Так, це тут балкон.",
+      "correctTokens": [
+        "Ja",
+        "das",
+        "hier",
+        "ist",
+        "der",
+        "Balkon"
+      ],
+      "distractors": [
+        "die",
+        "sind"
+      ],
+      "explanationRu": "`der Balkon` чоловічого роду, однина → `ist der Balkon`."
+    },
+    {
+      "id": "l04-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Артиклі приміщень",
+      "type": "match",
+      "promptRu": "З'єднай кожне слово з його правильним артиклем:",
+      "pairs": [
+        {
+          "left": "Balkon",
+          "right": "der Balkon"
+        },
+        {
+          "left": "Bad",
+          "right": "das Bad"
+        },
+        {
+          "left": "Toilette",
+          "right": "die Toilette"
+        },
+        {
+          "left": "Gang",
+          "right": "der Gang"
+        }
+      ],
+      "explanationRu": "`der Balkon` і швейцарський `der Gang` — чоловічого роду, `das Bad` — середнього, `die Toilette` — жіночого."
+    },
+    {
+      "id": "l04-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Phonetik (Wortakzent)",
+      "type": "choice",
+      "promptRu": "На яку частину падає головний наголос у складних словах «das Wohnzimmer» і «der Kühlschrank»?",
+      "options": [
+        "На першу частину (Wohn-, Kühl-)",
+        "На останню частину (-zimmer, -schrank)",
+        "На артикль (das, der)",
+        "На останній склад (-mer, -ank)"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У німецьких складних іменниках (*Komposita*) головний наголос завжди на **першому** компоненті, а артикль визначають за останнім."
+    },
+    {
+      "id": "l04-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · hier і dort",
+      "type": "cloze",
+      "promptRu": "Доповни показ квартири словами hier (близько) і dort (далі):",
+      "parts": [
+        "Natürlich, ",
+        " ist der Gang und ",
+        " hinten ist das Schlafzimmer."
+      ],
+      "bank": [
+        "hier",
+        "dort",
+        "wo",
+        "wer"
+      ],
+      "answers": [
+        "hier",
+        "dort"
+      ],
+      "translationRu": "Звісно, тут коридор, а там у глибині спальня.",
+      "explanationRu": "Те, що поруч із тобою — **hier** (тут), трохи далі — **dort** (там)."
+    },
+    {
+      "id": "l04-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Показ квартири",
+      "type": "dialogue",
+      "situationRu": "Гість оглядає твою квартиру й запитує, де кухня",
+      "speakerName": "Гість",
+      "speakerLineDe": "Das ist eine schöne Wohnung! Wo ist denn die Küche?",
+      "speakerLineRu": "Гарна квартира! А де кухня?",
+      "options": [
+        "Die Küche ist dort. Und hier ist das Wohnzimmer.",
+        "Der Küche ist dort. Und das ist ein Balkon.",
+        "Sie kostet 550 Franken im Monat.",
+        "Es geht. Ich habe keine Küche."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Küche` жіночого роду, тому правильно **Die Küche ist dort.**"
+    },
+    {
+      "id": "l04-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Незлічувані та повтор",
+      "type": "choice",
+      "promptRu": "Вибери правильні артиклі для продукту при першій і другій згадці:",
+      "contextDe": "Ist noch ___ Mineralwasser da? — Ja, ___ Mineralwasser kostet 50 Rappen.",
+      "options": [
+        "без артикля / das",
+        "ein / die",
+        "eine / der",
+        "der / das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Речовини й напої без лічби вперше йдуть без артикля (*Ist noch Mineralwasser da?*), а при повторі — з означеним (**das Mineralwasser**)."
+    },
+    {
+      "id": "l04-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Питання про кімнату",
+      "type": "builder",
+      "promptRu": "Збери питання, чи є у квартирі робочий кабінет:",
+      "translationRu": "А тут є і робочий кабінет?",
+      "correctTokens": [
+        "Ist",
+        "hier",
+        "auch",
+        "ein",
+        "Arbeitszimmer"
+      ],
+      "distractors": [
+        "eine",
+        "dort"
+      ],
+      "explanationRu": "У питанні без питального слова дієслово **Ist** стоїть на 1-му місці; `das Arbeitszimmer` середнього роду → **ein Arbeitszimmer**."
+    },
+    {
+      "id": "l04-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Антоніми",
+      "type": "choice",
+      "promptRu": "Добери антонім до прикметника «schön»:",
+      "contextDe": "Die Küche ist nicht schön, sie ist ___.",
+      "options": [
+        "hell",
+        "hässlich",
+        "breit",
+        "neu"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Протилежність слову `schön` (гарний) — **hässlich** (негарний, зі швейцарським `ss`)."
+    },
+    {
+      "id": "l04-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Антоніми",
+      "type": "choice",
+      "promptRu": "Добери антонім до прикметника «breit»:",
+      "contextDe": "Die Strasse ist nicht breit, sie ist ___.",
+      "options": [
+        "schmal",
+        "teuer",
+        "dunkel",
+        "alt"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`breit` (широкий) ↔ **schmal** (вузький)."
+    },
+    {
+      "id": "l04-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Особові займенники",
+      "type": "cloze",
+      "promptRu": "Заміни виділені іменники займенниками Sie, Er і Es:",
+      "parts": [
+        "Wie ist die Wohnung? — ",
+        " ist gross. Und der Balkon? — ",
+        " ist sehr schön. Und das Bad? — ",
+        " ist klein."
+      ],
+      "bank": [
+        "Sie",
+        "Er",
+        "Es",
+        "Wir"
+      ],
+      "answers": [
+        "Sie",
+        "Er",
+        "Es"
+      ],
+      "translationRu": "Яка квартира? — Вона велика. А балкон? — Він дуже гарний. А ванна? — Вона маленька.",
+      "explanationRu": "`die Wohnung → Sie`, `der Balkon → Er`, `das Bad → Es`."
+    },
+    {
+      "id": "l04-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Заперечення прикметника",
+      "type": "choice",
+      "promptRu": "Вибери правильне заперечення:",
+      "contextDe": "Ich bin ___ verheiratet.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verheiratet` (одружений / заміжня) — ознака (прикметник), тому ставимо **nicht**."
+    },
+    {
+      "id": "l04-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Заперечення іменників",
+      "type": "choice",
+      "promptRu": "Вибери правильну пару заперечень:",
+      "contextDe": "Sie hat ___ Kinder und ___ Haus.",
+      "options": [
+        "keine / kein",
+        "nicht / nicht",
+        "kein / keine",
+        "keine / nicht"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kinder` (множина) → **keine Kinder**; `das Haus` (середній рід) → **kein Haus**."
+    },
+    {
+      "id": "l04-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Опис будинку",
+      "type": "builder",
+      "promptRu": "Збери опис вузького будинку:",
+      "translationRu": "Мій будинок дуже вузький.",
+      "correctTokens": [
+        "Mein",
+        "Haus",
+        "ist",
+        "sehr",
+        "schmal"
+      ],
+      "distractors": [
+        "sind",
+        "breit"
+      ],
+      "explanationRu": "`das Haus` середнього роду (`Mein Haus`), дієслово **ist** на 2-му місці, далі `sehr schmal`."
+    },
+    {
+      "id": "l04-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Листування про квартиру",
+      "type": "dialogue",
+      "situationRu": "Подруга запитує тебе в чаті про нову квартиру (die Wohnung), а вона велика, але дуже темна",
+      "speakerName": "Подруга",
+      "speakerLineDe": "Hallo Felix, wie ist die neue Wohnung?",
+      "speakerLineRu": "Привіт, Феліксе, як нова квартира?",
+      "options": [
+        "Nicht so schön. Sie ist gross, aber sehr dunkel!",
+        "Nicht so schön. Es ist gross, aber sehr dunkel!",
+        "Nicht so schön. Er ist klein und kein hell!",
+        "Ja, sie kostet 1'000'000 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Wohnung` жіночого роду, тому її замінює займенник **Sie**."
+    },
+    {
+      "id": "l04-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Заперечення анкети",
+      "type": "cloze",
+      "promptRu": "Спростуй факти про себе за допомогою nicht і kein:",
+      "parts": [
+        "Ich komme ",
+        " aus Mexiko, ich habe ",
+        " Haus und ich wohne ",
+        " in Zug."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "nicht",
+        "keine"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "nicht"
+      ],
+      "translationRu": "Я не з Мексики, у мене немає будинку і я живу не в Цузі.",
+      "explanationRu": "Країна (`aus Mexiko`) і місто (`in Zug`) заперечуються через **nicht**, а іменник `ein Haus` — через **kein**."
+    },
+    {
+      "id": "l04-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Рід → займенник",
+      "type": "match",
+      "promptRu": "З'єднай іменник із займенником, що його замінює:",
+      "pairs": [
+        {
+          "left": "der Gang",
+          "right": "er"
+        },
+        {
+          "left": "das Schlafzimmer",
+          "right": "es"
+        },
+        {
+          "left": "die Toilette",
+          "right": "sie (одн.)"
+        },
+        {
+          "left": "die Wohnungen",
+          "right": "sie (мн.)"
+        }
+      ],
+      "explanationRu": "Займенник завжди повторює рід німецького артикля: `der → er`, `das → es`, `die (одн. і мн.) → sie`."
+    },
+    {
+      "id": "l04-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Швейцарська орфографія",
+      "type": "choice",
+      "promptRu": "Вибери правильне швейцарське написання без «ß»:",
+      "contextDe": "Das Zimmer von Tim ist ___ und nicht ___.",
+      "options": [
+        "häßlich / groß",
+        "hässlich / gross",
+        "hässlich / groß",
+        "häßlich / gross"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "У швейцарському стандарті завжди пишуть `ss`: **hässlich** і **gross**.",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l04-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Предмети вдома",
+      "type": "match",
+      "promptRu": "З'єднай німецьке слово з перекладом:",
+      "pairs": [
+        {
+          "left": "der Herd",
+          "right": "плита"
+        },
+        {
+          "left": "die Badewanne",
+          "right": "ванна"
+        },
+        {
+          "left": "das Waschbecken",
+          "right": "умивальник"
+        },
+        {
+          "left": "das Regal",
+          "right": "полиця, стелаж"
+        }
+      ],
+      "explanationRu": "`der Herd` (плита), `die Badewanne` (ванна), `das Waschbecken` (умивальник), `das Regal` (стелаж / полиця)."
+    },
+    {
+      "id": "l04-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Множина",
+      "type": "choice",
+      "promptRu": "Як утворюється множина від «der Kühlschrank»?",
+      "options": [
+        "die Kühlschränke",
+        "die Kühlschranken",
+        "die Kühlschranks",
+        "die Kühlschrank"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У складного слова множину беруть від останньої частини: `der Schrank → die Schränke`, тому **die Kühlschränke**."
+    },
+    {
+      "id": "l04-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Модель ¨-er",
+      "type": "choice",
+      "promptRu": "Вибери правильну пару форм множини для «das Haus» і «das Bad»:",
+      "options": [
+        "die Häuser / die Bäder",
+        "die Hausen / die Baden",
+        "die Hause / die Bade",
+        "die Haus / die Bads"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Обидва слова належать до моделі `¨-er`: **die Häuser** і **die Bäder**."
+    },
+    {
+      "id": "l04-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · gefällt vs gefallen",
+      "type": "cloze",
+      "promptRu": "Встав потрібну форму дієслова gefallen:",
+      "parts": [
+        "Wie ",
+        " dir das Regal? — Gut. Und wie ",
+        " dir die Sessel? — Sehr gut!"
+      ],
+      "bank": [
+        "gefällt",
+        "gefallen",
+        "findet",
+        "sind"
+      ],
+      "answers": [
+        "gefällt",
+        "gefallen"
+      ],
+      "translationRu": "Як тобі стелаж? — Добре. А як тобі крісла? — Дуже подобаються!",
+      "explanationRu": "`das Regal` — один предмет (**gefällt**); `die Sessel` — кілька (**gefallen**)."
+    },
+    {
+      "id": "l04-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Шкала оцінок",
+      "type": "choice",
+      "promptRu": "Що означає відповідь «Es geht.» на питання «Wie gefällt Ihnen das Bett hier?»",
+      "options": [
+        "Так собі / нормально (середня оцінка)",
+        "У захваті, ідеально",
+        "Зовсім жахливо",
+        "Ліжко вже продано"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**Es geht.** — нейтральна оцінка посередині шкали між `Nicht schlecht` і `Nicht so gut`."
+    },
+    {
+      "id": "l04-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Вибір меблів",
+      "type": "dialogue",
+      "situationRu": "Друг показує на сучасну лампу й запитує твою думку",
+      "speakerName": "Друг",
+      "speakerLineDe": "Schau mal! Wie gefällt dir die Lampe dort?",
+      "speakerLineRu": "Подивися! Як тобі он та лампа?",
+      "options": [
+        "Nicht schlecht. Sie ist sehr modern!",
+        "Nicht schlecht. Er ist sehr modern!",
+        "Nicht schlecht. Sie sind sehr modern!",
+        "Ja, sie kostet 60 mal 120 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Lampe` жіночого роду в однині → **Sie ist sehr modern!**"
+    },
+    {
+      "id": "l04-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Кольори та відтінки",
+      "type": "match",
+      "promptRu": "З'єднай німецький колір із перекладом:",
+      "pairs": [
+        {
+          "left": "hellrot",
+          "right": "світло-червоний"
+        },
+        {
+          "left": "dunkelbraun",
+          "right": "темно-коричневий"
+        },
+        {
+          "left": "weiss",
+          "right": "білий"
+        },
+        {
+          "left": "grau",
+          "right": "сірий"
+        }
+      ],
+      "explanationRu": "`hell-` означає світлий відтінок, `dunkel-` — темний, а `weiss` у Швейцарії пишеться через `ss`."
+    },
+    {
+      "id": "l04-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Питання на «Ви» з gefallen",
+      "type": "builder",
+      "promptRu": "Збери ввічливе питання про ліжка:",
+      "translationRu": "Як Вам подобаються ліжка?",
+      "correctTokens": [
+        "Wie",
+        "gefallen",
+        "Ihnen",
+        "die",
+        "Betten"
+      ],
+      "distractors": [
+        "gefällt",
+        "das"
+      ],
+      "explanationRu": "`die Betten` у множині → дієслово **gefallen**, ввічливе «Вам» — **Ihnen**."
+    },
+    {
+      "id": "l04-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Купівля меблів",
+      "type": "cloze",
+      "promptRu": "Встав потрібні артиклі та займенник у діалог у магазині:",
+      "parts": [
+        "Die Schränke sind hier und ",
+        " Waschmaschinen sind dort. Wie gefällt Ihnen ",
+        " Schrank? — Gut, ",
+        " ist schön."
+      ],
+      "bank": [
+        "die",
+        "der",
+        "er",
+        "es"
+      ],
+      "answers": [
+        "die",
+        "der",
+        "er"
+      ],
+      "translationRu": "Шафи тут, а пральні машини там. Як Вам шафа? — Добре, вона гарна.",
+      "explanationRu": "Множина `die Waschmaschinen`, чоловічий рід `der Schrank` і займенник **er**."
+    },
+    {
+      "id": "l04-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Робота зі словником",
+      "type": "choice",
+      "promptRu": "У словнику написано: «Regal n., -e». Який артикль і множина в цього слова?",
+      "options": [
+        "das Regal, die Regale",
+        "der Regal, die Regalen",
+        "die Regal, die Regale",
+        "das Regal, die Regals"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`n.` (*neutral*) позначає середній рід (`das`), а `-e` — закінчення множини: **das Regal, die Regale**."
+    },
+    {
+      "id": "l04-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Сотні",
+      "type": "choice",
+      "promptRu": "Як пишеться число 850 німецькою?",
+      "options": [
+        "achthundertfünfzig",
+        "achthundertfünfzehn",
+        "fünfzighundertacht",
+        "achtzigfünfhundert"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`800` = `achthundert`, `50` = `fünfzig` → разом в одне слово **achthundertfünfzig**."
+    },
+    {
+      "id": "l04-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Швейцарські ціни",
+      "type": "choice",
+      "promptRu": "Що означає запис «Fr. 1'400.–» у швейцарському оголошенні?",
+      "options": [
+        "Рівно 1'400 франків (без рапенів)",
+        "14 франків 00 рапенів",
+        "1'400 євро за рік",
+        "Знижка 140 франків"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Fr.` — швейцарські франки, апостроф відокремлює тисячі (`1'400`), а `.–` показує нуль рапенів."
+    },
+    {
+      "id": "l04-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Оголошення про квартиру",
+      "type": "cloze",
+      "promptRu": "Заповни пропуски у швейцарському оголошенні:",
+      "parts": [
+        "2-Zi.-Whg., ",
+        " 55 m², Garten, ",
+        " sofort für Fr. 1'400.– ",
+        " NK."
+      ],
+      "bank": [
+        "ca.",
+        "ab",
+        "inkl.",
+        "mal"
+      ],
+      "answers": [
+        "ca.",
+        "ab",
+        "inkl."
+      ],
+      "translationRu": "2-кімнатна квартира, бл. 55 м², сад, одразу (відтепер) за 1'400 франків вкл. комунальні.",
+      "explanationRu": "`ca.` — близько 55 м², `ab sofort` — одразу / відтепер, `inkl. NK` — включаючи комунальні."
+    },
+    {
+      "id": "l04-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Словник оголошень",
+      "type": "match",
+      "promptRu": "З'єднай слово з оголошення з перекладом:",
+      "pairs": [
+        {
+          "left": "vermieten",
+          "right": "здавати в оренду"
+        },
+        {
+          "left": "suchen",
+          "right": "шукати"
+        },
+        {
+          "left": "von privat",
+          "right": "від приватної особи"
+        },
+        {
+          "left": "der Stock",
+          "right": "поверх"
+        }
+      ],
+      "explanationRu": "Чотири опорні слова для швидкого читання `Wohnungsinserate`."
+    },
+    {
+      "id": "l04-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Умови оренди",
+      "type": "choice",
+      "promptRu": "Що означає рядок «3 Monatsmieten Kaution» в оголошенні про оренду?",
+      "options": [
+        "Завдаток у розмірі трьох місячних орендних плат",
+        "Три місяці проживання безкоштовно",
+        "Договір лише на три місяці",
+        "Три кімнати з балконом"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kaution` — завдаток при оренді, `3 Monatsmieten` — три місячні орендні плати."
+    },
+    {
+      "id": "l04-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Читання оголошення (Zimmer frei!)",
+      "type": "choice",
+      "promptRu": "Мартін пише: «Das Zimmer ist 21 Quadratmeter gross. Es ist hell und ruhig und kostet nur 650 Franken im Monat. Im Bad sind eine Toilette und eine Dusche.» Яке твердження правильне?",
+      "options": [
+        "Кімната 21 м², світла, тиха і у ванній є душ",
+        "Кімната 65 м² і коштує 210 франків",
+        "Кімната дорога і у ванній є велика ванна",
+        "У кімнаті немає меблів і немає туалету"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У тексті вказані `21 Quadratmeter`, `hell und ruhig`, `650 Franken im Monat` і `eine Dusche` (душ, не ванна)."
+    },
+    {
+      "id": "l04-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Площа кімнати",
+      "type": "builder",
+      "promptRu": "Збери фразу про площу кімнати:",
+      "translationRu": "Кімната площею 21 квадратний метр.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "21",
+        "Quadratmeter",
+        "gross"
+      ],
+      "distractors": [
+        "klein",
+        "sind"
+      ],
+      "explanationRu": "Модель для площі: `Das Zimmer ist [число] Quadratmeter gross`."
+    },
+    {
+      "id": "l04-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Бюджет оренди",
+      "type": "dialogue",
+      "situationRu": "Агент із нерухомості запитує, скільки ти можеш платити за оренду на місяць",
+      "speakerName": "Агент",
+      "speakerLineDe": "Wie viel Miete möchten Sie im Monat bezahlen?",
+      "speakerLineRu": "Яку оренду Ви хочете платити на місяць?",
+      "options": [
+        "Ich möchte maximal 1'300 Franken inklusive Nebenkosten bezahlen.",
+        "Ich suche 1'300 Quadratmeter inklusive Garage.",
+        "Mein Balkon ist ungefähr zwei Meter lang.",
+        "Die Wohnung ist kein teuer."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Точна відповідь про бюджет: **maximal 1'300 Franken inklusive Nebenkosten bezahlen**."
+    },
+    {
+      "id": "l04-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Скорочення max.",
+      "type": "choice",
+      "promptRu": "Що означає «bis max. Fr. 1'300.–» в оголошенні про пошук квартири?",
+      "options": [
+        "Не більше 1'300 франків",
+        "Мінімум 1'300 франків",
+        "Лише завдаток 1'300 франків",
+        "Комунальні без оренди 1'300 франків"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`bis max.` (`bis maximal`) означає верхню межу ціни — «до максимуму, не більше»."
+    },
+    {
+      "id": "l04-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Одиниці довжини",
+      "type": "cloze",
+      "promptRu": "Заповни правило про довжину й розміри:",
+      "parts": [
+        "Ein Meter sind 100 ",
+        ". Das Kinderbett ist 60 ",
+        " 120 cm gross."
+      ],
+      "bank": [
+        "Zentimeter",
+        "mal",
+        "Quadratmeter",
+        "Franken"
+      ],
+      "answers": [
+        "Zentimeter",
+        "mal"
+      ],
+      "translationRu": "Один метр — це 100 сантиметрів. Дитяче ліжко розміром 60 на 120 см.",
+      "explanationRu": "`1 m = 100 Zentimeter`, а знак `×` у розмірах читають **mal**."
+    },
+    {
+      "id": "l04-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Розміри H / B / T",
+      "type": "match",
+      "promptRu": "З'єднай позначення розміру з його значенням:",
+      "pairs": [
+        {
+          "left": "H / h",
+          "right": "висота (hoch)"
+        },
+        {
+          "left": "B / b",
+          "right": "ширина (breit)"
+        },
+        {
+          "left": "T / t",
+          "right": "глибина (tief)"
+        },
+        {
+          "left": "ungefähr",
+          "right": "приблизно (ca.)"
+        }
+      ],
+      "explanationRu": "У меблевих оголошеннях `H` = `Höhe / hoch`, `B` = `Breite / breit`, `T` = `Tiefe / tief`, `ungefähr` = приблизно."
+    },
+    {
+      "id": "l04-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Діалог телефоном",
+      "type": "cloze",
+      "promptRu": "Віднови початок телефонної розмови про диван:",
+      "parts": [
+        "Guten Tag, Herr Schubiger. Sie ",
+        " doch ein Sofa, richtig? — Ja, ",
+        ". — Und wie ",
+        " ist das Sofa ungefähr?"
+      ],
+      "bank": [
+        "verkaufen",
+        "genau",
+        "breit",
+        "suchen"
+      ],
+      "answers": [
+        "verkaufen",
+        "genau",
+        "breit"
+      ],
+      "translationRu": "Добрий день, пане Шубігер. Ви ж продаєте диван, правильно? — Так, точно. — А якої ширини приблизно диван?",
+      "explanationRu": "Продавати — **verkaufen**, підтвердити факт — **Ja, genau**, запитати про ширину — **wie breit**."
+    },
+    {
+      "id": "l04-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Зустріч і адреса",
+      "type": "dialogue",
+      "situationRu": "Покупець запитує, чи ти сьогодні вдома і де ти живеш (вулиця у Швейцарії)",
+      "speakerName": "Покупець",
+      "speakerLineDe": "Sind Sie heute zu Hause? Und wo wohnen Sie?",
+      "speakerLineRu": "Ви сьогодні вдома? І де Ви живете?",
+      "options": [
+        "Ja, ich bin da. An der Brunnaustrasse 76.",
+        "Ja, ich bin da. Aus der Brunnaustrasse 76.",
+        "Nein, der Tisch ist dunkelbraun.",
+        "Es geht. Die Möbel sind neu."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«Я вдома / на місці» — **Ja, ich bin da**, а вулицю у Швейцарії називають через **An der …-strasse**."
+    },
+    {
+      "id": "l04-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Домовитися про перегляд",
+      "type": "builder",
+      "promptRu": "Збери фразу, що ти хочеш подивитися стіл:",
+      "translationRu": "Я хочу подивитися стіл.",
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "den",
+        "Tisch",
+        "gern",
+        "anschauen"
+      ],
+      "distractors": [
+        "möchten",
+        "verkaufen"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "möchte",
+          "gern",
+          "den",
+          "Tisch",
+          "anschauen"
+        ]
+      ],
+      "explanationRu": "З `ich` дієслово стоїть у формі **möchte**, а друге дієслово **anschauen** іде в самий кінець фрази."
+    },
+    {
+      "id": "l04-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (довге й коротке e)",
+      "type": "choice",
+      "promptRu": "У якій парі слів голосний «e» вимовляється коротко (перед двома приголосними)?",
+      "options": [
+        "das Bett, der Text",
+        "der Tee, zehn",
+        "das Ehepaar, Meter",
+        "lesen, wenig"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Перед подвоєним або групою приголосних (`tt`, `xt`) голосний `e` звучить коротко: **das Bett**, **der Text**. У `Tee`, `zehn`, `Meter`, `lesen` він довгий."
+    },
+    {
+      "id": "l04-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (довге й коротке i)",
+      "type": "choice",
+      "promptRu": "У якій парі слів голосний «i» вимовляється довго?",
+      "options": [
+        "die Miete, hier",
+        "der Tisch, das Zimmer",
+        "billig, richtig",
+        "Milch, Fisch"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Сполучення `ie` майже завжди дає довгий звук `i`: **die Miete**, **hier**. У `Tisch`, `Zimmer`, `billig`, `Fisch` звук `i` короткий."
+    },
+    {
+      "id": "l04-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Договір оренди",
+      "type": "choice",
+      "promptRu": "У договорі Бена зазначено: «Miete: Fr. 1'090.–», «Nebenkosten (NK): Fr. 110.–». Яка підсумкова сума на місяць (Monatsmiete gesamt)?",
+      "options": [
+        "Fr. 1'200.–",
+        "Fr. 980.–",
+        "Fr. 1'090.–",
+        "Fr. 110.–"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Чиста оренда (`Fr. 1'090.–`) плюс комунальні (`Fr. 110.–`) = **Fr. 1'200.–** на місяць."
+    },
+    {
+      "id": "l04-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Правила в офісі",
+      "type": "choice",
+      "promptRu": "У правилах офісу написано: «Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche und einen Balkon. Hunde sind im Büro nicht erlaubt.» Що дозволено?",
+      "options": [
+        "Їсти на кухні й виходити на балкон",
+        "Приходити в офіс із собакою",
+        "Курити за робочим столом",
+        "Гучно слухати музику на робочому місці"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verboten` і `nicht erlaubt` означають «заборонено», а для їжі та перерви передбачені `eine Küche und einen Balkon`."
+    },
+    {
+      "id": "l04-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-04-e",
+      "topic": "Підсумок · Мікс заперечень",
+      "type": "cloze",
+      "promptRu": "Встав правильні заперечення nicht і keine:",
+      "parts": [
+        "Das ist Alina. Sie kommt ",
+        " aus der Schweiz. Sie hat ",
+        " Wohnung und wohnt bei Freunden."
+      ],
+      "bank": [
+        "nicht",
+        "keine",
+        "kein",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "keine"
+      ],
+      "translationRu": "Це Аліна. Вона не зі Швейцарії. У неї немає квартири, і вона живе у друзів.",
+      "explanationRu": "Країна з прийменником (`aus der Schweiz`) заперечується через **nicht**, а іменник `die Wohnung` — через **keine**."
+    },
+    {
+      "id": "l04-p-50",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Питання про зустріч",
+      "type": "builder",
+      "promptRu": "Збери ввічливе питання, чи продавець завтра вдома:",
+      "translationRu": "Ви завтра вдома?",
+      "correctTokens": [
+        "Sind",
+        "Sie",
+        "morgen",
+        "zu",
+        "Hause"
+      ],
+      "distractors": [
+        "Ist",
+        "heute"
+      ],
+      "explanationRu": "Із `Sie` потрібне дієслово **Sind** на 1-му місці, «завтра» — **morgen**, «вдома» — стале `zu Hause`."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l04-wohnung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Wohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "квартира",
+      "exampleDe": "Sie sind in Laras Wohnung.",
+      "exampleRu": "Вони у квартирі Лари."
+    },
+    {
+      "id": "l04-lampe",
+      "section": "Foto",
+      "article": "die",
+      "word": "Lampe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "лампа",
+      "exampleDe": "Walter hat eine Lampe für Lara.",
+      "exampleRu": "У Вальтера є лампа для Лари."
+    },
+    {
+      "id": "l04-zimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Zimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "кімната",
+      "exampleDe": "Das ist das Zimmer von Lara.",
+      "exampleRu": "Це кімната Лари."
+    },
+    {
+      "id": "l04-kueche",
+      "section": "Foto",
+      "article": "die",
+      "word": "Küche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "кухня",
+      "exampleDe": "Das ist die Küche.",
+      "exampleRu": "Це кухня."
+    },
+    {
+      "id": "l04-badezimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Badezimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "ванна кімната",
+      "exampleDe": "Das ist das Badezimmer.",
+      "exampleRu": "Це ванна кімната."
+    },
+    {
+      "id": "l04-alt",
+      "section": "Foto",
+      "article": null,
+      "word": "alt",
+      "partOfSpeech": "adj",
+      "translationRu": "старий",
+      "exampleDe": "Die Lampe ist alt.",
+      "exampleRu": "Лампа стара."
+    },
+    {
+      "id": "l04-neu",
+      "section": "Foto",
+      "article": null,
+      "word": "neu",
+      "partOfSpeech": "adj",
+      "translationRu": "новий",
+      "exampleDe": "Die Lampe ist neu.",
+      "exampleRu": "Лампа нова."
+    },
+    {
+      "id": "l04-gross",
+      "section": "Foto",
+      "article": null,
+      "word": "gross",
+      "partOfSpeech": "adj",
+      "translationRu": "великий",
+      "exampleDe": "Das Badezimmer ist gross.",
+      "exampleRu": "Ванна кімната велика."
+    },
+    {
+      "id": "l04-klein",
+      "section": "Foto",
+      "article": null,
+      "word": "klein",
+      "partOfSpeech": "adj",
+      "translationRu": "маленький",
+      "exampleDe": "Das Badezimmer ist klein.",
+      "exampleRu": "Ванна кімната маленька."
+    },
+    {
+      "id": "l04-hell",
+      "section": "Foto",
+      "article": null,
+      "word": "hell",
+      "wordNote": "також hell- + колір",
+      "partOfSpeech": "adj",
+      "translationRu": "світлий",
+      "exampleDe": "Das Zimmer ist hell.",
+      "exampleRu": "Кімната світла."
+    },
+    {
+      "id": "l04-dunkel",
+      "section": "Foto",
+      "article": null,
+      "word": "dunkel",
+      "wordNote": "також dunkel- + колір",
+      "partOfSpeech": "adj",
+      "translationRu": "темний",
+      "exampleDe": "Das Zimmer ist dunkel.",
+      "exampleRu": "Кімната темна."
+    },
+    {
+      "id": "l04-teuer",
+      "section": "Foto",
+      "article": null,
+      "word": "teuer",
+      "partOfSpeech": "adj",
+      "translationRu": "дорогий",
+      "exampleDe": "Das Zimmer ist teuer.",
+      "exampleRu": "Кімната дорога."
+    },
+    {
+      "id": "l04-billig",
+      "section": "Foto",
+      "article": null,
+      "word": "billig",
+      "partOfSpeech": "adj",
+      "translationRu": "дешевий",
+      "exampleDe": "Das Zimmer ist billig.",
+      "exampleRu": "Кімната дешева."
+    },
+    {
+      "id": "l04-schoen",
+      "section": "Foto",
+      "article": null,
+      "word": "schön",
+      "partOfSpeech": "adj",
+      "translationRu": "гарний",
+      "exampleDe": "Die Küche ist schön.",
+      "exampleRu": "Кухня гарна."
+    },
+    {
+      "id": "l04-haesslich",
+      "section": "Foto",
+      "article": null,
+      "word": "hässlich",
+      "partOfSpeech": "adj",
+      "translationRu": "негарний, потворний",
+      "exampleDe": "Die Küche ist hässlich.",
+      "exampleRu": "Кухня негарна."
+    },
+    {
+      "id": "l04-kennen",
+      "section": "Foto",
+      "article": null,
+      "word": "kennen",
+      "partOfSpeech": "verb",
+      "translationRu": "знати, бути знайомим",
+      "exampleDe": "Walter kennt Tim.",
+      "exampleRu": "Вальтер знає Тіма."
+    },
+    {
+      "id": "l04-schlafzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Schlafzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "спальня",
+      "exampleDe": "Das Schlafzimmer ist gross.",
+      "exampleRu": "Спальня велика."
+    },
+    {
+      "id": "l04-bad",
+      "section": "A",
+      "article": "das",
+      "word": "Bad",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "ванна",
+      "exampleDe": "Das Bad ist klein und dunkel.",
+      "exampleRu": "Ванна маленька і темна."
+    },
+    {
+      "id": "l04-gang",
+      "section": "A",
+      "article": "der",
+      "word": "Gang",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "коридор, передпокій",
+      "exampleDe": "Der Gang ist gross.",
+      "exampleRu": "Коридор великий."
+    },
+    {
+      "id": "l04-toilette",
+      "section": "A",
+      "article": "die",
+      "word": "Toilette",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "туалет",
+      "exampleDe": "Die Toilette ist klein.",
+      "exampleRu": "Туалет маленький."
+    },
+    {
+      "id": "l04-balkon",
+      "section": "A",
+      "article": "der",
+      "word": "Balkon",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "балкон",
+      "exampleDe": "Der Balkon ist schön.",
+      "exampleRu": "Балкон гарний."
+    },
+    {
+      "id": "l04-wohnzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Wohnzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "вітальня",
+      "exampleDe": "Das Wohnzimmer ist hell.",
+      "exampleRu": "Вітальня світла."
+    },
+    {
+      "id": "l04-arbeitszimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Arbeitszimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "робочий кабінет",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Робочий кабінет там."
+    },
+    {
+      "id": "l04-kinderzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Kinderzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "дитяча кімната",
+      "exampleDe": "Hier sind die Kinderzimmer.",
+      "exampleRu": "Тут дитячі кімнати."
+    },
+    {
+      "id": "l04-traumwohnung",
+      "section": "A",
+      "article": "die",
+      "word": "Traumwohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "квартира мрії",
+      "exampleDe": "Meine Traumwohnung hat fünf Zimmer.",
+      "exampleRu": "У моїй квартирі мрії п'ять кімнат."
+    },
+    {
+      "id": "l04-haus",
+      "section": "A",
+      "article": "das",
+      "word": "Haus",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "будинок",
+      "exampleDe": "Das ist das Haus.",
+      "exampleRu": "Це будинок."
+    },
+    {
+      "id": "l04-hier",
+      "section": "A",
+      "article": null,
+      "word": "hier",
+      "partOfSpeech": "adv",
+      "translationRu": "тут",
+      "exampleDe": "Hier ist der Gang.",
+      "exampleRu": "Тут коридор."
+    },
+    {
+      "id": "l04-dort",
+      "section": "A",
+      "article": null,
+      "word": "dort",
+      "partOfSpeech": "adv",
+      "translationRu": "там",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Робочий кабінет там."
+    },
+    {
+      "id": "l04-aber",
+      "section": "B",
+      "article": null,
+      "word": "aber",
+      "partOfSpeech": "phrase",
+      "translationRu": "але, однак",
+      "exampleDe": "Das Zimmer ist sehr schön, aber es ist teuer.",
+      "exampleRu": "Кімната дуже гарна, але дорога."
+    },
+    {
+      "id": "l04-monat",
+      "section": "B",
+      "article": "der",
+      "word": "Monat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "місяць",
+      "exampleDe": "Mein Zimmer kostet 1'100 Franken im Monat.",
+      "exampleRu": "Моя кімната коштує 1'100 франків на місяць."
+    },
+    {
+      "id": "l04-schmal",
+      "section": "B",
+      "article": null,
+      "word": "schmal",
+      "partOfSpeech": "adj",
+      "translationRu": "вузький",
+      "exampleDe": "Mein Haus ist sehr schmal.",
+      "exampleRu": "Мій будинок дуже вузький."
+    },
+    {
+      "id": "l04-breit",
+      "section": "B",
+      "article": null,
+      "word": "breit",
+      "wordNote": "B / b (Breite)",
+      "partOfSpeech": "adj",
+      "translationRu": "широкий",
+      "exampleDe": "Die Strasse ist breit.",
+      "exampleRu": "Вулиця широка."
+    },
+    {
+      "id": "l04-ruhig",
+      "section": "B",
+      "article": null,
+      "word": "ruhig",
+      "partOfSpeech": "adj",
+      "translationRu": "тихий, спокійний",
+      "exampleDe": "Das Schlafzimmer ist schön und sehr ruhig.",
+      "exampleRu": "Спальня гарна й дуже тиха."
+    },
+    {
+      "id": "l04-schrank",
+      "section": "C",
+      "article": "der",
+      "word": "Schrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "шафа",
+      "exampleDe": "Hier ist noch ein Schrank.",
+      "exampleRu": "Тут ще одна шафа."
+    },
+    {
+      "id": "l04-kuehlschrank",
+      "section": "C",
+      "article": "der",
+      "word": "Kühlschrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "холодильник",
+      "exampleDe": "Was kostet der Kühlschrank?",
+      "exampleRu": "Скільки коштує холодильник?"
+    },
+    {
+      "id": "l04-sofa",
+      "section": "C",
+      "article": "das",
+      "word": "Sofa",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "диван",
+      "exampleDe": "Was kostet das Sofa?",
+      "exampleRu": "Скільки коштує диван?"
+    },
+    {
+      "id": "l04-tisch",
+      "section": "C",
+      "article": "der",
+      "word": "Tisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "стіл",
+      "exampleDe": "Der Tisch ist sehr gross.",
+      "exampleRu": "Стіл дуже великий."
+    },
+    {
+      "id": "l04-stuhl",
+      "section": "C",
+      "article": "der",
+      "word": "Stuhl",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "стілець",
+      "exampleDe": "Hier sind Stühle.",
+      "exampleRu": "Тут стільці."
+    },
+    {
+      "id": "l04-bett",
+      "section": "C",
+      "article": "das",
+      "word": "Bett",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "ліжко",
+      "exampleDe": "Wo sind denn die Betten?",
+      "exampleRu": "А де ліжка?"
+    },
+    {
+      "id": "l04-fernseher",
+      "section": "C",
+      "article": "der",
+      "word": "Fernseher",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "телевізор",
+      "exampleDe": "Wie viel kostet der Fernseher?",
+      "exampleRu": "Скільки коштує телевізор?"
+    },
+    {
+      "id": "l04-dusche",
+      "section": "C",
+      "article": "die",
+      "word": "Dusche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "душ",
+      "exampleDe": "In der Wohnung ist ein Bad mit Dusche.",
+      "exampleRu": "У квартирі є ванна з душем."
+    },
+    {
+      "id": "l04-herd",
+      "section": "C",
+      "article": "der",
+      "word": "Herd",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "плита",
+      "exampleDe": "Hier ist der Herd.",
+      "exampleRu": "Тут плита."
+    },
+    {
+      "id": "l04-badewanne",
+      "section": "C",
+      "article": "die",
+      "word": "Badewanne",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "ванна",
+      "exampleDe": "In der Wohnung ist ein Bad mit Badewanne.",
+      "exampleRu": "У квартирі є ванна кімната з ванною."
+    },
+    {
+      "id": "l04-teppich",
+      "section": "C",
+      "article": "der",
+      "word": "Teppich",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "килим",
+      "exampleDe": "Der Teppich ist schön.",
+      "exampleRu": "Килим гарний."
+    },
+    {
+      "id": "l04-sessel",
+      "section": "C",
+      "article": "der",
+      "word": "Sessel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "крісло",
+      "exampleDe": "Der Sessel ist schön.",
+      "exampleRu": "Крісло гарне."
+    },
+    {
+      "id": "l04-moebel",
+      "section": "C",
+      "article": "die (Pl.)",
+      "word": "Möbel",
+      "wordNote": "лише мн.",
+      "partOfSpeech": "noun",
+      "translationRu": "меблі",
+      "exampleDe": "Die Möbel sind sehr schön.",
+      "exampleRu": "Меблі дуже гарні."
+    },
+    {
+      "id": "l04-geraet",
+      "section": "C",
+      "article": "das",
+      "word": "Gerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "прилад, пристрій",
+      "exampleDe": "Das Gerät ist neu.",
+      "exampleRu": "Прилад новий."
+    },
+    {
+      "id": "l04-elektrogeraet",
+      "section": "C",
+      "article": "das",
+      "word": "Elektrogerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "електроприлад",
+      "exampleDe": "Kühlschrank, Fernseher und Herd sind Elektrogeräte.",
+      "exampleRu": "Холодильник, телевізор і плита — електроприлади."
+    },
+    {
+      "id": "l04-regal",
+      "section": "C",
+      "article": "das",
+      "word": "Regal",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "полиця, стелаж",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "Мій стелаж світло-червоний."
+    },
+    {
+      "id": "l04-waschbecken",
+      "section": "C",
+      "article": "das",
+      "word": "Waschbecken",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "умивальник, раковина",
+      "exampleDe": "Im Bad ist ein neues Waschbecken.",
+      "exampleRu": "У ванній новий умивальник."
+    },
+    {
+      "id": "l04-waschmaschine",
+      "section": "C",
+      "article": "die",
+      "word": "Waschmaschine",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "пральна машина",
+      "exampleDe": "Die Waschmaschine dort kostet 250 Franken.",
+      "exampleRu": "Та пральна машина коштує 250 франків."
+    },
+    {
+      "id": "l04-gefallen",
+      "section": "C",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt (одн.) / gefallen (мн.)",
+      "partOfSpeech": "verb",
+      "translationRu": "подобатися",
+      "exampleDe": "Wie gefallen Ihnen die Stühle?",
+      "exampleRu": "Як Вам подобаються стільці?"
+    },
+    {
+      "id": "l04-farbe",
+      "section": "C",
+      "article": "die",
+      "word": "Farbe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "колір",
+      "exampleDe": "Die Farbe ist sehr schön.",
+      "exampleRu": "Колір дуже гарний."
+    },
+    {
+      "id": "l04-finden",
+      "section": "C",
+      "article": null,
+      "word": "finden",
+      "partOfSpeech": "verb",
+      "translationRu": "вважати, знаходити",
+      "exampleDe": "Das finde ich auch.",
+      "exampleRu": "Я теж так вважаю."
+    },
+    {
+      "id": "l04-schlecht",
+      "section": "C",
+      "article": null,
+      "word": "schlecht",
+      "partOfSpeech": "adj",
+      "translationRu": "поганий, погано",
+      "exampleDe": "Wie gefällt dir die Lampe dort? — Nicht schlecht.",
+      "exampleRu": "Як тобі он та лампа? — Непогано."
+    },
+    {
+      "id": "l04-modern",
+      "section": "C",
+      "article": null,
+      "word": "modern",
+      "partOfSpeech": "adj",
+      "translationRu": "сучасний",
+      "exampleDe": "Die Lampe ist sehr modern!",
+      "exampleRu": "Лампа дуже сучасна!"
+    },
+    {
+      "id": "l04-schwarz",
+      "section": "C",
+      "article": null,
+      "word": "schwarz",
+      "partOfSpeech": "adj",
+      "translationRu": "чорний",
+      "exampleDe": "Meine Stühle sind schwarz.",
+      "exampleRu": "Мої стільці чорні."
+    },
+    {
+      "id": "l04-grau",
+      "section": "C",
+      "article": null,
+      "word": "grau",
+      "partOfSpeech": "adj",
+      "translationRu": "сірий",
+      "exampleDe": "Mein Tisch ist grau.",
+      "exampleRu": "Мій стіл сірий."
+    },
+    {
+      "id": "l04-weiss",
+      "section": "C",
+      "article": null,
+      "word": "weiss",
+      "partOfSpeech": "adj",
+      "translationRu": "білий",
+      "exampleDe": "Mein Kühlschrank ist weiss.",
+      "exampleRu": "Мій холодильник білий."
+    },
+    {
+      "id": "l04-gruen",
+      "section": "C",
+      "article": null,
+      "word": "grün",
+      "partOfSpeech": "adj",
+      "translationRu": "зелений",
+      "exampleDe": "Die Lampe ist grün.",
+      "exampleRu": "Лампа зелена."
+    },
+    {
+      "id": "l04-braun",
+      "section": "C",
+      "article": null,
+      "word": "braun",
+      "partOfSpeech": "adj",
+      "translationRu": "коричневий",
+      "exampleDe": "Meine Sessel sind braun.",
+      "exampleRu": "Мої крісла коричневі."
+    },
+    {
+      "id": "l04-blau",
+      "section": "C",
+      "article": null,
+      "word": "blau",
+      "partOfSpeech": "adj",
+      "translationRu": "синій, блакитний",
+      "exampleDe": "Mein Sofa ist blau.",
+      "exampleRu": "Мій диван синій."
+    },
+    {
+      "id": "l04-rot",
+      "section": "C",
+      "article": null,
+      "word": "rot",
+      "partOfSpeech": "adj",
+      "translationRu": "червоний",
+      "exampleDe": "Mein Schrank ist rot.",
+      "exampleRu": "Моя шафа червона."
+    },
+    {
+      "id": "l04-gelb",
+      "section": "C",
+      "article": null,
+      "word": "gelb",
+      "partOfSpeech": "adj",
+      "translationRu": "жовтий",
+      "exampleDe": "Der Teppich ist gelb.",
+      "exampleRu": "Килим жовтий."
+    },
+    {
+      "id": "l04-hellrot",
+      "section": "C",
+      "article": null,
+      "word": "hellrot",
+      "wordNote": "hell- + колір",
+      "partOfSpeech": "adj",
+      "translationRu": "світло-червоний",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "Мій стелаж світло-червоний."
+    },
+    {
+      "id": "l04-dunkelrot",
+      "section": "C",
+      "article": null,
+      "word": "dunkelrot",
+      "wordNote": "dunkel- + колір",
+      "partOfSpeech": "adj",
+      "translationRu": "темно-червоний",
+      "exampleDe": "Mein Kühlschrank ist dunkelrot.",
+      "exampleRu": "Мій холодильник темно-червоний."
+    },
+    {
+      "id": "l04-zentimeter",
+      "section": "D",
+      "article": "der",
+      "word": "Zentimeter",
+      "wordNote": "- (cm)",
+      "partOfSpeech": "noun",
+      "translationRu": "сантиметр",
+      "exampleDe": "Ungefähr 60 Zentimeter breit.",
+      "exampleRu": "Приблизно 60 сантиметрів завширшки."
+    },
+    {
+      "id": "l04-mal",
+      "section": "D",
+      "article": null,
+      "word": "mal",
+      "partOfSpeech": "adv",
+      "translationRu": "на (у розмірах і множенні)",
+      "exampleDe": "Das Kinderbett ist 60 mal 120 Zentimeter gross.",
+      "exampleRu": "Дитяче ліжко розміром 60 на 120 сантиметрів."
+    },
+    {
+      "id": "l04-handy",
+      "section": "D",
+      "article": "das",
+      "word": "Handy",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "мобільний телефон",
+      "exampleDe": "Meine Handynummer ist 076 666 77 00.",
+      "exampleRu": "Мій номер мобільного — 076 666 77 00."
+    },
+    {
+      "id": "l04-buero",
+      "section": "D",
+      "article": "das",
+      "word": "Büro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "офіс, кабінет",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офісі не дозволені."
+    },
+    {
+      "id": "l04-inserat",
+      "section": "D",
+      "article": "das",
+      "word": "Inserat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "оголошення",
+      "exampleDe": "Hallo Maria, in der Zeitung sind heute Inserate.",
+      "exampleRu": "Привіт, Маріє, у газеті сьогодні є оголошення."
+    },
+    {
+      "id": "l04-nett",
+      "section": "D",
+      "article": null,
+      "word": "nett",
+      "partOfSpeech": "adj",
+      "translationRu": "милий, приємний",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine Wohnung.",
+      "exampleRu": "Приємна подружня пара з дитиною шукає квартиру."
+    },
+    {
+      "id": "l04-ehepaar",
+      "section": "D",
+      "article": "das",
+      "word": "Ehepaar",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "подружня пара",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine 3-4-Zimmer-Wohnung.",
+      "exampleRu": "Приємна пара з дитиною шукає 3–4-кімнатну квартиру."
+    },
+    {
+      "id": "l04-suchen",
+      "section": "D",
+      "article": null,
+      "word": "suchen",
+      "partOfSpeech": "verb",
+      "translationRu": "шукати",
+      "exampleDe": "Sie suchen ein Zimmer.",
+      "exampleRu": "Вони шукають кімнату."
+    },
+    {
+      "id": "l04-garten",
+      "section": "D",
+      "article": "der",
+      "word": "Garten",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "сад",
+      "exampleDe": "Ehepaar mit Kind sucht eine Wohnung mit Garten.",
+      "exampleRu": "Пара з дитиною шукає квартиру із садом."
+    },
+    {
+      "id": "l04-vermieten",
+      "section": "D",
+      "article": null,
+      "word": "vermieten",
+      "partOfSpeech": "verb",
+      "translationRu": "здавати в оренду",
+      "exampleDe": "Vermiete Appartement, 36 m².",
+      "exampleRu": "Здаю студію, 36 м²."
+    },
+    {
+      "id": "l04-appartement",
+      "section": "D",
+      "article": "das",
+      "word": "Appartement",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "апартаменти, студія",
+      "exampleDe": "Das Appartement kostet 1'600 Franken im Monat.",
+      "exampleRu": "Студія коштує 1'600 франків на місяць."
+    },
+    {
+      "id": "l04-raum",
+      "section": "D",
+      "article": "der",
+      "word": "Raum",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "приміщення, кімната",
+      "exampleDe": "Der Wohnraum ist gross, 36 m².",
+      "exampleRu": "Житлова кімната велика, 36 м²."
+    },
+    {
+      "id": "l04-stock",
+      "section": "D",
+      "article": "der",
+      "word": "Stock",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "поверх",
+      "exampleDe": "3-Zimmer-Wohnung, 3. Stock.",
+      "exampleRu": "3-кімнатна квартира, 3-й поверх."
+    },
+    {
+      "id": "l04-circa",
+      "section": "D",
+      "article": null,
+      "word": "circa",
+      "wordNote": "ca.",
+      "partOfSpeech": "adv",
+      "translationRu": "близько, приблизно",
+      "exampleDe": "3-Zimmer-Wohnung, ca. 60 m².",
+      "exampleRu": "3-кімнатна квартира, близько 60 м²."
+    },
+    {
+      "id": "l04-privat",
+      "section": "D",
+      "article": null,
+      "word": "privat",
+      "partOfSpeech": "adj",
+      "translationRu": "приватний, особистий",
+      "exampleDe": "3-Zimmer-Wohnung, von privat.",
+      "exampleRu": "3-кімнатна квартира, від приватної особи."
+    },
+    {
+      "id": "l04-ab",
+      "section": "D",
+      "article": null,
+      "word": "ab",
+      "partOfSpeech": "prep",
+      "translationRu": "з, починаючи з",
+      "exampleDe": "Ich suche ab sofort eine 2-Zimmer-Wohnung.",
+      "exampleRu": "Я шукаю відтепер 2-кімнатну квартиру."
+    },
+    {
+      "id": "l04-sofort",
+      "section": "D",
+      "article": null,
+      "word": "sofort",
+      "partOfSpeech": "adv",
+      "translationRu": "одразу, негайно",
+      "exampleDe": "Ich suche ab sofort eine Wohnung in Uster.",
+      "exampleRu": "Я шукаю відтепер квартиру в Устері."
+    },
+    {
+      "id": "l04-maximal",
+      "section": "D",
+      "article": null,
+      "word": "maximal",
+      "wordNote": "max.",
+      "partOfSpeech": "adv",
+      "translationRu": "максимум, не більше",
+      "exampleDe": "2-Zimmer-Wohnung mit Balkon bis maximal 1'300 Franken.",
+      "exampleRu": "2-кімнатна квартира з балконом максимум до 1'300 франків."
+    },
+    {
+      "id": "l04-anruf",
+      "section": "D",
+      "article": "der",
+      "word": "Anruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "дзвінок",
+      "exampleDe": "Ich freue mich auf Ihren Anruf.",
+      "exampleRu": "Чекаю на Ваш дзвінок."
+    },
+    {
+      "id": "l04-moebliert",
+      "section": "D",
+      "article": null,
+      "word": "möbliert",
+      "wordNote": "möbl.",
+      "partOfSpeech": "adj",
+      "translationRu": "мебльований",
+      "exampleDe": "Das Zimmer ist möbliert.",
+      "exampleRu": "Кімната мебльована."
+    },
+    {
+      "id": "l04-tv",
+      "section": "D",
+      "article": "der",
+      "word": "TV",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "телевізор",
+      "exampleDe": "Schöne möblierte 1-Zi.-Wohnung mit Balkon und TV.",
+      "exampleRu": "Гарна мебльована 1-кімнатна квартира з балконом і телевізором."
+    },
+    {
+      "id": "l04-garage",
+      "section": "D",
+      "article": "die",
+      "word": "Garage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "гараж",
+      "exampleDe": "Sie möchten eine Wohnung mit Garage.",
+      "exampleRu": "Ви хочете квартиру з гаражем."
+    },
+    {
+      "id": "l04-quadratmeter",
+      "section": "D",
+      "article": "der",
+      "word": "Quadratmeter",
+      "wordNote": "- (m² / qm)",
+      "partOfSpeech": "noun",
+      "translationRu": "квадратний метр",
+      "exampleDe": "Das Zimmer ist 21 m² gross.",
+      "exampleRu": "Кімната площею 21 м²."
+    },
+    {
+      "id": "l04-miete",
+      "section": "D",
+      "article": "die",
+      "word": "Miete",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "орендна плата",
+      "exampleDe": "Sie möchten nur 1'000 bis 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Ви хочете платити за оренду лише 1'000–1'300 франків."
+    },
+    {
+      "id": "l04-bezahlen",
+      "section": "D",
+      "article": null,
+      "word": "bezahlen",
+      "partOfSpeech": "verb",
+      "translationRu": "платити, оплачувати",
+      "exampleDe": "Ich möchte maximal 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Я хочу платити максимум 1'300 франків за оренду."
+    },
+    {
+      "id": "l04-nebenkosten",
+      "section": "D",
+      "article": "die (Pl.)",
+      "word": "Nebenkosten",
+      "wordNote": "NK (лише мн.)",
+      "partOfSpeech": "noun",
+      "translationRu": "комунальні витрати",
+      "exampleDe": "Die Wohnung kostet Fr. 1'600.– inkl. Nebenkosten.",
+      "exampleRu": "Квартира коштує 1'600 франків включаючи комунальні витрати."
+    },
+    {
+      "id": "l04-inklusive",
+      "section": "D",
+      "article": null,
+      "word": "inklusive",
+      "wordNote": "inkl.",
+      "partOfSpeech": "prep",
+      "translationRu": "включаючи",
+      "exampleDe": "Fr. 1'200.– inklusive Nebenkosten.",
+      "exampleRu": "1'200 франків включаючи комунальні."
+    },
+    {
+      "id": "l04-kaution",
+      "section": "D",
+      "article": "die",
+      "word": "Kaution",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "завдаток при оренді",
+      "exampleDe": "3 Monatsmieten Kaution.",
+      "exampleRu": "Завдаток у розмірі трьох місячних орендних плат."
+    },
+    {
+      "id": "l04-mietvertrag",
+      "section": "D",
+      "article": "der",
+      "word": "Mietvertrag",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "договір оренди",
+      "exampleDe": "Im Mietvertrag stehen die Miete und die Nebenkosten.",
+      "exampleRu": "У договорі оренди вказані оренда і комунальні витрати."
+    },
+    {
+      "id": "l04-strom",
+      "section": "D",
+      "article": "der",
+      "word": "Strom",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "електрика",
+      "exampleDe": "Ben zahlt Fr. 12.– im Monat für Strom.",
+      "exampleRu": "Бен платить 12 франків на місяць за електрику."
+    },
+    {
+      "id": "l04-heizung",
+      "section": "D",
+      "article": "die",
+      "word": "Heizung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "опалення",
+      "exampleDe": "Die Heizung im Wohnzimmer hat ein Problem.",
+      "exampleRu": "З опаленням у вітальні проблема."
+    },
+    {
+      "id": "l04-lastschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Lastschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "списання з рахунку",
+      "exampleDe": "Lastschrift Miete Februar: Fr. 1'200.–.",
+      "exampleRu": "Списання оренди за лютий: 1'200 франків."
+    },
+    {
+      "id": "l04-gutschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Gutschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "зарахування на рахунок",
+      "exampleDe": "Gutschrift Lohn: Fr. 4'500.–.",
+      "exampleRu": "Зарахування зарплати: 4'500 франків."
+    },
+    {
+      "id": "l04-lohn",
+      "section": "D",
+      "article": "der",
+      "word": "Lohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "зарплата",
+      "exampleDe": "Der Lohn kommt Ende Monat als Gutschrift.",
+      "exampleRu": "Зарплата надходить наприкінці місяця як зарахування."
+    },
+    {
+      "id": "l04-bargeldbezug",
+      "section": "D",
+      "article": "der",
+      "word": "Bargeldbezug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "зняття готівки",
+      "exampleDe": "Bargeldbezug vom 31.01.: Fr. 200.–.",
+      "exampleRu": "Зняття готівки від 31.01: 200 франків."
+    },
+    {
+      "id": "l04-verkaufen",
+      "section": "E",
+      "article": null,
+      "word": "verkaufen",
+      "partOfSpeech": "verb",
+      "translationRu": "продавати",
+      "exampleDe": "Sie verkaufen doch einen Schreibtisch, richtig?",
+      "exampleRu": "Ви ж продаєте письмовий стіл, правильно?"
+    },
+    {
+      "id": "l04-etwas",
+      "section": "E",
+      "article": null,
+      "word": "etwas",
+      "partOfSpeech": "pron",
+      "translationRu": "щось, дещо",
+      "exampleDe": "Wer verkauft etwas?",
+      "exampleRu": "Хто щось продає?"
+    },
+    {
+      "id": "l04-computer",
+      "section": "E",
+      "article": "der",
+      "word": "Computer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "комп'ютер",
+      "exampleDe": "Sie verkauft einen Computertisch.",
+      "exampleRu": "Вона продає комп'ютерний стіл."
+    },
+    {
+      "id": "l04-schreibtisch",
+      "section": "E",
+      "article": "der",
+      "word": "Schreibtisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "письмовий стіл",
+      "exampleDe": "Er verkauft einen Schreibtisch.",
+      "exampleRu": "Він продає письмовий стіл."
+    },
+    {
+      "id": "l04-heute",
+      "section": "E",
+      "article": null,
+      "word": "heute",
+      "partOfSpeech": "adv",
+      "translationRu": "сьогодні",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "Ви сьогодні вдома?"
+    },
+    {
+      "id": "l04-welche",
+      "section": "E",
+      "article": null,
+      "word": "welche",
+      "wordNote": "welcher / welche / welches",
+      "partOfSpeech": "pron",
+      "translationRu": "який, яка, які",
+      "exampleDe": "Welche Farbe hat der Tisch?",
+      "exampleRu": "Якого кольору стіл?"
+    },
+    {
+      "id": "l04-also",
+      "section": "E",
+      "article": null,
+      "word": "also",
+      "partOfSpeech": "adv",
+      "translationRu": "отже, значить, ну",
+      "exampleDe": "Also, der Tisch ist dunkelbraun.",
+      "exampleRu": "Ну, стіл темно-коричневий."
+    },
+    {
+      "id": "l04-ungefaehr",
+      "section": "E",
+      "article": null,
+      "word": "ungefähr",
+      "partOfSpeech": "adv",
+      "translationRu": "приблизно",
+      "exampleDe": "Der Tisch ist ungefähr 80 Zentimeter breit.",
+      "exampleRu": "Стіл приблизно 80 сантиметрів завширшки."
+    },
+    {
+      "id": "l04-meter",
+      "section": "E",
+      "article": "der",
+      "word": "Meter",
+      "wordNote": "- (m)",
+      "partOfSpeech": "noun",
+      "translationRu": "метр",
+      "exampleDe": "Ungefähr zwei Meter lang.",
+      "exampleRu": "Приблизно два метри завдовжки."
+    },
+    {
+      "id": "l04-lang",
+      "section": "E",
+      "article": null,
+      "word": "lang",
+      "partOfSpeech": "adj",
+      "translationRu": "довгий",
+      "exampleDe": "Der Tisch ist zwei Meter lang.",
+      "exampleRu": "Стіл завдовжки два метри."
+    },
+    {
+      "id": "l04-genau",
+      "section": "E",
+      "article": null,
+      "word": "genau",
+      "partOfSpeech": "adv",
+      "translationRu": "точно, рівно",
+      "exampleDe": "Wie lang ist er denn genau?",
+      "exampleRu": "А якої він точно довжини?"
+    },
+    {
+      "id": "l04-hoch",
+      "section": "E",
+      "article": null,
+      "word": "hoch",
+      "wordNote": "H / h (Höhe)",
+      "partOfSpeech": "adj",
+      "translationRu": "високий",
+      "exampleDe": "Der Kühlschrank ist 85 Zentimeter hoch.",
+      "exampleRu": "Холодильник заввишки 85 сантиметрів."
+    },
+    {
+      "id": "l04-tief",
+      "section": "E",
+      "article": null,
+      "word": "tief",
+      "wordNote": "T / t (Tiefe)",
+      "partOfSpeech": "adj",
+      "translationRu": "глибокий",
+      "exampleDe": "Der Schreibtisch ist 80 Zentimeter tief.",
+      "exampleRu": "Письмовий стіл завглибшки 80 сантиметрів."
+    },
+    {
+      "id": "l04-morgen",
+      "section": "E",
+      "article": null,
+      "word": "morgen",
+      "partOfSpeech": "adv",
+      "translationRu": "завтра",
+      "exampleDe": "Sind Sie morgen zu Hause?",
+      "exampleRu": "Ви завтра вдома?"
+    },
+    {
+      "id": "l04-anschauen",
+      "section": "E",
+      "article": null,
+      "word": "anschauen",
+      "partOfSpeech": "verb",
+      "translationRu": "подивитися, оглянути",
+      "exampleDe": "Ich möchte den Tisch gern anschauen.",
+      "exampleRu": "Я хочу подивитися стіл."
+    },
+    {
+      "id": "l04-erlaubt",
+      "section": "E",
+      "article": null,
+      "word": "erlaubt",
+      "partOfSpeech": "adj",
+      "translationRu": "дозволений, дозволено",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офісі не дозволені."
+    },
+    {
+      "id": "l04-verboten",
+      "section": "E",
+      "article": null,
+      "word": "verboten",
+      "partOfSpeech": "adj",
+      "translationRu": "заборонений, заборонено",
+      "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "Їсти й курити за робочим столом заборонено."
+    }
+  ]
+}

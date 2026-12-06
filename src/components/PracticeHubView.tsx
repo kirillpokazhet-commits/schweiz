@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { AppStorageState, LessonData } from '../types/lesson';
 import { useUi } from '../utils/i18n';
 import { ProgressRing } from './BannerArtwork';
@@ -12,12 +12,13 @@ import {
 
 interface PracticeHubViewProps {
   lessons: LessonData[];
+  activeLesson: LessonData;
   selectedLesson?: LessonData;
   storage: AppStorageState;
   onSelectLesson: (lessonId?: number) => void;
-  onStartAllPractice: (lessonId?: number) => void;
+  onStartAllPractice: (lessonId?: number, level?: 'A1.1' | 'A1.2') => void;
   onStartTopicPractice: (lessonId: number, topicId: string) => void;
-  onStartMistakes: (lessonId?: number) => void;
+  onStartMistakes: (lessonId?: number, level?: 'A1.1' | 'A1.2') => void;
   onResetPractice: (lessonId: number) => void;
 }
 
@@ -46,6 +47,7 @@ function getAllLessonsPracticePct(lessons: LessonData[], storage: AppStorageStat
  */
 export function PracticeHubView({
   lessons,
+  activeLesson,
   selectedLesson,
   storage,
   onSelectLesson,
@@ -56,32 +58,91 @@ export function PracticeHubView({
 }: PracticeHubViewProps) {
   const { t } = useUi();
   const [confirmReset, setConfirmReset] = useState(false);
+  const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2'>(
+    selectedLesson?.level ?? activeLesson.level
+  );
 
-  const allPct = useMemo(
-    () => getAllLessonsPracticePct(lessons, storage),
-    [lessons, storage]
+  useEffect(() => {
+    if (selectedLesson) {
+      setSelectedLevel(selectedLesson.level);
+    } else {
+      setSelectedLevel(activeLesson.level);
+    }
+  }, [selectedLesson, activeLesson.level]);
+
+  const hasBothLevels = useMemo(() => {
+    const levels = new Set(lessons.map((l) => l.level));
+    return levels.has('A1.1') && levels.has('A1.2');
+  }, [lessons]);
+
+  const levelLessons = useMemo(
+    () => (hasBothLevels ? lessons.filter((l) => l.level === selectedLevel) : lessons),
+    [lessons, selectedLevel, hasBothLevels]
+  );
+
+  const levelPct = useMemo(
+    () => getAllLessonsPracticePct(levelLessons, storage),
+    [levelLessons, storage]
   );
 
   const selectedPct = useMemo(
-    () => (selectedLesson ? getLessonPracticePct(selectedLesson, storage) : allPct),
-    [selectedLesson, storage, allPct]
+    () => (selectedLesson ? getLessonPracticePct(selectedLesson, storage) : levelPct),
+    [selectedLesson, storage, levelPct]
   );
 
   const hasMistakes = useMemo(() => {
-    const scope = selectedLesson ? [selectedLesson] : lessons;
+    const scope = selectedLesson ? [selectedLesson] : levelLessons;
     return scope.some((l) => {
       const validIds = new Set(l.practiceExercises.map((e) => e.id));
       const mistaken = storage.lessonProgress[l.id]?.practiceMistakenIds ?? [];
       return mistaken.some((id) => validIds.has(id));
     });
-  }, [selectedLesson, lessons, storage.lessonProgress]);
+  }, [selectedLesson, levelLessons, storage.lessonProgress]);
 
-  const lessonsToList = selectedLesson ? [selectedLesson] : lessons;
+  // Put the active lesson first when viewing all lessons in the current level
+  const lessonsToList = useMemo(() => {
+    if (selectedLesson) return [selectedLesson];
+    const activeInLevel = levelLessons.find((l) => l.id === activeLesson.id);
+    if (!activeInLevel) return levelLessons;
+    return [activeInLevel, ...levelLessons.filter((l) => l.id !== activeLesson.id)];
+  }, [selectedLesson, levelLessons, activeLesson.id]);
 
   return (
     <div className="page-stack">
-      {/* Lesson Scope Tabs: Все + per-lesson tabs */}
-      {lessons.length > 1 && (
+      {/* Level Switcher: A1.1 | A1.2 */}
+      {hasBothLevels && (
+        <div className="segmented-control" role="tablist" aria-label={t.levelSwitchAria}>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.1'}
+            className={`seg-btn ${selectedLevel === 'A1.1' ? 'active' : ''}`}
+            onClick={() => {
+              setConfirmReset(false);
+              setSelectedLevel('A1.1');
+              onSelectLesson(undefined);
+            }}
+          >
+            A1.1 · 1–7
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.2'}
+            className={`seg-btn ${selectedLevel === 'A1.2' ? 'active' : ''}`}
+            onClick={() => {
+              setConfirmReset(false);
+              setSelectedLevel('A1.2');
+              onSelectLesson(undefined);
+            }}
+          >
+            A1.2 · 8–14
+          </button>
+        </div>
+      )}
+
+      {/* Compact Lesson Scope Chips for the Selected Level */}
+      {levelLessons.length > 1 && (
         <div className="chip-scroller" aria-label={t.practiceScopeAria}>
           <button
             type="button"
@@ -91,9 +152,9 @@ export function PracticeHubView({
               onSelectLesson(undefined);
             }}
           >
-            {t.allPctChip(allPct)}
+            {hasBothLevels ? t.levelAllPctChip(selectedLevel, levelPct) : t.allPctChip(levelPct)}
           </button>
-          {lessons.map((l) => {
+          {levelLessons.map((l) => {
             const pct = getLessonPracticePct(l, storage);
             const isSelected = selectedLesson?.id === l.id;
             return (
@@ -180,30 +241,34 @@ export function PracticeHubView({
             <div className="practice-head-texts">
               <span className="quiet-kicker">
                 {t.globalPracticeKicker}
-                {lessons.length > 1
-                  ? ` · ${t.lessonsRange(lessons[0].id, lessons[lessons.length - 1].id)}`
-                  : lessons.length === 1
-                    ? ` · ${t.lessonN(lessons[0].id)}`
+                {levelLessons.length > 1
+                  ? ` · ${t.lessonsRange(levelLessons[0].id, levelLessons[levelLessons.length - 1].id)}`
+                  : levelLessons.length === 1
+                    ? ` · ${t.lessonN(levelLessons[0].id)}`
                     : ''}
               </span>
-              <h1 className="hub-card-title">{t.globalPracticeTitle}</h1>
-              <p className="hub-card-sub">{t.globalPracticeSub}</p>
+              <h1 className="hub-card-title">
+                {hasBothLevels ? t.practiceLevelTitle(selectedLevel) : t.globalPracticeTitle}
+              </h1>
+              <p className="hub-card-sub">
+                {hasBothLevels ? t.practiceLevelSub(selectedLevel) : t.globalPracticeSub}
+              </p>
             </div>
-            <ProgressRing percent={allPct} size={54} strokeWidth={4.5} />
+            <ProgressRing percent={levelPct} size={54} strokeWidth={4.5} />
           </div>
 
           <div className="hub-card-body hub-card-body-flush">
             <button
               type="button"
               className="btn-primary"
-              onClick={() => onStartAllPractice(undefined)}
+              onClick={() => onStartAllPractice(undefined, hasBothLevels ? selectedLevel : undefined)}
             >
               <IconPlay size={15} />
               <span>
-                {allPct === 0
+                {levelPct === 0
                   ? t.startPractice
-                  : allPct < 100
-                    ? t.continuePracticePct(allPct)
+                  : levelPct < 100
+                    ? t.continuePracticePct(levelPct)
                     : t.restartPractice}
               </span>
             </button>
@@ -217,7 +282,9 @@ export function PracticeHubView({
         <button
           type="button"
           className="mistake-banner-btn"
-          onClick={() => onStartMistakes(selectedLesson?.id)}
+          onClick={() =>
+            onStartMistakes(selectedLesson?.id, !selectedLesson && hasBothLevels ? selectedLevel : undefined)
+          }
         >
           <span className="task-check err">
             <IconWarning />

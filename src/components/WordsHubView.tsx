@@ -1,5 +1,5 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
-import type { AppSettings, CardSection, SrsState } from '../types/lesson';
+import type { AppSettings, SrsState } from '../types/lesson';
 import { useUi } from '../utils/i18n';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
 import type { WordsScope } from '../utils/router';
@@ -10,6 +10,7 @@ import { SpeakButton } from './SpeakButton';
 
 interface WordsHubViewProps {
   globalCards: GlobalFlashcard[];
+  activeLevel: 'A1.1' | 'A1.2';
   srsCards: Record<string, SrsState>;
   introducedTodayIds: string[];
   settings: AppSettings;
@@ -17,15 +18,14 @@ interface WordsHubViewProps {
   onStartWords: (mode: 'review' | 'all' | 'weak', scope: WordsScope) => void;
 }
 
-type DictFilter = 'ALL' | 'SWISS' | 'WEAK' | CardSection;
-
-const SECTION_ORDER: CardSection[] = ['Foto', 'A', 'B', 'C', 'D', 'E'];
+type DictFilter = 'ALL' | 'SWISS' | 'WEAK';
 
 /**
- * Global Anki (SM-2) vocabulary tab — completely independent from per-lesson word study.
+ * Global Anki (SM-2) vocabulary tab — synced to the active level by default.
  */
 export function WordsHubView({
   globalCards,
+  activeLevel,
   srsCards,
   introducedTodayIds,
   settings,
@@ -36,9 +36,15 @@ export function WordsHubView({
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
   const [filter, setFilter] = useState<DictFilter>('ALL');
-  const [lessonScope, setLessonScope] = useState<WordsScope>('all');
+  const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2' | 'all'>(activeLevel);
+  const [selectedLessonId, setSelectedLessonId] = useState<number | null>(null);
   const [visibleCount, setVisibleCount] = useState(80);
   const [expandedId, setExpandedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    setSelectedLevel(activeLevel);
+    setSelectedLessonId(null);
+  }, [activeLevel]);
 
   const availableLessons = useMemo(() => {
     const map = new Map<number, { id: number; level: 'A1.1' | 'A1.2'; titleDe: string }>();
@@ -55,15 +61,25 @@ export function WordsHubView({
     return levels.has('A1.1') && levels.has('A1.2');
   }, [availableLessons]);
 
+  const lessonsInLevel = useMemo(
+    () =>
+      selectedLevel === 'all'
+        ? availableLessons
+        : availableLessons.filter((l) => l.level === selectedLevel),
+    [availableLessons, selectedLevel]
+  );
+
   const effectiveScope: WordsScope = useMemo(() => {
-    if (typeof lessonScope === 'number') {
-      return availableLessons.some((l) => l.id === lessonScope) ? lessonScope : 'all';
+    if (selectedLessonId !== null) {
+      return lessonsInLevel.some((l) => l.id === selectedLessonId)
+        ? selectedLessonId
+        : selectedLevel;
     }
-    if ((lessonScope === 'A1.1' || lessonScope === 'A1.2') && !hasBothLevels) {
+    if ((selectedLevel === 'A1.1' || selectedLevel === 'A1.2') && !hasBothLevels) {
       return 'all';
     }
-    return lessonScope;
-  }, [lessonScope, availableLessons, hasBothLevels]);
+    return selectedLevel;
+  }, [selectedLessonId, selectedLevel, lessonsInLevel, hasBothLevels]);
 
   const scopedCards = useMemo(() => {
     if (effectiveScope === 'all') return globalCards;
@@ -78,16 +94,7 @@ export function WordsHubView({
       ? availableLessons.find((l) => l.id === effectiveScope)
       : undefined;
 
-  const availableSections = useMemo(() => {
-    const present = new Set(scopedCards.map((c) => c.section));
-    return SECTION_ORDER.filter((sec) => present.has(sec));
-  }, [scopedCards]);
-
-  const activeFilter: DictFilter =
-    SECTION_ORDER.includes(filter as CardSection) &&
-    !availableSections.includes(filter as CardSection)
-      ? 'ALL'
-      : filter;
+  const activeFilter: DictFilter = filter;
 
   const stats = useMemo(
     () =>
@@ -123,9 +130,6 @@ export function WordsHubView({
         const st = srsCards[card.id];
         if (!st || (st.reps > 0 && st.lapses === 0 && st.ease >= 2.1)) return false;
       }
-      if (SECTION_ORDER.includes(activeFilter as CardSection) && card.section !== activeFilter) {
-        return false;
-      }
       if (!q) return true;
       return (
         card.word.toLowerCase().includes(q) ||
@@ -147,40 +151,63 @@ export function WordsHubView({
 
   return (
     <div className="page-stack">
-      {/* Scope Filter: Все / A1.1 / A1.2 / L8 / L9 */}
-      {availableLessons.length > 1 && (
+      {/* Level Switcher + Compact Lesson Chips for Selected Level */}
+      {hasBothLevels && (
+        <div className="segmented-control segmented-control-3" role="tablist" aria-label={t.levelSwitchAria}>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.1'}
+            className={`seg-btn ${selectedLevel === 'A1.1' ? 'active' : ''}`}
+            onClick={() => {
+              setSelectedLevel('A1.1');
+              setSelectedLessonId(null);
+            }}
+          >
+            A1.1
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'A1.2'}
+            className={`seg-btn ${selectedLevel === 'A1.2' ? 'active' : ''}`}
+            onClick={() => {
+              setSelectedLevel('A1.2');
+              setSelectedLessonId(null);
+            }}
+          >
+            A1.2
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedLevel === 'all'}
+            className={`seg-btn ${selectedLevel === 'all' ? 'active' : ''}`}
+            onClick={() => {
+              setSelectedLevel('all');
+              setSelectedLessonId(null);
+            }}
+          >
+            {t.all}
+          </button>
+        </div>
+      )}
+
+      {selectedLevel !== 'all' && lessonsInLevel.length > 1 && (
         <div className="chip-scroller" aria-label={t.ankiScopeAria}>
           <button
             type="button"
-            className={`filter-chip ${effectiveScope === 'all' ? 'active' : ''}`}
-            onClick={() => setLessonScope('all')}
+            className={`filter-chip ${selectedLessonId === null ? 'active' : ''}`}
+            onClick={() => setSelectedLessonId(null)}
           >
-            {t.allCount(globalCards.length)}
+            {t.all} {selectedLevel}
           </button>
-          {hasBothLevels && (
-            <>
-              <button
-                type="button"
-                className={`filter-chip ${effectiveScope === 'A1.1' ? 'active' : ''}`}
-                onClick={() => setLessonScope('A1.1')}
-              >
-                A1.1
-              </button>
-              <button
-                type="button"
-                className={`filter-chip ${effectiveScope === 'A1.2' ? 'active' : ''}`}
-                onClick={() => setLessonScope('A1.2')}
-              >
-                A1.2
-              </button>
-            </>
-          )}
-          {availableLessons.map((l) => (
+          {lessonsInLevel.map((l) => (
             <button
               key={l.id}
               type="button"
-              className={`filter-chip ${effectiveScope === l.id ? 'active' : ''}`}
-              onClick={() => setLessonScope(l.id)}
+              className={`filter-chip ${selectedLessonId === l.id ? 'active' : ''}`}
+              onClick={() => setSelectedLessonId(l.id)}
             >
               L{l.id}
             </button>
@@ -233,18 +260,7 @@ export function WordsHubView({
               {t.reviewWeakCount(weakCount)}
             </button>
           )}
-
-          <button
-            type="button"
-            className="btn-secondary"
-            onClick={() => onStartWords('all', effectiveScope)}
-            disabled={scopedCards.length === 0}
-          >
-            {t.browseAllCount(scopedCards.length)}
-          </button>
         </div>
-
-        <p className="quiet-footnote">{t.ankiFootnote}</p>
       </section>
 
       {/* Searchable Course Dictionary */}
@@ -277,9 +293,6 @@ export function WordsHubView({
               ['ALL', t.all],
               ['SWISS', 'CH'],
               ['WEAK', t.filterWeak],
-              ...availableSections.map(
-                (sec) => [sec, t.sectionLabel(sec)] as [DictFilter, string]
-              ),
             ] as [DictFilter, string][]
           ).map(([key, label]) => (
             <button

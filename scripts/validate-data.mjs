@@ -548,3 +548,60 @@ for (const meta of available) {
     `✓ Validated ${meta.file}: ${lesson.steps.length} steps (${lesson.insights.length} insights + ${lesson.exercises.length} step exercises), ${lesson.practiceExercises.length} practice exercises across ${lesson.practiceTopics.length} topics, ${lesson.cards.length} cards, ${lesson.cheatsheet.items.length} cheatsheet items.`
   );
 }
+
+// Optional Ukrainian localization parity check (data/lessons/uk/)
+const ukDir = path.join(dataDir, 'uk');
+const ukIndexPath = path.join(ukDir, 'index.json');
+if (fs.existsSync(ukIndexPath)) {
+  const ukIndex = JSON.parse(fs.readFileSync(ukIndexPath, 'utf8'));
+  if (!Array.isArray(ukIndex.lessons) || ukIndex.lessons.length !== index.lessons.length) {
+    throw new Error('uk/index.json lesson count must match index.json');
+  }
+  for (let i = 0; i < index.lessons.length; i++) {
+    const ruMeta = index.lessons[i];
+    const ukMeta = ukIndex.lessons[i];
+    if (ukMeta.id !== ruMeta.id || ukMeta.file !== ruMeta.file || ukMeta.level !== ruMeta.level) {
+      throw new Error(`uk/index.json metadata mismatch at lesson ${ruMeta.id}`);
+    }
+    if (!ukMeta.titleRu?.trim() || !ukMeta.subtitleRu?.trim() || !Array.isArray(ukMeta.goalsRu) || ukMeta.goalsRu.length !== ruMeta.goalsRu.length) {
+      throw new Error(`uk/index.json incomplete text fields for lesson ${ruMeta.id}`);
+    }
+  }
+  for (const meta of available) {
+    const ukFilePath = path.join(ukDir, meta.file);
+    if (!fs.existsSync(ukFilePath)) continue;
+    const ruLesson = JSON.parse(fs.readFileSync(path.join(dataDir, meta.file), 'utf8'));
+    const ukLesson = JSON.parse(fs.readFileSync(ukFilePath, 'utf8'));
+    const checkIds = (field) => {
+      const ruIds = ruLesson[field].map((x) => x.id);
+      const ukIds = ukLesson[field].map((x) => x.id);
+      if (ruIds.length !== ukIds.length || ruIds.some((id, idx) => id !== ukIds[idx])) {
+        throw new Error(`uk/${meta.file} ${field} IDs mismatch with RU version`);
+      }
+    };
+    checkIds('insights');
+    checkIds('steps');
+    checkIds('exercises');
+    checkIds('practiceTopics');
+    checkIds('practiceExercises');
+    checkIds('cards');
+    for (const ins of ukLesson.insights) {
+      assertEditorialHygiene(ins.title, `uk/${meta.file} ${ins.id}.title`);
+      assertEditorialHygiene(ins.body, `uk/${meta.file} ${ins.id}.body`);
+      if (ins.tip) assertEditorialHygiene(ins.tip.text, `uk/${meta.file} ${ins.id}.tip.text`);
+      if (ins.swissNote) assertEditorialHygiene(ins.swissNote.text, `uk/${meta.file} ${ins.id}.swissNote.text`);
+      for (const ex of ins.examples || []) {
+        if (GERMAN_ESZETT_RE.test(ex.de)) {
+          throw new Error(`Swiss orthography violation (ß) in uk/${meta.file} ${ins.id} example "${ex.de}"`);
+        }
+      }
+    }
+    for (const card of ukLesson.cards) {
+      if (JSON.stringify(card).includes('ß')) {
+        throw new Error(`Swiss orthography violation (ß) in uk/${meta.file} card ${card.id}`);
+      }
+    }
+  }
+  const ukCount = available.filter((m) => fs.existsSync(path.join(ukDir, m.file))).length;
+  console.log(`✓ Validated uk/ localization parity: index.json + ${ukCount}/${available.length} lessons.`);
+}

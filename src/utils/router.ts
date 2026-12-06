@@ -7,7 +7,13 @@ export type AppRoute =
   | { view: 'lesson-words'; lessonId: number }
   | { view: 'lesson-words-session'; lessonId: number; mode: 'study' | 'browse' }
   | { view: 'step'; lessonId: number; stepId: string }
-  | { view: 'practice-session'; lessonId?: number; topicId?: string; mode?: 'all' | 'mistakes' }
+  | {
+      view: 'practice-session';
+      lessonId?: number;
+      level?: 'A1.1' | 'A1.2';
+      topicId?: string;
+      mode?: 'all' | 'mistakes';
+    }
   | { view: 'words-session'; scope: WordsScope; mode: 'review' | 'all' | 'weak' };
 
 function parsePositiveInt(raw: string | undefined): number | undefined {
@@ -58,6 +64,14 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
     const sub1 = parts[1];
     if (!sub1) return { view: 'practice-session', mode: 'all' };
     if (sub1 === 'mistakes') return { view: 'practice-session', mode: 'mistakes' };
+    if (sub1 === 'A1.1' || sub1 === 'A1.2') {
+      const sub2 = parts[2];
+      return {
+        view: 'practice-session',
+        level: sub1,
+        mode: sub2 === 'mistakes' ? 'mistakes' : 'all',
+      };
+    }
     const lessonId = parsePositiveInt(sub1);
     if (lessonId) {
       const sub2 = parts[2];
@@ -100,6 +114,11 @@ export function routeToHash(route: AppRoute): string {
   if (route.view === 'step') return `#/step/${route.lessonId}/${route.stepId}`;
   if (route.view === 'practice-session') {
     if (!route.lessonId) {
+      if (route.level) {
+        return route.mode === 'mistakes'
+          ? `#/practice-session/${route.level}/mistakes`
+          : `#/practice-session/${route.level}`;
+      }
       return route.mode === 'mistakes' ? '#/practice-session/mistakes' : '#/practice-session';
     }
     if (route.mode === 'mistakes') return `#/practice-session/${route.lessonId}/mistakes`;

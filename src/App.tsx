@@ -76,6 +76,7 @@ export function App() {
   const [storageError, setStorageError] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [streakOpen, setStreakOpen] = useState(false);
   const [pwaUpdateReady, setPwaUpdateReady] = useState(() => Boolean(window.__pwaUpdateReady));
   const [dayTick, setDayTick] = useState(0);
 
@@ -89,11 +90,12 @@ export function App() {
   const loadData = useCallback(async (forceRefresh = false) => {
     if (forceRefresh) clearLoaderCaches();
     setError(null);
+    const lang = storage.settings.uiLang;
     try {
-      const idx = await fetchLessonsIndex();
-      const { loaded, failedIds } = await fetchAllAvailableLessons(idx);
+      const idx = await fetchLessonsIndex(lang);
+      const { loaded, failedIds } = await fetchAllAvailableLessons(idx, lang);
       if (loaded.length === 0) {
-        throw new Error(UI_STRINGS[storage.settings.uiLang].loadErrorNoLessons);
+        throw new Error(UI_STRINGS[lang].loadErrorNoLessons);
       }
       const map: Record<number, LessonData> = {};
       for (const lesson of loaded) {
@@ -104,7 +106,7 @@ export function App() {
       setFailedLessonIds(failedIds);
     } catch (err) {
       setError(
-        err instanceof Error ? err.message : UI_STRINGS[storage.settings.uiLang].loadErrorFallback
+        err instanceof Error ? err.message : UI_STRINGS[lang].loadErrorFallback
       );
     }
   }, [storage.settings.uiLang]);
@@ -402,6 +404,10 @@ export function App() {
   if (route.view === 'practice-session') {
     const isGlobal = !route.lessonId;
     const lesson = (route.lessonId && availableLessons[route.lessonId]) || activeLesson;
+    const globalScopeLessons =
+      isGlobal && route.level
+        ? sortedAvailableLessons.filter((l) => l.level === route.level)
+        : sortedAvailableLessons;
     const prog = storage.lessonProgress[lesson.id];
     const runnerMode = route.mode === 'mistakes' ? 'practice-mistakes' : 'practice';
     return (
@@ -409,9 +415,9 @@ export function App() {
         <div className="app-shell">
           <Suspense fallback={lazyFallback}>
             <StepRunnerView
-              key={`practice-${isGlobal ? 'all' : lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
+              key={`practice-${isGlobal ? (route.level ?? 'all') : lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
               lesson={lesson}
-              allLessons={isGlobal ? sortedAvailableLessons : undefined}
+              allLessons={isGlobal ? globalScopeLessons : undefined}
               lessonProgress={isGlobal ? storage.lessonProgress : undefined}
               mode={runnerMode}
               practiceTopicId={route.topicId}
@@ -561,7 +567,12 @@ export function App() {
         onGoHome={handleGoHome}
         onSelectTab={handleSelectTab}
         onToggleStreak={() => {
-          if (activeTab !== 'home') go({ view: 'tab', tab: 'home' });
+          if (activeTab !== 'home') {
+            setStreakOpen(true);
+            go({ view: 'tab', tab: 'home' });
+          } else {
+            setStreakOpen((v) => !v);
+          }
         }}
         onOpenSettings={() => setSettingsOpen(true)}
       >
@@ -571,14 +582,20 @@ export function App() {
           <HomeView
             index={index}
             availableLessons={availableLessons}
+            globalCards={globalCards}
             activeLesson={activeLesson}
             failedLessonIds={failedLessonIds}
             storage={storage}
             dayTick={dayTick}
+            streakOpen={streakOpen}
             onOpenLesson={handleOpenLesson}
             onStartStep={(lessonId, stepId) => {
               rememberLesson(lessonId);
               go({ view: 'step', lessonId, stepId });
+            }}
+            onStartTopicPractice={(lessonId, topicId) => {
+              rememberLesson(lessonId);
+              go({ view: 'practice-session', lessonId, mode: 'all', topicId });
             }}
             onOpenPractice={handleOpenPracticeTab}
             onRetryLoad={() => void loadData(true)}
@@ -588,6 +605,7 @@ export function App() {
         {activeTab === 'words' && (
           <WordsHubView
             globalCards={globalCards}
+            activeLevel={activeLesson.level}
             srsCards={storage.srsCards}
             introducedTodayIds={introducedTodayIds}
             settings={storage.settings}
@@ -599,23 +617,24 @@ export function App() {
         {activeTab === 'practice' && (
           <PracticeHubView
             lessons={sortedAvailableLessons}
+            activeLesson={activeLesson}
             selectedLesson={practiceLesson}
             storage={storage}
             onSelectLesson={(lessonId) => {
               if (lessonId) rememberLesson(lessonId);
               go({ view: 'tab', tab: 'practice', lessonId }, true);
             }}
-            onStartAllPractice={(lessonId) => {
+            onStartAllPractice={(lessonId, level) => {
               if (lessonId) rememberLesson(lessonId);
-              go({ view: 'practice-session', lessonId, mode: 'all' });
+              go({ view: 'practice-session', lessonId, level, mode: 'all' });
             }}
             onStartTopicPractice={(lessonId, topicId) => {
               rememberLesson(lessonId);
               go({ view: 'practice-session', lessonId, mode: 'all', topicId });
             }}
-            onStartMistakes={(lessonId) => {
+            onStartMistakes={(lessonId, level) => {
               if (lessonId) rememberLesson(lessonId);
-              go({ view: 'practice-session', lessonId, mode: 'mistakes' });
+              go({ view: 'practice-session', lessonId, level, mode: 'mistakes' });
             }}
             onResetPractice={(lessonId) =>
               updateStorage((prev) => resetPracticeProgress(prev, lessonId))

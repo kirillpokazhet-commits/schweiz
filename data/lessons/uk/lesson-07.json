@@ -1,0 +1,3800 @@
+{
+  "id": 7,
+  "insights": [
+    {
+      "id": "ins-07-1a",
+      "variant": "rule",
+      "badge": "Модальне дієслово · können",
+      "title": "Дієвідмінювання können: як змінюються форми",
+      "body": "Дієслово `können` (могти, вміти) належить до модальних дієслів (*Modalverben*). Модальне дієслово саме по собі не називає дію — воно показує ставлення до неї (вміння, можливість, прохання) і працює в парі з другим дієсловом.\n\n## Чому форми виглядають незвично\n• **В однині змінюється голосний** — `ö` переходить у `a` (`kann`, `kannst`, `kann`)\n• **У ich та er / es / sie немає закінчення** — обидві форми повністю збігаються: *ich kann* і *er kann* (не «er kannt»)\n• **У множині голосний повертається** — `wir können`, `ihr könnt`, `sie / Sie können`",
+      "table": {
+        "caption": "Дієвідмінювання дієслова können",
+        "headers": [
+          "Особа",
+          "Форма können"
+        ],
+        "rows": [
+          [
+            "ich\n*я*",
+            "**kann**\n*ö → a, без закінчення*"
+          ],
+          [
+            "du\n*ти*",
+            "**kannst**"
+          ],
+          [
+            "er / es / sie\n*він / воно / вона*",
+            "**kann**\n*збігається з ich*"
+          ],
+          [
+            "wir\n*ми*",
+            "**können**"
+          ],
+          [
+            "ihr\n*ви (друзі)*",
+            "**könnt**"
+          ],
+          [
+            "sie / Sie\n*вони / Ви*",
+            "**können**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Часта помилка з er / es / sie",
+        "text": "У звичайних дієслів у 3-й особі стоїть `-t` (*er geht*), а в усіх модальних дієслів закінчення немає: **er kann**, **sie kann**, **es kann**."
+      },
+      "examples": [
+        {
+          "de": "Lili hat Bauchschmerzen. Sie kann heute nicht in die Schule gehen.",
+          "ru": "У Лілі болить живіт. Вона не може сьогодні піти до школи."
+        },
+        {
+          "de": "Tina und Nora! Könnt ihr bitte kommen?",
+          "ru": "Тіна і Нора! Ви можете, будь ласка, прийти?"
+        },
+        {
+          "de": "Können wir morgen zusammen lernen? — Ja, klar.",
+          "ru": "Ми можемо завтра повчитися разом? — Так, звісно."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-1b",
+      "variant": "rule",
+      "badge": "Порядок слів · Satzklammer",
+      "title": "Дієслівна рамка, питання й заперечення з können",
+      "body": "Коли в реченні два дієслова, німецька «розтягує» їх по краях фрази. Така конструкція називається дієслівною рамкою (`Satzklammer`): змінюване дієслово `können` тримає початок, а друге дієслово в початковій формі (`Infinitiv`, без змін) закриває речення в самому кінці.\n\n## Як змінюється порядок слів\n• **Звичайне речення** — `können` стоїть на 2-му місці, `Infinitiv` у кінці\n• **Час або місце на початку** — підмет переходить на 3-тє місце, але `können` залишається на 2-му\n• **Питання без W-слова і прохання** — `können` виходить на 1-ше місце, `Infinitiv` усе одно в кінці",
+      "table": {
+        "caption": "Дієслівна рамка з können",
+        "headers": [
+          "Початок",
+          "können",
+          "Середина + Infinitiv"
+        ],
+        "rows": [
+          [
+            "Ich",
+            "**kann**",
+            "nicht in die Schule **gehen**."
+          ],
+          [
+            "Heute",
+            "**kann**",
+            "ich keine Hausaufgaben **machen**."
+          ],
+          [
+            "—",
+            "**Kannst**",
+            "du Lili **wecken**?"
+          ],
+          [
+            "—",
+            "**Können**",
+            "Sie das bitte Frau Reimann **sagen**?"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Куди ставити nicht і kein",
+        "text": "Заперечення `nicht` стоїть перед місцем або перед кінцевим дієсловом: *Ich kann heute **nicht** im Supermarkt einkaufen.* Перед іменником без артикля замість `nicht` беруть `kein`: *Ich kann heute **keine** Hausaufgaben machen.*"
+      },
+      "examples": [
+        {
+          "de": "Thomas, kannst du im Supermarkt einkaufen? — Ja, kein Problem.",
+          "ru": "Томасе, ти можеш сходити по покупки в супермаркет? — Так, без проблем."
+        },
+        {
+          "de": "Guten Tag. Kann ich bitte Frau Löffler sprechen?",
+          "ru": "Добрий день. Можу я, будь ласка, поговорити з пані Леффлер?"
+        },
+        {
+          "de": "Ich kann heute leider nicht zum Arzt gehen.",
+          "ru": "Я, на жаль, не можу сьогодні піти до лікаря."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-1c",
+      "variant": "rule",
+      "badge": "Вміння і хобі",
+      "title": "Як оцінити вміння і назвати хобі",
+      "body": "На питання про навичку (*Kannst du Ski fahren?*) зазвичай відповідають не сухим «так» чи «ні», а відразу уточнюють рівень. Оцінка стоїть перед основним дієсловом у кінці рамки: *Ich kann **sehr gut** Klavier spielen.*",
+      "cards": [
+        {
+          "title": "Шкала оцінки вміння",
+          "badge": "Відповідь на Kannst du …?",
+          "lines": [
+            "**sehr gut** / **gut** — дуже добре / добре\n*Ja, ich kann sehr gut Ski fahren.* (Так, я дуже добре катаюся на лижах.)",
+            "**ein bisschen** — трохи\n*Ana kann ein bisschen Gitarre spielen.* (Ана трохи грає на гітарі.)",
+            "**nicht so gut** / **gar nicht** — не дуже добре / зовсім ні\n*Nein, ich kann gar nicht singen.* (Ні, я зовсім не вмію співати.)"
+          ]
+        },
+        {
+          "title": "Спорт, музика і творчість",
+          "badge": "Дієслова хобі",
+          "lines": [
+            "**Ski fahren** · **Velo fahren** · **reiten** · **schwimmen**\nкататися на лижах · на велосипеді · їздити верхи · плавати",
+            "**Klavier / Gitarre / Tennis / Schach spielen**\nграти на піаніно / гітарі / у теніс / у шахи",
+            "**Kuchen backen** · **kochen** · **malen** · **singen** · **tanzen**\nпекти пиріг · готувати · малювати · співати · танцювати",
+            "**stricken** · **jonglieren** · **fotografieren** · **einen Handstand machen**\nв'язати · жонглювати · фотографувати · стояти на руках"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Дозвілля по-швейцарськи: Velo fahren, grillieren і Fussball",
+        "text": "• **Velo fahren** — кататися на велосипеді *(у Німеччині частіше Fahrrad fahren)*: *Ich kann gut Velo fahren.*\n• **grillieren** — смажити на грилі *(у Німеччині grillen)*: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — грати у футбол: у Швейцарії завжди пишуть `ss` замість `ß`."
+      },
+      "examples": [
+        {
+          "de": "Kannst du gut Klavier spielen? — Nein, leider gar nicht.",
+          "ru": "Ти добре граєш на піаніно? — Ні, на жаль, зовсім не вмію."
+        },
+        {
+          "de": "Rasha und Adhurim können sehr gut tanzen.",
+          "ru": "Раша й Адхурім дуже добре танцюють."
+        },
+        {
+          "de": "Matteo kann gar nicht reiten, aber er kann gut kochen.",
+          "ru": "Маттео зовсім не вміє їздити верхи, але він добре готує."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-1d",
+      "variant": "rule",
+      "badge": "Фонетика · sch, st, sp",
+      "title": "Коли звучить «ш», а коли звичайне «ст»",
+      "body": "У німецькій звук «ш» дають не лише літери `sch`, а й сполучення `st` та `sp` — щоправда, не скрізь. Усе залежить від того, де в слові стоїть сполучення: на початку кореня воно «шипить», а в середині чи в кінці залишається твердим.",
+      "table": {
+        "caption": "Правило читання sch, st і sp",
+        "headers": [
+          "Сполучення і позиція",
+          "Звук",
+          "Приклади з перекладом"
+        ],
+        "rows": [
+          [
+            "**sch** у будь-якій позиції",
+            "«ш»",
+            "*Schule* (школа), *Schweiz* (Швейцарія), *Schach* (шахи), *Schwester* (сестра), *schwimmen* (плавати)"
+          ],
+          [
+            "**st / sp** на початку слова",
+            "«шт» / «шп»",
+            "*Stadt* (місто), *Strasse* (вулиця), *spät* (пізно), *spazieren* (гуляти), *sprechen* (говорити), *Spanisch* (іспанська)"
+          ],
+          [
+            "**st / sp** на початку нового кореня",
+            "«шт» / «шп»",
+            "*Handstand* (стійка на руках), *buchstabieren* (диктувати по літерах), *Fussballspieler* (футболіст)"
+          ],
+          [
+            "**st** у середині й кінці слова",
+            "«ст»",
+            "*bist* (ти є), *kannst* (ти можеш), *kosten* (коштувати)"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Правопис ss у словах зі звуком «ш»",
+        "text": "У словах **die Strasse** (вулиця), **der Fussball** (футбол) і **weiss** (знаю) у Швейцарії завжди пишуть `ss` замість `ß`. Вимова при цьому не змінюється."
+      },
+      "examples": [
+        {
+          "de": "Meine Schwester spricht Spanisch und kann gut schwimmen.",
+          "ru": "Моя сестра говорить іспанською і добре плаває."
+        },
+        {
+          "de": "Entschuldigung, wie schreibt man das? Buchstabieren Sie bitte.",
+          "ru": "Вибачте, як це пишеться? Продиктуйте, будь ласка, по літерах."
+        },
+        {
+          "de": "Gehen wir spazieren? — Wie spät ist es?",
+          "ru": "Підемо погуляємо? — Котра година?"
+        }
+      ]
+    },
+    {
+      "id": "ins-07-2a",
+      "variant": "rule",
+      "badge": "Модальне дієслово · wollen",
+      "title": "Дієвідмінювання wollen і тверді плани",
+      "body": "Друге модальне дієслово уроку — `wollen` (хотіти, твердо планувати). Воно працює за тими самими правилами, що й `können`: в однині змінюється голосний (`o → i`), форми `ich` і `er / es / sie` збігаються та не беруть закінчення, а друге дієслово йде в кінець в `Infinitiv`.\n\n## Підсилювачі наміру\n• **unbedingt** — неодмінно, обов'язково (*Ich will unbedingt viel sprechen.* — Я обов'язково хочу багато говорити.)\n• **auf jeden Fall** — у будь-якому разі (*Malo will heute auf jeden Fall noch Deutsch lernen.* — Мало сьогодні в будь-якому разі хоче ще повчити німецьку.)\n• **endlich** — нарешті (*Willst du nicht endlich aufstehen?* — Ти нарешті встанеш?)",
+      "table": {
+        "caption": "Дієвідмінювання дієслова wollen",
+        "headers": [
+          "Особа",
+          "Форма wollen"
+        ],
+        "rows": [
+          [
+            "ich\n*я*",
+            "**will**\n*o → i, без закінчення*"
+          ],
+          [
+            "du\n*ти*",
+            "**willst**"
+          ],
+          [
+            "er / es / sie\n*він / воно / вона*",
+            "**will**\n*збігається з ich*"
+          ],
+          [
+            "wir\n*ми*",
+            "**wollen**"
+          ],
+          [
+            "ihr\n*ви (друзі)*",
+            "**wollt**"
+          ],
+          [
+            "sie / Sie\n*вони / Ви*",
+            "**wollen**"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "de": "Ja, sie will die Mathematik-Prüfung machen.",
+          "ru": "Так, вона хоче скласти іспит із математики."
+        },
+        {
+          "de": "Malo will morgen nicht zu spät kommen.",
+          "ru": "Мало не хоче завтра запізнитися."
+        },
+        {
+          "de": "Was wollt ihr denn bei Luisa machen? — Wir wollen einen Kuchen backen.",
+          "ru": "Що ж ви хочете робити в Луїзи? — Ми хочемо спекти пиріг."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-2b",
+      "variant": "rule",
+      "badge": "Ввічливо чи твердо",
+      "title": "У чому різниця між möchte і wollen",
+      "body": "І `möchte`, і `wollen` перекладаються як «хотіти», але звучать по-різному. У кафе або під час спокійного прохання `wollen` здається різким, майже як наказ — там потрібне `möchte`. А коли йдеться про твердий план, особисту мету або наполегливу відмову, беруть `wollen`.",
+      "cards": [
+        {
+          "title": "möchte — м'яко й ввічливо",
+          "badge": "Замовлення, спокійна відповідь",
+          "lines": [
+            "**У кафе й магазині**\n*Was möchten Sie? — Ich möchte gern einen Kaffee.* (Чого б Ви хотіли? — Я б хотів кави.)",
+            "**Перша спокійна відповідь удома**\n*Nicht jetzt. Ich möchte gern fernsehen.* (Не зараз. Мені б хотілося подивитися телевізор.)",
+            "**М'яка відмова**\n*Ich möchte kein Gemüse essen.* (Мені не хочеться їсти овочі.)"
+          ]
+        },
+        {
+          "title": "wollen — твердо й рішуче",
+          "badge": "План, мета, наполегливість",
+          "lines": [
+            "**Мета і твердий план**\n*Ich will gut Deutsch lernen.* (Я хочу добре вивчити німецьку.)",
+            "**Повторна наполеглива відповідь**\n*Nein! Ich will jetzt fernsehen!* (Ні, я хочу дивитися телевізор зараз!)",
+            "**Тверда відмова**\n*Ich will aber kein Gemüse essen!* (А я не хочу їсти овочі!)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Порівняй форми ich і er / es / sie",
+        "text": "У `möchte` форми `ich` і `er / es / sie` також збігаються і не беруть `-t`: **ich möchte**, **er möchte** (а у `du` — *möchtest*). У `wollen` — **ich will**, **er will**, **du willst**."
+      },
+      "examples": [
+        {
+          "de": "Kommst du jetzt endlich? Wir essen! — Ich will aber kein Gemüse essen!",
+          "ru": "Ти нарешті йдеш? Ми їмо! — А я не хочу їсти овочі!"
+        },
+        {
+          "de": "Entschuldigung, ich möchte gern bezahlen.",
+          "ru": "Вибачте, я б хотів розрахуватися."
+        },
+        {
+          "de": "Was willst du lernen? — Ich will jonglieren lernen.",
+          "ru": "Чого ти хочеш навчитися? — Я хочу навчитися жонглювати."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-2c",
+      "variant": "rule",
+      "badge": "Курс і пропозиції",
+      "title": "Заняття на курсі та пропозиції з Wollen wir …?",
+      "body": "Конструкція `Wollen wir …?` («Давай / Давайте …?») допомагає легко запропонувати спільне заняття. Дієслово `wollen` стоїть на 1-му місці, `wir` на 2-му, а дія в `Infinitiv` закриває питання.\n\n## Як відповісти на пропозицію\n• **Згода** — *Ja, super! Das machen wir!* (Так, супер! Так і зробимо!)\n• **Ввічлива відмова** — *Nein, nicht so gern …* (Ні, не дуже хочеться …)\n• **Жаль** — *Schade!* (Шкода!)",
+      "table": {
+        "caption": "Навчання на курсі німецької та дозвілля",
+        "headers": [
+          "Вираз",
+          "Переклад"
+        ],
+        "rows": [
+          [
+            "**viel sprechen**",
+            "багато говорити"
+          ],
+          [
+            "**Grammatik üben**",
+            "відпрацьовувати граматику"
+          ],
+          [
+            "**Übungen machen**",
+            "робити вправи"
+          ],
+          [
+            "**einen Text / Brief schreiben**",
+            "писати текст / лист"
+          ],
+          [
+            "**ein Diktat schreiben**",
+            "писати диктант"
+          ],
+          [
+            "**Texte lesen**",
+            "читати тексти"
+          ],
+          [
+            "**Lieder hören / singen**",
+            "слухати / співати пісні"
+          ],
+          [
+            "**Filme schauen / sehen**",
+            "дивитися фільми"
+          ],
+          [
+            "**Spiele machen**",
+            "грати в ігри на уроці"
+          ],
+          [
+            "**einen Ausflug machen**",
+            "з'їздити на прогулянку / екскурсію"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Інтонація в пропозиціях і відповідях",
+        "text": "У питанні-пропозиції без питального слова (*Wollen wir Velo fahren?*, *Wollen wir in die Stadt gehen?*) голос плавно піднімається до кінця фрази. У відповіді та короткій реакції (*Ja, super!*, *Schade!*) голос спокійно йде вниз."
+      },
+      "examples": [
+        {
+          "de": "Was willst du im Deutschkurs unbedingt machen? — Ich will viel sprechen und Spiele machen.",
+          "ru": "Що ти обов'язково хочеш робити на курсі німецької? — Я хочу багато говорити і грати в ігри."
+        },
+        {
+          "de": "Wollen wir am Freitag Velo fahren? — Nein, nicht so gern. — Schade!",
+          "ru": "Покатаємося в п'ятницю на велосипеді? — Ні, не дуже хочеться. — Шкода!"
+        },
+        {
+          "de": "Wollen wir dann vielleicht in die Stadt gehen? — Ja, super! Das machen wir!",
+          "ru": "Тоді, можливо, підемо в місто? — Так, супер! Домовилися!"
+        }
+      ]
+    },
+    {
+      "id": "ins-07-3a",
+      "variant": "rule",
+      "badge": "Минулий час · Perfekt",
+      "title": "Як влаштований Perfekt і правильні дієслова",
+      "body": "`Perfekt` — головний розмовний минулий час у німецькій: його вживають у діалогах, повідомленнях і листах. Він складається з двох частин і утворює знайому дієслівну рамку (`Satzklammer`).\n\n## Дві частини Perfekt\n• **Допоміжне дієслово (Hilfsverb) на 2-му місці** — `haben` у потрібній формі (`habe, hast, hat, haben, habt, haben`)\n  *Lara **hat** gerade Tee **gekocht**.* (Лара щойно заварила чай.)\n• **Partizip II у самому кінці** — незмінна форма дієприкметника минулого часу; у правильних дієслів будується за схемою `ge- + основа + -t`: *lernen → **gelernt***\n• **Основа на -t або -d** — перед `-t` стає голосний `e`, інакше два «т» зіллються: *arbeiten → **gearbeitet***, *kosten → **gekostet***",
+      "table": {
+        "caption": "Правильні дієслова в Perfekt (haben + ge-...-(e)t)",
+        "headers": [
+          "Інфінітив → Perfekt",
+          "Переклад і примітки"
+        ],
+        "rows": [
+          [
+            "lernen → **hat gelernt**",
+            "вчити"
+          ],
+          [
+            "machen → **hat gemacht**",
+            "робити"
+          ],
+          [
+            "hören → **hat gehört**",
+            "слухати"
+          ],
+          [
+            "spielen → **hat gespielt**",
+            "грати"
+          ],
+          [
+            "kaufen → **hat gekauft**",
+            "купувати"
+          ],
+          [
+            "kochen → **hat gekocht**",
+            "готувати"
+          ],
+          [
+            "üben → **hat geübt**",
+            "тренувати, відпрацьовувати"
+          ],
+          [
+            "frühstücken → **hat gefrühstückt**",
+            "снідати"
+          ],
+          [
+            "sagen / suchen → **hat gesagt / gesucht**",
+            "сказати / шукати"
+          ],
+          [
+            "wohnen / leben → **hat gewohnt / gelebt**",
+            "жити, проживати"
+          ],
+          [
+            "arbeiten → **hat gearbeitet**",
+            "працювати *(основа на -t → -et)*"
+          ],
+          [
+            "kosten → **hat gekostet**",
+            "коштувати *(основа на -t → -et)*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Порядок слів у питанні та з часом на початку",
+        "text": "У питанні без W-слова `haben` виходить на 1-ше місце (*Hast du heute gelernt?* — Ти сьогодні вчив?). Якщо речення починається з часу, `haben` залишається на 2-му місці, а підмет стає одразу після нього (*Am Morgen habe ich viel gearbeitet.* — Уранці я багато працював)."
+      },
+      "examples": [
+        {
+          "de": "Du hast nicht gelernt. — Doch, ich habe am Morgen viel gearbeitet!",
+          "ru": "Ти не вчив. — Ні, я вранці багато працював!"
+        },
+        {
+          "de": "Wir haben am Morgen Englisch geübt und Musik gehört.",
+          "ru": "Уранці ми повправлялися в англійській і послухали музику."
+        },
+        {
+          "de": "Was hast du heute gekocht? — Ich habe Suppe gekocht.",
+          "ru": "Що ти сьогодні приготував? — Я зварив суп."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-3b",
+      "variant": "rule",
+      "badge": "Сильні дієслова · ge-...-en",
+      "title": "Неправильні дієслова в Perfekt з haben",
+      "body": "У сильних (неправильних) дієслів `Partizip II` закінчується не на `-t`, а на `-en` (`ge-...-en`). При цьому голосний усередині кореня часто змінюється — найпростіше запам'ятовувати їх групами за зміною голосного.",
+      "table": {
+        "caption": "Сильні дієслова уроку з haben",
+        "headers": [
+          "Інфінітив → Perfekt",
+          "Переклад і зміна голосного"
+        ],
+        "rows": [
+          [
+            "schreiben → **hat geschrieben**",
+            "писати *(ei → ie)*"
+          ],
+          [
+            "sprechen → **hat gesprochen**",
+            "говорити *(e → o)*"
+          ],
+          [
+            "treffen → **hat getroffen**",
+            "зустрічати *(e → o)*"
+          ],
+          [
+            "trinken → **hat getrunken**",
+            "пити *(i → u)*"
+          ],
+          [
+            "singen → **hat gesungen**",
+            "співати *(i → u)*"
+          ],
+          [
+            "essen → **hat gegessen**",
+            "їсти *(додається g)*"
+          ],
+          [
+            "lesen → **hat gelesen**",
+            "читати *(без зміни голосного)*"
+          ],
+          [
+            "sehen → **hat gesehen**",
+            "бачити *(без зміни голосного)*"
+          ],
+          [
+            "schlafen → **hat geschlafen**",
+            "спати *(без зміни голосного)*"
+          ],
+          [
+            "backen → **hat gebacken**",
+            "пекти *(без зміни голосного)*"
+          ],
+          [
+            "haben → **hat gehabt**",
+            "мати *(змішана форма)*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Пастка в дієслові essen",
+        "text": "У `essen` між префіксом `ge-` і коренем стає друга літера `g`, щоб два «е» не зливалися: **gegessen** (*Hast du schon Mittag gegessen?* — Ти вже пообідав?)."
+      },
+      "swissNote": {
+        "title": "Листування по-швейцарськи: das E-Mail і tiptop",
+        "text": "• У Швейцарії слово `E-Mail` середнього роду (`das E-Mail`), тому пишуть: *Hast du **mein E-Mail** gelesen?* (Ти прочитав мій лист?)\n• Слово **tiptop** — живе швейцарське «чудово, усе гаразд»: *Hier ist alles tiptop.*"
+      },
+      "examples": [
+        {
+          "de": "Lili schreibt einen Text. → Lili hat einen Text geschrieben.",
+          "ru": "Лілі пише текст. → Лілі написала текст."
+        },
+        {
+          "de": "Am Vormittag hat Paola ein Diktat geschrieben und Tee getrunken.",
+          "ru": "До обіду Паола написала диктант і випила чаю."
+        },
+        {
+          "de": "Ich weiss es nicht, ich habe Miriam lange nicht getroffen.",
+          "ru": "Я не знаю, я давно не зустрічав Міріам."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-3c",
+      "variant": "rule",
+      "badge": "Префікси в Partizip II",
+      "title": "Коли ge- стає всередину або зникає",
+      "body": "Префікс `ge-` не завжди стоїть на самому початку `Partizip II`. Є три часті випадки, коли він зсувається всередину слова або взагалі не додається.",
+      "cards": [
+        {
+          "title": "Відокремлювані префікси",
+          "badge": "ge- стає всередину",
+          "lines": [
+            "**einkaufen → hat eingekauft**\nробити покупки (*Ich habe Brot eingekauft.* — Я купив хліб.)",
+            "**mitnehmen → hat mitgenommen**\nвзяти із собою (*Wir haben Znüni mitgenommen.* — Ми взяли із собою перекус.)",
+            "**anrufen → hat angerufen**\nзателефонувати (*Sie hat Frau Peyer angerufen.* — Вона зателефонувала пані Пайєр.)"
+          ]
+        },
+        {
+          "title": "Дієслова на -ieren і з ver-",
+          "badge": "без ge-",
+          "lines": [
+            "**fotografieren → hat fotografiert**\nфотографувати (*Hast du Wolken fotografiert?* — Ти фотографував хмари?)",
+            "**grillieren / jonglieren → hat grilliert / jongliert**\nсмажити на грилі / жонглювати",
+            "**vergessen → hat vergessen**\nзабути (*Wir haben die Wanderkarte vergessen.* — Ми забули карту маршрутів.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Чому ge- зникає",
+        "text": "У німецькій `ge-` ніколи не ставлять перед ненаголошеним префіксом (`ver-`, `be-`) і в запозичених дієслів із наголошеним суфіксом `-ieren` — інакше ламається ритм слова. Тому `fotografiert` і `vergessen`, без `ge-`."
+      },
+      "examples": [
+        {
+          "de": "Hast du schon einmal Wolken fotografiert?",
+          "ru": "Ти коли-небудь фотографував хмари?"
+        },
+        {
+          "de": "Wir haben die Wanderkarte nämlich zu Hause vergessen.",
+          "ru": "Річ у тім, що ми забули карту маршрутів удома."
+        },
+        {
+          "de": "Am Samstag haben wir im Supermarkt eingekauft und im Garten grilliert.",
+          "ru": "У суботу ми закупилися в супермаркеті та посмажили на грилі в саду."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-4a",
+      "variant": "rule",
+      "badge": "Perfekt · дієслово sein",
+      "title": "Коли в Perfekt потрібне дієслово sein",
+      "body": "Більшість дієслів у `Perfekt` беруть `haben`. Але якщо дієслово позначає **рух із точки А в точку Б** (зміну місця), на 2-му місці замість `haben` стоїть допоміжне дієслово `sein` (`ich bin`, `du bist`, `er / es / sie ist`, `wir sind`, `ihr seid`, `sie / Sie sind`).",
+      "table": {
+        "caption": "Дієслова руху з sein",
+        "headers": [
+          "Інфінітив → Perfekt",
+          "Переклад"
+        ],
+        "rows": [
+          [
+            "gehen → **ist gegangen**",
+            "іти, ходити"
+          ],
+          [
+            "fahren → **ist gefahren**",
+            "їхати"
+          ],
+          [
+            "kommen → **ist gekommen**",
+            "приходити, приїжджати"
+          ],
+          [
+            "wandern → **ist gewandert**",
+            "ходити в піший похід"
+          ],
+          [
+            "reiten → **ist geritten**",
+            "їздити верхи"
+          ],
+          [
+            "abfahren → **ist abgefahren**",
+            "вирушати, від'їжджати"
+          ],
+          [
+            "zurückkommen → **ist zurückgekommen**",
+            "повертатися"
+          ],
+          [
+            "mitkommen → **ist mitgekommen**",
+            "піти / поїхати разом"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Закінчення -t і відокремлювані префікси з sein",
+        "text": "• Дієслово `wandern` правильне й закінчується на `-t` (`gewandert`), але все одно бере `sein`, тому що позначає рух: *Heute sind wir 20 Kilometer gewandert.*\n• У дієслів із відокремлюваними префіксами `ge-` стає всередину: `abgefahren`, `zurückgekommen`, `mitgekommen`."
+      },
+      "swissNote": {
+        "title": "Швейцарські маршрути в розповідях про минуле",
+        "text": "У розповідях і листівках уроку трапляються реальні місця Швейцарії: гора **die Rigi** (*Bist du schon einmal auf die Rigi gegangen?*), кантон **das Wallis** і місто **Brig** (*Wir sind im Wallis 20 Kilometer gewandert*), сонячне **Locarno** і столиця **Bern**."
+      },
+      "examples": [
+        {
+          "de": "Bist du pünktlich gekommen? — Superpünktlich!",
+          "ru": "Ти прийшла вчасно? — Точно хвилина в хвилину!"
+        },
+        {
+          "de": "Ich bin heute Nachmittag im Park spazieren gegangen.",
+          "ru": "Сьогодні вдень я гуляла в парку."
+        },
+        {
+          "de": "Wann seid ihr in die Schweiz gekommen?",
+          "ru": "Коли ви приїхали до Швейцарії?"
+        }
+      ]
+    },
+    {
+      "id": "ins-07-4b",
+      "variant": "rule",
+      "badge": "haben vs sein",
+      "title": "Як обирати між haben і sein в одній розповіді",
+      "body": "В одній розповіді про вихідні `haben` і `sein` постійно чергуються. Перевіряй себе одним питанням: людина перемістилася в інше місце (`sein`) чи робила щось на місці або з предметом (`haben`)?",
+      "cards": [
+        {
+          "title": "Perfekt з haben",
+          "badge": "На місці / з об'єктом",
+          "lines": [
+            "Wir **haben** eine Pizza **gegessen**.\nМи з'їли піцу.",
+            "Ich **habe** lange **geschlafen** und **gefrühstückt**.\nЯ довго спав і поснідав.",
+            "Wir **haben** Schach **gespielt** und Musik **gehört**.\nМи пограли в шахи та послухали музику.",
+            "Er **hat** lange in England **gearbeitet**.\nВін довго працював в Англії."
+          ]
+        },
+        {
+          "title": "Perfekt з sein",
+          "badge": "Зміна місця (A → B)",
+          "lines": [
+            "Maria **ist** zu uns **gekommen**.\nМарія прийшла до нас.",
+            "Wir **sind** am Sonntag Velo **gefahren**.\nУ неділю ми каталися на велосипедах.",
+            "Um elf Uhr **ist** Maria nach Hause **gegangen**.\nОб одинадцятій годині Марія пішла додому.",
+            "Wir **sind** früh ins Bett **gegangen**.\nМи рано лягли спати."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Питання про досвід: schon einmal",
+        "text": "Щоб запитати «Ти коли-небудь уже …?», ставлять `Bist du / Hast du schon einmal …?`: *Bist du schon einmal 100 Kilometer Velo gefahren?* (Ти коли-небудь проїжджав 100 кілометрів на велосипеді?) · *Hast du schon einmal am Wochenende gearbeitet?* (Ти коли-небудь працював на вихідних?)"
+      },
+      "examples": [
+        {
+          "de": "Am Nachmittag bin ich zu Fred gefahren. Wir haben Schach gespielt.",
+          "ru": "Після обіду я поїхав до Фреда. Ми пограли в шахи."
+        },
+        {
+          "de": "Robel ist aus Eritrea in die Schweiz gekommen. Er hat eine Wohnung in Bern gekauft.",
+          "ru": "Робель приїхав з Еритреї до Швейцарії. Він купив квартиру в Берні."
+        },
+        {
+          "de": "Bist du wieder spät ins Bett gegangen? — Ja, aber morgen habe ich frei.",
+          "ru": "Ти знову пізно ліг спати? — Так, але завтра в мене вихідний."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-5a",
+      "variant": "swiss",
+      "badge": "Дзвінок про хворобу",
+      "title": "Як повідомити про хворобу в школу, на курс і на роботу",
+      "body": "Якщо дитина захворіла і не йде до школи або ти пропускаєш курс німецької чи роботу, дзвінок будують за короткою схемою з трьох кроків: представитися → назвати причину → сказати, коли повернешся.",
+      "cards": [
+        {
+          "title": "Що говориш ти",
+          "badge": "Дзвінок у школу / на курс / в офіс",
+          "lines": [
+            "**Guten Morgen, Frau Rohr. Hier ist Schariati.**\nДоброго ранку, пані Рор. Це Шаріаті.",
+            "**Mein Sohn geht in die Klasse 4a. Er ist krank.**\nМій син навчається в класі 4a. Він хворіє.",
+            "**Ich kann heute leider nicht in den Deutschkurs / ins Büro kommen.**\nЯ не можу сьогодні, на жаль, прийти на курс німецької / в офіс.",
+            "**Ich gehe zum Arzt. Ich kann erst am Montag wieder arbeiten.**\nЯ йду до лікаря. Я зможу знову працювати лише в понеділок."
+          ]
+        },
+        {
+          "title": "Відповідь співрозмовника і прощання",
+          "badge": "Реакція",
+          "lines": [
+            "**Oh, das tut mir leid. Ich sage es der Lehrerin / dem Lehrer.**\nОй, як шкода. Я передам учительці / вчителю.",
+            "**Sind Sie schon zum Arzt gegangen? — Nein, ich gehe jetzt gleich.**\nВи вже сходили до лікаря? — Ні, йду просто зараз.",
+            "**Gute Besserung! — Vielen Dank. Auf Wiederhören.**\nОдужуйте! — Щиро дякую. До побачення (по телефону)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "По телефону — лише Auf Wiederhören",
+        "text": "Наприкінці телефонної розмови прощаються через **Auf Wiederhören** («до нового зв'язку»), а не `Auf Wiedersehen` — співрозмовника ти чуєш, а не бачиш."
+      },
+      "examples": [
+        {
+          "de": "Guten Morgen, hier ist Linda Veit. Mein Sohn Tobias ist krank und kann heute nicht in die Schule kommen.",
+          "ru": "Доброго ранку, це Лінда Файт. Мій син Тобіас хворіє і не може сьогодні прийти до школи."
+        },
+        {
+          "de": "Oh, das tut mir leid. Ich sage es Frau Beck. Gute Besserung!",
+          "ru": "Ой, як шкода. Я передам пані Бек. Одужуйте!"
+        },
+        {
+          "de": "Ich kann heute leider nicht ins Büro kommen. Ich bin krank.",
+          "ru": "Я, на жаль, не можу сьогодні прийти в офіс. Я хворію."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-5b",
+      "variant": "swiss",
+      "badge": "Шкільний лист · Швейцарія",
+      "title": "Як написати лист до школи або на курс",
+      "body": "Лист учителю або на курс складається з чотирьох коротких блоків: звертання, причина пропуску, дата повернення та підпис. У звертанні закінчення `lieb-` залежить від того, кому ти пишеш: перед жінкою і в множині `-e` (`Liebe Frau Koch`, `Liebe Eltern`), перед чоловіком `-er` (`Lieber Herr Ammann`).",
+      "table": {
+        "caption": "Структура шкільного листа та ключові слова",
+        "headers": [
+          "Частина листа",
+          "Шаблон і переклад"
+        ],
+        "rows": [
+          [
+            "Звертання",
+            "**Liebe Frau Koch** / **Lieber Herr Ammann** / **Liebe Eltern**\n*Шановна пані Кох / Шановний пане Амманн / Шановні батьки*"
+          ],
+          [
+            "Хто і причина",
+            "**Mein Sohn geht in die Klasse 4a. Er ist krank.**\n*Мій син навчається в класі 4a. Він хворіє.*"
+          ],
+          [
+            "Пропуск і повернення",
+            "**Er kann heute nicht zum Unterricht / auf die Schulreise mitkommen.**\n*Він не може сьогодні прийти на уроки / поїхати на шкільну екскурсію.*"
+          ],
+          [
+            "Підпис",
+            "**Freundliche Grüsse** / **Viele Grüsse**\n*З дружнім привітом*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Швейцарське оформлення листа і шкільні терміни",
+        "text": "• **Пунктуація**: після звертання (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) у Швейцарії кому не ставлять і починають наступний абзац із великої літери; після `Freundliche Grüsse` (через `ss`) немає ні коми, ні `!`.\n• **Шкільні слова**: `die Primarschule` (початкова школа), `die Sekundarschule` (середній ступінь після початкової), `die Schulreise` (шкільна екскурсія), `das Zugbillett` (квиток на поїзд), ціни з крапкою (`Fr. 8.60`)."
+      },
+      "examples": [
+        {
+          "de": "Am Freitag ist kein Unterricht! Wir machen unsere Schulreise auf den Uetliberg. Das Zugbillett kostet Fr. 8.60.",
+          "ru": "У п'ятницю уроків немає! Ми їдемо на шкільну екскурсію на гору Утліберг. Квиток на поїзд коштує 8.60 франка."
+        },
+        {
+          "de": "Wir fahren um 8 Uhr ab und kommen um ca. 16 Uhr wieder zurück. Mitnehmen: Gute Schuhe und Znüni.",
+          "ru": "Ми вирушаємо о 8-й годині й повертаємося приблизно о 16-й годині. Взяти із собою: зручне взуття та ранковий перекус."
+        },
+        {
+          "de": "Leider kann Tobias am Freitag auch nicht auf die Schulreise mitkommen.",
+          "ru": "На жаль, Тобіас у п'ятницю також не зможе поїхати на шкільну екскурсію."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-5c",
+      "variant": "swiss",
+      "badge": "Швейцарія · Діалект і школа",
+      "title": "Швейцарські перекуси, діалект і розклад",
+      "body": "У дитячому садку, школі й оголошеннях для сімей у Швейцарії постійно трапляються діалектні слова та короткі коди предметів у розкладі (*der Stundenplan*).\n\n## Коди предметів у шкільному розкладі\n• **MU / NT** — людина / природа й довкілля (*Mensch / Natur und Umwelt*)\n• **HA · AH · RK** — рукоділля · допомога з уроками · релігія та культура (*Handarbeit · Aufgabenhilfe · Religion und Kultur*)\n• **TU · Hh · TSR · Gg** — фізкультура · домоводство · сліпий друк · географія (*Turnen · Haushaltskunde · Tastaturschreiben · Geografie*)",
+      "table": {
+        "caption": "Слова діалекту, школи й гуртків",
+        "headers": [
+          "Слово",
+          "Значення"
+        ],
+        "rows": [
+          [
+            "**Chindsgi**",
+            "дитячий садок *(Kindergarten)*"
+          ],
+          [
+            "**Finkli**",
+            "змінні капці / чешки в садок і школу"
+          ],
+          [
+            "**Meitli · Buebe**",
+            "дівчатка · хлопчики"
+          ],
+          [
+            "**Rüebli · Öpfel · Müesli**",
+            "морква · яблуко · мюслі"
+          ],
+          [
+            "**Zmorge · Zmittag · Znacht**",
+            "сніданок · обід · вечеря"
+          ],
+          [
+            "**die Nachhilfe / das Inserat**",
+            "репетиторство / оголошення"
+          ],
+          [
+            "**der Quartiertreff / die Lektion**",
+            "районний центр / урок, заняття *(Probelektion)*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Znüni, Zvieri і прийоми їжі",
+        "text": "• **das Znüni** (від *nün* — дев'ять) — легкий ранковий перекус у школі близько 9-ї ранку: *Brötli* (булочка), *Gipfeli* (круасан), *Öpfel* або *Rüebli*.\n• **das Zvieri** (від *vier* — чотири) — полуденок близько 16-ї години: банан, шматок пирога.\n• У швейцарській стандартній німецькій сніданок і вечерю також називають `das Morgenessen` і `das Nachtessen`."
+      },
+      "examples": [
+        {
+          "de": "Am Dienstag hat die 3. Klasse Handarbeit und Aufgabenhilfe.",
+          "ru": "У вівторок у 3-го класу рукоділля та допомога з домашніми завданнями."
+        },
+        {
+          "de": "Anja ist 12 Jahre alt und kommt bald in die Sekundarschule.",
+          "ru": "Ані 12 років, і вона скоро переходить до середньої школи (Sekundarschule)."
+        },
+        {
+          "de": "Im Quartiertreff gibt es Hip-Hop-Kurse für Mädchen, und bei Lerntop gibt es eine kostenlose Probelektion.",
+          "ru": "У районному центрі є курси хіп-хопу для дівчат, а в Lerntop — безкоштовний пробний урок."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-6a",
+      "variant": "tip",
+      "badge": "Підсумок · Чек-лист",
+      "title": "П'ять частих помилок перед перевіркою",
+      "body": "Коротка перевірка п'яти місць, де найчастіше втрачають точність.\n\n## На що дивитися\n• **Закінчення können і wollen в ich та er/es/sie**\n  у `ich` і `er/es/sie` немає закінчення і змінюється голосний: *ich / er kann*, *ich / er will* (а у `wir / sie`: *können, wollen*)\n• **Дієслівна рамка (Satzklammer)**\n  модальне або допоміжне дієслово стоїть на 2-му місці, а `Infinitiv` або `Partizip II` строго в кінці (*Wir wollen Velo fahren*, *Ich habe viel gelernt*)\n• **Вибір haben чи sein у Perfekt**\n  рух із точки А в точку Б бере `sein` (*bin gegangen, ist gefahren, seid gekommen, sind gewandert*), інші дії беруть `haben` (*habe gegessen, hat geschrieben*)\n• **Особливі форми Partizip II**\n  `essen → gegessen`, `schreiben → geschrieben`, `sprechen → gesprochen`, `trinken → getrunken`, `treffen → getroffen`, `arbeiten → gearbeitet`, `fotografieren → fotografiert` (без `ge-`), `mitnehmen → mitgenommen` (`ge-` всередині)\n• **Відмова, дзвінок про хворобу і швейцарський лист**\n  м'яко `möchte`, твердо `wollen`; прощання по телефону — `Auf Wiederhören`; після звертання та `Freundliche Grüsse` у Швейцарії кому не ставлять",
+      "swissNote": {
+        "title": "Швейцарські маркери уроку",
+        "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff` · завжди `ss` замість `ß` (`Fussball`, `Strasse`, `Freundliche Grüsse`)."
+      },
+      "examples": [
+        {
+          "de": "Am Wochenende wollen wir Ski fahren, aber ich kann gar nicht Ski fahren.",
+          "ru": "На вихідних ми хочемо покататися на лижах, але я зовсім не вмію кататися на лижах."
+        },
+        {
+          "de": "Am Sonntag habe ich lange geschlafen und am Nachmittag bin ich zu Fred gefahren.",
+          "ru": "У неділю я довго спав, а після обіду поїхав до Фреда."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 головних конструкцій Лекції 7",
+    "intro": "Опорні фрази з усіх тем уроку.",
+    "items": [
+      {
+        "de": "Kannst du gut Ski fahren? — Ja, sehr gut. / Nein, nicht so gut.",
+        "ru": "Ти добре катаєшся на лижах? — Так, дуже добре. / Ні, не дуже."
+      },
+      {
+        "de": "Ich bin krank. Ich kann heute leider nicht in die Schule gehen.",
+        "ru": "Я хворію. Я не можу сьогодні, на жаль, піти до школи."
+      },
+      {
+        "de": "Was willst du im Deutschkurs unbedingt machen? — Ich will viel sprechen.",
+        "ru": "Що ти обов'язково хочеш робити на курсі німецької? — Я хочу багато говорити."
+      },
+      {
+        "de": "Wollen wir am Freitag Velo fahren? — Ja, super! / Nein, nicht so gern.",
+        "ru": "Покатаємося в п'ятницю на велосипеді? — Так, супер! / Ні, не дуже хочеться."
+      },
+      {
+        "de": "Ich möchte kein Gemüse essen. — Nein! Ich will aber kein Gemüse essen!",
+        "ru": "Мені б не хотілося їсти овочі. — Ні! А я не хочу їсти овочі!"
+      },
+      {
+        "de": "Was hast du gestern gemacht? — Ich habe viel gelernt und ein Buch gelesen.",
+        "ru": "Що ти робив учора? — Я багато вчився і читав книжку."
+      },
+      {
+        "de": "Bist du pünktlich gekommen? — Ja, und am Nachmittag bin ich spazieren gegangen.",
+        "ru": "Ти прийшов вчасно? — Так, а після обіду я гуляв."
+      },
+      {
+        "de": "Bist du schon einmal auf die Rigi gegangen? — Nein, noch nicht.",
+        "ru": "Ти коли-небудь піднімався на гору Рігі? — Ні, ще ні."
+      },
+      {
+        "de": "Mein Sohn geht in die Klasse 4a. Er kann heute nicht zum Unterricht kommen.",
+        "ru": "Мій син навчається в класі 4a. Він не може сьогодні прийти на заняття."
+      },
+      {
+        "de": "Oh, das tut mir leid. Ich sage es der Lehrerin. Gute Besserung!",
+        "ru": "Ой, як шкода. Я передам учительці. Одужуйте!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Модальне дієслово können і хобі",
+      "subtitle": "Дієвідмінювання können, дієслівна рамка, оцінки вмінь і фонетика sch / st / sp",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s1-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s1-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s1-03"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Модальне дієслово wollen і плани",
+      "subtitle": "Форми wollen, різниця з möchte, навчання на курсі та пропозиції Wollen wir …?",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Минулий час Perfekt з haben",
+      "subtitle": "Рамка з haben, правильні ge-...-(e)t, сильні ge-...-en і префікси в Partizip II",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s3-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Perfekt з sein і вибір haben / sein",
+      "subtitle": "Дієслова руху gehen, fahren, kommen, wandern і розповідь про вихідні",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Школа у Швейцарії, відгули й діалект",
+      "subtitle": "Дзвінки та листи про хворобу, Schulreise, Znüni, розклад і діалектні слова",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s5-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s5-03"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Підсумок",
+      "title": "П'ять частих помилок",
+      "subtitle": "Перевірка модальних дієслів, Perfekt і швейцарських норм перед практикою",
+      "minutes": 5,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-07-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l07-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Форма können",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму дієслова können для «sie» (вона):",
+      "contextDe": "Lili hat Bauchschmerzen. Sie ___ nicht in die Schule gehen.",
+      "options": [
+        "kann",
+        "kannst",
+        "könnt",
+        "können"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У `können` форма `er / es / sie` збігається з `ich` і не бере закінчення: **sie kann**."
+    },
+    {
+      "id": "l07-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Рамка з können",
+      "type": "builder",
+      "promptRu": "Збери прохання до друга на «ти»:",
+      "translationRu": "Ти можеш розбудити Лілі?",
+      "correctTokens": [
+        "Kannst",
+        "du",
+        "Lili",
+        "wecken"
+      ],
+      "distractors": [
+        "kann",
+        "weckst"
+      ],
+      "explanationRu": "У питанні без W-слова `Kannst` стоїть на 1-му місці, а `Infinitiv` **wecken** закриває фразу в кінці."
+    },
+    {
+      "id": "l07-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Фонетика st / sp / sch",
+      "type": "choice",
+      "promptRu": "У якому слові сполучення «st» читається як звичайний звук «ст», а не «шт»?",
+      "options": [
+        "Stadt",
+        "Strasse",
+        "Handstand",
+        "kannst"
+      ],
+      "correctIndex": 3,
+      "explanationRu": "На початку слова або кореня (`Stadt`, `Strasse`, `Handstand`) `st` звучить як «шт», а в кінці слова (**kannst**) — як звичайне «ст»."
+    },
+    {
+      "id": "l07-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Діалог про вміння",
+      "type": "dialogue",
+      "situationRu": "На курсі німецької одногрупник запитує, чи вмієш ти кататися на лижах",
+      "speakerName": "Томас",
+      "speakerLineDe": "Kannst du gut Ski fahren?",
+      "speakerLineRu": "Ти добре катаєшся на лижах?",
+      "options": [
+        "Nein, ich kann leider gar nicht Ski fahren.",
+        "Nein, ich kannest gar nicht Ski fahren.",
+        "Nein, ich gar nicht Ski fahren kann.",
+        "Ja, ich kannst sehr gut Ski fahren."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Правильна форма для `ich` — **kann**, а інфінітив `Ski fahren` стоїть у самому кінці рамки."
+    },
+    {
+      "id": "l07-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Форми wollen",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми дієслова wollen у діалог:",
+      "parts": [
+        "Was ",
+        " ihr bei Luisa machen? — Wir ",
+        " einen Kuchen backen, und Luisa ",
+        " Musik hören."
+      ],
+      "bank": [
+        "wollt",
+        "wollen",
+        "will",
+        "willst"
+      ],
+      "answers": [
+        "wollt",
+        "wollen",
+        "will"
+      ],
+      "translationRu": "Що ви хочете робити в Луїзи? — Ми хочемо спекти пиріг, а Луїза хоче послухати музику.",
+      "explanationRu": "`ihr` → **wollt**, `wir` → **wollen**, `Luisa (sie)` → **will** (без закінчення)."
+    },
+    {
+      "id": "l07-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · möchte vs wollen",
+      "type": "choice",
+      "promptRu": "Дитина наполегливо відмовляється їсти овочі вдруге. Яка фраза точніше передає тверду відмову?",
+      "contextDe": "Kommst du jetzt endlich? Wir essen! — ___",
+      "options": [
+        "Ich will aber kein Gemüse essen!",
+        "Ich wolle kein Gemüse essen.",
+        "Ich willst kein Gemüse essen!",
+        "Ich will kein Gemüse esse."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Для твердої, наполегливої відмови беруть `wollen`: для `ich` форма **will**, а `essen` стоїть у кінці в початковій формі."
+    },
+    {
+      "id": "l07-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Заняття на курсі",
+      "type": "match",
+      "promptRu": "З'єднай німецький вираз із мовного курсу з перекладом:",
+      "pairs": [
+        {
+          "left": "Grammatik üben",
+          "right": "відпрацьовувати граматику"
+        },
+        {
+          "left": "ein Diktat schreiben",
+          "right": "писати диктант"
+        },
+        {
+          "left": "Lieder singen",
+          "right": "співати пісні"
+        },
+        {
+          "left": "Übungen machen",
+          "right": "робити вправи"
+        }
+      ],
+      "explanationRu": "Сталі сполучення курсу: `Grammatik üben`, `ein Diktat schreiben`, `Lieder singen`, `Übungen machen`."
+    },
+    {
+      "id": "l07-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Пропозиція дозвілля",
+      "type": "dialogue",
+      "situationRu": "Подруга пропонує в п'ятницю піти в місто, і тобі ідея дуже подобається",
+      "speakerName": "Лара",
+      "speakerLineDe": "Wollen wir am Freitag in die Stadt gehen?",
+      "speakerLineRu": "Підемо в п'ятницю в місто?",
+      "options": [
+        "Ja, super! Das machen wir!",
+        "Gute Besserung!",
+        "Ich sage es der Lehrerin.",
+        "Auf Wiederhören!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Жива згода на пропозицію з `Wollen wir …?` — **Ja, super! Das machen wir!**"
+    },
+    {
+      "id": "l07-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Правильний Partizip II",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму дієслова arbeiten у Perfekt:",
+      "contextDe": "Ich habe am Morgen viel ___.",
+      "options": [
+        "gearbeitet",
+        "gearbeitt",
+        "arbeitet",
+        "gearbeit"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Основа `arbeit-` закінчується на `-t`, тому додається `-et`: **gearbeitet**."
+    },
+    {
+      "id": "l07-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Perfekt з haben",
+      "type": "builder",
+      "promptRu": "Збери речення в минулому часі (Perfekt):",
+      "translationRu": "Лара щойно заварила чай.",
+      "correctTokens": [
+        "Lara",
+        "hat",
+        "gerade",
+        "Tee",
+        "gekocht"
+      ],
+      "distractors": [
+        "ist",
+        "kocht"
+      ],
+      "explanationRu": "У `Perfekt` на 2-му місці стоїть `hat`, а `Partizip II` **gekocht** закриває рамку в кінці."
+    },
+    {
+      "id": "l07-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Сильні дієслова",
+      "type": "match",
+      "promptRu": "З'єднай дієслово з його формою Partizip II:",
+      "pairs": [
+        {
+          "left": "schreiben",
+          "right": "geschrieben"
+        },
+        {
+          "left": "sprechen",
+          "right": "gesprochen"
+        },
+        {
+          "left": "trinken",
+          "right": "getrunken"
+        },
+        {
+          "left": "essen",
+          "right": "gegessen"
+        }
+      ],
+      "explanationRu": "Сильні дієслова закінчуються на `-en` і часто змінюють голосний; у `essen` з'являється друга `g`: **gegessen**."
+    },
+    {
+      "id": "l07-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Лист у Perfekt",
+      "type": "cloze",
+      "promptRu": "Заповни фрагмент електронного листа подрузі в Perfekt:",
+      "parts": [
+        "Hast du mein E-Mail ",
+        "? Am Vormittag hat Paola ein Diktat ",
+        " und am Nachmittag habe ich Freunde ",
+        "."
+      ],
+      "bank": [
+        "gelesen",
+        "geschrieben",
+        "getroffen",
+        "gekocht"
+      ],
+      "answers": [
+        "gelesen",
+        "geschrieben",
+        "getroffen"
+      ],
+      "translationRu": "Ти прочитала мій лист? До обіду Паола написала диктант, а після обіду я зустрілася з друзями.",
+      "explanationRu": "Сильні дієслова в `Perfekt` закінчуються на `-en`: `lesen → gelesen`, `schreiben → geschrieben`, `treffen → getroffen`."
+    },
+    {
+      "id": "l07-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Perfekt з sein",
+      "type": "choice",
+      "promptRu": "Яка форма потрібна в питанні про прихід вчасно?",
+      "contextDe": "___ du heute Morgen pünktlich gekommen?",
+      "options": [
+        "Bist",
+        "Hast",
+        "Seid",
+        "Warst"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`kommen` позначає переміщення до пункту призначення, тому в `Perfekt` потрібне дієслово `sein`: **Bist du … gekommen?**"
+    },
+    {
+      "id": "l07-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Дієслова руху",
+      "type": "builder",
+      "promptRu": "Збери розповідь про прогулянку в парку:",
+      "translationRu": "Я ходила гуляти в парк.",
+      "correctTokens": [
+        "Ich",
+        "bin",
+        "im",
+        "Park",
+        "spazieren",
+        "gegangen"
+      ],
+      "distractors": [
+        "habe",
+        "gehen"
+      ],
+      "explanationRu": "Із `gehen` завжди вживається `sein` (**bin**), а `spazieren gegangen` стоїть у самому кінці."
+    },
+    {
+      "id": "l07-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · haben чи sein",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми haben і sein у розповідь про вчорашній день:",
+      "parts": [
+        "Am Nachmittag ",
+        " Maria gekommen. Wir ",
+        " eine Pizza gegessen und dann ",
+        " wir nach Hause gefahren."
+      ],
+      "bank": [
+        "ist",
+        "haben",
+        "sind",
+        "hat"
+      ],
+      "answers": [
+        "ist",
+        "haben",
+        "sind"
+      ],
+      "translationRu": "Після обіду прийшла Марія. Ми з'їли піцу, а потім поїхали додому.",
+      "explanationRu": "`kommen` і `fahren` — рух (`ist gekommen`, `sind gefahren`), а `essen` — дія з об'єктом (`haben gegessen`)."
+    },
+    {
+      "id": "l07-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Діалог про похід",
+      "type": "dialogue",
+      "situationRu": "Знайомий запитує про твій досвід поїздок Швейцарією",
+      "speakerName": "Урс",
+      "speakerLineDe": "Bist du schon einmal auf die Rigi gegangen?",
+      "speakerLineRu": "Ти коли-небудь піднімався на гору Рігі?",
+      "options": [
+        "Ja, im Sommer bin ich mit Freunden auf die Rigi gegangen.",
+        "Ja, im Sommer habe ich auf die Rigi gegangen.",
+        "Ja, im Sommer bin ich auf die Rigi gehen.",
+        "Ja, im Sommer bist du auf die Rigi gegangen."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Із `gehen` у `Perfekt` для `ich` потрібне допоміжне дієслово **bin** і `Partizip II` **gegangen**."
+    },
+    {
+      "id": "l07-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Швейцарський шкільний лист",
+      "type": "choice",
+      "promptRu": "Як оформлюється звертання і підпис у листі швейцарської школи?",
+      "options": [
+        "Liebe Eltern der Klasse 4a (без коми) … Freundliche Grüsse (без коми й «!»)",
+        "Liebe Eltern der Klasse 4a, … Freundliche Grüße!",
+        "Lieber Eltern der Klasse 4a, … Freundliche Grüsse,",
+        "Liebe Eltern der Klasse 4a! … Freundliche Grüße,"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "За швейцарською нормою після звертання кому не ставлять, `Grüsse` пишуть через `ss`, а після підпису розділових знаків немає.",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l07-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Дзвінок до школи",
+      "type": "dialogue",
+      "situationRu": "Твій син захворів і не зможе піти сьогодні до школи. Ти телефонуєш до секретаріату",
+      "speakerName": "Секретаріат школи",
+      "speakerLineDe": "Primarschule Morgental, Sekretariat, guten Morgen.",
+      "speakerLineRu": "Початкова школа Моргенталь, секретаріат, доброго ранку.",
+      "options": [
+        "Guten Morgen, hier ist Linda Veit. Mein Sohn Tobias ist krank und kann heute nicht in die Schule kommen.",
+        "Hoi! Tobias will heute kein Gemüse essen.",
+        "Guten Morgen! Ich kann sehr gut Ski fahren.",
+        "Tschüss, Tobias hat gestern ein Buch gelesen."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Ввічливий дзвінок до школи: привітання, прізвище, причина (`ist krank`) і повідомлення про пропуск (`kann heute nicht in die Schule kommen`)."
+    },
+    {
+      "id": "l07-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Швейцарські слова",
+      "type": "match",
+      "promptRu": "З'єднай швейцарське слово з його значенням:",
+      "pairs": [
+        {
+          "left": "das Znüni",
+          "right": "ранковий перекус у школі"
+        },
+        {
+          "left": "Chindsgi",
+          "right": "дитячий садок"
+        },
+        {
+          "left": "die Schulreise",
+          "right": "шкільна екскурсія"
+        },
+        {
+          "left": "das Zugbillett",
+          "right": "квиток на поїзд"
+        }
+      ],
+      "explanationRu": "Ці слова постійно трапляються у швейцарських шкільних листах і розмовах батьків."
+    },
+    {
+      "id": "l07-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Записка до школи",
+      "type": "cloze",
+      "promptRu": "Заповни шкільний лист про хворобу дитини:",
+      "parts": [
+        "",
+        " Frau Koch\nMein Sohn geht in die ",
+        " 4a. Leider kann er am Freitag nicht auf die Schulreise ",
+        "."
+      ],
+      "bank": [
+        "Liebe",
+        "Lieber",
+        "Klasse",
+        "mitkommen"
+      ],
+      "answers": [
+        "Liebe",
+        "Klasse",
+        "mitkommen"
+      ],
+      "translationRu": "Шановна пані Кох, мій син навчається в класі 4a. На жаль, він у п'ятницю не зможе поїхати на шкільну екскурсію.",
+      "explanationRu": "Перед `Frau` закінчення `-e` (**Liebe**), далі `die Klasse` та `Infinitiv` **mitkommen** у кінці рамки після `kann`."
+    },
+    {
+      "id": "l07-s6-01",
+      "stepId": "step-6",
+      "topic": "Підсумок · Perfekt haben / sein",
+      "type": "cloze",
+      "promptRu": "Вибери правильні допоміжні дієслова та Partizip II:",
+      "parts": [
+        "Am Sonntag ",
+        " ich lange ",
+        ". Am Nachmittag ",
+        " ich zu Fred ",
+        "."
+      ],
+      "bank": [
+        "habe",
+        "geschlafen",
+        "bin",
+        "gefahren",
+        "gegangen"
+      ],
+      "answers": [
+        "habe",
+        "geschlafen",
+        "bin",
+        "gefahren"
+      ],
+      "translationRu": "У неділю я довго спав. А після обіду я поїхав до Фреда.",
+      "explanationRu": "Для `schlafen` потрібне `haben` (**habe … geschlafen**), а для руху `fahren` — `sein` (**bin … gefahren**)."
+    },
+    {
+      "id": "l07-s6-02",
+      "stepId": "step-6",
+      "topic": "Підсумок · Орфографія CH",
+      "type": "choice",
+      "promptRu": "Який запис повністю відповідає швейцарському стандарту?",
+      "options": [
+        "Wir spielen Fussball auf der Strasse. Freundliche Grüsse",
+        "Wir spielen Fußball auf der Straße. Freundliche Grüße",
+        "Wir spielen Fussball auf der Straße. Freundliche Grüsse",
+        "Wir spielen Fußball auf der Strasse. Freundliche Grüße"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії літеру `ß` не вживають: завжди пишуть `ss` (**Fussball**, **Strasse**, **Grüsse**).",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l07-s6-03",
+      "stepId": "step-6",
+      "topic": "Підсумок · Дзвінок на курс",
+      "type": "dialogue",
+      "situationRu": "Працівниця школи в Золотурні побажала тобі одужання по телефону",
+      "speakerName": "Пані Рор (Volkshochschule Solothurn)",
+      "speakerLineDe": "Oh, das tut mir leid. Ich sage es Frau Beck. Gute Besserung!",
+      "speakerLineRu": "Ой, як шкода. Я передам пані Бек. Одужуйте!",
+      "options": [
+        "Vielen Dank. Auf Wiederhören!",
+        "Vielen Dank. Auf Wiedersehen!",
+        "Ja, super! Das machen wir!",
+        "Willst du nicht endlich aufstehen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "По телефону ввічливо дякують і прощаються через **Auf Wiederhören!**"
+    },
+    {
+      "id": "l07-s6-04",
+      "stepId": "step-6",
+      "topic": "Підсумок · Порядок слів",
+      "type": "builder",
+      "promptRu": "Збери речення про плани на вихідні:",
+      "translationRu": "Давай з'їздимо на вихідних на прогулянку?",
+      "correctTokens": [
+        "Wollen",
+        "wir",
+        "am",
+        "Wochenende",
+        "einen",
+        "Ausflug",
+        "machen"
+      ],
+      "distractors": [
+        "will",
+        "gemacht"
+      ],
+      "explanationRu": "У питанні-пропозиції `Wollen` на 1-му місці, `wir` на 2-му, а `Infinitiv` **machen** закриває рамку в кінці."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-07-koennen",
+      "badge": "Розділ A",
+      "title": "Вміння, können і фонетика",
+      "subtitle": "Дієвідмінювання können, рамка, оцінки вмінь і звук [ʃ] у sch, st, sp",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-07-wollen",
+      "badge": "Розділ B",
+      "title": "Плани з wollen, möchte і курс",
+      "subtitle": "Форми wollen, різниця з möchte, заняття на курсі та пропозиції",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-07-perfekt-haben",
+      "badge": "Розділ C",
+      "title": "Perfekt з haben і Partizip II",
+      "subtitle": "Правильні ge-...-(e)t, сильні ge-...-en і дієслова на -ieren",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-07-perfekt-sein",
+      "badge": "Розділ D",
+      "title": "Perfekt з sein і вибір дієслова",
+      "subtitle": "gehen, fahren, kommen, wandern, префікси й розповідь про день",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-07-schule-ch",
+      "badge": "Розділ E і Швейцарія",
+      "title": "Школа, відгули й швейцарські реалії",
+      "subtitle": "Дзвінки та листи про хворобу, Znüni, розклад, діалект і підсумок",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l07-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Дієвідмінювання können",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму дієслова können для «ihr»:",
+      "contextDe": "Tina und Nora! ___ ihr bitte kommen?",
+      "options": [
+        "Könnt",
+        "Können",
+        "Kannst",
+        "Kann"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У множині голосний `ö` повертається: для `ihr` правильна форма — **Könnt**."
+    },
+    {
+      "id": "l07-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Ввічливе прохання",
+      "type": "choice",
+      "promptRu": "Як ввічливо попросити по телефону покликати пані Леффлер?",
+      "contextDe": "Guten Tag. ___ ich bitte Frau Löffler ___?",
+      "options": [
+        "Kann … sprechen",
+        "Kannst … sprechen",
+        "Kann … spricht",
+        "Können … sprechen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "З `ich` форма **Kann**, а друге дієслово в кінці завжди стоїть в `Infinitiv` (**sprechen**)."
+    },
+    {
+      "id": "l07-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Заперечення з können",
+      "type": "builder",
+      "promptRu": "Збери фразу про те, що сьогодні немає змоги робити домашнє завдання:",
+      "translationRu": "Я не можу сьогодні робити домашнє завдання.",
+      "correctTokens": [
+        "Ich",
+        "kann",
+        "heute",
+        "keine",
+        "Hausaufgaben",
+        "machen"
+      ],
+      "distractors": [
+        "können",
+        "macht"
+      ],
+      "explanationRu": "Модальне дієслово **kann** на 2-му місці, інфінітив **machen** закриває фразу в самому кінці."
+    },
+    {
+      "id": "l07-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Діалог про допомогу",
+      "type": "cloze",
+      "promptRu": "Встав потрібні форми дієслова können у розмову:",
+      "parts": [
+        "Ich ",
+        " morgen leider nicht kommen. — Schade! ",
+        " wir am Samstag zusammen lernen? — Ja, und ",
+        " du bitte die Bücher mitnehmen?"
+      ],
+      "bank": [
+        "kann",
+        "Können",
+        "kannst",
+        "könnt"
+      ],
+      "answers": [
+        "kann",
+        "Können",
+        "kannst"
+      ],
+      "translationRu": "Я завтра, на жаль, не зможу прийти. — Шкода! Можемо позайматися разом у суботу? — Так, і ти можеш, будь ласка, взяти книжки із собою?",
+      "explanationRu": "Для `ich` — **kann**, для `wir` — **Können**, для `du` — **kannst**."
+    },
+    {
+      "id": "l07-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Оцінка вмінь",
+      "type": "match",
+      "promptRu": "З'єднай оцінку рівня вміння з її перекладом:",
+      "pairs": [
+        {
+          "left": "sehr gut",
+          "right": "дуже добре"
+        },
+        {
+          "left": "ein bisschen",
+          "right": "трохи"
+        },
+        {
+          "left": "nicht so gut",
+          "right": "не дуже добре"
+        },
+        {
+          "left": "gar nicht",
+          "right": "зовсім ні"
+        }
+      ],
+      "explanationRu": "Ця шкала допомагає точно відповісти на питання `Kannst du …?`"
+    },
+    {
+      "id": "l07-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Швейцарське дієслово дозвілля",
+      "type": "choice",
+      "promptRu": "Яке дієслово вживають у Швейцарії для «кататися на велосипеді»?",
+      "contextDe": "Jack und Ali können nicht so gut ___.",
+      "options": [
+        "Velo fahren",
+        "Billett fahren",
+        "Ski reiten",
+        "Schach gehen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії велосипед — `das Velo`, а кататися на ньому — **Velo fahren**."
+    },
+    {
+      "id": "l07-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Фонетика sch / st / sp",
+      "type": "choice",
+      "promptRu": "Яка літера або сполучення літер пропущене в питанні про час?",
+      "contextDe": "Wie ___ät ist es?",
+      "options": [
+        "sp",
+        "schp",
+        "st",
+        "scht"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На початку слова пишеться `sp` (**spät**), а читається як «шп» — `sch` перед `p` і `t` ніколи не пишуть."
+    },
+    {
+      "id": "l07-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Фонетика у складному слові",
+      "type": "choice",
+      "promptRu": "Як правильно пишеться прохання продиктувати слово по літерах (де всередині чується «шт»)?",
+      "options": [
+        "Buchstabieren Sie bitte.",
+        "Buchschtabieren Sie bitte.",
+        "Buhstabieren Sie bitte.",
+        "Buchspabieren Sie bitte."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У слові **buchstabieren** корінь починається зі `st`, тому ми чуємо «шт», але пишемо просто `st`."
+    },
+    {
+      "id": "l07-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Хобі й навички",
+      "type": "builder",
+      "promptRu": "Збери фразу про те, що Маттео зовсім не вміє їздити верхи:",
+      "translationRu": "Маттео зовсім не вміє їздити верхи.",
+      "correctTokens": [
+        "Matteo",
+        "kann",
+        "gar",
+        "nicht",
+        "reiten"
+      ],
+      "distractors": [
+        "können",
+        "reitet"
+      ],
+      "explanationRu": "`Matteo (er)` → **kann** на 2-му місці, оцінка `gar nicht` у середині, `Infinitiv` **reiten** у кінці."
+    },
+    {
+      "id": "l07-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-07-koennen",
+      "topic": "A · Діалог із колегою",
+      "type": "dialogue",
+      "situationRu": "Колега на «Ви» скаржиться, що погано готує, але чудово пече пироги",
+      "speakerName": "Пані Кунц",
+      "speakerLineDe": "Ich kann leider gar nicht gut kochen.",
+      "speakerLineRu": "Я, на жаль, зовсім не вмію добре готувати.",
+      "options": [
+        "Aber Sie können sehr gut Kuchen backen!",
+        "Aber Sie kann sehr gut Kuchen backen!",
+        "Aber du könnt sehr gut Kuchen backen!",
+        "Aber Sie können sehr gut Kuchen bäckt!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На «Ви» (`Sie`) дієслово `können` зберігає повну форму **können**, а `backen` стоїть у кінці в `Infinitiv`."
+    },
+    {
+      "id": "l07-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Форми wollen",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму дієслова wollen для «er»:",
+      "contextDe": "Malo ___ heute auf jeden Fall noch Deutsch lernen.",
+      "options": [
+        "will",
+        "willst",
+        "wollt",
+        "wollen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У `wollen` в однині `o → i`, а `er / es / sie` не бере закінчення: **er will**."
+    },
+    {
+      "id": "l07-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Рамка з wollen",
+      "type": "builder",
+      "promptRu": "Збери фразу про плани вчителя на завтра:",
+      "translationRu": "Учитель хоче завтра написати тест.",
+      "correctTokens": [
+        "Der",
+        "Lehrer",
+        "will",
+        "morgen",
+        "einen",
+        "Test",
+        "schreiben"
+      ],
+      "distractors": [
+        "wollen",
+        "schreibt"
+      ],
+      "explanationRu": "`Der Lehrer` (1-ше місце) + **will** (2-ге місце) + `morgen einen Test` + **schreiben** (`Infinitiv` у кінці)."
+    },
+    {
+      "id": "l07-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Дієвідмінювання wollen",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми дієслова wollen у розмову вдома:",
+      "parts": [
+        "Mama, wir ",
+        " etwas spielen! — Was ",
+        " ihr denn spielen? — Ich ",
+        " Schach spielen!"
+      ],
+      "bank": [
+        "wollen",
+        "wollt",
+        "will",
+        "willst"
+      ],
+      "answers": [
+        "wollen",
+        "wollt",
+        "will"
+      ],
+      "translationRu": "Мамо, ми хочемо в щось пограти! — У що ж ви хочете пограти? — Я хочу грати в шахи!",
+      "explanationRu": "`wir` → **wollen**, `ihr` → **wollt**, `ich` → **will**."
+    },
+    {
+      "id": "l07-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Ввічливе möchte",
+      "type": "cloze",
+      "promptRu": "Заповни ввічливе замовлення у швейцарському кафе:",
+      "parts": [
+        "Guten Tag. Was ",
+        " Sie? — Ich ",
+        " gern einen Kaffee und ein Gipfeli."
+      ],
+      "bank": [
+        "möchten",
+        "möchte",
+        "wollt",
+        "willst"
+      ],
+      "answers": [
+        "möchten",
+        "möchte"
+      ],
+      "translationRu": "Добрий день. Чого б Ви хотіли? — Мені б хотілося кави й круасан.",
+      "explanationRu": "У кафе звучать ввічливі форми **möchten** (для `Sie`) і **möchte** (для `ich`), а у Швейцарії круасан називають `das Gipfeli`."
+    },
+    {
+      "id": "l07-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Слова курсу",
+      "type": "match",
+      "promptRu": "З'єднай іменник із відповідним дієсловом:",
+      "pairs": [
+        {
+          "left": "Briefe",
+          "right": "schreiben"
+        },
+        {
+          "left": "Filme",
+          "right": "schauen"
+        },
+        {
+          "left": "Spiele",
+          "right": "machen"
+        },
+        {
+          "left": "Lieder",
+          "right": "hören"
+        }
+      ],
+      "explanationRu": "Запам'ятовуй слова парами: `Briefe schreiben`, `Filme schauen`, `Spiele machen`, `Lieder hören`."
+    },
+    {
+      "id": "l07-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Питання про плани",
+      "type": "builder",
+      "promptRu": "Збери питання на «Ви» про те, що людина хоче вивчити:",
+      "translationRu": "Що Ви хочете вивчити?",
+      "correctTokens": [
+        "Was",
+        "wollen",
+        "Sie",
+        "lernen"
+      ],
+      "distractors": [
+        "willst",
+        "lernt"
+      ],
+      "explanationRu": "У W-питанні на 1-му місці `Was`, на 2-му — **wollen** для `Sie`, а `Infinitiv` **lernen** у кінці."
+    },
+    {
+      "id": "l07-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Діалог про прогулянку",
+      "type": "dialogue",
+      "situationRu": "Друг пропонує покататися на велосипеді, але ти вже вчора катався і зараз не хочеться",
+      "speakerName": "Амір",
+      "speakerLineDe": "Wir haben am Freitag frei. Wollen wir Velo fahren?",
+      "speakerLineRu": "У нас у п'ятницю вихідний. Покатаємося на велосипеді?",
+      "options": [
+        "Velo fahren? Nein, nicht so gern. Ich bin gestern schon Velo gefahren.",
+        "Velo fahren? Nein, ich kann gestern schon Velo fahren.",
+        "Ja, ich bin gestern nicht in die Schule.",
+        "Auf Wiederhören, Herr Amir!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "М'яка ввічлива відмова — **Nein, nicht so gern** плюс пояснення причини в `Perfekt` (`bin … gefahren`)."
+    },
+    {
+      "id": "l07-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Підсилювач unbedingt",
+      "type": "choice",
+      "promptRu": "Що означає слово «unbedingt» у реченні «Ich will unbedingt viel sprechen»?",
+      "options": [
+        "неодмінно, обов'язково",
+        "зовсім ні",
+        "нарешті",
+        "на жаль"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`unbedingt` підсилює бажання і перекладається як **неодмінно, обов'язково**."
+    },
+    {
+      "id": "l07-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Відокремлюване дієслово з wollen",
+      "type": "choice",
+      "promptRu": "Як правильно поставити дієслово «aufstehen» у рамці з «willst»?",
+      "contextDe": "Es ist schon neun Uhr! Willst du nicht endlich ___?",
+      "options": [
+        "aufstehen",
+        "stehen auf",
+        "aufstehst",
+        "aufgestanden"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Після модального дієслова дієслово з відокремлюваним префіксом стоїть у кінці цілком у початковій формі: **aufstehen**."
+    },
+    {
+      "id": "l07-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-07-wollen",
+      "topic": "B · Діалог про вечірнє прощання",
+      "type": "dialogue",
+      "situationRu": "Гості збираються додому, і господиня запитує їх на «Ви»",
+      "speakerName": "Господиня",
+      "speakerLineDe": "Wollen Sie schon gehen?",
+      "speakerLineRu": "Ви вже хочете йти?",
+      "options": [
+        "Ja, wir stehen morgen früh auf.",
+        "Ja, wir wollen morgen früh aufsteht.",
+        "Nein, ich wollt noch bleiben.",
+        "Ja, sie will morgen früh aufstehen."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Природна відповідь від пари гостей: **Ja, wir stehen morgen früh auf.** (`aufstehen` у `Präsens` відокремлює `auf` у кінець)."
+    },
+    {
+      "id": "l07-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Правильний Partizip II",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму Perfekt для дієслова «kosten»:",
+      "contextDe": "Das Zugbillett hat Fr. 8.60 ___.",
+      "options": [
+        "gekostet",
+        "gekost",
+        "kostet",
+        "gekosten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Основа `kost-` закінчується на `-t`, тому додається `-et`: **gekostet**."
+    },
+    {
+      "id": "l07-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Сильне дієслово treffen",
+      "type": "choice",
+      "promptRu": "Як звучить Partizip II від дієслова «treffen» (зустрічати)?",
+      "contextDe": "Ich habe Miriam lange nicht ___.",
+      "options": [
+        "getroffen",
+        "getrefft",
+        "getreffen",
+        "treffen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`treffen` — сильне дієслово зі зміною `e → o` і закінченням `-en`: **getroffen**."
+    },
+    {
+      "id": "l07-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Дієслово essen у Perfekt",
+      "type": "choice",
+      "promptRu": "Вибери правильний варіант відповіді на пропозицію з'їсти пиріг:",
+      "contextDe": "Möchtest du Kuchen? — Nein, danke. Ich habe schon zwei Brötchen ___.",
+      "options": [
+        "gegessen",
+        "geessen",
+        "geesst",
+        "gesst"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У `essen` у `Partizip II` перед основою з'являється друга `g`: **gegessen**."
+    },
+    {
+      "id": "l07-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Дієслова на -ieren",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму Perfekt для дієслова «fotografieren»:",
+      "contextDe": "Hast du schon einmal Wolken ___?",
+      "options": [
+        "fotografiert",
+        "gefotografiert",
+        "fotografieren",
+        "gefotografieren"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Дієслова на `-ieren` ніколи не беруть префікс `ge-`: **fotografiert**."
+    },
+    {
+      "id": "l07-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Розмова про вчорашній день",
+      "type": "cloze",
+      "promptRu": "Заповни діалог формами Perfekt із банку:",
+      "parts": [
+        "Bist du müde? — Ja, ich ",
+        " heute Nacht nicht viel ",
+        ". — Und was hat Lea ",
+        "?"
+      ],
+      "bank": [
+        "habe",
+        "geschlafen",
+        "gesagt",
+        "bin"
+      ],
+      "answers": [
+        "habe",
+        "geschlafen",
+        "gesagt"
+      ],
+      "translationRu": "Ти втомився? — Так, я сьогодні вночі мало спав. — А що сказала Леа?",
+      "explanationRu": "`schlafen` і `sagen` утворюють `Perfekt` із `haben`: `ich habe … geschlafen`, `sie hat … gesagt`."
+    },
+    {
+      "id": "l07-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Пари Partizip II",
+      "type": "match",
+      "promptRu": "З'єднай інфінітив із правильною формою Partizip II:",
+      "pairs": [
+        {
+          "left": "lesen",
+          "right": "gelesen"
+        },
+        {
+          "left": "sehen",
+          "right": "gesehen"
+        },
+        {
+          "left": "haben",
+          "right": "gehabt"
+        },
+        {
+          "left": "vergessen",
+          "right": "vergessen"
+        }
+      ],
+      "explanationRu": "`lesen → gelesen`, `sehen → gesehen`, `haben → gehabt`, а у `vergessen` невідокремлюваний префікс `ver-`, тому `ge-` не ставлять."
+    },
+    {
+      "id": "l07-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Порядок слів у Perfekt",
+      "type": "builder",
+      "promptRu": "Збери питання про іспит у множині на «ви» (ihr):",
+      "translationRu": "Ви склали іспит із математики?",
+      "correctTokens": [
+        "Habt",
+        "ihr",
+        "die",
+        "Mathematik-Prüfung",
+        "gemacht"
+      ],
+      "distractors": [
+        "Haben",
+        "machen"
+      ],
+      "explanationRu": "У питанні без W-слова `Habt` (для `ihr`) стоїть на 1-му місці, а `Partizip II` **gemacht** — у самому кінці."
+    },
+    {
+      "id": "l07-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Швейцарський рід E-Mail",
+      "type": "choice",
+      "promptRu": "Як звучить природне питання про лист у Швейцарії?",
+      "options": [
+        "Hast du mein E-Mail gelesen?",
+        "Hast du meinen E-Mail gelesen?",
+        "Bist du mein E-Mail gelesen?",
+        "Hast du mein E-Mail gelest?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії `das E-Mail` середнього роду (`mein E-Mail`), а `lesen` у `Perfekt` дає **hat / hast … gelesen**."
+    },
+    {
+      "id": "l07-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Відокремлюваний префікс",
+      "type": "choice",
+      "promptRu": "Як утворюється Partizip II від дієслова «mitnehmen» (взяти із собою)?",
+      "contextDe": "Hast du gute Schuhe und Znüni ___?",
+      "options": [
+        "mitgenommen",
+        "gemitnommen",
+        "mitnehmen",
+        "mitgenehmt"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У дієслів із відокремлюваним префіксом `ge-` стає всередину, між префіксом і коренем: **mitgenommen**."
+    },
+    {
+      "id": "l07-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-07-perfekt-haben",
+      "topic": "C · Діалог про покупки",
+      "type": "dialogue",
+      "situationRu": "Партнер збирається в супермаркет, але ти вже все купив",
+      "speakerName": "Пауль",
+      "speakerLineDe": "Ich gehe in den Supermarkt. Wir brauchen Milch und Brot.",
+      "speakerLineRu": "Я йду в супермаркет. Нам потрібні молоко і хліб.",
+      "options": [
+        "Ich habe doch schon alles gekauft!",
+        "Ich bin doch schon alles gekauft!",
+        "Ich habe doch schon alles kaufen!",
+        "Ich habe doch schon alles gekaufen!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`kaufen` правильне й іде з `haben`: **Ich habe doch schon alles gekauft!**"
+    },
+    {
+      "id": "l07-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Поїздка до Тічино",
+      "type": "cloze",
+      "promptRu": "Встав потрібні форми дієслова sein і Partizip II:",
+      "parts": [
+        "Sie ",
+        " am Wochenende nach Locarno ",
+        ", und wir ",
+        " am Sonntag Velo gefahren."
+      ],
+      "bank": [
+        "ist",
+        "gefahren",
+        "sind",
+        "hat",
+        "haben"
+      ],
+      "answers": [
+        "ist",
+        "gefahren",
+        "sind"
+      ],
+      "translationRu": "Вона їздила на вихідних у Локарно, а ми в неділю каталися на велосипедах.",
+      "explanationRu": "`fahren` позначає рух, тому з `sie` стоїть **ist … gefahren**, а з `wir` — **sind … gefahren**."
+    },
+    {
+      "id": "l07-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Похід у Вале",
+      "type": "choice",
+      "promptRu": "Яке допоміжне дієслово потрібне з дієсловом «wandern»?",
+      "contextDe": "Heute ___ wir im Wallis 20 Kilometer gewandert.",
+      "options": [
+        "sind",
+        "haben",
+        "seid",
+        "ist"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Хоча `gewandert` закінчується на `-t`, `wandern` позначає переміщення, тому з `wir` стоїть **sind**."
+    },
+    {
+      "id": "l07-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Питання до друзів (ihr)",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму «sein» для «ihr»:",
+      "contextDe": "Wann ___ ihr in die Schweiz gekommen?",
+      "options": [
+        "seid",
+        "sind",
+        "habt",
+        "bist"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Форма дієслова `sein` для `ihr` — **seid**: *Wann seid ihr in die Schweiz gekommen?*"
+    },
+    {
+      "id": "l07-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Відокремлювані дієслова руху",
+      "type": "match",
+      "promptRu": "З'єднай дієслово руху з його формою в Perfekt:",
+      "pairs": [
+        {
+          "left": "gehen",
+          "right": "ist gegangen"
+        },
+        {
+          "left": "abfahren",
+          "right": "ist abgefahren"
+        },
+        {
+          "left": "zurückkommen",
+          "right": "ist zurückgekommen"
+        },
+        {
+          "left": "reiten",
+          "right": "ist geritten"
+        }
+      ],
+      "explanationRu": "Усі чотири дієслова позначають рух і беруть `sein`; у `abfahren` і `zurückkommen` частка `ge-` стає всередину."
+    },
+    {
+      "id": "l07-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Листівка з Вале",
+      "type": "cloze",
+      "promptRu": "Заповни фрагмент листівки від Урса й Тані:",
+      "parts": [
+        "Am Nachmittag ",
+        " wir ins Café ",
+        ". Am Abend ",
+        " wir zusammen ",
+        "."
+      ],
+      "bank": [
+        "sind",
+        "gegangen",
+        "haben",
+        "gekocht",
+        "gefahren"
+      ],
+      "answers": [
+        "sind",
+        "gegangen",
+        "haben",
+        "gekocht"
+      ],
+      "translationRu": "Після обіду ми пішли в кафе. Увечері ми разом приготували вечерю.",
+      "explanationRu": "Похід у кафе — рух (`sind … gegangen`), а приготування вечері — дія на місці (`haben … gekocht`)."
+    },
+    {
+      "id": "l07-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Порядок слів",
+      "type": "builder",
+      "promptRu": "Збери речення про переїзд Робеля до Швейцарії:",
+      "translationRu": "Робель приїхав з Еритреї до Швейцарії.",
+      "correctTokens": [
+        "Robel",
+        "ist",
+        "aus",
+        "Eritrea",
+        "in",
+        "die",
+        "Schweiz",
+        "gekommen"
+      ],
+      "distractors": [
+        "hat",
+        "kommt"
+      ],
+      "explanationRu": "Із `kommen` стоїть **ist** на 2-му місці, `die Schweiz` жіночого роду (`in die Schweiz`), а **gekommen** у кінці."
+    },
+    {
+      "id": "l07-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Perfekt і wollen в одній історії",
+      "type": "cloze",
+      "promptRu": "Заверши історію про життя Робеля в Англії та Швейцарії:",
+      "parts": [
+        "Robel ",
+        " in die Schweiz gekommen. Er ",
+        " lange in England ",
+        ". Jetzt ",
+        " er wieder in der Schweiz leben."
+      ],
+      "bank": [
+        "ist",
+        "hat",
+        "gearbeitet",
+        "will",
+        "gekommen"
+      ],
+      "answers": [
+        "ist",
+        "hat",
+        "gearbeitet",
+        "will"
+      ],
+      "translationRu": "Робель приїхав до Швейцарії. Він довго працював в Англії. Зараз він знову хоче жити у Швейцарії.",
+      "explanationRu": "`kommen` іде з **ist**, `arbeiten` із **hat … gearbeitet**, а теперішнє бажання передає модальне дієслово **will**."
+    },
+    {
+      "id": "l07-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Питання про досвід",
+      "type": "builder",
+      "promptRu": "Збери питання про досвід велопрогулянки:",
+      "translationRu": "Ти коли-небудь проїжджав 100 кілометрів на велосипеді?",
+      "correctTokens": [
+        "Bist",
+        "du",
+        "schon",
+        "einmal",
+        "100",
+        "Kilometer",
+        "Velo",
+        "gefahren"
+      ],
+      "distractors": [
+        "Hast",
+        "fahren"
+      ],
+      "explanationRu": "Питання без W-слова починається з **Bist** (`fahren` — рух), а `Partizip II` **gefahren** стоїть у самому кінці."
+    },
+    {
+      "id": "l07-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Дієслово mitkommen",
+      "type": "choice",
+      "promptRu": "Вибери правильну форму Perfekt для дієслова «mitkommen»:",
+      "contextDe": "Oliver ___ leider nicht auf die Schulreise ___.",
+      "options": [
+        "ist … mitgekommen",
+        "hat … mitgekommen",
+        "ist … gemitkommen",
+        "ist … mitkommen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`mitkommen` — дієслово руху з відокремлюваним префіксом `mit-`: **ist … mitgekommen**."
+    },
+    {
+      "id": "l07-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-07-perfekt-sein",
+      "topic": "D · Діалог про вихідні",
+      "type": "dialogue",
+      "situationRu": "Колега запитує, чому ти сьогодні маєш втомлений вигляд",
+      "speakerName": "Лена",
+      "speakerLineDe": "Du bist müde, oder? Bist du gestern spät ins Bett gegangen?",
+      "speakerLineRu": "Ти втомився, правда? Ти вчора пізно ліг спати?",
+      "options": [
+        "Ja, aber ich habe am Abend noch mit Freunden gekocht und Musik gehört.",
+        "Ja, aber ich bin am Abend noch mit Freunden gekocht.",
+        "Ja, ich habe gestern spät ins Bett gegangen.",
+        "Nein, ich sind früh ins Bett gehen."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`kochen` і `hören` у `Perfekt` беруть **habe**: *ich habe … gekocht und Musik gehört*."
+    },
+    {
+      "id": "l07-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Шкільна екскурсія",
+      "type": "choice",
+      "promptRu": "У листі вчительки написано: «Wir fahren um 8 Uhr ab und kommen um ca. 16 Uhr wieder zurück.» О котрій починається і закінчується екскурсія?",
+      "options": [
+        "З 8:00 приблизно до 16:00",
+        "З 16:00 до 8:00",
+        "Лише о 8:60",
+        "Починається о 16:00"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`abfahren` — вирушати (о 8-й годині), `zurückkommen` — повертатися (приблизно о 16-й годині)."
+    },
+    {
+      "id": "l07-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Швейцарські перекуси",
+      "type": "choice",
+      "promptRu": "Що таке «das Zvieri» у Швейцарії?",
+      "options": [
+        "легкий полуденок у другій половині дня (близько 16-ї години)",
+        "сніданок перед школою",
+        "вечеря всією родиною",
+        "перерва рівно 4 хвилини"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`das Zvieri` (від *vier* — чотири) — перекус після обіду близько 16-ї години, а ранковий перекус близько 9-ї години — `das Znüni`."
+    },
+    {
+      "id": "l07-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Слова діалекту",
+      "type": "match",
+      "promptRu": "З'єднай слово швейцарського діалекту з його значенням у стандартній німецькій:",
+      "pairs": [
+        {
+          "left": "Rüebli",
+          "right": "Karotte (морква)"
+        },
+        {
+          "left": "Öpfel",
+          "right": "Apfel (яблуко)"
+        },
+        {
+          "left": "Zmorge",
+          "right": "Frühstück (сніданок)"
+        },
+        {
+          "left": "Znacht",
+          "right": "Nachtessen (вечеря)"
+        }
+      ],
+      "explanationRu": "Ці слова діалекту часто звучать у швейцарських садках, школах і на кухнях."
+    },
+    {
+      "id": "l07-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Швейцарський розклад",
+      "type": "match",
+      "promptRu": "Розшифруй скорочення зі швейцарського шкільного розкладу (Stundenplan):",
+      "pairs": [
+        {
+          "left": "MU",
+          "right": "Mensch und Umwelt"
+        },
+        {
+          "left": "AH",
+          "right": "Aufgabenhilfe"
+        },
+        {
+          "left": "HA",
+          "right": "Handarbeit"
+        },
+        {
+          "left": "TSR",
+          "right": "Tastaturschreiben"
+        }
+      ],
+      "explanationRu": "`MU` — людина і довкілля, `AH` — допомога з уроками, `HA` — рукоділля, `TSR` — сліпий друк."
+    },
+    {
+      "id": "l07-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Звертання в листі",
+      "type": "choice",
+      "promptRu": "Як правильно звернутися в листі до викладача-чоловіка на прізвище Амманн?",
+      "options": [
+        "Lieber Herr Ammann",
+        "Liebe Herr Ammann",
+        "Liebes Herr Ammann",
+        "Lieben Herr Ammann"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Перед чоловічим словом `Herr` ставлять закінчення `-er`: **Lieber Herr Ammann** (у Швейцарії без коми)."
+    },
+    {
+      "id": "l07-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Лікарняний на роботі",
+      "type": "dialogue",
+      "situationRu": "Ти телефонуєш керівнику у фірму повідомити про хворобу",
+      "speakerName": "Пан Амманн (Teilmitex GmbH)",
+      "speakerLineDe": "Oh je. Sind Sie schon zum Arzt gegangen?",
+      "speakerLineRu": "Ой. Ви вже сходили до лікаря?",
+      "options": [
+        "Nein, aber ich gehe jetzt gleich.",
+        "Nein, aber ich bin jetzt gleich gehen.",
+        "Ja, ich habe schon zum Arzt gegangen.",
+        "Gute Besserung, Herr Ammann!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Якщо до лікаря йдеш просто зараз, вживається теперішній час (`Präsens`): **Nein, aber ich gehe jetzt gleich.**"
+    },
+    {
+      "id": "l07-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Лист колезі під час хвороби",
+      "type": "cloze",
+      "promptRu": "Допиши лист хворої працівниці колезі:",
+      "parts": [
+        "Ich bin ",
+        " und komme gerade vom Arzt. Ich kann ",
+        " am Montag wieder arbeiten. ",
+        " du Frau Peyer bitte heute ",
+        "?"
+      ],
+      "bank": [
+        "krank",
+        "erst",
+        "Kannst",
+        "anrufen",
+        "abfahren"
+      ],
+      "answers": [
+        "krank",
+        "erst",
+        "Kannst",
+        "anrufen"
+      ],
+      "translationRu": "Я хворію і щойно від лікаря. Я зможу знову працювати лише в понеділок. Ти можеш, будь ласка, зателефонувати сьогодні пані Пайєр?",
+      "explanationRu": "`erst am Montag` — лише в понеділок; у питанні з `Kannst` дієслово **anrufen** стоїть у кінці цілком."
+    },
+    {
+      "id": "l07-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Ступені школи у Швейцарії",
+      "type": "choice",
+      "promptRu": "До якої школи у Швейцарії зазвичай переходять діти близько 12 років після Primarschule?",
+      "options": [
+        "in die Sekundarschule",
+        "in den Kindergarten",
+        "in die Sprachschule",
+        "in den Quartiertreff"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Після початкової школи (`die Primarschule`) учні переходять до середнього ступеня — **die Sekundarschule** (також *Oberstufe*)."
+    },
+    {
+      "id": "l07-p-49",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Оголошення для сімей",
+      "type": "choice",
+      "promptRu": "В оголошенні репетиторського центру написано: «Kostenlose Probelektion! Einzellektionen ab Fr. 90 pro Lektion.» Що означає швейцарське слово «die Lektion»?",
+      "options": [
+        "урок, навчальне заняття",
+        "квиток на поїзд",
+        "домашнє завдання",
+        "спортивне взуття"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У Швейцарії навчальний урок або одне заняття в школі та на курсах називають **die Lektion** (`Probelektion` — пробне заняття)."
+    },
+    {
+      "id": "l07-p-50",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-07-schule-ch",
+      "topic": "E · Прохання передати вчителю",
+      "type": "builder",
+      "promptRu": "Збери фразу про те, що ти не можеш сьогодні прийти на курс німецької:",
+      "translationRu": "Я не можу сьогодні прийти на курс німецької.",
+      "correctTokens": [
+        "Ich",
+        "kann",
+        "heute",
+        "nicht",
+        "in",
+        "den",
+        "Deutschkurs",
+        "kommen"
+      ],
+      "distractors": [
+        "bin",
+        "gekommen"
+      ],
+      "explanationRu": "Модальне дієслово **kann** на 2-му місці, напрямок `in den Deutschkurs` (`der Kurs` в `Akkusativ`), `Infinitiv` **kommen** у кінці."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l07-team",
+      "section": "Foto",
+      "article": "das",
+      "word": "Team",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "команда",
+      "exampleDe": "Wir sind ein super Team!",
+      "exampleRu": "Ми чудова команда!"
+    },
+    {
+      "id": "l07-koennen",
+      "section": "Foto",
+      "article": null,
+      "word": "können",
+      "wordNote": "kann, kannst, hat gekonnt",
+      "partOfSpeech": "verb",
+      "translationRu": "могти, вміти",
+      "exampleDe": "Kannst du Lili wecken?",
+      "exampleRu": "Ти можеш розбудити Лілі?"
+    },
+    {
+      "id": "l07-wecken",
+      "section": "Foto",
+      "article": null,
+      "word": "wecken",
+      "wordNote": "hat geweckt",
+      "partOfSpeech": "verb",
+      "translationRu": "будити",
+      "exampleDe": "Kannst du bitte Tina wecken?",
+      "exampleRu": "Ти можеш, будь ласка, розбудити Тіну?"
+    },
+    {
+      "id": "l07-fruehstueck",
+      "section": "Foto",
+      "article": "das",
+      "word": "Frühstück",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "сніданок",
+      "exampleDe": "Das Frühstück ist fertig!",
+      "exampleRu": "Сніданок готовий!"
+    },
+    {
+      "id": "l07-fertig",
+      "section": "Foto",
+      "article": null,
+      "word": "fertig",
+      "wordNote": "fertig sein",
+      "partOfSpeech": "adj",
+      "translationRu": "готовий, завершений",
+      "exampleDe": "Kommst du bitte, das Gemüse ist fertig.",
+      "exampleRu": "Іди, будь ласка, овочі готові."
+    },
+    {
+      "id": "l07-los-sein",
+      "section": "Foto",
+      "article": null,
+      "word": "los sein",
+      "wordNote": "Was ist los?",
+      "partOfSpeech": "phrase",
+      "translationRu": "відбуватися, траплятися",
+      "exampleDe": "Das Frühstück ist fertig! Was ist los?",
+      "exampleRu": "Сніданок готовий! Що сталося?"
+    },
+    {
+      "id": "l07-mathematik",
+      "section": "Foto",
+      "article": "die",
+      "word": "Mathematik",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "математика",
+      "exampleDe": "Lara lernt mit Lili Mathematik.",
+      "exampleRu": "Лара займається з Лілі математикою."
+    },
+    {
+      "id": "l07-pruefung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Prüfung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "іспит, контрольна",
+      "exampleDe": "Lili hat heute eine Mathematik-Prüfung.",
+      "exampleRu": "У Лілі сьогодні іспит із математики."
+    },
+    {
+      "id": "l07-puenktlich",
+      "section": "Foto",
+      "article": null,
+      "word": "pünktlich",
+      "partOfSpeech": "adj",
+      "translationRu": "пунктуальний, вчасно",
+      "exampleDe": "Pünktlich um Viertel nach zehn ist sie da.",
+      "exampleRu": "Рівно о чверть на одинадцяту вона на місці."
+    },
+    {
+      "id": "l07-auf-jeden-fall",
+      "section": "Foto",
+      "article": null,
+      "word": "auf jeden Fall",
+      "wordNote": "антонім: auf keinen Fall",
+      "partOfSpeech": "phrase",
+      "translationRu": "у будь-якому разі, обов'язково",
+      "exampleDe": "Sie will auf jeden Fall noch in den Deutschkurs kommen.",
+      "exampleRu": "Вона в будь-якому разі хоче ще прийти на курс німецької."
+    },
+    {
+      "id": "l07-nach-hause",
+      "section": "Foto",
+      "article": null,
+      "word": "nach Hause",
+      "partOfSpeech": "phrase",
+      "translationRu": "додому (куди?)",
+      "exampleDe": "Am Nachmittag kommt Lili nach Hause.",
+      "exampleRu": "Після обіду Лілі повертається додому."
+    },
+    {
+      "id": "l07-schule",
+      "section": "Foto",
+      "article": "die",
+      "word": "Schule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "школа",
+      "exampleDe": "Lili geht in die Schule.",
+      "exampleRu": "Лілі йде до школи."
+    },
+    {
+      "id": "l07-bauchschmerzen",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Bauchschmerzen",
+      "partOfSpeech": "noun",
+      "translationRu": "біль у животі",
+      "exampleDe": "Ich habe Bauchschmerzen!",
+      "exampleRu": "У мене болить живіт!"
+    },
+    {
+      "id": "l07-hausaufgabe",
+      "section": "Foto",
+      "article": "die",
+      "word": "Hausaufgabe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "домашнє завдання",
+      "exampleDe": "Ich kann heute keine Hausaufgaben machen.",
+      "exampleRu": "Я не можу сьогодні робити домашні завдання."
+    },
+    {
+      "id": "l07-lehrer",
+      "section": "Foto",
+      "article": "der",
+      "word": "Lehrer",
+      "wordNote": "- / die Lehrerin, -nen",
+      "partOfSpeech": "noun",
+      "translationRu": "учитель",
+      "exampleDe": "Lara ruft den Lehrer von Lili an.",
+      "exampleRu": "Лара телефонує вчителю Лілі."
+    },
+    {
+      "id": "l07-sprachschule",
+      "section": "Foto",
+      "article": "die",
+      "word": "Sprachschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "мовна школа",
+      "exampleDe": "Lili ruft in der Sprachschule an.",
+      "exampleRu": "Лілі телефонує до мовної школи."
+    },
+    {
+      "id": "l07-deutschkurs",
+      "section": "Foto",
+      "article": "der",
+      "word": "Deutschkurs",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "курс німецької мови",
+      "exampleDe": "Ich kann heute nicht in den Deutschkurs kommen.",
+      "exampleRu": "Я не можу сьогодні прийти на курс німецької."
+    },
+    {
+      "id": "l07-krank",
+      "section": "A",
+      "article": null,
+      "word": "krank",
+      "partOfSpeech": "adj",
+      "translationRu": "хворий",
+      "exampleDe": "Ich bin krank und gehe zum Arzt.",
+      "exampleRu": "Я хворію і йду до лікаря."
+    },
+    {
+      "id": "l07-arzt",
+      "section": "A",
+      "article": "der",
+      "word": "Arzt",
+      "wordNote": "¨-e / die Ärztin, -nen",
+      "partOfSpeech": "noun",
+      "translationRu": "лікар",
+      "exampleDe": "Kannst du mit Dani zum Arzt gehen?",
+      "exampleRu": "Ти можеш сходити з Дані до лікаря?"
+    },
+    {
+      "id": "l07-ski",
+      "section": "A",
+      "article": "der",
+      "word": "Ski",
+      "wordNote": "-s · Ski fahren",
+      "partOfSpeech": "noun",
+      "translationRu": "лижа, лижі",
+      "exampleDe": "Kannst du gut Ski fahren?",
+      "exampleRu": "Ти добре катаєшся на лижах?"
+    },
+    {
+      "id": "l07-backen",
+      "section": "A",
+      "article": null,
+      "word": "backen",
+      "wordNote": "bäckt / backt, hat gebacken",
+      "partOfSpeech": "verb",
+      "translationRu": "пекти",
+      "exampleDe": "Luisa kann gut Kuchen backen.",
+      "exampleRu": "Луїза вміє добре пекти пироги."
+    },
+    {
+      "id": "l07-singen",
+      "section": "A",
+      "article": null,
+      "word": "singen",
+      "wordNote": "hat gesungen",
+      "partOfSpeech": "verb",
+      "translationRu": "співати",
+      "exampleDe": "Ich kann gar nicht singen.",
+      "exampleRu": "Я зовсім не вмію співати."
+    },
+    {
+      "id": "l07-reiten",
+      "section": "A",
+      "article": null,
+      "word": "reiten",
+      "wordNote": "ist geritten",
+      "partOfSpeech": "verb",
+      "translationRu": "їздити верхи",
+      "exampleDe": "Ich kann sehr gut reiten.",
+      "exampleRu": "Я дуже добре їжджу верхи."
+    },
+    {
+      "id": "l07-klavier",
+      "section": "A",
+      "article": "das",
+      "word": "Klavier",
+      "wordNote": "-e · Klavier spielen",
+      "partOfSpeech": "noun",
+      "translationRu": "піаніно, фортепіано",
+      "exampleDe": "Kannst du gut Klavier spielen?",
+      "exampleRu": "Ти добре граєш на піаніно?"
+    },
+    {
+      "id": "l07-malen",
+      "section": "A",
+      "article": null,
+      "word": "malen",
+      "wordNote": "hat gemalt",
+      "partOfSpeech": "verb",
+      "translationRu": "малювати фарбами",
+      "exampleDe": "Alba malt gern.",
+      "exampleRu": "Альба любить малювати."
+    },
+    {
+      "id": "l07-tennis",
+      "section": "A",
+      "article": "das",
+      "word": "Tennis",
+      "wordNote": "Sg. · Tennis spielen",
+      "partOfSpeech": "noun",
+      "translationRu": "теніс",
+      "exampleDe": "Kannst du gut Tennis spielen?",
+      "exampleRu": "Ти добре граєш у теніс?"
+    },
+    {
+      "id": "l07-velo",
+      "section": "A",
+      "article": "das",
+      "word": "Velo",
+      "wordNote": "-s · Velo fahren",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "велосипед",
+      "exampleDe": "Wir sind am Sonntag Velo gefahren.",
+      "exampleRu": "У неділю ми каталися на велосипедах."
+    },
+    {
+      "id": "l07-velo-fahren",
+      "section": "A",
+      "article": null,
+      "word": "Velo fahren",
+      "wordNote": "fährt, ist gefahren",
+      "partOfSpeech": "phrase",
+      "isSwiss": true,
+      "translationRu": "кататися на велосипеді",
+      "exampleDe": "Wollen wir am Freitag Velo fahren?",
+      "exampleRu": "Покатаємося в п'ятницю на велосипеді?"
+    },
+    {
+      "id": "l07-grillieren",
+      "section": "A",
+      "article": null,
+      "word": "grillieren",
+      "wordNote": "hat grilliert",
+      "partOfSpeech": "verb",
+      "isSwiss": true,
+      "translationRu": "смажити на грилі",
+      "exampleDe": "Im Sommer wollen wir im Park grillieren.",
+      "exampleRu": "Улітку ми хочемо посмажити на грилі в парку."
+    },
+    {
+      "id": "l07-tanzen",
+      "section": "A",
+      "article": null,
+      "word": "tanzen",
+      "wordNote": "hat getanzt",
+      "partOfSpeech": "verb",
+      "translationRu": "танцювати",
+      "exampleDe": "Rasha und Adhurim können sehr gut tanzen.",
+      "exampleRu": "Раша й Адхурім дуже добре танцюють."
+    },
+    {
+      "id": "l07-gitarre",
+      "section": "A",
+      "article": "die",
+      "word": "Gitarre",
+      "wordNote": "-n · Gitarre spielen",
+      "partOfSpeech": "noun",
+      "translationRu": "гітара",
+      "exampleDe": "Ana kann ein bisschen Gitarre spielen.",
+      "exampleRu": "Ана трохи грає на гітарі."
+    },
+    {
+      "id": "l07-schwimmen",
+      "section": "A",
+      "article": null,
+      "word": "schwimmen",
+      "wordNote": "ist geschwommen",
+      "partOfSpeech": "verb",
+      "translationRu": "плавати",
+      "exampleDe": "Sie kann sehr gut schwimmen.",
+      "exampleRu": "Вона дуже добре плаває."
+    },
+    {
+      "id": "l07-jonglieren",
+      "section": "A",
+      "article": null,
+      "word": "jonglieren",
+      "wordNote": "hat jongliert",
+      "partOfSpeech": "verb",
+      "translationRu": "жонглювати",
+      "exampleDe": "Ich will jonglieren lernen!",
+      "exampleRu": "Я хочу навчитися жонглювати!"
+    },
+    {
+      "id": "l07-stricken",
+      "section": "A",
+      "article": null,
+      "word": "stricken",
+      "wordNote": "hat gestrickt",
+      "partOfSpeech": "verb",
+      "translationRu": "в'язати",
+      "exampleDe": "Meine Grossmutter kann sehr gut stricken.",
+      "exampleRu": "Моя бабуся дуже добре в'яже."
+    },
+    {
+      "id": "l07-fotografieren",
+      "section": "A",
+      "article": null,
+      "word": "fotografieren",
+      "wordNote": "hat fotografiert",
+      "partOfSpeech": "verb",
+      "translationRu": "фотографувати",
+      "exampleDe": "Hast du schon einmal Wolken fotografiert?",
+      "exampleRu": "Ти коли-небудь фотографував хмари?"
+    },
+    {
+      "id": "l07-handstand",
+      "section": "A",
+      "article": "der",
+      "word": "Handstand",
+      "wordNote": "¨-e · einen Handstand machen",
+      "partOfSpeech": "noun",
+      "translationRu": "стійка на руках",
+      "exampleDe": "Kannst du einen Handstand machen?",
+      "exampleRu": "Ти вмієш стояти на руках?"
+    },
+    {
+      "id": "l07-schach",
+      "section": "A",
+      "article": "das",
+      "word": "Schach",
+      "wordNote": "Sg. · Schach spielen",
+      "partOfSpeech": "noun",
+      "translationRu": "шахи",
+      "exampleDe": "Wir haben am Nachmittag Schach gespielt.",
+      "exampleRu": "Після обіду ми пограли в шахи."
+    },
+    {
+      "id": "l07-spazieren-gehen",
+      "section": "A",
+      "article": null,
+      "word": "spazieren gehen",
+      "wordNote": "ist spazieren gegangen",
+      "partOfSpeech": "phrase",
+      "translationRu": "іти гуляти",
+      "exampleDe": "Ich bin im Park spazieren gegangen.",
+      "exampleRu": "Я погуляла в парку."
+    },
+    {
+      "id": "l07-wollen",
+      "section": "B",
+      "article": null,
+      "word": "wollen",
+      "wordNote": "will, willst, hat gewollt",
+      "partOfSpeech": "verb",
+      "translationRu": "хотіти, планувати",
+      "exampleDe": "Ich will nicht zu spät kommen.",
+      "exampleRu": "Я не хочу запізнитися."
+    },
+    {
+      "id": "l07-endlich",
+      "section": "B",
+      "article": null,
+      "word": "endlich",
+      "partOfSpeech": "adv",
+      "translationRu": "нарешті",
+      "exampleDe": "Willst du nicht endlich aufstehen?",
+      "exampleRu": "Ти нарешті встанеш?"
+    },
+    {
+      "id": "l07-lied",
+      "section": "B",
+      "article": "das",
+      "word": "Lied",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "пісня",
+      "exampleDe": "Ich will im Kurs Lieder singen.",
+      "exampleRu": "Я хочу співати пісні на курсі."
+    },
+    {
+      "id": "l07-ueben",
+      "section": "B",
+      "article": null,
+      "word": "üben",
+      "wordNote": "hat geübt",
+      "partOfSpeech": "verb",
+      "translationRu": "тренуватися, вправлятися",
+      "exampleDe": "Ich will viel Grammatik üben.",
+      "exampleRu": "Я хочу багато тренувати граматику."
+    },
+    {
+      "id": "l07-text",
+      "section": "B",
+      "article": "der",
+      "word": "Text",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "текст",
+      "exampleDe": "Ich will viele Texte lesen.",
+      "exampleRu": "Я хочу читати багато текстів."
+    },
+    {
+      "id": "l07-uebung",
+      "section": "B",
+      "article": "die",
+      "word": "Übung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "вправа",
+      "exampleDe": "Ich will viele Übungen machen.",
+      "exampleRu": "Я хочу робити багато вправ."
+    },
+    {
+      "id": "l07-brief",
+      "section": "B",
+      "article": "der",
+      "word": "Brief",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "лист",
+      "exampleDe": "Ich will Briefe schreiben.",
+      "exampleRu": "Я хочу писати листи."
+    },
+    {
+      "id": "l07-diktat",
+      "section": "B",
+      "article": "das",
+      "word": "Diktat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "диктант",
+      "exampleDe": "Ich will kein Diktat schreiben.",
+      "exampleRu": "Я не хочу писати диктант."
+    },
+    {
+      "id": "l07-schreiben",
+      "section": "B",
+      "article": null,
+      "word": "schreiben",
+      "wordNote": "hat geschrieben",
+      "partOfSpeech": "verb",
+      "translationRu": "писати",
+      "exampleDe": "Am Vormittag hat sie ein Diktat geschrieben.",
+      "exampleRu": "До обіду вона написала диктант."
+    },
+    {
+      "id": "l07-unbedingt",
+      "section": "B",
+      "article": null,
+      "word": "unbedingt",
+      "partOfSpeech": "adv",
+      "translationRu": "обов'язково, неодмінно",
+      "exampleDe": "Was willst du im Deutschkurs unbedingt machen?",
+      "exampleRu": "Що ти обов'язково хочеш робити на курсі німецької?"
+    },
+    {
+      "id": "l07-grammatik",
+      "section": "B",
+      "article": "die",
+      "word": "Grammatik",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "граматика",
+      "exampleDe": "Wir üben heute Grammatik.",
+      "exampleRu": "Сьогодні ми відпрацьовуємо граматику."
+    },
+    {
+      "id": "l07-spiel",
+      "section": "B",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "гра",
+      "exampleDe": "Ich will im Kurs auch Spiele machen.",
+      "exampleRu": "Я хочу на курсі також грати в ігри."
+    },
+    {
+      "id": "l07-film",
+      "section": "B",
+      "article": "der",
+      "word": "Film",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "фільм",
+      "exampleDe": "Am Abend will ich Filme schauen.",
+      "exampleRu": "Увечері я хочу подивитися фільми."
+    },
+    {
+      "id": "l07-ausflug",
+      "section": "B",
+      "article": "der",
+      "word": "Ausflug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "поїздка, прогулянка за місто",
+      "exampleDe": "Wollen wir am Wochenende einen Ausflug machen?",
+      "exampleRu": "Давай з'їздимо на вихідних на прогулянку?"
+    },
+    {
+      "id": "l07-buch",
+      "section": "C",
+      "article": "das",
+      "word": "Buch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "книжка",
+      "exampleDe": "Ich habe ein Buch gelesen.",
+      "exampleRu": "Я прочитав книжку."
+    },
+    {
+      "id": "l07-email",
+      "section": "C",
+      "article": "das",
+      "word": "E-Mail",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "електронний лист, пошта",
+      "exampleDe": "Hast du mein E-Mail gelesen?",
+      "exampleRu": "Ти прочитала мій лист?"
+    },
+    {
+      "id": "l07-tiptop",
+      "section": "C",
+      "article": null,
+      "word": "tiptop",
+      "partOfSpeech": "adj",
+      "isSwiss": true,
+      "translationRu": "чудово, цілком гаразд",
+      "exampleDe": "Hier ist alles tiptop.",
+      "exampleRu": "Тут усе чудово."
+    },
+    {
+      "id": "l07-freunde-treffen",
+      "section": "C",
+      "article": null,
+      "word": "Freunde treffen",
+      "wordNote": "trifft, hat getroffen",
+      "partOfSpeech": "phrase",
+      "translationRu": "зустрічатися з друзями",
+      "exampleDe": "Am Samstag habe ich Freunde getroffen.",
+      "exampleRu": "У суботу я зустрівся з друзями."
+    },
+    {
+      "id": "l07-lernen",
+      "section": "C",
+      "article": null,
+      "word": "lernen",
+      "wordNote": "hat gelernt",
+      "partOfSpeech": "verb",
+      "translationRu": "вчити, вчитися",
+      "exampleDe": "Wir haben am Morgen viel gelernt.",
+      "exampleRu": "Уранці ми багато займалися."
+    },
+    {
+      "id": "l07-sprechen",
+      "section": "C",
+      "article": null,
+      "word": "sprechen",
+      "wordNote": "spricht, hat gesprochen",
+      "partOfSpeech": "verb",
+      "translationRu": "говорити, розмовляти",
+      "exampleDe": "Lili hat mit der Lehrerin von Lara gesprochen.",
+      "exampleRu": "Лілі поговорила з учителькою Лари."
+    },
+    {
+      "id": "l07-trinken",
+      "section": "C",
+      "article": null,
+      "word": "trinken",
+      "wordNote": "hat getrunken",
+      "partOfSpeech": "verb",
+      "translationRu": "пити",
+      "exampleDe": "Lili hat warmen Tee getrunken.",
+      "exampleRu": "Лілі випила теплого чаю."
+    },
+    {
+      "id": "l07-essen",
+      "section": "C",
+      "article": null,
+      "word": "essen",
+      "wordNote": "isst, hat gegessen",
+      "partOfSpeech": "verb",
+      "translationRu": "їсти",
+      "exampleDe": "Wir haben bei Mario eine Pizza gegessen.",
+      "exampleRu": "Ми з'їли піцу в Маріо."
+    },
+    {
+      "id": "l07-lesen",
+      "section": "C",
+      "article": null,
+      "word": "lesen",
+      "wordNote": "liest, hat gelesen",
+      "partOfSpeech": "verb",
+      "translationRu": "читати",
+      "exampleDe": "Wir haben den Text noch nicht gelesen.",
+      "exampleRu": "Ми ще не прочитали цей текст."
+    },
+    {
+      "id": "l07-schlafen",
+      "section": "C",
+      "article": null,
+      "word": "schlafen",
+      "wordNote": "schläft, hat geschlafen",
+      "partOfSpeech": "verb",
+      "translationRu": "спати",
+      "exampleDe": "Am Sonntag habe ich lange geschlafen.",
+      "exampleRu": "У неділю я довго спав."
+    },
+    {
+      "id": "l07-schade",
+      "section": "D",
+      "article": null,
+      "word": "schade",
+      "partOfSpeech": "adj",
+      "translationRu": "шкода, жаль",
+      "exampleDe": "Ich bin gestern schon Velo gefahren. — Schade!",
+      "exampleRu": "Я вчора вже катався на велосипеді. — Шкода!"
+    },
+    {
+      "id": "l07-kilometer",
+      "section": "D",
+      "article": "der",
+      "word": "Kilometer",
+      "wordNote": "- (скорочено km)",
+      "partOfSpeech": "noun",
+      "translationRu": "кілометр",
+      "exampleDe": "Bist du schon einmal 100 Kilometer Velo gefahren?",
+      "exampleRu": "Ти коли-небудь проїжджав 100 кілометрів на велосипеді?"
+    },
+    {
+      "id": "l07-wandern",
+      "section": "D",
+      "article": null,
+      "word": "wandern",
+      "wordNote": "ist gewandert",
+      "partOfSpeech": "verb",
+      "translationRu": "ходити в піший похід",
+      "exampleDe": "Heute sind wir im Wallis 20 Kilometer gewandert.",
+      "exampleRu": "Сьогодні ми пройшли пішки 20 кілометрів у Вале."
+    },
+    {
+      "id": "l07-gehen",
+      "section": "D",
+      "article": null,
+      "word": "gehen",
+      "wordNote": "ist gegangen",
+      "partOfSpeech": "verb",
+      "translationRu": "іти, ходити",
+      "exampleDe": "Ich bin heute nicht in die Schule gegangen.",
+      "exampleRu": "Я сьогодні не ходив до школи."
+    },
+    {
+      "id": "l07-fahren",
+      "section": "D",
+      "article": null,
+      "word": "fahren",
+      "wordNote": "fährt, ist gefahren",
+      "partOfSpeech": "verb",
+      "translationRu": "їхати, їздити",
+      "exampleDe": "Sie ist am Wochenende nach Locarno gefahren.",
+      "exampleRu": "Вона їздила на вихідних у Локарно."
+    },
+    {
+      "id": "l07-kommen",
+      "section": "D",
+      "article": null,
+      "word": "kommen",
+      "wordNote": "ist gekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "приходити, приїжджати",
+      "exampleDe": "Wann seid ihr in die Schweiz gekommen?",
+      "exampleRu": "Коли ви приїхали до Швейцарії?"
+    },
+    {
+      "id": "l07-wanderkarte",
+      "section": "D",
+      "article": "die",
+      "word": "Wanderkarte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "карта піших маршрутів",
+      "exampleDe": "Wir haben die Wanderkarte zu Hause vergessen.",
+      "exampleRu": "Ми забули карту маршрутів удома."
+    },
+    {
+      "id": "l07-vergessen",
+      "section": "D",
+      "article": null,
+      "word": "vergessen",
+      "wordNote": "vergisst, hat vergessen",
+      "partOfSpeech": "verb",
+      "translationRu": "забувати",
+      "exampleDe": "Ich habe meine Wanderkarte vergessen.",
+      "exampleRu": "Я забув свою карту маршрутів."
+    },
+    {
+      "id": "l07-kommunikation",
+      "section": "E",
+      "article": "die",
+      "word": "Kommunikation",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "спілкування, комунікація",
+      "exampleDe": "Kommunikation mit der Schule ist wichtig.",
+      "exampleRu": "Спілкування зі школою важливе."
+    },
+    {
+      "id": "l07-lieb",
+      "section": "E",
+      "article": null,
+      "word": "lieb",
+      "wordNote": "Liebe Frau … / Lieber Herr …",
+      "partOfSpeech": "adj",
+      "translationRu": "дорогий, шановний (у листі)",
+      "exampleDe": "Liebe Eltern der Klasse 4a",
+      "exampleRu": "Шановні батьки класу 4a"
+    },
+    {
+      "id": "l07-klasse",
+      "section": "E",
+      "article": "die",
+      "word": "Klasse",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "клас (у школі)",
+      "exampleDe": "Mein Sohn Tobias geht in die Klasse von Frau Sigg.",
+      "exampleRu": "Мій син Тобіас навчається в класі пані Зігг."
+    },
+    {
+      "id": "l07-unterricht",
+      "section": "E",
+      "article": "der",
+      "word": "Unterricht",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "заняття, уроки",
+      "exampleDe": "Am Freitag ist kein Unterricht!",
+      "exampleRu": "У п'ятницю занять немає!"
+    },
+    {
+      "id": "l07-schueler",
+      "section": "E",
+      "article": "der",
+      "word": "Schüler",
+      "wordNote": "- / die Schülerin, -nen",
+      "partOfSpeech": "noun",
+      "translationRu": "учень, школяр",
+      "exampleDe": "Die Schülerinnen und Schüler machen eine Schulreise.",
+      "exampleRu": "Учениці та учні їдуть на шкільну екскурсію."
+    },
+    {
+      "id": "l07-schulreise",
+      "section": "E",
+      "article": "die",
+      "word": "Schulreise",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "шкільна екскурсія, поїздка класу",
+      "exampleDe": "Die Klasse macht eine Schulreise auf den Uetliberg.",
+      "exampleRu": "Клас їде на шкільну екскурсію на гору Утліберг."
+    },
+    {
+      "id": "l07-billett",
+      "section": "E",
+      "article": "das",
+      "word": "Billett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "квиток",
+      "exampleDe": "Das Zugbillett kostet Fr. 8.60.",
+      "exampleRu": "Квиток на поїзд коштує 8.60 франка."
+    },
+    {
+      "id": "l07-abfahren",
+      "section": "E",
+      "article": null,
+      "word": "abfahren",
+      "wordNote": "fährt ab, ist abgefahren",
+      "partOfSpeech": "verb",
+      "translationRu": "вирушати, від'їжджати",
+      "exampleDe": "Wir fahren um 8 Uhr ab.",
+      "exampleRu": "Ми вирушаємо о 8-й годині."
+    },
+    {
+      "id": "l07-zurueckkommen",
+      "section": "E",
+      "article": null,
+      "word": "zurückkommen",
+      "wordNote": "ist zurückgekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "повертатися",
+      "exampleDe": "Wir kommen um ca. 16 Uhr wieder zurück.",
+      "exampleRu": "Ми повертаємося приблизно о 16-й годині."
+    },
+    {
+      "id": "l07-mitnehmen",
+      "section": "E",
+      "article": null,
+      "word": "mitnehmen",
+      "wordNote": "nimmt mit, hat mitgenommen",
+      "partOfSpeech": "verb",
+      "translationRu": "брати із собою",
+      "exampleDe": "Bitte gute Schuhe und Znüni mitnehmen.",
+      "exampleRu": "Будь ласка, візьміть із собою зручне взуття та перекус."
+    },
+    {
+      "id": "l07-primarschule",
+      "section": "E",
+      "article": "die",
+      "word": "Primarschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "початкова школа",
+      "exampleDe": "Mein Sohn geht in die Primarschule.",
+      "exampleRu": "Мій син навчається в початковій школі."
+    },
+    {
+      "id": "l07-mitkommen",
+      "section": "E",
+      "article": null,
+      "word": "mitkommen",
+      "wordNote": "ist mitgekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "піти / поїхати разом",
+      "exampleDe": "Oliver kann heute leider nicht zum Ausflug mitkommen.",
+      "exampleRu": "Олівер сьогодні, на жаль, не може поїхати на прогулянку разом з усіма."
+    },
+    {
+      "id": "l07-leidtun",
+      "section": "E",
+      "article": null,
+      "word": "leidtun",
+      "wordNote": "tut leid, hat leidgetan",
+      "partOfSpeech": "verb",
+      "translationRu": "бути шкода, шкодувати",
+      "exampleDe": "Oh, das tut mir leid.",
+      "exampleRu": "Ой, мені дуже шкода."
+    },
+    {
+      "id": "l07-znueni",
+      "section": "E",
+      "article": "das",
+      "word": "Znüni",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "ранковий перекус (близько 9-ї ранку)",
+      "exampleDe": "Für die Schulreise nehmen die Kinder ein Znüni mit.",
+      "exampleRu": "На шкільну екскурсію діти беруть із собою ранковий перекус."
+    },
+    {
+      "id": "l07-zvieri",
+      "section": "E",
+      "article": "das",
+      "word": "Zvieri",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "полуденок (близько 16-ї години)",
+      "exampleDe": "Zum Zvieri essen die Kinder eine Banane.",
+      "exampleRu": "На полуденок діти їдять банан."
+    },
+    {
+      "id": "l07-sekundarschule",
+      "section": "E",
+      "article": "die",
+      "word": "Sekundarschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "середня школа (після початкової)",
+      "exampleDe": "Anja ist 12 Jahre alt und kommt bald in die Sekundarschule.",
+      "exampleRu": "Ані 12 років, і вона скоро переходить до середньої школи."
+    },
+    {
+      "id": "l07-stundenplan",
+      "section": "E",
+      "article": "der",
+      "word": "Stundenplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "розклад уроків",
+      "exampleDe": "Auf dem Stundenplan der 3. Klasse steht am Dienstag Handarbeit.",
+      "exampleRu": "У розкладі 3-го класу у вівторок стоїть рукоділля."
+    },
+    {
+      "id": "l07-chindsgi",
+      "section": "E",
+      "article": "der",
+      "word": "Chindsgi",
+      "wordNote": "діалект · Kindergarten",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "дитячий садок",
+      "exampleDe": "Unser Kind geht gern in den Chindsgi.",
+      "exampleRu": "Наша дитина із задоволенням ходить у дитячий садок."
+    },
+    {
+      "id": "l07-rueebli",
+      "section": "E",
+      "article": "das",
+      "word": "Rüebli",
+      "wordNote": "- · діалект · Karotte",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "морква",
+      "exampleDe": "Im Znüni sind ein Öpfel und zwei Rüebli.",
+      "exampleRu": "У ранковому перекусі яблуко і дві морквини."
+    },
+    {
+      "id": "l07-nachhilfe",
+      "section": "E",
+      "article": "die",
+      "word": "Nachhilfe",
+      "wordNote": "Sg. · Nachhilfeunterricht",
+      "partOfSpeech": "noun",
+      "translationRu": "репетиторство, додаткові заняття",
+      "exampleDe": "Marc nimmt Nachhilfe in Mathematik.",
+      "exampleRu": "Марк бере додаткові заняття з математики."
+    },
+    {
+      "id": "l07-inserat",
+      "section": "E",
+      "article": "das",
+      "word": "Inserat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "оголошення",
+      "exampleDe": "Lesen Sie die Inserate für Lern- und Freizeitangebote.",
+      "exampleRu": "Прочитайте оголошення про навчальні та дозвіллєві курси."
+    },
+    {
+      "id": "l07-lektion",
+      "section": "E",
+      "article": "die",
+      "word": "Lektion",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "урок, навчальне заняття",
+      "exampleDe": "Es gibt eine kostenlose Probelektion.",
+      "exampleRu": "Є безкоштовне пробне заняття."
+    },
+    {
+      "id": "l07-quartiertreff",
+      "section": "E",
+      "article": "der",
+      "word": "Quartiertreff",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "районний центр дозвілля",
+      "exampleDe": "Im Quartiertreff gibt es Hip-Hop-Kurse für Mädchen.",
+      "exampleRu": "У районному центрі є курси хіп-хопу для дівчат."
+    },
+    {
+      "id": "l07-gute-besserung",
+      "section": "E",
+      "article": null,
+      "word": "Gute Besserung",
+      "partOfSpeech": "phrase",
+      "translationRu": "одужуй / одужуйте",
+      "exampleDe": "Dann gute Besserung, Frau Gurzeler!",
+      "exampleRu": "Тоді одужуйте, пані Гурцелер!"
+    },
+    {
+      "id": "l07-sich-krankmelden",
+      "section": "E",
+      "article": null,
+      "word": "sich krankmelden",
+      "wordNote": "meldet sich krank",
+      "partOfSpeech": "verb",
+      "translationRu": "повідомити про хворобу, взяти лікарняний",
+      "exampleDe": "Brigitte muss sich heute im Büro krankmelden.",
+      "exampleRu": "Брігітті потрібно сьогодні повідомити в офісі про хворобу."
+    }
+  ]
+}

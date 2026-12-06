@@ -58,6 +58,17 @@ export interface UiStrings {
   theoryPracticeMeta: (doneSteps: number, totalSteps: number, practicePct: number) => string;
   soonAria: string;
   soonLabel: string;
+  homeSearchPlaceholder: string;
+  homeSearchAria: string;
+  searchTopicsSection: string;
+  searchWordsSection: string;
+  searchLessonsSection: string;
+  searchEmpty: string;
+  openTheoryBtn: string;
+  openPracticeBtn: string;
+  levelAllPctChip: (level: string, pct: number) => string;
+  practiceLevelTitle: (level: string) => string;
+  practiceLevelSub: (level: string) => string;
 
   // LessonView
   backToAllLessons: string;
@@ -366,6 +377,17 @@ const RU: UiStrings = {
     `Теория ${doneSteps}/${totalSteps} · Практика ${practicePct}%`,
   soonAria: 'Скоро в курсе',
   soonLabel: 'Скоро',
+  homeSearchPlaceholder: 'Тема, правило или слово…',
+  homeSearchAria: 'Поиск по темам и словам курса',
+  searchTopicsSection: 'Темы и правила',
+  searchWordsSection: 'Слова курса',
+  searchLessonsSection: 'Лекции',
+  searchEmpty: 'Ничего не найдено. Попробуй другое слово или название правила.',
+  openTheoryBtn: 'Теория',
+  openPracticeBtn: 'Практика',
+  levelAllPctChip: (level, pct) => `Весь ${level} · ${pct}%`,
+  practiceLevelTitle: (level) => `Практика · ${level}`,
+  practiceLevelSub: (level) => `Задания по всем лекциям ${level} вперемешку`,
 
   backToAllLessons: 'Назад ко всем лекциям',
   stepsDoneAria: (done, total) => `Пройдено уроков: ${done} из ${total}`,
@@ -700,6 +722,17 @@ const UK: UiStrings = {
     `Теорія ${doneSteps}/${totalSteps} · Практика ${practicePct}%`,
   soonAria: 'Незабаром у курсі',
   soonLabel: 'Скоро',
+  homeSearchPlaceholder: 'Тема, правило або слово…',
+  homeSearchAria: 'Пошук за темами та словами курсу',
+  searchTopicsSection: 'Теми і правила',
+  searchWordsSection: 'Слова курсу',
+  searchLessonsSection: 'Лекції',
+  searchEmpty: 'Нічого не знайдено. Спробуй інше слово або назву правила.',
+  openTheoryBtn: 'Теорія',
+  openPracticeBtn: 'Практика',
+  levelAllPctChip: (level, pct) => `Увесь ${level} · ${pct}%`,
+  practiceLevelTitle: (level) => `Практика · ${level}`,
+  practiceLevelSub: (level) => `Завдання з усіх лекцій ${level} упереміш`,
 
   backToAllLessons: 'Назад до всіх лекцій',
   stepsDoneAria: (done, total) => `Пройдено уроків: ${done} із ${total}`,

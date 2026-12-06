@@ -4,6 +4,7 @@ import type {
   LessonMeta,
   LessonPayload,
   LessonsIndex,
+  UiLang,
 } from '../types/lesson';
 
 export interface GlobalFlashcard extends Flashcard {
@@ -12,38 +13,54 @@ export interface GlobalFlashcard extends Flashcard {
   lessonTitleDe: string;
 }
 
-const lessonCache = new Map<number, LessonData>();
-let indexCache: LessonsIndex | null = null;
+const lessonCache = new Map<string, LessonData>();
+const indexCache = new Map<UiLang, LessonsIndex>();
 
 export function clearLoaderCaches(): void {
-  indexCache = null;
+  indexCache.clear();
   lessonCache.clear();
 }
 
-export async function fetchLessonsIndex(): Promise<LessonsIndex> {
-  if (indexCache) return indexCache;
-  const res = await fetch('./data/lessons/index.json');
+function langBasePath(lang: UiLang): string {
+  return lang === 'uk' ? './data/lessons/uk' : './data/lessons';
+}
+
+export async function fetchLessonsIndex(lang: UiLang = 'ru'): Promise<LessonsIndex> {
+  const cached = indexCache.get(lang);
+  if (cached) return cached;
+
+  let res = await fetch(`${langBasePath(lang)}/index.json`);
+  if (!res.ok && lang !== 'ru') {
+    res = await fetch('./data/lessons/index.json');
+  }
   if (!res.ok) {
     throw new Error(`Не удалось загрузить каталог лекций (${res.status})`);
   }
   const data = (await res.json()) as LessonsIndex;
-  indexCache = data;
+  indexCache.set(lang, data);
   return data;
 }
 
-export async function fetchLessonData(meta: LessonMeta): Promise<LessonData> {
-  const cached = lessonCache.get(meta.id);
+export async function fetchLessonData(
+  meta: LessonMeta,
+  lang: UiLang = 'ru'
+): Promise<LessonData> {
+  const cacheKey = `${lang}:${meta.id}`;
+  const cached = lessonCache.get(cacheKey);
   if (cached) return cached;
 
   const padded = String(meta.id).padStart(2, '0');
   const targetFile = meta.file ?? `lesson-${padded}.json`;
-  const res = await fetch(`./data/lessons/${targetFile}`);
+  let res = await fetch(`${langBasePath(lang)}/${targetFile}`);
+  if (!res.ok && lang !== 'ru') {
+    res = await fetch(`./data/lessons/${targetFile}`);
+  }
   if (!res.ok) {
     throw new Error(`Не удалось загрузить лекцию ${meta.id} (${res.status})`);
   }
   const payload = (await res.json()) as LessonPayload;
   const merged: LessonData = { ...meta, ...payload };
-  lessonCache.set(meta.id, merged);
+  lessonCache.set(cacheKey, merged);
   return merged;
 }
 
@@ -52,10 +69,11 @@ export async function fetchLessonData(meta: LessonMeta): Promise<LessonData> {
  * uncached lesson file never takes down the whole app.
  */
 export async function fetchAllAvailableLessons(
-  index: LessonsIndex
+  index: LessonsIndex,
+  lang: UiLang = 'ru'
 ): Promise<{ loaded: LessonData[]; failedIds: number[] }> {
   const available = index.lessons.filter((l) => l.status === 'available' && l.file);
-  const settled = await Promise.allSettled(available.map((meta) => fetchLessonData(meta)));
+  const settled = await Promise.allSettled(available.map((meta) => fetchLessonData(meta, lang)));
 
   const loaded: LessonData[] = [];
   const failedIds: number[] = [];

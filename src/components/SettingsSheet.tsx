@@ -122,8 +122,8 @@ export function SettingsSheet({
   ];
 
   const directionOptions: { value: CardDirection; label: string }[] = [
-    { value: 'de-ru', label: 'DE → RU' },
-    { value: 'ru-de', label: 'RU → DE' },
+    { value: 'de-ru', label: settings.uiLang === 'uk' ? 'DE → UK' : 'DE → RU' },
+    { value: 'ru-de', label: settings.uiLang === 'uk' ? 'UK → DE' : 'RU → DE' },
     { value: 'mixed', label: t.dirMixed },
   ];
 
