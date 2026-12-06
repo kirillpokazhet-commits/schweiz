@@ -160,13 +160,17 @@
       "level": "A1.2",
       "icon": "first-aid",
       "titleDe": "Gesundheit, Krankheit und Unfall",
-      "titleRu": "Здоровье и болезни",
-      "subtitleRu": "Части тела, визит к врачу, инструкции к лекарствам",
+      "titleRu": "Здоровье, болезни и несчастный случай",
+      "subtitleRu": "Части тела, wehtun, Possessivartikel в Akkusativ, sollen, Arztzeugnis и скорая 144",
+      "coverImage": "./photos/l10-gesundheit.jpg",
+      "coverPosition": "center 50%",
       "goalsRu": [
-        "Описывать симптомы у врача и в аптеке",
-        "Понимать инструкции к лекарствам и советы с sollen"
+        "Называть части тела и симптомы с wehtun и использовать все Possessivartikel (sein, ihr, unser, euer → eure и окончание -en в Akkusativ)",
+        "Передавать советы и указания врача с sollen, различать 5 модальных глаголов и понимать инструкции к лекарствам (Packungsbeilage)",
+        "Писать больничное письмо по нормам Швейцарии (Arztzeugnis, In der Beilage), записываться в праксис и вызывать скорую по номеру 144"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-10.json"
     },
     {
       "id": 11,
@@ -174,25 +178,33 @@
       "icon": "train",
       "titleDe": "In der Stadt unterwegs",
       "titleRu": "В городе и в дороге",
-      "subtitleRu": "Ориентация в городе, транспорт, предлоги места",
+      "subtitleRu": "Дорога в городе, mit / zu + Dativ, 9 предлогов места, Wo? vs Wohin?, звук z и вокзал SBB",
+      "coverImage": "./photos/l11-stadt.jpg",
+      "coverPosition": "center 55%",
       "goalsRu": [
-        "Спрашивать и объяснять дорогу в городе",
-        "Использовать предлоги места (mit, zu, bei, neben, hinter)"
+        "Спрашивать и объяснять дорогу в городе, называть места на плане и транспорт с mit + Dativ и zu Fuss",
+        "Уверенно различать предлоги на вопрос Wo? (+ Dativ, Dativ Plural) и Wohin? (bei / zu, im / ins, in / nach, zu / nach Hause)",
+        "Понимать расписание и объявления SBB, покупать билет am Schalter (einfach / retour, Halbtax, Tageskarte) и чётко произносить звук z"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-11.json"
     },
     {
       "id": 12,
       "level": "A1.2",
       "icon": "bank",
       "titleDe": "Kundenservice",
-      "titleRu": "Клиентский сервис",
-      "subtitleRu": "Банк, услуги, вежливые просьбы и предложения",
+      "titleRu": "Клиентский сервис и время",
+      "subtitleRu": "vor / nach / bei / in / ab / bis, Konjunktiv II (könnten / würden), Combox, гарантия и инструкции",
+      "coverImage": "./photos/l12-kundenservice.jpg",
+      "coverPosition": "center 50%",
       "goalsRu": [
-        "Решать бытовые вопросы в банке и сервисах",
-        "Формулировать вежливые просьбы с könnten / würden"
+        "Описывать распорядок дня и точные сроки ремонта с предлогами vor, nach, bei (+ Dativ), in, ab и bis",
+        "Формулировать вежливые просьбы в Konjunktiv II (könnten / würden) и различать ein-/ausschalten и auf-/zumachen",
+        "Понимать швейцарскую Combox, писать письма-рекламации, читать инструкции, сервисные Inserate и прайсы в CHF"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-12.json"
     },
     {
       "id": 13,
@@ -200,25 +212,33 @@
       "icon": "tshirt",
       "titleDe": "Neue Kleider",
       "titleRu": "Новая одежда",
-      "subtitleRu": "Покупка одежды, цвета, размеры и скидки",
+      "subtitleRu": "Одежда, der / das / die, Dativ, gut / gern / viel, welcher / dieser, mögen и универмаг",
+      "coverImage": "./photos/l13-kleider.jpg",
+      "coverPosition": "center 52%",
       "goalsRu": [
-        "Выбирать одежду, обсуждать размер, цвет и скидки",
-        "Использовать указательные артикли dieser / welcher"
+        "Называть одежду (включая der Jupe и das Foulard), оценивать вещи с der / das / die и строить фразы в Dativ (gefallen, stehen, passen, gehören)",
+        "Сравнивать качества и предпочтения с gut / besser / am besten, gern / lieber / am liebsten, viel / mehr / am meisten и выбирать вещи через welcher / dieser и mögen",
+        "Ориентироваться по этажам в Warenhaus, примерять одежду (probieren), обсуждать скидку (Rabatt) и понимать названия спецодежды (Schutzkleidung)"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-13.json"
     },
     {
       "id": 14,
       "level": "A1.2",
       "icon": "confetti",
       "titleDe": "Feste",
-      "titleRu": "Праздники",
-      "subtitleRu": "Приглашения, поздравления, мероприятия",
+      "titleRu": "Праздники и приглашения",
+      "subtitleRu": "Даты (Ordinalzahlen), местоимения в Akkusativ, союз denn, werden, приглашения и традиции CH",
+      "coverImage": "./photos/l14-feste.jpg",
+      "coverPosition": "center 48%",
       "goalsRu": [
-        "Писать приглашения и поздравления на праздники",
-        "Использовать порядковые числительные и даты"
+        "Называть даты, месяцы и дни рождения (Ordinalzahlen, am / vom … bis am) и поздравлять с праздниками",
+        "Использовать личные местоимения в Akkusativ (mich, dich, ihn, es, sie, uns, euch, Sie), предлог für и союз denn",
+        "Писать приглашения и ответы по швейцарским нормам с werden и einladen zu, понимать афиши и традиции Швейцарии"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-14.json"
     }
   ]
 }
