@@ -8,12 +8,16 @@
       "icon": "hand-waving",
       "titleDe": "Guten Tag. Mein Name ist …",
       "titleRu": "Знакомство и приветствие",
-      "subtitleRu": "Приветствия, представление, алфавит, числа до 20 и глагол sein",
+      "subtitleRu": "Grüezi, представление, страны с aus, языки, алфавит, звонок и адрес",
+      "coverImage": "./photos/l01-kennenlernen.jpg",
+      "coverPosition": "center 55%",
       "goalsRu": [
-        "Знакомиться, приветствовать и представляться на ты и на Вы",
-        "Называть страну, языки и считать до 20"
+        "Здороваться, прощаться и представляться на ты и на Вы (включая швейцарские Grüezi, Hoi, Salü)",
+        "Называть страну с предлогом aus, языки и спрягать kommen, heissen, sprechen, sein",
+        "Диктовать фамилию по буквам, звонить в фирму и заполнять анкету с адресом"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-01.json"
     },
     {
       "id": 2,
@@ -21,12 +25,16 @@
       "icon": "users",
       "titleDe": "Meine Familie",
       "titleRu": "Моя семья",
-      "subtitleRu": "Семья, числа до 100, притяжательные артикли и отрицание kein",
+      "subtitleRu": "Wie geht's?, семья, mein / dein / Ihr, все 6 лиц глаголов, числа до 20 и Швейцария",
+      "coverImage": "./photos/l02-familie.jpg",
+      "coverPosition": "center 52%",
       "goalsRu": [
-        "Рассказывать о семье и возрасте",
-        "Использовать притяжательные артикли (mein/dein) и отрицание kein"
+        "Спрашивать о делах и рассказывать о семье с mein / dein / Ihr",
+        "Спрягать глаголы во всех шести лицах (включая er / sie / wir / ihr и haben)",
+        "Считать до 20, заполнять анкету о себе и ориентироваться по карте Швейцарии"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-02.json"
     },
     {
       "id": 3,
