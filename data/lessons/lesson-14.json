@@ -1,0 +1,3442 @@
+{
+  "id": 14,
+  "insights": [
+    {
+      "id": "ins-14-1a",
+      "variant": "rule",
+      "badge": "Даты и порядковые числа",
+      "title": "Порядковые числа (Ordinalzahlen) и даты",
+      "body": "В немецком даты называют порядковыми числами (*Ordinalzahlen* — отвечают на вопрос «какой по счёту?»: *первый, третий, двадцатый*). На письме после цифры ставят точку (`1.`, `15.`, `31.`), а в речи к числу добавляют окончание.\n\n## Два окончания и четыре особые формы\n• **Числа от 1 до 19 — окончание -te**\n  `der zweite` (второй) · `der vierte` (четвёртый) · `der fünfzehnte` (пятнадцатый) · `der neunzehnte` (девятнадцатый)\n• **Числа с 20 — окончание -ste**\n  `der zwanzigste` (двадцатый) · `der einundzwanzigste` (двадцать первый) · `der dreissigste` (тридцатый)\n• **Четыре особые основы**\n  `1.` → `der erste` (первый) · `3.` → `der dritte` (третий) · `7.` → `der siebte` (седьмой) · `8.` → `der achte` (восьмой, одна буква `t`)\n\n## Именительный падеж и вопрос Wann?\n• **Какое сегодня число? (Nominativ, без -n)**\n  *Welches Datum ist heute?* — *Der elfte März.* (Одиннадцатое марта.)\n• **Когда? (Dativ после am и vom … bis, с -n)**\n  *Wann fängt Tim an?* — *Am fünfzehnten Januar.* (Пятнадцатого января.) · *Vom ersten bis am siebten Mai.* (С первого по седьмое мая.)",
+      "table": {
+        "caption": "Основные порядковые числа в датах",
+        "headers": [
+          "Дата",
+          "Сегодня (der) / Когда? (am)"
+        ],
+        "rows": [
+          [
+            "1. Januar",
+            "**der erste** / **am ersten** Januar"
+          ],
+          [
+            "2. Mai",
+            "**der zweite** / **am zweiten** Mai"
+          ],
+          [
+            "3. Oktober",
+            "**der dritte** / **am dritten** Oktober"
+          ],
+          [
+            "7. Mai",
+            "**der siebte** / **am siebten** Mai"
+          ],
+          [
+            "8. Mai",
+            "**der achte** / **am achten** Mai"
+          ],
+          [
+            "11. März",
+            "**der elfte** / **am elften** März"
+          ],
+          [
+            "15. Januar",
+            "**der fünfzehnte** / **am fünfzehnten** Januar"
+          ],
+          [
+            "20. April",
+            "**der zwanzigste** / **am zwanzigsten** April"
+          ],
+          [
+            "30. November",
+            "**der dreissigste** / **am dreissigsten** November"
+          ],
+          [
+            "31. Juli",
+            "**der einunddreissigste** / **am einunddreissigsten** Juli"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Не потеряй -n после am и vom",
+        "text": "Точка после цифры читается по-разному. Без предлога (`der 11. März`) окончание короткое — `-te` или `-ste`. После `am` и `vom … bis` стоит *Dativ* (дательный падеж), поэтому всегда добавляется `-n`: `am dreizehnten März`, `am einundzwanzigsten Mai`."
+      },
+      "swissNote": {
+        "title": "bis am + дата и ss в числах",
+        "text": "В Швейцарии конечную дату периода обычно называют с предлогом `am`: *Vom 1. bis am 7. Mai*, *Die Fasnacht dauert bis am 28. Februar*, *Ja, noch bis am 3. Oktober* (в Германии чаще говорят *bis zum*). Числа *dreissig*, *dreissigste* и *einunddreissigste* всегда пишутся через `ss` вместо `ß`."
+      },
+      "examples": [
+        {
+          "de": "Am fünfzehnten Januar fängt Tim mit der Arbeit an.",
+          "ru": "Пятнадцатого января Тим выходит на работу."
+        },
+        {
+          "de": "Am dreissigsten November reist Lara nach Hause.",
+          "ru": "Тридцатого ноября Лара уезжает домой."
+        },
+        {
+          "de": "Vom ersten bis am siebten Mai hat Bruno Ferien.",
+          "ru": "С первого по седьмое мая у Бруно отпуск."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-1b",
+      "variant": "rule",
+      "badge": "Месяцы и дни рождения",
+      "title": "Двенадцать месяцев, дни рождения и праздники",
+      "body": "Все двенадцать месяцев — мужского рода (`der Januar`, `der Mai`). Чтобы сказать «в январе», ставят предлог `im` (*in dem*), а с конкретным числом — `am` (*an dem*).\n\n## Спросить и ответить про день рождения\n• **Вопрос о дате**\n  *Wann hast du Geburtstag?* — Когда у тебя день рождения?\n• **Ответ с датой или месяцем**\n  *Ich habe am 4. Januar Geburtstag.* (У меня день рождения 4 января.) · *Ich habe im August Geburtstag.* (У меня день рождения в августе.)\n• **С глаголом geboren sein (родиться)**\n  *Ich bin am 19. Januar geboren.* (Я родился 19 января.) · *Ich bin im September geboren.* (Я родился в сентябре.)",
+      "cards": [
+        {
+          "title": "Месяцы по временам года",
+          "badge": "der + im",
+          "lines": [
+            "**Frühling (весна):** März, April, Mai\n*im März, im April, im Mai* — в марте, апреле, мае",
+            "**Sommer (лето):** Juni, Juli, August\n*im Juni, im Juli, im August* — в июне, июле, августе",
+            "**Herbst (осень):** September, Oktober, November\n*im September, im Oktober, im November* — в сентябре, октябре, ноябре",
+            "**Winter (зима):** Dezember, Januar, Februar\n*im Dezember, im Januar, im Februar* — в декабре, январе, феврале"
+          ]
+        },
+        {
+          "title": "Поздравления с днём рождения",
+          "badge": "Glückwünsche",
+          "lines": [
+            "**Alles Gute zum Geburtstag!** / **Alles Gute!**\nВсего хорошего в день рождения! / Всего наилучшего!",
+            "**Herzlichen Glückwunsch!** / **(Ich) Gratuliere!**\nСердечно поздравляю! / Поздравляю!",
+            "**Ich wünsche dir viel Glück!**\nЖелаю тебе много счастья (удачи)!",
+            "**Ich wünsche dir vor allem Gesundheit.**\nЖелаю тебе прежде всего здоровья."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "im с месяцем, am с числом",
+        "text": "Если в фразе только месяц, выбирай `im`: *im Februar*, *im Oktober*. Как только появляется число месяца, предлог меняется на `am`: *am 11. Februar*, *am 14. Februar ist Valentinstag*."
+      },
+      "swissNote": {
+        "title": "Fasnacht, 1 мая и тапочки Finken",
+        "text": "Зимний карнавал в Швейцарии называется `die Fasnacht` (без буквы `t` после `s`) и считается «пятым временем года» (*die fünfte Jahreszeit*), особенно в Люцерне и Базеле. С ним используют предлог `an`: *an der Fasnacht in Basel*. Первое мая (*Tag der Arbeit*) во многих кантонах — выходной день (*Feiertag*). А тёплые домашние тапочки, которые дарят Вальтеру, по-швейцарски называются `die Finken`."
+      },
+      "examples": [
+        {
+          "de": "Wann hast du Geburtstag? — Am dreizehnten März. Und du?",
+          "ru": "Когда у тебя день рождения? — Тринадцатого марта. А у тебя?"
+        },
+        {
+          "de": "Alles Gute zum Geburtstag! Ich wünsche dir vor allem Gesundheit.",
+          "ru": "С днём рождения! Желаю тебе прежде всего здоровья."
+        },
+        {
+          "de": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+          "ru": "Два последних дня карнавала приходятся на 27 и 28 февраля."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2a",
+      "variant": "rule",
+      "badge": "Akkusativ · Местоимения",
+      "title": "Личные местоимения в Akkusativ",
+      "body": "Личные местоимения в *Akkusativ* (*Personalpronomen im Akkusativ*) отвечают на вопрос *Wen oder was?* («кого? что?»). Они нужны, когда действие направлено на человека или предмет: «я люблю *тебя*», «позвони *мне*», «подарок для *него*».\n\n## После чего стоит Akkusativ\n• **Глаголы с прямым дополнением (кого? что?)**\n  `lieben` (любить) · `gern haben` (очень любить, быть привязанным) · `kennen` (знать) · `sehen` (видеть) · `besuchen` (навещать) · `anrufen` (звонить) · `abholen` (забирать) · `mitnehmen` (брать с собой) · `fragen` (спрашивать) · `einladen` (приглашать) · `vergessen` (забывать)\n• **Предлог für («для»)**\n  после `für` всегда стоит *Akkusativ*: *für mich* (для меня) · *für dich* (для тебя) · *für ihn* (для него) · *für uns* (для нас)",
+      "table": {
+        "caption": "Кто? (Nominativ) → Кого? Что? (Akkusativ)",
+        "headers": [
+          "Nominativ (кто?)",
+          "Akkusativ (кого? что?)"
+        ],
+        "rows": [
+          [
+            "**ich** (я)",
+            "**mich** (меня)"
+          ],
+          [
+            "**du** (ты)",
+            "**dich** (тебя)"
+          ],
+          [
+            "**er** (он)",
+            "**ihn** (его)"
+          ],
+          [
+            "**es** (оно)",
+            "**es** (его / это)"
+          ],
+          [
+            "**sie** (она)",
+            "**sie** (её)"
+          ],
+          [
+            "**wir** (мы)",
+            "**uns** (нас)"
+          ],
+          [
+            "**ihr** (вы, друзья)",
+            "**euch** (вас)"
+          ],
+          [
+            "**sie** (они)",
+            "**sie** (их)"
+          ],
+          [
+            "**Sie** (Вы, вежливо)",
+            "**Sie** (Вас)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Меняются только пять форм",
+        "text": "Новые формы появляются у `ich → mich`, `du → dich`, `er → ihn`, `wir → uns` и `ihr → euch`. Местоимения `es`, `sie` (она / они) и вежливое `Sie` в *Akkusativ* выглядят точно так же, как в *Nominativ*."
+      },
+      "swissNote": {
+        "title": "Grosspapi, Grossmama и приветствие Hoi",
+        "text": "В Швейцарии дедушку и бабушку в семье часто называют `der Grosspapi` / `der Grosspapa` и `die Grossmama` (*Ich habe dich sehr gern, Grosspapi!*). Дружеское сообщение коллеге или знакомому часто начинают с `Hoi`: *Hoi Leo! Kannst du mich später abholen?*"
+      },
+      "examples": [
+        {
+          "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+          "ru": "Я тебя очень люблю, дедушка! — И я тебя тоже."
+        },
+        {
+          "de": "Für mich gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für uns.",
+          "ru": "Для меня ты теперь член семьи. Ты для нас как вторая дочь."
+        },
+        {
+          "de": "Entschuldigung, Frau Schubiger, kann ich Sie etwas fragen?",
+          "ru": "Извините, госпожа Шубигер, можно Вас кое о чём спросить?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2b",
+      "variant": "rule",
+      "badge": "Замена существительных",
+      "title": "Как заменить предмет местоимением и попросить о помощи",
+      "body": "Чтобы не повторять одно и то же существительное в диалоге, его заменяют местоимением в *Akkusativ*. Выбор зависит строго от немецкого артикля слова.\n\n## Артикль подсказывает местоимение\n• **Мужской род (der) → ihn**\n  *der Wein* (вино) · *der Laptop* (ноутбук) · *der Rock* (юбка) · *der Film* (фильм) → `ihn`\n• **Средний род (das) → es**\n  *das Geschenk* (подарок) · *das Dessert* (десерт) · *das Bad* (ванная) · *das Auto* (машина) · *das Geschirr* (посуда) → `es`\n• **Женский род (die) и множественное число → sie**\n  *die Pizza* (пицца) · *die Küche* (кухня) · *die Bluse* (блузка) · *die Getränke* (напитки) · *die Blumen* (цветы) → `sie`",
+      "cards": [
+        {
+          "title": "Всё уже сделано (Perfekt + Akkusativ)",
+          "badge": "Диалог",
+          "lines": [
+            "Ich muss noch **den Wein** holen. — Ich habe **ihn** schon geholt.\nМне ещё нужно принести вино. — Я его уже принёс.",
+            "Wir müssen noch **das Dessert** machen. — Ich habe **es** schon gemacht.\nНам ещё нужно сделать десерт. — Я его уже сделал.",
+            "Wir müssen noch **die Küche** putzen. — Ich habe **sie** schon geputzt.\nНам ещё нужно убрать кухню. — Я её уже убрал.",
+            "Vergiss **die Blumen** nicht! — Ich habe **sie** schon gekauft.\nНе забудь цветы! — Я их уже купил."
+          ]
+        },
+        {
+          "title": "Попросить о помощи (Um Hilfe bitten)",
+          "badge": "Просьба",
+          "lines": [
+            "Mein **Laptop** ist kaputt. Kannst du **ihn** bitte reparieren?\nМой ноутбук сломался. Можешь его, пожалуйста, починить?",
+            "Meine **Bluse** ist schmutzig. Kannst du **sie** bitte waschen?\nМоя блузка грязная. Можешь её, пожалуйста, постирать?",
+            "Mein **Velo** ist kaputt. Vielleicht kannst du **es** reparieren.\nМой велосипед сломан. Может, сможешь его починить."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Ориентируйся на немецкий род, а не на русский",
+        "text": "Русский род часто сбивает: *der Rock* (юбка) и *der Film* в немецком мужского рода → `ihn` (*Ich finde ihn nicht so schön*). А *das Auto* (машина), *das Velo* (велосипед) и *das Geschirr* (посуда) — среднего рода → `es` (*Ich liebe es einfach!*)."
+      },
+      "swissNote": {
+        "title": "das Velo, die Reception и an meinen Geburtstag",
+        "text": "В Швейцарии велосипед всегда `das Velo` (средний род → `es`), стойку ресепшена в отеле пишут по-французски `die Reception` (*Wo finde ich die Reception? — Sie finden sie da hinten*), а про день рождения часто говорят с предлогом `an`: *Hakim kommt auch an meinen Geburtstag.*"
+      },
+      "examples": [
+        {
+          "de": "Kaufst du den Rock? — Nein, ich finde ihn nicht so schön.",
+          "ru": "Ты купишь эту юбку? — Нет, она кажется мне не очень красивой."
+        },
+        {
+          "de": "Das ist mein Auto. Es ist neu. Ich liebe es einfach!",
+          "ru": "Это моя машина. Она новая. Я её просто обожаю!"
+        },
+        {
+          "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+          "ru": "Мой ноутбук сломался. Можешь его, пожалуйста, починить?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3a",
+      "variant": "rule",
+      "badge": "Союз denn",
+      "title": "Причина с союзом denn (позиция 0)",
+      "body": "Союз *denn* (*Konjunktion denn* — «потому что», «так как») связывает два самостоятельных предложения и объясняет причину. Перед `denn` всегда ставится запятая.\n\n## Главное правило — позиция 0\n• **Порядок слов не меняется**\n  `denn` стоит на нулевой позиции (как `und`, `aber`, `oder`). Сразу за ним начинается обычное предложение: на 1-м месте подлежащее или время, на 2-м месте — спрягаемый глагол.\n• **Обычный порядок (подлежащее на 1-м месте)**\n  *Sie feiern Abschied, **denn** Lara und Tim **reisen** nach Hause.* — Они празднуют прощание, потому что Лара и Тим едут домой.\n• **Время или место на 1-м месте (инверсия)**\n  *Frau Nehm putzt die Wohnung, **denn** heute Abend **kommen** Freunde.* — Госпожа Нем убирает квартиру, потому что сегодня вечером придут друзья. Глагол `kommen` остаётся на 2-м месте.",
+      "table": {
+        "caption": "Две части фразы с союзом denn",
+        "headers": [
+          "Первая часть (следствие)",
+          "Вторая часть (причина с denn)"
+        ],
+        "rows": [
+          [
+            "Herr Blatter kann das Auto nicht kaufen,",
+            "**denn** er **hat** nicht genug Geld."
+          ],
+          [
+            "Steffi darf nicht in den Nachtclub gehen,",
+            "**denn** es **ist** schon so spät."
+          ],
+          [
+            "Alina gibt das Gepäck ab,",
+            "**denn** in einer Stunde **ist** ihr Flug."
+          ],
+          [
+            "Stefan nimmt gern das Tram,",
+            "**denn** ein Trambillett **kostet** nicht viel."
+          ],
+          [
+            "Galina braucht ein Kleid,",
+            "**denn** sie **geht** an eine Hochzeit."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Интонация с denn, und, aber, oder (Phonetik)",
+        "text": "В утвердительных фразах с `denn`, `und`, `aber`, `oder` голос в конце первой части держится ровно (показывает, что фраза продолжается), а в самом конце опускается вниз: *Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.*\n\nВ вопросах выбора с `oder` голос поднимается на первом варианте и опускается на втором: *Kommst du um drei Uhr oder kannst du erst um fünf kommen?*"
+      },
+      "swissNote": {
+        "title": "an eine Hochzeit, das Tram и das Trambillett",
+        "text": "В Швейцарии на праздник, свадьбу или вечеринку идут с предлогом `an`: *an die Abschiedsfeier kommen*, *an eine Hochzeit gehen* (в Германии чаще *zu*). Трамвай в Швейцарии среднего рода — `das Tram`, а билет на него называется `das Trambillett` (*Stefan nimmt gern das Tram, denn ein Trambillett kostet nicht viel*)."
+      },
+      "examples": [
+        {
+          "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+          "ru": "Сегодня мы отмечаем прощание, потому что на следующей неделе курс немецкого заканчивается."
+        },
+        {
+          "de": "Meine Grossmutter fährt viel Velo, denn sie hat keinen Führerausweis.",
+          "ru": "Моя бабушка много ездит на велосипеде, потому что у неё нет водительских прав."
+        },
+        {
+          "de": "Herr Illi kann nicht zur Arbeit fahren, denn heute fahren die S-Bahnen nicht.",
+          "ru": "Господин Илли не может поехать на работу, потому что сегодня не ходят электрички S-Bahn."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3b",
+      "variant": "rule",
+      "badge": "Согласие и отказ",
+      "title": "Как принять или вежливо отклонить приглашение",
+      "body": "На приглашение принято ответить вовремя — в немецком для этого есть устойчивая фраза `Bescheid geben` («дать знать», «сообщить»). Согласие называют *Zusage*, а отказ — *Absage*.\n\n## Из чего состоит вежливый отказ\n• **Сначала благодарность или сожаление**\n  `Vielen Dank für die Einladung.` (Большое спасибо за приглашение.) · `Tut mir leid, …` (Мне очень жаль, …)\n• **Потом сам отказ и причина через denn или aber**\n  `Leider kann ich nicht kommen, denn ich muss arbeiten.` (К сожалению, я не смогу прийти, потому что мне нужно работать.)",
+      "cards": [
+        {
+          "title": "Принять приглашение (Zusagen)",
+          "badge": "Zusage",
+          "lines": [
+            "**Super Idee. Ich komme gern!**\nОтличная идея. Я с радостью приду!",
+            "**Danke für die Einladung! Ich bin dabei.**\nСпасибо за приглашение! Я в деле (я приду).",
+            "**Vielen Dank! Bis Freitag im Restaurant.**\nБольшое спасибо! До пятницы в ресторане."
+          ]
+        },
+        {
+          "title": "Вежливо отказаться (Absagen)",
+          "badge": "Absage",
+          "lines": [
+            "**Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn …**\nБольшое спасибо за приглашение. К сожалению, я не могу прийти, потому что …",
+            "**Ich kann leider nicht mitkommen, denn ich habe am Abend noch einen Termin.**\nЯ, к сожалению, не смогу пойти с вами, потому что вечером у меня ещё одна встреча.",
+            "**Tut mir leid, aber ich muss arbeiten. Am Freitag habe ich Nachtschicht.**\nОчень жаль, но мне нужно работать. В пятницу у меня ночная смена."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не путай глагол в Bescheid geben",
+        "text": "Фраза всегда строится с глаголом `geben` (не `haben` и не `machen`): *Gebt bitte Bescheid bis 25. November* (Пожалуйста, сообщите до 25 ноября) · *Bitte geben Sie bis Mittwoch Bescheid* (Пожалуйста, дайте знать до среды)."
+      },
+      "examples": [
+        {
+          "de": "Liebe Lara, lieber Tim! Leider kann ich nicht kommen, denn ich habe am Abend noch einen Kurs.",
+          "ru": "Дорогая Лара, дорогой Тим! К сожалению, я не могу прийти, потому что вечером у меня ещё один курс."
+        },
+        {
+          "de": "Danke für die Einladung! Ich bin dabei. Bis morgen im Kurs.",
+          "ru": "Спасибо за приглашение! Я приду. До завтра на курсе."
+        },
+        {
+          "de": "Ich kann leider nicht mitkommen, denn mein Flug nach Hause ist schon am Freitagmittag. Schade!",
+          "ru": "Я, к сожалению, не могу пойти с вами, потому что мой рейс домой уже в пятницу днём. Жаль!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4a",
+      "variant": "rule",
+      "badge": "Глагол werden и einladen",
+      "title": "Возраст с werden и приглашение с einladen zu",
+      "body": "Чтобы сказать, сколько лет человеку исполняется, в немецком используют глагол *werden* («становиться»): *Am Donnerstag werde ich 30!* (В четверг мне исполняется 30!). В прошедшем времени (*Perfekt*) он образует форму `ist geworden`.\n\n## Как пригласить: einladen zu + Dativ\n• **Отделяемая приставка ein уходит в конец**\n  *Ich **lade** dich zu meiner Party **ein**.* — Я приглашаю тебя на свою вечеринку.\n• **После zu всегда стоит Dativ**\n  мужской и средний род (`der / das`) → `zu einem` / `zum` (*zum Geburtstag*, *zum Grillfest*, *zum Sommerfest*, *zum Apéro*) · женский род (`die`) → `zu einer` / `zur` (*zur Party*, *zur Feier*, *zu meiner Geburtstagsfeier*).",
+      "table": {
+        "caption": "Спряжение глагола werden в настоящем времени",
+        "headers": [
+          "Лицо",
+          "Форма werden и пример"
+        ],
+        "rows": [
+          [
+            "**ich**",
+            "**werde** — *Ich werde nächste Woche 40.*"
+          ],
+          [
+            "**du**",
+            "**wirst** — *Was? Du wirst schon 30?!*"
+          ],
+          [
+            "**er / es / sie**",
+            "**wird** — *Grosspapa wird am Samstag 75.*"
+          ],
+          [
+            "**wir**",
+            "**werden** — *Wir werden zusammen 65 Jahre alt.*"
+          ],
+          [
+            "**ihr**",
+            "**werdet** — *Wie alt werdet ihr?*"
+          ],
+          [
+            "**sie / Sie**",
+            "**werden** — *Sie werden heute 80, Frau Becker?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Две частые ловушки в werden",
+        "text": "У `du` буква `d` выпадает: **du wirst** (не *wirdst*). У `er / es / sie` в конце нет буквы `t`: **er wird** (не *wirdt*). А во множественном числе `ihr` снова появляется `e`: **ihr werdet**."
+      },
+      "swissNote": {
+        "title": "Apéro, Cervelat и Wienerli на праздниках",
+        "text": "На работе в Швейцарии прощание или день рождения почти всегда отмечают форматом `der Apéro` — лёгким фуршетом с напитками и закусками (*Ich lade Sie alle zum Apéro ein*). На летних праздниках рядом с `Bratwurst` обязательно жарят швейцарскую колбаску `der Cervelat`, а коллег в столовой нередко угощают `Wienerli und Kartoffelsalat` (венскими сосисками с картофельным салатом)."
+      },
+      "examples": [
+        {
+          "de": "Am Donnerstag werde ich 30! Das müssen wir feiern.",
+          "ru": "В четверг мне исполняется 30! Это нужно отметить."
+        },
+        {
+          "de": "Mein Arbeitskollege Urs wird am 21. Mai 49.",
+          "ru": "Моему коллеге Урсу 21 мая исполняется 49."
+        },
+        {
+          "de": "Ich möchte meinen Abschied mit Ihnen feiern und lade Sie alle zum Apéro ein.",
+          "ru": "Я хочу отметить свой уход с Вами и приглашаю всех Вас на аперо."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4b",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Приглашения",
+      "title": "Как написать приглашение и оформить письмо",
+      "body": "Любое приглашение (*die Einladung*) состоит из пяти коротких блоков: обращение, повод, дата и место, просьба ответить и подпись.\n\n## Полезные сочетания слов для приглашения\n• **Организация и празднование**\n  `ein Fest organisieren` (организовать праздник) · `Geburtstag feiern` (праздновать день рождения) · `Gäste einladen` (приглашать гостей)\n• **Письмо, подарки и пожелания**\n  `eine Einladung schreiben` (написать приглашение) · `ein Geschenk kaufen` (купить подарок) · `Glück wünschen` (желать счастья) · `Bescheid geben` (дать знать)",
+      "cards": [
+        {
+          "title": "Друзьям (auf «du»)",
+          "badge": "Неофициально",
+          "lines": [
+            "**Anrede:** Liebe Vanessa / Lieber Paul\nДорогая Ванесса / Дорогой Пауль",
+            "**Grund:** Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.\nВ четверг мне исполняется 30! Приглашаю тебя на свою вечеринку.",
+            "**Wann / Wo:** Samstag, 19. August, ab 19 Uhr, bei mir zu Hause.\nСуббота, 19 августа, с 19 часов, у меня дома.",
+            "**Bitte & Gruss:** Kannst Du kommen? Ich würde mich freuen. Bitte gib Bescheid bis … / Viele Grüsse / Herzliche Grüsse\nСможешь прийти? Я буду рад. Пожалуйста, дай знать до … / С приветом / Сердечный привет"
+          ]
+        },
+        {
+          "title": "Коллегам и официально (auf «Sie»)",
+          "badge": "Официально",
+          "lines": [
+            "**Anrede:** Liebe Mitarbeiterinnen und Mitarbeiter / Liebe Kolleginnen und Kollegen\nУважаемые сотрудницы и сотрудники / Дорогие коллеги",
+            "**Grund:** Ganz herzlich möchten wir Sie zu unserer Weihnachtsfeier einladen.\nОт всей души приглашаем Вас на наш рождественский праздник.",
+            "**Bitte:** Wir freuen uns auf Ihr Kommen. Bitte melden Sie sich bis 1. Dezember an.\nМы будем рады Вашему приходу. Пожалуйста, запишитесь до 1 декабря.",
+            "**Gruss:** Freundliche Grüsse / Herzliche Grüsse\nС дружеским приветом / Сердечный привет"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Ich würde mich freuen и заглавные Du / Dich",
+        "text": "Фраза *Ich würde mich freuen* («Я буду очень рад») — самый естественный способ завершить приглашение. В личных письмах и открытках местоимения `Du`, `Dich`, `Euch` часто пишут с заглавной буквы в знак уважения к другу, хотя строчная запись `du / dich` тоже верна."
+      },
+      "swissNote": {
+        "title": "Оформление писем и E-Mail в Швейцарии",
+        "text": "В Швейцарии после обращения (`Liebe Vanessa`, `Liebe Mitarbeiterinnen und Mitarbeiter`, `Liebe Kolleginnen und Kollegen`) запятую обычно не ставят, а следующий абзац начинают с заглавной буквы. В подписи `Viele Grüsse`, `Herzliche Grüsse`, `Freundliche Grüsse` всегда пишут `ss` вместо `ß` и не ставят ни запятую, ни восклицательный знак."
+      },
+      "examples": [
+        {
+          "de": "Am Mittwoch habe ich Geburtstag und werde 33 Jahre alt! Ich lade Dich zu Kaffee und Kuchen ein.",
+          "ru": "В среду у меня день рождения, и мне исполняется 33 года! Приглашаю тебя на кофе с пирогом."
+        },
+        {
+          "de": "Ganz herzlich möchten wir Sie auch dieses Jahr zu unserer Weihnachtsfeier im Restaurant Lindenhof einladen.",
+          "ru": "От всей души приглашаем Вас и в этом году на наш рождественский праздник в ресторане «Линденхоф»."
+        },
+        {
+          "de": "Wann und wo: am Freitag, 29.3., um 15 Uhr in meinem Büro. Bitte geben Sie bis Mittwoch Bescheid.",
+          "ru": "Когда и где: в пятницу, 29.03, в 15 часов в моём кабинете. Пожалуйста, сообщите до среды."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5a",
+      "variant": "rule",
+      "badge": "Праздники и поздравления",
+      "title": "Главные праздники, символы и поздравления",
+      "body": "У каждого крупного праздника в немецком своя короткая формула поздравления. Глагол `gratulieren` («поздравлять») всегда требует предлога `zu` с *Dativ*: *zur Hochzeit* (`die Hochzeit`), *zum Geburtstag* (`der Geburtstag`).\n\n## Разные традиции в одной группе\n• **Пасха (Ostern)**\n  прячут пасхальные яйца (`Ostereier`) для детей и дарят шоколадных зайцев (`Schokoladenhasen`), которые приносит пасхальный заяц (`der Osterhase`)\n• **Рождество и Новый год (Weihnachten & Silvester)**\n  в Швейцарии Рождество отмечают 25 декабря под ёлкой (`der Christbaum`), а 31 декабря (`Silvester`) запускают салют (`das Feuerwerk`). В России подарки дарят 31 декабря, а Рождество отмечают 7 января.\n• **Ураза-байрам (das Zuckerfest / Şeker Bayramı)**\n  начинается в первый день после месяца Рамадан и длится три дня: ходят в гости к друзьям и родственникам (`Verwandte`), а дети получают подарки и сладости (`Süssigkeiten`).",
+      "table": {
+        "caption": "Праздники, даты и формулы поздравлений",
+        "headers": [
+          "Праздник и символы",
+          "Как поздравить"
+        ],
+        "rows": [
+          [
+            "**Ostern** (весной)\n*die Ostereier, der Osterhase*",
+            "**Frohe Ostern!**\nСчастливой Пасхи!"
+          ],
+          [
+            "**Weihnachten** (25. Dezember)\n*der Christbaum, das Christkind*",
+            "**Schöne Weihnachten!**\nВесёлого Рождества!"
+          ],
+          [
+            "**Silvester / Neujahr** (31.12. / 1.1.)\n*das Feuerwerk*",
+            "**(Ein) Gutes neues Jahr!**\nС Новым годом!"
+          ],
+          [
+            "**die Hochzeit** (свадьба)\n*der Hochzeitstag* (годовщина)",
+            "**Wir gratulieren zur Hochzeit!**\nПоздравляем со свадьбой!"
+          ],
+          [
+            "**der Geburtstag** (день рождения)\n*das Geschenk, die Karte*",
+            "**Alles Gute zum Geburtstag!**\n**Herzlichen Glückwunsch!**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Артикль названий праздников",
+        "text": "В словаре праздники имеют средний род в единственном числе: `das Ostern`, `das Weihnachten`, `das Silvester`, `das Neujahr`. Но в живых предложениях артикль перед ними почти всегда опускают: *Ostern kommt der Osterhase*, *Am 1. Januar ist Neujahr*."
+      },
+      "swissNote": {
+        "title": "Предлог an и швейцарские традиции",
+        "text": "В Швейцарии перед названиями праздников ставят предлог `an`: *an Ostern*, *an Weihnachten*, *an Silvester* (в Германии чаще *zu Ostern / zu Weihnachten*). 6 декабря к детям приходят `der Samichlaus` (Святой Николай) и его спутник `der Schmutzli`. Подарки на Рождество приносит `das Christkind`, а ёлку называют `der Christbaum`. На пасхальный завтрак едят сладкий `Osterkuchen` и плетёный хлеб `der Zopf`, а затем играют в `Eiertütsche` — стукаются варёными яйцами, пока не останется одно целое."
+      },
+      "examples": [
+        {
+          "de": "An Weihnachten bekommen alle Geschenke. Schöne Weihnachten!",
+          "ru": "На Рождество все получают подарки. Весёлого Рождества!"
+        },
+        {
+          "de": "An Ostern gibt es Ostereier, Osterkuchen und Zopf. Frohe Ostern!",
+          "ru": "На Пасху бывают пасхальные яйца, пасхальный пирог и цопф. Счастливой Пасхи!"
+        },
+        {
+          "de": "Am 24. August sind Maria und Urs zehn Jahre verheiratet. Herzlichen Glückwunsch!",
+          "ru": "24 августа исполняется десять лет свадьбы Марии и Урса. Сердечные поздравления!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5b",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Афиши и Müesli",
+      "title": "Как читать афиши мероприятий и швейцарские слова",
+      "body": "На городских афишах, сайтах и информационных листках в Швейцарии (*Veranstaltungshinweise*) важные данные всегда вынесены в короткие строки: тема, дата, место и условия записи.\n\n## Что искать на объявлении в первую очередь\n• **Формат и тема**\n  `Art` (вид: *Infoveranstaltung*, *Messe*) · `Thema` (тема: *Hochzeit*, *Arbeitssuche*)\n• **Время и место**\n  `Termin` (дата и время) · `Öffnungszeiten` (часы работы) · `Ort` (место) · `Abfahrt` (отправление автобуса)\n• **Запись и организатор**\n  `Anmeldung: keine Anmeldung nötig` (запись не нужна) · `Veranstalter` (организатор) · `Inhalt` (содержание) · `Kontakt` (телефон и E-Mail)",
+      "cards": [
+        {
+          "title": "Мероприятия и карьера в Швейцарии",
+          "badge": "Fokus Beruf",
+          "lines": [
+            "**BIZ (Berufsinformationszentrum)**\nБесплатный центр профориентации (помогает выбрать профессию и написать *Bewerbung*).",
+            "**Lernende & Berufsbildner / Berufsbildnerin**\nУченики на дуальном обучении (*Lehrberufe*) и их наставники в компаниях.",
+            "**Coiffeuse / Coiffeur**\nПарикмахер (в Швейцарии используют французское слово вместо *Friseur*).",
+            "**die Autogarage**\nАвтосервис, автомастерская (*Ihr Auto hat ein Problem? Fahren Sie in die Autogarage.*)."
+          ]
+        },
+        {
+          "title": "Швейцарские слова, которые легко спутать",
+          "badge": "Словарь CH",
+          "lines": [
+            "**das Müesli** vs **das «Müsli»**\n`Müesli` (через `ue`) — каша мюсли; диалектное `Müsli` (через `ü`) — маленькая мышка.",
+            "**Juhui!**\nРадостное «Ура!» (*Juhui! Italien!* · *Juhui! Fertig mit A1!*).",
+            "**der Flohmarkt / die Sommerparty**\nБарахолка (`Kinderflohmarkt`) и летняя вечеринка у озера (*Tickets: 20 Franken*)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Почему в Швейцарии пишут Müesli, а не Müsli",
+        "text": "Слово *Birchermüesli* придумали в Цюрихе. В швейцарском немецком `Müsli` с умлаутом `ü` означает «мышка» (*kleine Maus*), поэтому завтрак из овсянки с фруктами всегда пишут через `ue`: `das Müesli`."
+      },
+      "examples": [
+        {
+          "de": "Infoveranstaltung im BIZ Olten: Thema Arbeitssuche, 18. Mai, 17–19 Uhr, keine Anmeldung nötig.",
+          "ru": "Информационная встреча в центре BIZ Ольтен: тема поиска работы, 18 мая, 17–19 часов, запись не нужна."
+        },
+        {
+          "de": "Yvonne Hefti ist Coiffeuse von Beruf und besucht die Hochzeitsmesse in Bern.",
+          "ru": "Ивонн Хефти по профессии парикмахер и идёт на свадебную выставку в Берне."
+        },
+        {
+          "de": "Juhui! Der A1-Deutschkurs ist fertig — bald geht es mit A2 weiter!",
+          "ru": "Ура! Курс немецкого A1 завершён — скоро двигаемся дальше к A2!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-6a",
+      "variant": "tip",
+      "badge": "Итог · Чек-лист",
+      "title": "Пять частых ошибок перед проверкой",
+      "body": "Короткая проверка пяти мест, где чаще всего путаются в этой теме.\n\n## На что смотреть\n• **Окончания дат (Ordinalzahlen)**\n  `1.–19.` → `-te / -ten`, с `20.` → `-ste / -sten`. Особые формы: `erste`, `dritte`, `siebte`, `achte`. Без предлога без `-n` (*Der elfte März*), после `am` и `vom … bis am` с `-n` (*am siebten Mai*, *am einunddreissigsten Juli*).\n• **Местоимения в Akkusativ и род слова**\n  меняются `mich, dich, ihn, uns, euch`; выбирай `ihn / es / sie` по немецкому артиклю (`der Laptop → ihn`, `das Velo → es`, `die Bluse → sie`), а после `für` всегда ставь *Akkusativ*.\n• **Запятая и порядок слов после denn**\n  `denn` стоит на позиции 0 и не уводит глагол в конец: *Galina braucht ein Kleid, denn sie geht an eine Hochzeit* · *…, denn in einer Stunde ist ihr Flug*.\n• **Спряжение werden и приставка einladen**\n  `du wirst` (без `d`), `er/es/sie wird` (без `-t`), `ihr werdet`. Глагол `einladen` отделяет `ein` в конец и требует `zu + Dativ`: *Ich lade dich zur Party / zum Geburtstag ein*.\n• **Праздники и формулы поздравлений**\n  `gratulieren zu + Dativ` (*zur Hochzeit*, *zum Geburtstag*), `Herzlichen Glückwunsch!` (в *Akkusativ*), `Bescheid geben` (глагол `geben`).",
+      "swissNote": {
+        "title": "Швейцарские маркеры урока",
+        "text": "`bis am` + дата · `an Ostern / an Weihnachten / an Silvester / an der Fasnacht / an eine Hochzeit` · `ss` вместо `ß` (*dreissigste, Grüsse, Süssigkeiten*) · письмо без запятой после обращения и без знаков после `Freundliche Grüsse` · `Finken`, `Grosspapi`, `Apéro`, `Cervelat`, `Samichlaus`, `Christkind`, `Christbaum`, `Zopf`, `Eiertütsche`, `Müesli`, `Juhui!`, `Coiffeuse`, `Autogarage`, `BIZ`."
+      },
+      "examples": [
+        {
+          "de": "Am elften März werde ich 35 und lade euch alle herzlich zu meiner Feier ein.",
+          "ru": "Одиннадцатого марта мне исполняется 35, и я сердечно приглашаю вас всех на свой праздник."
+        },
+        {
+          "de": "Leider kann ich nicht an deine Party kommen, denn vom ersten bis am siebten Mai bin ich in den Ferien.",
+          "ru": "К сожалению, я не смогу прийти на твою вечеринку, потому что с первого по седьмое мая я в отпуске."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 главных конструкций Лекции 14",
+    "intro": "Опорные фразы по всем темам урока.",
+    "items": [
+      {
+        "de": "Wann hast du Geburtstag? — Ich habe am 13. März Geburtstag.",
+        "ru": "Когда у тебя день рождения? — У меня день рождения 13 марта."
+      },
+      {
+        "de": "Vom ersten bis am siebten Mai habe ich Ferien.",
+        "ru": "С первого по седьмое мая у меня отпуск."
+      },
+      {
+        "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+        "ru": "Я тебя очень люблю, дедушка! — И я тебя тоже."
+      },
+      {
+        "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "ru": "Мой ноутбук сломался. Можешь его, пожалуйста, починить?"
+      },
+      {
+        "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+        "ru": "Сегодня мы отмечаем прощание, потому что на следующей неделе курс немецкого заканчивается."
+      },
+      {
+        "de": "Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn ich habe Nachtschicht.",
+        "ru": "Большое спасибо за приглашение. К сожалению, я не могу прийти, потому что у меня ночная смена."
+      },
+      {
+        "de": "Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.",
+        "ru": "В четверг мне исполняется 30! Приглашаю тебя на свою вечеринку."
+      },
+      {
+        "de": "Ich lade Sie alle zum Apéro ein. Bitte geben Sie bis Mittwoch Bescheid.",
+        "ru": "Я приглашаю всех Вас на аперо. Пожалуйста, сообщите до среды."
+      },
+      {
+        "de": "Alles Gute zum Geburtstag! Ich wünsche dir viel Glück und vor allem Gesundheit.",
+        "ru": "С днём рождения! Желаю тебе много счастья и прежде всего здоровья."
+      },
+      {
+        "de": "Frohe Ostern! / Schöne Weihnachten! / Ein gutes neues Jahr! / Wir gratulieren zur Hochzeit!",
+        "ru": "Счастливой Пасхи! / Весёлого Рождества! / С Новым годом! / Поздравляем со свадьбой!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Порядковые числа, даты и месяцы",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, дни рождения и Fasnacht",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Местоимения в Akkusativ и просьбы",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, предлог für и помощь",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Союз denn, ответы и интонация",
+      "subtitle": "Причина на позиции 0, согласие, вежливый отказ и мелодия фразы",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Глагол werden и приглашения",
+      "subtitle": "Спряжение werden, einladen zu + Dativ, Apéro и письма в Швейцарии",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Праздники, традиции и афиши CH",
+      "subtitle": "Ostern, Weihnachten, Silvester, Samichlaus, BIZ и Müesli",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Итог",
+      "title": "Пять частых ошибок",
+      "subtitle": "Проверка дат, местоимений, союза denn, werden и приглашений",
+      "minutes": 5,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l14-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Порядковые числа",
+      "type": "choice",
+      "promptRu": "Выбери правильную дату для 7 мая в вопросе «Когда?»:",
+      "contextDe": "___ Mai muss Bruno zum Zahnarzt.",
+      "options": [
+        "Am siebten",
+        "Am siebente",
+        "Der siebte",
+        "Am siebsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Число `7.` — исключение (`siebt-`), относится к диапазону `1.–19.` (`-te`), а после предлога `am` в *Dativ* добавляется `-n`: **Am siebten Mai**."
+    },
+    {
+      "id": "l14-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Даты и периоды",
+      "type": "cloze",
+      "promptRu": "Вставь нужные формы порядковых чисел для «30.» и «1.»:",
+      "parts": [
+        "Am ",
+        " November reist Lara ab. Vom ",
+        " bis am siebten Mai hat Bruno frei."
+      ],
+      "bank": [
+        "dreissigsten",
+        "dreissigste",
+        "ersten",
+        "erste",
+        "dreissigten"
+      ],
+      "answers": [
+        "dreissigsten",
+        "ersten"
+      ],
+      "translationRu": "Тридцатого ноября Лара уезжает. С первого по седьмое мая у Бруно выходные.",
+      "explanationRu": "С 20 используется окончание `-ste`, после `am` — `-sten` (**dreissigsten**, через `ss`). Для 1-го числа особая основа `erst-`, после `vom` — **ersten**."
+    },
+    {
+      "id": "l14-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Месяцы и предлоги",
+      "type": "match",
+      "promptRu": "Соедини ситуацию с правильной немецкой фразой:",
+      "pairs": [
+        {
+          "left": "в августе (только месяц)",
+          "right": "im August"
+        },
+        {
+          "left": "13 марта (число и месяц)",
+          "right": "am 13. März"
+        },
+        {
+          "left": "на карнавале в Базеле",
+          "right": "an der Fasnacht"
+        },
+        {
+          "left": "до 28 февраля (по-швейцарски)",
+          "right": "bis am 28. Februar"
+        }
+      ],
+      "explanationRu": "С одним месяцем ставят `im`, с конкретной датой — `am`, а в Швейцарии для конечной даты говорят `bis am` и `an der Fasnacht`."
+    },
+    {
+      "id": "l14-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Фраза с датой",
+      "type": "builder",
+      "promptRu": "Собери предложение: «Пятнадцатого января Тим выходит на работу»:",
+      "translationRu": "Пятнадцатого января Тим начинает работу.",
+      "correctTokens": [
+        "Am",
+        "fünfzehnten",
+        "Januar",
+        "fängt",
+        "Tim",
+        "mit",
+        "der",
+        "Arbeit",
+        "an"
+      ],
+      "distractors": [
+        "fünfzehnte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Tim",
+          "fängt",
+          "am",
+          "fünfzehnten",
+          "Januar",
+          "mit",
+          "der",
+          "Arbeit",
+          "an"
+        ]
+      ],
+      "explanationRu": "Дата `Am fünfzehnten Januar` занимает 1-е место, спрягаемый глагол **fängt** стоит на 2-м месте, а отделяемая приставка **an** — в конце."
+    },
+    {
+      "id": "l14-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Местоимения и für",
+      "type": "cloze",
+      "promptRu": "Вставь правильные местоимения в Akkusativ (для меня / для нас):",
+      "parts": [
+        "Für ",
+        " gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für ",
+        "."
+      ],
+      "bank": [
+        "mich",
+        "ich",
+        "uns",
+        "wir",
+        "dich"
+      ],
+      "answers": [
+        "mich",
+        "uns"
+      ],
+      "translationRu": "Для меня ты теперь член семьи. Ты для нас как вторая дочь.",
+      "explanationRu": "Предлог `für` всегда требует *Akkusativ*: `ich` → **mich**, `wir` → **uns**."
+    },
+    {
+      "id": "l14-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Akkusativ в диалоге",
+      "type": "choice",
+      "promptRu": "Выбери верную форму вежливого обращения к госпоже Шубигер:",
+      "contextDe": "Entschuldigung, Frau Schubiger, kann ich ___ etwas fragen?",
+      "options": [
+        "Sie",
+        "euch",
+        "dich",
+        "ihr"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Глагол `fragen` требует *Akkusativ*. Вежливое `Sie` (Вы) в *Akkusativ* сохраняет форму **Sie** и всегда пишется с заглавной буквы."
+    },
+    {
+      "id": "l14-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Замена предмета",
+      "type": "cloze",
+      "promptRu": "Замени выделенные предметы местоимениями в Akkusativ (`der Wein`, `das Dessert`, `die Küche`):",
+      "parts": [
+        "Ich muss noch den Wein holen. — Ich habe ",
+        " schon geholt. Und das Dessert? — Ich habe ",
+        " schon gemacht. Und die Küche? — Ich habe ",
+        " schon geputzt."
+      ],
+      "bank": [
+        "ihn",
+        "es",
+        "sie",
+        "er",
+        "mich"
+      ],
+      "answers": [
+        "ihn",
+        "es",
+        "sie"
+      ],
+      "translationRu": "Мне ещё надо принести вино. — Я его уже принёс. А десерт? — Я его уже сделал. А кухню? — Я её уже убрал.",
+      "explanationRu": "Ориентируйся на артикль: `der Wein` → **ihn**, `das Dessert` → **es**, `die Küche` → **sie**."
+    },
+    {
+      "id": "l14-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Просьба о помощи",
+      "type": "dialogue",
+      "situationRu": "У тебя сломался ноутбук (`der Laptop`). Попроси друга помочь.",
+      "speakerName": "Тим",
+      "speakerLineDe": "Was ist los? Brauchst du Hilfe?",
+      "speakerLineRu": "Что случилось? Тебе нужна помощь?",
+      "options": [
+        "Ja, mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du er bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du sie bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du es bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Слово `der Laptop` мужского рода, поэтому в *Akkusativ* его заменяет **ihn**, а глагол «починить» — `reparieren`."
+    },
+    {
+      "id": "l14-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Порядок слов с denn",
+      "type": "choice",
+      "promptRu": "Выбери грамматически правильное продолжение фразы после союза denn:",
+      "contextDe": "Alina gibt das Gepäck ab, ___",
+      "options": [
+        "denn in einer Stunde ist ihr Flug.",
+        "denn in einer Stunde ihr Flug ist.",
+        "denn ist ihr Flug in einer Stunde.",
+        "denn ihr Flug in einer Stunde ist."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Союз `denn` стоит на позиции 0. На 1-м месте здесь время `in einer Stunde`, поэтому глагол **ist** обязательно идёт на 2-м месте."
+    },
+    {
+      "id": "l14-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Соедини причину",
+      "type": "match",
+      "promptRu": "Подбери логичную причину с союзом denn к каждому предложению:",
+      "pairs": [
+        {
+          "left": "Herr Blatter kauft das Auto nicht,",
+          "right": "denn er hat nicht genug Geld."
+        },
+        {
+          "left": "Frau Nehm putzt die Wohnung,",
+          "right": "denn heute Abend kommen Freunde."
+        },
+        {
+          "left": "Meine Grossmutter fährt viel Velo,",
+          "right": "denn sie hat keinen Führerausweis."
+        },
+        {
+          "left": "Stefan nimmt gern das Tram,",
+          "right": "denn ein Trambillett kostet nicht viel."
+        }
+      ],
+      "explanationRu": "В каждом варианте после запятой и `denn` (позиция 0) глагол стоит строго на 2-м месте (`hat`, `kommen`, `hat`, `kostet`)."
+    },
+    {
+      "id": "l14-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Вежливый отказ",
+      "type": "dialogue",
+      "situationRu": "Лара и Тим зовут тебя на прощальную вечеринку в пятницу, но у тебя ночная смена.",
+      "speakerName": "Лара и Тим",
+      "speakerLineDe": "Wir feiern am Freitag ab 18.30 Uhr Abschied in der Park-Bar. Kommst du?",
+      "speakerLineRu": "Мы празднуем прощание в пятницу с 18:30 в Парк-баре. Ты придёшь?",
+      "options": [
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag habe ich Nachtschicht.",
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag ich habe Nachtschicht.",
+        "Nein, ich habe keine Lust. Tschüss!",
+        "Super Idee, ich komme gern, denn ich habe Nachtschicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В вежливом отказе сначала благодарят за приглашение, а затем называют причину с `denn`, сохраняя глагол **habe** на 2-м месте."
+    },
+    {
+      "id": "l14-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Собери причину с denn",
+      "type": "builder",
+      "promptRu": "Дострой причину после «Wir feiern heute Abschied, …»:",
+      "translationRu": "… потому что на следующей неделе курс немецкого заканчивается.",
+      "correctTokens": [
+        "denn",
+        "nächste",
+        "Woche",
+        "ist",
+        "der",
+        "Deutschkurs",
+        "fertig"
+      ],
+      "distractors": [
+        "sind",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "der",
+          "Deutschkurs",
+          "ist",
+          "nächste",
+          "Woche",
+          "fertig"
+        ]
+      ],
+      "explanationRu": "После `denn` на 1-м месте стоит `nächste Woche`, глагол **ist** — на 2-м месте, а `fertig` замыкает предложение."
+    },
+    {
+      "id": "l14-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Глагол werden",
+      "type": "cloze",
+      "promptRu": "Вставь правильные формы глагола werden для `du`, `er` и `ihr`:",
+      "parts": [
+        "Was? Du ",
+        " schon 30?! Mein Kollege Urs ",
+        " am 21. Mai 49. Und wie alt ",
+        " ihr?"
+      ],
+      "bank": [
+        "wirst",
+        "wird",
+        "werdet",
+        "wirdst",
+        "wirdt",
+        "werden"
+      ],
+      "answers": [
+        "wirst",
+        "wird",
+        "werdet"
+      ],
+      "translationRu": "Что? Тебе уже исполняется 30?! Моему коллеге Урсу 21 мая исполняется 49. А сколько исполняется вам?",
+      "explanationRu": "У глагола `werden` меняется гласная в 2-м и 3-м лице: `du` → **wirst** (без `d`), `er` → **wird** (без `-t`), а для `ihr` — **werdet**."
+    },
+    {
+      "id": "l14-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Приглашение с einladen",
+      "type": "builder",
+      "promptRu": "Собери фразу: «Я приглашаю тебя на свою вечеринку»:",
+      "translationRu": "Я приглашаю тебя на свою вечеринку.",
+      "correctTokens": [
+        "Ich",
+        "lade",
+        "dich",
+        "zu",
+        "meiner",
+        "Party",
+        "ein"
+      ],
+      "distractors": [
+        "einlade",
+        "meinem"
+      ],
+      "explanationRu": "Глагол `einladen` отделяет приставку **ein** в конец, `dich` стоит в *Akkusativ*, а после `zu` идёт *Dativ* женского рода: **zu meiner Party**."
+    },
+    {
+      "id": "l14-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Устойчивые сочетания",
+      "type": "match",
+      "promptRu": "Соедини существительное с правильным глаголом для темы праздников:",
+      "pairs": [
+        {
+          "left": "ein Fest",
+          "right": "organisieren"
+        },
+        {
+          "left": "Bescheid",
+          "right": "geben"
+        },
+        {
+          "left": "Gäste",
+          "right": "einladen"
+        },
+        {
+          "left": "viel Glück",
+          "right": "wünschen"
+        }
+      ],
+      "explanationRu": "Устойчивые пары урока: `ein Fest organisieren`, `Bescheid geben`, `Gäste einladen`, `Glück wünschen`."
+    },
+    {
+      "id": "l14-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Письмо в Швейцарии",
+      "type": "choice",
+      "promptRu": "Как правильно оформить подпись в деловом приглашении в Швейцарии?",
+      "allowEszettInDistractors": true,
+      "options": [
+        "Freundliche Grüsse",
+        "Freundliche Grüße,",
+        "Freundliche Grüsse!",
+        "Freundliche Grüße!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии всегда пишут `ss` вместо `ß` (**Grüsse**) и не ставят ни запятую, ни восклицательный знак после подписи."
+    },
+    {
+      "id": "l14-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Поздравления к праздникам",
+      "type": "match",
+      "promptRu": "Подбери правильное поздравление к каждому поводу:",
+      "pairs": [
+        {
+          "left": "Пасха (Ostern)",
+          "right": "Frohe Ostern!"
+        },
+        {
+          "left": "Рождество (Weihnachten)",
+          "right": "Schöne Weihnachten!"
+        },
+        {
+          "left": "Новый год (Neujahr)",
+          "right": "Ein gutes neues Jahr!"
+        },
+        {
+          "left": "Свадьба (Hochzeit)",
+          "right": "Wir gratulieren zur Hochzeit!"
+        }
+      ],
+      "explanationRu": "Для свадьбы используют `gratulieren zu + Dativ` (`zur Hochzeit`), для Пасхи — `Frohe Ostern!`, для Рождества — `Schöne Weihnachten!`, для Нового года — `Ein gutes neues Jahr!`."
+    },
+    {
+      "id": "l14-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Швейцарские традиции",
+      "type": "choice",
+      "promptRu": "Кто в Швейцарии приходит к детям 6 декабря и кто приносит подарки на Рождество?",
+      "options": [
+        "6 декабря — der Samichlaus und der Schmutzli, на Рождество — das Christkind",
+        "6 декабря — der Osterhase, на Рождество — der Samichlaus",
+        "6 декабря — das Christkind, на Рождество — der Schmutzli",
+        "6 декабря — der Christbaum, на Рождество — der Osterhase"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "6 декабря приходят **der Samichlaus und der Schmutzli**, а подарки `an Weihnachten` в Швейцарии приносит **das Christkind**."
+    },
+    {
+      "id": "l14-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Афиши и слова CH",
+      "type": "choice",
+      "promptRu": "Что означает в швейцарском объявлении строка «Anmeldung: keine Anmeldung nötig»?",
+      "contextDe": "Infoveranstaltung im BIZ Olten · Thema: Arbeitssuche · Anmeldung: keine Anmeldung nötig",
+      "options": [
+        "Предварительная запись не нужна — можно просто прийти",
+        "Регистрация обязательна по телефону за неделю",
+        "Мероприятие отменили, записи больше нет",
+        "Вход платный — 20 франков при регистрации"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`keine Anmeldung nötig` означает «регистрация не требуется». А `BIZ` — это швейцарский центр профориентации (*Berufsinformationszentrum*)."
+    },
+    {
+      "id": "l14-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Разговор на вечеринке",
+      "type": "dialogue",
+      "situationRu": "Коллега рассказывает, что в субботу выходит замуж, а ещё спрашивает, что значит «Müesli».",
+      "speakerName": "Мария",
+      "speakerLineDe": "Am Samstag heiraten Urs und ich! Kommst du auch an unsere Hochzeit?",
+      "speakerLineRu": "В субботу мы с Урсом женимся! Ты тоже придёшь на нашу свадьбу?",
+      "options": [
+        "Oh, wunderbar! Herzlichen Glückwunsch! Ich komme sehr gern!",
+        "Frohe Ostern! Ich habe leider Nachtschicht.",
+        "Gute Besserung! Viel Glück beim Zahnarzt.",
+        "Schöne Weihnachten! Ich lade euch zum Apéro ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На новость о свадьбе естественно ответить **Herzlichen Glückwunsch!** («Сердечно поздравляю!») и поблагодарить согласием **Ich komme sehr gern!**."
+    },
+    {
+      "id": "l14-s6-01",
+      "stepId": "step-6",
+      "topic": "Итог · Даты и числа",
+      "type": "cloze",
+      "promptRu": "Впиши правильные формы дат (`31.` после `am` и `11.` в Nominativ):",
+      "parts": [
+        "Wann fährst du nach Lugano? — Am ",
+        " Juli. Welches Datum ist heute? — Der ",
+        " März."
+      ],
+      "bank": [
+        "einunddreissigsten",
+        "einunddreissigste",
+        "elfte",
+        "elften",
+        "einunddreissigten"
+      ],
+      "answers": [
+        "einunddreissigsten",
+        "elfte"
+      ],
+      "translationRu": "Когда ты едешь в Лугано? — Тридцать первого июля. Какое сегодня число? — Одиннадцатое марта.",
+      "explanationRu": "После `am` в *Dativ* нужно `-sten` (**einunddreissigsten**, через `ss`), а после `Der` в *Nominativ* — короткое `-te` (**elfte**)."
+    },
+    {
+      "id": "l14-s6-02",
+      "stepId": "step-6",
+      "topic": "Итог · Местоимения в сообщении",
+      "type": "cloze",
+      "promptRu": "Заполни сообщение Сони к Лео правильными местоимениями в Akkusativ:",
+      "parts": [
+        "Hoi Leo! Kannst du ",
+        " später abholen? Mein Velo ist kaputt. Vielleicht kannst du ",
+        " reparieren. Sonja"
+      ],
+      "bank": [
+        "mich",
+        "es",
+        "ihn",
+        "ich",
+        "sie"
+      ],
+      "answers": [
+        "mich",
+        "es"
+      ],
+      "translationRu": "Привет, Лео! Сможешь забрать меня позже? Мой велосипед сломался. Может, сможешь его починить. Соня",
+      "explanationRu": "После `abholen` «меня» — **mich** (*Akkusativ*). Велосипед в Швейцарии среднего рода (`das Velo`), поэтому «его» — **es**."
+    },
+    {
+      "id": "l14-s6-03",
+      "stepId": "step-6",
+      "topic": "Итог · Союз denn",
+      "type": "builder",
+      "promptRu": "Дострой причину после «Galina braucht ein Kleid, …»:",
+      "translationRu": "… потому что она идёт на свадьбу.",
+      "correctTokens": [
+        "denn",
+        "sie",
+        "geht",
+        "an",
+        "eine",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "gehen",
+        "einer"
+      ],
+      "explanationRu": "После `denn` (позиция 0) идёт обычный порядок слов: `sie` (1) + **geht** (2). В Швейцарии на свадьбу идут с `an + Akkusativ`: **an eine Hochzeit**."
+    },
+    {
+      "id": "l14-s6-04",
+      "stepId": "step-6",
+      "topic": "Итог · Приглашение и werden",
+      "type": "choice",
+      "promptRu": "В какой фразе приглашения нет ни одной ошибки в `werden`, `einladen` и дате?",
+      "options": [
+        "Am 3. März werde ich 33 und lade euch herzlich zu meiner Feier ein.",
+        "Am 3. März wird ich 33 und einlade euch herzlich zu meine Feier.",
+        "Im 3. März werde ich 33 und lade ihr herzlich zur Feier ein.",
+        "Am 3. März werdet ich 33 und lade euch herzlich zu meinem Feier ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "С датой ставят `Am`, с `ich` глагол `werden` имеет форму **werde**, `euch` стоит в *Akkusativ*, после `zu` — *Dativ* (`zu meiner Feier`), а приставка **ein** уходит в конец."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-14-a",
+      "badge": "Раздел A",
+      "title": "Даты, порядковые числа и месяцы",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, времена года и Fasnacht",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-14-b",
+      "badge": "Раздел B",
+      "title": "Местоимения в Akkusativ и просьбы",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, предлог für и помощь",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-14-c",
+      "badge": "Раздел C",
+      "title": "Союз denn, ответы и интонация",
+      "subtitle": "Причина на позиции 0, согласие, отказ и мелодия фразы",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-14-d",
+      "badge": "Раздел D",
+      "title": "Глагол werden и приглашения",
+      "subtitle": "Спряжение werden, einladen zu + Dativ, Apéro и письма в Швейцарии",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-14-e",
+      "badge": "Раздел E и итог",
+      "title": "Праздники, афиши и итоговый микс",
+      "subtitle": "Ostern, Weihnachten, Silvester, традиции CH, BIZ, Müesli и тест",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l14-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Порядковые числа",
+      "type": "choice",
+      "promptRu": "Как правильно сказать «восьмого мая» по-немецки?",
+      "contextDe": "___ Mai kauft Bruno Blumen für Julia.",
+      "options": [
+        "Am achten",
+        "Am achtte",
+        "Am achtten",
+        "Der achte"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У числа `8.` пишется только одна буква `t` (`acht-` + `-e/-en`). После `am` нужен *Dativ*: **Am achten Mai**."
+    },
+    {
+      "id": "l14-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · bis am + дата",
+      "type": "choice",
+      "promptRu": "Выбери правильную швейцарскую форму для «до третьего октября»:",
+      "contextDe": "Hast du noch Ferien? — Ja, noch bis am ___ Oktober.",
+      "options": [
+        "dritten",
+        "dritte",
+        "dreiten",
+        "drittsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Число `3.` имеет особую основу `dritt-`, а после `bis am` в *Dativ* добавляется `-en`: **bis am dritten Oktober**."
+    },
+    {
+      "id": "l14-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Дата в Nominativ",
+      "type": "cloze",
+      "promptRu": "Запиши даты словами в Nominativ (`23.08.` и `20.04.`):",
+      "parts": [
+        "23.08. — der ",
+        " August. 20.04. — der ",
+        " April."
+      ],
+      "bank": [
+        "dreiundzwanzigste",
+        "dreiundzwanzigsten",
+        "zwanzigste",
+        "zwanzigsten",
+        "zwanzigte"
+      ],
+      "answers": [
+        "dreiundzwanzigste",
+        "zwanzigste"
+      ],
+      "translationRu": "23.08 — двадцать третье августа. 20.04 — двадцатое апреля.",
+      "explanationRu": "С 20 используется окончание `-ste`. После артикля `der` в *Nominativ* буква `-n` не добавляется: **der dreiundzwanzigste**, **der zwanzigste**."
+    },
+    {
+      "id": "l14-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Времена года и месяцы",
+      "type": "match",
+      "promptRu": "Соедини время года с его месяцами:",
+      "pairs": [
+        {
+          "left": "der Frühling (весна)",
+          "right": "März, April, Mai"
+        },
+        {
+          "left": "der Sommer (лето)",
+          "right": "Juni, Juli, August"
+        },
+        {
+          "left": "der Herbst (осень)",
+          "right": "September, Oktober, November"
+        },
+        {
+          "left": "der Winter (зима)",
+          "right": "Dezember, Januar, Februar"
+        }
+      ],
+      "explanationRu": "Все месяцы и времена года — мужского рода (`der`) и употребляются с предлогом `im`: `im Frühling`, `im März`."
+    },
+    {
+      "id": "l14-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · День рождения",
+      "type": "builder",
+      "promptRu": "Собери предложение: «У меня день рождения четвёртого января»:",
+      "translationRu": "У меня день рождения четвёртого января.",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "am",
+        "vierten",
+        "Januar",
+        "Geburtstag"
+      ],
+      "distractors": [
+        "vierte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Am",
+          "vierten",
+          "Januar",
+          "habe",
+          "ich",
+          "Geburtstag"
+        ]
+      ],
+      "explanationRu": "Конструкция «иметь день рождения»: `Ich habe am … Geburtstag`. Число `4.` после `am` получает `-ten`: **am vierten Januar**."
+    },
+    {
+      "id": "l14-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · im или am с geboren",
+      "type": "choice",
+      "promptRu": "Выбери правильную пару предлогов для месяца и конкретной даты:",
+      "contextDe": "Ich bin ___ September geboren, und meine Schwester ist ___ 19. Januar geboren.",
+      "options": [
+        "im / am",
+        "am / im",
+        "am / am",
+        "in / an"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Перед названием месяца без числа всегда стоит **im** (`im September`), а перед конкретным числом — **am** (`am 19. Januar`)."
+    },
+    {
+      "id": "l14-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Календарь Бруно",
+      "type": "cloze",
+      "promptRu": "Заполни календарь Бруно правильными формами дат (`2.`, `3.`, `10.`):",
+      "parts": [
+        "Vom ",
+        " bis am ",
+        " Mai besucht Bruno Tante Eva in Lugano. Am ",
+        " Mai spielt er Fussball."
+      ],
+      "bank": [
+        "zweiten",
+        "dritten",
+        "zehnten",
+        "zweite",
+        "dritte",
+        "zehnte"
+      ],
+      "answers": [
+        "zweiten",
+        "dritten",
+        "zehnten"
+      ],
+      "translationRu": "Со второго по третье мая Бруно навещает тётю Еву в Лугано. Десятого мая он играет в футбол.",
+      "explanationRu": "После `vom`, `bis am` и `am` порядковые числа стоят в *Dativ* с окончанием `-n`: **zweiten**, **dritten**, **zehnten**."
+    },
+    {
+      "id": "l14-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Вопрос о дне рождения",
+      "type": "dialogue",
+      "situationRu": "Одногруппник на курсе немецкого спрашивает, когда у тебя день рождения.",
+      "speakerName": "Павел",
+      "speakerLineDe": "Wann hast du Geburtstag?",
+      "speakerLineRu": "Когда у тебя день рождения?",
+      "options": [
+        "Am 13. März. Und du?",
+        "Im 13. März. Und du?",
+        "Der 13. März. Und du?",
+        "Bis 13. März. Und du?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На вопрос `Wann?` с конкретной датой отвечают через `Am + дата`: **Am 13. März** (*am dreizehnten März*)."
+    },
+    {
+      "id": "l14-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Орфография CH",
+      "type": "choice",
+      "promptRu": "Выбери правильное швейцарское написание даты «30 ноября»:",
+      "allowEszettInDistractors": true,
+      "options": [
+        "am dreissigsten November",
+        "am dreißigsten November",
+        "am dreissigten November",
+        "am dreißigten November"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии всегда пишут `ss` вместо `ß`, а для чисел от 20 нужно окончание `-sten`: **am dreissigsten November**."
+    },
+    {
+      "id": "l14-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Раздел A · Праздники в календаре",
+      "type": "choice",
+      "promptRu": "Какой праздник в Люцерне и Базеле называют «пятым временем года» (*die fünfte Jahreszeit*)?",
+      "options": [
+        "die Fasnacht",
+        "der Valentinstag",
+        "der erste Mai",
+        "der Geburtstag"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**die Fasnacht** (пишется без `t` после `s`) — знаменитый швейцарский зимний карнавал, который называют *die fünfte Jahreszeit*."
+    },
+    {
+      "id": "l14-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Akkusativ для ihr",
+      "type": "choice",
+      "promptRu": "Карин пишет родителям в чат. Какое местоимение нужно на месте пропуска?",
+      "contextDe": "Hallo Mama, hallo Papa, ich besuche ___ am Sonntag. Okay?",
+      "options": [
+        "euch",
+        "ihr",
+        "uns",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Глагол `besuchen` требует *Akkusativ*. Обращение к родителям — на «вы» (`ihr`), в *Akkusativ* это **euch**."
+    },
+    {
+      "id": "l14-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Замена в диалоге",
+      "type": "cloze",
+      "promptRu": "Вставь нужные местоимения в Akkusativ (`der Film` → его; `du` → тебя):",
+      "parts": [
+        "Den Film musst du sehen, der ist super. Ich habe ",
+        " schon zweimal gesehen. — Ja, klar. Ich hole ",
+        " um 19 Uhr ab."
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "es",
+        "du",
+        "er"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "Тебе надо посмотреть этот фильм, он супер. Я его уже два раза видел. — Да, конечно. Я заберу тебя в 19 часов.",
+      "explanationRu": "`der Film` (мужской род) в *Akkusativ* заменяется на **ihn**, а `du` после глагола `abholen` превращается в **dich**."
+    },
+    {
+      "id": "l14-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Глагол mitnehmen",
+      "type": "choice",
+      "promptRu": "Выбери правильное местоимение в вопросе «Возьмёшь меня с собой?»:",
+      "contextDe": "Ich fahre später in die Stadt. — Wunderbar! Nimmst du ___ mit?",
+      "options": [
+        "mich",
+        "ich",
+        "dich",
+        "uns"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Глагол `mitnehmen` требует *Akkusativ* (кого?): `ich` → **mich** (*Nimmst du mich mit?*)."
+    },
+    {
+      "id": "l14-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Приглашение друзьям",
+      "type": "cloze",
+      "promptRu": "Заполни приглашение к Али и Золтану (`ihr` → вас; `eure Familien` → их):",
+      "parts": [
+        "Hallo Ali, hallo Zoltán, ich lade ",
+        " herzlich zu meinem Geburtstag ein. Bringt auch eure Familien mit. Ich möchte ",
+        " gern kennenlernen."
+      ],
+      "bank": [
+        "euch",
+        "sie",
+        "Sie",
+        "ihr",
+        "uns"
+      ],
+      "answers": [
+        "euch",
+        "sie"
+      ],
+      "translationRu": "Привет, Али, привет, Золтан, я сердечно приглашаю вас на мой день рождения. Приводите и ваши семьи. Я хочу с ними познакомиться.",
+      "explanationRu": "Для друзей во множественном числе `ihr` в *Akkusativ* — **euch**, а для множественного числа `eure Familien` («их») — **sie** с маленькой буквы."
+    },
+    {
+      "id": "l14-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Подарок для дедушки",
+      "type": "cloze",
+      "promptRu": "Заполни сообщение Ирен к Паулю (`für` + он; `anrufen` + ты):",
+      "parts": [
+        "Hallo Paul, Grosspapa wird am Samstag 75. Hast du schon ein Geschenk für ",
+        "? Ich rufe ",
+        " heute Abend an, o.k.?"
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "er",
+        "du",
+        "es"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "Привет, Пауль, дедушке в субботу исполняется 75. У тебя уже есть подарок для него? Я позвоню тебе сегодня вечером, хорошо?",
+      "explanationRu": "После предлога `für` и после глагола `anrufen` всегда стоит *Akkusativ*: `er` → **ihn**, `du` → **dich**."
+    },
+    {
+      "id": "l14-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Пары местоимений",
+      "type": "match",
+      "promptRu": "Соедини местоимение в Nominativ с его формой в Akkusativ:",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "mich"
+        },
+        {
+          "left": "du",
+          "right": "dich"
+        },
+        {
+          "left": "er",
+          "right": "ihn"
+        },
+        {
+          "left": "wir",
+          "right": "uns"
+        },
+        {
+          "left": "ihr",
+          "right": "euch"
+        }
+      ],
+      "explanationRu": "Это все пять личных местоимений, которые меняют форму в *Akkusativ*. Остальные (`es`, `sie`, `Sie`) остаются без изменений."
+    },
+    {
+      "id": "l14-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Фраза для дедушки",
+      "type": "builder",
+      "promptRu": "Собери тёплую фразу Лили: «Я тебя очень люблю, дедушка»:",
+      "translationRu": "Я тебя очень люблю, дедушка!",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "dich",
+        "sehr",
+        "gern",
+        "Grosspapi"
+      ],
+      "distractors": [
+        "du",
+        "mich"
+      ],
+      "explanationRu": "Выражение `jemanden sehr gern haben` требует *Akkusativ* (**dich**), а в Швейцарии дедушку ласково зовут **Grosspapi**."
+    },
+    {
+      "id": "l14-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Замена среднего рода",
+      "type": "choice",
+      "promptRu": "Какое местоимение заменяет `das Hotel «Rössli»` в ответе?",
+      "contextDe": "Kannst du das Hotel «Rössli» empfehlen? — Nein, ich kann ___ nicht empfehlen.",
+      "options": [
+        "es",
+        "ihn",
+        "sie",
+        "er"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Слово `das Hotel` среднего рода, поэтому в *Akkusativ* его заменяет **es** (*Nein, ich kann es nicht empfehlen*)."
+    },
+    {
+      "id": "l14-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Просьба о помощи",
+      "type": "dialogue",
+      "situationRu": "Твоя блузка (`die Bluse`) испачкалась. Попроси соседа по комнате её постирать.",
+      "speakerName": "Лара",
+      "speakerLineDe": "Ich mache gleich die Waschmaschine an. Brauchst du noch etwas?",
+      "speakerLineRu": "Я сейчас включаю стиральную машину. Тебе ещё что-то нужно?",
+      "options": [
+        "Ja, meine Bluse ist schmutzig. Kannst du sie bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du ihn bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du es bitte putzen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du mich bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Bluse` — женского рода → **sie**, а «стирать одежду» по-немецки `waschen` (глагол `putzen` используют для уборки комнат или чистки обуви)."
+    },
+    {
+      "id": "l14-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Раздел B · Замена женского рода",
+      "type": "choice",
+      "promptRu": "В швейцарском отеле тебя спрашивают про ресепшен (`die Reception`). Выбери верный ответ:",
+      "contextDe": "Wo finde ich die Reception? — Sie finden ___ da hinten.",
+      "options": [
+        "sie",
+        "ihn",
+        "es",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Слово `die Reception` женского рода, поэтому в *Akkusativ* оно заменяется на **sie** с маленькой буквы (с заглавной `Sie` — это вежливое «Вас»)."
+    },
+    {
+      "id": "l14-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Союз denn и модальный глагол",
+      "type": "choice",
+      "promptRu": "Выбери правильный порядок слов после союза denn:",
+      "contextDe": "Leo darf nicht fernsehen, ___",
+      "options": [
+        "denn er muss noch lernen.",
+        "denn er noch lernen muss.",
+        "denn muss er noch lernen.",
+        "denn lernen er muss noch."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Союз `denn` стоит на позиции 0. После него идёт подлежащее `er` (1), модальный глагол **muss** (2), а инфинитив `lernen` — в конце."
+    },
+    {
+      "id": "l14-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Причина с gern haben",
+      "type": "choice",
+      "promptRu": "Почему господин Кайзер предпочитает ездить на машине?",
+      "contextDe": "Herr Kaiser fährt lieber mit dem Auto, ___",
+      "options": [
+        "denn er hat Busse und Züge nicht gern.",
+        "denn er Busse und Züge nicht gern hat.",
+        "denn hat er Busse und Züge nicht gern.",
+        "denn er nicht gern hat Busse und Züge."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "После `denn` (позиция 0) глагол **hat** стоит на 2-м месте сразу за подлежащим `er`, а `nicht gern` завершает фразу."
+    },
+    {
+      "id": "l14-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Соедини предложения с denn",
+      "type": "cloze",
+      "promptRu": "Вставь союз и глаголы на 2-м месте в две фразы с причиной:",
+      "parts": [
+        "Bob feiert seinen Geburtstag nicht, ",
+        " er ",
+        " Geburtstage nicht wichtig. Mandy organisiert eine Party, denn sie ",
+        " eine neue Wohnung."
+      ],
+      "bank": [
+        "denn",
+        "findet",
+        "hat",
+        "finden",
+        "haben",
+        "oder"
+      ],
+      "answers": [
+        "denn",
+        "findet",
+        "hat"
+      ],
+      "translationRu": "Боб не празднует свой день рождения, потому что считает дни рождения неважными. Мэнди устраивает вечеринку, потому что у неё новая квартира.",
+      "explanationRu": "Причину вводит **denn** (позиция 0). В 3-м лице ед. числа глаголы стоят на 2-м месте: `er` **findet**, `sie` **hat**."
+    },
+    {
+      "id": "l14-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Инверсия после denn",
+      "type": "builder",
+      "promptRu": "Дострой причину после «Herr Illi kann nicht zur Arbeit fahren, …»:",
+      "translationRu": "… потому что сегодня не ходят электрички S-Bahn.",
+      "correctTokens": [
+        "denn",
+        "heute",
+        "fahren",
+        "die",
+        "S-Bahnen",
+        "nicht"
+      ],
+      "distractors": [
+        "fährt",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "die",
+          "S-Bahnen",
+          "fahren",
+          "heute",
+          "nicht"
+        ]
+      ],
+      "explanationRu": "На 1-м месте после `denn` стоит `heute`, поэтому глагол **fahren** (множественное число для `die S-Bahnen`) стоит на 2-м месте, а `nicht` — в конце."
+    },
+    {
+      "id": "l14-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Причина отказа",
+      "type": "builder",
+      "promptRu": "Дострой причину Эдуардо после «Ich kann leider nicht mitkommen, …»:",
+      "translationRu": "… потому что мой рейс уже в пятницу днём.",
+      "correctTokens": [
+        "denn",
+        "mein",
+        "Flug",
+        "ist",
+        "schon",
+        "am",
+        "Freitagmittag"
+      ],
+      "distractors": [
+        "im",
+        "sind"
+      ],
+      "explanationRu": "После `denn` идёт обычный порядок: `mein Flug` (1) + **ist** (2) + `schon am Freitagmittag`."
+    },
+    {
+      "id": "l14-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Интонация утверждения",
+      "type": "choice",
+      "promptRu": "Как движется голос в утверждении «Ich möchte gern ein Auto kaufen, aber ich habe kein Geld»?",
+      "options": [
+        "В конце первой части голос держится ровно, а в самом конце фразы опускается вниз",
+        "В конце первой части голос резко падает вниз, а в конце фразы поднимается вверх",
+        "Обе части произносятся с подъёмом голоса вверх, как вопрос",
+        "Между частями паузы нет, а голос всё время поднимается"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В сложном утверждении с `denn`, `und`, `aber`, `oder` ровный тон в конце первой части сигнализирует о продолжении, а понижение в финале закрывает мысль."
+    },
+    {
+      "id": "l14-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Интонация выбора с oder",
+      "type": "choice",
+      "promptRu": "Как звучит вопрос выбора «Trinkst du einen Kaffee oder möchtest du lieber einen Tee?»?",
+      "options": [
+        "На первом варианте (Kaffee) голос поднимается вверх, на втором (Tee) — опускается вниз",
+        "На первом варианте голос падает вниз, а на втором — поднимается вверх",
+        "На обоих вариантах голос опускается вниз",
+        "На обоих вариантах голос остаётся ровным"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В альтернативном вопросе с `oder` первый вариант (`einen Kaffee`) звучит с повышением голоса, а второй (`lieber einen Tee`) — с понижением."
+    },
+    {
+      "id": "l14-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Принять приглашение",
+      "type": "dialogue",
+      "situationRu": "Коллеги по курсу приглашают тебя в пятницу вечером в Парк-бар, и ты свободен.",
+      "speakerName": "Йоанна",
+      "speakerLineDe": "Wir feiern am Freitag das Ende vom Deutschkurs. Kommst du auch?",
+      "speakerLineRu": "Мы празднуем в пятницу окончание курса немецкого. Ты тоже придёшь?",
+      "options": [
+        "Super Idee! Danke für die Einladung, ich bin dabei!",
+        "Tut mir leid, aber ich komme gern.",
+        "Danke für die Einladung, denn ich bin dabei.",
+        "Leider kann ich nicht kommen. Bis Freitag in der Bar!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Живое согласие на приглашение: **Super Idee! Danke für die Einladung, ich bin dabei!** («Отличная идея! Спасибо за приглашение, я приду!»)."
+    },
+    {
+      "id": "l14-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Фразы согласия и отказа",
+      "type": "match",
+      "promptRu": "Соедини немецкую фразу ответа на приглашение с её точным смыслом:",
+      "pairs": [
+        {
+          "left": "Ich bin dabei!",
+          "right": "Я в деле, я приду!"
+        },
+        {
+          "left": "Gebt bitte Bescheid bis 25. November.",
+          "right": "Сообщите, пожалуйста, до 25 ноября."
+        },
+        {
+          "left": "Leider kann ich nicht mitkommen.",
+          "right": "К сожалению, я не смогу пойти с вами."
+        },
+        {
+          "left": "Am Freitag habe ich Nachtschicht.",
+          "right": "В пятницу у меня ночная смена."
+        }
+      ],
+      "explanationRu": "Эти четыре выражения помогают понятно договориться о встрече, сообщить решение (`Bescheid geben`) и объяснить занятость."
+    },
+    {
+      "id": "l14-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Раздел C · Причина поездки в Базель",
+      "type": "choice",
+      "promptRu": "Выбери правильно составленное предложение с союзом denn:",
+      "options": [
+        "Henry fährt am Montag nach Basel, denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel, denn es Fasnacht ist.",
+        "Henry fährt am Montag nach Basel, denn ist es Fasnacht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Перед `denn` обязательна запятая, а после `denn` сохраняется прямой порядок слов: `es` (1) + **ist** (2) + `Fasnacht`."
+    },
+    {
+      "id": "l14-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · werden во множественном числе",
+      "type": "choice",
+      "promptRu": "Выбери правильную форму глагола werden для подлежащего `wir`:",
+      "contextDe": "Mein Mann und ich, wir ___ dieses Jahr zusammen 65 Jahre alt.",
+      "options": [
+        "werden",
+        "werdet",
+        "wirst",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "С местоимением `wir` глагол совпадает с инфинитивом: **wir werden**."
+    },
+    {
+      "id": "l14-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · werden на «Вы»",
+      "type": "choice",
+      "promptRu": "Поздравь госпожу Беккер с юбилеем, выбрав верную форму werden:",
+      "contextDe": "Sie ___ heute 80? Herzlichen Glückwunsch, Frau Becker!",
+      "options": [
+        "werden",
+        "wird",
+        "werdet",
+        "wirst"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Для вежливого `Sie` (Вы) используется форма **werden**: *Sie werden heute 80?*"
+    },
+    {
+      "id": "l14-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · einladen zu + Dativ",
+      "type": "cloze",
+      "promptRu": "Вставь правильные слияния предлога `zu` + Dativ (`der Geburtstag`, `die Party`, `das Grillfest`):",
+      "parts": [
+        "Ich lade dich ",
+        " Geburtstag, ",
+        " Party und ",
+        " Grillfest ein."
+      ],
+      "bank": [
+        "zum",
+        "zur",
+        "zum",
+        "zu",
+        "zur"
+      ],
+      "answers": [
+        "zum",
+        "zur",
+        "zum"
+      ],
+      "translationRu": "Я приглашаю тебя на день рождения, на вечеринку и на праздник с грилем.",
+      "explanationRu": "После `zu` идёт *Dativ*: мужской и средний род (`der Geburtstag`, `das Grillfest`) дают **zum** (*zu dem*), а женский (`die Party`) — **zur** (*zu der*)."
+    },
+    {
+      "id": "l14-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Возраст с werden",
+      "type": "builder",
+      "promptRu": "Собери фразу Ванессы: «В четверг мне исполняется 30»:",
+      "translationRu": "В четверг мне исполняется 30.",
+      "correctTokens": [
+        "Am",
+        "Donnerstag",
+        "werde",
+        "ich",
+        "dreissig"
+      ],
+      "distractors": [
+        "wird",
+        "bin"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "werde",
+          "am",
+          "Donnerstag",
+          "dreissig"
+        ]
+      ],
+      "explanationRu": "Обстоятельство времени `Am Donnerstag` на 1-м месте, глагол **werde** (для `ich`) — на 2-м месте, затем подлежащее `ich`."
+    },
+    {
+      "id": "l14-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Фраза из приглашения",
+      "type": "builder",
+      "promptRu": "Собери фразу из приглашения на летний праздник: «Мы рады множеству гостей»:",
+      "translationRu": "Мы ждём много гостей (рады многим гостям).",
+      "correctTokens": [
+        "Wir",
+        "freuen",
+        "uns",
+        "auf",
+        "viele",
+        "Gäste"
+      ],
+      "distractors": [
+        "euch",
+        "zu"
+      ],
+      "explanationRu": "Глагол `sich freuen auf + Akkusativ` («радоваться предстоящему»): с `wir` возвратное местоимение — **uns**."
+    },
+    {
+      "id": "l14-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Прощальный Apéro CH",
+      "type": "choice",
+      "promptRu": "Александра Бэхли уходит с работы в Швейцарии и приглашает коллег в свой кабинет. Что значит «Apéro»?",
+      "contextDe": "Am Freitag ist mein letzter Arbeitstag. Ich lade Sie alle zum Apéro ein.",
+      "options": [
+        "Лёгкий фуршет с напитками и закусками по поводу события",
+        "Официальное собеседование с директором фирмы",
+        "Ежегодный отчёт за последний рабочий день",
+        "Билет на праздничный ужин в ресторане"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**der Apéro** — важная швейцарская традиция: неформальный фуршет с напитками и закусками на работе, после свадьбы или перед ужином."
+    },
+    {
+      "id": "l14-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Структура приглашения",
+      "type": "match",
+      "promptRu": "Соедини часть приглашения с подходящей строкой из письма:",
+      "pairs": [
+        {
+          "left": "Anrede (обращение)",
+          "right": "Liebe Kolleginnen und Kollegen"
+        },
+        {
+          "left": "Grund (повод)",
+          "right": "Am Freitag ist mein letzter Arbeitstag."
+        },
+        {
+          "left": "Zeit und Ort (время и место)",
+          "right": "am Freitag, 29.3., um 15 Uhr in meinem Büro"
+        },
+        {
+          "left": "Bitte um Antwort (просьба ответить)",
+          "right": "Bitte geben Sie bis Mittwoch Bescheid."
+        }
+      ],
+      "explanationRu": "Такой порядок блоков делает любое приглашение понятным с первого взгляда."
+    },
+    {
+      "id": "l14-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Оформление письма в CH",
+      "type": "choice",
+      "promptRu": "Как принято начинать деловое приглашение по E-Mail в Швейцарии?",
+      "options": [
+        "После «Liebe Mitarbeiterinnen und Mitarbeiter» запятую не ставят, следующая строка начинается с заглавной буквы",
+        "После обращения всегда ставят восклицательный знак, а следующую строку начинают со строчной буквы",
+        "После обращения ставят точку и пишут фамилию отправителя",
+        "Обращение в Швейцарии вообще не используют в приглашениях"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В швейцарском деловом письме и E-Mail после обращения (`Liebe Mitarbeiterinnen und Mitarbeiter`) запятую обычно опускают, а текст начинают с заглавной (*Ganz herzlich möchten wir Sie…*)."
+    },
+    {
+      "id": "l14-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Приглашение коллеги",
+      "type": "dialogue",
+      "situationRu": "У тебя день рождения 4 апреля. Ты приглашаешь коллегу на Wienerli и картофельный салат в столовую.",
+      "speakerName": "Фрау Кунце",
+      "speakerLineDe": "Hallo! Du feierst nächste Woche deinen Geburtstag, oder?",
+      "speakerLineRu": "Привет! Ты на следующей неделе празднуешь день рождения, правда?",
+      "options": [
+        "Ja, genau! Ich lade dich am 4. April um 12.30 Uhr zu Wienerli und Kartoffelsalat in die Cafeteria ein.",
+        "Ja, genau! Ich einlade dich im 4. April um 12.30 Uhr in Cafeteria.",
+        "Ja, genau! Du wirst am 4. April 30 und ich gebe dir Bescheid.",
+        "Nein, ich habe keinen Geburtstag, denn ich bin verheiratet."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У `einladen` приставка **ein** стоит в конце, с датой используется `am 4. April`, а приглашение на угощение строится с `zu`: **zu Wienerli und Kartoffelsalat**."
+    },
+    {
+      "id": "l14-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Раздел D · Глаголы темы",
+      "type": "cloze",
+      "promptRu": "Вставь правильные глаголы в устойчивые сочетания:",
+      "parts": [
+        "Am Samstag möchte ich meinen Geburtstag ",
+        ". Zuerst muss ich eine Einladung ",
+        " und ein Geschenk ",
+        "."
+      ],
+      "bank": [
+        "feiern",
+        "schreiben",
+        "kaufen",
+        "nehmen",
+        "freuen"
+      ],
+      "answers": [
+        "feiern",
+        "schreiben",
+        "kaufen"
+      ],
+      "translationRu": "В субботу я хочу отпраздновать свой день рождения. Сначала мне нужно написать приглашение и купить подарок.",
+      "explanationRu": "Правильные пары: `Geburtstag feiern`, `eine Einladung schreiben`, `ein Geschenk kaufen`."
+    },
+    {
+      "id": "l14-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Пасха в Швейцарии",
+      "type": "choice",
+      "promptRu": "Что такое швейцарская пасхальная игра «Eiertütsche», о которой рассказывает Миа?",
+      "options": [
+        "Участники стукаются варёными пасхальными яйцами: побеждает тот, чьё яйцо осталось целым",
+        "Дети пекут пасхальный пирог и плетёный хлеб Zopf на скорость",
+        "Семья запускает фейерверк в саду в пасхальное утро",
+        "Участники дарят друг другу цветы и пишут открытки"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В игре **Eiertütsche** каждый берёт варёное яйцо и бьёт им о чужие (*Peng, peng, peng!*): *Sind am Ende alle anderen Eier kaputt und nur dein Ei nicht? Dann hast du gewonnen!*"
+    },
+    {
+      "id": "l14-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Традиции Zuckerfest",
+      "type": "choice",
+      "promptRu": "Какой факт о празднике «Zuckerfest» (Şeker Bayramı) из рассказа Пинар верен?",
+      "options": [
+        "Он начинается в первый день после месяца Рамадан, длится три дня, и дети получают подарки и сладости",
+        "Он начинается в первый день Рамадана и длится три недели",
+        "Его отмечают 7 января под новогодней ёлкой",
+        "На этом празднике дети ищут в саду шоколадных зайцев"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Пинар рассказывает: *Das Zuckerfest beginnt am ersten Tag nach dem Ramadan und dauert drei Tage. Die Kinder bekommen Geschenke und Süssigkeiten.*"
+    },
+    {
+      "id": "l14-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Предлог an с праздниками",
+      "type": "choice",
+      "promptRu": "Какой предлог типично ставят перед названиями праздников в Швейцарии?",
+      "contextDe": "___ Weihnachten bekommen alle Geschenke, und ___ Silvester gibt es ein Feuerwerk.",
+      "options": [
+        "An / an",
+        "Im / im",
+        "Auf / auf",
+        "Bei / bei"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В швейцарском стандарте перед `Weihnachten`, `Ostern` и `Silvester` употребляют предлог **an**: *An Weihnachten*, *An Ostern*, *An Silvester*."
+    },
+    {
+      "id": "l14-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Швейцарские слова",
+      "type": "match",
+      "promptRu": "Соедини швейцарское слово с его значением:",
+      "pairs": [
+        {
+          "left": "der Samichlaus",
+          "right": "Святой Николай, приходит 6 декабря"
+        },
+        {
+          "left": "der Zopf",
+          "right": "плетёный воскресный хлеб"
+        },
+        {
+          "left": "die Finken",
+          "right": "домашние тапочки"
+        },
+        {
+          "left": "der Cervelat",
+          "right": "швейцарская колбаска для гриля"
+        }
+      ],
+      "explanationRu": "Эти четыре слова постоянно встречаются в повседневной и праздничной жизни в Швейцарии."
+    },
+    {
+      "id": "l14-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Müesli или Müsli?",
+      "type": "choice",
+      "promptRu": "Почему в Швейцарии кашу мюсли пишут «das Müesli», а не «Müsli»?",
+      "options": [
+        "Слово «Müsli» на швейцарском диалекте означает «маленькая мышка»",
+        "В Швейцарии вообще не используют букву ü",
+        "«Müesli» — это множественное число, а «Müsli» — единственное",
+        "«Müesli» обозначает только пасхальный завтрак"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В швейцарском диалекте `Müsli` — это «мышка» (*kleine Maus*), поэтому знаменитое цюрихское блюдо пишут через `ue`: **das Müesli**."
+    },
+    {
+      "id": "l14-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Афиши мероприятий CH",
+      "type": "choice",
+      "promptRu": "Акрам скоро заканчивает школу и ищет будущую профессию. Какое мероприятие ему подходит?",
+      "options": [
+        "Nacht der Ausbildung in Basel — более 40 Lehrberufe, общение с Lernenden и Berufsbildnern",
+        "Hochzeitsmesse Bern — мода для невест и воркшопы для Coiffeusen и Floristinnen",
+        "Sommerparty am See — вечеринка с DJ, билеты по 20 франков",
+        "Malschule Kunterbunt — роспись пасхальных яиц для детей"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На **Nacht der Ausbildung** компании знакомят школьников с более чем 40 профессиями дуального обучения (*Lehrberufe*) и дают пообщаться с учениками (*Lernende*) и наставниками (*Berufsbildner*)."
+    },
+    {
+      "id": "l14-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Раздел E · Поиск услуг в CH",
+      "type": "choice",
+      "promptRu": "Рето сейчас без работы и хочет научиться писать сильные резюме (Bewerbungen). Куда ему лучше пойти?",
+      "options": [
+        "На бесплатную встречу «Die Bewerbung – Werbung für mich» в BIZ Olten (keine Anmeldung nötig)",
+        "В Autogarage, чтобы забрать машину после ремонта",
+        "На детский праздник с Clown Konrad",
+        "На свадебную выставку Hochzeitsmesse Bern"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**BIZ** (*Berufsinformationszentrum*) — государственный центр профориентации в Швейцарии, где регулярно проводят бесплатные встречи по теме `Arbeitssuche` и `Bewerbung`."
+    },
+    {
+      "id": "l14-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Итог · Годовщина свадьбы",
+      "type": "cloze",
+      "promptRu": "Восстанови короткий рассказ о годовщине Марии и Урса:",
+      "parts": [
+        "Am 24. ",
+        " sind Maria und Urs zehn Jahre verheiratet. Urs kauft ",
+        " für Maria und sagt: «Ich ",
+        " dich.» Ihren Hochzeitstag ",
+        " sie mit der ganzen Familie."
+      ],
+      "bank": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern",
+        "Geschenk",
+        "Glückwunsch"
+      ],
+      "answers": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern"
+      ],
+      "translationRu": "24 августа исполняется десять лет свадьбы Марии и Урса. Урс покупает цветы для Марии и говорит: «Я тебя люблю». Свою годовщину они празднуют всей семьёй.",
+      "explanationRu": "Проверь смысл и грамматику: `am 24. August`, `Blumen kaufen`, `Ich liebe dich` (*Akkusativ*), `den Hochzeitstag feiern`."
+    },
+    {
+      "id": "l14-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Итог · Поздравление со свадьбой",
+      "type": "builder",
+      "promptRu": "Собери поздравление: «Мы сердечно поздравляем со свадьбой»:",
+      "translationRu": "Мы сердечно поздравляем со свадьбой!",
+      "correctTokens": [
+        "Wir",
+        "gratulieren",
+        "herzlich",
+        "zur",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "zum",
+        "für"
+      ],
+      "explanationRu": "Глагол `gratulieren` требует предлога `zu + Dativ`: слово `die Hochzeit` женского рода даёт **zur Hochzeit**."
+    },
+    {
+      "id": "l14-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Итог · Поздравление имениннику",
+      "type": "dialogue",
+      "situationRu": "У твоего друга Вальтера сегодня день рождения. Выбери естественное поздравление.",
+      "speakerName": "Вальтер",
+      "speakerLineDe": "Schön, dass ihr alle da seid! Kommt herein, die Torte ist schon fertig!",
+      "speakerLineRu": "Как здорово, что вы все пришли! Заходите, торт уже готов!",
+      "options": [
+        "Alles Gute zum Geburtstag, Walter! Wir wünschen dir viel Glück und vor allem Gesundheit!",
+        "Gute Besserung, Walter! Ich habe dir einen Termin gemacht.",
+        "Frohe Ostern, Walter! Der Osterhase hat ein Geschenk versteckt.",
+        "Gut gemacht, Walter! Bitte gib bis Montag Bescheid."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Классическая связка поздравлений на день рождения: **Alles Gute zum Geburtstag!** + **Wir wünschen dir viel Glück und vor allem Gesundheit!**"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l14-geburtstag",
+      "section": "Foto",
+      "article": "der",
+      "word": "Geburtstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "день рождения",
+      "exampleDe": "Wer hat heute Geburtstag? — Walter!",
+      "exampleRu": "У кого сегодня день рождения? — У Вальтера!"
+    },
+    {
+      "id": "l14-reifen",
+      "section": "Foto",
+      "article": "der",
+      "word": "Reifen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "обруч; шина",
+      "exampleDe": "Tim schenkt Walter einen Hula-Hoop-Reifen.",
+      "exampleRu": "Тим дарит Вальтеру обруч хулахуп."
+    },
+    {
+      "id": "l14-finken",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Finken",
+      "wordNote": "Pl.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "домашние тапочки",
+      "exampleDe": "Sofia, Lara und Lili schenken Walter Finken.",
+      "exampleRu": "София, Лара и Лили дарят Вальтеру домашние тапочки."
+    },
+    {
+      "id": "l14-erzaehlen",
+      "section": "Foto",
+      "article": null,
+      "word": "erzählen",
+      "wordNote": "hat erzählt",
+      "partOfSpeech": "verb",
+      "translationRu": "рассказывать",
+      "exampleDe": "Tim erzählt von seiner neuen Stelle in der Schweiz.",
+      "exampleRu": "Тим рассказывает о своей новой работе в Швейцарии."
+    },
+    {
+      "id": "l14-feiern",
+      "section": "Foto",
+      "article": null,
+      "word": "feiern",
+      "wordNote": "hat gefeiert",
+      "partOfSpeech": "verb",
+      "translationRu": "праздновать, отмечать",
+      "exampleDe": "Die Freunde feiern heute nicht nur Geburtstag.",
+      "exampleRu": "Друзья сегодня празднуют не только день рождения."
+    },
+    {
+      "id": "l14-abschied",
+      "section": "Foto",
+      "article": "der",
+      "word": "Abschied",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "прощание",
+      "exampleDe": "Sie feiern auch Abschied, denn Lara reist nach Hause.",
+      "exampleRu": "Они также отмечают прощание, потому что Лара уезжает домой."
+    },
+    {
+      "id": "l14-bald",
+      "section": "Foto",
+      "article": null,
+      "word": "bald",
+      "partOfSpeech": "adv",
+      "translationRu": "скоро, вскоре",
+      "exampleDe": "Lara und Tim reisen bald nach Hause.",
+      "exampleRu": "Лара и Тим скоро уезжают домой."
+    },
+    {
+      "id": "l14-beginnen",
+      "section": "Foto",
+      "article": null,
+      "word": "beginnen",
+      "wordNote": "hat begonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "начинать, начинаться",
+      "exampleDe": "Tim beginnt bald eine Ausbildung.",
+      "exampleRu": "Тим скоро начинает обучение."
+    },
+    {
+      "id": "l14-glueck",
+      "section": "Foto",
+      "article": "das",
+      "word": "Glück",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "счастье, удача",
+      "exampleDe": "Ich wünsche dir viel Glück!",
+      "exampleRu": "Желаю тебе много счастья!"
+    },
+    {
+      "id": "l14-wuenschen",
+      "section": "Foto",
+      "article": null,
+      "word": "wünschen",
+      "wordNote": "hat gewünscht; (sich) wünschen",
+      "partOfSpeech": "verb",
+      "translationRu": "желать",
+      "exampleDe": "Ich wünsche dir vor allem Gesundheit.",
+      "exampleRu": "Желаю тебе прежде всего здоровья."
+    },
+    {
+      "id": "l14-gratulieren",
+      "section": "Foto",
+      "article": null,
+      "word": "gratulieren",
+      "wordNote": "hat gratuliert; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "поздравлять",
+      "exampleDe": "Alles Gute zum Geburtstag! Ich gratuliere!",
+      "exampleRu": "С днём рождения! Поздравляю!"
+    },
+    {
+      "id": "l14-glueckwunsch",
+      "section": "Foto",
+      "article": "der",
+      "word": "Glückwunsch",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "поздравление",
+      "exampleDe": "Herzlichen Glückwunsch zum Geburtstag!",
+      "exampleRu": "Сердечно поздравляю с днём рождения!"
+    },
+    {
+      "id": "l14-januar",
+      "section": "A",
+      "article": "der",
+      "word": "Januar",
+      "wordNote": "im Januar",
+      "partOfSpeech": "noun",
+      "translationRu": "январь",
+      "exampleDe": "Am 15. Januar fängt Tim mit der Arbeit an.",
+      "exampleRu": "15 января Тим приступает к работе."
+    },
+    {
+      "id": "l14-februar",
+      "section": "A",
+      "article": "der",
+      "word": "Februar",
+      "wordNote": "im Februar",
+      "partOfSpeech": "noun",
+      "translationRu": "февраль",
+      "exampleDe": "Ich habe am 11. Februar Geburtstag.",
+      "exampleRu": "У меня день рождения 11 февраля."
+    },
+    {
+      "id": "l14-maerz",
+      "section": "A",
+      "article": "der",
+      "word": "März",
+      "wordNote": "im März",
+      "partOfSpeech": "noun",
+      "translationRu": "март",
+      "exampleDe": "Wann hast du Geburtstag? — Am 13. März.",
+      "exampleRu": "Когда у тебя день рождения? — 13 марта."
+    },
+    {
+      "id": "l14-april",
+      "section": "A",
+      "article": "der",
+      "word": "April",
+      "wordNote": "im April",
+      "partOfSpeech": "noun",
+      "translationRu": "апрель",
+      "exampleDe": "Ich bin am 29. April geboren.",
+      "exampleRu": "Я родился 29 апреля."
+    },
+    {
+      "id": "l14-mai",
+      "section": "A",
+      "article": "der",
+      "word": "Mai",
+      "wordNote": "im Mai",
+      "partOfSpeech": "noun",
+      "translationRu": "май",
+      "exampleDe": "Ich habe am 5. Mai Geburtstag.",
+      "exampleRu": "У меня день рождения 5 мая."
+    },
+    {
+      "id": "l14-juni",
+      "section": "A",
+      "article": "der",
+      "word": "Juni",
+      "wordNote": "im Juni",
+      "partOfSpeech": "noun",
+      "translationRu": "июнь",
+      "exampleDe": "Ich habe am 16. Juni Geburtstag.",
+      "exampleRu": "У меня день рождения 16 июня."
+    },
+    {
+      "id": "l14-juli",
+      "section": "A",
+      "article": "der",
+      "word": "Juli",
+      "wordNote": "im Juli",
+      "partOfSpeech": "noun",
+      "translationRu": "июль",
+      "exampleDe": "Ich bin am 20. Juli geboren.",
+      "exampleRu": "Я родился 20 июля."
+    },
+    {
+      "id": "l14-august",
+      "section": "A",
+      "article": "der",
+      "word": "August",
+      "wordNote": "im August",
+      "partOfSpeech": "noun",
+      "translationRu": "август",
+      "exampleDe": "Ich habe im August Geburtstag.",
+      "exampleRu": "У меня день рождения в августе."
+    },
+    {
+      "id": "l14-september",
+      "section": "A",
+      "article": "der",
+      "word": "September",
+      "wordNote": "im September",
+      "partOfSpeech": "noun",
+      "translationRu": "сентябрь",
+      "exampleDe": "Ich bin im September geboren.",
+      "exampleRu": "Я родился в сентябре."
+    },
+    {
+      "id": "l14-oktober",
+      "section": "A",
+      "article": "der",
+      "word": "Oktober",
+      "wordNote": "im Oktober",
+      "partOfSpeech": "noun",
+      "translationRu": "октябрь",
+      "exampleDe": "Ich habe im Oktober Geburtstag.",
+      "exampleRu": "У меня день рождения в октябре."
+    },
+    {
+      "id": "l14-november",
+      "section": "A",
+      "article": "der",
+      "word": "November",
+      "wordNote": "im November",
+      "partOfSpeech": "noun",
+      "translationRu": "ноябрь",
+      "exampleDe": "Am 30. November reist Lara nach Hause.",
+      "exampleRu": "30 ноября Лара уезжает домой."
+    },
+    {
+      "id": "l14-dezember",
+      "section": "A",
+      "article": "der",
+      "word": "Dezember",
+      "wordNote": "im Dezember",
+      "partOfSpeech": "noun",
+      "translationRu": "декабрь",
+      "exampleDe": "Ich bin am 6. Dezember geboren.",
+      "exampleRu": "Я родился 6 декабря."
+    },
+    {
+      "id": "l14-erste",
+      "section": "A",
+      "article": null,
+      "word": "erste",
+      "wordNote": "1. / am ersten",
+      "partOfSpeech": "adj",
+      "translationRu": "первый",
+      "exampleDe": "Ich habe am ersten Januar Geburtstag.",
+      "exampleRu": "У меня день рождения первого января."
+    },
+    {
+      "id": "l14-zweite",
+      "section": "A",
+      "article": null,
+      "word": "zweite",
+      "wordNote": "2. / am zweiten",
+      "partOfSpeech": "adj",
+      "translationRu": "второй",
+      "exampleDe": "Ich habe am zweiten Januar Geburtstag.",
+      "exampleRu": "У меня день рождения второго января."
+    },
+    {
+      "id": "l14-dritte",
+      "section": "A",
+      "article": null,
+      "word": "dritte",
+      "wordNote": "3. / am dritten",
+      "partOfSpeech": "adj",
+      "translationRu": "третий",
+      "exampleDe": "Ich habe am dritten Januar Geburtstag.",
+      "exampleRu": "У меня день рождения третьего января."
+    },
+    {
+      "id": "l14-blume",
+      "section": "A",
+      "article": "die",
+      "word": "Blume",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "цветок",
+      "exampleDe": "Am 14. Februar soll man Blumen kaufen.",
+      "exampleRu": "14 февраля стоит купить цветы."
+    },
+    {
+      "id": "l14-fasnacht",
+      "section": "A",
+      "article": "die",
+      "word": "Fasnacht",
+      "wordNote": "Sg.; an der Fasnacht",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "карнавал, фаснахт",
+      "exampleDe": "Die Fasnacht dauert in diesem Jahr bis am 28. Februar.",
+      "exampleRu": "В этом году карнавал длится до 28 февраля."
+    },
+    {
+      "id": "l14-veranstaltung",
+      "section": "A",
+      "article": "die",
+      "word": "Veranstaltung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "мероприятие, событие",
+      "exampleDe": "Hier finden Sie alle Infos und Veranstaltungen.",
+      "exampleRu": "Здесь Вы найдёте всю информацию и мероприятия."
+    },
+    {
+      "id": "l14-letzte",
+      "section": "A",
+      "article": null,
+      "word": "letzte",
+      "wordNote": "letzter, letzte, letztes",
+      "partOfSpeech": "adj",
+      "translationRu": "последний",
+      "exampleDe": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+      "exampleRu": "Два последних дня карнавала приходятся на 27 и 28 февраля."
+    },
+    {
+      "id": "l14-mitmachen",
+      "section": "A",
+      "article": null,
+      "word": "mitmachen",
+      "wordNote": "hat mitgemacht",
+      "partOfSpeech": "verb",
+      "translationRu": "участвовать, принимать участие",
+      "exampleDe": "Machen Sie mit und schreiben Sie uns!",
+      "exampleRu": "Примите участие и напишите нам!"
+    },
+    {
+      "id": "l14-feiertag",
+      "section": "A",
+      "article": "der",
+      "word": "Feiertag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "праздничный, выходной день",
+      "exampleDe": "Was machen Sie an diesem Feiertag?",
+      "exampleRu": "Что Вы делаете в этот праздничный день?"
+    },
+    {
+      "id": "l14-juhui",
+      "section": "A",
+      "article": null,
+      "word": "Juhui",
+      "partOfSpeech": "phrase",
+      "isSwiss": true,
+      "translationRu": "Ура!",
+      "exampleDe": "Juhui! Vom 11. bis am 16. Mai habe ich Ferien!",
+      "exampleRu": "Ура! С 11 по 16 мая у меня отпуск!"
+    },
+    {
+      "id": "l14-autogarage",
+      "section": "A",
+      "article": "die",
+      "word": "Autogarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "автосервис, автомастерская",
+      "exampleDe": "Am fünften Mai holt Bruno sein Auto in der Autogarage ab.",
+      "exampleRu": "Пятого мая Бруно забирает свою машину из автосервиса."
+    },
+    {
+      "id": "l14-grosspapi",
+      "section": "B",
+      "article": "der",
+      "word": "Grosspapi",
+      "wordNote": "-s / der Grosspapa",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "дедушка",
+      "exampleDe": "Ich habe dich sehr gern, Grosspapi!",
+      "exampleRu": "Я тебя очень люблю, дедушка!"
+    },
+    {
+      "id": "l14-geschenk",
+      "section": "B",
+      "article": "das",
+      "word": "Geschenk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "подарок",
+      "exampleDe": "Wir brauchen ein Geschenk für Andrej.",
+      "exampleRu": "Нам нужен подарок для Андрея."
+    },
+    {
+      "id": "l14-lieben",
+      "section": "B",
+      "article": null,
+      "word": "lieben",
+      "wordNote": "hat geliebt",
+      "partOfSpeech": "verb",
+      "translationRu": "любить",
+      "exampleDe": "Ich liebe dich!",
+      "exampleRu": "Я тебя люблю!"
+    },
+    {
+      "id": "l14-wunderbar",
+      "section": "B",
+      "article": null,
+      "word": "wunderbar",
+      "partOfSpeech": "adj",
+      "translationRu": "замечательный, чудесный",
+      "exampleDe": "Wunderbar! Deine Schwester kommt auch.",
+      "exampleRu": "Замечательно! Твоя сестра тоже придёт."
+    },
+    {
+      "id": "l14-dessert",
+      "section": "B",
+      "article": "das",
+      "word": "Dessert",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "десерт",
+      "exampleDe": "Wir müssen noch das Dessert machen.",
+      "exampleRu": "Нам ещё нужно приготовить десерт."
+    },
+    {
+      "id": "l14-putzen",
+      "section": "B",
+      "article": null,
+      "word": "putzen",
+      "wordNote": "hat geputzt",
+      "partOfSpeech": "verb",
+      "translationRu": "убирать, чистить",
+      "exampleDe": "Wir müssen noch das Bad putzen.",
+      "exampleRu": "Нам ещё нужно убрать ванную."
+    },
+    {
+      "id": "l14-laptop",
+      "section": "B",
+      "article": "der",
+      "word": "Laptop",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "ноутбук",
+      "exampleDe": "Mein Laptop ist kaputt. Kannst du ihn reparieren?",
+      "exampleRu": "Мой ноутбук сломался. Можешь его починить?"
+    },
+    {
+      "id": "l14-schmutzig",
+      "section": "B",
+      "article": null,
+      "word": "schmutzig",
+      "partOfSpeech": "adj",
+      "translationRu": "грязный",
+      "exampleDe": "Meine Bluse ist schmutzig.",
+      "exampleRu": "Моя блузка грязная."
+    },
+    {
+      "id": "l14-waschen",
+      "section": "B",
+      "article": null,
+      "word": "waschen",
+      "wordNote": "wäschst, wäscht, hat gewaschen",
+      "partOfSpeech": "verb",
+      "translationRu": "стирать, мыть",
+      "exampleDe": "Kannst du die Bluse bitte waschen?",
+      "exampleRu": "Можешь, пожалуйста, постирать блузку?"
+    },
+    {
+      "id": "l14-denn",
+      "section": "C",
+      "article": null,
+      "word": "denn",
+      "wordNote": "союз (позиция 0)",
+      "partOfSpeech": "phrase",
+      "translationRu": "потому что, так как",
+      "exampleDe": "Sie feiern Abschied, denn Lara und Tim reisen nach Hause.",
+      "exampleRu": "Они отмечают прощание, потому что Лара и Тим едут домой."
+    },
+    {
+      "id": "l14-feier",
+      "section": "C",
+      "article": "die",
+      "word": "Feier",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "праздник, торжество, вечеринка",
+      "exampleDe": "Lara und Tim organisieren eine Abschiedsfeier.",
+      "exampleRu": "Лара и Тим организуют прощальную вечеринку."
+    },
+    {
+      "id": "l14-organisieren",
+      "section": "C",
+      "article": null,
+      "word": "organisieren",
+      "wordNote": "hat organisiert",
+      "partOfSpeech": "verb",
+      "translationRu": "организовывать",
+      "exampleDe": "Mandy organisiert eine Party für ihre Freunde.",
+      "exampleRu": "Мэнди организует вечеринку для своих друзей."
+    },
+    {
+      "id": "l14-bescheid-geben",
+      "section": "C",
+      "article": null,
+      "word": "Bescheid geben",
+      "wordNote": "gibst Bescheid, hat Bescheid gegeben",
+      "partOfSpeech": "phrase",
+      "translationRu": "сообщить, дать знать",
+      "exampleDe": "Gebt bitte Bescheid bis 25. November.",
+      "exampleRu": "Сообщите, пожалуйста, до 25 ноября."
+    },
+    {
+      "id": "l14-schicht",
+      "section": "C",
+      "article": "die",
+      "word": "Schicht",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "смена (рабочая)",
+      "exampleDe": "Am Freitag habe ich Nachtschicht.",
+      "exampleRu": "В пятницу у меня ночная смена."
+    },
+    {
+      "id": "l14-werden",
+      "section": "D",
+      "article": null,
+      "word": "werden",
+      "wordNote": "du wirst, er wird, ist geworden",
+      "partOfSpeech": "verb",
+      "translationRu": "становиться; исполняться (о возрасте)",
+      "exampleDe": "Am Donnerstag werde ich 30.",
+      "exampleRu": "В четверг мне исполняется 30."
+    },
+    {
+      "id": "l14-sich-freuen",
+      "section": "D",
+      "article": null,
+      "word": "sich freuen",
+      "wordNote": "hat sich gefreut; auf + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "радоваться",
+      "exampleDe": "Kannst du kommen? Ich würde mich freuen.",
+      "exampleRu": "Ты сможешь прийти? Я буду очень рад."
+    },
+    {
+      "id": "l14-fest",
+      "section": "D",
+      "article": "das",
+      "word": "Fest",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "праздник, фестиваль",
+      "exampleDe": "Einladung zum Sommerfest im Kindergarten «Regenbogen».",
+      "exampleRu": "Приглашение на летний праздник в детском саду «Радуга»."
+    },
+    {
+      "id": "l14-herzlich",
+      "section": "D",
+      "article": null,
+      "word": "herzlich",
+      "partOfSpeech": "adj",
+      "translationRu": "сердечный, радушный",
+      "exampleDe": "Wir laden alle herzlich zu diesem Fest ein.",
+      "exampleRu": "Мы сердечно приглашаем всех на этот праздник."
+    },
+    {
+      "id": "l14-flohmarkt",
+      "section": "D",
+      "article": "der",
+      "word": "Flohmarkt",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "блошиный рынок, барахолка",
+      "exampleDe": "Am Samstag ist Sommerfest mit Kinderflohmarkt.",
+      "exampleRu": "В субботу летний праздник с детской барахолкой."
+    },
+    {
+      "id": "l14-gast",
+      "section": "D",
+      "article": "der",
+      "word": "Gast",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "гость",
+      "exampleDe": "Wir freuen uns auf viele Gäste.",
+      "exampleRu": "Мы рады множеству гостей."
+    },
+    {
+      "id": "l14-grund",
+      "section": "D",
+      "article": "der",
+      "word": "Grund",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "причина, повод",
+      "exampleDe": "Nennen Sie den Grund für die Einladung.",
+      "exampleRu": "Назовите повод для приглашения."
+    },
+    {
+      "id": "l14-antwort",
+      "section": "D",
+      "article": "die",
+      "word": "Antwort",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "ответ",
+      "exampleDe": "Bitten Sie in der Einladung um Antwort.",
+      "exampleRu": "Попросите в приглашении об ответе."
+    },
+    {
+      "id": "l14-bitten",
+      "section": "D",
+      "article": null,
+      "word": "bitten",
+      "wordNote": "hat gebeten; um + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "просить",
+      "exampleDe": "Ich bitte Sie um eine kurze Antwort bis Montag.",
+      "exampleRu": "Прошу Вас о коротком ответе до понедельника."
+    },
+    {
+      "id": "l14-einladen",
+      "section": "D",
+      "article": null,
+      "word": "einladen",
+      "wordNote": "lädst ein, lädt ein, hat eingeladen; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "приглашать",
+      "exampleDe": "Ich lade Dich zu meiner Geburtstagsparty ein.",
+      "exampleRu": "Я приглашаю тебя на свою вечеринку в честь дня рождения."
+    },
+    {
+      "id": "l14-einladung",
+      "section": "D",
+      "article": "die",
+      "word": "Einladung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "приглашение",
+      "exampleDe": "Vielen Dank für die Einladung!",
+      "exampleRu": "Большое спасибо за приглашение!"
+    },
+    {
+      "id": "l14-gruss",
+      "section": "D",
+      "article": "der",
+      "word": "Gruss",
+      "wordNote": "-̈e; Freundliche / Viele Grüsse",
+      "partOfSpeech": "noun",
+      "translationRu": "привет, приветствие (в подписи)",
+      "exampleDe": "Wir freuen uns auf Ihr Kommen. Freundliche Grüsse",
+      "exampleRu": "Мы будем рады Вашему приходу. С дружеским приветом"
+    },
+    {
+      "id": "l14-apero",
+      "section": "D",
+      "article": "der",
+      "word": "Apéro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "аперо, фуршет с напитками и закусками",
+      "exampleDe": "Ich lade Sie alle am Freitag um 15 Uhr zum Apéro ein.",
+      "exampleRu": "Я приглашаю всех Вас в пятницу в 15 часов на аперо."
+    },
+    {
+      "id": "l14-cervelat",
+      "section": "D",
+      "article": "der",
+      "word": "Cervelat",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "сервелат, колбаска для гриля",
+      "exampleDe": "Auf dem Sommerfest gibt es Bratwurst und Cervelat.",
+      "exampleRu": "На летнем празднике есть жареные колбаски и сервелат."
+    },
+    {
+      "id": "l14-coiffeuse",
+      "section": "D",
+      "article": "die",
+      "word": "Coiffeuse",
+      "wordNote": "-n / der Coiffeur",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "парикмахер",
+      "exampleDe": "Yvonne Hefti ist Coiffeuse und besucht die Hochzeitsmesse.",
+      "exampleRu": "Ивонн Хефти — парикмахер, и она идёт на свадебную выставку."
+    },
+    {
+      "id": "l14-weihnachten",
+      "section": "E",
+      "article": "das",
+      "word": "Weihnachten",
+      "wordNote": "Sg.; an Weihnachten",
+      "partOfSpeech": "noun",
+      "translationRu": "Рождество",
+      "exampleDe": "An Weihnachten bekommen alle Geschenke.",
+      "exampleRu": "На Рождество все получают подарки."
+    },
+    {
+      "id": "l14-ostern",
+      "section": "E",
+      "article": "das",
+      "word": "Ostern",
+      "wordNote": "Sg.; an Ostern",
+      "partOfSpeech": "noun",
+      "translationRu": "Пасха",
+      "exampleDe": "An Ostern gibt es Ostereier und Zopf.",
+      "exampleRu": "На Пасху бывают пасхальные яйца и плетёный хлеб цопф."
+    },
+    {
+      "id": "l14-hase",
+      "section": "E",
+      "article": "der",
+      "word": "Hase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "заяц",
+      "exampleDe": "An Ostern bekommen die Kinder Schokoladenhasen.",
+      "exampleRu": "На Пасху дети получают шоколадных зайцев."
+    },
+    {
+      "id": "l14-osterhase",
+      "section": "E",
+      "article": "der",
+      "word": "Osterhase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "пасхальный заяц",
+      "exampleDe": "Ostern kommt der Osterhase und versteckt die Eier.",
+      "exampleRu": "На Пасху приходит пасхальный заяц и прячет яйца."
+    },
+    {
+      "id": "l14-osterei",
+      "section": "E",
+      "article": "das",
+      "word": "Osterei",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "пасхальное яйцо",
+      "exampleDe": "Nach dem Frühstück suchen wir im Garten unsere Ostereier.",
+      "exampleRu": "После завтрака мы ищем в саду наши пасхальные яйца."
+    },
+    {
+      "id": "l14-silvester",
+      "section": "E",
+      "article": "das",
+      "word": "Silvester",
+      "wordNote": "Sg.; an Silvester",
+      "partOfSpeech": "noun",
+      "translationRu": "канун Нового года (31 декабря)",
+      "exampleDe": "An Silvester gibt es ein Feuerwerk.",
+      "exampleRu": "В новогоднюю ночь запускают фейерверк."
+    },
+    {
+      "id": "l14-neujahr",
+      "section": "E",
+      "article": "das",
+      "word": "Neujahr",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "Новый год (1 января)",
+      "exampleDe": "Am 1. Januar ist Neujahr. Ein gutes neues Jahr!",
+      "exampleRu": "1 января — Новый год. С Новым годом!"
+    },
+    {
+      "id": "l14-feuerwerk",
+      "section": "E",
+      "article": "das",
+      "word": "Feuerwerk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "фейерверк, салют",
+      "exampleDe": "Um Mitternacht finde ich das Feuerwerk immer so toll!",
+      "exampleRu": "В полночь фейерверк всегда кажется мне таким красивым!"
+    },
+    {
+      "id": "l14-gewinnen",
+      "section": "E",
+      "article": null,
+      "word": "gewinnen",
+      "wordNote": "hat gewonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "выигрывать, побеждать",
+      "exampleDe": "Alle anderen Eier sind kaputt — dann hast du gewonnen!",
+      "exampleRu": "Все остальные яйца разбиты — значит, ты выиграл!"
+    },
+    {
+      "id": "l14-verstecken",
+      "section": "E",
+      "article": null,
+      "word": "verstecken",
+      "wordNote": "hat versteckt; (sich) verstecken",
+      "partOfSpeech": "verb",
+      "translationRu": "прятать, прятаться",
+      "exampleDe": "Grossmama sagt: Der Osterhase hat die Ostereier versteckt.",
+      "exampleRu": "Бабушка говорит: пасхальный заяц спрятал яйца."
+    },
+    {
+      "id": "l14-sauber",
+      "section": "E",
+      "article": null,
+      "word": "sauber",
+      "partOfSpeech": "adj",
+      "translationRu": "чистый",
+      "exampleDe": "Wir räumen die Wohnung auf und machen alles ganz sauber.",
+      "exampleRu": "Мы убираем квартиру и делаем всё совершенно чистым."
+    },
+    {
+      "id": "l14-froehlich",
+      "section": "E",
+      "article": null,
+      "word": "fröhlich",
+      "partOfSpeech": "adj",
+      "translationRu": "весёлый, радостный",
+      "exampleDe": "Am Zuckerfest sind alle fröhlich.",
+      "exampleRu": "На празднике Ураза-байрам все радостные."
+    },
+    {
+      "id": "l14-verwandte",
+      "section": "E",
+      "article": "der",
+      "word": "Verwandte",
+      "wordNote": "-n / die Verwandte",
+      "partOfSpeech": "noun",
+      "translationRu": "родственник, родственница",
+      "exampleDe": "Man macht Besuche bei Freunden und Verwandten.",
+      "exampleRu": "Ходят в гости к друзьям и родственникам."
+    },
+    {
+      "id": "l14-suessigkeit",
+      "section": "E",
+      "article": "die",
+      "word": "Süssigkeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "сладость, конфета",
+      "exampleDe": "Die Kinder bekommen Geschenke und Süssigkeiten.",
+      "exampleRu": "Дети получают подарки и сладости."
+    },
+    {
+      "id": "l14-karte",
+      "section": "E",
+      "article": "die",
+      "word": "Karte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "открытка, карточка",
+      "exampleDe": "Ich schreibe eine Karte zum Geburtstag.",
+      "exampleRu": "Я пишу открытку на день рождения."
+    },
+    {
+      "id": "l14-hochzeit",
+      "section": "E",
+      "article": "die",
+      "word": "Hochzeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "свадьба",
+      "exampleDe": "Wir gratulieren zur Hochzeit!",
+      "exampleRu": "Мы поздравляем со свадьбой!"
+    },
+    {
+      "id": "l14-hochzeitstag",
+      "section": "E",
+      "article": "der",
+      "word": "Hochzeitstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "годовщина свадьбы",
+      "exampleDe": "Ihren Hochzeitstag feiern Maria und Urs mit der ganzen Familie.",
+      "exampleRu": "Свою годовщину свадьбы Мария и Урс отмечают всей семьёй."
+    },
+    {
+      "id": "l14-samichlaus",
+      "section": "E",
+      "article": "der",
+      "word": "Samichlaus",
+      "wordNote": "Sg.; mit Schmutzli",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Святой Николай (приходит 6 декабря)",
+      "exampleDe": "Am 6. Dezember kommen der Samichlaus und der Schmutzli.",
+      "exampleRu": "6 декабря приходят Самихлаус и Шмутцли."
+    },
+    {
+      "id": "l14-christbaum",
+      "section": "E",
+      "article": "der",
+      "word": "Christbaum",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "рождественская ёлка",
+      "exampleDe": "Der Christbaum ist an Weihnachten immer so schön.",
+      "exampleRu": "Рождественская ёлка на Рождество всегда такая красивая."
+    },
+    {
+      "id": "l14-christkind",
+      "section": "E",
+      "article": "das",
+      "word": "Christkind",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "младенец Иисус (приносит подарки)",
+      "exampleDe": "In der Schweiz bringt das Christkind an Weihnachten die Geschenke.",
+      "exampleRu": "В Швейцарии на Рождество подарки приносит младенец Иисус."
+    },
+    {
+      "id": "l14-zopf",
+      "section": "E",
+      "article": "der",
+      "word": "Zopf",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "цопф, плетёный воскресный хлеб",
+      "exampleDe": "Am Ostersonntag gibt es Osterkuchen und Zopf.",
+      "exampleRu": "В пасхальное воскресенье едят пасхальный пирог и цопф."
+    },
+    {
+      "id": "l14-mueesli",
+      "section": "E",
+      "article": "das",
+      "word": "Müesli",
+      "wordNote": "- / -s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "мюсли (бирхермюсли)",
+      "exampleDe": "Zum Frühstück esse ich gern ein frisches Müesli.",
+      "exampleRu": "На завтрак я с удовольствием ем свежие мюсли."
+    }
+  ]
+}

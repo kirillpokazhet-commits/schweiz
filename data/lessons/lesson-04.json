@@ -1,0 +1,3719 @@
+{
+  "id": 4,
+  "insights": [
+    {
+      "id": "ins-04-1a",
+      "variant": "rule",
+      "badge": "Комнаты и квартира",
+      "title": "Комнаты в квартире, hier и dort",
+      "body": "В немецком названия комнат почти всегда строятся из двух слов — сложные существительные (*Komposita*). Род такого слова всегда задаёт **последняя часть**: все слова на `-zimmer` среднего рода (`das`).\n\n## Как показать, где что находится\n• **Близко к говорящему** — `hier` (здесь): *Hier ist der Balkon.* (Здесь балкон.)\n• **Чуть дальше** — `dort` (там): *Das Arbeitszimmer ist dort.* (Кабинет там.)\n• **Спросить про комнату** — *Wo ist denn die Küche?* (А где кухня?) · *Ist das hier der Balkon?* (Это здесь балкон?)",
+      "table": {
+        "caption": "Комнаты и помещения квартиры",
+        "headers": [
+          "Слово и множественное",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "**die Wohnung, -en**",
+            "квартира"
+          ],
+          [
+            "**das Haus, ¨-er**",
+            "дом"
+          ],
+          [
+            "**das Zimmer, -**",
+            "комната"
+          ],
+          [
+            "**das Wohnzimmer, -**",
+            "гостиная"
+          ],
+          [
+            "**das Schlafzimmer, -**",
+            "спальня"
+          ],
+          [
+            "**das Kinderzimmer, -**",
+            "детская комната"
+          ],
+          [
+            "**das Arbeitszimmer, -**",
+            "рабочий кабинет"
+          ],
+          [
+            "**das Bad, ¨-er**\n*das Badezimmer, -*",
+            "ванная комната"
+          ],
+          [
+            "**die Küche, -n**",
+            "кухня"
+          ],
+          [
+            "**die Toilette, -n**",
+            "туалет"
+          ],
+          [
+            "**der Balkon, -e**",
+            "балкон"
+          ],
+          [
+            "**der Gang, ¨-e**",
+            "коридор, прихожая"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Ударение в сложных словах (Wortakzent)",
+        "text": "В сложных существительных (*Komposita*) главное ударение всегда падает на **первую часть**, а артикль определяют по **последней**:\n• *das **Wohn**zimmer* (гостиная) · *das **Schlaf**zimmer* (спальня) · *das **Kin**derzimmer* (детская)\n• *der **Kü**chenschrank* (кухонный шкаф) · *der **Kühl**schrank* (холодильник)\n• *die **Wein**flasche* (бутылка вина) · *das **But**terbrot* (бутерброд)"
+      },
+      "swissNote": {
+        "title": "Коридор в Швейцарии — der Gang",
+        "text": "В Швейцарии коридор или прихожую в квартире называют **der Gang** (множественное `die Gänge`), тогда как в Германии чаще говорят *der Flur*."
+      },
+      "examples": [
+        {
+          "de": "Das ist meine Wohnung. — Oh, schön! Wo ist denn die Küche?",
+          "ru": "Это моя квартира. — О, красиво! А где кухня?"
+        },
+        {
+          "de": "Hier ist der Gang. Und dort ist das Badezimmer.",
+          "ru": "Здесь коридор. А там ванная комната."
+        },
+        {
+          "de": "Ist das hier der Balkon? — Ja, das hier ist der Balkon.",
+          "ru": "Это здесь балкон? — Да, вот это балкон."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-1b",
+      "variant": "rule",
+      "badge": "Артикли · der, das, die",
+      "title": "Неопределённый и определённый артикль: ein / eine → der / das / die",
+      "body": "В немецком артикль показывает, знаком ли предмет собеседнику. Неопределённый артикль (*indefiniter Artikel*: `ein / eine`) ставят, когда называют предмет впервые. Определённый (*definiter Artikel*: `der / das / die`) — когда предмет уже упомянули, видят перед собой или он один такой в доме.\n\n## Глагол для одного и нескольких предметов\n• **Один предмет (Singular)** — `Hier ist …`: *Hier ist der Balkon / das Bad / die Küche.* (Здесь балкон / ванная / кухня.)\n• **Несколько предметов (Plural)** — `Hier sind …`: *Hier sind die Kinderzimmer.* (Здесь детские комнаты.)\n• **Вещества и продукты без счёта** — сначала без артикля (*Ist noch Mineralwasser da?* — Есть ещё минералка?), при повторе с определённым (*Das Mineralwasser kostet 50 Rappen.* — Минералка стоит 50 раппенов).",
+      "cards": [
+        {
+          "title": "Первое упоминание → повтор",
+          "badge": "ein/eine → der/das/die",
+          "lines": [
+            "Ist hier auch **ein** Balkon? — Ja, **der** Balkon ist dort.\nЗдесь есть и балкон? — Да, балкон там (`der` — мужской род).",
+            "Ist hier auch **ein** Bad? — Ja, **das** Bad ist hier.\nЗдесь есть и ванная? — Да, ванная здесь (`das` — средний род).",
+            "Haben Sie auch **eine** Küche? — Ja, **die** Küche ist dort.\nУ Вас есть и кухня? — Да, кухня там (`die` — женский род)."
+          ]
+        },
+        {
+          "title": "Как обозначают род в словаре",
+          "badge": "m. · n. · f.",
+          "lines": [
+            "**m.** (*maskulin* — мужской род) = `der / ein`: *der Balkon* (балкон), *der Gang* (коридор)",
+            "**n.** (*neutral* — средний род) = `das / ein`: *das Bad* (ванная), *das Haus* (дом)",
+            "**f.** (*feminin* — женский род) = `die / eine`: *die Küche* (кухня), *die Stadt* (город)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Учи существительные сразу с артиклем и цветом",
+        "text": "В словаре и конспекте удобно отмечать род цветом: синий — `der`, зелёный — `das`, красный — `die`, жёлтый — множественное `die`. Тогда позже не придётся угадывать местоимение `er / es / sie`."
+      },
+      "examples": [
+        {
+          "de": "St. Gallen ist eine Stadt in der Ostschweiz. Die Stadt ist sehr schön.",
+          "ru": "Санкт-Галлен — город в Восточной Швейцарии. Город очень красивый."
+        },
+        {
+          "de": "Ich wohne in Rapperswil. Ist das eine schöne Stadt? — Ja, die Stadt ist schön.",
+          "ru": "Я живу в Рапперсвиле. Это красивый город? — Да, город красивый."
+        },
+        {
+          "de": "Aber ist hier auch ein Arbeitszimmer? — Ja, natürlich! Das Arbeitszimmer ist dort.",
+          "ru": "А здесь есть и рабочий кабинет? — Да, конечно! Кабинет там."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2a",
+      "variant": "rule",
+      "badge": "Описание · Прилагательные",
+      "title": "Прилагательные-антонимы, sehr, nicht и aber",
+      "body": "Чтобы описать квартиру или комнату, ставь прилагательные (*Adjektive* — слова, называющие признак) после `ist` или `sind`. В такой позиции они **не меняют окончание** ни в каком роде.\n\n## Как усилить или смягчить оценку\n• **Усиление (sehr)** — *Das Zimmer ist sehr schön.* (Комната очень красивая.)\n• **Отрицание (nicht)** — *Das Zimmer ist nicht teuer.* (Комната недорогая.)\n• **Противопоставление (aber)** — *Sie ist gross, aber sehr dunkel.* (Она большая, но очень тёмная.)",
+      "table": {
+        "caption": "Шесть пар антонимов для жилья",
+        "headers": [
+          "Пара прилагательных",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "**alt ↔ neu**",
+            "старый ↔ новый"
+          ],
+          [
+            "**gross ↔ klein**",
+            "большой ↔ маленький"
+          ],
+          [
+            "**hell ↔ dunkel**",
+            "светлый ↔ тёмный"
+          ],
+          [
+            "**teuer ↔ billig**",
+            "дорогой ↔ дешёвый"
+          ],
+          [
+            "**schön ↔ hässlich**",
+            "красивый ↔ некрасивый"
+          ],
+          [
+            "**breit ↔ schmal**",
+            "широкий ↔ узкий"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Слова ruhig и modern для объявлений",
+        "text": "В описаниях комнат часто встречаются ещё два удобных слова: **ruhig** (тихий, спокойный — *Das Schlafzimmer ist sehr ruhig*) и **modern** (современный — *Die Lampe ist sehr modern*)."
+      },
+      "swissNote": {
+        "title": "Всегда ss в gross и hässlich, аренда во франках",
+        "text": "• В Швейцарии буквы `ß` нет, поэтому **gross** (большой) и **hässlich** (некрасивый) всегда пишутся с `ss`.\n• Арендную плату считают во франках в месяц: *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+          "ru": "Комната очень красивая, но дорогая."
+        },
+        {
+          "de": "550 Franken? Das ist aber sehr billig. Mein Zimmer kostet 1'100 Franken im Monat.",
+          "ru": "550 франков? Это же очень дёшево. Моя комната стоит 1'100 франков в месяц."
+        },
+        {
+          "de": "Mein Haus ist sehr schmal. Es ist nicht teuer und es ist schön.",
+          "ru": "Мой дом очень узкий. Он недорогой и красивый."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2b",
+      "variant": "rule",
+      "badge": "Местоимения и отрицание",
+      "title": "Местоимения er / es / sie и выбор nicht vs kein / keine",
+      "body": "Чтобы не повторять название комнаты в каждом предложении, его заменяют личным местоимением (*Personalpronomen*). В немецком оно зависит от **артикля слова**, а не от рода в русском языке.\n\n## Когда ставить nicht, а когда kein / keine\nОтрицание (*Negation*) в немецком строится двумя словами в зависимости от того, что именно ты отрицаешь:\n• **nicht** — перед прилагательным, наречием места, именем или с глаголом: *Der Stuhl ist nicht schön.* (Стул некрасивый.) · *Walter wohnt nicht hier.* (Вальтер здесь не живёт.)\n• **kein / keine** — перед существительным вместо `ein / eine` или без артикля во множественном числе: *Ich habe kein Arbeitszimmer.* (У меня нет кабинета.) · *Sie haben keine Möbel.* (У них нет мебели.)",
+      "cards": [
+        {
+          "title": "Какой артикль → такое местоимение",
+          "badge": "er · es · sie",
+          "lines": [
+            "**der** Balkon → **er**: *Wo ist der Balkon? — Er ist dort.*\nГде балкон? — Он там.",
+            "**das** Bad / **das** Zimmer → **es**: *Wie ist das Zimmer? — Es ist hell.*\nКакая комната? — Она светлая (в немецком `es`).",
+            "**die** Wohnung / **die** Küche → **sie**: *Wie ist die Küche? — Sie ist klein.*\nКакая кухня? — Она маленькая.",
+            "**die** Zimmer / **die** Möbel (Plural) → **sie**: *Wo sind die Kinderzimmer? — Sie sind dort.*\nГде детские комнаты? — Они там."
+          ]
+        },
+        {
+          "title": "nicht против kein / keine",
+          "badge": "Negation",
+          "lines": [
+            "**nicht** + прилагательное / место / страна\n*Das Zimmer ist **nicht** teuer.* (Комната недорогая.) · *Sie kommt **nicht** aus der Schweiz.* (Она не из Швейцарии.)",
+            "**kein** + существительное `der / das` (вместо `ein`)\n*Das ist **kein** Apfel.* (Это не яблоко.) · *Ich habe **kein** Haus.* (У меня нет дома.)",
+            "**keine** + существительное `die` или множественное число\n*Ich habe **keine** Tochter.* (У меня нет дочери.) · *Sie hat **keine** Kinder.* (У неё нет детей.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не переводи род с русского напрямую",
+        "text": "Слово `das Zimmer` по-русски «комната» (женский род), но в немецком оно среднего рода, поэтому о нём всегда говорят **es**: *Das Zimmer in Chur ist klein, aber **es** ist sehr hell.*"
+      },
+      "examples": [
+        {
+          "de": "Und? Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+          "ru": "Ну как твоя комната в Куре? — Она маленькая, но очень светлая."
+        },
+        {
+          "de": "Der Balkon ist schön. Er ist sehr gross. Die Küche ist klein, sie ist dunkel.",
+          "ru": "Балкон красивый. Он очень большой. Кухня маленькая, она тёмная."
+        },
+        {
+          "de": "Ich habe kein Haus und wohne nicht in Zug.",
+          "ru": "У меня нет дома, и я живу не в Цуге."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3a",
+      "variant": "rule",
+      "badge": "Мебель и множественное число",
+      "title": "Мебель, электроприборы и 5 моделей множественного числа",
+      "body": "Предметы в квартире удобно запоминать тремя группами: мебель (`die Möbel`), электроприборы (`die Elektrogeräte`) и сантехника в ванной (`das Bad`). Во множественном числе (*Plural* — форма для двух и более предметов) у всех существительных один артикль `die`, но окончания бывают пяти видов.\n\n## Три группы вещей дома\n• **Мебель** — `der Schrank` (шкаф), `der Tisch` (стол), `der Schreibtisch` (письменный стол), `der Stuhl` (стул), `der Sessel` (кресло), `das Sofa` (диван), `das Bett` (кровать), `das Regal` (стеллаж, полка), `der Teppich` (ковёр)\n• **Электроприборы** — `die Lampe` (лампа), `der Kühlschrank` (холодильник), `der Herd` (плита), `der Fernseher` (телевизор), `die Waschmaschine` (стиральная машина)\n• **Ванная** — `die Dusche` (душ), `die Badewanne` (ванна), `das Waschbecken` (раковина)",
+      "table": {
+        "caption": "Пять моделей множественного числа (Plural)",
+        "headers": [
+          "Модель",
+          "Примеры с переводом"
+        ],
+        "rows": [
+          [
+            "**- / ¨-** (без окончания)",
+            "das Zimmer → **die Zimmer** (комнаты)\nder Sessel → **die Sessel** (кресла)\nder Fernseher → **die Fernseher** (телевизоры)\ndas Waschbecken → **die Waschbecken** (раковины)"
+          ],
+          [
+            "**-(e)n**",
+            "die Lampe → **die Lampen** (лампы)\ndas Bett → **die Betten** (кровати)\ndie Dusche → **die Duschen** (души)\ndie Wohnung → **die Wohnungen** (квартиры)"
+          ],
+          [
+            "**-e / ¨-e**",
+            "der Tisch → **die Tische** (столы)\ndas Regal → **die Regale** (полки)\nder Stuhl → **die Stühle** (стулья)\nder Schrank → **die Schränke** (шкафы)"
+          ],
+          [
+            "**-er / ¨-er**",
+            "das Bad → **die Bäder** (ванные)\ndas Haus → **die Häuser** (дома)"
+          ],
+          [
+            "**-s**",
+            "das Sofa → **die Sofas** (диваны)\ndas Handy → **die Handys** (мобильные)\ndas Büro → **die Büros** (офисы)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Слово die Möbel бывает только во множественном числе",
+        "text": "В немецком у слова `die Möbel` (мебель) нет единственного числа — с ним всегда стоит `sind` и местоимение `sie`: *Die Möbel **sind** sehr schön. **Sie** sind neu.*"
+      },
+      "examples": [
+        {
+          "de": "Haben Sie Schränke, Sofas und auch Waschmaschinen?",
+          "ru": "У Вас есть шкафы, диваны и стиральные машины?"
+        },
+        {
+          "de": "Die Schränke und die Sofas sind hier, die Waschmaschinen sind dort.",
+          "ru": "Шкафы и диваны здесь, а стиральные машины там."
+        },
+        {
+          "de": "In der Wohnung ist ein Bad mit Dusche und Badewanne.",
+          "ru": "В квартире есть ванная с душем и ванной."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3b",
+      "variant": "rule",
+      "badge": "Оценка и цвета",
+      "title": "Глагол gefallen (нравиться), оценки и цвета",
+      "body": "Чтобы спросить «Как тебе / Вам нравится …?», используют глагол `gefallen`. Его форма зависит от того, **сколько предметов** оценивают: один предмет — `gefällt`, несколько — `gefallen`.\n\n## Восемь базовых цветов и оттенки\n• **Основные цвета** — `schwarz` (чёрный), `grau` (серый), `weiss` (белый), `grün` (зелёный), `braun` (коричневый), `blau` (синий), `rot` (красный), `gelb` (жёлтый)\n• **Оттенки** — приставка `hell-` делает цвет светлее (`hellrot` — светло-красный, `hellgrün` — светло-зелёный), а `dunkel-` темнее (`dunkelrot` — тёмно-красный, `dunkelbraun` — тёмно-коричневый, `dunkelblau` — тёмно-синий)",
+      "cards": [
+        {
+          "title": "gefällt (один предмет) vs gefallen (несколько)",
+          "badge": "dir · Ihnen",
+          "lines": [
+            "Один предмет: *Wie **gefällt** dir / Ihnen der Tisch?*\nКак тебе / Вам нравится стол? (`der Tisch` — один → `gefällt`)",
+            "Несколько предметов: *Wie **gefallen** dir / Ihnen die Stühle?*\nКак тебе / Вам нравятся стулья? (`die Stühle` — много → `gefallen`)",
+            "Привлечь внимание и согласиться: *Schau mal!* (Посмотри!) · *Schauen Sie mal!* (Посмотрите!) · *Das finde ich auch.* (Я тоже так считаю.)"
+          ]
+        },
+        {
+          "title": "Шкала оценок от лучшей к худшей",
+          "badge": "5 ступеней",
+          "lines": [
+            "**Sehr gut.** — Очень хорошо. · **Gut.** — Хорошо.",
+            "**Nicht schlecht.** — Неплохо.",
+            "**Es geht.** — Так себе (нормально). · **Nicht so gut.** — Не очень. · **Schlecht.** — Плохо."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не путай «dir / Ihnen» с подлежащим",
+        "text": "В вопросе *Wie gefallen Ihnen die Stühle?* слово `Ihnen` (Вам) не влияет на глагол — глагол `gefallen` стоит во множественном числе из-за `die Stühle`. С одним предметом на «Вы» будет `gefällt`: *Wie **gefällt** Ihnen das Bett hier?*"
+      },
+      "swissNote": {
+        "title": "Белый цвет в Швейцарии — weiss",
+        "text": "Цвет `weiss` (белый) в Швейцарии всегда пишется с `ss`: *Mein Kühlschrank ist **weiss**.* · *Das Sofa ist **weiss**.*"
+      },
+      "examples": [
+        {
+          "de": "Wie gefallen Ihnen denn die Stühle? — Sehr gut. Die Farbe ist sehr schön.",
+          "ru": "Как Вам стулья? — Очень нравятся. Цвет очень красивый."
+        },
+        {
+          "de": "Schau mal! Wie gefällt dir die Lampe dort? — Nicht schlecht. Sie ist sehr modern!",
+          "ru": "Посмотри! Как тебе та лампа? — Неплохо. Она очень современная!"
+        },
+        {
+          "de": "Mein Kühlschrank ist dunkelrot. Und dein Kühlschrank? — Mein Kühlschrank ist weiss.",
+          "ru": "Мой холодильник тёмно-красный. А твой? — Мой холодильник белый."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4a",
+      "variant": "rule",
+      "badge": "Числа · 100–1'000'000",
+      "title": "Сотни, тысячи, миллион, цены и размеры",
+      "body": "Для аренды и покупки мебели нужны числа от ста до миллиона, а также единицы длины и площади. В немецком составные числа до миллиона пишутся **слитно в одно слово**, а `eine Million` — отдельно и с заглавной буквы.\n\n## Размеры и площадь\n• **Длина** — `1 Meter (m) = 100 Zentimeter (cm)` (1 метр = 100 сантиметров)\n• **Габариты через mal («на»)** — `60 × 120 cm` читают *sechzig mal hundertzwanzig Zentimeter*\n• **Площадь** — `1 m² / 1 qm = ein Quadratmeter` (один квадратный метр)",
+      "table": {
+        "caption": "Большие числа, цены и размеры",
+        "headers": [
+          "Запись",
+          "Как читать и переводить"
+        ],
+        "rows": [
+          [
+            "**100** / **200** / **300**",
+            "(ein-)hundert / zweihundert / dreihundert"
+          ],
+          [
+            "**400** / **500** / **600**",
+            "vierhundert / fünfhundert / sechshundert"
+          ],
+          [
+            "**700** / **800** / **900**",
+            "siebenhundert / achthundert / neunhundert"
+          ],
+          [
+            "**1'000** / **10'000**",
+            "(ein-)tausend / zehntausend"
+          ],
+          [
+            "**100'000** / **1'000'000**",
+            "hunderttausend / eine Million"
+          ],
+          [
+            "**Fr. 299.–**",
+            "zweihundertneunundneunzig Franken"
+          ],
+          [
+            "**Fr. 9.50**",
+            "neun Franken fünfzig (9 франков 50 раппенов)"
+          ],
+          [
+            "**60 × 120 cm**",
+            "sechzig mal hundertzwanzig Zentimeter"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Апостроф в тысячах, запись франков и мобильные номера",
+        "text": "• Тысячи в Швейцарии отделяют апострофом: `1'000`, `1'600`, `1'000'000`.\n• Цену пишут с `Fr.` впереди, а ровную сумму без раппенов закрывают точкой и тире: **Fr. 299.–**, **Fr. 1'200.–** (с раппенами ставят точку: **Fr. 9.50**).\n• Швейцарские мобильные номера (`Handynummer`) начинаются с `076 / 077 / 078 / 079` и делятся на блоки: `077 701 10 80`."
+      },
+      "examples": [
+        {
+          "de": "Was kostet das Sofa? — Fr. 299.–.",
+          "ru": "Сколько стоит диван? — 299 франков."
+        },
+        {
+          "de": "Wie gross ist das Kinderbett? — 60 mal 120 Zentimeter.",
+          "ru": "Какого размера детская кровать? — 60 на 120 сантиметров."
+        },
+        {
+          "de": "Meine Handynummer ist 076 666 77 00.",
+          "ru": "Мой номер мобильного: 076 666 77 00."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4b",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Объявления",
+      "title": "Как читать объявления о жилье (Wohnungsinserate)",
+      "body": "В объявлениях об аренде почти каждое второе слово сокращено, чтобы текст поместился в пару строк. Главное — сразу отличить `suchen` (ищу жильё) от `vermieten` (сдаю жильё) и проверить, входят ли в цену коммунальные расходы (`NK`).\n\n## Частые фразы из объявлений\n• **ab sofort** — сразу, немедленно (*suche ab sofort eine 2-Zi.-Whg.* — ищу 2-комнатную квартиру с этого момента)\n• **von privat** — от частного лица (без агентства)\n• **3. Stock** — 3-й этаж · **Einbauküche** — встроенная кухня · **Tiefgarage** — подземный гараж\n• **2–3 Monatsmieten Kaution** — залог в размере 2–3 месячных арендных плат\n• **Ich freue mich auf Ihren Anruf.** — Жду Вашего звонка (вежливая концовка объявления, дословно «радуюсь Вашему звонку»).",
+      "table": {
+        "caption": "Сокращения в объявлениях о жилье",
+        "headers": [
+          "Сокращение",
+          "Расшифровка и перевод"
+        ],
+        "rows": [
+          [
+            "**Zi.**",
+            "das Zimmer (комната: `2-Zi.-Whg.`)"
+          ],
+          [
+            "**Whg.**",
+            "die Wohnung (квартира)"
+          ],
+          [
+            "**m² / qm**",
+            "der Quadratmeter (квадратный метр)"
+          ],
+          [
+            "**NK**",
+            "die Nebenkosten (коммунальные расходы)"
+          ],
+          [
+            "**inkl.**",
+            "inklusive (включая: `inkl. NK`)"
+          ],
+          [
+            "**ca.**",
+            "circa (около, примерно)"
+          ],
+          [
+            "**möbl.**",
+            "möbliert (меблированный)"
+          ],
+          [
+            "**max.**",
+            "maximal (максимум, не больше)"
+          ],
+          [
+            "**Fr.**",
+            "der Franken (франк)"
+          ],
+          [
+            "**Tel.**",
+            "das Telefon (телефон)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "suchen (искать) vs vermieten (сдавать)",
+        "text": "В первой строчке объявления сразу видно, кто его подал:\n• **Ehepaar sucht eine 3-4-Zimmer-Wohnung** — пара ищет квартиру.\n• **Vermiete möbliertes Appartement, 36 m²** — сдаю меблированную студию, 36 м²."
+      },
+      "swissNote": {
+        "title": "Объявления на рынке жилья Швейцарии",
+        "text": "• Объявление в Швейцарии называют **das Inserat** (множественное `die Inserate`).\n• В швейцарских объявлениях почти всегда пишут `Fr. 1'600.– inkl. NK` (включая коммунальные) и указывают залог `Kaution`.\n• Объявление о комнате в общей квартире часто озаглавливают **Zimmer frei!** («Свободна комната!»): *Es ist 21 Quadratmeter gross, hell, ruhig und kostet 650 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Vermiete möbliertes Appartement, 36 m², neue Küche, Fr. 1'600.– inkl. NK.",
+          "ru": "Сдаю меблированную студию, 36 м², новая кухня, 1'600 франков включая коммунальные."
+        },
+        {
+          "de": "Frau sucht ab sofort 2-Zi.-Whg. mit Balkon in Uster bis max. Fr. 1'300.– inkl. NK.",
+          "ru": "Женщина ищет с этого момента 2-комнатную квартиру с балконом в Устере до макс. 1'300 франков вкл. коммунальные."
+        },
+        {
+          "de": "Ich freue mich auf Ihren Anruf. Tel. 078 788 67 67.",
+          "ru": "Жду Вашего звонка. Тел. 078 788 67 67."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5a",
+      "variant": "rule",
+      "badge": "Звонок по объявлению",
+      "title": "Телефонный разговор: цвет, размеры и просмотр мебели",
+      "body": "Когда звонишь по объявлению о продаже мебели (`verkaufen` — продавать), разговор идёт по чёткой схеме: поздороваться, уточнить наличие, спросить цвет и точные размеры и договориться о просмотре (`anschauen`).\n\n## Разговорные связки в живом диалоге\nЧтобы не звучать как робот, используй короткие реакции:\n• **Проверить факт** — `…, richtig?` / `…, oder?` (верно? / не так ли?) → ответ `Ja, genau.` (Да, точно.)\n• **Поддержать беседу** — `Aha, gut!` (Ага, хорошо!) · `Also, …` (Итак / ну, …) · `Ah ja, danke.` (А, да, спасибо.)",
+      "cards": [
+        {
+          "title": "Пять шагов звонка по объявлению",
+          "badge": "Am Telefon",
+          "lines": [
+            "1. **Начало**: *Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?* / *Ist das Sofa noch da?*\nДобрый день, это Хюслер. Вы ведь продаёте письменный стол, верно? / Диван ещё есть?",
+            "2. **Цвет**: *Welche Farbe hat der Tisch?* — *Also, er ist dunkelbraun.*\nКакого цвета стол? — Ну, он тёмно-коричневый.",
+            "3. **Размеры и возраст**: *Wie lang / breit / hoch / alt ist er denn?*\nКакой он длины / ширины / высоты / сколько ему лет?",
+            "4. **Просмотр**: *Ich möchte den Tisch gern anschauen. Sind Sie heute / morgen zu Hause?*\nЯ хочу посмотреть стол. Вы сегодня / завтра дома?",
+            "5. **Адрес**: *Ja, ich bin da.* — *Und wo wohnen Sie?* — *An der Brunnaustrasse 76.*\nДа, я дома. — А где Вы живёте? — На Бруннауштрассе, 76."
+          ]
+        },
+        {
+          "title": "Обозначения размеров и точность",
+          "badge": "H · B · T",
+          "lines": [
+            "**H / h** = Höhe / **hoch** (высота / высокий) · **B / b** = Breite / **breit** (ширина / широкий) · **T / t** = Tiefe / **tief** (глубина / глубокий)",
+            "**ungefähr** (`ca.`) — примерно: *ungefähr zwei Meter lang* (около двух метров в длину, например `2,02 m`)",
+            "**(ganz) genau** — точно, ровно: *Ganz genau ist er zwei Meter und zwei Zentimeter lang.*"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Долгие и краткие гласные e и i (Phonetik)",
+        "text": "В немецком длина гласной меняет звучание слова (долгота — в открытом слоге, перед `h` или при удвоении; краткость — перед двумя согласными):\n• **Долгое e** — `der Tee` (чай), `das Ehepaar` (супружеская пара), `zehn` (десять), `Meter` (метр), `lebe` (живу), `lesen` (читать), `wenig` (немного)\n• **Краткое e** — `das Bett` (кровать), `die Adresse` (адрес), `sechzig` (шестьдесят), `jetzt` (сейчас), `Text` (текст)\n• **Долгое i** — `die Miete` (аренда), `hier` (здесь), `die Musik` (музыка), `die Familie` (семья), `Liter` (литр), `Kilo` (килограмм)\n• **Краткое i** — `der Tisch` (стол), `das Zimmer` (комната), `billig` (дёшево), `richtig` (верно), `Milch` (молоко), `Fisch` (рыба)"
+      },
+      "swissNote": {
+        "title": "Улица с предлогом «an»: An der Brunnaustrasse 76",
+        "text": "В Швейцарии в ответе на вопрос *Wo wohnen Sie?* перед названием улицы говорят **an der**: *An der Brunnaustrasse 76.* (в Германии чаще *In der …-strasse*). Слово `Strasse` всегда пишется с `ss`."
+      },
+      "examples": [
+        {
+          "de": "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+          "ru": "Добрый день, это Хюслер. Вы ведь продаёте письменный стол, верно? — Да, точно."
+        },
+        {
+          "de": "Wie breit ist das Sofa ungefähr? — Es ist genau 2,50 Meter breit.",
+          "ru": "Какой ширины примерно диван? — Он ровно 2,50 метра в ширину."
+        },
+        {
+          "de": "Ich möchte das Sofa gern anschauen. Sind Sie heute zu Hause? — Ja, ich bin da.",
+          "ru": "Я хочу посмотреть диван. Вы сегодня дома? — Да, я дома."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5b",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Договор и офис",
+      "title": "Договор аренды, банковская выписка и правила в офисе",
+      "body": "После переезда в новую квартиру приходят два важных документа — договор аренды (`der Mietvertrag`) и выписка со счёта (`der Kontoauszug`), а на работе действуют правила поведения в офисе (`Regeln im Büro`).\n\n## Из чего складывается плата за жильё\n• **Miete + Nebenkosten (NK) = Monatsmiete gesamt** — чистая аренда плюс коммунальные дают итоговую плату за месяц (например, `Fr. 1'090.– + Fr. 110.– = Fr. 1'200.–`).\n• **Дополнительные счета** — отдельно часто списывают электричество (`der Strom`) и телевидение (`TV`).\n\n## Что разрешено и запрещено в офисе\n• **Разрешено (erlaubt)** — есть и пить на кухне, выходить на балкон, говорить тихо (`Sprechen Sie leise` — говорите тихо).\n• **Запрещено (verboten / nicht erlaubt)** — *Essen und Rauchen am Schreibtisch ist verboten.* (Есть и курить за рабочим столом запрещено.) · *Bitte telefonieren Sie nicht privat.* (Пожалуйста, не звоните по личным делам.) · *Hunde sind im Büro nicht erlaubt.* (Собаки в офисе не разрешены.)",
+      "table": {
+        "caption": "Ключевые слова договора, счёта и офиса",
+        "headers": [
+          "Слово или фраза",
+          "Что значит"
+        ],
+        "rows": [
+          [
+            "**der Mietvertrag, ¨-e**",
+            "договор аренды"
+          ],
+          [
+            "**die Miete / die Nebenkosten**",
+            "аренда / коммунальные расходы (NK)"
+          ],
+          [
+            "**die Heizung / der Strom**",
+            "отопление / электричество"
+          ],
+          [
+            "**die Lastschrift, -en**",
+            "списание со счёта (минус в выписке)"
+          ],
+          [
+            "**die Gutschrift, -en**",
+            "зачисление на счёт (плюс в выписке)"
+          ],
+          [
+            "**der Lohn / der Bargeldbezug**",
+            "зарплата / снятие наличных"
+          ],
+          [
+            "**erlaubt ↔ verboten**",
+            "разрешено ↔ запрещено"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Слова из швейцарской выписки и переписки",
+        "text": "• В швейцарских банковских выписках зарплату называют **der Lohn**, а снятие наличных в банкомате — **der Bargeldbezug**.\n• В коротких сообщениях друзьям в Швейцарии здороваются **Hoi!**: *Hoi Maria, im Internet sind heute Inserate: Schreibtisch, Sofa schwarz, nicht teuer!*"
+      },
+      "examples": [
+        {
+          "de": "Die Miete beträgt Fr. 1'090.– und die Nebenkosten Fr. 110.–.",
+          "ru": "Аренда составляет 1'090 франков, а коммунальные расходы — 110 франков."
+        },
+        {
+          "de": "Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche.",
+          "ru": "Есть и курить за рабочим столом запрещено. Но у нас есть кухня."
+        },
+        {
+          "de": "Hunde sind im Büro nicht erlaubt. Bitte telefonieren Sie nicht privat.",
+          "ru": "Собаки в офисе не разрешены. Пожалуйста, не звоните по личным делам."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-6a",
+      "variant": "tip",
+      "badge": "Итог · Чек-лист",
+      "title": "Пять частых ошибок перед проверкой",
+      "body": "Короткая проверка пяти правил, где чаще всего ошибаются в теме жилья.\n\n## На что смотреть\n• **Местоимение зависит от немецкого артикля**\n  `der Balkon / der Schrank → er` · `das Zimmer / das Bad / das Sofa → es` · `die Wohnung / die Küche → sie` · множественное число (`die Stühle` — стулья) → `sie`\n• **Выбор nicht или kein / keine**\n  с прилагательным, местом или страной ставят `nicht` (*nicht teuer* — недорого, *nicht verheiratet* — не в браке, *nicht aus der Schweiz* — не из Швейцарии), а с существительным без определённого артикля — `kein / keine` (*kein Haus* — нет дома, *keine Wohnung* — нет квартиры, *keine Kinder* — нет детей)\n• **gefällt (один предмет) vs gefallen (несколько)**\n  *Wie gefällt dir das Bett?* (Как тебе кровать?) · *Wie gefallen Ihnen die Stühle?* (Как Вам стулья?)\n• **Множественное число и слово die Möbel**\n  `die Möbel` всегда во множественном числе (*Die Möbel sind neu* — Мебель новая); у сложных слов род и Plural берут по последнему слову (`das Wohnzimmer → die Wohnzimmer`, `der Kühlschrank → die Kühlschränke`)\n• **Размеры, сокращения и звонок**\n  `H / B / T` (`hoch` — высота, `breit` — ширина, `tief` — глубина), `1,40 mal 2,00 Meter`, `inkl. NK` (вкл. коммунальные), `ca.` (около), `möbl.` (меблированная), *Ich möchte das Bett gern anschauen.* (Я хочу посмотреть кровать.)",
+      "swissNote": {
+        "title": "Швейцарские маркеры урока",
+        "text": "`der Gang` (коридор) · `das Inserat` (объявление) · `An der …-strasse` (адрес улицы) · `Fr. 1'200.– inkl. NK` (франки, апостроф в тысячах, коммунальные) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!` · всегда `ss` (`gross`, `hässlich`, `weiss`, `Strasse`)"
+      },
+      "examples": [
+        {
+          "de": "Der Schrank ist sehr schön. Was kostet er? — Er kostet 500 Franken.",
+          "ru": "Шкаф очень красивый. Сколько он стоит? — Он стоит 500 франков."
+        },
+        {
+          "de": "Sie hat keine Wohnung und sie ist nicht verheiratet.",
+          "ru": "У неё нет квартиры, и она не замужем."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 главных конструкций Лекции 4",
+    "intro": "Опорные фразы по всем темам урока.",
+    "items": [
+      {
+        "de": "Das ist meine Wohnung. Hier ist der Gang und dort ist die Küche.",
+        "ru": "Это моя квартира. Здесь коридор, а там кухня."
+      },
+      {
+        "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+        "ru": "Комната очень красивая, но дорогая."
+      },
+      {
+        "de": "Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+        "ru": "Как твоя комната в Куре? — Она маленькая, но очень светлая."
+      },
+      {
+        "de": "Der Stuhl ist nicht schön. Sie haben keine Möbel.",
+        "ru": "Стул некрасивый. У них нет мебели."
+      },
+      {
+        "de": "Wie gefällt dir der Tisch? — Nicht so gut. Und wie gefallen Ihnen die Stühle? — Sehr gut!",
+        "ru": "Как тебе стол? — Не очень. А как Вам стулья? — Очень нравятся!"
+      },
+      {
+        "de": "Mein Kühlschrank ist weiss und mein Sofa ist dunkelblau.",
+        "ru": "Мой холодильник белый, а диван тёмно-синий."
+      },
+      {
+        "de": "Vermiete möbliertes Appartement, ca. 36 m², Fr. 1'600.– inkl. NK.",
+        "ru": "Сдаю меблированную студию, ок. 36 м², 1'600 франков вкл. коммунальные."
+      },
+      {
+        "de": "Guten Tag. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+        "ru": "Добрый день. Вы ведь продаёте письменный стол, верно? — Да, точно."
+      },
+      {
+        "de": "Wie gross ist das Bett? — 1,40 mal 2,00 Meter. Ich möchte es gern anschauen.",
+        "ru": "Какого размера кровать? — 1,40 на 2,00 метра. Я хочу её посмотреть."
+      },
+      {
+        "de": "Sind Sie heute zu Hause? Und wo wohnen Sie? — Ja, ich bin da. An der Brunnaustrasse 76.",
+        "ru": "Вы сегодня дома? И где Вы живёте? — Да, я дома. На Бруннауштрассе, 76."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Комнаты и определённый артикль",
+      "subtitle": "Комнаты квартиры, der Gang, hier / dort и ein → der / das / die",
+      "minutes": 5,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Описание жилья, er / es / sie и отрицание",
+      "subtitle": "Прилагательные-антонимы, местоимения по роду и nicht vs kein / keine",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Мебель, множественное число, gefallen и цвета",
+      "subtitle": "Пять моделей Plural, die Möbel, нравится / не нравится и оттенки",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Числа до миллиона и объявления",
+      "subtitle": "Сотни, тысячи с апострофом, цены в Fr. и сокращения в Inseraten",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Звонок, договор аренды и офис",
+      "subtitle": "Разговор по объявлению, H / B / T, долгие и краткие e / i, выписка и правила",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Итог",
+      "title": "Пять частых ошибок",
+      "subtitle": "Проверка главных правил перед практикой",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l04-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Швейцарская лексика",
+      "type": "choice",
+      "promptRu": "Как в Швейцарии называют коридор или прихожую в квартире?",
+      "options": [
+        "der Gang",
+        "das Bad",
+        "der Balkon",
+        "die Küche"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии коридор в квартире называют **der Gang** (множественное `die Gänge`)."
+    },
+    {
+      "id": "l04-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Комнаты",
+      "type": "match",
+      "promptRu": "Соедини немецкое название комнаты с переводом:",
+      "pairs": [
+        {
+          "left": "das Schlafzimmer",
+          "right": "спальня"
+        },
+        {
+          "left": "das Wohnzimmer",
+          "right": "гостиная"
+        },
+        {
+          "left": "das Arbeitszimmer",
+          "right": "рабочий кабинет"
+        },
+        {
+          "left": "die Küche",
+          "right": "кухня"
+        }
+      ],
+      "explanationRu": "Все сложные слова на `-zimmer` среднего рода (`das`), а `die Küche` — женского рода."
+    },
+    {
+      "id": "l04-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Определённый артикль",
+      "type": "cloze",
+      "promptRu": "Дополни диалог: при первом упоминании ставь ein / eine, при втором — der / die:",
+      "parts": [
+        "Ist hier auch ",
+        " Balkon? — Ja, ",
+        " Balkon ist dort. Und ist hier ",
+        " Küche? — Ja, ",
+        " Küche ist hier."
+      ],
+      "bank": [
+        "ein",
+        "der",
+        "eine",
+        "die",
+        "das"
+      ],
+      "answers": [
+        "ein",
+        "der",
+        "eine",
+        "die"
+      ],
+      "translationRu": "Здесь есть и балкон? — Да, балкон там. А здесь есть кухня? — Да, кухня здесь.",
+      "explanationRu": "Впервые называем предмет через `ein / eine` (`ein Balkon`, `eine Küche`), а при повторе переходим на `der / die` (`der Balkon`, `die Küche`)."
+    },
+    {
+      "id": "l04-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Вопрос о комнате",
+      "type": "builder",
+      "promptRu": "Собери вопрос о том, где находится кухня:",
+      "translationRu": "А где кухня?",
+      "correctTokens": [
+        "Wo",
+        "ist",
+        "denn",
+        "die",
+        "Küche"
+      ],
+      "distractors": [
+        "der",
+        "sind"
+      ],
+      "explanationRu": "На 1-м месте вопросительное слово `Wo`, на 2-м — глагол **ist**, а `die Küche` женского рода."
+    },
+    {
+      "id": "l04-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Антонимы",
+      "type": "match",
+      "promptRu": "Соедини прилагательные с противоположным значением:",
+      "pairs": [
+        {
+          "left": "alt",
+          "right": "neu"
+        },
+        {
+          "left": "hell",
+          "right": "dunkel"
+        },
+        {
+          "left": "teuer",
+          "right": "billig"
+        },
+        {
+          "left": "breit",
+          "right": "schmal"
+        }
+      ],
+      "explanationRu": "Базовые пары антонимов: `alt ↔ neu` (старый/новый), `hell ↔ dunkel` (светлый/тёмный), `teuer ↔ billig` (дорогой/дешёвый), `breit ↔ schmal` (широкий/узкий)."
+    },
+    {
+      "id": "l04-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · sehr, aber, nicht",
+      "type": "cloze",
+      "promptRu": "Вставь слова sehr, aber и nicht по смыслу:",
+      "parts": [
+        "Das Zimmer ist ",
+        " schön, ",
+        " es ist ",
+        " billig."
+      ],
+      "bank": [
+        "sehr",
+        "aber",
+        "nicht",
+        "kein"
+      ],
+      "answers": [
+        "sehr",
+        "aber",
+        "nicht"
+      ],
+      "translationRu": "Комната очень красивая, но она недешёвая.",
+      "explanationRu": "`sehr` усиливает признак (`sehr schön`), `aber` противопоставляет, а перед прилагательным `billig` всегда стоит **nicht**."
+    },
+    {
+      "id": "l04-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Местоимение er / es / sie",
+      "type": "choice",
+      "promptRu": "Какое местоимение заменяет слово «das Zimmer»?",
+      "contextDe": "Wie ist dein Zimmer in Chur? — ___ ist klein, aber sehr hell.",
+      "options": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`das Zimmer` среднего рода (`das`), поэтому его заменяет местоимение **Es** (а не `Sie`)."
+    },
+    {
+      "id": "l04-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · nicht vs kein / keine",
+      "type": "cloze",
+      "promptRu": "Выбери правильное отрицание: nicht, kein или keine:",
+      "parts": [
+        "Das Bad ist ",
+        " gross, und die Wohnung hat ",
+        " Arbeitszimmer und ",
+        " Möbel."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "translationRu": "Ванная небольшая, и в квартире нет кабинета и нет мебели.",
+      "explanationRu": "Перед прилагательным `gross` стоит **nicht**, перед `das Arbeitszimmer` — **kein**, а перед множественным `die Möbel` — **keine**."
+    },
+    {
+      "id": "l04-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Множественное число",
+      "type": "match",
+      "promptRu": "Соедини предмет мебели с его формой множественного числа:",
+      "pairs": [
+        {
+          "left": "der Stuhl",
+          "right": "die Stühle"
+        },
+        {
+          "left": "das Bett",
+          "right": "die Betten"
+        },
+        {
+          "left": "der Schrank",
+          "right": "die Schränke"
+        },
+        {
+          "left": "das Sofa",
+          "right": "die Sofas"
+        }
+      ],
+      "explanationRu": "Разные модели Plural: `¨-e` (`Stühle`, `Schränke`), `-en` (`Betten`) и `-s` (`Sofas`)."
+    },
+    {
+      "id": "l04-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Слово die Möbel",
+      "type": "choice",
+      "promptRu": "Выбери правильный глагол для слова «die Möbel»:",
+      "contextDe": "Die Möbel ___ sehr modern und nicht teuer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Слово `die Möbel` употребляется только во множественном числе, поэтому всегда нужно **sind**."
+    },
+    {
+      "id": "l04-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Диалог с gefallen",
+      "type": "dialogue",
+      "situationRu": "В мебельном магазине продавец спрашивает на «Вы» о стульях, и они тебе очень нравятся",
+      "speakerName": "Продавец",
+      "speakerLineDe": "Hier sind Stühle und Tische. Wie gefallen Ihnen denn die Stühle?",
+      "speakerLineRu": "Здесь стулья и столы. Как Вам стулья?",
+      "options": [
+        "Sehr gut! Sie sind sehr modern und die Farbe ist schön.",
+        "Sehr gut! Er ist sehr modern.",
+        "Es geht. Ich habe keine Möbel.",
+        "Nein, das Zimmer ist dunkel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Stühle` во множественном числе → местоимение **Sie** и глагол **sind**. «Очень нравятся» — **Sehr gut!**"
+    },
+    {
+      "id": "l04-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Вопрос с gefallen",
+      "type": "builder",
+      "promptRu": "Собери вопрос на «ты» про один стол:",
+      "translationRu": "Как тебе нравится стол?",
+      "correctTokens": [
+        "Wie",
+        "gefällt",
+        "dir",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "gefallen",
+        "die"
+      ],
+      "explanationRu": "`der Tisch` в единственном числе, поэтому глагол стоит в форме **gefällt**."
+    },
+    {
+      "id": "l04-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Размеры",
+      "type": "choice",
+      "promptRu": "Как правильно прочитать размер детской кровати «60 × 120 cm»?",
+      "options": [
+        "sechzig mal hundertzwanzig Zentimeter",
+        "sechzehn mal zweihundert Zentimeter",
+        "sechzig und hundertzwanzig Meter",
+        "sechshundert mal zwanzig Zentimeter"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Знак `×` в размерах читают **mal**, `60` — `sechzig`, `120` — `hundertzwanzig`, `cm` — `Zentimeter`."
+    },
+    {
+      "id": "l04-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Большие числа",
+      "type": "match",
+      "promptRu": "Соедини число в швейцарской записи с его чтением:",
+      "pairs": [
+        {
+          "left": "1'000",
+          "right": "tausend"
+        },
+        {
+          "left": "10'000",
+          "right": "zehntausend"
+        },
+        {
+          "left": "100'000",
+          "right": "hunderttausend"
+        },
+        {
+          "left": "1'000'000",
+          "right": "eine Million"
+        }
+      ],
+      "explanationRu": "В Швейцарии тысячи отделяют апострофом; `1'000`–`100'000` пишутся в одно слово, а `eine Million` — отдельно с заглавной."
+    },
+    {
+      "id": "l04-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Сокращения в объявлениях",
+      "type": "match",
+      "promptRu": "Соедини сокращение из объявления о квартире с его значением:",
+      "pairs": [
+        {
+          "left": "NK",
+          "right": "коммунальные расходы"
+        },
+        {
+          "left": "inkl.",
+          "right": "включая"
+        },
+        {
+          "left": "möbl.",
+          "right": "меблированный"
+        },
+        {
+          "left": "ca.",
+          "right": "примерно, около"
+        }
+      ],
+      "explanationRu": "`NK` = `die Nebenkosten`, `inkl.` = `inklusive`, `möbl.` = `möbliert`, `ca.` = `circa`."
+    },
+    {
+      "id": "l04-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Объявление об аренде",
+      "type": "choice",
+      "promptRu": "Что означает объявление: «Vermiete möbliertes Appartement, 36 m², Fr. 1'600.– inkl. NK»?",
+      "options": [
+        "Сдаётся меблированная студия 36 м², 1'600 франков включая коммунальные",
+        "Ищут квартиру 36 м² без мебели и без коммунальных",
+        "Продаётся мебель за 1'600 франков",
+        "Сдаётся 3-комнатная квартира с садом за 1'600 франков"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Vermiete` — сдаю в аренду, `möbliertes Appartement` — меблированная студия, `inkl. NK` — включая коммунальные расходы."
+    },
+    {
+      "id": "l04-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Звонок по объявлению",
+      "type": "dialogue",
+      "situationRu": "Ты звонишь господину Шмидхаузеру по объявлению о продаже письменного стола",
+      "speakerName": "Господин Шмидхаузер",
+      "speakerLineDe": "Schmidhauser.",
+      "speakerLineRu": "Шмидхаузер (слушаю).",
+      "options": [
+        "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?",
+        "Hoi! Wo ist denn die Küche?",
+        "Auf Wiederhören! Das Zimmer ist sehr klein.",
+        "Guten Tag. Ich habe keine Möbel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Вежливое начало звонка по объявлению: представиться (`hier ist …`) и уточнить предмет через **Sie verkaufen doch …, richtig?**"
+    },
+    {
+      "id": "l04-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Вопрос о цвете",
+      "type": "builder",
+      "promptRu": "Собери вопрос о цвете стола:",
+      "translationRu": "Какого цвета стол?",
+      "correctTokens": [
+        "Welche",
+        "Farbe",
+        "hat",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "Was",
+        "sind"
+      ],
+      "explanationRu": "Устойчивый вопрос о цвете — **Welche Farbe hat …?** (`Welche Farbe` стоит на 1-м месте, глагол `hat` — на 2-м)."
+    },
+    {
+      "id": "l04-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Швейцарский адрес улицы",
+      "type": "choice",
+      "promptRu": "Как в Швейцарии отвечают на вопрос «Und wo wohnen Sie?» с названием улицы?",
+      "contextDe": "Und wo wohnen Sie? — ___ Brunnaustrasse 76.",
+      "options": [
+        "An der",
+        "Aus dem",
+        "Mit die",
+        "Bei das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии с названием улицы говорят **An der …-strasse**: *An der Brunnaustrasse 76.*"
+    },
+    {
+      "id": "l04-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Выписка и аренда",
+      "type": "match",
+      "promptRu": "Соедини термин из договора аренды и банковской выписки с переводом:",
+      "pairs": [
+        {
+          "left": "die Miete",
+          "right": "арендная плата"
+        },
+        {
+          "left": "die Lastschrift",
+          "right": "списание со счёта"
+        },
+        {
+          "left": "die Gutschrift",
+          "right": "зачисление на счёт"
+        },
+        {
+          "left": "der Bargeldbezug",
+          "right": "снятие наличных"
+        }
+      ],
+      "explanationRu": "В швейцарской выписке (`Kontoauszug`) расходы идут как `Lastschrift`, поступления (например, `Lohn`) — как `Gutschrift`, а снятие наличных — `Bargeldbezug`."
+    },
+    {
+      "id": "l04-s6-01",
+      "stepId": "step-6",
+      "topic": "Итог · Местоимения er / es / sie",
+      "type": "cloze",
+      "promptRu": "Вставь правильные местоимения Er, Es и Sie:",
+      "parts": [
+        "Der Schrank ist schön. ",
+        " kostet 500 Franken. Das Regal ist modern. ",
+        " kostet 50 Franken. Und die Stühle? ",
+        " sind sehr alt."
+      ],
+      "bank": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "answers": [
+        "Er",
+        "Es",
+        "Sie"
+      ],
+      "translationRu": "Шкаф красивый. Он стоит 500 франков. Стеллаж современный. Он стоит 50 франков. А стулья? Они очень старые.",
+      "explanationRu": "`der Schrank → Er`, `das Regal → Es`, `die Stühle (Plural) → Sie`."
+    },
+    {
+      "id": "l04-s6-02",
+      "stepId": "step-6",
+      "topic": "Итог · Швейцарская орфография",
+      "type": "choice",
+      "promptRu": "Выбери вариант, написанный по швейцарскому стандарту (без «ß»):",
+      "contextDe": "Das Wohnzimmer ist sehr ___ und der Kühlschrank ist ___.",
+      "options": [
+        "groß / weiß",
+        "gross / weiss",
+        "gross / weiß",
+        "groß / weiss"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В Швейцарии буквы `ß` нет — всегда пишут `ss`: **gross** и **weiss**.",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l04-s6-03",
+      "stepId": "step-6",
+      "topic": "Итог · Звонок о кровати",
+      "type": "dialogue",
+      "situationRu": "Продавец только что назвал размеры кровати, и ты хочешь прийти её посмотреть",
+      "speakerName": "Господин Видлер",
+      "speakerLineDe": "Es ist weiss und 1,40 mal 2,00 Meter gross.",
+      "speakerLineRu": "Она белая и размером 1,40 на 2,00 метра.",
+      "options": [
+        "Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?",
+        "Aha, gut. Wie gefallen dir die Betten?",
+        "Nein, ich komme nicht aus der Schweiz.",
+        "Hoi! Das Bett ist kein gross."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Естественный следующий шаг в звонке: **Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?**"
+    },
+    {
+      "id": "l04-s6-04",
+      "stepId": "step-6",
+      "topic": "Итог · Отрицание",
+      "type": "builder",
+      "promptRu": "Собери фразу с правильным отрицанием:",
+      "translationRu": "Комната недорогая.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "nicht",
+        "teuer"
+      ],
+      "distractors": [
+        "kein",
+        "keine"
+      ],
+      "explanationRu": "Перед прилагательным `teuer` всегда ставят **nicht** (не `kein`)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-04-a",
+      "badge": "Раздел A",
+      "title": "Комнаты и определённый артикль",
+      "subtitle": "Комнаты квартиры, der / das / die, hier / dort и ударение",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-04-b",
+      "badge": "Раздел B",
+      "title": "Прилагательные, er / es / sie и отрицание",
+      "subtitle": "Антонимы, sehr / aber, местоимения и nicht vs kein / keine",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-04-c",
+      "badge": "Раздел C",
+      "title": "Мебель, множественное число, gefallen и цвета",
+      "subtitle": "Мебель, 5 моделей Plural, оценки и оттенки цветов",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-04-d",
+      "badge": "Раздел D",
+      "title": "Числа до миллиона и объявления",
+      "subtitle": "Сотни, тысячи, цены во франках и сокращения в Inseraten",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-04-e",
+      "badge": "Раздел E и итог",
+      "title": "Звонок, договор аренды, офис и микс",
+      "subtitle": "Телефонный диалог, фонетика, банковская выписка и правила в офисе",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l04-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Комнаты",
+      "type": "choice",
+      "promptRu": "Какая комната предназначена для работы дома?",
+      "options": [
+        "das Schlafzimmer",
+        "das Arbeitszimmer",
+        "das Kinderzimmer",
+        "das Badezimmer"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Arbeit` (работа) + `das Zimmer` (комната) = **das Arbeitszimmer** (рабочий кабинет)."
+    },
+    {
+      "id": "l04-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · ein / eine → der / das / die",
+      "type": "cloze",
+      "promptRu": "Поставь сначала неопределённый, а затем определённый артикль:",
+      "parts": [
+        "St. Gallen ist ",
+        " Stadt in der Ostschweiz. ",
+        " Stadt ist sehr schön."
+      ],
+      "bank": [
+        "eine",
+        "Die",
+        "ein",
+        "Der"
+      ],
+      "answers": [
+        "eine",
+        "Die"
+      ],
+      "translationRu": "Санкт-Галлен — город в Восточной Швейцарии. Город очень красивый.",
+      "explanationRu": "`die Stadt` женского рода: при первом упоминании — **eine Stadt**, при повторе — **Die Stadt**."
+    },
+    {
+      "id": "l04-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Singular vs Plural",
+      "type": "choice",
+      "promptRu": "Выбери правильный глагол для фразы во множественном числе:",
+      "contextDe": "Hier ___ die Kinderzimmer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Артикль `die` со словом `Kinderzimmer` (в ед. ч. `das Kinderzimmer`) указывает на множественное число → нужен глагол **sind**."
+    },
+    {
+      "id": "l04-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Порядок слов",
+      "type": "builder",
+      "promptRu": "Собери подтверждение, показывая на балкон:",
+      "translationRu": "Да, это здесь балкон.",
+      "correctTokens": [
+        "Ja",
+        "das",
+        "hier",
+        "ist",
+        "der",
+        "Balkon"
+      ],
+      "distractors": [
+        "die",
+        "sind"
+      ],
+      "explanationRu": "`der Balkon` мужского рода, единственное число → `ist der Balkon`."
+    },
+    {
+      "id": "l04-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Артикли помещений",
+      "type": "match",
+      "promptRu": "Соедини каждое слово с его правильным артиклем:",
+      "pairs": [
+        {
+          "left": "Balkon",
+          "right": "der Balkon"
+        },
+        {
+          "left": "Bad",
+          "right": "das Bad"
+        },
+        {
+          "left": "Toilette",
+          "right": "die Toilette"
+        },
+        {
+          "left": "Gang",
+          "right": "der Gang"
+        }
+      ],
+      "explanationRu": "`der Balkon` и швейцарский `der Gang` — мужского рода, `das Bad` — среднего, `die Toilette` — женского."
+    },
+    {
+      "id": "l04-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Phonetik (Wortakzent)",
+      "type": "choice",
+      "promptRu": "На какую часть падает главное ударение в сложных словах «das Wohnzimmer» и «der Kühlschrank»?",
+      "options": [
+        "На первую часть (Wohn-, Kühl-)",
+        "На последнюю часть (-zimmer, -schrank)",
+        "На артикль (das, der)",
+        "На последний слог (-mer, -ank)"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В немецких сложных существительных (*Komposita*) главное ударение всегда на **первом** компоненте, а артикль определяют по последнему."
+    },
+    {
+      "id": "l04-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · hier и dort",
+      "type": "cloze",
+      "promptRu": "Дополни показ квартиры словами hier (близко) и dort (дальше):",
+      "parts": [
+        "Natürlich, ",
+        " ist der Gang und ",
+        " hinten ist das Schlafzimmer."
+      ],
+      "bank": [
+        "hier",
+        "dort",
+        "wo",
+        "wer"
+      ],
+      "answers": [
+        "hier",
+        "dort"
+      ],
+      "translationRu": "Конечно, здесь коридор, а там в глубине спальня.",
+      "explanationRu": "То, что рядом с тобой — **hier** (здесь), чуть дальше — **dort** (там)."
+    },
+    {
+      "id": "l04-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Показ квартиры",
+      "type": "dialogue",
+      "situationRu": "Гость осматривает твою квартиру и спрашивает, где кухня",
+      "speakerName": "Гость",
+      "speakerLineDe": "Das ist eine schöne Wohnung! Wo ist denn die Küche?",
+      "speakerLineRu": "Красивая квартира! А где кухня?",
+      "options": [
+        "Die Küche ist dort. Und hier ist das Wohnzimmer.",
+        "Der Küche ist dort. Und das ist ein Balkon.",
+        "Sie kostet 550 Franken im Monat.",
+        "Es geht. Ich habe keine Küche."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Küche` женского рода, поэтому верно **Die Küche ist dort.**"
+    },
+    {
+      "id": "l04-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Неисчисляемые и повтор",
+      "type": "choice",
+      "promptRu": "Выбери верные артикли для продукта при первом и втором упоминании:",
+      "contextDe": "Ist noch ___ Mineralwasser da? — Ja, ___ Mineralwasser kostet 50 Rappen.",
+      "options": [
+        "без артикля / das",
+        "ein / die",
+        "eine / der",
+        "der / das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Вещества и напитки без счёта впервые идут без артикля (*Ist noch Mineralwasser da?*), а при повторе — с определённым (**das Mineralwasser**)."
+    },
+    {
+      "id": "l04-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Вопрос о комнате",
+      "type": "builder",
+      "promptRu": "Собери вопрос, есть ли в квартире рабочий кабинет:",
+      "translationRu": "А здесь есть и рабочий кабинет?",
+      "correctTokens": [
+        "Ist",
+        "hier",
+        "auch",
+        "ein",
+        "Arbeitszimmer"
+      ],
+      "distractors": [
+        "eine",
+        "dort"
+      ],
+      "explanationRu": "В вопросе без вопросительного слова глагол **Ist** стоит на 1-м месте; `das Arbeitszimmer` среднего рода → **ein Arbeitszimmer**."
+    },
+    {
+      "id": "l04-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Антонимы",
+      "type": "choice",
+      "promptRu": "Подбери антоним к прилагательному «schön»:",
+      "contextDe": "Die Küche ist nicht schön, sie ist ___.",
+      "options": [
+        "hell",
+        "hässlich",
+        "breit",
+        "neu"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Противоположность слову `schön` (красивый) — **hässlich** (некрасивый, с швейцарским `ss`)."
+    },
+    {
+      "id": "l04-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Антонимы",
+      "type": "choice",
+      "promptRu": "Подбери антоним к прилагательному «breit»:",
+      "contextDe": "Die Strasse ist nicht breit, sie ist ___.",
+      "options": [
+        "schmal",
+        "teuer",
+        "dunkel",
+        "alt"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`breit` (широкий) ↔ **schmal** (узкий)."
+    },
+    {
+      "id": "l04-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Личные местоимения",
+      "type": "cloze",
+      "promptRu": "Замени выделенные существительные местоимениями Sie, Er и Es:",
+      "parts": [
+        "Wie ist die Wohnung? — ",
+        " ist gross. Und der Balkon? — ",
+        " ist sehr schön. Und das Bad? — ",
+        " ist klein."
+      ],
+      "bank": [
+        "Sie",
+        "Er",
+        "Es",
+        "Wir"
+      ],
+      "answers": [
+        "Sie",
+        "Er",
+        "Es"
+      ],
+      "translationRu": "Какая квартира? — Она большая. А балкон? — Он очень красивый. А ванная? — Она маленькая.",
+      "explanationRu": "`die Wohnung → Sie`, `der Balkon → Er`, `das Bad → Es`."
+    },
+    {
+      "id": "l04-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Отрицание прилагательного",
+      "type": "choice",
+      "promptRu": "Выбери правильное отрицание:",
+      "contextDe": "Ich bin ___ verheiratet.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verheiratet` (женат / замужем) — признак (прилагательное), поэтому ставим **nicht**."
+    },
+    {
+      "id": "l04-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Отрицание существительных",
+      "type": "choice",
+      "promptRu": "Выбери верную пару отрицаний:",
+      "contextDe": "Sie hat ___ Kinder und ___ Haus.",
+      "options": [
+        "keine / kein",
+        "nicht / nicht",
+        "kein / keine",
+        "keine / nicht"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kinder` (множественное число) → **keine Kinder**; `das Haus` (средний род) → **kein Haus**."
+    },
+    {
+      "id": "l04-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Описание дома",
+      "type": "builder",
+      "promptRu": "Собери описание узкого дома:",
+      "translationRu": "Мой дом очень узкий.",
+      "correctTokens": [
+        "Mein",
+        "Haus",
+        "ist",
+        "sehr",
+        "schmal"
+      ],
+      "distractors": [
+        "sind",
+        "breit"
+      ],
+      "explanationRu": "`das Haus` среднего рода (`Mein Haus`), глагол **ist** на 2-м месте, затем `sehr schmal`."
+    },
+    {
+      "id": "l04-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Переписка о квартире",
+      "type": "dialogue",
+      "situationRu": "Друг спрашивает тебя в чате про новую квартиру (die Wohnung), а она большая, но очень тёмная",
+      "speakerName": "Подруга",
+      "speakerLineDe": "Hallo Felix, wie ist die neue Wohnung?",
+      "speakerLineRu": "Привет, Феликс, как новая квартира?",
+      "options": [
+        "Nicht so schön. Sie ist gross, aber sehr dunkel!",
+        "Nicht so schön. Es ist gross, aber sehr dunkel!",
+        "Nicht so schön. Er ist klein und kein hell!",
+        "Ja, sie kostet 1'000'000 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Wohnung` женского рода, поэтому её заменяет местоимение **Sie**."
+    },
+    {
+      "id": "l04-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Отрицание анкеты",
+      "type": "cloze",
+      "promptRu": "Опровергни факты о себе с помощью nicht и kein:",
+      "parts": [
+        "Ich komme ",
+        " aus Mexiko, ich habe ",
+        " Haus und ich wohne ",
+        " in Zug."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "nicht",
+        "keine"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "nicht"
+      ],
+      "translationRu": "Я не из Мексики, у меня нет дома и я живу не в Цуге.",
+      "explanationRu": "Страна (`aus Mexiko`) и город (`in Zug`) отрицаются через **nicht**, а существительное `ein Haus` — через **kein**."
+    },
+    {
+      "id": "l04-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Род → местоимение",
+      "type": "match",
+      "promptRu": "Соедини существительное с заменяющим его местоимением:",
+      "pairs": [
+        {
+          "left": "der Gang",
+          "right": "er"
+        },
+        {
+          "left": "das Schlafzimmer",
+          "right": "es"
+        },
+        {
+          "left": "die Toilette",
+          "right": "sie (ед. ч.)"
+        },
+        {
+          "left": "die Wohnungen",
+          "right": "sie (мн. ч.)"
+        }
+      ],
+      "explanationRu": "Местоимение всегда повторяет род немецкого артикля: `der → er`, `das → es`, `die (ед. и мн. ч.) → sie`."
+    },
+    {
+      "id": "l04-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Швейцарская орфография",
+      "type": "choice",
+      "promptRu": "Выбери верное швейцарское написание без «ß»:",
+      "contextDe": "Das Zimmer von Tim ist ___ und nicht ___.",
+      "options": [
+        "häßlich / groß",
+        "hässlich / gross",
+        "hässlich / groß",
+        "häßlich / gross"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В швейцарском стандарте всегда пишут `ss`: **hässlich** и **gross**.",
+      "allowEszettInDistractors": true
+    },
+    {
+      "id": "l04-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Предметы дома",
+      "type": "match",
+      "promptRu": "Соедини немецкое слово с переводом:",
+      "pairs": [
+        {
+          "left": "der Herd",
+          "right": "плита"
+        },
+        {
+          "left": "die Badewanne",
+          "right": "ванна"
+        },
+        {
+          "left": "das Waschbecken",
+          "right": "раковина"
+        },
+        {
+          "left": "das Regal",
+          "right": "полка, стеллаж"
+        }
+      ],
+      "explanationRu": "`der Herd` (плита), `die Badewanne` (ванна), `das Waschbecken` (раковина), `das Regal` (стеллаж / полка)."
+    },
+    {
+      "id": "l04-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Множественное число",
+      "type": "choice",
+      "promptRu": "Как образуется множественное число от «der Kühlschrank»?",
+      "options": [
+        "die Kühlschränke",
+        "die Kühlschranken",
+        "die Kühlschranks",
+        "die Kühlschrank"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У сложного слова множественное число берут от последней части: `der Schrank → die Schränke`, поэтому **die Kühlschränke**."
+    },
+    {
+      "id": "l04-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Модель ¨-er",
+      "type": "choice",
+      "promptRu": "Выбери правильную пару форм множественного числа для «das Haus» и «das Bad»:",
+      "options": [
+        "die Häuser / die Bäder",
+        "die Hausen / die Baden",
+        "die Hause / die Bade",
+        "die Haus / die Bads"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Оба слова относятся к модели `¨-er`: **die Häuser** и **die Bäder**."
+    },
+    {
+      "id": "l04-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · gefällt vs gefallen",
+      "type": "cloze",
+      "promptRu": "Вставь нужную форму глагола gefallen:",
+      "parts": [
+        "Wie ",
+        " dir das Regal? — Gut. Und wie ",
+        " dir die Sessel? — Sehr gut!"
+      ],
+      "bank": [
+        "gefällt",
+        "gefallen",
+        "findet",
+        "sind"
+      ],
+      "answers": [
+        "gefällt",
+        "gefallen"
+      ],
+      "translationRu": "Как тебе стеллаж? — Хорошо. А как тебе кресла? — Очень нравятся!",
+      "explanationRu": "`das Regal` — один предмет (**gefällt**); `die Sessel` — несколько (**gefallen**)."
+    },
+    {
+      "id": "l04-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Шкала оценок",
+      "type": "choice",
+      "promptRu": "Что означает ответ «Es geht.» на вопрос «Wie gefällt Ihnen das Bett hier?»",
+      "options": [
+        "Так себе / нормально (средняя оценка)",
+        "В восторге, идеально",
+        "Совсем ужасно",
+        "Кровать уже продана"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**Es geht.** — нейтральная оценка посередине шкалы между `Nicht schlecht` и `Nicht so gut`."
+    },
+    {
+      "id": "l04-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Выбор мебели",
+      "type": "dialogue",
+      "situationRu": "Друг показывает на современную лампу и спрашивает твоё мнение",
+      "speakerName": "Друг",
+      "speakerLineDe": "Schau mal! Wie gefällt dir die Lampe dort?",
+      "speakerLineRu": "Посмотри! Как тебе вон та лампа?",
+      "options": [
+        "Nicht schlecht. Sie ist sehr modern!",
+        "Nicht schlecht. Er ist sehr modern!",
+        "Nicht schlecht. Sie sind sehr modern!",
+        "Ja, sie kostet 60 mal 120 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Lampe` женского рода в единственном числе → **Sie ist sehr modern!**"
+    },
+    {
+      "id": "l04-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Цвета и оттенки",
+      "type": "match",
+      "promptRu": "Соедини немецкий цвет с переводом:",
+      "pairs": [
+        {
+          "left": "hellrot",
+          "right": "светло-красный"
+        },
+        {
+          "left": "dunkelbraun",
+          "right": "тёмно-коричневый"
+        },
+        {
+          "left": "weiss",
+          "right": "белый"
+        },
+        {
+          "left": "grau",
+          "right": "серый"
+        }
+      ],
+      "explanationRu": "`hell-` означает светлый оттенок, `dunkel-` — тёмный, а `weiss` в Швейцарии пишется через `ss`."
+    },
+    {
+      "id": "l04-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Вопрос на «Вы» с gefallen",
+      "type": "builder",
+      "promptRu": "Собери вежливый вопрос про кровати:",
+      "translationRu": "Как Вам нравятся кровати?",
+      "correctTokens": [
+        "Wie",
+        "gefallen",
+        "Ihnen",
+        "die",
+        "Betten"
+      ],
+      "distractors": [
+        "gefällt",
+        "das"
+      ],
+      "explanationRu": "`die Betten` во множественном числе → глагол **gefallen**, вежливое «Вам» — **Ihnen**."
+    },
+    {
+      "id": "l04-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Покупка мебели",
+      "type": "cloze",
+      "promptRu": "Вставь нужные артикли и местоимение в диалог в магазине:",
+      "parts": [
+        "Die Schränke sind hier und ",
+        " Waschmaschinen sind dort. Wie gefällt Ihnen ",
+        " Schrank? — Gut, ",
+        " ist schön."
+      ],
+      "bank": [
+        "die",
+        "der",
+        "er",
+        "es"
+      ],
+      "answers": [
+        "die",
+        "der",
+        "er"
+      ],
+      "translationRu": "Шкафы здесь, а стиральные машины там. Как Вам шкаф? — Хорошо, он красивый.",
+      "explanationRu": "Множественное число `die Waschmaschinen`, мужской род `der Schrank` и местоимение **er**."
+    },
+    {
+      "id": "l04-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Работа со словарём",
+      "type": "choice",
+      "promptRu": "В словаре написано: «Regal n., -e». Какой артикль и множественное число у этого слова?",
+      "options": [
+        "das Regal, die Regale",
+        "der Regal, die Regalen",
+        "die Regal, die Regale",
+        "das Regal, die Regals"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`n.` (*neutral*) обозначает средний род (`das`), а `-e` — окончание множественного числа: **das Regal, die Regale**."
+    },
+    {
+      "id": "l04-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Сотни",
+      "type": "choice",
+      "promptRu": "Как пишется число 850 по-немецки?",
+      "options": [
+        "achthundertfünfzig",
+        "achthundertfünfzehn",
+        "fünfzighundertacht",
+        "achtzigfünfhundert"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`800` = `achthundert`, `50` = `fünfzig` → вместе слитно **achthundertfünfzig**."
+    },
+    {
+      "id": "l04-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Швейцарские цены",
+      "type": "choice",
+      "promptRu": "Что означает запись «Fr. 1'400.–» в швейцарском объявлении?",
+      "options": [
+        "Ровно 1'400 франков (без раппенов)",
+        "14 франков 00 раппенов",
+        "1'400 евро за год",
+        "Скидка 140 франков"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Fr.` — швейцарские франки, апостроф отделяет тысячи (`1'400`), а `.–` показывает ноль раппенов."
+    },
+    {
+      "id": "l04-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Объявление о квартире",
+      "type": "cloze",
+      "promptRu": "Заполни пропуски в швейцарском объявлении:",
+      "parts": [
+        "2-Zi.-Whg., ",
+        " 55 m², Garten, ",
+        " sofort für Fr. 1'400.– ",
+        " NK."
+      ],
+      "bank": [
+        "ca.",
+        "ab",
+        "inkl.",
+        "mal"
+      ],
+      "answers": [
+        "ca.",
+        "ab",
+        "inkl."
+      ],
+      "translationRu": "2-комнатная квартира, ок. 55 м², сад, сразу (с этого момента) за 1'400 франков вкл. коммунальные.",
+      "explanationRu": "`ca.` — около 55 м², `ab sofort` — сразу / с этого момента, `inkl. NK` — включая коммунальные."
+    },
+    {
+      "id": "l04-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Словарь объявлений",
+      "type": "match",
+      "promptRu": "Соедини слово из объявления с переводом:",
+      "pairs": [
+        {
+          "left": "vermieten",
+          "right": "сдавать в аренду"
+        },
+        {
+          "left": "suchen",
+          "right": "искать"
+        },
+        {
+          "left": "von privat",
+          "right": "от частного лица"
+        },
+        {
+          "left": "der Stock",
+          "right": "этаж"
+        }
+      ],
+      "explanationRu": "Четыре опорных слова для быстрого чтения `Wohnungsinserate`."
+    },
+    {
+      "id": "l04-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Условия аренды",
+      "type": "choice",
+      "promptRu": "Что значит строка «3 Monatsmieten Kaution» в объявлении об аренде?",
+      "options": [
+        "Залог в размере трёх месячных арендных плат",
+        "Три месяца проживания бесплатно",
+        "Договор только на три месяца",
+        "Три комнаты с балконом"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kaution` — залог при аренде, `3 Monatsmieten` — три месячные арендные платы."
+    },
+    {
+      "id": "l04-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Чтение объявления (Zimmer frei!)",
+      "type": "choice",
+      "promptRu": "Мартин пишет: «Das Zimmer ist 21 Quadratmeter gross. Es ist hell und ruhig und kostet nur 650 Franken im Monat. Im Bad sind eine Toilette und eine Dusche.» Какое утверждение верно?",
+      "options": [
+        "Комната 21 м², светлая, тихая и в ванной есть душ",
+        "Комната 65 м² и стоит 210 франков",
+        "Комната дорогая и в ванной есть большая ванна",
+        "В комнате нет мебели и нет туалета"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В тексте указаны `21 Quadratmeter`, `hell und ruhig`, `650 Franken im Monat` и `eine Dusche` (душ, не ванна)."
+    },
+    {
+      "id": "l04-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Площадь комнаты",
+      "type": "builder",
+      "promptRu": "Собери фразу о площади комнаты:",
+      "translationRu": "Комната площадью 21 квадратный метр.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "21",
+        "Quadratmeter",
+        "gross"
+      ],
+      "distractors": [
+        "klein",
+        "sind"
+      ],
+      "explanationRu": "Модель для площади: `Das Zimmer ist [число] Quadratmeter gross`."
+    },
+    {
+      "id": "l04-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Бюджет аренды",
+      "type": "dialogue",
+      "situationRu": "Агент по недвижимости спрашивает, сколько ты готов платить за аренду в месяц",
+      "speakerName": "Агент",
+      "speakerLineDe": "Wie viel Miete möchten Sie im Monat bezahlen?",
+      "speakerLineRu": "Какую аренду Вы хотите платить в месяц?",
+      "options": [
+        "Ich möchte maximal 1'300 Franken inklusive Nebenkosten bezahlen.",
+        "Ich suche 1'300 Quadratmeter inklusive Garage.",
+        "Mein Balkon ist ungefähr zwei Meter lang.",
+        "Die Wohnung ist kein teuer."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Точный ответ про бюджет: **maximal 1'300 Franken inklusive Nebenkosten bezahlen**."
+    },
+    {
+      "id": "l04-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Сокращение max.",
+      "type": "choice",
+      "promptRu": "Что значит «bis max. Fr. 1'300.–» в объявлении о поиске квартиры?",
+      "options": [
+        "Не больше 1'300 франков",
+        "Минимум 1'300 франков",
+        "Только залог 1'300 франков",
+        "Коммунальные без аренды 1'300 франков"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`bis max.` (`bis maximal`) означает верхний предел цены — «до максимума, не больше»."
+    },
+    {
+      "id": "l04-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Единицы длины",
+      "type": "cloze",
+      "promptRu": "Заполни правило о длине и размерах:",
+      "parts": [
+        "Ein Meter sind 100 ",
+        ". Das Kinderbett ist 60 ",
+        " 120 cm gross."
+      ],
+      "bank": [
+        "Zentimeter",
+        "mal",
+        "Quadratmeter",
+        "Franken"
+      ],
+      "answers": [
+        "Zentimeter",
+        "mal"
+      ],
+      "translationRu": "Один метр — это 100 сантиметров. Детская кровать размером 60 на 120 см.",
+      "explanationRu": "`1 m = 100 Zentimeter`, а знак `×` в размерах читают **mal**."
+    },
+    {
+      "id": "l04-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Размеры H / B / T",
+      "type": "match",
+      "promptRu": "Соедини обозначение размера с его значением:",
+      "pairs": [
+        {
+          "left": "H / h",
+          "right": "высота (hoch)"
+        },
+        {
+          "left": "B / b",
+          "right": "ширина (breit)"
+        },
+        {
+          "left": "T / t",
+          "right": "глубина (tief)"
+        },
+        {
+          "left": "ungefähr",
+          "right": "примерно (ca.)"
+        }
+      ],
+      "explanationRu": "В мебельных объявлениях `H` = `Höhe / hoch`, `B` = `Breite / breit`, `T` = `Tiefe / tief`, `ungefähr` = примерно."
+    },
+    {
+      "id": "l04-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Диалог по телефону",
+      "type": "cloze",
+      "promptRu": "Восстанови начало телефонного разговора о диване:",
+      "parts": [
+        "Guten Tag, Herr Schubiger. Sie ",
+        " doch ein Sofa, richtig? — Ja, ",
+        ". — Und wie ",
+        " ist das Sofa ungefähr?"
+      ],
+      "bank": [
+        "verkaufen",
+        "genau",
+        "breit",
+        "suchen"
+      ],
+      "answers": [
+        "verkaufen",
+        "genau",
+        "breit"
+      ],
+      "translationRu": "Добрый день, господин Шубигер. Вы ведь продаёте диван, верно? — Да, точно. — А какой ширины примерно диван?",
+      "explanationRu": "Продавать — **verkaufen**, подтвердить факт — **Ja, genau**, спросить о ширине — **wie breit**."
+    },
+    {
+      "id": "l04-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Встреча и адрес",
+      "type": "dialogue",
+      "situationRu": "Покупатель спрашивает, дома ли ты сегодня и где ты живёшь (улица в Швейцарии)",
+      "speakerName": "Покупатель",
+      "speakerLineDe": "Sind Sie heute zu Hause? Und wo wohnen Sie?",
+      "speakerLineRu": "Вы сегодня дома? И где Вы живёте?",
+      "options": [
+        "Ja, ich bin da. An der Brunnaustrasse 76.",
+        "Ja, ich bin da. Aus der Brunnaustrasse 76.",
+        "Nein, der Tisch ist dunkelbraun.",
+        "Es geht. Die Möbel sind neu."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«Я дома / на месте» — **Ja, ich bin da**, а улицу в Швейцарии называют через **An der …-strasse**."
+    },
+    {
+      "id": "l04-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Договориться о просмотре",
+      "type": "builder",
+      "promptRu": "Собери фразу, что ты хочешь посмотреть стол:",
+      "translationRu": "Я хочу посмотреть стол.",
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "den",
+        "Tisch",
+        "gern",
+        "anschauen"
+      ],
+      "distractors": [
+        "möchten",
+        "verkaufen"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "möchte",
+          "gern",
+          "den",
+          "Tisch",
+          "anschauen"
+        ]
+      ],
+      "explanationRu": "С `ich` глагол стоит в форме **möchte**, а второй глагол **anschauen** уходит в самый конец фразы."
+    },
+    {
+      "id": "l04-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (долгое и краткое e)",
+      "type": "choice",
+      "promptRu": "В какой паре слов гласная «e» произносится кратко (перед двумя согласными)?",
+      "options": [
+        "das Bett, der Text",
+        "der Tee, zehn",
+        "das Ehepaar, Meter",
+        "lesen, wenig"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Перед удвоенной или группой согласных (`tt`, `xt`) гласная `e` звучит кратко: **das Bett**, **der Text**. В `Tee`, `zehn`, `Meter`, `lesen` она долгая."
+    },
+    {
+      "id": "l04-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (долгое и краткое i)",
+      "type": "choice",
+      "promptRu": "В какой паре слов гласная «i» произносится долго?",
+      "options": [
+        "die Miete, hier",
+        "der Tisch, das Zimmer",
+        "billig, richtig",
+        "Milch, Fisch"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Сочетание `ie` почти всегда даёт долгий звук `i`: **die Miete**, **hier**. В `Tisch`, `Zimmer`, `billig`, `Fisch` звук `i` краткий."
+    },
+    {
+      "id": "l04-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Договор аренды",
+      "type": "choice",
+      "promptRu": "В договоре Бена указано: «Miete: Fr. 1'090.–», «Nebenkosten (NK): Fr. 110.–». Какая итоговая сумма в месяц (Monatsmiete gesamt)?",
+      "options": [
+        "Fr. 1'200.–",
+        "Fr. 980.–",
+        "Fr. 1'090.–",
+        "Fr. 110.–"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Чистая аренда (`Fr. 1'090.–`) плюс коммунальные (`Fr. 110.–`) = **Fr. 1'200.–** в месяц."
+    },
+    {
+      "id": "l04-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Правила в офисе",
+      "type": "choice",
+      "promptRu": "В правилах офиса написано: «Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche und einen Balkon. Hunde sind im Büro nicht erlaubt.» Что разрешено?",
+      "options": [
+        "Есть на кухне и выходить на балкон",
+        "Приходить в офис с собакой",
+        "Курить за рабочим столом",
+        "Громко слушать музыку на рабочем месте"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verboten` и `nicht erlaubt` означают «запрещено», а для еды и перерыва предусмотрены `eine Küche und einen Balkon`."
+    },
+    {
+      "id": "l04-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-04-e",
+      "topic": "Итог · Микс отрицаний",
+      "type": "cloze",
+      "promptRu": "Вставь правильные отрицания nicht и keine:",
+      "parts": [
+        "Das ist Alina. Sie kommt ",
+        " aus der Schweiz. Sie hat ",
+        " Wohnung und wohnt bei Freunden."
+      ],
+      "bank": [
+        "nicht",
+        "keine",
+        "kein",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "keine"
+      ],
+      "translationRu": "Это Алина. Она не из Швейцарии. У неё нет квартиры, и она живёт у друзей.",
+      "explanationRu": "Страна с предлогом (`aus der Schweiz`) отрицается через **nicht**, а существительное `die Wohnung` — через **keine**."
+    },
+    {
+      "id": "l04-p-50",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Вопрос о встрече",
+      "type": "builder",
+      "promptRu": "Собери вежливый вопрос, дома ли продавец завтра:",
+      "translationRu": "Вы завтра дома?",
+      "correctTokens": [
+        "Sind",
+        "Sie",
+        "morgen",
+        "zu",
+        "Hause"
+      ],
+      "distractors": [
+        "Ist",
+        "heute"
+      ],
+      "explanationRu": "С `Sie` нужен глагол **Sind** на 1-м месте, «завтра» — **morgen**, «дома» — устойчивое `zu Hause`."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l04-wohnung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Wohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "квартира",
+      "exampleDe": "Sie sind in Laras Wohnung.",
+      "exampleRu": "Они в квартире Лары."
+    },
+    {
+      "id": "l04-lampe",
+      "section": "Foto",
+      "article": "die",
+      "word": "Lampe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "лампа",
+      "exampleDe": "Walter hat eine Lampe für Lara.",
+      "exampleRu": "У Вальтера есть лампа для Лары."
+    },
+    {
+      "id": "l04-zimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Zimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "комната",
+      "exampleDe": "Das ist das Zimmer von Lara.",
+      "exampleRu": "Это комната Лары."
+    },
+    {
+      "id": "l04-kueche",
+      "section": "Foto",
+      "article": "die",
+      "word": "Küche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "кухня",
+      "exampleDe": "Das ist die Küche.",
+      "exampleRu": "Это кухня."
+    },
+    {
+      "id": "l04-badezimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Badezimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "ванная комната",
+      "exampleDe": "Das ist das Badezimmer.",
+      "exampleRu": "Это ванная комната."
+    },
+    {
+      "id": "l04-alt",
+      "section": "Foto",
+      "article": null,
+      "word": "alt",
+      "partOfSpeech": "adj",
+      "translationRu": "старый",
+      "exampleDe": "Die Lampe ist alt.",
+      "exampleRu": "Лампа старая."
+    },
+    {
+      "id": "l04-neu",
+      "section": "Foto",
+      "article": null,
+      "word": "neu",
+      "partOfSpeech": "adj",
+      "translationRu": "новый",
+      "exampleDe": "Die Lampe ist neu.",
+      "exampleRu": "Лампа новая."
+    },
+    {
+      "id": "l04-gross",
+      "section": "Foto",
+      "article": null,
+      "word": "gross",
+      "partOfSpeech": "adj",
+      "translationRu": "большой",
+      "exampleDe": "Das Badezimmer ist gross.",
+      "exampleRu": "Ванная комната большая."
+    },
+    {
+      "id": "l04-klein",
+      "section": "Foto",
+      "article": null,
+      "word": "klein",
+      "partOfSpeech": "adj",
+      "translationRu": "маленький",
+      "exampleDe": "Das Badezimmer ist klein.",
+      "exampleRu": "Ванная комната маленькая."
+    },
+    {
+      "id": "l04-hell",
+      "section": "Foto",
+      "article": null,
+      "word": "hell",
+      "wordNote": "также hell- + цвет",
+      "partOfSpeech": "adj",
+      "translationRu": "светлый",
+      "exampleDe": "Das Zimmer ist hell.",
+      "exampleRu": "Комната светлая."
+    },
+    {
+      "id": "l04-dunkel",
+      "section": "Foto",
+      "article": null,
+      "word": "dunkel",
+      "wordNote": "также dunkel- + цвет",
+      "partOfSpeech": "adj",
+      "translationRu": "тёмный",
+      "exampleDe": "Das Zimmer ist dunkel.",
+      "exampleRu": "Комната тёмная."
+    },
+    {
+      "id": "l04-teuer",
+      "section": "Foto",
+      "article": null,
+      "word": "teuer",
+      "partOfSpeech": "adj",
+      "translationRu": "дорогой",
+      "exampleDe": "Das Zimmer ist teuer.",
+      "exampleRu": "Комната дорогая."
+    },
+    {
+      "id": "l04-billig",
+      "section": "Foto",
+      "article": null,
+      "word": "billig",
+      "partOfSpeech": "adj",
+      "translationRu": "дешёвый",
+      "exampleDe": "Das Zimmer ist billig.",
+      "exampleRu": "Комната дешёвая."
+    },
+    {
+      "id": "l04-schoen",
+      "section": "Foto",
+      "article": null,
+      "word": "schön",
+      "partOfSpeech": "adj",
+      "translationRu": "красивый",
+      "exampleDe": "Die Küche ist schön.",
+      "exampleRu": "Кухня красивая."
+    },
+    {
+      "id": "l04-haesslich",
+      "section": "Foto",
+      "article": null,
+      "word": "hässlich",
+      "partOfSpeech": "adj",
+      "translationRu": "некрасивый, уродливый",
+      "exampleDe": "Die Küche ist hässlich.",
+      "exampleRu": "Кухня некрасивая."
+    },
+    {
+      "id": "l04-kennen",
+      "section": "Foto",
+      "article": null,
+      "word": "kennen",
+      "partOfSpeech": "verb",
+      "translationRu": "знать, быть знакомым",
+      "exampleDe": "Walter kennt Tim.",
+      "exampleRu": "Вальтер знает Тима."
+    },
+    {
+      "id": "l04-schlafzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Schlafzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "спальня",
+      "exampleDe": "Das Schlafzimmer ist gross.",
+      "exampleRu": "Спальня большая."
+    },
+    {
+      "id": "l04-bad",
+      "section": "A",
+      "article": "das",
+      "word": "Bad",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "ванная",
+      "exampleDe": "Das Bad ist klein und dunkel.",
+      "exampleRu": "Ванная маленькая и тёмная."
+    },
+    {
+      "id": "l04-gang",
+      "section": "A",
+      "article": "der",
+      "word": "Gang",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "коридор, прихожая",
+      "exampleDe": "Der Gang ist gross.",
+      "exampleRu": "Коридор большой."
+    },
+    {
+      "id": "l04-toilette",
+      "section": "A",
+      "article": "die",
+      "word": "Toilette",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "туалет",
+      "exampleDe": "Die Toilette ist klein.",
+      "exampleRu": "Туалет маленький."
+    },
+    {
+      "id": "l04-balkon",
+      "section": "A",
+      "article": "der",
+      "word": "Balkon",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "балкон",
+      "exampleDe": "Der Balkon ist schön.",
+      "exampleRu": "Балкон красивый."
+    },
+    {
+      "id": "l04-wohnzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Wohnzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "гостиная",
+      "exampleDe": "Das Wohnzimmer ist hell.",
+      "exampleRu": "Гостиная светлая."
+    },
+    {
+      "id": "l04-arbeitszimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Arbeitszimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "рабочий кабинет",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Рабочий кабинет там."
+    },
+    {
+      "id": "l04-kinderzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Kinderzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "детская комната",
+      "exampleDe": "Hier sind die Kinderzimmer.",
+      "exampleRu": "Здесь детские комнаты."
+    },
+    {
+      "id": "l04-traumwohnung",
+      "section": "A",
+      "article": "die",
+      "word": "Traumwohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "квартира мечты",
+      "exampleDe": "Meine Traumwohnung hat fünf Zimmer.",
+      "exampleRu": "В моей квартире мечты пять комнат."
+    },
+    {
+      "id": "l04-haus",
+      "section": "A",
+      "article": "das",
+      "word": "Haus",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "дом",
+      "exampleDe": "Das ist das Haus.",
+      "exampleRu": "Это дом."
+    },
+    {
+      "id": "l04-hier",
+      "section": "A",
+      "article": null,
+      "word": "hier",
+      "partOfSpeech": "adv",
+      "translationRu": "здесь, тут",
+      "exampleDe": "Hier ist der Gang.",
+      "exampleRu": "Здесь коридор."
+    },
+    {
+      "id": "l04-dort",
+      "section": "A",
+      "article": null,
+      "word": "dort",
+      "partOfSpeech": "adv",
+      "translationRu": "там",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Рабочий кабинет там."
+    },
+    {
+      "id": "l04-aber",
+      "section": "B",
+      "article": null,
+      "word": "aber",
+      "partOfSpeech": "phrase",
+      "translationRu": "но, однако",
+      "exampleDe": "Das Zimmer ist sehr schön, aber es ist teuer.",
+      "exampleRu": "Комната очень красивая, но дорогая."
+    },
+    {
+      "id": "l04-monat",
+      "section": "B",
+      "article": "der",
+      "word": "Monat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "месяц",
+      "exampleDe": "Mein Zimmer kostet 1'100 Franken im Monat.",
+      "exampleRu": "Моя комната стоит 1'100 франков в месяц."
+    },
+    {
+      "id": "l04-schmal",
+      "section": "B",
+      "article": null,
+      "word": "schmal",
+      "partOfSpeech": "adj",
+      "translationRu": "узкий",
+      "exampleDe": "Mein Haus ist sehr schmal.",
+      "exampleRu": "Мой дом очень узкий."
+    },
+    {
+      "id": "l04-breit",
+      "section": "B",
+      "article": null,
+      "word": "breit",
+      "wordNote": "B / b (Breite)",
+      "partOfSpeech": "adj",
+      "translationRu": "широкий",
+      "exampleDe": "Die Strasse ist breit.",
+      "exampleRu": "Улица широкая."
+    },
+    {
+      "id": "l04-ruhig",
+      "section": "B",
+      "article": null,
+      "word": "ruhig",
+      "partOfSpeech": "adj",
+      "translationRu": "тихий, спокойный",
+      "exampleDe": "Das Schlafzimmer ist schön und sehr ruhig.",
+      "exampleRu": "Спальня красивая и очень тихая."
+    },
+    {
+      "id": "l04-schrank",
+      "section": "C",
+      "article": "der",
+      "word": "Schrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "шкаф",
+      "exampleDe": "Hier ist noch ein Schrank.",
+      "exampleRu": "Здесь ещё один шкаф."
+    },
+    {
+      "id": "l04-kuehlschrank",
+      "section": "C",
+      "article": "der",
+      "word": "Kühlschrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "холодильник",
+      "exampleDe": "Was kostet der Kühlschrank?",
+      "exampleRu": "Сколько стоит холодильник?"
+    },
+    {
+      "id": "l04-sofa",
+      "section": "C",
+      "article": "das",
+      "word": "Sofa",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "диван",
+      "exampleDe": "Was kostet das Sofa?",
+      "exampleRu": "Сколько стоит диван?"
+    },
+    {
+      "id": "l04-tisch",
+      "section": "C",
+      "article": "der",
+      "word": "Tisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "стол",
+      "exampleDe": "Der Tisch ist sehr gross.",
+      "exampleRu": "Стол очень большой."
+    },
+    {
+      "id": "l04-stuhl",
+      "section": "C",
+      "article": "der",
+      "word": "Stuhl",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "стул",
+      "exampleDe": "Hier sind Stühle.",
+      "exampleRu": "Здесь стулья."
+    },
+    {
+      "id": "l04-bett",
+      "section": "C",
+      "article": "das",
+      "word": "Bett",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "кровать",
+      "exampleDe": "Wo sind denn die Betten?",
+      "exampleRu": "А где кровати?"
+    },
+    {
+      "id": "l04-fernseher",
+      "section": "C",
+      "article": "der",
+      "word": "Fernseher",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "телевизор",
+      "exampleDe": "Wie viel kostet der Fernseher?",
+      "exampleRu": "Сколько стоит телевизор?"
+    },
+    {
+      "id": "l04-dusche",
+      "section": "C",
+      "article": "die",
+      "word": "Dusche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "душ",
+      "exampleDe": "In der Wohnung ist ein Bad mit Dusche.",
+      "exampleRu": "В квартире есть ванная с душем."
+    },
+    {
+      "id": "l04-herd",
+      "section": "C",
+      "article": "der",
+      "word": "Herd",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "плита",
+      "exampleDe": "Hier ist der Herd.",
+      "exampleRu": "Здесь плита."
+    },
+    {
+      "id": "l04-badewanne",
+      "section": "C",
+      "article": "die",
+      "word": "Badewanne",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "ванна",
+      "exampleDe": "In der Wohnung ist ein Bad mit Badewanne.",
+      "exampleRu": "В квартире есть ванная комната с ванной."
+    },
+    {
+      "id": "l04-teppich",
+      "section": "C",
+      "article": "der",
+      "word": "Teppich",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "ковёр",
+      "exampleDe": "Der Teppich ist schön.",
+      "exampleRu": "Ковёр красивый."
+    },
+    {
+      "id": "l04-sessel",
+      "section": "C",
+      "article": "der",
+      "word": "Sessel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "кресло",
+      "exampleDe": "Der Sessel ist schön.",
+      "exampleRu": "Кресло красивое."
+    },
+    {
+      "id": "l04-moebel",
+      "section": "C",
+      "article": "die (Pl.)",
+      "word": "Möbel",
+      "wordNote": "только мн. ч.",
+      "partOfSpeech": "noun",
+      "translationRu": "мебель",
+      "exampleDe": "Die Möbel sind sehr schön.",
+      "exampleRu": "Мебель очень красивая."
+    },
+    {
+      "id": "l04-geraet",
+      "section": "C",
+      "article": "das",
+      "word": "Gerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "прибор, устройство",
+      "exampleDe": "Das Gerät ist neu.",
+      "exampleRu": "Прибор новый."
+    },
+    {
+      "id": "l04-elektrogeraet",
+      "section": "C",
+      "article": "das",
+      "word": "Elektrogerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "электроприбор",
+      "exampleDe": "Kühlschrank, Fernseher und Herd sind Elektrogeräte.",
+      "exampleRu": "Холодильник, телевизор и плита — электроприборы."
+    },
+    {
+      "id": "l04-regal",
+      "section": "C",
+      "article": "das",
+      "word": "Regal",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "полка, стеллаж",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "Мой стеллаж светло-красный."
+    },
+    {
+      "id": "l04-waschbecken",
+      "section": "C",
+      "article": "das",
+      "word": "Waschbecken",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "раковина, умывальник",
+      "exampleDe": "Im Bad ist ein neues Waschbecken.",
+      "exampleRu": "В ванной новая раковина."
+    },
+    {
+      "id": "l04-waschmaschine",
+      "section": "C",
+      "article": "die",
+      "word": "Waschmaschine",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "стиральная машина",
+      "exampleDe": "Die Waschmaschine dort kostet 250 Franken.",
+      "exampleRu": "Та стиральная машина стоит 250 франков."
+    },
+    {
+      "id": "l04-gefallen",
+      "section": "C",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt (ед. ч.) / gefallen (мн. ч.)",
+      "partOfSpeech": "verb",
+      "translationRu": "нравиться",
+      "exampleDe": "Wie gefallen Ihnen die Stühle?",
+      "exampleRu": "Как Вам нравятся стулья?"
+    },
+    {
+      "id": "l04-farbe",
+      "section": "C",
+      "article": "die",
+      "word": "Farbe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "цвет",
+      "exampleDe": "Die Farbe ist sehr schön.",
+      "exampleRu": "Цвет очень красивый."
+    },
+    {
+      "id": "l04-finden",
+      "section": "C",
+      "article": null,
+      "word": "finden",
+      "partOfSpeech": "verb",
+      "translationRu": "считать, находить",
+      "exampleDe": "Das finde ich auch.",
+      "exampleRu": "Я тоже так считаю."
+    },
+    {
+      "id": "l04-schlecht",
+      "section": "C",
+      "article": null,
+      "word": "schlecht",
+      "partOfSpeech": "adj",
+      "translationRu": "плохой, плохо",
+      "exampleDe": "Wie gefällt dir die Lampe dort? — Nicht schlecht.",
+      "exampleRu": "Как тебе вон та лампа? — Неплохо."
+    },
+    {
+      "id": "l04-modern",
+      "section": "C",
+      "article": null,
+      "word": "modern",
+      "partOfSpeech": "adj",
+      "translationRu": "современный",
+      "exampleDe": "Die Lampe ist sehr modern!",
+      "exampleRu": "Лампа очень современная!"
+    },
+    {
+      "id": "l04-schwarz",
+      "section": "C",
+      "article": null,
+      "word": "schwarz",
+      "partOfSpeech": "adj",
+      "translationRu": "чёрный",
+      "exampleDe": "Meine Stühle sind schwarz.",
+      "exampleRu": "Мои стулья чёрные."
+    },
+    {
+      "id": "l04-grau",
+      "section": "C",
+      "article": null,
+      "word": "grau",
+      "partOfSpeech": "adj",
+      "translationRu": "серый",
+      "exampleDe": "Mein Tisch ist grau.",
+      "exampleRu": "Мой стол серый."
+    },
+    {
+      "id": "l04-weiss",
+      "section": "C",
+      "article": null,
+      "word": "weiss",
+      "partOfSpeech": "adj",
+      "translationRu": "белый",
+      "exampleDe": "Mein Kühlschrank ist weiss.",
+      "exampleRu": "Мой холодильник белый."
+    },
+    {
+      "id": "l04-gruen",
+      "section": "C",
+      "article": null,
+      "word": "grün",
+      "partOfSpeech": "adj",
+      "translationRu": "зелёный",
+      "exampleDe": "Die Lampe ist grün.",
+      "exampleRu": "Лампа зелёная."
+    },
+    {
+      "id": "l04-braun",
+      "section": "C",
+      "article": null,
+      "word": "braun",
+      "partOfSpeech": "adj",
+      "translationRu": "коричневый",
+      "exampleDe": "Meine Sessel sind braun.",
+      "exampleRu": "Мои кресла коричневые."
+    },
+    {
+      "id": "l04-blau",
+      "section": "C",
+      "article": null,
+      "word": "blau",
+      "partOfSpeech": "adj",
+      "translationRu": "синий, голубой",
+      "exampleDe": "Mein Sofa ist blau.",
+      "exampleRu": "Мой диван синий."
+    },
+    {
+      "id": "l04-rot",
+      "section": "C",
+      "article": null,
+      "word": "rot",
+      "partOfSpeech": "adj",
+      "translationRu": "красный",
+      "exampleDe": "Mein Schrank ist rot.",
+      "exampleRu": "Мой шкаф красный."
+    },
+    {
+      "id": "l04-gelb",
+      "section": "C",
+      "article": null,
+      "word": "gelb",
+      "partOfSpeech": "adj",
+      "translationRu": "жёлтый",
+      "exampleDe": "Der Teppich ist gelb.",
+      "exampleRu": "Ковёр жёлтый."
+    },
+    {
+      "id": "l04-hellrot",
+      "section": "C",
+      "article": null,
+      "word": "hellrot",
+      "wordNote": "hell- + цвет",
+      "partOfSpeech": "adj",
+      "translationRu": "светло-красный",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "Мой стеллаж светло-красный."
+    },
+    {
+      "id": "l04-dunkelrot",
+      "section": "C",
+      "article": null,
+      "word": "dunkelrot",
+      "wordNote": "dunkel- + цвет",
+      "partOfSpeech": "adj",
+      "translationRu": "тёмно-красный",
+      "exampleDe": "Mein Kühlschrank ist dunkelrot.",
+      "exampleRu": "Мой холодильник тёмно-красный."
+    },
+    {
+      "id": "l04-zentimeter",
+      "section": "D",
+      "article": "der",
+      "word": "Zentimeter",
+      "wordNote": "- (cm)",
+      "partOfSpeech": "noun",
+      "translationRu": "сантиметр",
+      "exampleDe": "Ungefähr 60 Zentimeter breit.",
+      "exampleRu": "Примерно 60 сантиметров в ширину."
+    },
+    {
+      "id": "l04-mal",
+      "section": "D",
+      "article": null,
+      "word": "mal",
+      "partOfSpeech": "adv",
+      "translationRu": "на (в размерах и умножении)",
+      "exampleDe": "Das Kinderbett ist 60 mal 120 Zentimeter gross.",
+      "exampleRu": "Детская кровать размером 60 на 120 сантиметров."
+    },
+    {
+      "id": "l04-handy",
+      "section": "D",
+      "article": "das",
+      "word": "Handy",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "мобильный телефон",
+      "exampleDe": "Meine Handynummer ist 076 666 77 00.",
+      "exampleRu": "Мой номер мобильного — 076 666 77 00."
+    },
+    {
+      "id": "l04-buero",
+      "section": "D",
+      "article": "das",
+      "word": "Büro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "офис, кабинет",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офисе не разрешены."
+    },
+    {
+      "id": "l04-inserat",
+      "section": "D",
+      "article": "das",
+      "word": "Inserat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "объявление",
+      "exampleDe": "Hallo Maria, in der Zeitung sind heute Inserate.",
+      "exampleRu": "Привет, Мария, в газете сегодня есть объявления."
+    },
+    {
+      "id": "l04-nett",
+      "section": "D",
+      "article": null,
+      "word": "nett",
+      "partOfSpeech": "adj",
+      "translationRu": "милый, приятный",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine Wohnung.",
+      "exampleRu": "Приятная супружеская пара с ребёнком ищет квартиру."
+    },
+    {
+      "id": "l04-ehepaar",
+      "section": "D",
+      "article": "das",
+      "word": "Ehepaar",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "супружеская пара",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine 3-4-Zimmer-Wohnung.",
+      "exampleRu": "Приятная пара с ребёнком ищет 3–4-комнатную квартиру."
+    },
+    {
+      "id": "l04-suchen",
+      "section": "D",
+      "article": null,
+      "word": "suchen",
+      "partOfSpeech": "verb",
+      "translationRu": "искать",
+      "exampleDe": "Sie suchen ein Zimmer.",
+      "exampleRu": "Они ищут комнату."
+    },
+    {
+      "id": "l04-garten",
+      "section": "D",
+      "article": "der",
+      "word": "Garten",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "сад",
+      "exampleDe": "Ehepaar mit Kind sucht eine Wohnung mit Garten.",
+      "exampleRu": "Пара с ребёнком ищет квартиру с садом."
+    },
+    {
+      "id": "l04-vermieten",
+      "section": "D",
+      "article": null,
+      "word": "vermieten",
+      "partOfSpeech": "verb",
+      "translationRu": "сдавать в аренду",
+      "exampleDe": "Vermiete Appartement, 36 m².",
+      "exampleRu": "Сдаю студию, 36 м²."
+    },
+    {
+      "id": "l04-appartement",
+      "section": "D",
+      "article": "das",
+      "word": "Appartement",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "апартаменты, студия",
+      "exampleDe": "Das Appartement kostet 1'600 Franken im Monat.",
+      "exampleRu": "Студия стоит 1'600 франков в месяц."
+    },
+    {
+      "id": "l04-raum",
+      "section": "D",
+      "article": "der",
+      "word": "Raum",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "помещение, комната",
+      "exampleDe": "Der Wohnraum ist gross, 36 m².",
+      "exampleRu": "Жилая комната большая, 36 м²."
+    },
+    {
+      "id": "l04-stock",
+      "section": "D",
+      "article": "der",
+      "word": "Stock",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "этаж",
+      "exampleDe": "3-Zimmer-Wohnung, 3. Stock.",
+      "exampleRu": "3-комнатная квартира, 3-й этаж."
+    },
+    {
+      "id": "l04-circa",
+      "section": "D",
+      "article": null,
+      "word": "circa",
+      "wordNote": "ca.",
+      "partOfSpeech": "adv",
+      "translationRu": "около, примерно",
+      "exampleDe": "3-Zimmer-Wohnung, ca. 60 m².",
+      "exampleRu": "3-комнатная квартира, около 60 м²."
+    },
+    {
+      "id": "l04-privat",
+      "section": "D",
+      "article": null,
+      "word": "privat",
+      "partOfSpeech": "adj",
+      "translationRu": "частный, личный",
+      "exampleDe": "3-Zimmer-Wohnung, von privat.",
+      "exampleRu": "3-комнатная квартира, от частного лица."
+    },
+    {
+      "id": "l04-ab",
+      "section": "D",
+      "article": null,
+      "word": "ab",
+      "partOfSpeech": "prep",
+      "translationRu": "с, начиная с",
+      "exampleDe": "Ich suche ab sofort eine 2-Zimmer-Wohnung.",
+      "exampleRu": "Я ищу с этого момента 2-комнатную квартиру."
+    },
+    {
+      "id": "l04-sofort",
+      "section": "D",
+      "article": null,
+      "word": "sofort",
+      "partOfSpeech": "adv",
+      "translationRu": "сразу, немедленно",
+      "exampleDe": "Ich suche ab sofort eine Wohnung in Uster.",
+      "exampleRu": "Я ищу с этого момента квартиру в Устере."
+    },
+    {
+      "id": "l04-maximal",
+      "section": "D",
+      "article": null,
+      "word": "maximal",
+      "wordNote": "max.",
+      "partOfSpeech": "adv",
+      "translationRu": "максимум, не больше",
+      "exampleDe": "2-Zimmer-Wohnung mit Balkon bis maximal 1'300 Franken.",
+      "exampleRu": "2-комнатная квартира с балконом максимум до 1'300 франков."
+    },
+    {
+      "id": "l04-anruf",
+      "section": "D",
+      "article": "der",
+      "word": "Anruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "звонок",
+      "exampleDe": "Ich freue mich auf Ihren Anruf.",
+      "exampleRu": "Жду Вашего звонка."
+    },
+    {
+      "id": "l04-moebliert",
+      "section": "D",
+      "article": null,
+      "word": "möbliert",
+      "wordNote": "möbl.",
+      "partOfSpeech": "adj",
+      "translationRu": "меблированный",
+      "exampleDe": "Das Zimmer ist möbliert.",
+      "exampleRu": "Комната меблирована."
+    },
+    {
+      "id": "l04-tv",
+      "section": "D",
+      "article": "der",
+      "word": "TV",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "телевизор",
+      "exampleDe": "Schöne möblierte 1-Zi.-Wohnung mit Balkon und TV.",
+      "exampleRu": "Красивая меблированная 1-комнатная квартира с балконом и телевизором."
+    },
+    {
+      "id": "l04-garage",
+      "section": "D",
+      "article": "die",
+      "word": "Garage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "гараж",
+      "exampleDe": "Sie möchten eine Wohnung mit Garage.",
+      "exampleRu": "Вы хотите квартиру с гаражом."
+    },
+    {
+      "id": "l04-quadratmeter",
+      "section": "D",
+      "article": "der",
+      "word": "Quadratmeter",
+      "wordNote": "- (m² / qm)",
+      "partOfSpeech": "noun",
+      "translationRu": "квадратный метр",
+      "exampleDe": "Das Zimmer ist 21 m² gross.",
+      "exampleRu": "Комната площадью 21 м²."
+    },
+    {
+      "id": "l04-miete",
+      "section": "D",
+      "article": "die",
+      "word": "Miete",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "арендная плата",
+      "exampleDe": "Sie möchten nur 1'000 bis 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Вы хотите платить за аренду только 1'000–1'300 франков."
+    },
+    {
+      "id": "l04-bezahlen",
+      "section": "D",
+      "article": null,
+      "word": "bezahlen",
+      "partOfSpeech": "verb",
+      "translationRu": "платить, оплачивать",
+      "exampleDe": "Ich möchte maximal 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Я хочу платить максимум 1'300 франков за аренду."
+    },
+    {
+      "id": "l04-nebenkosten",
+      "section": "D",
+      "article": "die (Pl.)",
+      "word": "Nebenkosten",
+      "wordNote": "NK (только мн. ч.)",
+      "partOfSpeech": "noun",
+      "translationRu": "коммунальные расходы",
+      "exampleDe": "Die Wohnung kostet Fr. 1'600.– inkl. Nebenkosten.",
+      "exampleRu": "Квартира стоит 1'600 франков включая коммунальные расходы."
+    },
+    {
+      "id": "l04-inklusive",
+      "section": "D",
+      "article": null,
+      "word": "inklusive",
+      "wordNote": "inkl.",
+      "partOfSpeech": "prep",
+      "translationRu": "включая",
+      "exampleDe": "Fr. 1'200.– inklusive Nebenkosten.",
+      "exampleRu": "1'200 франков включая коммунальные."
+    },
+    {
+      "id": "l04-kaution",
+      "section": "D",
+      "article": "die",
+      "word": "Kaution",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "залог при аренде",
+      "exampleDe": "3 Monatsmieten Kaution.",
+      "exampleRu": "Залог в размере трёх месячных арендных плат."
+    },
+    {
+      "id": "l04-mietvertrag",
+      "section": "D",
+      "article": "der",
+      "word": "Mietvertrag",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "договор аренды",
+      "exampleDe": "Im Mietvertrag stehen die Miete und die Nebenkosten.",
+      "exampleRu": "В договоре аренды указаны аренда и коммунальные расходы."
+    },
+    {
+      "id": "l04-strom",
+      "section": "D",
+      "article": "der",
+      "word": "Strom",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "электричество",
+      "exampleDe": "Ben zahlt Fr. 12.– im Monat für Strom.",
+      "exampleRu": "Бен платит 12 франков в месяц за электричество."
+    },
+    {
+      "id": "l04-heizung",
+      "section": "D",
+      "article": "die",
+      "word": "Heizung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "отопление",
+      "exampleDe": "Die Heizung im Wohnzimmer hat ein Problem.",
+      "exampleRu": "С отоплением в гостиной проблема."
+    },
+    {
+      "id": "l04-lastschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Lastschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "списание со счёта",
+      "exampleDe": "Lastschrift Miete Februar: Fr. 1'200.–.",
+      "exampleRu": "Списание аренды за февраль: 1'200 франков."
+    },
+    {
+      "id": "l04-gutschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Gutschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "зачисление на счёт",
+      "exampleDe": "Gutschrift Lohn: Fr. 4'500.–.",
+      "exampleRu": "Зачисление зарплаты: 4'500 франков."
+    },
+    {
+      "id": "l04-lohn",
+      "section": "D",
+      "article": "der",
+      "word": "Lohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "зарплата",
+      "exampleDe": "Der Lohn kommt Ende Monat als Gutschrift.",
+      "exampleRu": "Зарплата приходит в конце месяца как зачисление."
+    },
+    {
+      "id": "l04-bargeldbezug",
+      "section": "D",
+      "article": "der",
+      "word": "Bargeldbezug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "снятие наличных",
+      "exampleDe": "Bargeldbezug vom 31.01.: Fr. 200.–.",
+      "exampleRu": "Снятие наличных от 31.01: 200 франков."
+    },
+    {
+      "id": "l04-verkaufen",
+      "section": "E",
+      "article": null,
+      "word": "verkaufen",
+      "partOfSpeech": "verb",
+      "translationRu": "продавать",
+      "exampleDe": "Sie verkaufen doch einen Schreibtisch, richtig?",
+      "exampleRu": "Вы ведь продаёте письменный стол, верно?"
+    },
+    {
+      "id": "l04-etwas",
+      "section": "E",
+      "article": null,
+      "word": "etwas",
+      "partOfSpeech": "pron",
+      "translationRu": "что-то, кое-что",
+      "exampleDe": "Wer verkauft etwas?",
+      "exampleRu": "Кто что-то продаёт?"
+    },
+    {
+      "id": "l04-computer",
+      "section": "E",
+      "article": "der",
+      "word": "Computer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "компьютер",
+      "exampleDe": "Sie verkauft einen Computertisch.",
+      "exampleRu": "Она продаёт компьютерный стол."
+    },
+    {
+      "id": "l04-schreibtisch",
+      "section": "E",
+      "article": "der",
+      "word": "Schreibtisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "письменный стол",
+      "exampleDe": "Er verkauft einen Schreibtisch.",
+      "exampleRu": "Он продаёт письменный стол."
+    },
+    {
+      "id": "l04-heute",
+      "section": "E",
+      "article": null,
+      "word": "heute",
+      "partOfSpeech": "adv",
+      "translationRu": "сегодня",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "Вы сегодня дома?"
+    },
+    {
+      "id": "l04-welche",
+      "section": "E",
+      "article": null,
+      "word": "welche",
+      "wordNote": "welcher / welche / welches",
+      "partOfSpeech": "pron",
+      "translationRu": "какой, какая, какие",
+      "exampleDe": "Welche Farbe hat der Tisch?",
+      "exampleRu": "Какого цвета стол?"
+    },
+    {
+      "id": "l04-also",
+      "section": "E",
+      "article": null,
+      "word": "also",
+      "partOfSpeech": "adv",
+      "translationRu": "итак, значит, ну",
+      "exampleDe": "Also, der Tisch ist dunkelbraun.",
+      "exampleRu": "Ну, стол тёмно-коричневый."
+    },
+    {
+      "id": "l04-ungefaehr",
+      "section": "E",
+      "article": null,
+      "word": "ungefähr",
+      "partOfSpeech": "adv",
+      "translationRu": "примерно, приблизительно",
+      "exampleDe": "Der Tisch ist ungefähr 80 Zentimeter breit.",
+      "exampleRu": "Стол примерно 80 сантиметров в ширину."
+    },
+    {
+      "id": "l04-meter",
+      "section": "E",
+      "article": "der",
+      "word": "Meter",
+      "wordNote": "- (m)",
+      "partOfSpeech": "noun",
+      "translationRu": "метр",
+      "exampleDe": "Ungefähr zwei Meter lang.",
+      "exampleRu": "Примерно два метра в длину."
+    },
+    {
+      "id": "l04-lang",
+      "section": "E",
+      "article": null,
+      "word": "lang",
+      "partOfSpeech": "adj",
+      "translationRu": "длинный",
+      "exampleDe": "Der Tisch ist zwei Meter lang.",
+      "exampleRu": "Стол длиной два метра."
+    },
+    {
+      "id": "l04-genau",
+      "section": "E",
+      "article": null,
+      "word": "genau",
+      "partOfSpeech": "adv",
+      "translationRu": "точно, ровно",
+      "exampleDe": "Wie lang ist er denn genau?",
+      "exampleRu": "А какой он точно длины?"
+    },
+    {
+      "id": "l04-hoch",
+      "section": "E",
+      "article": null,
+      "word": "hoch",
+      "wordNote": "H / h (Höhe)",
+      "partOfSpeech": "adj",
+      "translationRu": "высокий",
+      "exampleDe": "Der Kühlschrank ist 85 Zentimeter hoch.",
+      "exampleRu": "Холодильник высотой 85 сантиметров."
+    },
+    {
+      "id": "l04-tief",
+      "section": "E",
+      "article": null,
+      "word": "tief",
+      "wordNote": "T / t (Tiefe)",
+      "partOfSpeech": "adj",
+      "translationRu": "глубокий",
+      "exampleDe": "Der Schreibtisch ist 80 Zentimeter tief.",
+      "exampleRu": "Письменный стол глубиной 80 сантиметров."
+    },
+    {
+      "id": "l04-morgen",
+      "section": "E",
+      "article": null,
+      "word": "morgen",
+      "partOfSpeech": "adv",
+      "translationRu": "завтра",
+      "exampleDe": "Sind Sie morgen zu Hause?",
+      "exampleRu": "Вы завтра дома?"
+    },
+    {
+      "id": "l04-anschauen",
+      "section": "E",
+      "article": null,
+      "word": "anschauen",
+      "partOfSpeech": "verb",
+      "translationRu": "посмотреть, осмотреть",
+      "exampleDe": "Ich möchte den Tisch gern anschauen.",
+      "exampleRu": "Я хочу посмотреть стол."
+    },
+    {
+      "id": "l04-erlaubt",
+      "section": "E",
+      "article": null,
+      "word": "erlaubt",
+      "partOfSpeech": "adj",
+      "translationRu": "разрешённый, разрешено",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офисе не разрешены."
+    },
+    {
+      "id": "l04-verboten",
+      "section": "E",
+      "article": null,
+      "word": "verboten",
+      "partOfSpeech": "adj",
+      "translationRu": "запрещённый, запрещено",
+      "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "Есть и курить за рабочим столом запрещено."
+    }
+  ]
+}
