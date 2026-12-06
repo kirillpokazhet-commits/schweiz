@@ -42,12 +42,16 @@
       "icon": "shopping-bag",
       "titleDe": "Einkaufen",
       "titleRu": "Покупки и продукты",
-      "subtitleRu": "Продукты, цены в франках и раппенах, множественное число и Akkusativ",
+      "subtitleRu": "Продукты, Ja-/Nein-Fragen, ein / kein, Plural, цены во франках и диалог на рынке",
+      "coverImage": "./photos/l03-einkaufen.jpg",
+      "coverPosition": "center 50%",
       "goalsRu": [
-        "Покупать продукты и понимать цены во франках и раппенах",
-        "Использовать множественное число и Akkusativ"
+        "Спрашивать о продуктах (Ja-/Nein-Frage), использовать ein / eine, kein / keine и формы множественного числа",
+        "Понимать цены во франках и раппенах, числа до 100, меры веса и вопрос Was kostet / Was kosten?",
+        "Делать заказы на рынке и в пекарне с möchte / Ich hätte gern, читать простые рецепты и этикетки на упаковке"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-03.json"
     },
     {
       "id": 4,
@@ -55,25 +59,33 @@
       "icon": "armchair",
       "titleDe": "Meine Wohnung",
       "titleRu": "Моя квартира",
-      "subtitleRu": "Комнаты, мебель, прилагательные и объявления об аренде",
+      "subtitleRu": "Комнаты, der / das / die, er / es / sie, nicht vs kein, мебель, цвета, числа до миллиона и объявления",
+      "coverImage": "./photos/l04-wohnung.jpg",
+      "coverPosition": "center 55%",
       "goalsRu": [
-        "Описывать квартиру, комнаты и мебель",
-        "Понимать объявления об аренде жилья в Швейцарии"
+        "Называть комнаты и мебель, различать ein / eine и der / das / die, er / es / sie и отрицание nicht / kein",
+        "Оценивать мебель с gefallen, называть цвета и оттенки и образовывать множественное число",
+        "Считать до миллиона, читать швейцарские объявления о жилье (Inserate) и звонить по объявлению"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-04.json"
     },
     {
       "id": 5,
       "level": "A1.1",
       "icon": "clock",
-      "titleDe": "Mein Tag",
-      "titleRu": "Мой день и время",
-      "subtitleRu": "Распорядок дня, часы, дни недели и отделяемые приставки",
+      "titleDe": "Tagesabläufe",
+      "titleRu": "Распорядок дня и время",
+      "subtitleRu": "Отделяемые глаголы, часы (privat и offiziell), дни недели, Position 2, Kita и вывески",
+      "coverImage": "./photos/l05-tag.jpg",
+      "coverPosition": "center 48%",
       "goalsRu": [
-        "Называть время и рассказывать о распорядке дня",
-        "Использовать глаголы с отделяемыми приставками (trennbare Verben)"
+        "Рассказывать о распорядке дня с отделяемыми глаголами (trennbare Verben) и gern / nicht gern",
+        "Называть бытовое и официальное время, дни недели, части суток и соблюдать глагол на 2-м месте",
+        "Понимать швейцарские вывески с часами работы, форматы присмотра за детьми (Kita, Spielgruppe) и договариваться о встречах"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-05.json"
     },
     {
       "id": 6,
@@ -81,12 +93,16 @@
       "icon": "mountains",
       "titleDe": "Freizeit",
       "titleRu": "Свободное время и погода",
-      "subtitleRu": "Хобби, погода, киоск, ответ doch и вежливые просьбы",
+      "subtitleRu": "Погода, Akkusativ, киоск, ответ doch, хобби, Vokalwechsel и SBB",
+      "coverImage": "./photos/l06-freizeit.jpg",
+      "coverPosition": "center 45%",
       "goalsRu": [
-        "Говорить о погоде, хобби и планах на выходные",
-        "Отвечать через ja / nein / doch"
+        "Говорить о погоде, температуре, временах года и сторонах света (im Sommer, im Norden)",
+        "Заказывать еду в швейцарском киоске в Akkusativ и отвечать через ja / nein / doch",
+        "Рассказывать о хобби с глаголами с Vokalwechsel (lesen, treffen, nehmen, fahren) и понимать расписание SBB и Spitex"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-06.json"
     },
     {
       "id": 7,
@@ -94,12 +110,16 @@
       "icon": "backpack",
       "titleDe": "Kinder und Schule",
       "titleRu": "Дети и школа",
-      "subtitleRu": "Школа в Швейцарии, модальные können / wollen и Perfekt",
+      "subtitleRu": "können и wollen, Perfekt с haben и sein, фонетика sch / st / sp, швейцарская школа и диалект",
+      "coverImage": "./photos/l07-schule.jpg",
+      "coverPosition": "center 50%",
       "goalsRu": [
-        "Говорить о школе, умениях и планах (können / wollen)",
-        "Рассказывать о прошедших событиях в Perfekt"
+        "Говорить об умениях, желаниях и планах с können, wollen и möchte в глагольной рамке",
+        "Рассказывать о прошедших событиях в Perfekt с haben и sein и различать сильные формы Partizip II",
+        "Сообщать о болезни в школу, на курс и на работу, понимать швейцарские школьные письма, расписание и слова диалекта"
       ],
-      "status": "soon"
+      "status": "available",
+      "file": "lesson-07.json"
     },
     {
       "id": 8,
