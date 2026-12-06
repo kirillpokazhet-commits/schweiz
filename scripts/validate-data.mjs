@@ -23,6 +23,10 @@ const ALLOWED_POS = new Set(['noun', 'verb', 'adj', 'adv', 'prep', 'pron', 'phra
 const REDUNDANT_NOTES = new Set(['прилаг.', 'наречие', 'глагол', 'сущ.', 'фраза']);
 const GERMAN_ESZETT_RE = /[A-Za-zÄÖÜäöü]ß|ß[A-Za-zÄÖÜäöü]/;
 const REDUNDANT_SWISS_RU_RE = /\((?:CH|в CH|швейц)[^)]*\)/i;
+const PAGE_REF_RE = /\b(?:KB|AB|LWS)\s*стр\.|\bстр\.\s*\d+|\bупр\.\s*\d\S*/i;
+const GENDER_BRACKET_RE = /[а-яё]\((?:а|лась|ась|о)\)/i;
+const BUREAUCRACY_RE =
+  /\b(?:данный|данного|данному|данном|данная|данной|является|являются|осуществлять|осуществляется|в рамках|необходимо отметить|в данный момент|выражается|употреблён|употреблен)\b/i;
 
 if (!Array.isArray(index.lessons) || index.lessons.length === 0) {
   throw new Error('index.json must contain a non-empty lessons array');
@@ -59,6 +63,31 @@ if (available.length === 0) {
 
 const globalExIds = new Set();
 const globalCardIds = new Set();
+const globalNounSwissFlags = new Map();
+
+function assertEditorialHygiene(str, context) {
+  if (typeof str !== 'string' || !str) return;
+  for (const line of str.split('\n')) {
+    const bolds = line.match(/\*\*(?:(?!\*\*).)+\*\*/g) || [];
+    for (const b of bolds) {
+      if (b.includes('`')) {
+        throw new Error(`Editorial violation (backticks inside bold) in ${context}: "${b}"`);
+      }
+    }
+  }
+  const pageMatch = str.match(PAGE_REF_RE);
+  if (pageMatch) {
+    throw new Error(`Editorial violation (textbook page/exercise ref) in ${context}: "${pageMatch[0]}"`);
+  }
+  const genderMatch = str.match(GENDER_BRACKET_RE);
+  if (genderMatch) {
+    throw new Error(`Editorial violation (gender bracket) in ${context}: "${genderMatch[0]}"`);
+  }
+  const burMatch = str.match(BUREAUCRACY_RE);
+  if (burMatch) {
+    throw new Error(`Editorial violation (bureaucracy word) in ${context}: "${burMatch[0]}"`);
+  }
+}
 
 function assertNoZeroWidth(str, context) {
   if (typeof str === 'string' && str.includes('\u200B')) {
@@ -131,6 +160,10 @@ function validateExercise(
     throw new Error(`Missing explanationRu in ${ex.id}`);
   }
   assertNoGermanEszett(ex.explanationRu, `${ex.id}.explanationRu`);
+  assertEditorialHygiene(ex.explanationRu, `${ex.id}.explanationRu`);
+  assertEditorialHygiene(ex.promptRu, `${ex.id}.promptRu`);
+  assertEditorialHygiene(ex.hintRu, `${ex.id}.hintRu`);
+  assertEditorialHygiene(ex.situationRu, `${ex.id}.situationRu`);
 
   const allowDistractorEszett = Boolean(ex.allowEszettInDistractors);
 
@@ -291,13 +324,19 @@ for (const meta of available) {
     }
     assertNoGermanEszett(ins.title, `${ins.id}.title`);
     assertNoGermanEszett(ins.body, `${ins.id}.body`);
+    assertEditorialHygiene(ins.title, `${ins.id}.title`);
+    assertEditorialHygiene(ins.body, `${ins.id}.body`);
     if (ins.tip) {
       assertNoGermanEszett(ins.tip.title, `${ins.id}.tip.title`);
       assertNoGermanEszett(ins.tip.text, `${ins.id}.tip.text`);
+      assertEditorialHygiene(ins.tip.title, `${ins.id}.tip.title`);
+      assertEditorialHygiene(ins.tip.text, `${ins.id}.tip.text`);
     }
     if (ins.swissNote) {
       assertNoGermanEszett(ins.swissNote.title, `${ins.id}.swissNote.title`);
       assertNoGermanEszett(ins.swissNote.text, `${ins.id}.swissNote.text`);
+      assertEditorialHygiene(ins.swissNote.title, `${ins.id}.swissNote.title`);
+      assertEditorialHygiene(ins.swissNote.text, `${ins.id}.swissNote.text`);
     }
     for (const ex of ins.examples ?? []) {
       assertNoGermanEszett(ex.de, `${ins.id}.examples.de`);
@@ -490,6 +529,18 @@ for (const meta of available) {
     }
     if (card.wordNote && REDUNDANT_NOTES.has(card.wordNote.trim().toLowerCase())) {
       throw new Error(`Redundant POS wordNote "${card.wordNote}" in card ${card.id}`);
+    }
+    if (card.partOfSpeech === 'noun') {
+      const swissFlag = Boolean(card.isSwiss);
+      const prev = globalNounSwissFlags.get(card.word);
+      if (prev && prev.isSwiss !== swissFlag) {
+        throw new Error(
+          `Inconsistent isSwiss flag for noun "${card.word}": ${prev.cardId}=${prev.isSwiss} vs ${card.id}=${swissFlag}`
+        );
+      }
+      if (!prev) {
+        globalNounSwissFlags.set(card.word, { cardId: card.id, isSwiss: swissFlag });
+      }
     }
   }
 

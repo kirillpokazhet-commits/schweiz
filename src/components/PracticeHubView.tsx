@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { AppStorageState, LessonData } from '../types/lesson';
+import { useUi } from '../utils/i18n';
 import { ProgressRing } from './BannerArtwork';
 import {
   IconCheck,
@@ -53,6 +54,7 @@ export function PracticeHubView({
   onStartMistakes,
   onResetPractice,
 }: PracticeHubViewProps) {
+  const { t } = useUi();
   const [confirmReset, setConfirmReset] = useState(false);
 
   const allPct = useMemo(
@@ -80,7 +82,7 @@ export function PracticeHubView({
     <div className="page-stack">
       {/* Lesson Scope Tabs: Все + per-lesson tabs */}
       {lessons.length > 1 && (
-        <div className="chip-scroller" aria-label="Выбор раздела практики">
+        <div className="chip-scroller" aria-label={t.practiceScopeAria}>
           <button
             type="button"
             className={`filter-chip ${!selectedLesson ? 'active' : ''}`}
@@ -89,7 +91,7 @@ export function PracticeHubView({
               onSelectLesson(undefined);
             }}
           >
-            Все · {allPct}%
+            {t.allPctChip(allPct)}
           </button>
           {lessons.map((l) => {
             const pct = getLessonPracticePct(l, storage);
@@ -113,7 +115,7 @@ export function PracticeHubView({
 
       {/* Practice Launch Card */}
       {selectedLesson ? (
-        <section className="card-block card-photo-shell" aria-label="Практика лекции">
+        <section className="card-block card-photo-shell" aria-label={t.practiceLessonAria}>
           {selectedLesson.coverImage ? (
             <div className="hub-photo-head">
               <img
@@ -128,7 +130,7 @@ export function PracticeHubView({
               <div className="hub-photo-row">
                 <div className="hub-photo-texts">
                   <span className="lesson-glass-pill">
-                    Лекция {selectedLesson.id} · {selectedLesson.level}
+                    {t.lessonN(selectedLesson.id)} · {selectedLesson.level}
                   </span>
                   <h1 className="hub-photo-title" lang="de">
                     {selectedLesson.titleDe}
@@ -142,7 +144,7 @@ export function PracticeHubView({
             <div className="practice-head-row hub-fallback-pad">
               <div className="practice-head-texts">
                 <span className="quiet-kicker">
-                  Лекция {selectedLesson.id} · {selectedLesson.level}
+                  {t.lessonN(selectedLesson.id)} · {selectedLesson.level}
                 </span>
                 <h1 className="hub-card-title" lang="de">
                   {selectedLesson.titleDe}
@@ -162,27 +164,30 @@ export function PracticeHubView({
               <IconPlay size={15} />
               <span>
                 {selectedPct === 0
-                  ? 'Начать практику'
+                  ? t.startPractice
                   : selectedPct < 100
-                    ? `Продолжить практику (${selectedPct}%)`
-                    : 'Пройти практику заново'}
+                    ? t.continuePracticePct(selectedPct)
+                    : t.restartPractice}
               </span>
             </button>
 
-            <p className="quiet-footnote">
-              Прогресс сохраняется после каждого ответа · шпаргалка «?» внутри заданий
-            </p>
+            <p className="quiet-footnote">{t.practiceLessonFootnote}</p>
           </div>
         </section>
       ) : (
-        <section className="card-block" aria-label="Общая практика">
+        <section className="card-block" aria-label={t.globalPracticeAria}>
           <div className="practice-head-row">
             <div className="practice-head-texts">
               <span className="quiet-kicker">
-                Глобальная практика · {lessons.map((l) => `L${l.id}`).join(', ')}
+                {t.globalPracticeKicker}
+                {lessons.length > 1
+                  ? ` · ${t.lessonsRange(lessons[0].id, lessons[lessons.length - 1].id)}`
+                  : lessons.length === 1
+                    ? ` · ${t.lessonN(lessons[0].id)}`
+                    : ''}
               </span>
-              <h1 className="hub-card-title">Практика по всем темам</h1>
-              <p className="hub-card-sub">Задания из всех открытых лекций вперемешку</p>
+              <h1 className="hub-card-title">{t.globalPracticeTitle}</h1>
+              <p className="hub-card-sub">{t.globalPracticeSub}</p>
             </div>
             <ProgressRing percent={allPct} size={54} strokeWidth={4.5} />
           </div>
@@ -196,16 +201,14 @@ export function PracticeHubView({
               <IconPlay size={15} />
               <span>
                 {allPct === 0
-                  ? 'Начать практику'
+                  ? t.startPractice
                   : allPct < 100
-                    ? `Продолжить практику (${allPct}%)`
-                    : 'Пройти практику заново'}
+                    ? t.continuePracticePct(allPct)
+                    : t.restartPractice}
               </span>
             </button>
 
-            <p className="quiet-footnote">
-              Без клавиатуры · шпаргалка «?» открывается внутри заданий
-            </p>
+            <p className="quiet-footnote">{t.globalPracticeFootnote}</p>
           </div>
         </section>
       )}
@@ -220,8 +223,8 @@ export function PracticeHubView({
             <IconWarning />
           </span>
           <span className="task-body">
-            <span className="task-title">Работа над ошибками</span>
-            <span className="task-sub">Отработать задания с промахами</span>
+            <span className="task-title">{t.mistakesTitle}</span>
+            <span className="task-sub">{t.mistakesSub}</span>
           </span>
           <IconChevronRight />
         </button>
@@ -237,11 +240,11 @@ export function PracticeHubView({
           <section
             key={lessonItem.id}
             className="grouped-list-card"
-            aria-label={`Темы практики Лекции ${lessonItem.id}`}
+            aria-label={t.practiceTopicsAria(lessonItem.id)}
           >
             {!selectedLesson && lessons.length > 1 && (
               <div className="practice-lesson-group-head">
-                <span className="practice-lesson-group-kicker">Лекция {lessonItem.id}</span>
+                <span className="practice-lesson-group-kicker">{t.lessonN(lessonItem.id)}</span>
                 <span className="practice-lesson-group-title" lang="de">
                   {lessonItem.titleDe}
                 </span>
@@ -286,18 +289,18 @@ export function PracticeHubView({
         );
       })}
 
-      {selectedLesson && selectedPct > 0 && (
+      {selectedLesson && (selectedPct > 0 || hasMistakes) && (
         <div className="practice-reset-row">
           {confirmReset ? (
             <div className="reset-confirm-bar">
-              <span>Сбросить практику Лекции {selectedLesson.id} на 0%?</span>
+              <span>{t.resetPracticeConfirm(selectedLesson.id)}</span>
               <div className="confirm-bar-actions">
                 <button
                   type="button"
                   className="btn-ghost-sm"
                   onClick={() => setConfirmReset(false)}
                 >
-                  Отмена
+                  {t.cancel}
                 </button>
                 <button
                   type="button"
@@ -307,14 +310,14 @@ export function PracticeHubView({
                     setConfirmReset(false);
                   }}
                 >
-                  Сбросить
+                  {t.reset}
                 </button>
               </div>
             </div>
           ) : (
             <button type="button" className="btn-ghost" onClick={() => setConfirmReset(true)}>
               <IconReset />
-              <span>Сбросить практику Лекции {selectedLesson.id}</span>
+              <span>{t.resetPracticeBtn(selectedLesson.id)}</span>
             </button>
           )}
         </div>

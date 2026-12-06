@@ -1,6 +1,6 @@
 /**
  * Shared text normalization and synchronous 64-bit hash for mapping German phrases
- * to pre-generated Swiss German (de-CH-LeniNeural) MP3 files.
+ * to pre-generated German neural (de-DE-KatjaNeural) MP3 files.
  *
  * Synchronous hashing ensures HTMLAudioElement.play() runs inside the original
  * user gesture stack on iOS Safari without an async crypto.subtle await.

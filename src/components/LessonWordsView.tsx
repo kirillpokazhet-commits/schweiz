@@ -1,15 +1,17 @@
 import { useMemo, useState } from 'react';
 import type { CardSection, LessonData } from '../types/lesson';
-import { formatCardSpeechText, isSpeechSupported, speakGerman } from '../utils/speech';
+import { useUi } from '../utils/i18n';
+import { formatCardSpeechText } from '../utils/speech';
 import {
   IconArrowLeft,
   IconCheck,
+  IconClose,
   IconPlay,
   IconReset,
   IconSearch,
-  IconSpeaker,
   SwissFlagBadge,
 } from './Icons';
+import { SpeakButton } from './SpeakButton';
 
 interface LessonWordsViewProps {
   lesson: LessonData;
@@ -24,14 +26,6 @@ interface LessonWordsViewProps {
 type LessonDictFilter = 'ALL' | 'UNLEARNED' | 'SWISS' | CardSection;
 
 const SECTION_ORDER: CardSection[] = ['Foto', 'A', 'B', 'C', 'D', 'E'];
-const SECTION_LABELS: Record<CardSection, string> = {
-  Foto: 'История',
-  A: 'A',
-  B: 'B',
-  C: 'C',
-  D: 'D',
-  E: 'E',
-};
 
 /**
  * Independent per-lesson vocabulary screen (`#/lesson/N/words`).
@@ -46,10 +40,11 @@ export function LessonWordsView({
   onStartBrowse,
   onResetLessonWords,
 }: LessonWordsViewProps) {
+  const { t } = useUi();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<LessonDictFilter>('ALL');
   const [confirmReset, setConfirmReset] = useState(false);
-  const canSpeak = isSpeechSupported();
+  const [expandedId, setExpandedId] = useState<string | null>(null);
 
   const knownSet = useMemo(() => new Set(knownWordIds), [knownWordIds]);
   const knownCount = useMemo(
@@ -89,13 +84,13 @@ export function LessonWordsView({
           type="button"
           className="icon-circle-btn"
           onClick={onBack}
-          aria-label="Назад к лекции"
+          aria-label={t.backToLesson}
         >
           <IconArrowLeft />
         </button>
 
         <div className="lesson-topbar-title lesson-topbar-centered">
-          <span className="lesson-topbar-kicker">Лекция {lesson.id} · Слова лекции</span>
+          <span className="lesson-topbar-kicker">{t.lessonWordsHeader(lesson.id)}</span>
         </div>
 
         <span className="lesson-topbar-pct">{pct}%</span>
@@ -104,7 +99,7 @@ export function LessonWordsView({
       <main className="main-scroll">
         <div className="page-stack">
           {/* Launch Card for Lesson Flashcards */}
-          <section className="card-block" aria-label="Карточки лекции">
+          <section className="card-block" aria-label={t.lessonCardsAria}>
             <div className="words-hero-head">
               <div className="words-hero-texts">
                 <h1 className="words-hero-title" lang="de">
@@ -112,8 +107,8 @@ export function LessonWordsView({
                 </h1>
                 <p className="words-hero-sub">
                   {remainingCount > 0
-                    ? `Изучено ${knownCount} из ${lesson.cards.length} · осталось ${remainingCount}`
-                    : `Все ${lesson.cards.length} слов лекции отмечены как изученные`}
+                    ? t.lessonWordsProgress(knownCount, lesson.cards.length, remainingCount)
+                    : t.lessonWordsAllDone(lesson.cards.length)}
                 </p>
               </div>
               <span className="words-limit-pill">
@@ -135,8 +130,8 @@ export function LessonWordsView({
                 <IconPlay size={15} />
                 <span>
                   {remainingCount > 0
-                    ? `Учить карточки (${remainingCount})`
-                    : 'Повторить все карточки'}
+                    ? t.studyCardsCount(remainingCount)
+                    : t.repeatAllCards}
                 </span>
               </button>
 
@@ -146,37 +141,45 @@ export function LessonWordsView({
                 onClick={onStartBrowse}
                 disabled={lesson.cards.length === 0}
               >
-                Полистать все ({lesson.cards.length})
+                {t.browseAllCount(lesson.cards.length)}
               </button>
             </div>
 
-            <p className="quiet-footnote">
-              Прогресс слов внутри лекции отделён от общего Anki во вкладке «Слова».
-            </p>
+            <p className="quiet-footnote">{t.lessonWordsFootnote}</p>
           </section>
 
           {/* Searchable Lesson Dictionary */}
-          <section className="card-block" aria-label="Список слов лекции">
+          <section className="card-block" aria-label={t.lessonDictAria}>
             <label className="search-field">
               <IconSearch />
               <input
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Найти слово в лекции (DE или RU)…"
-                aria-label="Поиск по словам лекции"
+                placeholder={t.searchLessonPlaceholder}
+                aria-label={t.searchLessonAria}
               />
+              {query && (
+                <button
+                  type="button"
+                  className="search-clear-btn"
+                  onClick={() => setQuery('')}
+                  aria-label={t.clearSearchAria}
+                >
+                  <IconClose />
+                </button>
+              )}
               <span className="search-count">{filteredCards.length}</span>
             </label>
 
             <div className="chip-scroller">
               {(
                 [
-                  ['ALL', 'Все'],
-                  ['UNLEARNED', 'Учить'],
+                  ['ALL', t.all],
+                  ['UNLEARNED', t.filterLearn],
                   ['SWISS', 'CH'],
                   ...availableSections.map(
-                    (sec) => [sec, SECTION_LABELS[sec]] as [LessonDictFilter, string]
+                    (sec) => [sec, t.sectionLabel(sec)] as [LessonDictFilter, string]
                   ),
                 ] as [LessonDictFilter, string][]
               ).map(([key, label]) => (
@@ -192,54 +195,68 @@ export function LessonWordsView({
             </div>
 
             {filteredCards.length === 0 ? (
-              <p className="empty-inline">По этому фильтру слов не найдено.</p>
+              <p className="empty-inline">{t.emptyFilterLesson}</p>
             ) : (
               <div className="dict-list">
                 {filteredCards.map((card) => {
                   const isKnown = knownSet.has(card.id);
                   const speakText = formatCardSpeechText(card.article, card.word);
+                  const isExpanded = expandedId === card.id;
 
                   return (
-                    <div key={card.id} className="dict-row">
-                      <div className="dict-main">
-                        <div className="dict-de-line">
-                          {card.article && (
-                            <span
-                              className={`dict-art ${
-                                !colorizeArticles
-                                  ? 'neutral'
-                                  : card.article === 'der'
-                                    ? 'der'
-                                    : card.article === 'das'
-                                      ? 'das'
-                                      : 'die'
-                              }`}
-                            >
-                              {card.article}
-                            </span>
-                          )}
-                          <span className="dict-word" lang="de">
-                            {card.word}
-                          </span>
-                          {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
-                          {card.isSwiss && <SwissFlagBadge size={13} />}
-                          {isKnown && (
-                            <span className="dict-known-mark" title="Изучено в лекции">
-                              <IconCheck size={12} />
-                            </span>
-                          )}
-                        </div>
-                        <div className="dict-ru">{card.translationRu}</div>
-                      </div>
-                      {canSpeak && (
+                    <div key={card.id} className={`dict-row-wrap ${isExpanded ? 'expanded' : ''}`}>
+                      <div className="dict-row">
                         <button
                           type="button"
-                          className="speak-icon-btn"
-                          onClick={() => speakGerman(speakText)}
-                          aria-label={`Озвучить ${speakText}`}
+                          className="dict-main dict-main-btn"
+                          aria-expanded={isExpanded}
+                          onClick={() => setExpandedId((cur) => (cur === card.id ? null : card.id))}
                         >
-                          <IconSpeaker size={19} />
+                          <div className="dict-de-line">
+                            {card.article && (
+                              <span
+                                className={`dict-art ${
+                                  !colorizeArticles
+                                    ? 'neutral'
+                                    : card.article === 'der'
+                                      ? 'der'
+                                      : card.article === 'das'
+                                        ? 'das'
+                                        : 'die'
+                                }`}
+                              >
+                                {card.article}
+                              </span>
+                            )}
+                            <span className="dict-word" lang="de">
+                              {card.word}
+                            </span>
+                            {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
+                            {card.isSwiss && <SwissFlagBadge size={13} />}
+                            {isKnown && (
+                              <span className="dict-known-mark" title={t.knownInLessonTitle}>
+                                <IconCheck size={12} />
+                              </span>
+                            )}
+                          </div>
+                          <div className="dict-ru">{card.translationRu}</div>
                         </button>
+                        <SpeakButton text={speakText} size={19} ariaLabel={t.speakLabel(speakText)} />
+                      </div>
+                      {isExpanded && (
+                        <div className="dict-example-box">
+                          <div className="dict-example-texts">
+                            <div className="dict-example-de" lang="de">
+                              {card.exampleDe}
+                            </div>
+                            <div className="dict-example-ru">{card.exampleRu}</div>
+                          </div>
+                          <SpeakButton
+                            text={card.exampleDe}
+                            size={18}
+                            ariaLabel={t.speakExampleAria(card.exampleDe)}
+                          />
+                        </div>
                       )}
                     </div>
                   );
@@ -252,14 +269,14 @@ export function LessonWordsView({
             <div className="practice-reset-row">
               {confirmReset ? (
                 <div className="reset-confirm-bar">
-                  <span>Сбросить отметки слов в Лекции {lesson.id}?</span>
+                  <span>{t.resetLessonWordsConfirm(lesson.id)}</span>
                   <div className="confirm-bar-actions">
                     <button
                       type="button"
                       className="btn-ghost-sm"
                       onClick={() => setConfirmReset(false)}
                     >
-                      Отмена
+                      {t.cancel}
                     </button>
                     <button
                       type="button"
@@ -269,7 +286,7 @@ export function LessonWordsView({
                         setConfirmReset(false);
                       }}
                     >
-                      Сбросить
+                      {t.reset}
                     </button>
                   </div>
                 </div>
@@ -280,7 +297,7 @@ export function LessonWordsView({
                   onClick={() => setConfirmReset(true)}
                 >
                   <IconReset />
-                  <span>Сбросить слова Лекции {lesson.id}</span>
+                  <span>{t.resetLessonWordsBtn(lesson.id)}</span>
                 </button>
               )}
             </div>

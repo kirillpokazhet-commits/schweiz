@@ -1,4 +1,4 @@
-import type { Flashcard, SrsRating, SrsState } from '../types/lesson';
+import type { Flashcard, SrsRating, SrsState, UiLang } from '../types/lesson';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const DEFAULT_EASE = 2.5;
@@ -128,17 +128,19 @@ export function reviewCard(
   };
 }
 
-export function formatIntervalRu(days: number): string {
-  if (days <= 0) return 'сейчас';
+export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
+  if (days <= 0) return lang === 'uk' ? 'зараз' : 'сейчас';
   const mod10 = days % 10;
   const mod100 = days % 100;
   if (mod10 === 1 && mod100 !== 11) return `${days} день`;
-  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${days} дня`;
-  return `${days} дней`;
+  if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) {
+    return lang === 'uk' ? `${days} дні` : `${days} дня`;
+  }
+  return lang === 'uk' ? `${days} днів` : `${days} дней`;
 }
 
-export function formatIntervalShortRu(days: number): string {
-  if (days <= 0) return 'сейчас';
+export function formatIntervalShortRu(days: number, lang: UiLang = 'ru'): string {
+  if (days <= 0) return lang === 'uk' ? 'зараз' : 'сейчас';
   return `${days} дн.`;
 }
 

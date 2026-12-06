@@ -5,8 +5,8 @@
       "id": "ins-06-1a",
       "variant": "rule",
       "badge": "Погода и температура",
-      "title": "Как говорить о погоде и температуре",
-      "body": "В немецком погоду обычно описывают через безличное `es` (*Es regnet* — идёт дождь, *Es ist warm* — тепло) или называют явление напрямую (*Die Sonne scheint* — светит солнце).\n\n## Основные фразы прогноза\n• **Осадки и небо** — *Es regnet* (идёт дождь) · *Es schneit* (идёт снег) · *Die Sonne scheint* (светит солнце) · *Es gibt viele Wolken* (много облаков)\n• **Ощущения** — *Es ist warm / heiss / kalt / windig / bewölkt / sonnig / angenehm* (тепло / жарко / холодно / ветрено / облачно / солнечно / приятно)\n• **Изменения в прогнозе** — *Es fällt Regen* (выпадает дождь) · *Es bleibt warm* (остаётся тепло) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad* (температура поднимается до 16 / опускается до 10 градусов)",
+      "title": "Как описывать погоду и называть температуру",
+      "body": "В немецком предложении всегда нужно подлежащее. Поэтому погоду описывают через безличное местоимение `es` (*unpersönliches Pronomen* — формальное подлежащее без перевода: *Es regnet* — идёт дождь, *Es ist warm* — тепло) или называют явление напрямую (*Die Sonne scheint* — светит солнце).\n\n## Основные фразы прогноза\n• **Осадки и небо** — *Es regnet* (идёт дождь) · *Es schneit* (идёт снег) · *Die Sonne scheint* (светит солнце) · *Es gibt viele Wolken* (много облаков)\n• **Ощущения** — *Es ist warm / heiss / kalt / windig / bewölkt / sonnig / angenehm* (тепло / жарко / холодно / ветрено / облачно / солнечно / приятно)\n• **Отрицание погоды** — *Es regnet nicht* (дождь не идёт) · *Es ist nicht windig* (не ветрено) · *Das Wetter ist nicht so gut* (погода не очень)\n• **Изменения в прогнозе** — *Es fällt Regen* (выпадает дождь) · *Es bleibt trocken* (остаётся сухо) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad* (температура поднимается до 16 / опускается до 10 градусов)",
       "table": {
         "caption": "Погода и температура в речи",
         "headers": [
@@ -53,8 +53,8 @@
         ]
       },
       "tip": {
-        "title": "Es ist или Es sind с градусами",
-        "text": "С единицей ставят `Es ist` (*Es ist ein Grad*, *Es ist minus ein Grad*), а со всеми остальными числами — `Es sind` (*Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*). Слово `Grad` после цифр форму не меняет."
+        "title": "Почему Es ist с единицей, а Es sind с остальными числами",
+        "text": "В немецком температура согласуется по числу с количеством градусов: с единицей нужен глагол в единственном числе — `Es ist ein Grad` / `Es ist minus ein Grad`, а со всеми остальными числами (включая ноль) — во множественном числе `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. Само слово `Grad` после цифр окончание не меняет."
       },
       "swissNote": {
         "title": "Правописание heiss и регионы в прогнозе",
@@ -79,8 +79,8 @@
       "id": "ins-06-1b",
       "variant": "rule",
       "badge": "Времена года и стороны света",
-      "title": "Времена года, стороны света и любимая погода",
-      "body": "Все четыре времени года (*die Jahreszeiten*) и четыре стороны света (*die Himmelsrichtungen*) в немецком мужского рода (`der`). На вопрос «когда?» и «где?» они всегда идут с предлогом `im` (слияние `in + dem`).\n\n## Четыре времени года и четыре стороны света\n• **Времена года** — `der Frühling` → `im Frühling` (весной) · `der Sommer` → `im Sommer` (летом) · `der Herbst` → `im Herbst` (осенью) · `der Winter` → `im Winter` (зимой)\n• **Стороны света** — `der Norden` → `im Norden` (на севере) · `der Osten` → `im Osten` (на востоке) · `der Süden` → `im Süden` (на юге) · `der Westen` → `im Westen` (на западе)\n• **Любимая погода** — *Ich finde warme Tage gut.* (Мне нравятся тёплые дни.) · *Ich mag Wind.* (Я люблю ветер.) · *Regen mag ich gar nicht.* (Дождь я совсем не люблю.)",
+      "title": "Времена года, стороны света и предлоги im, am, um, in",
+      "body": "Все четыре времени года (*die Jahreszeiten*) и четыре стороны света (*die Himmelsrichtungen*) в немецком мужского рода (`der`). На вопрос «когда?» или «где?» предлог `in` сливается с артиклем мужского рода `dem` в короткую форму `im`.\n\n## Четыре времени года и стороны света\n• **Времена года** — `der Frühling` → `im Frühling` (весной) · `der Sommer` → `im Sommer` (летом) · `der Herbst` → `im Herbst` (осенью) · `der Winter` → `im Winter` (зимой)\n• **Стороны света** — `der Norden` → `im Norden` (на севере) · `der Osten` → `im Osten` (на востоке) · `der Süden` → `im Süden` (на юге) · `der Westen` → `im Westen` (на западе)\n• **Составные направления** — `im Südwesten` (на юго-западе) · `im Nordosten` (на северо-востоке)",
       "table": {
         "caption": "Предлоги времени и места рядом",
         "headers": [
@@ -107,8 +107,8 @@
         ]
       },
       "tip": {
-        "title": "Как усилить реакцию с mag",
-        "text": "В фразе *Wind mag ich gar nicht* (Ветер я совсем не люблю) слово `Wind` вынесено на 1-е место ради акцента. Глагол `mag` (форма глагола `mögen` — любить, нравиться) при этом остаётся на 2-м месте, а `ich` переходит на 3-е."
+        "title": "Почему in der Nacht и in der Schweiz, а не im",
+        "text": "Слова `die Nacht` (ночь) и `die Schweiz` (Швейцария) — женского рода, поэтому с `in` они дают `in der Nacht` и `in der Schweiz`. Города и большинство стран идут без артикля: `in Bern`, `in Italien`."
       },
       "examples": [
         {
@@ -120,8 +120,62 @@
           "ru": "Летом жарко, около 30 градусов. Зимой часто идёт снег."
         },
         {
+          "de": "Am Montag arbeiten wir um drei Uhr und in der Nacht schneit es.",
+          "ru": "В понедельник мы работаем в три часа, а ночью идёт снег."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-1c",
+      "variant": "rule",
+      "badge": "Любимая погода",
+      "title": "Как сказать, какая погода нравится: finden и mögen",
+      "body": "Чтобы обсудить любимую погоду (*das Lieblingswetter*), чаще всего используют глагол `mögen` (любить, нравиться — с существительным: *Ich mag Wind*) или оценку через `finden` (*Ich finde warme Tage gut* — мне нравятся тёплые дни).\n\n## Почему меняется порядок слов с mag\n• **Обычный порядок** — `Ich mag Sonne.` (Я люблю солнце.) — подлежащее на 1-м месте, глагол на 2-м\n• **Акцент на явлении** — `Regen mag ich gar nicht.` (Дождь я совсем не люблю.) — слово `Regen` вынесено на 1-е место ради смыслового ударения, глагол `mag` остаётся на 2-м, а `ich` уходит на 3-е",
+      "table": {
+        "caption": "Формы глагола mögen и живые оценки",
+        "headers": [
+          "Фраза",
+          "Перевод и смысл"
+        ],
+        "rows": [
+          [
+            "**Ich mag** Wind / Schnee.",
+            "Я люблю ветер / снег."
+          ],
+          [
+            "**Du magst** warme Tage.",
+            "Ты любишь тёплые дни."
+          ],
+          [
+            "**Er / Sie mag** Regen gar nicht.",
+            "Он / она совсем не любит дождь."
+          ],
+          [
+            "**Ich finde** warme Tage gut / toll.",
+            "Мне нравятся тёплые дни."
+          ],
+          [
+            "Sonne **ist** schön / angenehm / super.",
+            "Солнце — это красиво / приятно / супер."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Как усилить или смягчить оценку",
+        "text": "Связка `gar nicht` («совсем не») делает отказ категоричным (*Wind mag ich gar nicht* — ветер я совсем не люблю), а `nicht so` («не так уж») смягчает оценку (*Das Wetter ist nicht so schön* — погода не очень хорошая)."
+      },
+      "examples": [
+        {
           "de": "Was ist dein Lieblingswetter? — Ich mag Sonne, aber Regen mag ich gar nicht.",
           "ru": "Какая твоя любимая погода? — Я люблю солнце, а дождь совсем не люблю."
+        },
+        {
+          "de": "Ich mag Wind. Dann gehe ich spazieren. Das ist schön.",
+          "ru": "Я люблю ветер. Тогда я иду гулять. Это здорово."
+        },
+        {
+          "de": "Ich finde warme Tage gut, aber im Winter mag ich auch Schnee.",
+          "ru": "Мне нравятся тёплые дни, но зимой я люблю и снег."
         }
       ]
     },
@@ -129,8 +183,8 @@
       "id": "ins-06-2a",
       "variant": "rule",
       "badge": "Грамматика · Akkusativ",
-      "title": "Akkusativ: меняется только мужской род (der → den)",
-      "body": "**Akkusativ** — это винительный падеж, который нужен для прямого дополнения (отвечает на вопрос «кого? что?»). Он стоит после глаголов `haben` (иметь), `möchten` (хотеть), `kaufen` (покупать), `essen` (есть), `trinken` (пить), `nehmen` (брать), `brauchen` (нуждаться), `suchen` (искать), `finden` (находить), `vergessen` (забывать), `kennen` (знать).\n\n## Главное правило падежа\n• **Мужской род (der)** — единственная форма, которая меняется: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **Средний (das), женский (die) и множественное число (Plural)** — полностью совпадают с именительным падежом (*Nominativ*)",
+      "title": "Akkusativ: почему меняется только мужской род",
+      "body": "**Akkusativ** — винительный падеж для прямого дополнения (отвечает на вопрос *Wen? / Was?* — кого? что?). Он показывает, на какой предмет направлено действие, в отличие от **Nominativ** (*Wer? / Was?* — кто сам совершает действие).\n\n## Когда нужен Akkusativ\n• **После глаголов действия** — `haben` (иметь), `möchten` (хотеть), `nehmen` (брать), `kaufen` (покупать), `essen` (есть), `trinken` (пить), `brauchen` (нуждаться), `suchen` (искать), `finden` (находить), `vergessen` (забывать), `kennen` (знать), `verkaufen` (продавать)\n• **Меняется только мужской род (der)** — к артиклю и притяжательному слову добавляется `-en`: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **Остальные формы без изменений** — средний (`das`), женский (`die`) и множественное число (`Plural`) полностью совпадают с Nominativ",
       "table": {
         "caption": "Nominativ и Akkusativ в одной таблице",
         "headers": [
@@ -141,29 +195,29 @@
         "rows": [
           [
             "**der**\n*мужской*",
-            "**der** Apfelsaft · **ein** / **kein** / **mein** Apfelsaft",
-            "**den** Apfelsaft · **einen** / **keinen** / **meinen** Apfelsaft"
+            "**der** Apfelsaft\n**ein / kein / mein** Apfelsaft",
+            "**den** Apfelsaft\n**einen / keinen / meinen** Apfelsaft"
           ],
           [
             "**das**\n*средний*",
-            "**das** Brötchen · **ein** / **kein** / **mein** Brötchen",
-            "**das** Brötchen · **ein** / **kein** / **mein** Brötchen"
+            "**das** Brötchen\n**ein / kein / mein** Brötchen",
+            "**das** Brötchen\n**ein / kein / mein** Brötchen"
           ],
           [
             "**die**\n*женский*",
-            "**die** Bratwurst · **eine** / **keine** / **meine** Bratwurst",
-            "**die** Bratwurst · **eine** / **keine** / **meine** Bratwurst"
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst",
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst"
           ],
           [
             "**Plural**\n*мн. ч.*",
-            "**die** Salate · **—** / **keine** / **meine** Salate",
-            "**die** Salate · **—** / **keine** / **meine** Salate"
+            "**die** Salate\n**— / keine / meine** Salate",
+            "**die** Salate\n**— / keine / meine** Salate"
           ]
         ]
       },
       "tip": {
-        "title": "Контрастное ударение и порядок слов (Satzakzent)",
-        "text": "Когда отвечаешь контрастом через `aber`, дополнение в Akkusativ часто ставят на 1-е место, а логическое ударение в голосе падает на оба противопоставленных предмета:\n• *Nina, hast du den **Zucker**?* — *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*\n• *Hast du das **Brot**?* — *Nein, das **Brot** habe ich nicht, aber die **Brötchen**.*\nГлагол `habe` при этом остаётся на 2-м месте."
+        "title": "После sein всегда Nominativ",
+        "text": "Глагол `sein` (*ist / sind*) не передаёт действие на предмет, поэтому после него всегда стоит Nominativ: *Wo ist denn **der** Käse?* (Где же сыр?), но *Hast du **den** Käse?* (У тебя есть сыр?)."
       },
       "examples": [
         {
@@ -171,21 +225,60 @@
           "ru": "Скажи, София, у тебя есть сыр? — Минутку, а где же сыр?"
         },
         {
-          "de": "Oh, tut mir leid, den Apfelsaft habe ich nicht.",
-          "ru": "Ой, прости, яблочного сока у меня нет."
-        },
-        {
           "de": "Ich verkaufe meinen Schrank und meine Schreibtischlampe.",
           "ru": "Я продаю свой шкаф и свою настольную лампу."
+        },
+        {
+          "de": "Kennst du den Bruder von Kim? — Nein, ich kenne nur die Schwester.",
+          "ru": "Ты знаешь брата Ким? — Нет, я знаю только сестру."
         }
       ]
     },
     {
       "id": "ins-06-2b",
+      "variant": "rule",
+      "badge": "Порядок слов и фонетика",
+      "title": "Контраст в речи: когда Akkusativ стоит на 1-м месте",
+      "body": "В живом диалоге предмет в `Akkusativ` часто выносят в самое начало фразы, чтобы противопоставить его другому через `aber`. При этом артикль мужского рода всё равно остаётся `den` или `deinen`, потому что подлежащее (`ich`) стоит после глагола.\n\n## Как работает контраст и ударение (Satzakzent)\n• **Позиция 1** — предмет, о котором спросили (*Den Zucker…*, *Deine Lampe…*)\n• **Позиция 2** — глагол (*habe*, *brauche*, *hat*), сразу за ним подлежащее (*ich*, *Mira*)\n• **Фразовое ударение (Satzakzent)** — в ответе голосом выделяют оба противопоставленных слова: *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*",
+      "cards": [
+        {
+          "title": "Противопоставление с haben",
+          "badge": "Satzakzent",
+          "lines": [
+            "Nina, hast du den **Zucker**? — Nein, **den Zucker** habe ich nicht, aber das **Salz**.\nНина, у тебя есть сахар? — Нет, сахара у меня нет, но есть соль.",
+            "Hast du das **Brot**? — Nein, **das Brot** habe ich nicht, aber die **Brötchen**.\nУ тебя есть хлеб? — Нет, хлеба у меня нет, но есть булочки."
+          ]
+        },
+        {
+          "title": "Объявление и выбор с mein / dein",
+          "badge": "Akkusativ на 1-м месте",
+          "lines": [
+            "**Deine Lampe** brauche ich nicht. Aber ich kaufe **deinen Schrank**.\nТвоя лампа мне не нужна. Но я куплю твой шкаф.",
+            "Wo ist der Kaffee? — **Den Kaffee** hat Mira.\nГде кофе? — Кофе у Миры (`Mira` — подлежащее, `den Kaffee` — Akkusativ)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не путай первое место с Nominativ",
+        "text": "В русском порядок слов свободный, но в немецком падеж показывает именно артикль. В фразе *Den Apfelsaft habe ich nicht* слово `Apfelsaft` стоит первым, но подлежащее здесь `ich`, поэтому нужен `den`, а не `der`."
+      },
+      "examples": [
+        {
+          "de": "Oh, tut mir leid, den Apfelsaft habe ich nicht, aber die Milch.",
+          "ru": "Ой, прости, яблочного сока у меня нет, но есть молоко."
+        },
+        {
+          "de": "Hast du die Eier? — Nein, die Eier habe ich nicht, aber das Mehl.",
+          "ru": "У тебя есть яйца? — Нет, яиц у меня нет, но есть мука."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2c",
       "variant": "swiss",
       "badge": "В Швейцарии · Киоск",
-      "title": "Заказ в киоске и сложные слова (Komposita)",
-      "body": "В киоске или кафе на вынос (*Take-away*) заказывают через `Ich möchte …` (Мне, пожалуйста…) или `Ich nehme …` (Я возьму…), поэтому название блюда сразу стоит в Akkusativ. Если слово состоит из двух корней (*Kompositum* — сложное существительное), его род всегда задаёт **последняя часть**.",
+      "title": "Заказ в киоске, сложные слова и швейцарское меню",
+      "body": "В киоске или кафе на вынос (*Take-away*) заказывают через `Ich möchte …` (Мне, пожалуйста…) или `Ich nehme …` (Я возьму…), поэтому название блюда сразу стоит в `Akkusativ`. Если слово состоит из двух корней (**Kompositum** — сложное существительное), его род и артикль всегда задаёт **последняя часть**.",
       "cards": [
         {
           "title": "Что заказывают в киоске",
@@ -201,7 +294,8 @@
           "badge": "Род по последнему слову",
           "lines": [
             "die Kartoffel + **der** Salat → **der** Kartoffelsalat\nкартофельный салат (мужской род, как `der Salat`)",
-            "die Orange + n + **der** Saft → **der** Orangensaft\nапельсиновый сок (мужской род, как `der Saft`)",
+            "die Orange + n + **der** Saft → **der** Orangensaft\nапельсиновый сок (соединительная `-n-`, род как у `der Saft`)",
+            "die Tomate + n + **der** Salat → **der** Tomatensalat\nсалат из помидоров (соединительная `-n-`, мужской род)",
             "die Früchte + **das** Brot → **das** Früchtebrot\nфруктовый хлеб (средний род, как `das Brot`)"
           ]
         }
@@ -230,7 +324,7 @@
       "variant": "rule",
       "badge": "Ответы · Ja, Nein, Doch",
       "title": "Когда отвечать Doch вместо Ja",
-      "body": "На вопрос без вопросительного слова (*Ja-/Nein-Frage* — вопрос, который начинается сразу с глагола) отвечают одним из трёх слов: `Ja`, `Nein` или `Doch`. Выбор зависит от того, есть ли внутри вопроса отрицание (`nicht` или `kein / keine / keinen`).\n\n## Три коротких правила\n• **Положительный вопрос** — согласие: `Ja`, отказ: `Nein`\n• **Отрицательный вопрос, и ты возражаешь (+)** — только `Doch` («Да нет же, как раз наоборот!»)\n• **Отрицательный вопрос, и ты соглашаешься с отрицанием (−)** — `Nein` («Нет, действительно нет»)",
+      "body": "На вопрос без вопросительного слова (**Ja-/Nein-Frage** — вопрос, который начинается сразу с глагола) в немецком есть три ответа: `Ja`, `Nein` и `Doch`. Третье слово нужно, чтобы убрать двусмысленность в отрицательных вопросах: `Nein` всегда подтверждает отсутствие, а `Doch` всегда опровергает отрицание в вопросе.\n\n## Как выбрать слово для ответа\n• **Вопрос без отрицания** — согласие: `Ja`, отказ: `Nein`\n• **Вопрос с nicht или kein, и ты возражаешь (+)** — только `Doch` («Да нет же, на самом деле есть / люблю»)\n• **Вопрос с nicht или kein, и ты подтверждаешь отрицание (−)** — `Nein` («Нет, действительно нет»)",
       "table": {
         "caption": "Схема ответов Ja, Nein и Doch",
         "headers": [
@@ -240,17 +334,17 @@
         ],
         "rows": [
           [
-            "**Möchtest du ein Wienerli?**\n*вопрос без отрицания*",
+            "**Möchtest du ein Wienerli?**\n*без отрицания*",
             "**Ja**, gern.\n*Да, с удовольствием.*",
             "**Nein**, danke.\n*Нет, спасибо.*"
           ],
           [
-            "**Haben wir den Käse nicht dabei?**\n*в вопросе есть nicht*",
+            "**Haben wir den Käse nicht dabei?**\n*есть nicht*",
             "**Doch!** Hier ist er.\n*Есть! Вот он.*",
             "**Nein**, leider nicht.\n*Нет, к сожалению.*"
           ],
           [
-            "**Hast du keinen Hunger mehr?**\n*в вопросе есть keinen*",
+            "**Hast du keinen Hunger mehr?**\n*есть keinen*",
             "**Doch.** Ich möchte Käse.\n*Есть. Я хочу сыр.*",
             "**Nein**, ich habe keinen Hunger.\n*Нет, есть не хочется.*"
           ]
@@ -279,8 +373,8 @@
       "id": "ins-06-3b",
       "variant": "rule",
       "badge": "Глагол · nehmen",
-      "title": "Глагол nehmen и вежливый выбор",
-      "body": "Глагол `nehmen` (брать, выбирать еду или напитки) меняет корневую гласную в формах `du` и `er/es/sie` — это явление называется **Vokalwechsel** (смена гласной в корне). У `nehmen` меняется не только гласная `e → i`, но и написание: буква `h` уходит, а `m` удваивается.",
+      "title": "Глагол nehmen и вежливый выбор с lieber",
+      "body": "Глагол `nehmen` (брать, выбирать еду или напитки) относится к сильным глаголам со сменой корневой гласной (**Vokalwechsel**). В формах `du` и `er/es/sie` гласная `e` меняется на короткое `i`, поэтому немая `h` исчезает, а буква `m` удваивается.",
       "table": {
         "caption": "Спряжение глагола nehmen",
         "headers": [
@@ -315,8 +409,8 @@
         ]
       },
       "tip": {
-        "title": "Полезные слова при выборе: lieber и Warum nicht?",
-        "text": "• **lieber** (лучше, охотнее) помогает вежливо назвать другой вариант: *Ich möchte lieber Käse* (Я лучше возьму сыр) · *Marie möchte lieber eine Bratwurst* (Мари лучше возьмёт колбаску).\n• **Warum nicht?** (Почему нет?) — естественный вопрос, когда собеседник отказывается от предложения."
+        "title": "Вежливая замена: lieber и Warum nicht?",
+        "text": "• **lieber** (лучше, охотнее) помогает вежливо назвать другой вариант: *Aber ich möchte lieber Käse* (Но я лучше хочу сыр) · *Marie möchte lieber eine Bratwurst* (Мари лучше возьмёт колбаску). Союз `Aber` занимает нулевую позицию, поэтому порядок слов после него обычный.\n• **Warum nicht?** (Почему нет?) — естественный вопрос, когда собеседник отказывается от предложения."
       },
       "examples": [
         {
@@ -337,8 +431,8 @@
       "id": "ins-06-4a",
       "variant": "rule",
       "badge": "Хобби и предпочтения",
-      "title": "Как рассказать о хобби и любимых вещах",
-      "body": "Чтобы сказать, что тебе нравится чем-то заниматься, в немецком достаточно добавить наречие `gern` (охотно, с удовольствием) после глагола: *Ich schwimme gern* (Я люблю плавать). А чтобы назвать самое любимое занятие, книгу или фильм, к существительному прибавляют приставку `Lieblings-`.",
+      "title": "Свободное время, gern и слова с Lieblings-",
+      "body": "Чтобы сказать, что тебе нравится чем-то заниматься, достаточно добавить наречие `gern` (охотно, с удовольствием) после глагола: *Ich schwimme gern* (Я люблю плавать). А чтобы назвать самую любимую вещь, к существительному прибавляют первую часть `Lieblings-` — род при этом остаётся от второго слова.",
       "cards": [
         {
           "title": "Разговор о свободном времени",
@@ -368,12 +462,12 @@
           "ru": "Я люблю играть в футбол и много плаваю."
         },
         {
-          "de": "In meiner Freizeit treffe ich gern meine Freunde oder ich gehe spazieren.",
-          "ru": "В свободное время я люблю встречаться с друзьями или ходить гулять."
-        },
-        {
           "de": "Mein Lieblingsbuch ist «Die Säulen der Erde», meine Lieblingsmusik ist Rock.",
           "ru": "Моя любимая книга — «Столпы Земли», а моя любимая музыка — рок."
+        },
+        {
+          "de": "Im Sommer fahre ich gern Velo und grilliere.",
+          "ru": "Летом я люблю кататься на велосипеде и жарить на гриле."
         }
       ]
     },
@@ -381,74 +475,67 @@
       "id": "ins-06-4b",
       "variant": "rule",
       "badge": "Грамматика · Vokalwechsel",
-      "title": "Глаголы со сменой гласной: lesen, treffen, nehmen, fahren",
-      "body": "У части сильных глаголов в настоящем времени (*Präsens*) меняется корневая гласная (**Vokalwechsel**). Это происходит **только в du и er/es/sie** — у `ich`, `wir`, `ihr` и `sie/Sie` основа остаётся без изменений.\n\n## Три группы смены гласной\n• **e → ie** — `lesen` (`liest`), `sehen` (`siehst, sieht`), `fernsehen` (`siehst fern, sieht fern`)\n• **e → i** — `treffen` (`triffst, trifft`), `nehmen` (`nimmst, nimmt`), `essen` (`isst`), `sprechen` (`sprichst, spricht`), `vergessen` (`vergisst`)\n• **a → ä** — `fahren` (`fährst, fährt`), `schlafen` (`schläfst, schläft`), `anfangen` (`fängst an, fängt an`), `gefallen` (`gefällt`), `fallen` (`fällt`)",
+      "title": "Смена гласной e → ie и e → i: lesen, treffen, nehmen",
+      "body": "У части сильных глаголов в настоящем времени (*Präsens*) меняется корневая гласная — **Vokalwechsel**. Главное правило: смена происходит **только в формах du и er/es/sie**, а у `ich`, `wir`, `ihr` и `sie/Sie` основа остаётся исходной.\n\n## Какие ещё глаголы меняют e\n• **e → ie** — `lesen` (`liest` — читать), `sehen` (`siehst, sieht` — видеть), `fernsehen` (`siehst fern, sieht fern` — смотреть ТВ)\n• **e → i** — `treffen` (`triffst, trifft` — встречать), `nehmen` (`nimmst, nimmt` — брать), `essen` (`isst` — есть), `sprechen` (`sprichst, spricht` — говорить), `vergessen` (`vergisst` — забывать)",
       "table": {
-        "caption": "Спряжение четырёх сильных глаголов",
+        "caption": "Спряжение lesen, treffen и nehmen",
         "headers": [
-          "Кто",
-          "lesen\n*читать*",
-          "treffen\n*встречать*",
-          "nehmen\n*брать*",
-          "fahren\n*ехать*"
+          "Лицо",
+          "lesen\n*e → ie*",
+          "treffen\n*e → i*",
+          "nehmen\n*e → i*"
         ],
         "rows": [
           [
             "ich",
             "lese",
             "treffe",
-            "nehme",
-            "fahre"
+            "nehme"
           ],
           [
             "**du**",
             "**liest**",
             "**triffst**",
-            "**nimmst**",
-            "**fährst**"
+            "**nimmst**"
           ],
           [
             "**er / es / sie**",
             "**liest**",
             "**trifft**",
-            "**nimmt**",
-            "**fährt**"
+            "**nimmt**"
           ],
           [
             "wir",
             "lesen",
             "treffen",
-            "nehmen",
-            "fahren"
+            "nehmen"
           ],
           [
             "ihr",
             "lest",
             "trefft",
-            "nehmt",
-            "fahrt"
+            "nehmt"
           ],
           [
             "sie / Sie",
             "lesen",
             "treffen",
-            "nehmen",
-            "fahren"
+            "nehmen"
           ]
         ]
       },
       "tip": {
-        "title": "Две частые ошибки: du liest и форма ihr",
-        "text": "• Основа `les-` уже кончается на `-s`, поэтому у `du` добавляют только `-t`: `du liest` (совпадает с `er/sie liest`). То же у `essen` (`du isst`) и `vergessen` (`du vergisst`).\n• Форма `ihr` (вы, группа друзей) никогда не меняет гласную: `ihr lest`, `ihr trefft`, `ihr nehmt`, `ihr fahrt`."
+        "title": "Почему du liest без лишней -s-",
+        "text": "Основа `les-` уже заканчивается на `s`, поэтому в форме `du` добавляется только `-t`: `du liest` (совпадает с `er/sie liest`). Точно так же ведут себя `essen` (`du isst`) и `vergessen` (`du vergisst`)."
       },
       "examples": [
         {
-          "de": "Du fährst gern Velo? — Ja, und Pauline fährt auch gern Velo.",
-          "ru": "Ты любишь кататься на велосипеде? — Да, и Паулина тоже любит кататься на велосипеде."
-        },
-        {
           "de": "Liest du viel, Halil? — Ja, sehr viel. Vor allem Krimis.",
           "ru": "Ты много читаешь, Халиль? — Да, очень много. Прежде всего детективы."
+        },
+        {
+          "de": "Und du, Chiara: Triffst du gern deine Freunde?",
+          "ru": "А ты, Кьяра: ты любишь встречаться со своими друзьями?"
         },
         {
           "de": "Gut, Jaime und Halil, ihr lest also gern. Trefft ihr auch gern Freunde?",
@@ -457,11 +544,126 @@
       ]
     },
     {
+      "id": "ins-06-4c",
+      "variant": "rule",
+      "badge": "Грамматика · Vokalwechsel",
+      "title": "Смена a → ä (fahren, schlafen) и порядок слов о хобби",
+      "body": "Вторая большая группа сильных глаголов меняет в формах `du` и `er/es/sie` гласную `a` на `ä`: `fahren` (ехать), `schlafen` (спать), `anfangen` (начинать: `du fängst an, er fängt an`), `fallen` (падать: `es fällt Regen`) и `gefallen` (нравиться: `es gefällt mir`).\n\n## Порядок слов с In meiner Freizeit\n• **Обычный порядок** — `Ich treffe in meiner Freizeit gern Freunde.` (Я в свободное время люблю встречаться с друзьями.)\n• **Начало с времени** — `In meiner Freizeit treffe ich gern Freunde.` — вся фраза `In meiner Freizeit` занимает 1-е место, глагол `treffe` обязан стоять на 2-м, а `ich` переходит на 3-е",
+      "table": {
+        "caption": "Спряжение глаголов с переходом a → ä",
+        "headers": [
+          "Лицо",
+          "fahren\n*ехать*",
+          "schlafen\n*спать*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "fahre",
+            "schlafe"
+          ],
+          [
+            "**du**",
+            "**fährst**",
+            "**schläfst**"
+          ],
+          [
+            "**er / es / sie**",
+            "**fährt**",
+            "**schläft**"
+          ],
+          [
+            "wir",
+            "fahren",
+            "schlafen"
+          ],
+          [
+            "ihr",
+            "fahrt",
+            "schlaft"
+          ],
+          [
+            "sie / Sie",
+            "fahren",
+            "schlafen"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Форма ihr никогда не меняет гласную",
+        "text": "Когда обращаешься к группе друзей на `ihr`, корневая гласная всегда остаётся обычной: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
+      },
+      "examples": [
+        {
+          "de": "Du fährst gern Velo? — Ja, und Pauline fährt auch gern Velo.",
+          "ru": "Ты любишь кататься на велосипеде? — Да, и Паулина тоже любит кататься на велосипеде."
+        },
+        {
+          "de": "Chiara? Bist du noch da? Schläfst du?",
+          "ru": "Кьяра? Ты ещё здесь? Ты спишь?"
+        },
+        {
+          "de": "In meiner Freizeit treffe ich gern meine Freunde oder ich gehe spazieren.",
+          "ru": "В свободное время я люблю встречаться с друзьями или ходить гулять."
+        }
+      ]
+    },
+    {
       "id": "ins-06-5a",
       "variant": "rule",
+      "badge": "Глаголы · finden и gefallen",
+      "title": "Два значения finden и как работает gefallen",
+      "body": "В разговоре о хобби и вещах постоянно встречаются глаголы `finden` и `gefallen`. У `finden` два разных значения, а у `gefallen` меняется подлежащее — важно не путать их падежи.\n\n## Два значения глагола finden\n• **Считать, оценивать** — `finden + Akkusativ + оценка`: *Chiara findet Hunde super.* (Кьяра считает собак суперскими.) · *Wie findest du das Wetter heute?* (Как тебе сегодняшняя погода?) · *Ich finde Freunde wichtig.* (Для меня важны друзья.)\n• **Находить предмет** — `finden + Akkusativ`: *Said findet das Deutschbuch nicht.* (Саид не может найти учебник немецкого.) · *Entschuldigung, wo finde ich Milch?* (Извините, где мне найти молоко?)\n\n## Как строится фраза с gefallen (нравиться)\n• **Подлежащее — сам предмет** — поэтому глагол согласуется с вещью, а не с человеком: один предмет → `gefällt`, несколько → `gefallen`\n• **Кому нравится** — ставят в дательном падеже (*Dativ*): `mir` (мне), `dir` (тебе), `Ihnen` (Вам)",
+      "table": {
+        "caption": "Сравнение finden и gefallen",
+        "headers": [
+          "Конструкция",
+          "Пример и перевод"
+        ],
+        "rows": [
+          [
+            "**finden** (оценка)\n*+ Akkusativ*",
+            "Ich finde **den Sommer** schön.\n*Мне нравится лето (я считаю его красивым).*"
+          ],
+          [
+            "**finden** (поиск)\n*+ Akkusativ*",
+            "Tim findet **den Käse**.\n*Тим находит сыр.*"
+          ],
+          [
+            "**gefällt** (ед. ч.)\n*Nominativ + Dativ*",
+            "**Das Foto** gefällt mir sehr.\n*Это фото мне очень нравится.*"
+          ],
+          [
+            "**gefallen** (мн. ч.)\n*Nominativ + Dativ*",
+            "Gefallen dir **Wolken** nicht?\n*Тебе не нравятся облака?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "der Norden против den Sommer",
+        "text": "Сравни два способа сказать «мне нравится»: после `finden` предмет стоит в Akkusativ (*Ich finde **den** Sommer schön*), а с `gefallen` сам предмет — подлежащее в Nominativ (*Mir gefällt **der** Norden* / *Der Herbst gefällt mir*)."
+      },
+      "examples": [
+        {
+          "de": "Hey, das ist total schön! Das Foto gefällt mir sehr.",
+          "ru": "Ого, это потрясающе красиво! Это фото мне очень нравится."
+        },
+        {
+          "de": "Ich finde Wolken schön und ich fotografiere gern.",
+          "ru": "Мне нравятся облака, и я люблю фотографировать."
+        },
+        {
+          "de": "Mir gefällt das Hobby von Karim. Ich spiele auch gern.",
+          "ru": "Мне нравится хобби Карима. Я тоже люблю играть."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5b",
+      "variant": "rule",
       "badge": "Реакции и фонетика",
-      "title": "Два значения finden, глагол gefallen и живые реакции",
-      "body": "В разговоре о хобби постоянно встречаются глаголы `finden` и `gefallen`, а также короткие разговорные связки.\n\n## Два значения глагола finden\n• **Считать, оценивать** — *Chiara findet Hunde super.* (Кьяра считает собак суперскими.) · *Wie findest du das Wetter heute?* (Как тебе сегодняшняя погода?) · *Ich finde Freunde wichtig.* (Для меня важны друзья.)\n• **Находить (после поиска)** — *Said findet das Deutschbuch nicht.* (Саид не может найти учебник немецкого.) · *Entschuldigung, wo finde ich Milch?* (Извините, где мне найти молоко?) · *Tim findet den Käse.* (Тим находит сыр.)\n\n## Глагол gefallen (нравиться)\n• Один предмет (`er/es/sie`) → **gefällt**: *Das Foto gefällt mir sehr.* (Это фото мне очень нравится.)\n• Несколько предметов (`sie`, Pl.) → **gefallen**: *Gefallen dir Wolken nicht?* (Тебе не нравятся облака?)",
+      "title": "Живые реакции в диалоге и произношение слов на -en",
+      "body": "Короткие разговорные связки помогают естественно начать вопрос, поддержать диалог, отреагировать на мелкую неудачу или вежливо отказаться.",
       "table": {
         "caption": "Короткие реакции в диалоге",
         "headers": [
@@ -509,8 +711,8 @@
       },
       "examples": [
         {
-          "de": "Schau mal! Das hier ist mein Lieblingsfoto. — Hey, das gefällt mir sehr!",
-          "ru": "Посмотри! Вот это моё любимое фото. — Ого, оно мне очень нравится!"
+          "de": "Schau mal! Das hier ist mein Lieblingsfoto. — Stimmt, das gefällt mir sehr!",
+          "ru": "Посмотри! Вот это моё любимое фото. — Правда, оно мне очень нравится!"
         },
         {
           "de": "Oh, wie dumm! Wir haben kein Mehl mehr. — Kein Problem, ich gehe schnell einkaufen.",
@@ -523,33 +725,51 @@
       ]
     },
     {
-      "id": "ins-06-5b",
+      "id": "ins-06-5c",
       "variant": "swiss",
-      "badge": "В Швейцарии · Поезд и работа",
-      "title": "Поездки на SBB и рабочий график в Spitex",
-      "body": "В швейцарском быту два базовых навыка — купить билет на поезд на сайте или в приложении **SBB CFF FFS** и прочитать табличный график смен на работе (*Arbeitsplan*).",
-      "cards": [
-        {
-          "title": "Онлайн-расписание и билеты SBB",
-          "badge": "Поездки",
-          "lines": [
-            "**Einfache Fahrt** / **Hin- und Rückfahrt**\nПоездка в одну сторону / туда и обратно (`Hinfahrt` — туда, `Rückfahrt` — обратно).",
-            "**1. Klasse / 2. Klasse** · **Ermässigung: keine / Halbtax**\nКласс вагона и скидка (`Eingabe obligatorisch` — обязательное поле, `Preis CHF` — цена во франках).",
-            "Где покупают **Zug-Billette**: *am Bahnhof* (на вокзале), *am Billett-Automaten* (в автомате), *im Internet* (в интернете), *mit dem Smartphone* (в смартфоне)."
+      "badge": "В Швейцарии · SBB",
+      "title": "Поездки на поезде: расписание и билеты SBB",
+      "body": "В Швейцарии расписание и билеты на поезд чаще всего смотрят на сайте или в приложении **SBB CFF FFS** (*Online-Fahrplan*). Знание полей формы помогает быстро оформить поездку без ошибок.",
+      "table": {
+        "caption": "Основные поля формы SBB",
+        "headers": [
+          "Поле или фраза",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "**Einfache Fahrt**",
+            "Поездка в одну сторону"
+          ],
+          [
+            "**Hin- und Rückfahrt**",
+            "Поездка туда и обратно (`Hinfahrt` — туда, `Rückfahrt` — обратно)"
+          ],
+          [
+            "**1. Klasse / 2. Klasse**",
+            "Класс вагона"
+          ],
+          [
+            "**Ermässigung: keine / Halbtax**",
+            "Скидка: без скидки / с абонементом Halbtax"
+          ],
+          [
+            "**Eingabe obligatorisch**",
+            "Обязательное поле для заполнения"
+          ],
+          [
+            "**Preis CHF / Total CHF**",
+            "Цена / итого в швейцарских франках"
           ]
-        },
-        {
-          "title": "Рабочий график (Arbeitsplan)",
-          "badge": "Spitex",
-          "lines": [
-            "**Frühdienst** · **Klient / Klientin** · **Pause**\nУтренняя смена · клиент / клиентка · перерыв.",
-            "**Aufgaben (задачи ухода):** *beim Aufstehen helfen* (помочь встать), *duschen und Zähne putzen* (принять душ и почистить зубы), *Frühstück / Mittagessen machen* (приготовить завтрак / обед), *beim Essen helfen* (помочь с едой), *vorlesen / zusammen spielen* (почитать вслух / поиграть вместе)."
-          ]
-        }
-      ],
+        ]
+      },
+      "tip": {
+        "title": "Где покупают Zug-Billette",
+        "text": "В речи пригодятся четыре выражения: `am Bahnhof` (на вокзале), `am Billett-Automaten` (в билетном автомате), `im Internet` (в интернете), `mit dem Smartphone` (в смартфоне)."
+      },
       "swissNote": {
-        "title": "SBB, Halbtax, Velobillett и Spitex",
-        "text": "• **SBB CFF FFS** — Швейцарские федеральные железные дороги (на трёх языках страны).\n• **das Billett, -e** — билет (в Германии *die Fahrkarte*); **das Halbtax** — абонемент со скидкой 50 % на общественный транспорт.\n• **das Velobillett** — билет для велосипеда в поезде. Складной велосипед в чехле (*zusammengeklappt und in einer Tasche*) можно везти бесплатно как ручную кладь (*kostenlos als Handgepäck*).\n• **Spitex** — швейцарская служба медицинского и бытового ухода на дому."
+        "title": "SBB, Halbtax и правило для велосипеда",
+        "text": "• **SBB CFF FFS** — Швейцарские федеральные железные дороги (на трёх языках страны).\n• **das Billett, -e** — билет (в Германии *die Fahrkarte*); **das Halbtax** — абонемент со скидкой 50 % на общественный транспорт.\n• **das Velobillett** — билет для обычного велосипеда в поезде. Складной велосипед в чехле (*zusammengeklappt und in einer Tasche*) можно везти бесплатно как ручную кладь (*kostenlos als Handgepäck*)."
       },
       "examples": [
         {
@@ -561,8 +781,70 @@
           "ru": "У него есть абонемент Halbtax, и он покупает билеты на поезд в интернете."
         },
         {
+          "de": "Zusammengeklappt und in einer Tasche können Sie das Velo kostenlos als Handgepäck mitnehmen.",
+          "ru": "В сложенном виде и в чехле Вы можете везти велосипед бесплатно как ручную кладь."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5d",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Работа",
+      "title": "Рабочий график смен: как читать Arbeitsplan в Spitex",
+      "body": "В службах ухода и на сменной работе задачи на день расписаны в таблице **Arbeitsplan** (рабочий план): время, фамилия клиента и отметки нужных действий.",
+      "table": {
+        "caption": "Слова из рабочего графика Spitex",
+        "headers": [
+          "Термин или задача",
+          "Перевод"
+        ],
+        "rows": [
+          [
+            "**Frühdienst**",
+            "утренняя рабочая смена"
+          ],
+          [
+            "**Klient / Klientin**",
+            "клиент / клиентка"
+          ],
+          [
+            "**Pause / Unterschrift**",
+            "перерыв / подпись"
+          ],
+          [
+            "**beim Aufstehen helfen**",
+            "помочь встать"
+          ],
+          [
+            "**duschen und Zähne putzen**",
+            "принять душ и почистить зубы"
+          ],
+          [
+            "**Frühstück / Mittagessen machen**",
+            "приготовить завтрак / обед"
+          ],
+          [
+            "**beim Essen helfen**",
+            "помочь с едой"
+          ],
+          [
+            "**vorlesen / zusammen spielen**",
+            "почитать вслух / поиграть вместе"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Что такое Spitex и как пишут время в графике",
+        "text": "• **Spitex** — швейцарская служба медицинского и бытового ухода на дому (сокращение от *spitalexterne Hilfe und Pflege*).\n• В швейцарских расписаниях и графиках часы и минуты часто разделяют точкой: `06.15–11.15 Uhr`."
+      },
+      "examples": [
+        {
           "de": "Justyna arbeitet bei Spitex Pfäffikon. Sie hat Frühdienst von 06.15 bis 11.15 Uhr.",
           "ru": "Юстина работает в Spitex Пфеффикон. У неё утренняя смена с 06:15 до 11:15."
+        },
+        {
+          "de": "Von 09.30 bis 10.00 Uhr hat sie Pause.",
+          "ru": "С 09:30 до 10:00 у неё перерыв."
         }
       ]
     },
@@ -641,7 +923,7 @@
       "badge": "Урок 1",
       "title": "Погода, времена года и стороны света",
       "subtitle": "Градусы, прогноз погоды, im Sommer / im Norden и любимая погода",
-      "minutes": 5,
+      "minutes": 6,
       "items": [
         {
           "kind": "insight",
@@ -664,6 +946,10 @@
           "exerciseId": "l06-s1-03"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-06-1c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l06-s1-04"
         }
@@ -674,8 +960,8 @@
       "order": 2,
       "badge": "Урок 2",
       "title": "Akkusativ и заказ в киоске",
-      "subtitle": "der → den, ein → einen, mein → meinen, сложные слова и швейцарское меню",
-      "minutes": 6,
+      "subtitle": "der → den, контрастный порядок слов, сложные слова и швейцарское меню",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -686,12 +972,16 @@
           "exerciseId": "l06-s2-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-06-2b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l06-s2-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-06-2b"
+          "insightId": "ins-06-2c"
         },
         {
           "kind": "exercise",
@@ -742,8 +1032,8 @@
       "order": 4,
       "badge": "Урок 4",
       "title": "Хобби и глаголы с Vokalwechsel",
-      "subtitle": "Свободное время, Velo fahren, grillieren, Lieblings- и lesen / treffen / fahren",
-      "minutes": 6,
+      "subtitle": "Свободное время, Velo fahren, Lieblings- и смена гласной в lesen / treffen / fahren",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -762,6 +1052,10 @@
           "insightId": "ins-06-4b"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-06-4c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l06-s4-03"
         },
@@ -776,8 +1070,8 @@
       "order": 5,
       "badge": "Урок 5",
       "title": "Реакции, поездки на SBB и Spitex",
-      "subtitle": "Два значения finden, gefallen, слова на -en, билеты SBB и рабочий график",
-      "minutes": 5,
+      "subtitle": "finden и gefallen, реакции, произношение -en, билеты SBB и график Spitex",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -788,16 +1082,24 @@
           "exerciseId": "l06-s5-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l06-s5-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-06-5b"
         },
         {
           "kind": "exercise",
+          "exerciseId": "l06-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5c"
+        },
+        {
+          "kind": "exercise",
           "exerciseId": "l06-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5d"
         },
         {
           "kind": "exercise",

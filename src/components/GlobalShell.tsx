@@ -1,4 +1,5 @@
 import type React from 'react';
+import { useUi } from '../utils/i18n';
 import type { PrimaryTab } from '../utils/router';
 import {
   AppLogoMark,
@@ -14,6 +15,7 @@ interface GlobalShellProps {
   streakDays: number;
   activeToday: boolean;
   wordsDueBadge: number;
+  backupReminderDot?: boolean;
   onGoHome: () => void;
   onSelectTab: (tab: PrimaryTab) => void;
   onToggleStreak: () => void;
@@ -26,12 +28,15 @@ export function GlobalShell({
   streakDays,
   activeToday,
   wordsDueBadge,
+  backupReminderDot = false,
   onGoHome,
   onSelectTab,
   onToggleStreak,
   onOpenSettings,
   children,
 }: GlobalShellProps) {
+  const { t } = useUi();
+
   return (
     <>
       <header className="brand-topbar">
@@ -39,7 +44,7 @@ export function GlobalShell({
           type="button"
           className="brand-logo-btn"
           onClick={onGoHome}
-          aria-label="На главную — Schritte Plus"
+          aria-label={t.goHomeAria}
         >
           <AppLogoMark size={32} />
           <div className="brand-logo-text">
@@ -53,26 +58,27 @@ export function GlobalShell({
             type="button"
             className={`streak-pill ${activeToday ? 'active' : ''}`}
             onClick={onToggleStreak}
-            aria-label={`Серия дней: ${streakDays}`}
-            title="Серия дней"
+            aria-label={t.streakAria(streakDays)}
+            title={t.streakTitle}
           >
             <IconFlame active={activeToday} />
             <span>{streakDays}</span>
           </button>
           <button
             type="button"
-            className="icon-circle-btn"
+            className="icon-circle-btn icon-btn-rel"
             onClick={onOpenSettings}
-            aria-label="Настройки и резервная копия"
+            aria-label={t.settingsAria}
           >
             <IconSettings />
+            {backupReminderDot && <span className="settings-dot" aria-hidden="true" />}
           </button>
         </div>
       </header>
 
       <main className="main-scroll with-global-tabbar">{children}</main>
 
-      <nav className="global-tabbar-dock" aria-label="Основная навигация">
+      <nav className="global-tabbar-dock" aria-label={t.mainNavAria}>
         <div className="global-tabbar-capsule">
           <button
             type="button"
@@ -83,7 +89,7 @@ export function GlobalShell({
             <span className="gtab-icon-wrap">
               <IconHome active={activeTab === 'home'} />
             </span>
-            <span className="gtab-label">Главная</span>
+            <span className="gtab-label">{t.tabHome}</span>
           </button>
 
           <button
@@ -95,9 +101,9 @@ export function GlobalShell({
             <span className="gtab-icon-wrap">
               <IconCards active={activeTab === 'words'} />
             </span>
-            <span className="gtab-label">Слова</span>
+            <span className="gtab-label">{t.tabWords}</span>
             {wordsDueBadge > 0 && (
-              <span className="gtab-badge" aria-label={`Готово слов в Anki: ${wordsDueBadge}`}>
+              <span className="gtab-badge" aria-label={t.wordsDueBadgeAria(wordsDueBadge)}>
                 {wordsDueBadge > 99 ? '99+' : wordsDueBadge}
               </span>
             )}
@@ -112,7 +118,7 @@ export function GlobalShell({
             <span className="gtab-icon-wrap">
               <IconPractice active={activeTab === 'practice'} />
             </span>
-            <span className="gtab-label">Практика</span>
+            <span className="gtab-label">{t.tabPractice}</span>
           </button>
         </div>
       </nav>

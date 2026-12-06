@@ -1,3 +1,4 @@
+import { useUi } from '../utils/i18n';
 import { SwissFlagBadge } from './Icons';
 
 export function ProgressRing({
@@ -13,6 +14,7 @@ export function ProgressRing({
   darkBg?: boolean;
   glass?: boolean;
 }) {
+  const { t } = useUi();
   const clamped = Math.max(0, Math.min(100, percent));
   const r = (size - strokeWidth) / 2;
   const circ = 2 * Math.PI * r;
@@ -23,7 +25,7 @@ export function ProgressRing({
     <div
       className={`progress-ring ${glass ? 'progress-ring-glass' : ''}`}
       style={{ width: glass ? size + 8 : size, height: glass ? size + 8 : size }}
-      aria-label={`Прогресс ${clamped}%`}
+      aria-label={t.progressAria(clamped)}
     >
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
         <circle
@@ -55,7 +57,9 @@ export function ProgressRing({
 /**
  * Alpine Lake Oeschinensee celebration photo used on step, practice, and flashcard victory cards.
  */
-export function SwissVictoryBanner({ badge = 'Швейцарская вершина' }: { badge?: string }) {
+export function SwissVictoryBanner({ badge }: { badge?: string }) {
+  const { t } = useUi();
+  const label = badge ?? t.swissVictoryDefault;
   return (
     <div className="victory-photo-wrap">
       <img
@@ -68,7 +72,7 @@ export function SwissVictoryBanner({ badge = 'Швейцарская верши�
       <div className="victory-photo-scrim" aria-hidden="true" />
       <span className="victory-photo-pill">
         <SwissFlagBadge size={14} />
-        <span>{badge}</span>
+        <span>{label}</span>
       </span>
     </div>
   );

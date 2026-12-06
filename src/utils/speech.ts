@@ -28,6 +28,31 @@ let manifestLoadStarted = false;
 
 let activeAudio: HTMLAudioElement | null = null;
 let playbackToken = 0;
+let activeSpeakingKey: string | null = null;
+const speakingListeners = new Set<() => void>();
+
+function setActiveSpeakingKey(next: string | null): void {
+  if (activeSpeakingKey === next) return;
+  activeSpeakingKey = next;
+  for (const cb of speakingListeners) {
+    try {
+      cb();
+    } catch {
+      // Ignore subscriber errors
+    }
+  }
+}
+
+export function getActiveSpeakingKey(): string | null {
+  return activeSpeakingKey;
+}
+
+export function subscribeSpeakingChange(cb: () => void): () => void {
+  speakingListeners.add(cb);
+  return () => {
+    speakingListeners.delete(cb);
+  };
+}
 
 function ensureAudioManifestLoaded(): void {
   if (manifestLoadStarted || typeof window === 'undefined' || typeof fetch !== 'function') {
@@ -202,6 +227,7 @@ function stopActiveAudio(): void {
   try {
     activeAudio.onended = null;
     activeAudio.onerror = null;
+    activeAudio.onloadedmetadata = null;
     activeAudio.pause();
     activeAudio.currentTime = 0;
   } catch {
@@ -245,7 +271,7 @@ function speakViaSystem(
 }
 
 /**
- * Pronounces German text using bundled Swiss neural audio (de-CH-LeniNeural) by default,
+ * Pronounces German text using bundled neural audio (de-DE-KatjaNeural) by default,
  * with automatic fallback to Web Speech API when offline/uncached or when system voice is selected.
  */
 export function speakGerman(
@@ -276,13 +302,22 @@ export function speakGerman(
     }
   }
 
+  const finish = () => {
+    if (token === playbackToken) {
+      setActiveSpeakingKey(null);
+      opts.onEnd?.();
+    }
+  };
+
+  setActiveSpeakingKey(cleanText);
+
   if (engine === 'swiss' && typeof Audio !== 'undefined') {
     ensureAudioManifestLoaded();
     const hash = hashSpeechText(cleanText);
 
     // If manifest is loaded and doesn't contain this text, fall back immediately without a 404
     if (knownSwissHashes && !knownSwissHashes.has(hash)) {
-      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, finish);
       return;
     }
 
@@ -293,16 +328,22 @@ export function speakGerman(
     const fallbackToSystem = () => {
       if (settled || token !== playbackToken) return;
       settled = true;
-      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+      speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, finish);
     };
 
     audio.onended = () => {
       if (settled || token !== playbackToken) return;
       settled = true;
-      opts.onEnd?.();
+      finish();
     };
     audio.onerror = fallbackToSystem;
+    audio.onloadedmetadata = () => {
+      if (token === playbackToken) {
+        audio.playbackRate = rate;
+      }
+    };
 
+    audio.defaultPlaybackRate = rate;
     audio.src = `${AUDIO_BASE_PATH}${hash}.mp3`;
     audio.playbackRate = rate;
     if ('preservesPitch' in audio) {
@@ -311,16 +352,27 @@ export function speakGerman(
 
     const playPromise = audio.play();
     if (playPromise && typeof playPromise.catch === 'function') {
-      playPromise.catch(fallbackToSystem);
+      playPromise.catch((err: unknown) => {
+        if (settled || token !== playbackToken) return;
+        const name = err && typeof err === 'object' && 'name' in err ? String(err.name) : '';
+        // Autoplay blocked by browser policy (e.g. iOS Safari): do not fall back to robotic system TTS
+        if (name === 'NotAllowedError') {
+          settled = true;
+          finish();
+          return;
+        }
+        fallbackToSystem();
+      });
     }
     return;
   }
 
-  speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, opts.onEnd);
+  speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, finish);
 }
 
 export function stopSpeaking(): void {
   playbackToken++;
+  setActiveSpeakingKey(null);
   stopActiveAudio();
   if (isSystemSpeechSupported()) {
     try {

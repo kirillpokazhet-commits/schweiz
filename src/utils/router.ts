@@ -4,12 +4,11 @@ export type WordsScope = 'all' | 'A1.1' | 'A1.2' | number;
 export type AppRoute =
   | { view: 'tab'; tab: PrimaryTab; lessonId?: number }
   | { view: 'lesson'; lessonId: number }
-  | { view: 'lesson-theory'; lessonId: number }
   | { view: 'lesson-words'; lessonId: number }
   | { view: 'lesson-words-session'; lessonId: number; mode: 'study' | 'browse' }
   | { view: 'step'; lessonId: number; stepId: string }
   | { view: 'practice-session'; lessonId?: number; topicId?: string; mode?: 'all' | 'mistakes' }
-  | { view: 'words-session'; scope: WordsScope; mode: 'review' | 'all' };
+  | { view: 'words-session'; scope: WordsScope; mode: 'review' | 'all' | 'weak' };
 
 function parsePositiveInt(raw: string | undefined): number | undefined {
   if (!raw) return undefined;
@@ -38,9 +37,6 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
   if (head === 'lesson') {
     const lessonId = parsePositiveInt(parts[1]);
     if (lessonId) {
-      if (parts[2] === 'theory') {
-        return { view: 'lesson-theory', lessonId };
-      }
       if (parts[2] === 'words') {
         if (parts[3] === 'study' || parts[3] === 'browse') {
           return { view: 'lesson-words-session', lessonId, mode: parts[3] };
@@ -73,7 +69,7 @@ export function parseHashRoute(hash = window.location.hash): AppRoute {
   }
 
   if (head === 'words-session' || head === 'anki-session') {
-    const mode = parts[1] === 'all' ? 'all' : 'review';
+    const mode = parts[1] === 'all' ? 'all' : parts[1] === 'weak' ? 'weak' : 'review';
     const rawScope = parts[2];
     let scope: WordsScope = 'all';
     if (rawScope === 'A1.1' || rawScope === 'A1.2') {
@@ -97,7 +93,6 @@ export function routeToHash(route: AppRoute): string {
     return `#/${route.tab}`;
   }
   if (route.view === 'lesson') return `#/lesson/${route.lessonId}`;
-  if (route.view === 'lesson-theory') return `#/lesson/${route.lessonId}/theory`;
   if (route.view === 'lesson-words') return `#/lesson/${route.lessonId}/words`;
   if (route.view === 'lesson-words-session') {
     return `#/lesson/${route.lessonId}/words/${route.mode}`;

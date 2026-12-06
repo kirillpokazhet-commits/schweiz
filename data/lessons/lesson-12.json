@@ -5,29 +5,34 @@
       "id": "ins-12-1a",
       "variant": "rule",
       "badge": "Предлоги времени · vor, nach, bei",
-      "title": "«vor», «nach», «bei» + Dativ: до, после и во время",
-      "body": "Чтобы сказать, когда происходит событие относительно другого дела (вопрос `Wann?`), используют предлоги времени (*temporale Präpositionen*): `vor` (до), `nach` (после) и `bei` (во время).\n\nПосле всех трёх предлогов существительное стоит в **Dativ** — падеже, который меняет артикли: `der / das → dem`, `die → der`, а во множественном числе даёт `den` и окончание `-n` у существительного.\n\n## Слияние и порядок слов\n• **Обязательное слияние bei + dem = beim** — `beim Sport` (на спорте), `beim Training` (на тренировке), `beim Frühstück` (за завтраком)\n• **Глагол остаётся на 2-м месте** — если вынести время в начало фразы, сразу за ним идёт глагол, а подлежащее уходит после него\n  *Gleich nach dem Kurs **gehe** ich in den Laden.* (Сразу после курса я иду в магазин.)\n• **Без слияния с die и Plural** — `bei der Arbeit` (на работе), `bei den Hausaufgaben` (за домашним заданием)",
+      "title": "«vor», «nach», «bei» + Dativ и слияние «beim»",
+      "body": "Чтобы сказать, когда происходит дело относительно другого события (вопрос `Wann?`), используют предлоги времени (*temporale Präpositionen*): `vor` (до), `nach` (после) и `bei` (во время).\n\nПосле всех трёх предлогов существительное всегда стоит в **Dativ** — падеже, который меняет артикли: `der` и `das` превращаются в `dem`, `die` — в `der`, а во множественном числе появляется `den` и окончание `-n` у существительного.\n\n## Почему «bei + dem» превращается в «beim»\n• **Мужской и средний род с bei** — `bei + dem` в речи обязательно сливается в одно слово `beim`: *beim Sport* (на спорте), *beim Training* (на тренировке), *beim Frühstück* (за завтраком)\n• **Женский род и множественное число** — слияния нет, артикль остаётся отдельным: *bei der Arbeit* (на работе), *bei den Hausaufgaben* (за домашним заданием)\n• **Предлоги vor и nach** — с артиклем не сливаются: *vor dem Kurs* (до курса), *nach der Mittagspause* (после обеда)",
       "table": {
-        "caption": "Формы после vor, nach и bei",
+        "caption": "Артикли после vor, nach и bei",
         "headers": [
           "Род и число",
+          "Dativ",
           "Примеры с переводом"
         ],
         "rows": [
           [
-            "der → **dem**",
+            "der",
+            "**dem**",
             "**vor dem Kurs** — до курса\n**nach dem Kurs** — после курса\n**beim Sport** — во время спорта"
           ],
           [
-            "das → **dem**",
+            "das",
+            "**dem**",
             "**vor dem Training** — до тренировки\n**nach dem Frühstück** — после завтрака\n**beim Training** — на тренировке"
           ],
           [
-            "die → **der**",
+            "die",
+            "**der**",
             "**vor der Arbeit** — до работы\n**nach der Mittagspause** — после обеда\n**bei der Arbeit** — во время работы"
           ],
           [
-            "Plural → **den … -n**",
+            "Plural",
+            "**den … -n**",
             "**vor den Hausaufgaben** — до уроков\n**nach den Prüfungen** — после экзаменов\n**bei den Hausaufgaben** — за уроками"
           ]
         ]
@@ -37,21 +42,21 @@
         "text": "В бытовом времени эти же предлоги работают без артикля: *Viertel **nach** eins* (четверть второго), *Viertel **vor** sieben* (без четверти семь), *fünf **vor** acht* (без пяти восемь)."
       },
       "swissNote": {
-        "title": "Покупки и быт в Швейцарии",
-        "text": "• **der Plastiksack / der Sack** (`-¨e`) — пластиковый пакет *(в Германии чаще die Plastiktüte)*\n• **der Beleg** (`-e`) — чек или квитанция о покупке, его хранят для гарантии\n• **das Velo** (`-s`) — велосипед *(в Германии das Fahrrad)*: *Nach dem Frühstück fahre ich mit dem Velo zur Arbeit.* (После завтрака я еду на работу на велосипеде.)"
+        "title": "Повседневные слова в Швейцарии",
+        "text": "• **das Velo** (`-s`) — велосипед *(в Германии das Fahrrad)*: *Nach dem Frühstück fahre ich mit dem Velo zur Arbeit.* (После завтрака я еду на работу на велосипеде.)\n• **der Plastiksack / der Sack** (`-¨e`) — пластиковый пакет *(в Германии чаще die Plastiktüte)*\n• **der Beleg** (`-e`) — чек или квитанция о покупке, его хранят для гарантии"
       },
       "examples": [
         {
-          "de": "Gleich nach dem Kurs gehe ich in den Laden.",
-          "ru": "Сразу после курса я иду в магазин."
+          "de": "Beim Training treffe ich Lisa.",
+          "ru": "На тренировке я встречаю Лизу."
         },
         {
           "de": "Ich will Sie nicht bei der Arbeit stören.",
           "ru": "Я не хочу Вам мешать на работе."
         },
         {
-          "de": "Vor der Mittagspause macht Frau Müller Reparaturen und näht.",
-          "ru": "До обеденного перерыва госпожа Мюллер делает ремонт и шьёт."
+          "de": "Nach den Hausaufgaben schaltet Lea ihr Smartphone wieder ein.",
+          "ru": "После уроков Леа снова включает смартфон."
         }
       ]
     },
@@ -59,40 +64,107 @@
       "id": "ins-12-1b",
       "variant": "rule",
       "badge": "Время · vor vs seit",
-      "title": "Распорядок дня и разница между «vor» и «seit»",
-      "body": "Предлоги `vor` и `nach` работают и с отрезками времени: `vor einer Woche` (неделю назад), `nach einer Woche` (через неделю после начала). Чтобы не путать прошлое с тем, что длится до сих пор, держи рядом пару `vor` и `seit`.\n\n## Как не перепутать предлоги\n• **vor + Dativ («назад»)** — событие уже случилось в прошлом, глагол стоит в `Perfekt` или `Präteritum`\n  *Die Tasche habe ich **vor einer Woche** gekauft.* (Сумку я купила неделю назад.)\n• **seit + Dativ («уже / с»)** — действие началось раньше и продолжается сейчас, глагол в настоящем времени `Präsens`\n  *Ich arbeite **seit zwei Wochen** wieder.* (Я снова работаю уже две недели.)\n• **nach + Dativ («после / спустя»)** — точка после другого события\n  *Sie ist schon **nach einer Woche** kaputt.* (Она сломалась уже спустя неделю.)",
-      "cards": [
-        {
-          "title": "День по шагам: vor, bei, nach",
-          "badge": "Распорядок",
-          "lines": [
-            "**Vor dem Frühstück** dusche ich und jogge.\nДо завтрака я принимаю душ и бегаю.",
-            "**Beim Frühstück** lese ich Zeitung.\nЗа завтраком я читаю газету.",
-            "**Nach der Arbeit** fahre ich sofort nach Hause.\nПосле работы я сразу еду домой."
+      "title": "Отрезки времени: почему «vor» и «seit» требуют разного времени глагола",
+      "body": "Предлоги `vor`, `seit` и `nach` работают не только с событиями, но и с отрезками времени (`eine Woche`, `ein Monat`, `ein Jahr`). Главное отличие между `vor` и `seit` — закончилось действие в прошлом или продолжается прямо сейчас.\n\n## Как выбрать нужный предлог\n• **vor + Dativ («назад»)** — событие уже завершилось в прошлом, поэтому глагол стоит в прошедшем времени (`Perfekt` или `Präteritum`)\n  *Die Tasche habe ich **vor einer Woche** gekauft.* (Сумку я купила неделю назад.)\n• **seit + Dativ («уже / с»)** — действие началось раньше и длится до сих пор, поэтому глагол стоит в настоящем времени (`Präsens`)\n  *Ich arbeite **seit zwei Wochen** wieder.* (Я снова работаю уже две недели.)\n• **nach + Dativ («спустя / через»)** — точка после другого события в прошлом или в рассказе\n  *Sie ist schon **nach einer Woche** kaputt.* (Она сломалась уже спустя неделю.)",
+      "table": {
+        "caption": "Контраст vor, seit и nach с отрезками времени",
+        "headers": [
+          "Предлог",
+          "Время глагола",
+          "Пример и перевод"
+        ],
+        "rows": [
+          [
+            "**vor** + Dativ\n*назад*",
+            "Perfekt / Präteritum",
+            "*Wann hast du sie gekauft?* — **Vor einem Monat.**\nКогда ты её купил? — Месяц назад."
+          ],
+          [
+            "**seit** + Dativ\n*уже / с*",
+            "Präsens",
+            "*Seit wann ist sie kaputt?* — **Seit einer Woche.**\nС каких пор она сломана? — Уже неделю."
+          ],
+          [
+            "**nach** + Dativ\n*спустя / после*",
+            "по смыслу фразы",
+            "*Nach einem Monat* funktioniert er nicht mehr.\nСпустя месяц он больше не работает."
           ]
-        },
-        {
-          "title": "Завершилось vs длится сейчас",
-          "badge": "vor vs seit",
-          "lines": [
-            "Wann hast du die Waschmaschine gekauft? — **Vor einem Monat.**\nКогда ты купил стиральную машину? — Месяц назад.",
-            "Und seit wann ist sie kaputt? — **Seit einer Woche.**\nА с каких пор она сломана? — Уже неделю.",
-            "Der Kühlschrank war **vor einem Monat** in Reparatur, aber **seit drei Tagen** funktioniert er nicht mehr.\nХолодильник был в ремонте месяц назад, но уже три дня снова не работает."
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
-        "title": "Неопределённый артикль в Dativ",
-        "text": "С отрезками времени артикль меняется по тем же правилам `Dativ`: `der Monat → einem Monat` (месяц), `das Jahr → einem Jahr` (год), `die Woche / Stunde → einer Woche / Stunde` (неделя / час), во множественном числе добавляется `-n`: `vor drei Tagen` (три дня назад), `seit zwei Monaten` (уже два месяца)."
+        "title": "Артикль и окончание -n у отрезков времени",
+        "text": "В `Dativ` неопределённый артикль меняется так же: `der Monat → einem Monat` (месяц), `das Jahr → einem Jahr` (год), `die Woche / Stunde → einer Woche / Stunde` (неделя / час). Во множественном числе добавляется `-n`, если его ещё нет: `vor drei Tagen` (три дня назад), `seit zwei Monaten` (уже два месяца), `vor drei Jahren` (три года назад). У слов `Wochen` и `Stunden` буква `-n` уже на месте."
       },
       "examples": [
         {
-          "de": "Bei den Hausaufgaben schaltet Lea ihr Smartphone aus.",
-          "ru": "Когда Леа делает уроки, она выключает смартфон."
+          "de": "Der Kühlschrank war vor einem Monat in Reparatur, aber seit drei Tagen funktioniert er nicht mehr.",
+          "ru": "Холодильник был в ремонте месяц назад, но уже три дня снова не работает."
         },
         {
           "de": "Ich habe dich ja seit fast drei Monaten nicht mehr gesehen.",
           "ru": "Я не видел тебя почти три месяца."
+        },
+        {
+          "de": "Wann hast du deine Tasche genäht? — Vor einem Jahr.",
+          "ru": "Когда ты сшила свою сумку? — Год назад."
+        }
+      ]
+    },
+    {
+      "id": "ins-12-1c",
+      "variant": "rule",
+      "badge": "Порядок слов · Распорядок дня",
+      "title": "Время в начале фразы и глагол на 2-м месте",
+      "body": "В рассказе о распорядке дня время часто выносят в начало предложения. Вся группа времени целиком (`Vor der Mittagspause`, `Gleich nach dem Kurs`) занимает ровно **1-е место**.\n\nПо правилу немецкого повествовательного предложения спрягаемый глагол всегда держит **2-е место**. Поэтому сразу после времени идёт глагол, а подлежащее уходит на 3-е место — это называют **обратным порядком слов** (*Inversion*).\n\n## Как не сбить порядок слов\n• **Вся связка времени — одна ячейка** — предлог, артикль и существительное нельзя разрывать глаголом\n• **Глагол сразу после времени** — *Vor der Mittagspause **näht** Frau Müller.* (Неверно: *Vor der Mittagspause Frau Müller näht.*)\n• **Если есть уточнение вроде gleich или immer** — оно примыкает ко времени на 1-м месте: *Gleich nach dem Kurs **gehe** ich in den Laden.*",
+      "table": {
+        "caption": "Схема предложения с временем в начале",
+        "headers": [
+          "1-е место (время)",
+          "2-е место (глагол)",
+          "3-е место и далее"
+        ],
+        "rows": [
+          [
+            "**Vor der Mittagspause**",
+            "**näht**",
+            "Frau Müller. *(шьёт госпожа Мюллер)*"
+          ],
+          [
+            "**Gleich nach dem Kurs**",
+            "**gehe**",
+            "ich in den Laden. *(я иду в магазин)*"
+          ],
+          [
+            "**Beim Frühstück**",
+            "**liest**",
+            "Sorin Zeitung. *(Сорин читает газету)*"
+          ],
+          [
+            "**Nach der Arbeit**",
+            "**fährt**",
+            "er sofort nach Hause. *(он сразу едет домой)*"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "День по шагам: vor, bei, nach",
+          "badge": "Tagesablauf",
+          "lines": [
+            "**Vor dem Frühstück** dusche ich und jogge.\nДо завтрака я принимаю душ и бегаю.",
+            "**Beim Mittagessen** spreche ich mit Kollegen.\nЗа обедом я разговариваю с коллегами.",
+            "**Nach dem Abendessen** telefoniere ich mit Ella.\nПосле ужина я созваниваюсь с Эллой."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Vor der Mittagspause macht Frau Müller Reparaturen und näht.",
+          "ru": "До обеденного перерыва госпожа Мюллер делает ремонт и шьёт."
+        },
+        {
+          "de": "Bei den Hausaufgaben schaltet Lea ihr Smartphone aus.",
+          "ru": "Во время уроков Леа выключает свой смартфон."
         },
         {
           "de": "Gehst du jeden Mittwoch gleich nach der Arbeit ins Training?",
@@ -104,40 +176,41 @@
       "id": "ins-12-2a",
       "variant": "rule",
       "badge": "Сроки · in, ab, bis",
-      "title": "«in», «ab», «bis» и точные вопросы о сроках",
-      "body": "В мастерской, клинике или офисе важно точно назвать срок в будущем: через сколько дней прибор будет готов, с какого часа его можно забрать и до скольких открыт приём. За это отвечают `in`, `ab` и `bis`.\n\n## Три предлога будущего срока\n• **in + Dativ («через»)** — отвечает на вопрос `Wann?` про будущее; меняет артикль и добавляет `-n` во множественном числе\n  *in einem Monat* (через месяц) · *in einer Woche* (через неделю) · *in zwei Tagen* (через два дня) · *in drei Jahren* (через три года)\n• **ab («с / начиная с»)** — отвечает на вопрос `Ab wann?`, ставится без артикля\n  *ab morgen* (с завтрашнего дня) · *ab Montag* (с понедельника) · *ab 17 Uhr* (с 17 часов)\n• **bis («до»)** — отвечает на вопросы `Bis wann?` и `Wie lange?`, тоже без артикля\n  *bis 18 Uhr* (до 18 часов) · *bis Freitag* (до пятницы) · *bis nächste Woche* (до следующей недели)",
+      "title": "Будущие сроки: «in» (+ Dativ), «ab» и «bis»",
+      "body": "В мастерской, клинике или офисе важно точно назвать срок в будущем: через сколько дней прибор будет готов, с какого часа его можно забрать и до скольких открыт приём. За это отвечают предлоги `in`, `ab` и `bis`.\n\n## Три предлога и их падеж\n• **in + Dativ («через»)** — отсчитывает срок в будущее от сегодняшнего момента (зеркальная пара к `vor` для прошлого). Меняет артикль в `Dativ` и добавляет `-n` во множественном числе\n  *in einem Monat* (через месяц) · *in einer Woche* (через неделю) · *in zwei Tagen* (через два дня) · *in drei Jahren* (через три года)\n• **ab («с / начиная с»)** — называет точку старта в будущем и ставится без артикля\n  *ab heute* (с сегодняшнего дня) · *ab Montag* (с понедельника) · *ab 8.00 Uhr* (с 8:00)\n• **bis («до»)** — называет конечный срок и тоже идёт без артикля\n  *bis morgen* (до завтра) · *bis 18.00 Uhr* (до 18:00) · *bis nächste Woche* (до следующей недели)",
       "table": {
-        "caption": "Какой вопрос требует какой предлог",
+        "caption": "Вопрос и предлог в ответе",
         "headers": [
           "Вопрос",
-          "Ответ и пример"
+          "Предлог",
+          "Примеры с переводом"
         ],
         "rows": [
           [
             "**Wann?**\n*Когда?*",
-            "**in + Dativ** — *in einer Woche*, *in zwei Tagen*\n*через неделю, через два дня*"
+            "**in** + Dativ",
+            "*in einer Woche* (через неделю)\n*in zwei Tagen* (через два дня)"
           ],
           [
             "**Ab wann?**\n*С какого времени?*",
-            "**ab** — *ab heute*, *ab Montag*, *ab 8.00 Uhr*\n*с сегодня, с понедельника, с 8:00*"
+            "**ab**",
+            "*ab morgen* (с завтра)\n*ab 8.00 Uhr* (с 8:00)"
           ],
           [
             "**Bis wann?**\n*До какого срока?*",
-            "**bis** — *bis morgen*, *bis 18.00 Uhr*, *bis Samstag*\n*до завтра, до 18:00, до субботы*"
+            "**bis**",
+            "*bis Freitag* (до пятницы)\n*bis 18.00 Uhr* (до 18:00)"
           ],
           [
             "**Wie lange?**\n*Как долго?*",
-            "**bis** или срок без предлога — *bis 12 Uhr*, *eine Woche*\n*до 12 часов, одну неделю*"
-          ],
-          [
-            "**Seit wann?**\n*С каких пор?*",
-            "**seit + Dativ** — *seit gestern Abend*, *seit einer Woche*\n*со вчерашнего вечера, уже неделю*"
+            "**bis** / срок",
+            "*bis 12 Uhr* (до 12 часов)\n*eine Woche* (одну неделю)"
           ]
         ]
       },
       "tip": {
         "title": "Точка во времени vs длительность",
-        "text": "На вопрос `Wann kommen deine Eltern?` (Когда приедут родители?) отвечают точкой во времени: *am Sonntag* (в воскресенье) или *in zwei Tagen* (через два дня) — ответ *zwei Wochen* (две недели) не подходит. А на `Wie lange bleibt Eleni in Lugano?` (Как долго Элени останется в Лугано?) нужен именно отрезок: *zwei Monate* (два месяца) или *bis Montag* (до понедельника)."
+        "text": "На вопрос `Wann kommen deine Eltern?` (Когда приедут родители?) отвечают точкой во времени: *am Sonntag* (в воскресенье) или *in zwei Tagen* (через два дня) — отрезок *zwei Wochen* не подходит. А на `Wie lange bleibt Eleni in Lugano?` (Как долго Элени пробудет в Лугано?) нужен именно отрезок или предел: *zwei Monate* (два месяца) или *bis Montag* (до понедельника)."
       },
       "examples": [
         {
@@ -156,10 +229,10 @@
     },
     {
       "id": "ins-12-2b",
-      "variant": "swiss",
-      "badge": "Сервис и гарантия · CH",
-      "title": "Звонок в Kundendienst и швейцарская гарантия",
-      "body": "Когда дома ломается принтер, смартфон или интернет, звонят в службу поддержки (`der Kundendienst`). Разговор почти всегда идёт по одной схеме: назвать прибор и поломку, уточнить модель и гарантию, договориться о визите техника или сдаче в ремонт.\n\n## Ключевые глаголы сервиса\n• **etwas funktioniert nicht mehr** — прибор больше не работает\n• **das Gerät vorbeibringen** — лично принести прибор в мастерскую\n• **das Gerät abholen** — забрать прибор после ремонта\n• **Passt Ihnen …?** — подходит ли Вам время (с `Dativ`: `Ihnen` / `dir`)",
+      "variant": "rule",
+      "badge": "Сервис · Kundendienst",
+      "title": "Звонок в службу поддержки (Kundendienst)",
+      "body": "Когда дома ломается принтер, смартфон или интернет, звонят в службу поддержки (`der Kundendienst`). Разговор строится по четырём шагам: назвать прибор и проблему, уточнить модель и гарантию, спросить о сроке ремонта и договориться о сдаче или визите техника.\n\n## Главные глаголы сервиса\n• **etwas funktioniert nicht mehr** — прибор больше не работает\n• **das Gerät vorbeibringen** — лично принести прибор в мастерскую\n• **das Gerät abholen** — забрать прибор после ремонта\n• **Passt Ihnen …?** — подходит ли Вам время (с `Dativ`: `Ihnen` на «Вы», `dir` на «ты»)",
       "cards": [
         {
           "title": "Реплики клиента",
@@ -182,9 +255,9 @@
           ]
         }
       ],
-      "swissNote": {
-        "title": "Закон о гарантии и службы дома в Швейцарии",
-        "text": "• **2 года гарантии по закону** — для всех товаров, купленных в Швейцарии с 1 января 2013 года, действует гарантия 2 года (`zwei Jahre Garantie`). Если на чеке (`auf dem Beleg`) написано «1 год», эта строка неверна.\n• **После замены или ремонта гарантия обновляется** — при выдаче нового прибора или после гарантийного ремонта 2 года гарантии начинаются заново.\n• **Кому звонить при поломке в доме** — по мелким поломкам в подъезде и квартире обращаются к смотрителю дома (`der Hauswart`, в Германии *Hausmeister*), по крупным вопросам жилья — в управляющую компанию (`die Hausverwaltung`), по технике — в `der Kundendienst` или `der technische Support`."
+      "tip": {
+        "title": "«vorbeibringen» vs «abholen»",
+        "text": "Не путай направление: `vorbeibringen` — принести прибор в сервис (*Bringen Sie das Gerät bitte vorbei* — Принесите прибор, пожалуйста), `abholen` — забрать его обратно (*Ab 8.00 Uhr können Sie ihn abholen* — С 8:00 Вы можете его забрать)."
       },
       "examples": [
         {
@@ -202,48 +275,94 @@
       ]
     },
     {
+      "id": "ins-12-2c",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Гарантия и службы",
+      "title": "2 года гарантии и кому звонить при поломке",
+      "body": "В Швейцарии права покупателя защищены единым законом о гарантии, а бытовые и технические поломки распределяются между четырьмя разными службами. Важно знать, куда именно звонить, чтобы не терять время.",
+      "table": {
+        "caption": "Четыре службы при поломках",
+        "headers": [
+          "Куда звонить",
+          "С чем помогают"
+        ],
+        "rows": [
+          [
+            "**der Hauswart**\n*смотритель дома*",
+            "мелкие поломки в доме и квартире, лампочка в подъезде, уборка снега *(в Германии Hausmeister)*"
+          ],
+          [
+            "**die Hausverwaltung**\n*управляющая компания*",
+            "крупные вопросы аренды, отопление, замена бытовой техники в съёмной квартире"
+          ],
+          [
+            "**der Kundendienst**\n*клиентская служба*",
+            "покупка, возврат товара, гарантийный ремонт и замена прибора в магазине"
+          ],
+          [
+            "**der technische Support**\n*техподдержка*",
+            "настройка интернета, роутера, программ и сбои электроники по телефону"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Швейцарский закон о гарантии",
+        "text": "• **2 года на все товары** — для всех продуктов, проданных в Швейцарии с 1 января 2013 года, действует гарантия 2 года (`zwei Jahre Garantie`). Если на чеке (`auf dem Beleg`) указан 1 год, эта запись неверна.\n• **После замены гарантия начинается заново** — если сломанный компьютер или прибор заменили на новый, на него снова действуют полные 2 года гарантии (`Die Garantie beginnt neu`).\n• **После ремонта действует то же правило** — после гарантийного ремонта на прибор снова распространяется 2 года гарантии."
+      },
+      "examples": [
+        {
+          "de": "Das Gesetz sagt: zwei Jahre Garantie. Die Information auf dem Beleg ist falsch.",
+          "ru": "Закон гласит: два года гарантии. Информация на чеке неверна."
+        },
+        {
+          "de": "Die Garantie beginnt neu. Sie haben auf den neuen Computer wieder zwei Jahre Garantie.",
+          "ru": "Гарантия начинается заново. На новый компьютер у Вас снова два года гарантии."
+        },
+        {
+          "de": "Wann rufen Sie die Hausverwaltung an und wann den Hauswart?",
+          "ru": "Когда Вы звоните в управляющую компанию, а когда смотрителю дома?"
+        }
+      ]
+    },
+    {
       "id": "ins-12-3a",
       "variant": "rule",
       "badge": "Konjunktiv II · Просьбы",
-      "title": "Вежливые просьбы с «könnten» и «würden»",
-      "body": "Прямой приказ в `Imperativ` (*Helfen Sie mir!*) в магазине или офисе часто звучит резко. Чтобы просьба прозвучала мягко и вежливо, немцы используют **Konjunktiv II** — форму вежливого сослагательного наклонения («не могли бы Вы… / не сделали бы Вы…»).\n\n## Как строится вежливый вопрос\n• **Рамка вопроса (Satzklammer)** — `Könnten` или `Würden` стоит на 1-м месте, далее подлежащее и `bitte`, а основной глагол в начальной форме (**Infinitiv**, без изменений) уходит в самый конец\n  ***Könnten** Sie mir das bitte **zeigen**?* (Вы не могли бы мне это показать?)\n• **Отделяемая приставка не отделяется** — в конце вопроса глагол стоит слитно в форме `Infinitiv`\n  ***Würden** Sie mir mein Geld **zurückgeben**?* (Вы не могли бы вернуть мне деньги?)\n• **По смыслу обе формы равны** — в большинстве просьб `Könnten Sie …?` и `Würden Sie …?` полностью взаимозаменяемы",
+      "title": "Вежливые просьбы: формы «könnten» и «würden»",
+      "body": "Прямая команда в `Imperativ` (*Helfen Sie mir!*) в магазине, офисе или на улице часто звучит резко. Чтобы просьба прозвучала мягко и вежливо, используют **Konjunktiv II** — сослагательное наклонение («не могли бы Вы… / не сделали бы Вы…»).\n\nВ вопросе `Könnten` или `Würden` встаёт на 1-е место, далее идут подлежащее и `bitte`, а основной глагол в начальной форме (**Infinitiv**) уходит в самый конец.\n\n## Когда что выбрать\n• **Könnten Sie …? и Würden Sie …?** — в большинстве просьб полностью взаимозаменяемы\n  ***Könnten** Sie mir das bitte **zeigen**?* (Вы не могли бы мне это показать?)\n• **Просьба о себе (ich)** — используют только `Könnte ich …?`\n  ***Könnte** ich bitte mit dem Kundendienst **sprechen**?* (Можно мне поговорить с клиентской службой?)",
       "table": {
-        "caption": "Формы könnte- и würde- для разных собеседников",
+        "caption": "Формы könnte- и würde- по собеседникам",
         "headers": [
-          "К кому обращаемся",
+          "Собеседник",
           "könnte-",
           "würde-"
         ],
         "rows": [
           [
-            "**Sie**\n*на «Вы»*",
+            "**Sie** *(на «Вы»)*",
             "**Könnten Sie** … bitte …?",
             "**Würden Sie** … bitte …?"
           ],
           [
-            "**du**\n*на «ты»*",
+            "**du** *(на «ты»)*",
             "**Könntest du** … bitte …?",
             "**Würdest du** … bitte …?"
           ],
           [
-            "**ihr**\n*вы, друзья*",
+            "**ihr** *(вы, друзья)*",
             "**Könntet ihr** … bitte …?",
             "**Würdet ihr** … bitte …?"
           ],
           [
-            "**ich**\n*просьба о себе*",
+            "**ich** *(о себе)*",
             "**Könnte ich** … bitte …?",
-            "*обычно используют könnte*"
+            "*обычно только könnte*"
           ]
         ]
       },
       "tip": {
         "title": "Как естественно ответить на просьбу",
         "text": "• **Согласие** — *Natürlich.* (Конечно.) · *Ja, gern.* (Да, охотно.) · *Klar! / Okay, mache ich.* (Ясно! / Хорошо, сделаю.)\n• **Вежливый отказ** — *Nein, das geht leider gerade nicht. Ich muss zuerst …* (Нет, сейчас, к сожалению, не получится. Мне нужно сначала…)\n• **На «спасибо»** — *Nichts zu danken.* (Не за что.)"
-      },
-      "swissNote": {
-        "title": "Швейцарские слова в офисных просьбах",
-        "text": "• **das E-Mail** (`-s`) — электронное письмо в Швейцарии среднего рода *(в Германии чаще die E-Mail)*: *Würden Sie das E-Mail an die Firma Fischer bitte heute noch schreiben?* (Вы не могли бы написать письмо фирме Фишер ещё сегодня?)\n• **die Reception** (`-en`) — стойка администратора в отеле или офисе пишется в Швейцарии через `c` *(в Германии die Rezeption)*: *an der Reception* (на ресепшене)."
       },
       "examples": [
         {
@@ -255,38 +374,159 @@
           "ru": "Вы не могли бы оплатить счёт здесь ещё сегодня?"
         },
         {
-          "de": "Könntest du mir bitte mein Wörterbuch zurückgeben?",
-          "ru": "Ты не мог бы вернуть мне мой словарь?"
+          "de": "Würdest du bitte nicht so schnell fahren?",
+          "ru": "Ты не мог бы ехать не так быстро?"
         }
       ]
     },
     {
       "id": "ins-12-3b",
       "variant": "rule",
-      "badge": "Глаголы и фонетика · Техника",
-      "title": "«einschalten / ausschalten» vs «aufmachen / zumachen»",
-      "body": "В немецком строго разводят, что «включают», а что «открывают». Если сказать про дверь *einschalten* или про лампу *aufmachen*, фраза прозвучит неестественно.\n\n## Три группы существительных\n• **einschalten / ausschalten** (включить / выключить) — электроприборы и свет\n  *den Fernseher* (телевизор) · *das Radio* (радио) · *den Computer* (компьютер) · *das Licht / die Lampe* (свет / лампу) · *den Herd* (плиту) · *die Kaffeemaschine* (кофемашину)\n• **aufmachen / zumachen** (открыть / закрыть) — всё, что открывается механически\n  *die Tür* (дверь) · *das Fenster* (окно) · *den Schrank* (шкаф) · *das Buch* (книгу) · *die Flasche / die Dose* (бутылку / банку) · *den Laden* (магазин) · *die Augen / den Mund* (глаза / рот)\n• **machen** (сделать / устроить) — события, напитки и выпечка\n  *Kaffee* (кофе) · *einen Kuchen* (пирог) · *einen Ausflug* (поездку) · *eine Party* (вечеринку) · *einen Kurs* (курс) · *ein Picknick* (пикник) · *eine Reise* (путешествие)",
-      "cards": [
-        {
-          "title": "Действие (отделяемые глаголы)",
-          "badge": "Infinitiv → Perfekt",
-          "lines": [
-            "**einschalten / ausschalten** → hat **ein**geschaltet / **aus**geschaltet\nвключить / выключить прибор или свет",
-            "**aufmachen / zumachen** → hat **auf**gemacht / **zu**gemacht\nоткрыть / закрыть дверь, окно, шкаф"
+      "badge": "Konjunktiv II · Порядок слов",
+      "title": "Отделяемые глаголы в просьбах и переделка из Imperativ",
+      "body": "В прямом приказе (`Imperativ`) приставка отделяемого глагола улетает в конец строки отдельно от основы: *Geben Sie mir das Geld **zurück**!* Но как только ты переделываешь просьбу в `Konjunktiv II`, срабатывает **глагольная рамка** (*Satzklammer*).\n\n`Könnten` или `Würden` забирает на себя 1-е место, а смысловой глагол уходит в самый конец в начальной форме (`Infinitiv`) — поэтому приставка снова пишется **слитно** со словом.\n\n## Что меняется при переделке\n• **Приставка возвращается к глаголу** — *Rufen Sie später an* → *Könnten Sie später **anrufen**?*\n• **Окончание снимается** — вместо `Hilf` или `Seid` в конце стоит чистый `Infinitiv`: `helfen`, `sein`\n• **Порядок слов внутри рамки** — `Könnten / Würden` + подлежащее + дополнения и `bitte` + `Infinitiv` в конце",
+      "table": {
+        "caption": "Как смягчить прямой Imperativ",
+        "headers": [
+          "Прямой Imperativ",
+          "Вежливый Konjunktiv II"
+        ],
+        "rows": [
+          [
+            "Kommen Sie doch bitte **vorbei**!",
+            "**Könnten** Sie bitte **vorbeikommen**?\n*Вы не могли бы зайти?*"
+          ],
+          [
+            "Geben Sie mir das Geld **zurück**!",
+            "**Würden** Sie mir bitte das Geld **zurückgeben**?\n*Вы не могли бы вернуть мне деньги?*"
+          ],
+          [
+            "Rufen Sie bitte später noch einmal **an**!",
+            "**Könnten** Sie bitte später noch einmal **anrufen**?\n*Вы не могли бы позвонить позже ещё раз?*"
+          ],
+          [
+            "Schalte bitte dein Handy **aus**!",
+            "**Würdest** du bitte dein Handy **ausschalten**?\n*Ты не мог бы выключить телефон?*"
+          ],
+          [
+            "Räumt bitte ein bisschen **auf**!",
+            "**Könntet** ihr bitte ein bisschen **aufräumen**?\n*Вы не могли бы немного прибраться?*"
           ]
+        ]
+      },
+      "swissNote": {
+        "title": "Швейцарские слова в офисных просьбах",
+        "text": "• **das E-Mail** (`-s`) — электронное письмо в Швейцарии среднего рода *(в Германии чаще die E-Mail)*: *Würden Sie das E-Mail an die Firma Fischer bitte heute noch schreiben?* (Вы не могли бы написать письмо фирме Фишер ещё сегодня?)\n• **die Reception** (`-en`) — стойка администратора в отеле или офисе в Швейцарии пишется через `c` *(в Германии die Rezeption)*: *Könnten Sie bitte das Licht an der Reception einschalten?* (Вы не могли бы включить свет на ресепшене?)"
+      },
+      "examples": [
+        {
+          "de": "Würden Sie mir bitte das Geld zurückgeben?",
+          "ru": "Вы не могли бы вернуть мне деньги?"
         },
         {
-          "title": "Состояние (короткие слова с sein)",
-          "badge": "an / aus / auf / zu",
-          "lines": [
-            "Der Fernseher ist **aus**. / Die Kaffeemaschine ist noch **an**.\nТелевизор выключен. / Кофемашина ещё включена.",
-            "Die Fenster sind überall **zu**. / Die Balkontür ist **auf**.\nОкна везде закрыты. / Балконная дверь открыта."
-          ]
+          "de": "Könntest du mir bitte mein Wörterbuch zurückgeben?",
+          "ru": "Ты не мог бы вернуть мне мой словарь?"
+        },
+        {
+          "de": "Könnten Sie bitte das Licht an der Reception einschalten?",
+          "ru": "Вы не могли бы включить свет на ресепшене?"
         }
-      ],
+      ]
+    },
+    {
+      "id": "ins-12-3c",
+      "variant": "rule",
+      "badge": "Глаголы · Техника и дом",
+      "title": "«einschalten / ausschalten» vs «aufmachen / zumachen»",
+      "body": "В немецком чётко разводят, что «включают» электричеством, а что «открывают» рукой. Если сказать про дверь *einschalten* или про лампу *aufmachen*, фраза прозвучит неестественно.\n\n## Три группы существительных\n• **einschalten / ausschalten** (включить / выключить) — электроприборы и свет\n  *den Fernseher* (телевизор) · *das Radio* (радио) · *den Computer* (компьютер) · *das Licht / die Lampe* (свет / лампу) · *den Herd* (плиту) · *die Kaffeemaschine* (кофемашину)\n• **aufmachen / zumachen** (открыть / закрыть) — всё, что открывается механически\n  *die Tür* (дверь) · *das Fenster* (окно) · *den Schrank* (шкаф) · *das Buch* (книгу) · *die Flasche / die Dose* (бутылку / банку) · *den Laden* (магазин) · *die Augen / den Mund* (глаза / рот)\n• **machen** (сделать / устроить) — напитки, выпечка и события\n  *Kaffee* (кофе) · *einen Kuchen* (пирог) · *einen Ausflug* (поездку) · *eine Party* (вечеринку) · *einen Kurs* (курс) · *ein Picknick* (пикник) · *eine Reise* (путешествие)",
+      "table": {
+        "caption": "Формы глаголов в настоящем и прошедшем времени",
+        "headers": [
+          "Infinitiv",
+          "Perfekt",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "**einschalten**",
+            "hat **ein**geschaltet",
+            "включить прибор или свет"
+          ],
+          [
+            "**ausschalten**",
+            "hat **aus**geschaltet",
+            "выключить прибор или свет"
+          ],
+          [
+            "**aufmachen**",
+            "hat **auf**gemacht",
+            "открыть дверь, окно, шкаф"
+          ],
+          [
+            "**zumachen**",
+            "hat **zu**gemacht",
+            "закрыть дверь, окно, шкаф"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Приставка -ge- встаёт внутрь глагола",
+        "text": "Все четыре глагола отделяемые, поэтому в `Perfekt` частица `ge` стоит прямо между приставкой и основой: `ein-ge-schaltet`, `aus-ge-schaltet`, `auf-ge-macht`, `zu-ge-macht`."
+      },
+      "examples": [
+        {
+          "de": "Es ist dunkel. Würdest du bitte das Licht einschalten?",
+          "ru": "Темно. Ты не мог бы включить свет?"
+        },
+        {
+          "de": "Es ist kalt. Könntest du bitte das Fenster zumachen?",
+          "ru": "Холодно. Ты не мог бы закрыть окно?"
+        },
+        {
+          "de": "Unser Besuch ist da! Paul, könntest du bitte die Tür aufmachen?",
+          "ru": "Наши гости пришли! Пауль, ты не мог бы открыть дверь?"
+        }
+      ]
+    },
+    {
+      "id": "ins-12-3d",
+      "variant": "rule",
+      "badge": "Состояние и фонетика · sein",
+      "title": "Состояние «an, aus, auf, zu» и ударение в приставках",
+      "body": "Когда ты не совершаешь действие, а просто констатируешь результат («телевизор выключен», «окна закрыты»), длинный глагол не нужен. Достаточно связки `sein` и одного короткого слова: `an`, `aus`, `auf` или `zu`.\n\n## Ловушка с «включён»\n• **При действии — ein-**, но **при состоянии — an** — говорят *einschalten* (включить), но *Die Kaffeemaschine ist **an*** (Кофемашина включена). Формы *ist ein* в немецком нет\n• **Остальные три слова совпадают с приставкой** — `ausschalten → ist aus`, `aufmachen → ist auf`, `zumachen → ist zu`",
+      "table": {
+        "caption": "Действие и готовое состояние",
+        "headers": [
+          "Действие",
+          "Состояние с sein",
+          "Пример и перевод"
+        ],
+        "rows": [
+          [
+            "**ein**schalten",
+            "ist **an**",
+            "Die Kaffeemaschine ist noch **an**.\n*Кофемашина ещё включена.*"
+          ],
+          [
+            "**aus**schalten",
+            "ist **aus**",
+            "Der Fernseher ist **aus**.\n*Телевизор выключен.*"
+          ],
+          [
+            "**auf**machen",
+            "ist **auf**",
+            "Die Balkontür ist **auf**.\n*Балконная дверь открыта.*"
+          ],
+          [
+            "**zu**machen",
+            "ist **zu**",
+            "Die Fenster sind überall **zu**.\n*Окна везде закрыты.*"
+          ]
+        ]
+      },
       "tip": {
         "title": "Ударение в отделяемых глаголах (Phonetik)",
-        "text": "В отделяемых глаголах главное ударение всегда падает на приставку — и в начальной форме, и в прошедшем времени: **ein**schalten, **aus**geschaltet, **auf**machen, **zu**gemacht. В коротком ответе с `sein` ударение держит само короткое слово: *Das Radio ist **aus**.* (Радио выключено.), *Die Balkontür ist **zu**.* (Балконная дверь закрыта.), *Die Kaffeemaschine ist noch **an**.* (Кофемашина ещё включена.)"
+        "text": "В отделяемых глаголах главное ударение всегда падает на приставку — и в начальной форме, и в прошедшем времени: **ein**schalten, **aus**geschaltet, **auf**machen, **zu**gemacht. В коротком ответе с `sein` ударение держит само слово состояния в конце: *Das Radio ist **aus**.* (Радио выключено.), *Die Balkontür ist **zu**.* (Балконная дверь закрыта.), *Die Kaffeemaschine ist noch **an**.* (Кофемашина ещё включена.)"
       },
       "examples": [
         {
@@ -307,34 +547,24 @@
       "id": "ins-12-4a",
       "variant": "swiss",
       "badge": "В Швейцарии · Combox",
-      "title": "Автоответчик: как понять запись и оставить сообщение",
-      "body": "Когда ты звонишь в сервис, автомастерскую или ведомство и попадаешь на автоответчик, в записи почти всегда звучат одни и те же формулы. Главное — услышать, просят ли нажать цифру в меню, позвонить позже или оставить сообщение после сигнала (`nach dem Ton`).\n\n## Предлоги в телефонных фразах\n• **verbunden mit + Dativ** — соединены с кем-то (*Sie sind verbunden mit der Nummer …* — Вы соединены с номером…)\n• **unter der Nummer** — по номеру телефона (*Bitte rufen Sie zurück unter …* — Пожалуйста, перезвоните по номеру…)\n• **auf die Combox sprechen** — наговорить сообщение на голосовую почту",
+      "title": "Автоответчик: как понять запись и голосовое меню",
+      "body": "Когда ты звонишь в сервис, автосервис или ведомство и попадаешь на автоответчик, запись строится из одних и тех же устойчивых связок. Главное — услышать, просят ли нажать цифру в меню, позвонить позже или оставить сообщение после сигнала (`nach dem Ton`).\n\n## Опорные связки автоответчика\n• **verbunden mit + Dativ** — соединены с кем-то (*Sie sind verbunden mit der Nummer …* — Вы соединены с номером…)\n• **nicht erreichbar** — недоступны (*Im Moment sind wir nicht erreichbar* — Сейчас нас нет на месте)\n• **unter der Nummer** — по номеру телефона (*Sie erreichen uns unter der Nummer …* — С нами можно связаться по номеру…)\n• **eine Nachricht hinterlassen** — оставить сообщение (*Bitte hinterlassen Sie eine Nachricht nach dem Ton* — Оставьте, пожалуйста, сообщение после сигнала)",
       "cards": [
         {
-          "title": "Что говорит автоответчик",
+          "title": "Стандартный текст автоответчика",
           "badge": "Text für die Combox",
           "lines": [
-            "**Sie sind verbunden mit … / mit der Nummer …**\nВы соединены с… / с номером…",
+            "**Sie sind verbunden mit Familie Lehmann / mit der Nummer …**\nВы соединены с семьёй Леманн / с номером…",
             "**Im Moment sind wir / bin ich nicht erreichbar.**\nСейчас нас нет на месте / я недоступен.",
             "**Sie erreichen uns / mich unter der Nummer …**\nС нами / со мной можно связаться по номеру…",
             "**Bitte hinterlassen Sie eine Nachricht nach dem Ton. Wir rufen zurück.**\nОставьте, пожалуйста, сообщение после сигнала. Мы перезвоним.",
             "**Bitte rufen Sie später noch einmal an.**\nПожалуйста, позвоните позже ещё раз."
           ]
-        },
-        {
-          "title": "Что сказать после сигнала",
-          "badge": "Auf die Combox sprechen",
-          "lines": [
-            "**Hier ist Oliver Hitz.**\nГоворит Оливер Хитц.",
-            "**Mein Fernseher ist zwei Wochen alt und funktioniert nicht.**\nМоему телевизору две недели, и он не работает.",
-            "**Bitte rufen Sie zurück unter … / Meine Nummer ist …**\nПожалуйста, перезвоните по номеру… / Мой номер…",
-            "**Vielen Dank und auf Wiederhören!**\nБольшое спасибо и до свидания!"
-          ]
         }
       ],
       "tip": {
         "title": "Голосовое меню ведомств и сервисов",
-        "text": "В автоматическом меню для выбора пункта используют глагол `wählen` (выбирать / нажимать цифру): *Haben Sie eine neue Adresse? Bitte **wählen** Sie die Zahl 2.* (У Вас новый адрес? Нажмите цифру 2.)"
+        "text": "В автоматическом меню для нажатия цифры используют глагол `wählen` (выбирать / набирать): *Haben Sie eine neue Adresse? Bitte **wählen** Sie die Zahl 2.* (У Вас новый адрес? Нажмите цифру 2.)"
       },
       "swissNote": {
         "title": "Combox, Telefonbeantworter и Autogarage",
@@ -350,13 +580,50 @@
           "ru": "Назовите, пожалуйста, Ваше имя и номер телефона после сигнала."
         },
         {
-          "de": "Hier ist Oliver Hitz. Bitte rufen Sie mich zurück. Vielen Dank und auf Wiederhören!",
-          "ru": "Говорит Оливер Хитц. Пожалуйста, перезвоните мне. Большое спасибо и до свидания!"
+          "de": "Haben Sie eine neue Adresse? Bitte wählen Sie die Zahl 2.",
+          "ru": "У Вас новый адрес? Пожалуйста, нажмите цифру 2."
         }
       ]
     },
     {
       "id": "ins-12-4b",
+      "variant": "rule",
+      "badge": "Телефон · Сообщение на Combox",
+      "title": "Как оставить сообщение после сигнала",
+      "body": "Когда включается сигнал автоответчика (`auf die Combox sprechen`), сообщение должно быть коротким и чётким — чтобы сотрудник сразу понял, кто звонит, что случилось и на какой номер перезвонить.\n\n## Четыре шага сообщения\n1. **Представиться** — `Guten Tag, hier ist …` (по телефону всегда `Hier ist …`, а не `Ich bin …`).\n2. **Назвать проблему** — коротко: что сломалось и сколько времени прошло с покупки.\n3. **Попросить перезвонить** — `Bitte rufen Sie mich zurück unter …` + продиктовать номер.\n4. **Попрощаться** — `Vielen Dank und auf Wiederhören!` (по телефону говорят именно `Auf Wiederhören` — «до следующего разговора», а не `Auf Wiedersehen`).",
+      "cards": [
+        {
+          "title": "Образец сообщения в сервис",
+          "badge": "Auf die Combox sprechen",
+          "lines": [
+            "**Guten Tag, hier ist Oliver Hitz.**\nДобрый день, говорит Оливер Хитц.",
+            "**Mein Fernseher ist zwei Wochen alt und funktioniert nicht.**\nМоему телевизору две недели, и он не работает.",
+            "**Bitte rufen Sie mich zurück unter 044 555 21 10.**\nПожалуйста, перезвоните мне по номеру 044 555 21 10.",
+            "**Vielen Dank und auf Wiederhören!**\nБольшое спасибо и до свидания!"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Два варианта просьбы о звонке",
+        "text": "В сообщении работают оба глагола: `zurückrufen` (перезвонить) — *Bitte rufen Sie mich zurück* и `anrufen` (позвонить) — *Bitte rufen Sie mich an*. Номер телефона вводят предлогом `unter`: *unter 044 555 21 10* или отдельной фразой *Meine Nummer ist …*"
+      },
+      "examples": [
+        {
+          "de": "Guten Tag, hier ist Oliver Hitz. Mein Auto ist ein Jahr alt und kaputt.",
+          "ru": "Добрый день, говорит Оливер Хитц. Моей машине год, и она сломалась."
+        },
+        {
+          "de": "Bitte rufen Sie zurück unter 044 555 21 10.",
+          "ru": "Пожалуйста, перезвоните по номеру 044 555 21 10."
+        },
+        {
+          "de": "Vielen Dank und auf Wiederhören!",
+          "ru": "Большое спасибо и до свидания!"
+        }
+      ]
+    },
+    {
+      "id": "ins-12-4c",
       "variant": "rule",
       "badge": "Переписка · Рекламация",
       "title": "Письмо с жалобой (Reklamation) в интернет-магазин",
@@ -376,7 +643,7 @@
         }
       ],
       "tip": {
-        "title": "Два частых глагола для возврата",
+        "title": "Три глагола с приставкой «zurück-»",
         "text": "Не путай: `zurückschicken` — отправить товар обратно по почте (*Ich schicke Ihnen die Tasche zurück* — Я отправляю Вам сумку обратно), `zurückgeben` — вернуть деньги или вещь (*Würden Sie mir mein Geld zurückgeben?* — Вы не могли бы вернуть мне деньги?), `zurückrufen` — перезвонить (*Sie haben nicht zurückgerufen* — Вы не перезвонили)."
       },
       "swissNote": {
@@ -401,9 +668,9 @@
     {
       "id": "ins-12-5a",
       "variant": "rule",
-      "badge": "Инструкция и фонетика · E",
-      "title": "Инструкция к прибору (Gebrauchsanweisung) и звук «ng»",
-      "body": "Инструкции к бытовой технике (`die Gebrauchsanweisung`) написаны простым и чётким языком: короткие шаги в вежливом `Imperativ` на `Sie`, где глагол всегда стоит на 1-м месте, а приставка отделяемого глагола — в конце строки.\n\n## Главные действия в инструкции\n• **Включение и выключение** — `die Taste auf der Rückseite drücken` (нажать кнопку на задней стороне)\n• **Безопасность** — `den Stecker aus der Steckdose ziehen` (вынуть вилку из розетки)\n• **Чистка прибора (die Reinigung)** — `den Deckel öffnen` (открыть крышку), `den Wasserbehälter herausnehmen` (вынуть резервуар для воды), `mit Essig reinigen` (почистить уксусом)",
+      "badge": "Инструкция · Gebrauchsanweisung",
+      "title": "Инструкция к бытовому прибору (Gebrauchsanweisung)",
+      "body": "Инструкции к технике (`die Gebrauchsanweisung`) написаны короткими шагами в вежливом `Imperativ` на `Sie`. Глагол всегда стоит на 1-м месте, за ним идёт `Sie`, а отделяемая приставка уходит в самый конец строки (*Nehmen Sie den Wasserbehälter **heraus***).\n\n## Опорные слова инструкции\n• **Кнопки и питание** — `die Taste` (кнопка), `drücken` (нажимать), `der Stecker` (вилка), `die Steckdose` (розетка), `ziehen` (тянуть / вынимать)\n• **Чистка (die Reinigung)** — `der Deckel` (крышка), `oben am Gerät` (сверху на приборе), `der Wasserbehälter` (резервуар для воды), `der Essig` (уксус), `reinigen` (чистить)",
       "table": {
         "caption": "Шаги чистки кофемашины",
         "headers": [
@@ -413,7 +680,7 @@
         "rows": [
           [
             "**Drücken Sie** die Taste 5 Sekunden lang.",
-            "Нажмите кнопку и держите 5 секунд."
+            "Нажмите кнопку и удерживайте 5 секунд."
           ],
           [
             "**Ziehen Sie** den Stecker aus der Steckdose.",
@@ -437,10 +704,6 @@
           ]
         ]
       },
-      "tip": {
-        "title": "Фонетика: как звучит «ng» (Wörter mit ng)",
-        "text": "Сочетание `ng` читается как один мягкий носовой звук `[ŋ]` (как в английском *sing*), **без отчётливого «г» или «к»** в середине и на конце слова:\n• *die Rechnu**ng*** (счёт) · *das Traini**ng*** (тренировка) · *die Anmeldu**ng*** (регистрация)\n• *der Hu**ng**er* (голод) · *der Fi**ng**er* (палец) · *la**ng**sam* (медленно)\n• *anfa**ng**en* (начинать) · *vorbeibri**ng**en* (приносить) · *Entschuldigu**ng*** (извините)\n• *Wie la**ng**e? — Schon sehr la**ng**e.* (Как долго? — Уже очень долго.)"
-      },
       "swissNote": {
         "title": "«Schliessen» и «draussen» — без «ß»",
         "text": "В швейцарских инструкциях и текстах всегда пишут `ss` вместо `ß`: *Schliessen Sie den Deckel wieder.* (Снова закройте крышку.), *Draussen vor ihrem Haus liegt Schnee.* (На улице перед их домом лежит снег.), *jede grosse Pizza* (каждая большая пицца)."
@@ -455,61 +718,78 @@
           "ru": "Нажмите кнопку на задней стороне машины и удерживайте пять секунд."
         },
         {
-          "de": "Wie lange dauert die Reinigung? — Nicht lange.",
-          "ru": "Как долго длится чистка? — Недолго."
+          "de": "Öffnen Sie den Deckel oben am Gerät und nehmen Sie den Wasserbehälter heraus.",
+          "ru": "Откройте крышку сверху на приборе и выньте резервуар для воды."
         }
       ]
     },
     {
       "id": "ins-12-5b",
-      "variant": "swiss",
-      "badge": "Объявления и прайсы · CH",
-      "title": "Объявления об услугах (Inserate) и рабочие прайсы",
-      "body": "В повседневных швейцарских объявлениях (`das Inserat`) и офисных прайсах (`das Angebot`) важно быстро считывать условия: кто оказывает услугу, как с ними связаться, сколько стоит штука или упаковка и с какого объёма работает скидка (`ab 20 St.`).\n\n## Как читать прайс для офиса\n• **Оптовая шкала через ab** — в таблице цен `CHF/St. ab 20 St.` означает цену за одну штуку, если заказать 20 штук или больше\n• **Бланк заказа (der Bestellschein)** — в нём сводят название товара (`Artikelbezeichnung`), артикул (`Bestellnummer`), количество (`Menge`) и итог (`Gesamtbetrag`)",
+      "variant": "rule",
+      "badge": "Фонетика · Звук ng",
+      "title": "Как произносить сочетание «ng» (Wörter mit ng)",
+      "body": "В немецком сочетании `ng` буква `g` не читается отдельно. Вместе `n` и `g` дают один мягкий носовой звук `[ŋ]` — как в английском *sing* или *long*.\n\n## Как не сделать типичную ошибку\n• **На конце слова** — не добавляй твёрдое «к» или «г»: в словах *Rechnung* и *Training* звук плавно уходит в нос\n• **В середине слова** — звук `[ŋ]` остаётся слитным и перед гласной: *der Finger*, *anfangen*, *lange* звучат без отчётливого «г»\n• **Полезный приём** — прижми заднюю часть языка к мягкому нёбу, как перед звуком «к», но выдохни воздух через нос",
       "table": {
-        "caption": "Слова и сокращения в объявлениях и прайсах",
+        "caption": "Частые слова со звуком [ŋ]",
         "headers": [
-          "Немецкий",
-          "Значение"
+          "В конце слова",
+          "В середине слова"
         ],
         "rows": [
           [
-            "**das Inserat, -e**",
-            "объявление об услуге или товаре"
+            "die Rechnu**ng** *(счёт)*",
+            "der Hu**ng**er *(голод)*"
           ],
           [
-            "**das Angebot, -e**",
-            "предложение, акция, коммерческий прайс"
+            "das Traini**ng** *(тренировка)*",
+            "der Fi**ng**er *(палец)*"
           ],
           [
-            "**Best.-Nr.** (*Bestellnummer*)",
-            "номер товара / артикул для заказа"
+            "die Anmeldu**ng** *(регистрация)*",
+            "anfa**ng**en *(начинать)*"
           ],
           [
-            "**St.** (*Stück*) · **Pack.** (*Packung*)",
-            "штука · упаковка"
+            "Entschuldigu**ng** *(извините)*",
+            "vorbeibri**ng**en *(приносить)*"
           ],
           [
-            "**CHF/St. · Fr. 15.–**",
-            "цена в франках за штуку · 15 франков ровно"
-          ],
-          [
-            "**ab 20 St. / ab 3 Pack.**",
-            "цена при заказе от 20 штук / от 3 упаковок"
-          ],
-          [
-            "**der Gesamtbetrag**",
-            "итоговая сумма заказа"
+            "die Reinigu**ng** *(чистка)*",
+            "la**ng**sam *(медленно)* · la**ng**e *(долго)*"
           ]
         ]
       },
+      "tip": {
+        "title": "Тренировка в короткой фразе",
+        "text": "Прочитай вслух, сохраняя мягкий носовой `[ŋ]` без «г» и «к»: *Wie la**ng**e? — Schon sehr la**ng**e.* (Как долго? — Уже очень долго.) · *Könntest du bitte die Zeitu**ng** mitbri**ng**en?* (Ты не мог бы принести газету?)"
+      },
+      "examples": [
+        {
+          "de": "Wie lange dauert die Reinigung? — Schon sehr lange.",
+          "ru": "Как долго длится чистка? — Уже очень долго."
+        },
+        {
+          "de": "Könntest du bitte die Zeitung mitbringen?",
+          "ru": "Ты не мог бы принести газету?"
+        },
+        {
+          "de": "Entschuldigung, können Sie bitte langsam sprechen?",
+          "ru": "Извините, Вы не могли бы говорить медленно?"
+        }
+      ]
+    },
+    {
+      "id": "ins-12-5c",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Объявления",
+      "title": "Объявления об услугах (Inserate) и пары слов",
+      "body": "В швейцарских газетах и на досках объявлений (`das Inserat`) часто предлагают бытовые услуги: выездной парикмахер, уборка снега, репетиторство или доставка еды. Каждое объявление отвечает на два вопроса: что предлагают (`Angebot`) и как связаться (`Kontakt`).\n\n## Слова из повседневных объявлений\n• **anbieten** (`hat angeboten`) — предлагать услугу: *Wir bieten Nachhilfe für jede Schulstufe an.* (Мы предлагаем репетиторство для любого класса.)\n• **bestellen** (`hat bestellt`) — заказывать: *Jetzt online bestellen!* (Закажите онлайн прямо сейчас!)\n• **aussehen** (`hat ausgesehen`) — выглядеть: *Frau Brandli möchte gut aussehen.* (Госпожа Брандли хочет хорошо выглядеть.)",
       "tip": {
         "title": "Учи слова парами противоположностей (Gegensätze)",
         "text": "Бытовые глаголы и прилагательные быстрее запоминаются парами: `aufmachen ↔ zumachen` (открыть ↔ закрыть), `einschalten ↔ ausschalten` (включить ↔ выключить), `an ↔ aus` (включён ↔ выключен), `auf ↔ zu` (открыт ↔ закрыт), `freundlich ↔ unfreundlich` (приветливый ↔ недружелюбный)."
       },
       "swissNote": {
         "title": "Швейцарские профессии и слова в объявлениях",
-        "text": "• **der Coiffeur** (`-e`) / **die Coiffeuse** (`-n`) — парикмахер *(в Германии Friseur / Friseurin)*\n• **der Hauswart** (`-e`) — смотритель дома, ремонт и уборка снега *(в Германии Hausmeister)*\n• **die Ferien** (Pl.) — и отпуск, и школьные каникулы *(в Германии для отпуска чаще der Urlaub)*: *Familie Zgraggen ist in den Ferien.* (Семья Цграгген в отпуске.)\n• **die Probelektion** (`-en`) — пробный урок *(в Германии Probestunde)*\n• Цены пишут через **Fr. 15.–** (в объявлениях) или **CHF 3.10** (в деловых прайсах и счетах)."
+        "text": "• **der Coiffeur** (`-e`) / **die Coiffeuse** (`-n`) — парикмахер *(в Германии Friseur / Friseurin)*\n• **der Hauswart** (`-e`) — смотритель дома, мелкий ремонт и уборка снега *(в Германии Hausmeister)*\n• **die Ferien** (Pl.) — и отпуск, и школьные каникулы *(в Германии для отпуска чаще der Urlaub)*: *Familie Zgraggen ist in den Ferien.* (Семья Цграгген в отпуске.)\n• **die Probelektion** (`-en`) — пробный урок *(в Германии Probestunde)*\n• В частных объявлениях цену часто пишут через **Fr. 15.–** (15 франков ровно)."
       },
       "examples": [
         {
@@ -517,12 +797,70 @@
           "ru": "Сандра, выездной парикмахер: я приезжаю к Вам домой и стригу Ваши волосы."
         },
         {
+          "de": "Familie Zgraggen ist in den Ferien. Draussen vor ihrem Haus liegt Schnee.",
+          "ru": "Семья Цграгген в отпуске. На улице перед их домом лежит снег."
+        },
+        {
           "de": "Unsere Angebote: jede normale Pizza nur Fr. 15.–.",
           "ru": "Наши предложения: любая обычная пицца всего 15 франков."
-        },
+        }
+      ]
+    },
+    {
+      "id": "ins-12-5d",
+      "variant": "rule",
+      "badge": "Офис · Прайсы и заказы",
+      "title": "Как читать рабочие прайсы (Angebote) и бланк заказа",
+      "body": "В деловых прайс-листах (`das Angebot`) цена за одну штуку или упаковку часто падает с ростом объёма. За это отвечает предлог `ab` — он показывает порог скидки.\n\n## Как работает оптовая шкала\n• **Порог цены через ab** — если в прайсе стоит `CHF 5.60/Pack., ab 10 Pack. CHF 5.10, ab 50 Pack. CHF 4.40`, то для заказа на 30 упаковок берут тариф `ab 10 Pack.` (30 больше 10, но меньше 50) — то есть `CHF 5.10` за упаковку\n• **Бланк заказа (der Bestellschein)** — в таблицу переносят название (`Artikelbezeichnung`), артикул (`Bestellnummer`), количество (`Menge`), цену за единицу и общую сумму (`Gesamtbetrag`)",
+      "table": {
+        "caption": "Сокращения в швейцарских прайсах",
+        "headers": [
+          "Сокращение / слово",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "**Best.-Nr.** (*Bestellnummer*)",
+            "артикул товара для заказа"
+          ],
+          [
+            "**St.** (*Stück*) · **Pack.** (*Packung*)",
+            "штука · упаковка"
+          ],
+          [
+            "**CHF/St.** · **CHF/Pack.**",
+            "цена в швейцарских франках за штуку / упаковку"
+          ],
+          [
+            "**ab 20 St.** / **ab 10 Pack.**",
+            "цена при заказе от 20 штук / от 10 упаковок"
+          ],
+          [
+            "**die Menge**",
+            "количество заказываемых единиц"
+          ],
+          [
+            "**der Gesamtbetrag**",
+            "итоговая сумма всего заказа"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Пример расчёта по бланку",
+        "text": "Если фирма заказывает 25 папок (`Ordner`) по тарифу `ab 20 St. CHF 3.10`, строка в бланке выглядит так: `Menge: 25`, `Preis pro Stück: 3.10`, `Preis gesamt: 77.50`."
+      },
+      "examples": [
         {
           "de": "Eine Firma kauft 100 Ordner. Dann kostet ein Ordner CHF 2.50.",
           "ru": "Фирма покупает 100 папок. Тогда одна папка стоит 2,50 франка."
+        },
+        {
+          "de": "Frau Engel bestellt 30 Packungen Kopierpapier DIN A4.",
+          "ru": "Госпожа Энгель заказывает 30 упаковок бумаги для копира формата A4."
+        },
+        {
+          "de": "Der Gesamtbetrag ist CHF 256.30.",
+          "ru": "Итоговая сумма составляет 256,30 франка."
         }
       ]
     },
@@ -531,7 +869,7 @@
       "variant": "tip",
       "badge": "Итог · Главные ловушки",
       "title": "Пять частых ошибок темы «Сервис и время»",
-      "body": "Перед итоговыми заданиями проверь пять мест, где чаще всего путают формы и слова.\n\n## Короткий чек-лист\n• **Dativ и слияние beim** — после `vor`, `nach`, `bei`, `in`, `seit` всегда стоит `Dativ` (`dem / der / den + -n`), а `bei + dem` обязательно сливается в `beim`: *beim Training* (на тренировке), *in sechs Monaten* (через шесть месяцев)\n• **Сроки без артикля** — `ab` (с) и `bis` (до) не требуют артикля: *bis November* (до ноября), *ab 8.00 Uhr* (с 8:00)\n• **Рамка в Konjunktiv II** — в просьбе с `Könnten / Würden` глагол уходит в самый конец слитно с приставкой: *Könnten Sie bitte später noch einmal **anrufen**?* (Вы не могли бы позвонить позже ещё раз?)\n• **Техника vs двери и окна** — свет и приборы включают/выключают (`einschalten / ausschalten`), а окна и двери открывают/закрывают (`aufmachen / zumachen`)\n• **Швейцарский стандарт** — всегда `ss` (`Schliessen`, `draussen`, `grosse`, `Grüsse`), `das E-Mail`, `die Combox`, `die Reception`, `der Coiffeur`, `der Hauswart`, `die Ferien`, 2 года гарантии и письмо без запятых после обращения и подписи",
+      "body": "Перед итоговыми заданиями проверь пять мест, где чаще всего путают формы и слова.\n\n## Короткий чек-лист\n• **Dativ и слияние beim** — после `vor`, `nach`, `bei`, `in`, `seit` всегда стоит `Dativ` (`dem / der / den + -n`), а `bei + dem` обязательно сливается в `beim`: *beim Training* (на тренировке), *in sechs Monaten* (через шесть месяцев)\n• **Сроки без артикля** — `ab` (с) и `bis` (до) не требуют артикля: *bis November* (до ноября), *ab 8.00 Uhr* (с 8:00)\n• **Рамка в Konjunktiv II** — в просьбе с `Könnten / Würden` глагол уходит в самый конец слитно с приставкой: *Könnten Sie bitte später noch einmal **anrufen**?* (Вы не могли бы позвонить позже ещё раз?)\n• **Техника vs двери и состояние** — приборы включают/выключают (`einschalten / ausschalten`), двери и окна открывают/закрывают (`aufmachen / zumachen`), а состояние «включён» — это `ist an` (не `ist ein`)\n• **Швейцарский стандарт** — всегда `ss` (`Schliessen`, `draussen`, `grosse`, `Grüsse`), `das E-Mail`, `die Combox`, `die Reception`, `der Coiffeur`, `der Hauswart`, `die Ferien`, 2 года гарантии и письмо без запятых после обращения и подписи",
       "examples": [
         {
           "de": "Mein Deutschkurs dauert noch bis November. Und in sechs Monaten möchte ich studieren.",
@@ -600,8 +938,8 @@
       "order": 1,
       "badge": "Урок 1",
       "title": "Предлоги vor, nach, bei (+ Dativ)",
-      "subtitle": "Слияние beim, распорядок дня и контраст vor vs seit",
-      "minutes": 6,
+      "subtitle": "Слияние beim, контраст vor vs seit и порядок слов со временем",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -624,6 +962,10 @@
           "exerciseId": "l12-s1-03"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-12-1c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l12-s1-04"
         }
@@ -634,8 +976,8 @@
       "order": 2,
       "badge": "Урок 2",
       "title": "Сроки in, ab, bis и Kundendienst",
-      "subtitle": "Вопросы о сроках, звонок в сервис и 2 года гарантии в Швейцарии",
-      "minutes": 6,
+      "subtitle": "Будущие сроки, звонок в сервис и 2 года гарантии в Швейцарии",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -658,6 +1000,10 @@
           "exerciseId": "l12-s2-03"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-12-2c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l12-s2-04"
         }
@@ -668,8 +1014,8 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Вежливые просьбы и техника",
-      "subtitle": "Konjunktiv II (könnten / würden), ein-/ausschalten vs auf-/zumachen",
-      "minutes": 6,
+      "subtitle": "Konjunktiv II, отделяемые глаголы, состояния an/aus/auf/zu и ударение",
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
@@ -680,16 +1026,24 @@
           "exerciseId": "l12-s3-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l12-s3-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-12-3b"
         },
         {
           "kind": "exercise",
+          "exerciseId": "l12-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-12-3c"
+        },
+        {
+          "kind": "exercise",
           "exerciseId": "l12-s3-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-12-3d"
         },
         {
           "kind": "exercise",
@@ -703,7 +1057,7 @@
       "badge": "Урок 4",
       "title": "Автоответчик (Combox) и рекламация",
       "subtitle": "Понимание записей, сообщение после сигнала и деловое письмо",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -714,12 +1068,16 @@
           "exerciseId": "l12-s4-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-12-4b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l12-s4-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-12-4b"
+          "insightId": "ins-12-4c"
         },
         {
           "kind": "exercise",
@@ -737,7 +1095,7 @@
       "badge": "Урок 5",
       "title": "Инструкции, объявления и прайсы",
       "subtitle": "Gebrauchsanweisung, звук ng, швейцарские Inserate и CHF-прайсы",
-      "minutes": 6,
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
@@ -748,16 +1106,24 @@
           "exerciseId": "l12-s5-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l12-s5-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-12-5b"
         },
         {
           "kind": "exercise",
+          "exerciseId": "l12-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-12-5c"
+        },
+        {
+          "kind": "exercise",
           "exerciseId": "l12-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-12-5d"
         },
         {
           "kind": "exercise",

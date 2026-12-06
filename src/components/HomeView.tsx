@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { AppStorageState, LessonData, LessonsIndex } from '../types/lesson';
+import { useUi } from '../utils/i18n';
 import { computeLessonMetrics } from '../utils/lessonMetrics';
+import { getStudyDayKey } from '../utils/srs';
 import { computeStreak } from '../utils/storage';
 import { ProgressRing } from './BannerArtwork';
 import {
@@ -46,18 +48,40 @@ export function HomeView({
   onOpenPractice,
   onRetryLoad,
 }: HomeViewProps) {
+  const { lang, t } = useUi();
   const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2'>(activeLesson.level);
 
   useEffect(() => {
     setSelectedLevel(activeLesson.level);
   }, [activeLesson.level]);
 
-  const greeting = useMemo(() => getSwissGreeting(), [dayTick]);
+  const [greeting, setGreeting] = useState(() => getSwissGreeting());
+
+  useEffect(() => {
+    const refreshGreeting = () => setGreeting(getSwissGreeting());
+    refreshGreeting();
+    const onVisibility = () => {
+      if (document.visibilityState === 'visible') refreshGreeting();
+    };
+    window.addEventListener('focus', refreshGreeting);
+    document.addEventListener('visibilitychange', onVisibility);
+    const timer = window.setInterval(refreshGreeting, 5 * 60_000);
+    return () => {
+      window.removeEventListener('focus', refreshGreeting);
+      document.removeEventListener('visibilitychange', onVisibility);
+      window.clearInterval(timer);
+    };
+  }, [dayTick]);
 
   const streakInfo = useMemo(
-    () => computeStreak(storage.activityLog, Date.now(), storage.settings.dayCutoffHour),
-    [storage.activityLog, storage.settings.dayCutoffHour, dayTick]
+    () => computeStreak(storage.activityLog, Date.now(), storage.settings.dayCutoffHour, lang),
+    [storage.activityLog, storage.settings.dayCutoffHour, lang, dayTick]
   );
+
+  const todayActivity = useMemo(() => {
+    const key = getStudyDayKey(Date.now(), storage.settings.dayCutoffHour);
+    return storage.activityLog[key] ?? { practice: 0, cards: 0, steps: 0 };
+  }, [storage.activityLog, storage.settings.dayCutoffHour, dayTick]);
 
   const resumeInfo = useMemo(
     () => computeLessonMetrics(activeLesson, storage),
@@ -90,22 +114,22 @@ export function HomeView({
     <div className="page-stack">
       {failedLessonIds.length > 0 && (
         <div className="retry-banner">
-          <span>Не загрузились лекции: {failedLessonIds.join(', ')}.</span>
+          <span>{t.failedLessonsBanner(failedLessonIds.join(', '))}</span>
           <button type="button" className="btn-ghost" onClick={onRetryLoad}>
-            Повторить
+            {t.retry}
           </button>
         </div>
       )}
 
       {/* 1. GREETING + WEEK STRIP + CONTINUE CARD */}
-      <section className="home-hero-group" aria-label="Приветствие и продолжение обучения">
+      <section className="home-hero-group" aria-label={t.homeHeroAria}>
         <div className="home-greeting-block">
           <h1 className="home-greeting-title" lang="de">
             {greeting}
           </h1>
         </div>
 
-        <div className="week-drawer" aria-label="Активность за неделю">
+        <div className="week-drawer" aria-label={t.weekActivityAria}>
           <div className="week-strip">
             {streakInfo.weekDays.map((d) => (
               <div
@@ -117,8 +141,12 @@ export function HomeView({
               </div>
             ))}
           </div>
-          <p className="week-drawer-note">
-            1 урок теории, 5 верных ответов в практике или 10 карточек сохраняют серию дней.
+          <p className={`week-drawer-note ${streakInfo.activeToday ? 'done' : ''}`}>
+            {streakInfo.activeToday
+              ? `${t.todayGoalDone} ✓`
+              : todayActivity.practice > 0 || todayActivity.cards > 0
+                ? t.todayGoalProgress(todayActivity.practice, todayActivity.cards)
+                : t.weekRuleNote}
           </p>
         </div>
 
@@ -129,15 +157,16 @@ export function HomeView({
           <span className="resume-row-body">
             <span className="resume-row-kicker">
               {resumeInfo.doneSteps === 0 && resumeInfo.practicePct === 0
-                ? 'Начать'
-                : 'Продолжить'}
-              {' · '}Лекция {activeLesson.id}
+                ? t.startLabel
+                : t.continueLabel}
+              {' · '}
+              {t.lessonN(activeLesson.id)}
               {resumeInfo.nextStep ? ` · ${resumeInfo.nextStep.badge}` : ''}
             </span>
             <span className="resume-row-title">
               {resumeInfo.nextStep
                 ? resumeInfo.nextStep.title
-                : `Практика (${resumeInfo.practicePct}%)`}
+                : t.practicePct(resumeInfo.practicePct)}
             </span>
           </span>
           <span className="resume-row-arrow" aria-hidden="true">
@@ -147,8 +176,8 @@ export function HomeView({
       </section>
 
       {/* 2. LESSONS LIST WITH A1.1 / A1.2 SEGMENT SWITCH */}
-      <section className="lessons-section" aria-label="Лекции курса">
-        <div className="segmented-control" role="tablist" aria-label="Уровень курса">
+      <section className="lessons-section" aria-label={t.lessonsListAria}>
+        <div className="segmented-control" role="tablist" aria-label={t.levelSwitchAria}>
           <button
             type="button"
             role="tab"
@@ -197,7 +226,7 @@ export function HomeView({
                     <div className="lesson-photo-scrim" aria-hidden="true" />
 
                     <div className="lesson-photo-top">
-                      <span className="lesson-photo-kicker">Лекция {numLabel}</span>
+                      <span className="lesson-photo-kicker">{t.lessonNPadded(numLabel)}</span>
                       <span className="lesson-pct-chip">{m.combinedPct}%</span>
                     </div>
 
@@ -235,7 +264,7 @@ export function HomeView({
                     </span>
                     <span className="lesson-peer-ru">{meta.titleRu}</span>
                     <span className="lesson-peer-meta">
-                      Теория {m.doneSteps}/{m.totalSteps} · Практика {m.practicePct}%
+                      {t.theoryPracticeMeta(m.doneSteps, m.totalSteps, m.practicePct)}
                     </span>
                   </span>
 
@@ -250,7 +279,7 @@ export function HomeView({
         )}
 
         {soonInLevel.length > 0 && (
-          <div className="soon-grouped-card" aria-label="Скоро в курсе">
+          <div className="soon-grouped-card" aria-label={t.soonAria}>
             {soonInLevel.map((meta) => (
               <div key={meta.id} className="soon-grouped-row">
                 <span className="soon-topic-icon" aria-hidden="true">
@@ -265,7 +294,7 @@ export function HomeView({
                 </span>
                 <span className="soon-pill">
                   <IconLock />
-                  <span>Скоро</span>
+                  <span>{t.soonLabel}</span>
                 </span>
               </div>
             ))}

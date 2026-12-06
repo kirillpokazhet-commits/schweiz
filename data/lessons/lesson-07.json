@@ -5,8 +5,8 @@
       "id": "ins-07-1a",
       "variant": "rule",
       "badge": "Модальный глагол · können",
-      "title": "Как говорить об умениях и просьбах с können",
-      "body": "Глагол `können` (мочь, уметь) относится к модальным глаголам (*Modalverben*). Модальный глагол меняет оттенок действия — показывает, что ты *умеешь*, *можешь* или *не можешь* что-то сделать — и перестраивает порядок слов.\n\n## Глагольная рамка (Satzklammer)\n• **2-е место** — изменяемая форма `können` под нужное лицо\n  Ich **kann** nicht in die Schule **gehen**. (Я не могу пойти в школу.)\n• **Конец предложения** — второй глагол в начальной форме (*Infinitiv*, без изменений)\n  Sie **kann** nicht um halb neun **kommen**. (Она не может прийти в полдевятого.)\n• **Вопрос без W-слова** — `können` встаёт на 1-е место, а `Infinitiv` остаётся в конце\n  **Kannst** du Lili **wecken**? (Ты можешь разбудить Лили?)",
+      "title": "Спряжение können: как меняются формы",
+      "body": "Глагол `können` (мочь, уметь) относится к модальным глаголам (*Modalverben*). Модальный глагол сам по себе не называет действие — он показывает отношение к нему (умение, возможность, просьбу) и работает в паре со вторым глаголом.\n\n## Почему формы выглядят непривычно\n• **В единственном числе меняется гласная** — `ö` переходит в `a` (`kann`, `kannst`, `kann`)\n• **У ich и er / es / sie нет окончания** — обе формы полностью совпадают: *ich kann* и *er kann* (не «er kannt»)\n• **Во множественном числе гласная возвращается** — `wir können`, `ihr könnt`, `sie / Sie können`",
       "table": {
         "caption": "Спряжение глагола können",
         "headers": [
@@ -41,34 +41,85 @@
         ]
       },
       "tip": {
-        "title": "Главная особенность модальных глаголов",
-        "text": "В единственном числе гласная меняется (`ö → a`), а формы `ich` и `er / es / sie` полностью совпадают и не получают окончания: *ich kann* и *er kann*. Отрицание `nicht` стоит перед действием или местом: *Ich kann heute nicht einkaufen.* (Я не могу сегодня сходить за покупками.)"
-      },
-      "swissNote": {
-        "title": "Досуг по-швейцарски: Velo fahren и grillieren",
-        "text": "• **Velo fahren** — кататься на велосипеде *(в Германии чаще Fahrrad fahren)*: *Ich kann gut Velo fahren.*\n• **grillieren** — жарить на гриле *(в Германии grillen)*: *Können wir am Wochenende grillieren?*"
+        "title": "Частая ошибка с er / es / sie",
+        "text": "У обычных глаголов в 3-м лице стоит `-t` (*er geht*), а у всех модальных глаголов окончания нет: **er kann**, **sie kann**, **es kann**."
       },
       "examples": [
         {
-          "de": "Ich bin krank. Ich kann heute nicht in die Schule gehen.",
-          "ru": "Я болею. Я не могу сегодня пойти в школу."
+          "de": "Lili hat Bauchschmerzen. Sie kann heute nicht in die Schule gehen.",
+          "ru": "У Лили болит живот. Она не может сегодня пойти в школу."
         },
         {
-          "de": "Thomas, kannst du im Supermarkt einkaufen? — Ja, kein Problem.",
-          "ru": "Томас, ты можешь сходить за покупками в супермаркет? — Да, без проблем."
+          "de": "Tina und Nora! Könnt ihr bitte kommen?",
+          "ru": "Тина и Нора! Вы можете, пожалуйста, прийти?"
         },
         {
-          "de": "Können Sie das bitte Frau Reimann sagen?",
-          "ru": "Вы можете, пожалуйста, передать это госпоже Райманн?"
+          "de": "Können wir morgen zusammen lernen? — Ja, klar.",
+          "ru": "Мы можем завтра поучиться вместе? — Да, конечно."
         }
       ]
     },
     {
       "id": "ins-07-1b",
       "variant": "rule",
-      "badge": "Хобби и фонетика",
-      "title": "Насколько хорошо ты умеешь и когда звучит [ʃ]",
-      "body": "На вопрос о навыке (*Kannst du Ski fahren?*) отвечают не просто «да» или «нет», а сразу оценивают уровень. Наречие оценки ставят перед основным глаголом в конце рамки: *Ich kann **sehr gut** Klavier spielen.*",
+      "badge": "Порядок слов · Satzklammer",
+      "title": "Глагольная рамка, вопросы и отрицание с können",
+      "body": "Когда в предложении два глагола, немецкий «растягивает» их по краям фразы. Такая конструкция называется глагольной рамкой (`Satzklammer`): изменяемый глагол `können` держит начало, а второй глагол в начальной форме (`Infinitiv`, без изменений) закрывает предложение в самом конце.\n\n## Как меняется порядок слов\n• **Обычное предложение** — `können` стоит на 2-м месте, `Infinitiv` в конце\n• **Время или место в начале** — подлежащее уходит на 3-е место, но `können` остаётся на 2-м\n• **Вопрос без W-слова и просьба** — `können` выходит на 1-е место, `Infinitiv` всё равно в конце",
+      "table": {
+        "caption": "Глагольная рамка с können",
+        "headers": [
+          "Начало",
+          "können",
+          "Середина + Infinitiv"
+        ],
+        "rows": [
+          [
+            "Ich",
+            "**kann**",
+            "nicht in die Schule **gehen**."
+          ],
+          [
+            "Heute",
+            "**kann**",
+            "ich keine Hausaufgaben **machen**."
+          ],
+          [
+            "—",
+            "**Kannst**",
+            "du Lili **wecken**?"
+          ],
+          [
+            "—",
+            "**Können**",
+            "Sie das bitte Frau Reimann **sagen**?"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Куда ставить nicht и kein",
+        "text": "Отрицание `nicht` стоит перед местом или перед конечным глаголом: *Ich kann heute **nicht** im Supermarkt einkaufen.* Перед существительным без артикля вместо `nicht` берут `kein`: *Ich kann heute **keine** Hausaufgaben machen.*"
+      },
+      "examples": [
+        {
+          "de": "Thomas, kannst du im Supermarkt einkaufen? — Ja, kein Problem.",
+          "ru": "Томас, ты можешь сходить за покупками в супермаркет? — Да, без проблем."
+        },
+        {
+          "de": "Guten Tag. Kann ich bitte Frau Löffler sprechen?",
+          "ru": "Добрый день. Могу я, пожалуйста, поговорить с госпожой Лёффлер?"
+        },
+        {
+          "de": "Ich kann heute leider nicht zum Arzt gehen.",
+          "ru": "Я, к сожалению, не могу сегодня пойти к врачу."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-1c",
+      "variant": "rule",
+      "badge": "Умения и хобби",
+      "title": "Как оценить умение и назвать хобби",
+      "body": "На вопрос о навыке (*Kannst du Ski fahren?*) обычно отвечают не сухим «да» или «нет», а сразу уточняют уровень. Оценка стоит перед основным глаголом в конце рамки: *Ich kann **sehr gut** Klavier spielen.*",
       "cards": [
         {
           "title": "Шкала оценки умения",
@@ -90,13 +141,9 @@
           ]
         }
       ],
-      "tip": {
-        "title": "Фонетика (Phonetik): sch, st и sp",
-        "text": "• **sch** всегда читается как звук «ш»: *Schule* (школа), *Schweiz* (Швейцария), *Schach* (шахматы), *Schwester* (сестра), *schwimmen* (плавать).\n• **st** и **sp** в начале слова или нового корня читаются как «шт» и «шп»: *Stadt* (город), *Strasse* (улица), *spät* (поздно), *spazieren* (гулять), *sprechen* (говорить), *Spanisch* (испанский), *Handstand* (стойка на руках), *buchstabieren* (диктовать по буквам).\n• В середине и конце слова `st` остаётся обычным «ст»: *bist*, *kannst*, *kosten*."
-      },
       "swissNote": {
-        "title": "Правописание ss в словах досуга и города",
-        "text": "В Швейцарии вместо `ß` всегда пишут `ss`: **Fussball spielen** (играть в футбол), **die Strasse** (улица), **weiss** (знаю). Произношение при этом не меняется."
+        "title": "Досуг по-швейцарски: Velo fahren, grillieren и Fussball",
+        "text": "• **Velo fahren** — кататься на велосипеде *(в Германии чаще Fahrrad fahren)*: *Ich kann gut Velo fahren.*\n• **grillieren** — жарить на гриле *(в Германии grillen)*: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — играть в футбол: в Швейцарии всегда пишут `ss` вместо `ß`."
       },
       "examples": [
         {
@@ -108,8 +155,63 @@
           "ru": "Раша и Адхурим очень хорошо танцуют."
         },
         {
+          "de": "Matteo kann gar nicht reiten, aber er kann gut kochen.",
+          "ru": "Маттео совсем не умеет ездить верхом, но он хорошо готовит."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-1d",
+      "variant": "rule",
+      "badge": "Фонетика · sch, st, sp",
+      "title": "Когда звучит «ш», а когда обычное «ст»",
+      "body": "В немецком звук «ш» дают не только буквы `sch`, но и сочетания `st` и `sp` — правда, не везде. Всё зависит от того, где в слове стоит сочетание: в начале корня оно «шипит», а в середине или в конце остаётся твёрдым.",
+      "table": {
+        "caption": "Правило чтения sch, st и sp",
+        "headers": [
+          "Сочетание и позиция",
+          "Звук",
+          "Примеры с переводом"
+        ],
+        "rows": [
+          [
+            "**sch** в любой позиции",
+            "«ш»",
+            "*Schule* (школа), *Schweiz* (Швейцария), *Schach* (шахматы), *Schwester* (сестра), *schwimmen* (плавать)"
+          ],
+          [
+            "**st / sp** в начале слова",
+            "«шт» / «шп»",
+            "*Stadt* (город), *Strasse* (улица), *spät* (поздно), *spazieren* (гулять), *sprechen* (говорить), *Spanisch* (испанский)"
+          ],
+          [
+            "**st / sp** в начале нового корня",
+            "«шт» / «шп»",
+            "*Handstand* (стойка на руках), *buchstabieren* (диктовать по буквам), *Fussballspieler* (футболист)"
+          ],
+          [
+            "**st** в середине и конце слова",
+            "«ст»",
+            "*bist* (ты есть), *kannst* (ты можешь), *kosten* (стоить)"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Правописание ss в словах с «ш»",
+        "text": "В словах **die Strasse** (улица), **der Fussball** (футбол) и **weiss** (знаю) в Швейцарии всегда пишут `ss` вместо `ß`. Произношение при этом не меняется."
+      },
+      "examples": [
+        {
           "de": "Meine Schwester spricht Spanisch und kann gut schwimmen.",
           "ru": "Моя сестра говорит по-испански и хорошо плавает."
+        },
+        {
+          "de": "Entschuldigung, wie schreibt man das? Buchstabieren Sie bitte.",
+          "ru": "Извините, как это пишется? Продиктуйте, пожалуйста, по буквам."
+        },
+        {
+          "de": "Gehen wir spazieren? — Wie spät ist es?",
+          "ru": "Пойдём погуляем? — Который час?"
         }
       ]
     },
@@ -117,8 +219,8 @@
       "id": "ins-07-2a",
       "variant": "rule",
       "badge": "Модальный глагол · wollen",
-      "title": "Твёрдые планы и желания с wollen",
-      "body": "Второй модальный глагол урока — `wollen` (хотеть, твёрдо планировать). Он строит такую же глагольную рамку (`Satzklammer`), как `können`: форма `wollen` на 2-м месте, основной глагол в `Infinitiv` в самом конце.\n\n## Усилители намерения\n• **unbedingt** — непременно, обязательно (*Ich will unbedingt viel sprechen.* — Я обязательно хочу много говорить.)\n• **auf jeden Fall** — в любом случае (*Sie will auf jeden Fall noch in den Deutschkurs kommen.* — Она в любом случае хочет ещё прийти на курс немецкого.)\n• **endlich** — наконец-то (*Willst du nicht endlich aufstehen?* — Ты наконец встанешь?)",
+      "title": "Спряжение wollen и твёрдые планы",
+      "body": "Второй модальный глагол урока — `wollen` (хотеть, твёрдо планировать). Он работает по тем же правилам, что и `können`: в единственном числе меняется гласная (`o → i`), формы `ich` и `er / es / sie` совпадают и не берут окончания, а второй глагол уходит в конец в `Infinitiv`.\n\n## Усилители намерения\n• **unbedingt** — непременно, обязательно (*Ich will unbedingt viel sprechen.* — Я обязательно хочу много говорить.)\n• **auf jeden Fall** — в любом случае (*Malo will heute auf jeden Fall noch Deutsch lernen.* — Мало сегодня в любом случае хочет ещё поучить немецкий.)\n• **endlich** — наконец-то (*Willst du nicht endlich aufstehen?* — Ты наконец встанешь?)",
       "table": {
         "caption": "Спряжение глагола wollen",
         "headers": [
@@ -152,10 +254,6 @@
           ]
         ]
       },
-      "tip": {
-        "title": "В чём разница между möchte и wollen",
-        "text": "• **möchte** — мягкое, вежливое желание (в кафе, в первом спокойном ответе): *Ich möchte gern fernsehen.* (Мне бы хотелось посмотреть телевизор.) · *Was möchten Sie?* (Чего бы Вы хотели?)\n• **wollen** — твёрдый план, решимость или настойчивый отказ: *Nein! Ich will jetzt fernsehen!* (Нет, я хочу смотреть телевизор сейчас!) · *Ich will aber kein Gemüse essen!* (А я не хочу есть овощи!)"
-      },
       "examples": [
         {
           "de": "Ja, sie will die Mathematik-Prüfung machen.",
@@ -173,6 +271,51 @@
     },
     {
       "id": "ins-07-2b",
+      "variant": "rule",
+      "badge": "Вежливо или твёрдо",
+      "title": "В чём разница между möchte и wollen",
+      "body": "И `möchte`, и `wollen` переводятся как «хотеть», но звучат по-разному. В кафе или при спокойной просьбе `wollen` кажется резким, почти как приказ — там нужен `möchte`. А когда речь о твёрдом плане, личной цели или настойчивом отказе, берут `wollen`.",
+      "cards": [
+        {
+          "title": "möchte — мягко и вежливо",
+          "badge": "Заказ, спокойный ответ",
+          "lines": [
+            "**В кафе и магазине**\n*Was möchten Sie? — Ich möchte gern einen Kaffee.* (Чего бы Вы хотели? — Я бы хотел кофе.)",
+            "**Первый спокойный ответ дома**\n*Nicht jetzt. Ich möchte gern fernsehen.* (Не сейчас. Мне бы хотелось посмотреть телевизор.)",
+            "**Мягкий отказ**\n*Ich möchte kein Gemüse essen.* (Мне не хочется есть овощи.)"
+          ]
+        },
+        {
+          "title": "wollen — твёрдо и решительно",
+          "badge": "План, цель, настойчивость",
+          "lines": [
+            "**Цель и твёрдый план**\n*Ich will gut Deutsch lernen.* (Я хочу хорошо выучить немецкий.)",
+            "**Повторный настойчивый ответ**\n*Nein! Ich will jetzt fernsehen!* (Нет, я хочу смотреть телевизор сейчас!)",
+            "**Твёрдый отказ**\n*Ich will aber kein Gemüse essen!* (А я не хочу есть овощи!)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Сравни формы ich и er / es / sie",
+        "text": "У `möchte` формы `ich` и `er / es / sie` тоже совпадают и не берут `-t`: **ich möchte**, **er möchte** (а у `du` — *möchtest*). У `wollen` — **ich will**, **er will**, **du willst**."
+      },
+      "examples": [
+        {
+          "de": "Kommst du jetzt endlich? Wir essen! — Ich will aber kein Gemüse essen!",
+          "ru": "Ты наконец идёшь? Мы едим! — А я не хочу есть овощи!"
+        },
+        {
+          "de": "Entschuldigung, ich möchte gern bezahlen.",
+          "ru": "Извините, я бы хотел расплатиться."
+        },
+        {
+          "de": "Was willst du lernen? — Ich will jonglieren lernen.",
+          "ru": "Чему ты хочешь научиться? — Я хочу научиться жонглировать."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-2c",
       "variant": "rule",
       "badge": "Курс и предложения",
       "title": "Занятия на курсе и предложения с Wollen wir …?",
@@ -249,12 +392,12 @@
       "id": "ins-07-3a",
       "variant": "rule",
       "badge": "Прошедшее время · Perfekt",
-      "title": "Как устроен Perfekt с глаголом haben",
-      "body": "`Perfekt` — главное разговорное прошедшее время в немецком: его используют в диалогах, сообщениях и письмах. Оно строится из двух частей и образует знакомую глагольную рамку (`Satzklammer`).\n\n## Две части Perfekt\n• **Вспомогательный глагол (Hilfsverb) на 2-м месте** — `haben` в нужной форме (`habe, hast, hat, haben, habt, haben`)\n  *Lara **hat** gerade Tee **gekocht**.* (Лара только что заварила чай.)\n• **Partizip II в самом конце** — неизменяемая форма прошедшего причастия\n  у правильных глаголов строится по схеме `ge- + основа + -(e)t`: *lernen → **gelernt***, *arbeiten → **gearbeitet***",
+      "title": "Как устроен Perfekt и правильные глаголы",
+      "body": "`Perfekt` — главное разговорное прошедшее время в немецком: его используют в диалогах, сообщениях и письмах. Оно состоит из двух частей и образует знакомую глагольную рамку (`Satzklammer`).\n\n## Две части Perfekt\n• **Вспомогательный глагол (Hilfsverb) на 2-м месте** — `haben` в нужной форме (`habe, hast, hat, haben, habt, haben`)\n  *Lara **hat** gerade Tee **gekocht**.* (Лара только что заварила чай.)\n• **Partizip II в самом конце** — неизменяемая форма прошедшего причастия; у правильных глаголов строится по схеме `ge- + основа + -t`: *lernen → **gelernt***\n• **Основа на -t или -d** — перед `-t` встаёт гласная `e`, иначе два «т» сольются: *arbeiten → **gearbeitet***, *kosten → **gekostet***",
       "table": {
         "caption": "Правильные глаголы в Perfekt (haben + ge-...-(e)t)",
         "headers": [
-          "Инфинитив → Partizip II",
+          "Инфинитив → Perfekt",
           "Перевод и пометки"
         ],
         "rows": [
@@ -309,12 +452,8 @@
         ]
       },
       "tip": {
-        "title": "Когда приставка ge- не добавляется",
-        "text": "Глаголы на `-ieren` никогда не берут `ge-`: `fotografieren → hat fotografiert` (фотографировать), `jonglieren → hat jongliert` (жонглировать), `grillieren → hat grilliert` (жарить на гриле). Также без `ge-` образуется `vergessen → hat vergessen` (забыть)."
-      },
-      "swissNote": {
-        "title": "Переписка по-швейцарски: das E-Mail и tiptop",
-        "text": "• В Швейцарии слово `E-Mail` среднего рода (`das E-Mail`), поэтому пишут: *Hast du **mein E-Mail** gelesen?* (Ты прочитал моё письмо?)\n• Слово **tiptop** — живое швейцарское «отлично, всё в порядке»: *Hier ist alles tiptop.*"
+        "title": "Порядок слов в вопросе и с временем в начале",
+        "text": "В вопросе без W-слова `haben` выходит на 1-е место (*Hast du heute gelernt?* — Ты сегодня учил?). Если предложение начинается со времени, `haben` остаётся на 2-м месте, а подлежащее встаёт сразу после него (*Am Morgen habe ich viel gearbeitet.* — Утром я много работал)."
       },
       "examples": [
         {
@@ -326,8 +465,8 @@
           "ru": "Утром мы поупражнялись в английском и послушали музыку."
         },
         {
-          "de": "Hast du schon einmal Wolken fotografiert?",
-          "ru": "Ты когда-нибудь фотографировал облака?"
+          "de": "Was hast du heute gekocht? — Ich habe Suppe gekocht.",
+          "ru": "Что ты сегодня приготовил? — Я сварил суп."
         }
       ]
     },
@@ -336,12 +475,12 @@
       "variant": "rule",
       "badge": "Сильные глаголы · ge-...-en",
       "title": "Неправильные глаголы в Perfekt с haben",
-      "body": "У сильных (неправильных) глаголов `Partizip II` заканчивается не на `-t`, а на `-en` (`ge-...-en`). При этом гласная внутри корня часто меняется — такие формы лучше запоминать сразу парами.",
+      "body": "У сильных (неправильных) глаголов `Partizip II` заканчивается не на `-t`, а на `-en` (`ge-...-en`). При этом гласная внутри корня часто меняется — проще всего запоминать их группами по смене гласной.",
       "table": {
         "caption": "Сильные глаголы урока с haben",
         "headers": [
-          "Инфинитив → Partizip II",
-          "Перевод и подсказка"
+          "Инфинитив → Perfekt",
+          "Перевод и смена гласной"
         ],
         "rows": [
           [
@@ -391,8 +530,12 @@
         ]
       },
       "tip": {
-        "title": "Две частые ловушки в Partizip II",
-        "text": "• **essen → gegessen**: между `ge-` и `essen` встаёт вторая буква `g` (*Hast du Mittag gegessen?* — Ты пообедал?).\n• **Отделяемая приставка**: частица `ge-` встаёт внутрь, между приставкой и корнем: `mitnehmen → hat mitgenommen` (взять с собой), `einkaufen → hat eingekauft` (сделать покупки)."
+        "title": "Ловушка в глаголе essen",
+        "text": "У `essen` между приставкой `ge-` и корнем встаёт вторая буква `g`, чтобы два «е» не сливались: **gegessen** (*Hast du schon Mittag gegessen?* — Ты уже пообедал?)."
+      },
+      "swissNote": {
+        "title": "Переписка по-швейцарски: das E-Mail и tiptop",
+        "text": "• В Швейцарии слово `E-Mail` среднего рода (`das E-Mail`), поэтому пишут: *Hast du **mein E-Mail** gelesen?* (Ты прочитал моё письмо?)\n• Слово **tiptop** — живое швейцарское «отлично, всё в порядке»: *Hier ist alles tiptop.*"
       },
       "examples": [
         {
@@ -400,8 +543,8 @@
           "ru": "Лили пишет текст. → Лили написала текст."
         },
         {
-          "de": "Am Vormittag hat sie ein Diktat geschrieben und Tee getrunken.",
-          "ru": "До обеда она написала диктант и выпила чай."
+          "de": "Am Vormittag hat Paola ein Diktat geschrieben und Tee getrunken.",
+          "ru": "До обеда Паола написала диктант и выпила чай."
         },
         {
           "de": "Ich weiss es nicht, ich habe Miriam lange nicht getroffen.",
@@ -410,11 +553,56 @@
       ]
     },
     {
+      "id": "ins-07-3c",
+      "variant": "rule",
+      "badge": "Приставки в Partizip II",
+      "title": "Когда ge- встаёт внутрь или исчезает",
+      "body": "Приставка `ge-` не всегда стоит в самом начале `Partizip II`. Есть три частых случая, когда она сдвигается внутрь слова или вообще не добавляется.",
+      "cards": [
+        {
+          "title": "Отделяемые приставки",
+          "badge": "ge- встаёт внутрь",
+          "lines": [
+            "**einkaufen → hat eingekauft**\nделать покупки (*Ich habe Brot eingekauft.* — Я купил хлеб.)",
+            "**mitnehmen → hat mitgenommen**\nвзять с собой (*Wir haben Znüni mitgenommen.* — Мы взяли с собой перекус.)",
+            "**anrufen → hat angerufen**\nпозвонить (*Sie hat Frau Peyer angerufen.* — Она позвонила госпоже Пайер.)"
+          ]
+        },
+        {
+          "title": "Глаголы на -ieren и с ver-",
+          "badge": "без ge-",
+          "lines": [
+            "**fotografieren → hat fotografiert**\nфотографировать (*Hast du Wolken fotografiert?* — Ты фотографировал облака?)",
+            "**grillieren / jonglieren → hat grilliert / jongliert**\nжарить на гриле / жонглировать",
+            "**vergessen → hat vergessen**\nзабыть (*Wir haben die Wanderkarte vergessen.* — Мы забыли карту маршрутов.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Почему ge- исчезает",
+        "text": "В немецком `ge-` никогда не ставят перед безударной приставкой (`ver-`, `be-`) и у заимствованных глаголов с ударным суффиксом `-ieren` — иначе ломается ритм слова. Поэтому `fotografiert` и `vergessen`, без `ge-`."
+      },
+      "examples": [
+        {
+          "de": "Hast du schon einmal Wolken fotografiert?",
+          "ru": "Ты когда-нибудь фотографировал облака?"
+        },
+        {
+          "de": "Wir haben die Wanderkarte nämlich zu Hause vergessen.",
+          "ru": "Дело в том, что мы забыли карту маршрутов дома."
+        },
+        {
+          "de": "Am Samstag haben wir im Supermarkt eingekauft und im Garten grilliert.",
+          "ru": "В субботу мы закупились в супермаркете и пожарили на гриле в саду."
+        }
+      ]
+    },
+    {
       "id": "ins-07-4a",
       "variant": "rule",
       "badge": "Perfekt · глагол sein",
       "title": "Когда в Perfekt нужен глагол sein",
-      "body": "Большинство глаголов в `Perfekt` берут `haben`. Но если глагол обозначает **движение из точки А в точку Б** (смену места), на 2-м месте вместо `haben` стоит вспомогательный глагол `sein` (`bin, bist, ist, sind, seid, sind`).",
+      "body": "Большинство глаголов в `Perfekt` берут `haben`. Но если глагол обозначает **движение из точки А в точку Б** (смену места), на 2-м месте вместо `haben` стоит вспомогательный глагол `sein` (`ich bin`, `du bist`, `er / es / sie ist`, `wir sind`, `ihr seid`, `sie / Sie sind`).",
       "table": {
         "caption": "Глаголы движения с sein",
         "headers": [
@@ -458,11 +646,11 @@
       },
       "tip": {
         "title": "Окончание -t и отделяемые приставки с sein",
-        "text": "• Глагол `wandern` правильный и оканчивается на `-t` (`gewandert`), но всё равно берёт `sein`, потому что обозначает движение: *Heute sind wir 20 Kilometer gewandert.*\n• У глаголов с отделяемыми приставками `ge-` встаёт внутрь: `abgefahren`, `zurückgekommen`, `mitgekommen`."
+        "text": "• Глагол `wandern` правильный и оканчивается на `-t` (`gewandert`), но всё равно берёт `sein`, потому что обозначает движение: *Heute sind wir 20 Kilometer gewandert.*\n• У глаголов с отделяемыми приставками `ge-` встаёт внутрь: `abgefahren`, `zurückgekommen`, `mitgekommen`."
       },
       "swissNote": {
         "title": "Швейцарские маршруты в рассказах о прошлом",
-        "text": "В заданиях и открытках урока встречаются реальные маршруты Швейцарии: гора **die Rigi** (*Bist du schon einmal auf die Rigi gegangen?*), кантон **das Wallis** и город **Brig** (*Wir sind im Wallis 20 Kilometer gewandert*), солнечный **Locarno** и столица **Bern**."
+        "text": "В рассказах и открытках урока встречаются реальные места Швейцарии: гора **die Rigi** (*Bist du schon einmal auf die Rigi gegangen?*), кантон **das Wallis** и город **Brig** (*Wir sind im Wallis 20 Kilometer gewandert*), солнечный **Locarno** и столица **Bern**."
       },
       "examples": [
         {
@@ -484,7 +672,7 @@
       "variant": "rule",
       "badge": "haben vs sein",
       "title": "Как выбирать между haben и sein в одном рассказе",
-      "body": "В одном рассказе о выходных `haben` и `sein` постоянно чередуются. Задавай себе простой вопрос: человек переместился в другое место (`sein`) или делал что-то на месте / с предметом (`haben`)?",
+      "body": "В одном рассказе о выходных `haben` и `sein` постоянно чередуются. Проверяй себя одним вопросом: человек переместился в другое место (`sein`) или делал что-то на месте либо с предметом (`haben`)?",
       "cards": [
         {
           "title": "Perfekt с haben",
@@ -509,7 +697,7 @@
       ],
       "tip": {
         "title": "Вопрос об опыте: schon einmal",
-        "text": "Чтобы спросить «Ты когда-нибудь уже …?», ставят `Bist du / Hast du schon einmal …?`: *Bist du schon einmal 100 Kilometer Velo gefahren?* (Ты когда-нибудь проезжал 100 километров на велосипеде?) · *Hast du schon einmal am Wochenende gearbeitet?* (Ты когда-нибудь работал по выходным?)"
+        "text": "Чтобы спросить «Ты когда-нибудь уже …?», ставят `Bist du / Hast du schon einmal …?`: *Bist du schon einmal 100 Kilometer Velo gefahren?* (Ты когда-нибудь проезжал 100 километров на велосипеде?) · *Hast du schon einmal am Wochenende gearbeitet?* (Ты когда-нибудь работал по выходным?)"
       },
       "examples": [
         {
@@ -529,13 +717,13 @@
     {
       "id": "ins-07-5a",
       "variant": "swiss",
-      "badge": "Школа и работа · Болезнь",
+      "badge": "Звонок о болезни",
       "title": "Как сообщить о болезни в школу, на курс и на работу",
-      "body": "Если ребёнок заболел и не идёт в школу или ты не можешь прийти на курс немецкого либо в офис, сообщение строится по короткой схеме: представиться → назвать причину → сказать, когда вернёшься.",
+      "body": "Если ребёнок заболел и не идёт в школу или ты пропускаешь курс немецкого либо работу, звонок строят по короткой схеме из трёх шагов: представиться → назвать причину → сказать, когда вернёшься.",
       "cards": [
         {
-          "title": "Звонок в школу, на курс или в офис",
-          "badge": "По телефону",
+          "title": "Что говоришь ты",
+          "badge": "Звонок в школу / на курс / в офис",
           "lines": [
             "**Guten Morgen, Frau Rohr. Hier ist Schariati.**\nДоброе утро, госпожа Рор. Это Шариати.",
             "**Mein Sohn geht in die Klasse 4a. Er ist krank.**\nМой сын учится в классе 4a. Он болеет.",
@@ -544,8 +732,8 @@
           ]
         },
         {
-          "title": "Реакция собеседника и прощание",
-          "badge": "Ответ",
+          "title": "Ответ собеседника и прощание",
+          "badge": "Реакция",
           "lines": [
             "**Oh, das tut mir leid. Ich sage es der Lehrerin / dem Lehrer.**\nОй, как жаль. Я передам учительнице / учителю.",
             "**Sind Sie schon zum Arzt gegangen? — Nein, ich gehe jetzt gleich.**\nВы уже сходили к врачу? — Нет, иду прямо сейчас.",
@@ -554,12 +742,58 @@
         }
       ],
       "tip": {
-        "title": "Обращение в письме: Liebe или Lieber",
-        "text": "Перед женским именем, `Frau` или множественным числом (`Eltern`) стоит окончание `-e`: *Liebe Frau Koch*, *Liebe Sonja*, *Liebe Eltern*. Перед мужским именем или `Herr` — окончание `-er`: *Lieber Herr Ammann*, *Lieber Thomas*."
+        "title": "По телефону — только Auf Wiederhören",
+        "text": "В конце телефонного разговора прощаются через **Auf Wiederhören** («до нового созвона»), а не `Auf Wiedersehen` — собеседника ты слышишь, а не видишь."
+      },
+      "examples": [
+        {
+          "de": "Guten Morgen, hier ist Linda Veit. Mein Sohn Tobias ist krank und kann heute nicht in die Schule kommen.",
+          "ru": "Доброе утро, это Линда Файт. Мой сын Тобиас болеет и не может сегодня прийти в школу."
+        },
+        {
+          "de": "Oh, das tut mir leid. Ich sage es Frau Beck. Gute Besserung!",
+          "ru": "Ой, как жаль. Я передам госпоже Бек. Выздоравливайте!"
+        },
+        {
+          "de": "Ich kann heute leider nicht ins Büro kommen. Ich bin krank.",
+          "ru": "Я, к сожалению, не могу сегодня прийти в офис. Я болею."
+        }
+      ]
+    },
+    {
+      "id": "ins-07-5b",
+      "variant": "swiss",
+      "badge": "Школьное письмо · Швейцария",
+      "title": "Как написать письмо в школу или на курс",
+      "body": "Письмо учителю или на курс состоит из четырёх коротких блоков: обращение, причина пропуска, дата возвращения и подпись. В обращении окончание `lieb-` зависит от того, кому ты пишешь: перед женщиной и во множественном числе `-e` (`Liebe Frau Koch`, `Liebe Eltern`), перед мужчиной `-er` (`Lieber Herr Ammann`).",
+      "table": {
+        "caption": "Структура школьного письма и ключевые слова",
+        "headers": [
+          "Часть письма",
+          "Шаблон и перевод"
+        ],
+        "rows": [
+          [
+            "Обращение",
+            "**Liebe Frau Koch** / **Lieber Herr Ammann** / **Liebe Eltern**\n*Уважаемая госпожа Кох / Уважаемый господин Амманн / Уважаемые родители*"
+          ],
+          [
+            "Кто и причина",
+            "**Mein Sohn geht in die Klasse 4a. Er ist krank.**\n*Мой сын учится в классе 4a. Он болеет.*"
+          ],
+          [
+            "Пропуск и возврат",
+            "**Er kann heute nicht zum Unterricht / auf die Schulreise mitkommen.**\n*Он не может сегодня прийти на уроки / поехать на школьную экскурсию.*"
+          ],
+          [
+            "Подпись",
+            "**Freundliche Grüsse** / **Viele Grüsse**\n*С дружеским приветом*"
+          ]
+        ]
       },
       "swissNote": {
-        "title": "Швейцарское школьное письмо и термины",
-        "text": "• **Оформление письма**: после обращения (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) в Швейцарии запятую не ставят и начинают следующий абзац с заглавной; после подписи `Freundliche Grüsse` (через `ss`) нет ни запятой, ни `!`.\n• **Школьные слова**: `die Primarschule` (начальная школа), `die Sekundarschule` (средняя ступень после начальной), `die Schulreise` (школьная экскурсия, напр. *auf den Uetliberg*), `das Zugbillett` (билет на поезд), цены с точкой (`Fr. 8.60`)."
+        "title": "Швейцарское оформление письма и школьные термины",
+        "text": "• **Пунктуация**: после обращения (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) в Швейцарии запятую не ставят и начинают следующий абзац с заглавной; после `Freundliche Grüsse` (через `ss`) нет ни запятой, ни `!`.\n• **Школьные слова**: `die Primarschule` (начальная школа), `die Sekundarschule` (средняя ступень после начальной), `die Schulreise` (школьная экскурсия), `das Zugbillett` (билет на поезд), цены с точкой (`Fr. 8.60`)."
       },
       "examples": [
         {
@@ -577,15 +811,15 @@
       ]
     },
     {
-      "id": "ins-07-5b",
+      "id": "ins-07-5c",
       "variant": "swiss",
-      "badge": "Швейцария · Школа и диалект",
-      "title": "Швейцарское расписание, перекусы и слова диалекта",
-      "body": "В швейцарском детском саду, школе и объявлениях для семей регулярно встречаются слова из швейцарского диалекта и особые сокращения предметов в расписании (*der Stundenplan*).",
+      "badge": "Швейцария · Диалект и школа",
+      "title": "Швейцарские перекусы, диалект и расписание",
+      "body": "В детском саду, школе и объявлениях для семей в Швейцарии постоянно встречаются диалектные слова и короткие коды предметов в расписании (*der Stundenplan*).\n\n## Коды предметов в школьном расписании\n• **MU / NT** — человек / природа и окружающий мир (*Mensch / Natur und Umwelt*)\n• **HA · AH · RK** — рукоделие · помощь с уроками · религия и культура (*Handarbeit · Aufgabenhilfe · Religion und Kultur*)\n• **TU · Hh · TSR · Gg** — физкультура · домоводство · слепая печать · география (*Turnen · Haushaltskunde · Tastaturschreiben · Geografie*)",
       "table": {
-        "caption": "Слова диалекта, школьного расписания и кружков",
+        "caption": "Слова диалекта, школы и кружков",
         "headers": [
-          "Слово или код",
+          "Слово",
           "Значение"
         ],
         "rows": [
@@ -610,18 +844,6 @@
             "завтрак · обед · ужин"
           ],
           [
-            "**MU / NT**",
-            "человек / природа и окружающий мир\n*(Mensch / Natur und Umwelt)*"
-          ],
-          [
-            "**HA · AH · RK**",
-            "рукоделие · помощь с уроками · религия и культура\n*(Handarbeit · Aufgabenhilfe · Religion und Kultur)*"
-          ],
-          [
-            "**TU · Hh · TSR · Gg**",
-            "физкультура · домоводство · слепая печать · география\n*(Turnen · Haushaltskunde · Tastaturschreiben · Geografie)*"
-          ],
-          [
             "**die Nachhilfe / das Inserat**",
             "репетиторство / объявление"
           ],
@@ -632,8 +854,8 @@
         ]
       },
       "swissNote": {
-        "title": "Znüni, Zvieri и перекусы в школе",
-        "text": "• **das Znüni** (от *nün* — девять) — лёгкий утренний перекус в школе около 9 утра: *Brötli* (булочка), *Gipfeli* (круассан), *Öpfel* или *Rüebli*.\n• **das Zvieri** (от *vier* — четыре) — полдник около 16 часов: банан, кусок пирога.\n• В швейцарском стандартном немецком завтрак и ужин также называют `das Morgenessen` и `das Nachtessen`."
+        "title": "Znüni, Zvieri и приёмы пищи",
+        "text": "• **das Znüni** (от *nün* — девять) — лёгкий утренний перекус в школе около 9 утра: *Brötli* (булочка), *Gipfeli* (круассан), *Öpfel* или *Rüebli*.\n• **das Zvieri** (от *vier* — четыре) — полдник около 16 часов: банан, кусок пирога.\n• В швейцарском стандартном немецком завтрак и ужин также называют `das Morgenessen` и `das Nachtessen`."
       },
       "examples": [
         {
@@ -655,7 +877,7 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Пять частых ошибок перед проверкой",
-      "body": "Короткая проверка пяти мест, где чаще всего теряют точность.\n\n## На что смотреть\n• **Окончания können и wollen в ich и er/es/sie**\n  у `ich` и `er/es/sie` нет окончания и меняется гласная: *ich / er kann*, *ich / er will* (а у `wir / sie`: *können, wollen*)\n• **Глагольная рамка (Satzklammer)**\n  модальный или вспомогательный глагол стоит на 2-м месте, а `Infinitiv` или `Partizip II` строго в конце (*Wir wollen Velo fahren*, *Ich habe viel gelernt*)\n• **Выбор haben или sein в Perfekt**\n  движение из точки А в точку Б берёт `sein` (*bin gegangen, ist gefahren, seid gekommen, sind gewandert*), остальные действия берут `haben` (*habe gegessen, hat geschrieben*)\n• **Особые формы Partizip II**\n  `essen → gegessen`, `schreiben → geschrieben`, `sprechen → gesprochen`, `trinken → getrunken`, `treffen → getroffen`, `arbeiten → gearbeitet`, `fotografieren → fotografiert` (без `ge-`), `mitnehmen → mitgenommen` (`ge-` внутри)\n• **Отказ, звонок о болезни и швейцарское письмо**\n  мягко `möchte`, твёрдо `wollen`; прощание по телефону — `Auf Wiederhören`; после обращения и `Freundliche Grüsse` в Швейцарии запятую не ставят",
+      "body": "Короткая проверка пяти мест, где чаще всего теряют точность.\n\n## На что смотреть\n• **Окончания können и wollen в ich и er/es/sie**\n  у `ich` и `er/es/sie` нет окончания и меняется гласная: *ich / er kann*, *ich / er will* (а у `wir / sie`: *können, wollen*)\n• **Глагольная рамка (Satzklammer)**\n  модальный или вспомогательный глагол стоит на 2-м месте, а `Infinitiv` или `Partizip II` строго в конце (*Wir wollen Velo fahren*, *Ich habe viel gelernt*)\n• **Выбор haben или sein в Perfekt**\n  движение из точки А в точку Б берёт `sein` (*bin gegangen, ist gefahren, seid gekommen, sind gewandert*), остальные действия берут `haben` (*habe gegessen, hat geschrieben*)\n• **Особые формы Partizip II**\n  `essen → gegessen`, `schreiben → geschrieben`, `sprechen → gesprochen`, `trinken → getrunken`, `treffen → getroffen`, `arbeiten → gearbeitet`, `fotografieren → fotografiert` (без `ge-`), `mitnehmen → mitgenommen` (`ge-` внутри)\n• **Отказ, звонок о болезни и швейцарское письмо**\n  мягко `möchte`, твёрдо `wollen`; прощание по телефону — `Auf Wiederhören`; после обращения и `Freundliche Grüsse` в Швейцарии запятую не ставят",
       "swissNote": {
         "title": "Швейцарские маркеры урока",
         "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff` · всегда `ss` вместо `ß` (`Fussball`, `Strasse`, `Freundliche Grüsse`)."
@@ -725,7 +947,7 @@
       "badge": "Урок 1",
       "title": "Модальный глагол können и хобби",
       "subtitle": "Спряжение können, глагольная рамка, оценки умений и фонетика sch / st / sp",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -736,20 +958,28 @@
           "exerciseId": "l07-s1-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l07-s1-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-07-1b"
         },
         {
           "kind": "exercise",
-          "exerciseId": "l07-s1-03"
+          "exerciseId": "l07-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1c"
         },
         {
           "kind": "exercise",
           "exerciseId": "l07-s1-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-1d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s1-03"
         }
       ]
     },
@@ -759,7 +989,7 @@
       "badge": "Урок 2",
       "title": "Модальный глагол wollen и планы",
       "subtitle": "Формы wollen, разница с möchte, учёба на курсе и предложения Wollen wir …?",
-      "minutes": 5,
+      "minutes": 6,
       "items": [
         {
           "kind": "insight",
@@ -770,12 +1000,16 @@
           "exerciseId": "l07-s2-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-07-2b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l07-s2-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-07-2b"
+          "insightId": "ins-07-2c"
         },
         {
           "kind": "exercise",
@@ -792,8 +1026,8 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Прошедшее время Perfekt с haben",
-      "subtitle": "Рамка с haben, правильные ge-...-(e)t, сильные ge-...-en и глаголы на -ieren",
-      "minutes": 6,
+      "subtitle": "Рамка с haben, правильные ge-...-(e)t, сильные ge-...-en и приставки в Partizip II",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -814,6 +1048,10 @@
         {
           "kind": "exercise",
           "exerciseId": "l07-s3-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-3c"
         },
         {
           "kind": "exercise",
@@ -861,15 +1099,11 @@
       "badge": "Урок 5",
       "title": "Школа в Швейцарии, отгулы и диалект",
       "subtitle": "Звонки и письма о болезни, Schulreise, Znüni, расписание и диалектные слова",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-07-5a"
-        },
-        {
-          "kind": "exercise",
-          "exerciseId": "l07-s5-01"
         },
         {
           "kind": "exercise",
@@ -881,11 +1115,19 @@
         },
         {
           "kind": "exercise",
-          "exerciseId": "l07-s5-03"
+          "exerciseId": "l07-s5-01"
         },
         {
           "kind": "exercise",
           "exerciseId": "l07-s5-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-07-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l07-s5-03"
         }
       ]
     },

@@ -4,57 +4,104 @@
     {
       "id": "ins-10-1a",
       "variant": "rule",
-      "badge": "Части тела и wehtun",
-      "title": "Как сказать, что и где болит",
-      "body": "В кабинете врача или в аптеке достаточно двух моделей: глагол `wehtun` («болеть») для конкретной части тела и `haben` для симптомов.\n\n## Отделяемый глагол wehtun\n• **Приставка weh уходит в конец** — `wehtun` — отделяемый глагол (*trennbares Verb*): изменяемая часть `tut / tun` стоит на 2-м месте, а `weh` в самом конце\n  *Mein Auge **tut weh**.* (У меня болит глаз.)\n• **Единственное и множественное число** — для одной части тела `tut weh`, для двух и больше `tun weh`\n  *Mein Fuss **tut weh**.* (У меня болит нога.) · *Meine Ohren **tun weh**.* (У меня болят уши.)\n• **Симптомы с глаголом haben** — артикль обычно не нужен\n  *Ich **habe** Fieber / Husten / Schnupfen / Halsschmerzen.* (У меня температура / кашель / насморк / болит горло.)",
+      "badge": "Части тела",
+      "title": "Части тела: 16 слов с артиклями",
+      "body": "Названия частей тела лучше учить сразу с артиклем (`der / die / das`) и множественным числом. От рода зависит окончание в `mein / meine`, `sein / seine`, `ihr / ihre`, а от числа — форма глагола `tut weh` или `tun weh`.",
+      "cards": [
+        {
+          "title": "Голова и шея",
+          "badge": "8 слов",
+          "lines": [
+            "**der Kopf**, ¨-e — голова",
+            "**das Haar**, -e — волос (мн. ч. волосы)",
+            "**das Auge**, -n — глаз",
+            "**das Ohr**, -en — ухо",
+            "**die Nase**, -n — нос",
+            "**der Mund**, ¨-er — рот",
+            "**der Zahn**, ¨-e — зуб",
+            "**der Hals**, ¨-e — горло, шея"
+          ]
+        },
+        {
+          "title": "Тело, руки и ноги",
+          "badge": "8 слов",
+          "lines": [
+            "**die Brust**, ¨-e — грудь",
+            "**der Bauch**, ¨-e — живот",
+            "**der Rücken**, - — спина",
+            "**der Arm**, -e — рука (от плеча)",
+            "**die Hand**, ¨-e — кисть руки",
+            "**der Finger**, - — палец",
+            "**das Bein**, -e — нога (целиком)",
+            "**der Fuss**, ¨-e — стопа"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Рука и нога по-немецки",
+        "text": "В русском «рука» и «нога» обозначают конечность целиком, а в немецком их разделяют: **der Arm** — рука от плеча, **die Hand** — кисть; **das Bein** — нога целиком, **der Fuss** — стопа."
+      },
+      "swissNote": {
+        "title": "Больница и написание в Швейцарии",
+        "text": "• **der Fuss / die Füsse** — пишется через `ss`, а не `ß`.\n• **das Spital** (`die Spitäler`) — больница *(в Германии das Krankenhaus)*: *Die Frauen gehen ins Spital.*\n• **die Notfallstation** (`-en`) — приёмное отделение скорой помощи в больнице *(в Германии чаще Notaufnahme)*."
+      },
+      "examples": [
+        {
+          "de": "Ioannas Haare sind braun und ihre Augen sind blau.",
+          "ru": "У Иоанны каштановые волосы и голубые глаза."
+        },
+        {
+          "de": "Die Frauen gehen ins Spital auf die Notfallstation.",
+          "ru": "Женщины идут в больницу в отделение скорой помощи."
+        },
+        {
+          "de": "Mein linker Fuss ist dick und meine Hand tut weh.",
+          "ru": "Моя левая стопа распухла, и у меня болит кисть."
+        }
+      ]
+    },
+    {
+      "id": "ins-10-1b",
+      "variant": "rule",
+      "badge": "Боль и симптомы",
+      "title": "Как сказать, что болит: wehtun и haben",
+      "body": "У врача или в аптеке достаточно двух моделей: глагол `wehtun` («болеть») для конкретной части тела и `haben` для симптомов.\n\n## Отделяемый глагол wehtun\n• **Приставка weh уходит в конец** — `wehtun` — отделяемый глагол (*trennbares Verb*): изменяемая часть `tut / tun` стоит на 2-м месте, а `weh` замыкает фразу\n  *Mein Auge **tut weh**.* (У меня болит глаз.)\n• **Единственное и множественное число** — одна часть тела → `tut weh`, две и больше → `tun weh`\n  *Mein Fuss **tut weh**.* (У меня болит нога.) · *Meine Ohren **tun weh**.* (У меня болят уши.)\n• **Прошедшее время (Perfekt)** — с `haben` и формой `wehgetan`\n  *Mein Bein **hat wehgetan**.* (У меня болела нога.)\n\n## Симптомы с глаголом haben\n• **Без артикля** — температуру, кашель, насморк и виды боли называют прямо после `haben`: `Fieber`, `Husten`, `Schnupfen`, `Schmerzen`, `Halsschmerzen`, `Kopfschmerzen`, `Bauchschmerzen`",
       "table": {
-        "caption": "Части тела (Körperteile)",
+        "caption": "Главные жалобы и реакции",
         "headers": [
-          "Слово и мн. ч.",
+          "Фраза по-немецки",
           "Перевод"
         ],
         "rows": [
           [
-            "**der Kopf**, ¨-e\n**das Haar**, -e",
-            "голова\nволос (мн. ч. волосы)"
+            "**Wo haben Sie denn Schmerzen?**",
+            "Где у Вас болит?"
           ],
           [
-            "**das Auge**, -n\n**das Ohr**, -en",
-            "глаз\nухо"
+            "**Mein Kopf tut weh.**",
+            "У меня болит голова."
           ],
           [
-            "**die Nase**, -n\n**der Mund**, ¨-er",
-            "нос\nрот"
+            "**Meine Zähne tun weh.**",
+            "У меня болят зубы."
           ],
           [
-            "**der Zahn**, ¨-e\n**der Hals**, ¨-e",
-            "зуб\nгорло, шея"
+            "**Ich habe Fieber / Husten / Schnupfen.**",
+            "У меня температура / кашель / насморк."
           ],
           [
-            "**die Brust**, ¨-e\n**der Bauch**, ¨-e",
-            "грудь\nживот"
+            "**Robert hat Halsschmerzen.**",
+            "У Роберта болит горло."
           ],
           [
-            "**der Rücken**, -\n**der Arm**, -e",
-            "спина\nрука (от плеча)"
-          ],
-          [
-            "**die Hand**, ¨-e\n**der Finger**, -",
-            "кисть руки\nпалец"
-          ],
-          [
-            "**das Bein**, -e\n**der Fuss**, ¨-e",
-            "нога (целиком)\nстопа"
+            "**Es ist nicht schlimm.**",
+            "Ничего страшного."
           ]
         ]
       },
       "tip": {
         "title": "Пожелать выздоровления",
-        "text": "В ответ на жалобу говорят **Gute Besserung!** (Выздоравливай! / Скорейшего выздоровления!) или успокаивают фразой **Es ist nicht schlimm.** (Ничего страшного.). В прошедшем времени (*Perfekt*) у `wehtun` форма **hat wehgetan**: *Mein Bein hat wehgetan.* (У меня болела нога.)"
-      },
-      "swissNote": {
-        "title": "Больница и написание в Швейцарии",
-        "text": "• **das Spital** (`die Spitäler`) — больница *(в Германии das Krankenhaus)*: *Die Frauen gehen ins Spital.*\n• **die Notfallstation** (`-en`) — отделение скорой помощи в больнице *(в Германии чаще Notaufnahme)*.\n• **der Fuss / die Füsse** — пишется через `ss`, а не `ß`."
+        "text": "В ответ на жалобу говорят **Oh je! Gute Besserung!** (Ох! Скорейшего выздоровления!). Врач часто успокаивает фразой **Es ist nicht schlimm.** (Ничего страшного.)."
       },
       "examples": [
         {
@@ -72,11 +119,11 @@
       ]
     },
     {
-      "id": "ins-10-1b",
+      "id": "ins-10-1c",
       "variant": "rule",
-      "badge": "Притяжательные · sein и ihr",
+      "badge": "Possessivartikel · sein и ihr",
       "title": "Чья рука болит: sein и ihr",
-      "body": "Чтобы сказать «его рука» или «её голова», нужен притяжательный артикль (*Possessivartikel* — слово вроде «мой / его / её», которое стоит вместо `der / die / das` и сразу показывает владельца и род слова).\n\n## Два шага, чтобы выбрать форму\n• **Основа зависит от владельца** — мужчина или средний род (`er / es`) → `sein-`, женщина (`sie`) → `ihr-`\n• **Окончание зависит от самого слова** — перед `der` и `das` окончания нет (`sein Kopf`, `ihr Bein`), перед `die` и множественным числом добавляется `-e` (`seine Hand`, `ihre Ohren`)",
+      "body": "Чтобы сказать «его рука» или «её голова», нужен притяжательный артикль (*Possessivartikel* — слово вроде «мой / его / её», которое стоит вместо `der / die / das` и сразу показывает владельца и род слова).\n\n## Два шага, чтобы выбрать форму\n• **Основа зависит от владельца** — мужчина или средний род (`er / es`) → `sein-`, женщина (`sie`) → `ihr-`\n• **Окончание зависит от самого слова** — точно как у артикля `ein / eine`: перед `der` и `das` окончания нет (`sein Kopf`, `ihr Bein`), перед `die` и множественным числом добавляется `-e` (`seine Hand`, `ihre Ohren`)",
       "cards": [
         {
           "title": "Simon (он → sein / seine)",
@@ -98,8 +145,8 @@
         }
       ],
       "tip": {
-        "title": "Частая ловушка после русского",
-        "text": "В русском слова «его» и «её» не меняются, а в немецком получают `-e` перед женским родом и множественным числом. Поэтому про мужчину говорят **seine** Hand (`die Hand`), а про женщину — **ihr** Kopf (`der Kopf`)."
+        "title": "Почему про мужчину говорят seine, а про женщину — ihr",
+        "text": "В русском «его» и «её» не меняются, а в немецком окончание `-e` зависит только от рода предмета, а не от пола человека. Поэтому про мужчину говорят **seine** Hand (`die Hand`), а про женщину — **ihr** Kopf (`der Kopf`)."
       },
       "examples": [
         {
@@ -119,9 +166,9 @@
     {
       "id": "ins-10-2a",
       "variant": "rule",
-      "badge": "Possessivartikel · мн. число",
-      "title": "Наш, ваш и их: unser, euer, ihr",
-      "body": "Для владельцев во множественном числе работает то же правило двух шагов: основа по владельцу (`wir → unser`, `ihr → euer`, `sie → ihr`, `Sie → Ihr`), окончание `-e` перед `die` и множественным числом.\n\n## Особенность слова euer\n• **Без окончания** — `euer Termin` (ваш приём), `euer Lied` (ваша песня)\n• **С окончанием -e среднее e выпадает** — `eure Mutter` (ваша мама), `eure Augen` (ваши глаза), а не *euere*",
+      "badge": "Possessivartikel · Nominativ",
+      "title": "Наш, ваш, их и Ваш: unser, euer, ihr, Ihr",
+      "body": "Для владельцев во множественном числе работает то же правило двух шагов: основу выбираем по владельцу (`wir → unser`, `ihr → euer`, `sie → ihr`, `Sie → Ihr`), а окончание `-e` добавляем перед `die` и множественным числом.\n\n## Особенность слова euer\n• **Без окончания** — перед `der` и `das` пишется полностью: `euer Termin` (ваш приём), `euer Lied` (ваша песня)\n• **С окончанием -e среднее e выпадает** — вместо *euere* всегда пишется `eure`: `eure Mutter` (ваша мама), `eure Augen` (ваши глаза)",
       "table": {
         "caption": "Все притяжательные артикли в Nominativ",
         "headers": [
@@ -200,37 +247,34 @@
       "variant": "rule",
       "badge": "Possessivartikel · Akkusativ",
       "title": "Кого? Что? Окончание -en в мужском роде",
-      "body": "После глаголов действия (`haben`, `sehen`, `fragen`, `treffen`, `suchen`, `eintragen`) предмет или человек стоит в винительном падеже (*Akkusativ* — отвечает на вопрос «кого? что?»).\n\n## Что меняется в Akkusativ\n• **Только мужской род в единственном числе (der)** — притяжательный артикль получает окончание `-en`: `meinen`, `deinen`, `seinen`, `ihren`, `unseren`, `euren`, `Ihren`\n• **Средний, женский род и множественное число** — остаются точно такими же, как в Nominativ (`euer Auto`, `Ihre Telefonnummer`, `eure Hausaufgaben`)",
+      "body": "В предложении важно различать две роли: кто действует (*Nominativ* — «кто? что?»: *Unser Hund ist im Garten*) и на кого направлено действие (*Akkusativ* — «кого? что?»: *Hast du unseren Hund gesehen?*). После глаголов `haben`, `sehen`, `treffen`, `kennen`, `besuchen`, `fragen`, `suchen`, `eintragen` предмет или человек стоит в `Akkusativ`.\n\n## Что меняется в Akkusativ\n• **Только мужской род единственного числа (der)** — артикль получает окончание `-en` (как `ein → einen`): `meinen`, `deinen`, `seinen`, `ihren`, `unseren`, `euren`, `Ihren`\n• **Средний, женский род и множественное число** — остаются точно такими же, как в `Nominativ` (`euer Auto`, `Ihre Adresse`, `eure Hausaufgaben`)",
       "table": {
         "caption": "Nominativ и Akkusativ у Possessivartikel",
         "headers": [
-          "Род и падеж",
-          "Пример и перевод"
+          "Род",
+          "Nominativ (кто?)",
+          "Akkusativ (кого? что?)"
         ],
         "rows": [
           [
-            "der · Akkusativ\n*(меняется на -en)*",
-            "Hast du **unseren** Hund gesehen?\n*Ты видел нашу собаку?*"
+            "**der** *(меняется)*",
+            "unser Hund\neuer Lehrer",
+            "**unseren** Hund *(видеть собаку)*\n**euren** Lehrer *(знать учителя)*"
           ],
           [
-            "der · Akkusativ\n*(euer → euren)*",
-            "Ich habe **euren** Lehrer getroffen.\n*Я встретил вашего учителя.*"
+            "**das** *(без изменений)*",
+            "euer Auto",
+            "**euer** Auto *(взять машину)*"
           ],
           [
-            "der · Akkusativ\n*(вежливо Sie)*",
-            "Tragen Sie bitte **Ihren** Namen ein.\n*Впишите, пожалуйста, Вашу фамилию.*"
+            "**die** *(без изменений)*",
+            "ihre Nummer",
+            "**ihre** Nummer *(иметь номер)*"
           ],
           [
-            "das · без изменений",
-            "Kann ich **euer** Auto haben?\n*Могу я взять вашу машину?*"
-          ],
-          [
-            "die · без изменений",
-            "Hast du **ihre** Telefonnummer?\n*У тебя есть их номер телефона?*"
-          ],
-          [
-            "die (Pl.) · без изменений",
-            "Habt ihr **eure** Hausaufgaben gemacht?\n*Вы сделали домашние задания?*"
+            "**die (Pl.)** *(без изменений)*",
+            "eure Aufgaben",
+            "**eure** Aufgaben *(сделать задания)*"
           ]
         ]
       },
@@ -262,7 +306,7 @@
       "variant": "rule",
       "badge": "Модальный глагол sollen",
       "title": "Советы и указания врача: sollen",
-      "body": "`sollen` — модальный глагол (*Modalverb*), которым передают чужой совет, назначение врача или спрашивают, как лучше поступить («мне следует / врач сказал, что я должен»).\n\n## Как работает sollen в предложении\n• **Без смены гласной** — в отличие от `müssen` или `dürfen`, корень `soll-` не меняется ни в одном лице\n• **Глагольная рамка (Satzklammer)** — `sollen` стоит на 2-м месте и меняется по лицам, а второй глагол в начальной форме (*Infinitiv*, как в словаре) уходит в самый конец\n  *Der Doktor sagt, ich **soll** das Auge **kühlen**.* (Доктор говорит, мне нужно охлаждать глаз.)",
+      "body": "`sollen` — модальный глагол (*Modalverb*), которым передают чужой совет, назначение врача или спрашивают, как лучше поступить («мне следует / врач сказал, что мне нужно»).\n\n## Как работает sollen в предложении\n• **Без смены гласной** — в отличие от `müssen` или `dürfen`, корень `soll-` не меняется ни в одном лице\n• **Глагольная рамка (Satzklammer)** — `sollen` стоит на 2-м месте и меняется по лицам, а второй глагол в начальной форме (*Infinitiv*, как в словаре) уходит в самый конец\n  *Der Doktor sagt, ich **soll** das Auge **kühlen**.* (Доктор говорит, мне нужно охлаждать глаз.)",
       "table": {
         "caption": "Спряжение глагола sollen",
         "headers": [
@@ -274,7 +318,7 @@
           [
             "ich *(я)*",
             "**soll**",
-            "Ich **soll** Schmerztabletten nehmen.\n*Мне нужно принимать обезболивающие.*"
+            "Ich **soll** Tabletten nehmen.\n*Мне нужно принимать таблетки.*"
           ],
           [
             "du *(ты)*",
@@ -299,7 +343,7 @@
           [
             "sie / Sie",
             "**sollen**",
-            "Sie **sollen** im Wartebereich warten.\n*Вам нужно подождать в зоне ожидания.*"
+            "Sie **sollen** hier warten.\n*Вам нужно подождать здесь.*"
           ]
         ]
       },
@@ -324,36 +368,48 @@
     },
     {
       "id": "ins-10-3b",
-      "variant": "tip",
-      "badge": "Аптека и инструкция",
-      "title": "Пять модальных глаголов и инструкция к лекарству",
-      "body": "В кабинете врача и в аптеке рядом работают все пять модальных глаголов (*Modalverben*), а на коробке с таблетками лежит листок-вкладыш (*die Packungsbeilage*) с чёткими правилами приёма.\n\n## На что смотреть в Packungsbeilage\n• **Показания** — от чего помогает средство (`bei Halsschmerzen, Heiserkeit und Husten` — при боли в горле, охриплости и кашле)\n• **Ограничения** — кому принимать нельзя (`Bluthochdruck` — высокое давление, `schwanger` — беременность, `ein Baby stillen` — кормление грудью, `Kinder unter 12\u00A0Jahren` — дети до 12\u00A0лет)\n• **Доза и срок** — `Einzeldosis` (разовая доза), `Tagesgesamtdosis` (суточная доза), `alle 2\u00A0Stunden` (каждые 2\u00A0часа), `maximal 3\u00A0Tage` (максимум 3\u00A0дня)\n• **Побочные эффекты (Nebenwirkungen)** — при аллергии на коже, температуре (`Fieber`) или нехватке воздуха (`Atemnot`) приём прекращают и идут к врачу",
-      "cards": [
-        {
-          "title": "Пять модальных глаголов в контрасте",
-          "badge": "Смысл",
-          "lines": [
-            "**sollen** (совет, указание врача)\nEr **soll** eine Salbe verwenden. — Ему следует пользоваться мазью.",
-            "**müssen** (строгая необходимость)\nSie **müssen** das Handy ausschalten. — Вам нужно выключить телефон.",
-            "**dürfen** (разрешение / с `nicht` — запрет)\nEr **darf** leider nicht Fussball spielen. — Ему, к сожалению, нельзя играть в футбол.",
-            "**können** (возможность / умение)\nIch **kann** leider nicht mitkommen. — Я, к сожалению, не могу пойти с вами.",
-            "**wollen** (желание / план)\n**Willst** du auch mitkommen? — Ты тоже хочешь пойти?"
+      "variant": "rule",
+      "badge": "Модальные глаголы",
+      "title": "Пять модальных глаголов в контрасте",
+      "body": "В разговоре о здоровье и правилах рядом работают пять модальных глаголов (*Modalverben*). Все они строят глагольную рамку (`Modalverb` на 2-м месте, второй глагол в начальной форме в конце), но передают разный смысл.",
+      "table": {
+        "caption": "Как выбрать нужный модальный глагол",
+        "headers": [
+          "Глагол",
+          "Смысл",
+          "Пример и перевод"
+        ],
+        "rows": [
+          [
+            "**sollen**",
+            "совет, указание врача",
+            "Er **soll** eine Salbe verwenden.\n*Ему следует пользоваться мазью.*"
+          ],
+          [
+            "**müssen**",
+            "строгая необходимость",
+            "Sie **müssen** das Handy ausschalten.\n*Вам нужно выключить телефон.*"
+          ],
+          [
+            "**dürfen**",
+            "разрешение / с `nicht` — запрет",
+            "Er **darf** nicht Fussball spielen.\n*Ему нельзя играть в футбол.*"
+          ],
+          [
+            "**können**",
+            "возможность, умение",
+            "Ich **kann** nicht mitkommen.\n*Я не могу пойти с вами.*"
+          ],
+          [
+            "**wollen**",
+            "желание, план",
+            "**Willst** du auch mitkommen?\n*Ты тоже хочешь пойти?*"
           ]
-        },
-        {
-          "title": "Слова из инструкции (Packungsbeilage)",
-          "badge": "Аптека",
-          "lines": [
-            "**Einzeldosis: 1\u00A0Tablette** alle zwei Stunden\nРазовая доза: 1\u00A0таблетка каждые два часа.",
-            "**Tagesgesamtdosis: bis zu 9\u00A0Tabletten**\nСуточная доза: максимум до 9\u00A0таблеток в день.",
-            "**langsam im Mund zergehen lassen**\nМедленно рассасывать во рту.",
-            "**Nehmen Sie das Medikament maximal drei Tage ein.**\nПринимайте лекарство максимум три дня."
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
-        "title": "Разница между sollen и müssen",
-        "text": "В вопросе **Soll ich …?** («Мне стоит …?») спрашивают совета, а в **Muss ich …?** («Я обязан …?») уточняют строгое требование. При запрете всегда работает **nicht dürfen**, а не *nicht müssen*."
+        "title": "Запрет и вопрос о совете",
+        "text": "• **Soll ich …?** («Мне стоит …?») спрашивает совета, а **Muss ich …?** («Я обязан …?») уточняет строгое требование.\n• Для запрета всегда ставят **nicht dürfen** (*Hier darf man nicht rauchen* — Здесь нельзя курить), а не *nicht müssen* (которое значит «не обязательно»)."
       },
       "examples": [
         {
@@ -361,8 +417,54 @@
           "ru": "Аптекарь сказала, ему следует принимать обезболивающие и нельзя играть в футбол."
         },
         {
+          "de": "Meine Tochter hat Husten und Fieber. Was soll ich tun? — Geben Sie ihr Saft und gehen Sie zum Arzt!",
+          "ru": "У моей дочери кашель и температура. Что мне делать? — Дайте ей сироп и сходите к врачу!"
+        },
+        {
+          "de": "Du siehst nicht gut aus. Willst du nicht lieber zum Arzt gehen?",
+          "ru": "Ты плохо выглядишь. Не хочешь лучше сходить к врачу?"
+        }
+      ]
+    },
+    {
+      "id": "ins-10-3c",
+      "variant": "tip",
+      "badge": "Аптека · Инструкция",
+      "title": "Как читать инструкцию к лекарству (Packungsbeilage)",
+      "body": "В каждой коробке с лекарством лежит листок-вкладыш (*die Packungsbeilage*). Чтобы быстро понять, подходит ли препарат и как его принимать, достаточно ориентироваться в четырёх блоках.\n\n## Четыре пункта в Packungsbeilage\n• **Показания** — от чего помогает средство (`bei Halsschmerzen, Heiserkeit und Husten` — при боли в горле, охриплости и кашле)\n• **Ограничения** — кому принимать нельзя (`Bluthochdruck` — высокое давление, `schwanger` — беременность, `ein Baby stillen` — кормление грудью, `Kinder unter 12\u00A0Jahren` — дети до 12\u00A0лет)\n• **Доза и срок** — `Einzeldosis` (разовая доза), `Tagesgesamtdosis` (суточная доза), `alle 2\u00A0Stunden` (каждые 2\u00A0часа), `maximal 3\u00A0Tage` (максимум 3\u00A0дня)\n• **Побочные эффекты (Nebenwirkungen)** — при аллергии на коже, температуре (`Fieber`) или нехватке воздуха (`Atemnot`) приём прекращают и сразу идут к врачу",
+      "cards": [
+        {
+          "title": "Дозировка и способ приёма",
+          "badge": "Сколько",
+          "lines": [
+            "**Einzeldosis: 1\u00A0Tablette** alle zwei Stunden\nРазовая доза: 1\u00A0таблетка каждые два часа.",
+            "**Tagesgesamtdosis: bis zu 9\u00A0Tabletten**\nСуточная доза: максимум до 9\u00A0таблеток в день.",
+            "**langsam im Mund zergehen lassen**\nМедленно рассасывать во рту.",
+            "**Nehmen Sie das Medikament maximal drei Tage ein.**\nПринимайте лекарство максимум три дня."
+          ]
+        },
+        {
+          "title": "Ограничения и тревожные сигналы",
+          "badge": "Осторожно",
+          "lines": [
+            "**Bluthochdruck · schwanger · ein Baby stillen**\nВысокое давление · беременность · кормление грудью.",
+            "**nicht an Kinder unter 12\u00A0Jahren geben**\nНе давать детям младше 12\u00A0лет.",
+            "**Bei Fieber oder Atemnot sofort zum Arzt gehen.**\nПри температуре или нехватке воздуха сразу к врачу."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Как понимать maximal и bis zu",
+        "text": "Формулировки **maximal drei Tage** и **bis zu 9\u00A0Tabletten** задают верхний предел («не дольше трёх дней», «не больше девяти таблеток»), а не обязательный минимум."
+      },
+      "examples": [
+        {
           "de": "Man darf maximal neun Tabletten pro Tag nehmen.",
           "ru": "Можно принимать максимум девять таблеток в день."
+        },
+        {
+          "de": "Man soll alle zwei Stunden eine Tablette langsam im Mund zergehen lassen.",
+          "ru": "Нужно каждые два часа медленно рассасывать во рту одну таблетку."
         },
         {
           "de": "Bei Fieber oder Atemnot sollen Sie sofort zum Arzt gehen.",
@@ -373,45 +475,32 @@
     {
       "id": "ins-10-4a",
       "variant": "swiss",
-      "badge": "В Швейцарии · Больничный и письмо",
-      "title": "Krankmeldung, Arztzeugnis и деловое письмо",
-      "body": "Если болезнь не даёт выйти на работу или на курс, отправляют сообщение о болезни (*die Krankmeldung*). У официального письма в Швейцарии строгая структура из восьми элементов.\n\n## Как сообщить о болезни\n• **На работу (на «Вы»)** — называешь срок отсутствия, прикладываешь справку от врача (`das Arztzeugnis`) и просишь предупредить коллег\n  *Ich kann leider bis Freitag nicht zur Arbeit kommen. In der Beilage finden Sie das Arztzeugnis.*\n• **На курс или коллеге (на «ты»)** — пишешь короче и можешь попросить взять материалы урока (`die Arbeitsblätter mitnehmen`)\n  *Ich bin krank und kann nicht in den Deutschkurs kommen. Kannst du die Arbeitsblätter mitnehmen?*",
-      "table": {
-        "caption": "Элементы делового и личного письма",
-        "headers": [
-          "Элемент",
-          "Пример и пояснение"
-        ],
-        "rows": [
-          [
-            "**der Absender**\n**der Empfänger**",
-            "отправитель (адрес, индекс, город)\nполучатель (фирма, имя, адрес)"
-          ],
-          [
-            "**das Datum**\n**der Betreff**",
-            "23.\u00A0Mai 20.. (дата)\nKrankmeldung (тема письма)"
-          ],
-          [
-            "**die Anrede**\n*(на «Вы»)*",
-            "Sehr geehrte Frau Bieri\nSehr geehrter Herr Sommer\nSehr geehrte Damen und Herren"
-          ],
-          [
-            "**die Anrede**\n*(на «ты»)*",
-            "Liebe Lara · Lieber Jakob\nHallo Schatz"
-          ],
-          [
-            "**der Gruss**\n*(на «Вы» / «ты»)*",
-            "Freundliche Grüsse *(на «Вы»)*\nLiebe Grüsse · Lieber Gruss *(на «ты»)*"
-          ],
-          [
-            "**die Unterschrift**",
-            "Gabi Rohner *(подпись в самом конце)*"
+      "badge": "В Швейцарии · Больничный",
+      "title": "Krankmeldung и справка Arztzeugnis",
+      "body": "Если болезнь не даёт выйти на работу или на курс, отправляют сообщение о болезни (*die Krankmeldung*). На работу обычно прикладывают медицинскую справку от врача (*das Arztzeugnis*).\n\n## Как сообщить о болезни\n• **На работу (на «Вы»)** — указываешь срок отсутствия, прикладываешь справку (`In der Beilage finden Sie das Arztzeugnis`) и при необходимости просишь предупредить коллегу\n• **На курс или другу (на «ты»)** — пишешь короче и можешь попросить взять материалы урока (`die Arbeitsblätter mitnehmen`)",
+      "cards": [
+        {
+          "title": "Что написано в Arztzeugnis",
+          "badge": "Справка",
+          "lines": [
+            "**steht wegen Krankheit / Unfall in meiner Behandlung seit …**\nнаходится на моём лечении по болезни / травме с …",
+            "**arbeitsunfähig zu 100\u00A0%**\nнетрудоспособность на 100\u00A0%",
+            "**vom 23.05. bis 27.05.**\nсрок действия справки (включительно)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Готовые фразы для сообщения",
+          "badge": "Примеры",
+          "lines": [
+            "**Ich kann leider bis Freitag nicht zur Arbeit kommen.**\nЯ, к сожалению, до пятницы не смогу прийти на работу.",
+            "**Informieren Sie bitte auch Herrn Hostettler.**\nПроинформируйте, пожалуйста, также господина Хостеттлера.",
+            "**Kannst du die Arbeitsblätter mitnehmen?**\nТы можешь взять рабочие листы (материалы урока)?"
+          ]
+        }
+      ],
       "swissNote": {
-        "title": "Arztzeugnis и правила швейцарского письма",
-        "text": "• **das Arztzeugnis** — медицинская справка о нетрудоспособности *(в Германии чаще Arbeitsunfähigkeitsbescheinigung / Krankschreibung)*. В ней указан процент (`arbeitsunfähig zu 100\u00A0%`) и период (`vom 23.05. bis 27.05.`).\n• **In der Beilage** — «во вложении / прилагается» *(в Германии чаще Im Anhang / Anbei)*.\n• **Пунктуация и написание:** после обращения `Sehr geehrte Frau Bieri` запятую обычно не ставят и начинают текст с заглавной (`Ich kann leider …`). После `Freundliche Grüsse` не ставят ни запятую, ни `!`, а `Grüsse` пишут через `ss` вместо `ß`."
+        "title": "Arztzeugnis и In der Beilage в Швейцарии",
+        "text": "• **das Arztzeugnis** — швейцарское название справки о нетрудоспособности *(в Германии чаще Arbeitsunfähigkeitsbescheinigung / Krankschreibung)*.\n• **In der Beilage** — «во вложении / прилагается» *(в Германии чаще Im Anhang / Anbei)*."
       },
       "examples": [
         {
@@ -430,10 +519,76 @@
     },
     {
       "id": "ins-10-4b",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Письмо",
+      "title": "Официальное и личное письмо",
+      "body": "У официального письма в Швейцарии чёткая структура: сверху идут адреса, дата и тема, затем обращение, основной текст, прощание и подпись. В личном письме на «ты» остаются только обращение, текст, прощание и имя.",
+      "table": {
+        "caption": "Элементы официального и личного письма",
+        "headers": [
+          "Элемент",
+          "Что писать и примеры"
+        ],
+        "rows": [
+          [
+            "**der Absender**",
+            "отправитель (имя, улица, индекс, город)"
+          ],
+          [
+            "**der Empfänger**",
+            "получатель (фирма, имя, адрес)"
+          ],
+          [
+            "**das Datum**",
+            "дата: *23.\u00A0Mai 20..*"
+          ],
+          [
+            "**der Betreff**",
+            "тема письма: *Krankmeldung*"
+          ],
+          [
+            "**die Anrede**\n*(на «Вы»)*",
+            "*Sehr geehrte Frau Bieri*\n*Sehr geehrter Herr Sommer*\n*Sehr geehrte Damen und Herren*"
+          ],
+          [
+            "**die Anrede**\n*(на «ты»)*",
+            "*Liebe Lara* · *Lieber Jakob*\n*Hallo Schatz*"
+          ],
+          [
+            "**der Gruss**",
+            "на «Вы»: *Freundliche Grüsse*\nна «ты»: *Liebe Grüsse* · *Lieber Gruss*"
+          ],
+          [
+            "**die Unterschrift**",
+            "подпись в самом конце: *Gabi Rohner*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Пунктуация и орфография швейцарского письма",
+        "text": "• После официального обращения `Sehr geehrte Frau Bieri` запятую обычно **не ставят** и начинают текст с заглавной буквы (`Ich kann leider …`).\n• После прощания `Freundliche Grüsse` **не ставят** ни запятую, ни `!`.\n• Слова **Grüsse** и **Strasse** в адресе всегда пишутся через `ss` вместо `ß`."
+      },
+      "examples": [
+        {
+          "de": "Sehr geehrte Frau Bieri — Ich kann leider bis Freitag nicht zur Arbeit kommen.",
+          "ru": "Уважаемая госпожа Бири — Я, к сожалению, до пятницы не смогу прийти на работу."
+        },
+        {
+          "de": "Sehr geehrte Damen und Herren",
+          "ru": "Уважаемые дамы и господа (если имя получателя неизвестно)"
+        },
+        {
+          "de": "Freundliche Grüsse / Liebe Grüsse",
+          "ru": "С уважением (на «Вы») / С тёплым приветом (на «ты»)"
+        }
+      ]
+    },
+    {
+      "id": "ins-10-4c",
       "variant": "tip",
       "badge": "Фонетика · звук h",
       "title": "Выдох h в начале слова и чёткие гласные",
-      "body": "В немецком важно чётко различать слова, которые начинаются с буквы `h`, и слова, которые начинаются сразу с гласной — от одного звука зависит смысл слова.\n\n## Три правила для буквы h\n• **В начале слова (Hauchlaut)** — `h` звучит как лёгкий, тихий выдох, а не русский твёрдый «х»: `Haus` (дом), `Hund` (собака), `hier` (здесь), `Hals` (горло), `Hand` (рука), `Herr` (господин)\n• **Без h в начале слова (Vokalneueinsatz)** — гласный начинается чисто и отчётливо, без выдоха и без склейки с предыдущим словом: `aus` (из), `und` (и), `ihr` (вы / её), `Abend` (вечер), `Arzt` (врач)\n• **После гласного (Dehnungs-h)** — `h` не произносится вообще, а только удлиняет гласный: `ihr` (вы / её), `Uhr` (час), `Ohr` (ухо), `Zahn` (зуб), `wehtun` (болеть)",
+      "body": "В немецком важно чётко различать слова, которые начинаются с буквы `h`, и слова, которые начинаются сразу с гласной — от одного звука зависит смысл.\n\n## Три правила для буквы h\n• **В начале слова (Hauchlaut)** — `h` звучит как лёгкий, тихий выдох, а не русский твёрдый «х»: `Haus` (дом), `Hund` (собака), `hier` (здесь), `Hals` (горло), `Hand` (рука), `Herr` (господин)\n• **Без h в начале слова (Vokalneueinsatz)** — гласный начинается чисто и отчётливо, без выдоха и без склейки с предыдущим словом: `aus` (из), `und` (и), `ihr` (вы / её), `Abend` (вечер), `Arzt` (врач)\n• **После гласного (Dehnungs-h)** — `h` не произносится вообще, а только удлиняет гласный: `ihr` (вы / её), `Uhr` (час), `Ohr` (ухо), `Zahn` (зуб), `wehtun` (болеть)",
       "table": {
         "caption": "Контрастные пары: с выдохом h и без него",
         "headers": [
@@ -484,36 +639,35 @@
     },
     {
       "id": "ins-10-5a",
-      "variant": "swiss",
-      "badge": "В Швейцарии · Врач и 144",
-      "title": "Запись в праксис и помощь в экстренном случае",
-      "body": "В обычной ситуации сначала звонят в врачебную практику (*die Arztpraxis*) и договариваются о приёме (*einen Termin vereinbaren*). Если случилась авария или человеку внезапно стало очень плохо, звонят в скорую помощь.\n\n## Когда куда обращаться\n• **Обычный визит или срочная боль днём** — звонок в праксис: *Könnte ich bitte einen Termin haben? Es ist dringend!*\n• **Вечер, выходные или праздники (праксис закрыт)** — клиника без записи (`Permanence`), дежурный врач (`Notfallarzt`) или дежурная аптека (`Notdienst-Apotheke`)\n• **Угроза жизни, тяжёлая травма, человек без сознания** — немедленный звонок по номеру `144`",
+      "variant": "rule",
+      "badge": "Запись к врачу",
+      "title": "Звонок в праксис: Termin vereinbaren",
+      "body": "В обычной ситуации сначала звонят во врачебную практику (*die Arztpraxis*) и записываются на приём (*einen Termin vereinbaren*). Вежливая форма `Könnte ich bitte …?` («Не мог бы я …?») звучит мягко и естественно — её используют вместо прямого `Ich will`.\n\n## Как проходит разговор\n• **Представиться и попросить запись** — называешь фамилию (`Guten Morgen, hier ist …`) и спрашиваешь время (`Könnte ich bitte einen Termin haben?`)\n• **Объяснить срочность** — если боль сильная, говоришь `Ich möchte bitte heute kommen. Es ist dringend!` и коротко описываешь причину\n• **Подтвердить визит** — соглашаешься на время (`In Ordnung. Bis gleich!`) и берёшь с собой страховую карту (`die Krankenkassenkarte`)",
       "cards": [
         {
-          "title": "Звонок в праксис (Termin vereinbaren)",
-          "badge": "Запись",
+          "title": "Фразы пациента",
+          "badge": "Вы звоните",
           "lines": [
-            "**Könnte ich bitte einen Termin haben?**\nНе мог бы я, пожалуйста, записаться на приём?",
+            "**Guten Morgen, hier ist Kuhn. Könnte ich bitte einen Termin haben?**\nДоброе утро, это Кун. Не мог бы я записаться на приём?",
             "**Ich möchte bitte heute kommen. Es ist dringend!**\nЯ хотел бы прийти сегодня. Это срочно!",
-            "**Dann kommen Sie doch in 20\u00A0Minuten vorbei.**\nТогда приходите через 20\u00A0минут.",
-            "**Bringen Sie bitte Ihre Krankenkassenkarte mit!**\nВозьмите, пожалуйста, с собой страховую карту!"
+            "**Ich bin gefallen. Meine Hand tut sehr weh.**\nЯ упал. У меня очень болит рука.",
+            "**Das mache ich. Vielen Dank. Bis gleich!**\nСделаю. Большое спасибо. До скорого!"
           ]
         },
         {
-          "title": "Звонок на 144: пять вопросов (W-Fragen)",
-          "badge": "Notfall 144",
+          "title": "Фразы в праксисе",
+          "badge": "Ответ",
           "lines": [
-            "**Wo?** — *Ich bin hier am Berta-Platz / an der Escherstrasse.*\nГде? — Я здесь, на площади Берта / на Эшерштрассе.",
-            "**Was?** — *Ein Unfall mit einem Motorrad / einem Auto.*\nЧто случилось? — Авария с мотоциклом / с машиной.",
-            "**Wie viele?** — *Ist jemand verletzt? — Ja, ein Mann. Eine Person.*\nСколько пострадавших? — Да, один мужчина. Один человек.",
-            "**Welche Verletzung?** — *Sein Bein tut sehr weh. Er hat starke Schmerzen.*\nКакая травма? — У него очень болит нога. У него сильные боли.",
-            "**Wer?** — *Müller, Sarah Müller.* — *Bitte bleiben Sie am Unfallort.*\nКто звонит? — Мюллер, Сара Мюллер. — Оставайтесь на месте происшествия."
+            "**Wann haben Sie denn Zeit? Morgen haben wir einen Termin frei.**\nКогда у Вас есть время? Завтра у нас есть свободное окно.",
+            "**Was ist denn passiert? Können Sie gleich kommen?**\nЧто же случилось? Вы можете прийти прямо сейчас?",
+            "**Dann kommen Sie doch in 20\u00A0Minuten vorbei.**\nТогда приходите через 20\u00A0минут.",
+            "**Bringen Sie bitte Ihre Krankenkassenkarte mit!**\nВозьмите, пожалуйста, с собой страховую карту!"
           ]
         }
       ],
-      "swissNote": {
-        "title": "Экстренная медицина в Швейцарии",
-        "text": "• **144** — номер скорой помощи (**die Sanität / die Ambulanz**; полиция — **117**).\n• **die Permanence** (*Walk-In-Praxis*) — клиника приёма без предварительной записи, часто работает до 22.00\u00A0Uhr, в выходные и праздники.\n• **der Notfallarzt** (также `Notarzt`) и **der Notfall-Zahnarzt** — дежурный врач / стоматолог; **die Notdienst-Apotheke** — дежурная аптека (до 22.00–24.00 или 24\u00A0часа).\n• **die Notfallstation** в **das Spital** открыта круглосуточно (*Tag und Nacht*). На приём всегда берут **die Krankenkassenkarte**."
+      "tip": {
+        "title": "Часы приёма и глагол vorbeikommen",
+        "text": "На табличке праксиса часы приёма называют **die Sprechstunde** (`-n`). Глагол **vorbeikommen** (отделяемая приставка `vorbei-`, в Perfekt `ist vorbeigekommen`) в разговорной речи значит «зайти / прийти на приём»: *Dann komme ich gleich vorbei.* (Тогда я сейчас же приду.)"
       },
       "examples": [
         {
@@ -525,17 +679,71 @@
           "ru": "Вы можете прийти прямо сейчас? — Да, с удовольствием. Я живу совсем рядом."
         },
         {
-          "de": "Die Ambulanz ist in ein paar Minuten am Unfallort. Bitte bleiben Sie bei dem Verletzten.",
-          "ru": "Скорая будет на месте происшествия через пару минут. Пожалуйста, оставайтесь рядом с пострадавшим."
+          "de": "Dann kommen Sie doch in 20\u00A0Minuten vorbei. Und bringen Sie bitte Ihre Krankenkassenkarte mit!",
+          "ru": "Тогда приходите через 20\u00A0минут. И возьмите, пожалуйста, с собой страховую карту!"
         }
       ]
     },
     {
       "id": "ins-10-5b",
-      "variant": "tip",
-      "badge": "Врачи и идиомы",
-      "title": "К какому врачу идти и выражения с частями тела",
-      "body": "В справочниках и на вывесках в Швейцарии рядом со словом `Arzt` указывают специализацию. А названия частей тела часто встречаются в живых разговорных выражениях (*Redewendungen*).\n\n## Четыре разговорные идиомы с частями тела\n• **die Ohren offen halten** — прислушиваться, держать ухо востро (*Vielleicht höre ich ja etwas.* — Вдруг что-то услышу.)\n• **unter vier Augen sprechen** — поговорить с глазу на глаз (*Kann ich allein mit dir reden?* — Могу поговорить с тобой наедине?)\n• **jemanden auf den Arm nehmen** — разыгрывать, подшучивать (*Das ist doch nicht wahr!* — Да ладно, не может быть!)\n• **die Nase voll haben** — устать от чего-то, «с меня хватит» (*Jetzt reicht es!* — Всё, достаточно!)",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Экстренная помощь",
+      "title": "Куда обращаться: 144, Permanence и дежурные",
+      "body": "Если праксис уже закрыт или случился несчастный случай, в Швейцарии действуют разные службы — выбор зависит от срочности.\n\n## Когда куда обращаться\n• **Вечер, выходные или праздники (праксис закрыт, угрозы жизни нет)** — клиника без записи (`Permanence`), дежурный врач (`Notfallarzt`) или дежурная аптека (`Notdienst-Apotheke`)\n• **Угроза жизни, тяжёлая травма, человек без сознания** — немедленный звонок по номеру `144`",
+      "table": {
+        "caption": "Звонок на 144: пять вопросов диспетчера (W-Fragen)",
+        "headers": [
+          "Вопрос",
+          "Как ответить"
+        ],
+        "rows": [
+          [
+            "**Wo?**\n*(Где?)*",
+            "*Ich bin hier am Berta-Platz / an der Escherstrasse.*\nЯ здесь, на площади Берта / на Эшерштрассе."
+          ],
+          [
+            "**Was?**\n*(Что случилось?)*",
+            "*Ein Unfall mit einem Motorrad / einem Auto.*\nАвария с мотоциклом / с машиной."
+          ],
+          [
+            "**Wie viele?**\n*(Сколько пострадавших?)*",
+            "*Ist jemand verletzt? — Ja, ein Mann. Eine Person.*\nКто-то пострадал? — Да, один мужчина. Один человек."
+          ],
+          [
+            "**Welche Verletzung?**\n*(Какая травма?)*",
+            "*Sein Bein tut sehr weh. Er hat starke Schmerzen.*\nУ него очень болит нога. У него сильные боли."
+          ],
+          [
+            "**Wer?**\n*(Кто звонит?)*",
+            "*Müller, Sarah Müller.* — *Bitte bleiben Sie am Unfallort.*\nМюллер, Сара Мюллер. — Оставайтесь на месте происшествия."
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Экстренная медицина в Швейцарии",
+        "text": "• **144** — номер скорой помощи (**die Sanität / die Ambulanz**; полиция — **117**).\n• **die Permanence** (*Walk-In-Praxis*) — клиника без предварительной записи, часто открыта до 22.00\u00A0Uhr, в выходные и праздники.\n• **der Notfallarzt** (также `Notarzt`) и **der Notfall-Zahnarzt** — дежурный врач / стоматолог; **die Notdienst-Apotheke** — дежурная аптека (до 22.00–24.00 или круглосуточно).\n• **die Notfallstation** в **das Spital** открыта круглосуточно (*Tag und Nacht*). На приём всегда берут **die Krankenkassenkarte**."
+      },
+      "examples": [
+        {
+          "de": "Sanitätsnotruf 144. Wo sind Sie und was ist passiert? — Ein Unfall mit einem Motorrad!",
+          "ru": "Скорая помощь 144. Где Вы находитесь и что случилось? — Авария с мотоциклом!"
+        },
+        {
+          "de": "Die Ambulanz ist in ein paar Minuten am Unfallort. Bitte bleiben Sie bei dem Verletzten.",
+          "ru": "Скорая будет на месте происшествия через пару минут. Пожалуйста, оставайтесь рядом с пострадавшим."
+        },
+        {
+          "de": "Am Wochenende haben die Arztpraxen geschlossen. Gehen Sie zu einer Permanence.",
+          "ru": "По выходным врачебные практики закрыты. Обратитесь в Permanence."
+        }
+      ]
+    },
+    {
+      "id": "ins-10-5c",
+      "variant": "rule",
+      "badge": "Врачи-специалисты",
+      "title": "К какому врачу идти: Ärzte am Wohnort",
+      "body": "На вывесках и в справочниках рядом со словом `Arzt` указывают специализацию. Большинство названий складываются прозрачно из органа или группы пациентов + `Arzt` (`Zahn + Arzt`, `Augen + Arzt`, `Kinder + Arzt`). Для врача-женщины добавляется `-in` и умлаут: `die Hausärztin`, `die Zahnärztin`, `die Kinderärztin`.",
       "table": {
         "caption": "Врачи-специалисты (Ärzte am Wohnort)",
         "headers": [
@@ -573,9 +781,64 @@
           ]
         ]
       },
+      "tip": {
+        "title": "Как читать вывески с Facharzt",
+        "text": "В телефонной книге и на табличках часто пишут полное название через **Facharzt für …** (врач-специалист по …): *Facharzt für Augenheilkunde* (офтальмолог), *Facharzt für Kinder- und Jugendmedizin* (педиатр), *Facharzt für Innere Medizin* (терапевт-интернист)."
+      },
       "swissNote": {
-        "title": "Семейный врач в Швейцарии",
+        "title": "Семейный врач в Швейцарии (Hausarztmodell)",
         "text": "В швейцарской страховке часто действует модель **Hausarztmodell**: сначала пациент обращается к своему семейному врачу (`Hausarzt / Allgemeinarzt`), а он при необходимости направляет к узкому специалисту."
+      },
+      "examples": [
+        {
+          "de": "Julia und Jan sind krank. Wir gehen jetzt zum Kinderarzt.",
+          "ru": "Юлия и Ян больны. Мы сейчас идём к педиатру."
+        },
+        {
+          "de": "Ich habe starke Zahnschmerzen und brauche dringend einen Zahnarzt.",
+          "ru": "У меня сильно болят зубы, и мне срочно нужен стоматолог."
+        },
+        {
+          "de": "Den Namen eines Notfallarztes bekommen Sie auch bei Ihrem Hausarzt.",
+          "ru": "Имя дежурного врача Вы можете узнать также у своего семейного врача."
+        }
+      ]
+    },
+    {
+      "id": "ins-10-5d",
+      "variant": "tip",
+      "badge": "Разговорные выражения",
+      "title": "Четыре идиомы с частями тела",
+      "body": "Названия частей тела часто встречаются в живых разговорных выражениях (*Redewendungen*). Их значение нельзя перевести дословно — проще запомнить ситуацию, в которой их говорят.",
+      "table": {
+        "caption": "Идиомы с частями тела (Redewendungen)",
+        "headers": [
+          "Выражение",
+          "Буквально",
+          "Смысл"
+        ],
+        "rows": [
+          [
+            "**die Ohren offen halten**",
+            "держать уши открытыми",
+            "прислушиваться, держать ухо востро"
+          ],
+          [
+            "**unter vier Augen sprechen**",
+            "говорить под четырьмя глазами",
+            "поговорить наедине, с глазу на глаз"
+          ],
+          [
+            "**jemanden auf den Arm nehmen**",
+            "взять кого-то на руки",
+            "разыгрывать, подшучивать"
+          ],
+          [
+            "**die Nase voll haben**",
+            "иметь полный нос",
+            "устать от чего-то, «с меня хватит»"
+          ]
+        ]
       },
       "examples": [
         {
@@ -674,13 +937,14 @@
       "order": 1,
       "badge": "Урок 1",
       "title": "Части тела, боль и wehtun",
-      "subtitle": "15 частей тела, tut / tun weh, sein / ihr и больница в Швейцарии",
-      "minutes": 6,
+      "subtitle": "16 частей тела, tut / tun weh, sein / ihr и больница в Швейцарии",
+      "minutes": 7,
       "items": [
         { "kind": "insight", "insightId": "ins-10-1a" },
         { "kind": "exercise", "exerciseId": "l10-s1-01" },
-        { "kind": "exercise", "exerciseId": "l10-s1-02" },
         { "kind": "insight", "insightId": "ins-10-1b" },
+        { "kind": "exercise", "exerciseId": "l10-s1-02" },
+        { "kind": "insight", "insightId": "ins-10-1c" },
         { "kind": "exercise", "exerciseId": "l10-s1-03" },
         { "kind": "exercise", "exerciseId": "l10-s1-04" }
       ]
@@ -706,14 +970,15 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Советы с sollen и лекарства",
-      "subtitle": "Модальный глагол sollen, 5 модальных и чтение инструкции",
-      "minutes": 6,
+      "subtitle": "Модальный глагол sollen, 5 модальных в контрасте и чтение инструкции",
+      "minutes": 7,
       "items": [
         { "kind": "insight", "insightId": "ins-10-3a" },
         { "kind": "exercise", "exerciseId": "l10-s3-01" },
         { "kind": "exercise", "exerciseId": "l10-s3-02" },
         { "kind": "insight", "insightId": "ins-10-3b" },
         { "kind": "exercise", "exerciseId": "l10-s3-03" },
+        { "kind": "insight", "insightId": "ins-10-3c" },
         { "kind": "exercise", "exerciseId": "l10-s3-04" }
       ]
     },
@@ -722,15 +987,16 @@
       "order": 4,
       "badge": "Урок 4",
       "title": "Больничный, письмо и звук h",
-      "subtitle": "Krankmeldung, швейцарское Arztzeugnis, письмо и фонетика h",
-      "minutes": 6,
+      "subtitle": "Krankmeldung, швейцарское Arztzeugnis, оформление письма и фонетика h",
+      "minutes": 7,
       "items": [
         { "kind": "insight", "insightId": "ins-10-4a" },
+        { "kind": "exercise", "exerciseId": "l10-s4-04" },
+        { "kind": "insight", "insightId": "ins-10-4b" },
         { "kind": "exercise", "exerciseId": "l10-s4-01" },
         { "kind": "exercise", "exerciseId": "l10-s4-02" },
-        { "kind": "insight", "insightId": "ins-10-4b" },
-        { "kind": "exercise", "exerciseId": "l10-s4-03" },
-        { "kind": "exercise", "exerciseId": "l10-s4-04" }
+        { "kind": "insight", "insightId": "ins-10-4c" },
+        { "kind": "exercise", "exerciseId": "l10-s4-03" }
       ]
     },
     {
@@ -739,13 +1005,15 @@
       "badge": "Урок 5",
       "title": "Запись к врачу, 144 и идиомы",
       "subtitle": "Звонок в праксис, скорая 144, Permanence, специалисты и идиомы",
-      "minutes": 6,
+      "minutes": 8,
       "items": [
         { "kind": "insight", "insightId": "ins-10-5a" },
         { "kind": "exercise", "exerciseId": "l10-s5-01" },
-        { "kind": "exercise", "exerciseId": "l10-s5-02" },
         { "kind": "insight", "insightId": "ins-10-5b" },
+        { "kind": "exercise", "exerciseId": "l10-s5-02" },
+        { "kind": "insight", "insightId": "ins-10-5c" },
         { "kind": "exercise", "exerciseId": "l10-s5-03" },
+        { "kind": "insight", "insightId": "ins-10-5d" },
         { "kind": "exercise", "exerciseId": "l10-s5-04" }
       ]
     },

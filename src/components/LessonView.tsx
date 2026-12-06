@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import type { AppStorageState, LessonData } from '../types/lesson';
+import { useUi } from '../utils/i18n';
 import { computeLessonMetrics } from '../utils/lessonMetrics';
 import {
   IconArrowLeft,
@@ -27,6 +28,7 @@ export function LessonView({
   onOpenPractice,
   onOpenLessonWords,
 }: LessonViewProps) {
+  const { t } = useUi();
   const metrics = useMemo(() => computeLessonMetrics(lesson, storage), [lesson, storage]);
 
   return (
@@ -36,14 +38,14 @@ export function LessonView({
           type="button"
           className="icon-circle-btn"
           onClick={onBack}
-          aria-label="Назад ко всем лекциям"
+          aria-label={t.backToAllLessons}
         >
           <IconArrowLeft />
         </button>
 
         <div className="lesson-topbar-title lesson-topbar-centered">
           <span className="lesson-topbar-kicker">
-            Лекция {lesson.id} · {lesson.level}
+            {t.lessonN(lesson.id)} · {lesson.level}
           </span>
         </div>
 
@@ -78,7 +80,7 @@ export function LessonView({
               <div className="bento-hero-progress">
                 <div
                   className="bento-step-dots"
-                  aria-label={`Пройдено уроков: ${metrics.doneSteps} из ${metrics.totalSteps}`}
+                  aria-label={t.stepsDoneAria(metrics.doneSteps, metrics.totalSteps)}
                 >
                   {metrics.stepStates.map(({ step, isDone }) => {
                     const isCur = metrics.nextStep?.id === step.id && !isDone;
@@ -91,7 +93,7 @@ export function LessonView({
                   })}
                 </div>
                 <span className="bento-hero-caption">
-                  Теория {metrics.doneSteps}/{metrics.totalSteps} · Практика {metrics.practicePct}%
+                  {t.theoryPracticeMeta(metrics.doneSteps, metrics.totalSteps, metrics.practicePct)}
                 </span>
               </div>
 
@@ -105,21 +107,21 @@ export function LessonView({
                 <IconPlay size={13} />
                 <span>
                   {metrics.doneSteps === 0 && metrics.nextStep
-                    ? 'Начать'
+                    ? t.startLabel
                     : metrics.nextStep
                       ? metrics.nextStep.badge
-                      : 'Практика'}
+                      : t.practiceTitle}
                 </span>
               </button>
             </div>
           </section>
 
           {/* 2. LESSON STEPS */}
-          <section className="bento-group-card" aria-label="Уроки лекции">
+          <section className="bento-group-card" aria-label={t.lessonStepsAria}>
             <div className="bento-group-head">
-              <h2 className="bento-group-title">Программа лекции</h2>
+              <h2 className="bento-group-title">{t.lessonProgram}</h2>
               <span className="bento-group-meta">
-                {metrics.doneSteps} из {metrics.totalSteps}
+                {t.ofCount(metrics.doneSteps, metrics.totalSteps)}
               </span>
             </div>
 
@@ -160,7 +162,7 @@ export function LessonView({
                         isCurrent && pct > 0 ? 'active' : ''
                       }`}
                     >
-                      {isDone ? '100%' : pct > 0 ? `${pct}%` : `~${step.minutes} м`}
+                      {isDone ? '100%' : pct > 0 ? `${pct}%` : t.minShort(step.minutes)}
                     </span>
                   </button>
                 );
@@ -169,7 +171,7 @@ export function LessonView({
           </section>
 
           {/* 3. PRACTICE & INDEPENDENT LESSON WORDS */}
-          <section className="bento-bridge-grid" aria-label="Закрепление лекции">
+          <section className="bento-bridge-grid" aria-label={t.lessonReinforceAria}>
             <button type="button" className="bento-mini-card" onClick={onOpenPractice}>
               <div className="bento-mini-top">
                 <span className="bento-mini-icon" aria-hidden="true">
@@ -179,8 +181,8 @@ export function LessonView({
                   {metrics.practicePct}%
                 </span>
               </div>
-              <div className="bento-mini-title">Практика</div>
-              <div className="bento-mini-sub">Отработка всех тем</div>
+              <div className="bento-mini-title">{t.practiceTitle}</div>
+              <div className="bento-mini-sub">{t.practiceSub}</div>
             </button>
 
             <button type="button" className="bento-mini-card" onClick={onOpenLessonWords}>
@@ -192,8 +194,8 @@ export function LessonView({
                   {metrics.knownWordsCount}/{metrics.totalWordsCount}
                 </span>
               </div>
-              <div className="bento-mini-title">Слова лекции</div>
-              <div className="bento-mini-sub">Список и карточки</div>
+              <div className="bento-mini-title">{t.lessonWordsTitle}</div>
+              <div className="bento-mini-sub">{t.lessonWordsSub}</div>
             </button>
           </section>
         </div>

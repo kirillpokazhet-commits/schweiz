@@ -65,10 +65,6 @@ export function IconPractice({ active = false }: { active?: boolean }) {
   );
 }
 
-export function IconGuide({ active = false }: { active?: boolean }) {
-  return <BookOpen size={20} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
-}
-
 export function IconFlame({ active = false }: { active?: boolean }) {
   return <Flame size={17} weight={active ? 'fill' : ICON_WEIGHT} aria-hidden="true" />;
 }

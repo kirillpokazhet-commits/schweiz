@@ -4,9 +4,9 @@
     {
       "id": "ins-13-1a",
       "variant": "rule",
-      "badge": "Одежда и оценки",
-      "title": "Вещи из гардероба и как оценить покупку",
-      "body": "В магазине и разговоре об одежде слова удобно учить сразу с артиклем (`der`, `die`, `das`) и парой антонимов. Для оценки вещи часто добавляют `zu` («слишком»): *Die Jacke ist zu weit.* (Куртка слишком широкая.)\n\n## Антонимы для описания вещей\n• **Цена** — `teuer` (дорогой) ≠ `billig / günstig` (дешёвый / выгодный)\n• **Внешний вид** — `schön` (красивый) ≠ `hässlich` (некрасивый) · `interessant` (интересный) ≠ `langweilig` (скучный)\n• **Размер и крой** — `gross` (большой) ≠ `klein` (маленький) · `lang` (длинный) ≠ `kurz` (короткий) · `weit / breit` (широкий) ≠ `schmal` (узкий)\n• **Материал и погода** — `dünn` (тонкий) · `kalt` (холодный) ≠ `warm` (тёплый)",
+      "badge": "Одежда и аксессуары",
+      "title": "Вещи из гардероба: артикли и число",
+      "body": "В разговоре о покупках и выборе одежды существительные удобно учить сразу с артиклем (`der`, `die`, `das`) и формой множественного числа. От рода зависит, какое местоимение и окончание ты поставишь дальше в фразе.",
       "cards": [
         {
           "title": "Верх и верхняя одежда",
@@ -37,11 +37,65 @@
       ],
       "tip": {
         "title": "Hose и Brille — единственное число, Jeans — множественное",
-        "text": "Слова `die Hose` (брюки) и `die Brille` (очки) стоят в единственном числе женского рода: *Die Hose ist super.* (Брюки супер.) · *Die Brille sieht toll aus.* (Очки отлично смотрятся.) Исключение — `die Jeans`: всегда во множественном числе (*Die Jeans sind zu lang.* — Джинсы слишком длинные.)"
+        "text": "Слова `die Hose` (брюки) и `die Brille` (очки) стоят в единственном числе женского рода, поэтому глагол с ними ставят в форму 3-го лица единственного числа: *Die Hose ist super.* (Брюки супер.) · *Die Brille sieht toll aus.* (Очки отлично смотрятся.) Исключение — `die Jeans`, всегда во множественном числе: *Die Jeans sind zu lang.* (Джинсы слишком длинные.)"
       },
       "swissNote": {
-        "title": "В Швейцарии: der Jupe, das Foulard и ss вместо ß",
-        "text": "• **der Jupe** (`-s`, мужской род) — обычное швейцарское слово для юбки *(в Германии чаще говорят der Rock)*.\n• **das Foulard** (`-s`) — лёгкий или шёлковый платок на шею *(в Германии обычно das Tuch)*.\n• В Швейцарии нет буквы `ß`, поэтому `gross` (большой) и `weiss` (знаю / белый) всегда пишутся через `ss`: *Die Jacke ist zu gross.*"
+        "title": "В Швейцарии: der Jupe и das Foulard",
+        "text": "• **der Jupe** (`-s`, мужской род) — обычное швейцарское слово для юбки *(в Германии чаще говорят der Rock)*.\n• **das Foulard** (`-s`, средний род) — лёгкий или шёлковый платок на шею *(в Германии обычно das Tuch)*."
+      },
+      "examples": [
+        {
+          "de": "Schau mal, der Jupe und das Foulard da! Die finde ich günstig.",
+          "ru": "Посмотри, вон та юбка и платок! По-моему, они недорогие."
+        },
+        {
+          "de": "Die Hose ist super, und die Bluse sieht auch toll aus.",
+          "ru": "Брюки супер, и блузка тоже отлично смотрится."
+        },
+        {
+          "de": "Die Sonnenbrille ist nicht schlecht, aber die Schuhe sind zu teuer.",
+          "ru": "Солнцезащитные очки неплохие, но туфли слишком дорогие."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-1b",
+      "variant": "rule",
+      "badge": "Оценка вещей",
+      "title": "Антонимы для описания одежды и слово zu",
+      "body": "Чтобы оценить вещь в магазине, достаточно пары противоположных прилагательных и короткого слова `zu` («слишком»). `zu` ставят прямо перед прилагательным, когда размер, крой или цена не подходят: *Die Jacke ist zu weit.* (Куртка слишком широкая.)\n\nЕсли вещь в целом нравится, часто используют мягкие оценки: `super` (супер), `toll` (классно), `nicht schlecht` (неплохо), `günstig` (выгодно по цене).",
+      "table": {
+        "caption": "Пары антонимов для оценки покупок",
+        "headers": [
+          "Признак",
+          "Пары слов и перевод"
+        ],
+        "rows": [
+          [
+            "Цена",
+            "**teuer** (дорогой) ≠ **billig / günstig** (дешёвый / выгодный)"
+          ],
+          [
+            "Внешний вид",
+            "**schön** (красивый) ≠ **hässlich** (некрасивый)\n**interessant** (интересный) ≠ **langweilig** (скучный)"
+          ],
+          [
+            "Размер и крой",
+            "**gross** (большой) ≠ **klein** (маленький)\n**lang** (длинный) ≠ **kurz** (короткий)\n**weit / breit** (широкий) ≠ **schmal** (узкий)"
+          ],
+          [
+            "Ткань и погода",
+            "**dünn** (тонкий) · **kalt** (холодный) ≠ **warm** (тёплый)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "billig или günstig: в чём разница",
+        "text": "Оба слова переводятся как «недорогой», но оттенок разный. `günstig` — похвала хорошей цене (*Der Mantel ist sehr günstig* — выгодная покупка), а `billig` иногда звучит как «дешёвый и простоватый»."
+      },
+      "swissNote": {
+        "title": "В Швейцарии: gross и weiss через ss",
+        "text": "В Швейцарии нет буквы `ß`, поэтому прилагательное **gross** (большой) и цвет **weiss** (белый) всегда пишутся через `ss`: *Das Kleid ist zu gross.* (Платье слишком велико.)"
       },
       "examples": [
         {
@@ -49,21 +103,21 @@
           "ru": "Эта дождевая куртка не слишком тонкая? — Нет, а вот та куртка слишком широкая."
         },
         {
-          "de": "Schau mal, der Jupe und das Foulard da! Die finde ich günstig.",
-          "ru": "Посмотри, вон та юбка и платок! По-моему, они недорогие."
-        },
-        {
           "de": "Die Schuhe sind langweilig und auch zu teuer.",
           "ru": "Эта обувь скучная и к тому же слишком дорогая."
+        },
+        {
+          "de": "Der Anzug ist sehr günstig, aber leider ein bisschen zu klein.",
+          "ru": "Костюм очень выгодный по цене, но, к сожалению, немного маловат."
         }
       ]
     },
     {
-      "id": "ins-13-1b",
+      "id": "ins-13-1c",
       "variant": "rule",
       "badge": "der, das, die · указание",
       "title": "Указательные местоимения der, das, die (Demonstrativpronomen)",
-      "body": "**Demonstrativpronomen** (`der / das / die / den`) — указательные местоимения, которые заменяют уже названную вещь («вот этот / эта / это / эти»). В живой речи на них падает ударение, чтобы выделить конкретный предмет.\n\nВыбор формы зависит от падежа: **Nominativ** нужен для подлежащего (кто или что *есть / выглядит / нравится*), а **Akkusativ** — для прямого дополнения (кого или что ты *находишь / покупаешь / берёшь*).\n\n## Главное правило падежа\n• **Nominativ** — с `sein`, `aussehen`, `gefallen`, `stehen`, `passen` форма совпадает с артиклем (`Der / Das / Die`)\n• **Akkusativ** — с `finden`, `kaufen`, `nehmen`, `haben`, `kennen` меняется только мужской род: `der → den`",
+      "body": "**Demonstrativpronomen** (`der / das / die / den`) — указательные местоимения, которые заменяют уже названную вещь («вот этот / эта / это / эти»). В живой речи на них падает ударение, чтобы выделить конкретный предмет.\n\nВыбор формы зависит от падежа: **Nominativ** нужен для подлежащего (кто или что *есть / выглядит / нравится*), а **Akkusativ** — для прямого дополнения (кого или что ты *находишь / покупаешь / берёшь*).\n\n## Почему меняется только мужской род\n• **Nominativ** — с `sein`, `aussehen`, `gefallen`, `stehen`, `passen` форма совпадает с артиклем (`Der / Das / Die`)\n• **Akkusativ** — с `finden`, `kaufen`, `nehmen`, `haben`, `kennen` меняется только мужской род: `der → den`\n• **Порядок слов** — указательное слово часто выносят на 1-е место ради акцента, а глагол остаётся на 2-м: *Den **finde** ich super.* (Этот мне очень нравится.)",
       "table": {
         "caption": "Указательные der / das / die в Nominativ и Akkusativ",
         "headers": [
@@ -96,7 +150,7 @@
       },
       "tip": {
         "title": "Быстрая проверка для мужского рода: der или den",
-        "text": "Если вещь мужского рода (`der Mantel`, `der Anzug`, `der Schirm`) — подлежащее, ставь **der**: *Der ist toll.* Если перед ней или после неё глагол `finden`, `kaufen`, `nehmen`, `kennen`, ставь **den**: *Wie findest du den Anzug? — Den finde ich sehr schön.*"
+        "text": "Посмотри на глагол. Если вещь мужского рода (`der Mantel`, `der Anzug`, `der Schirm`) сама «есть / выглядит / нравится» — ставь **der**: *Der ist toll.* Если человек её «находит / берёт / покупает» — ставь **den**: *Wie findest du den Anzug? — Den finde ich sehr schön.*"
       },
       "examples": [
         {
@@ -116,9 +170,9 @@
     {
       "id": "ins-13-2a",
       "variant": "rule",
-      "badge": "Dativ · местоимения и глаголы",
-      "title": "Личные местоимения в Dativ и 5 главных глаголов",
-      "body": "**Dativ** — падеж, который отвечает на вопрос «кому?» (кому вещь нравится, идёт, подходит по размеру, принадлежит или вкусна). **Personalpronomen im Dativ** — это формы личных местоимений для этого вопроса (`mir`, `dir`, `ihm`, `ihr`, `uns`, `euch`, `ihnen`, `Ihnen`).\n\nС глаголами `gefallen`, `stehen`, `passen`, `gehören`, `schmecken` подлежащим выступает сама **вещь**, а человек стоит в Dativ. Поэтому окончание глагола зависит от числа вещи: *Die Jacke **passt** mir* (ед. ч.), но *Die Schuhe **passen** mir* (мн. ч.).",
+      "badge": "Dativ · местоимения",
+      "title": "Личные местоимения в Dativ (Personalpronomen im Dativ)",
+      "body": "**Dativ** — падеж, который отвечает на вопрос «кому?» (кому вещь нравится, идёт, подходит, принадлежит или кому ты помогаешь). **Personalpronomen im Dativ** — формы личных местоимений для этого вопроса (`mir`, `dir`, `ihm`, `ihr`, `uns`, `euch`, `ihnen`, `Ihnen`).\n\nЭти формы нужны не только для покупок, но и с глаголом `helfen` (помогать): *Kannst du **uns** helfen? — Klar helfe ich **euch**.* (Ты можешь нам помочь? — Конечно, я вам помогу.)",
       "table": {
         "caption": "Personalpronomen im Dativ («кому?»)",
         "headers": [
@@ -169,22 +223,9 @@
           ]
         ]
       },
-      "cards": [
-        {
-          "title": "Пять глаголов с Dativ",
-          "badge": "Учить вместе",
-          "lines": [
-            "**gefallen** (`gefällt / gefallen`) — нравиться внешне\n*Deine Schuhe gefallen mir sehr gut.* (Мне очень нравится твоя обувь.)",
-            "**stehen** (`steht / stehen`, `hat gestanden`) — идти, быть к лицу\n*Die Farbe steht dir gar nicht.* (Этот цвет тебе совсем не идёт.)",
-            "**passen** (`passt / passen`, `hat gepasst`) — подходить по размеру\n*Passt Ihnen die Hose? — Ja, die passt mir super.* (Вам подходят брюки? — Да, сидят отлично.)",
-            "**gehören** (`gehört / gehören`, `hat gehört`) — принадлежать\n*Gehört euch das Velo?* (Это ваш велосипед?)",
-            "**schmecken** (`schmeckt / schmecken`, `hat geschmeckt`) — нравиться на вкус\n*Schmeckt dir der Käse?* (Тебе нравится сыр?)"
-          ]
-        }
-      ],
       "tip": {
-        "title": "Ловушки: helfen и пара ihm / ihr",
-        "text": "• Глагол `helfen` (помогать) тоже требует Dativ: *Kannst du uns helfen? — Klar helfe ich euch.*\n• Следи за лицом и родом: для мужчины — **ihm** (Jan → *steht ihm*), для женщины — **ihr** (Susanne → *steht ihr*), для «они» — **ihnen**, а вежливое «Вам» всегда с заглавной — **Ihnen**."
+        "title": "Не путай четвёрку ihm / ihr / ihnen / Ihnen",
+        "text": "Для мужчины ставь **ihm** (*der Mantel von Jan → steht ihm*), для женщины — **ihr** (*die Hose von Maria → passt ihr*), для нескольких человек («им») — **ihnen** с маленькой буквы, а вежливое «Вам» всегда пишется с заглавной — **Ihnen**."
       },
       "examples": [
         {
@@ -196,17 +237,55 @@
           "ru": "Как тебе пальто Яна? — Супер! Оно ему правда очень идёт!"
         },
         {
-          "de": "Die Hose passt ihm nicht richtig, finde ich.",
-          "ru": "По-моему, эти брюки сидят на нём не очень хорошо."
+          "de": "Kannst du uns mit den Koffern helfen? — Klar helfe ich euch!",
+          "ru": "Ты можешь помочь нам с чемоданами? — Конечно, я вам помогу!"
         }
       ]
     },
     {
       "id": "ins-13-2b",
-      "variant": "tip",
-      "badge": "Реакции и фонетика",
-      "title": "Короткие реакции на вкусы и связывание согласных",
-      "body": "Когда собеседник говорит, что ему что-то нравится или не нравится, по-немецки отвечают короткой репликой в Dativ — глагол повторять не нужно. Чтобы поддержать отрицание, говорят `Mir auch nicht`, а чтобы вежливо возразить на минус — `Mir schon` («А мне — да!»).\n\n## Природа и темы для разговора о Швейцарии\n• **Ландшафт** — `die Landschaft` (пейзаж), `der Berg` (гора), `der See` (озеро), `der Wald` (лес), `das Dorf` (деревня), `der Strand` (пляж), `die Insel` (остров)\n• **Опыт с nie** — *Ich war noch nie in Luzern.* (Я ещё никогда не был в Люцерне.) · *Ich habe noch nie Bratwurst gegessen.* (Я ещё никогда не пробовал жареную колбаску.)",
+      "variant": "rule",
+      "badge": "Dativ · глаголы",
+      "title": "Пять глаголов с Dativ: почему глагол согласуется с вещью",
+      "body": "С глаголами `gefallen`, `stehen`, `passen`, `gehören` и `schmecken` подлежащее — сама **вещь** (в Nominativ), а **человек** стоит в Dativ. Поэтому окончание глагола зависит от числа вещи, а не от человека.\n\n## Единственное или множественное число\n• **Одна вещь (ед. ч.)** — глагол в 3-м лице ед. ч.: *Die Jacke **passt** mir.* (Куртка мне подходит.) · *Der Mantel **gefällt** uns.* (Пальто нам нравится.)\n• **Несколько вещей (мн. ч.)** — глагол во мн. ч.: *Deine Schuhe **gefallen** mir.* (Мне нравится твоя обувь.) · *Die Jeans **passen** ihm nicht.* (Джинсы на нём не сидят.)",
+      "cards": [
+        {
+          "title": "Пять главных глаголов с Dativ",
+          "badge": "Учить вместе",
+          "lines": [
+            "**gefallen** (`gefällt / gefallen`, `hat gefallen`) — нравиться внешне\n*Deine Schuhe gefallen mir sehr gut.* (Мне очень нравится твоя обувь.)",
+            "**stehen** (`steht / stehen`, `hat gestanden`) — идти, быть к лицу (цвет, фасон)\n*Die Farbe steht dir gar nicht.* (Этот цвет тебе совсем не идёт.)",
+            "**passen** (`passt / passen`, `hat gepasst`) — подходить по размеру\n*Passt Ihnen die Hose? — Ja, die passt mir super.* (Вам подходят брюки? — Да, сидят отлично.)",
+            "**gehören** (`gehört / gehören`, `hat gehört`) — принадлежать\n*Gehört euch das Velo?* (Это ваш велосипед?)",
+            "**schmecken** (`schmeckt / schmecken`, `hat geschmeckt`) — нравиться на вкус\n*Schmeckt dir der Käse?* (Тебе нравится сыр?)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Умлаут у gefallen и разница между stehen и passen",
+        "text": "• В 3-м лице ед. ч. у `gefallen` гласная `a` меняется на `ä`: *Der Mantel **gefällt** mir*, но во мн. ч. снова `a`: *Die Schuhe **gefallen** mir*.\n• `stehen` оценивает вид и цвет (идёт ли к лицу), а `passen` — только размер (не мало и не велико)."
+      },
+      "examples": [
+        {
+          "de": "Die Hose passt ihm nicht richtig, finde ich.",
+          "ru": "По-моему, эти брюки сидят на нём не очень хорошо."
+        },
+        {
+          "de": "Deine Bluse ist schön! Die steht dir sehr gut. — Danke, mir gefällt sie auch sehr gut.",
+          "ru": "Твоя блузка красивая! Она тебе очень идёт. — Спасибо, мне она тоже очень нравится."
+        },
+        {
+          "de": "Gehört euch die Tasche? — Ja, die gehört uns.",
+          "ru": "Эта сумка ваша? — Да, она наша."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2c",
+      "variant": "rule",
+      "badge": "Реакции и природа",
+      "title": "Короткие реакции на вкусы и слова о природе",
+      "body": "Когда собеседник говорит, что ему что-то нравится или не нравится, по-немецки отвечают короткой репликой в Dativ — глагол повторять не нужно. Чтобы поддержать отрицание, говорят `Mir auch nicht`, а чтобы вежливо возразить на минус — `Mir schon` («А мне — да!»).\n\n## Природа и опыт с noch nie\n• **Ландшафт** — `die Landschaft` (пейзаж), `der Berg` (гора), `der See` (озеро), `der Wald` (лес), `das Dorf` (деревня), `der Strand` (пляж), `die Insel` (остров)\n• **Если ещё не пробовал и не бывал** — используй `noch nie` («ещё никогда»): *Ich war noch nie in Luzern.* (Я ещё никогда не был в Люцерне.) · *Ich habe noch nie Bratwurst gegessen.* (Я ещё никогда не пробовал жареную колбаску.)",
       "table": {
         "caption": "Как коротко согласиться или возразить",
         "headers": [
@@ -229,12 +308,12 @@
         ]
       },
       "tip": {
-        "title": "Фонетика: связывание согласных на стыке слов (Phonetik)",
-        "text": "Если слово заканчивается на ту же или парную согласную, с которой начинается следующее (`m + m`, `n + n`, `s + s`, `t + t`, `t + d`, `d + d`), паузу не делают — два звука сливаются в один плавный, чуть более долгий согласный:\n• `m + M`, `n + N`, `s + S`: *am Mittwoch*, *in Neuenburg*, *aus Solothurn*, *Wohnst du in Nänikon?*\n• `t + d`, `d + d`: *mit dem Bus*, *Und du?*, *Gefällt dir das?*, *Wie findest du das?*, *Sind das seine Bücher?*, *Was ist denn das?*\n• `t + t`, `s + s`: *Das Hemd ist teuer, aber es sieht toll aus.*"
+        "title": "Почему на минус нельзя ответить «Mir auch»",
+        "text": "`Mir auch` соглашается только с положительной фразой. Если в первой реплике есть `nicht` (*Luzern gefällt mir nicht*), то «мне тоже нет» — это `Mir auch nicht`, а «а мне нравится» — `Mir schon`."
       },
       "swissNote": {
-        "title": "Швейцарские города и реалии в примерах",
-        "text": "В диалогах и фонетике встречаются реальные места Швейцарии: `Luzern` (Люцерн с деревянными мостами и озером), `Neuenburg` (Невшатель), `Solothurn` (Золотурн) и `Nänikon` (Нэникон под Цюрихом), а также `Schweizer Uhren` (швейцарские часы) и `Fährst du mit dem Velo?` (Ты едешь на велосипеде?)."
+        "title": "Швейцария в разговорах о вкусах",
+        "text": "В темах о Швейцарии часто обсуждают `Luzern` (Люцерн с озером и деревянными мостами), `Schweizer Uhren` (швейцарские часы), `Schokolade` (шоколад) и `Bratwurst` (жареную колбаску)."
       },
       "examples": [
         {
@@ -246,8 +325,58 @@
           "ru": "Ну, жареная колбаска мне не нравится. — Мне тоже нет. Я ещё ни разу её не ел."
         },
         {
+          "de": "Die Seen gefallen mir besonders gut. — Mir auch!",
+          "ru": "Озёра мне особенно нравятся. — Мне тоже!"
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2d",
+      "variant": "tip",
+      "badge": "Фонетика · Phonetik",
+      "title": "Связывание одинаковых и парных согласных на стыке слов",
+      "body": "В беглой немецкой речи слова не произносят с паузами по одному. Если слово заканчивается на ту же согласную (или парную глухую/звонкую), с которой начинается следующее, два звука сливаются в один плавный, чуть более долгий согласный — без разрыва и двойного «щелчка».",
+      "table": {
+        "caption": "Пары согласных на стыке слов и примеры",
+        "headers": [
+          "Стык звуков",
+          "Как звучит в живой речи"
+        ],
+        "rows": [
+          [
+            "`m + m`, `n + n`, `s + s`",
+            "*am Mittwoch* (в среду) · *in Neuenburg* (в Невшателе)\n*Wohnst du in Nänikon?* (Ты живёшь в Нэниконе?)\n*aus Solothurn* (из Золотурна) · *aus Süditalien* (с юга Италии)"
+          ],
+          [
+            "`t + d`, `d + d`",
+            "*mit dem Bus* (на автобусе) · *mit dem Velo* (на велосипеде)\n*Und du?* (А ты?) · *Gefällt dir das?* (Тебе это нравится?)\n*Wie findest du das?* (Как тебе это?) · *Was ist denn das?* (Что же это?)"
+          ],
+          [
+            "`t + t`, `s + s`",
+            "*Sind das seine Bücher?* (Это его книги?)\n*Das Hemd ist teuer, aber es sieht toll aus.* (Рубашка дорогая, но смотрится отлично.)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Как тренировать плавный стык",
+        "text": "Попробуй проговорить *mit dem Velo* или *Gefällt dir das?* как одно длинное слово на одном выдохе. Не отрывай язык после `t`, а сразу переходи в `d` — речь сразу станет естественнее и легче на слух."
+      },
+      "swissNote": {
+        "title": "Швейцарские города и Velo в примерах фонетики",
+        "text": "В тренировке произношения звучат реальные города Швейцарии: `Neuenburg` (Невшатель), `Solothurn` (Золотурн) и `Nänikon` (Нэникон под Цюрихом), а также фраза *Fährst du mit dem Velo?* (Ты едешь на велосипеде?)."
+      },
+      "examples": [
+        {
           "de": "Fährst du mit dem Velo? — Ja, am Mittwoch fahre ich nach Solothurn.",
           "ru": "Ты едешь на велосипеде? — Да, в среду я еду в Золотурн."
+        },
+        {
+          "de": "Das Hemd ist teuer, aber es sieht toll aus.",
+          "ru": "Рубашка дорогая, но смотрится отлично."
+        },
+        {
+          "de": "Wohnst du in Nänikon? — Nein, in Neuenburg.",
+          "ru": "Ты живёшь в Нэниконе? — Нет, в Невшателе."
         }
       ]
     },
@@ -256,7 +385,7 @@
       "variant": "rule",
       "badge": "Komparation · gut, gern, viel",
       "title": "Три особые степени сравнения: gut, gern и viel",
-      "body": "**Komparation** — это три степени сравнения: обычная форма (**Positiv**), сравнительная (**Komparativ**, «лучше / больше») и превосходная (**Superlativ**, «лучше всего / больше всего»). У трёх самых нужных слов — `gut`, `gern` и `viel` — меняются сами корни, поэтому их учат готовыми тройками.\n\n## Как не перепутать три тройки\n• **gut → besser → am besten** — качество вещи, умение или самочувствие (*Es geht mir wieder besser.* — Мне снова лучше.)\n• **gern → lieber → am liebsten** — личное предпочтение в действии (*Ich möchte lieber halbtags arbeiten.* — Я предпочёл бы работать полдня.)\n• **viel → mehr → am meisten** — количество, частота или цена (*Im Café kostet Kaffee am meisten.* — В кафе кофе стоит больше всего.)",
+      "body": "**Komparation** — это три степени сравнения: обычная форма (**Positiv**), сравнительная (**Komparativ**, «лучше / охотнее / больше») и превосходная (**Superlativ**, «лучше всего / охотнее всего / больше всего»). У трёх самых частых слов — `gut`, `gern` и `viel` — меняются сами корни, поэтому их учат готовыми тройками.\n\n## Усиление и порядок слов\n• **Ещё больше** — перед Komparativ часто добавляют `noch`: *noch besser* (ещё лучше), *noch lieber* (ещё охотнее), *noch mehr* (ещё больше).\n• **Superlativ на 1-м месте** — если вынести `Am liebsten` или `Am meisten` в начало фразы, глагол остаётся на 2-м месте: *Am liebsten **esse** ich Spaghetti.* (Больше всего я люблю есть спагетти.)",
       "table": {
         "caption": "Степени сравнения gut, gern, viel",
         "headers": [
@@ -283,8 +412,8 @@
         ]
       },
       "tip": {
-        "title": "Частая ловушка: besser или lieber",
-        "text": "Для выбора действия («предпочитаю, охотнее») в немецком всегда ставят **lieber**: *Ich möchte lieber nur halbtags arbeiten.* (Я бы предпочёл работать только полдня.) А **besser** оценивает качество и результат: *Was findest du besser? Das Hemd oder die Bluse?*"
+        "title": "В Superlativ всегда два слова: am + -sten",
+        "text": "Не теряй предлог `am` перед превосходной степенью: *am besten*, *am liebsten*, *am meisten*. Самостоятельно без `am` эти формы в конце предложения не употребляют."
       },
       "examples": [
         {
@@ -303,10 +432,63 @@
     },
     {
       "id": "ins-13-3b",
+      "variant": "rule",
+      "badge": "besser · lieber · mehr",
+      "title": "Как не путать besser, lieber и mehr",
+      "body": "У трёх троек степеней сравнения чёткое разделение по смыслу: качество и самочувствие (`besser`), личное предпочтение в действии (`lieber`) и количество или цена (`mehr`). Выбор зависит от того, что именно ты сравниваешь.",
+      "cards": [
+        {
+          "title": "gut → besser → am besten",
+          "badge": "Качество и умение",
+          "lines": [
+            "**Оценка вещи** — *Was findest du besser? Das Hemd oder die Bluse?* (Что тебе кажется лучше — рубашка или блузка?)",
+            "**Умение** — *Er kann gut kochen, noch besser Velos reparieren und am besten Schach spielen.* (Он хорошо готовит, ещё лучше чинит велосипеды, а лучше всего играет в шахматы.)",
+            "**Самочувствие** — *Ich war krank, aber jetzt geht es mir wieder besser.* (Я болел, но сейчас мне снова лучше.)"
+          ]
+        },
+        {
+          "title": "gern → lieber → am liebsten",
+          "badge": "Личное предпочтение",
+          "lines": [
+            "**Выбор действия** — *Ich möchte lieber nur halbtags arbeiten.* (Я предпочёл бы работать только полдня.)",
+            "**Любимое занятие** — *Am liebsten koche ich.* (Больше всего я люблю готовить.)",
+            "**С глаголами вкуса** — *Welche Farben mögt ihr am liebsten?* (Какие цвета вы любите больше всего?)"
+          ]
+        },
+        {
+          "title": "viel → mehr → am meisten",
+          "badge": "Количество и цена",
+          "lines": [
+            "**Цена** — *Im Supermarkt kostet Kaffee mehr, aber am meisten kostet er im Café.* (В супермаркете кофе стоит больше, а больше всего — в кафе.)",
+            "**Частота и объём** — *Noch mehr isst mein Bruder. Und am meisten esse ich.* (Ещё больше ест мой брат. А больше всего ем я.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Быстрая проверка: besser или lieber",
+        "text": "Если можешь заменить слово на «охотнее / предпочёл бы» — ставь **lieber** (*Ich möchte lieber halbtags arbeiten*). Если речь о качестве, здоровье или результате («лучше по уровню») — ставь **besser** (*Es geht mir wieder besser*)."
+      },
+      "examples": [
+        {
+          "de": "Wie ist dein Job? — Es geht. Ich möchte lieber nur halbtags arbeiten.",
+          "ru": "Как твоя работа? — Так себе. Я бы предпочёл работать только полдня."
+        },
+        {
+          "de": "Was findest du besser? Das Hemd oder die Bluse? — Die Bluse, aber am besten gefällt mir der Pullover.",
+          "ru": "Что тебе кажется лучше — рубашка или блузка? — Блузка, но лучше всего мне нравится свитер."
+        },
+        {
+          "de": "Im Supermarkt kostet der Kuchen viel, in der Bäckerei mehr und am meisten kostet er im Café.",
+          "ru": "В супермаркете пирог стоит много, в пекарне больше, а больше всего он стоит в кафе."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-3c",
       "variant": "swiss",
       "badge": "В Швейцарии · Velo и идиомы",
       "title": "Рекорды, das Velo и выражения про одежду",
-      "body": "Для рассказа о хобби, тренировках и результатах пригодятся слова из истории о велорекорде: `vorwärts` (вперёд), `rückwärts` (задом наперёд), `schwer` (трудно), `trainieren` (тренироваться), `der Rekord` (рекорд), `zufrieden` (довольный).\n\nВ разговорной речи часто встречаются образные выражения (**Redewendungen**) с названиями одежды.",
+      "body": "Для рассказа о хобби, тренировках и достижениях пригодятся слова из истории о велорекорде: `vorwärts` (вперёд), `rückwärts` (задом наперёд), `schwer` (трудно), `trainieren` (тренироваться), `der Rekord` (рекорд), `zufrieden` (довольный).\n\nВ живой речи также часто звучат устойчивые выражения (**Redewendungen**) с названиями одежды — их смысл переносный, не буквальный.",
       "cards": [
         {
           "title": "Три идиомы про одежду (Redewendungen)",
@@ -341,8 +523,8 @@
       "id": "ins-13-4a",
       "variant": "rule",
       "badge": "welcher? и dieser",
-      "title": "Вопрос «какой?» (welcher) и указание «этот» (dieser)",
-      "body": "Когда перед тобой несколько похожих вещей, чтобы уточнить «какая именно?», используют вопросительное слово **Frageartikel** `welch-`, а в ответе — указательное **Demonstrativpronomen** `dies-` («вот этот / эта / это / эти»). Оба слова берут точно такие же окончания, как определённый артикль `der / das / die / den`.\n\n## Правило для мужского рода\n• **Nominativ** (кто / что — с `gefallen`, `stehen`, `passen`, `gehören`, `sein`) — окончание `-er`: *Welch**er** Mantel? — Dies**er** hier.*\n• **Akkusativ** (кого / что — с `finden`, `kaufen`, `nehmen`, `mögen`, `möchten`, `hören`) — окончание `-en`: *Welch**en** Koffer? — Dies**en** da.*\n• **Средний род, женский род и множественное число** в обоих падежах совпадают (`-es`, `-e`, `-e`).",
+      "title": "Вопрос «какой?» (welcher) и ответ «этот» (dieser)",
+      "body": "Когда перед тобой несколько похожих вещей, чтобы уточнить «какая именно?», используют вопросительный артикль (**Frageartikel**) `welch-`, а в ответе — указательное слово (**Demonstrativpronomen**) `dies-` («вот этот / эта / это / эти»). Оба слова просто копируют окончания определённого артикля `der / das / die / den`.\n\n## Как выбрать окончание для мужского рода\n• **Nominativ** (кто / что — с `gefallen`, `stehen`, `passen`, `gehören`, `sein`) — окончание `-er`: *Welch**er** Mantel gefällt dir? — Dies**er** hier.* (Какое пальто тебе нравится? — Вот это.)\n• **Akkusativ** (кого / что — с `finden`, `kaufen`, `nehmen`, `mögen`, `möchten`, `hören`) — окончание `-en`: *Welch**en** Koffer findest du schön? — Dies**en** da.* (Какой чемодан тебе нравится? — Вон тот.)\n• **Средний род, женский род и множественное число** в обоих падежах совпадают (`-es`, `-e`, `-e`).",
       "table": {
         "caption": "Окончания welcher? и dieser в Nominativ и Akkusativ",
         "headers": [
@@ -375,11 +557,11 @@
       },
       "tip": {
         "title": "hier, da, dort и время в Akkusativ",
-        "text": "• К `dieser` часто добавляют `hier` (вот этот здесь), `da` или `dort` (вон тот там): *Welche Jacke meinst du? — Diese hier.*\n• Выражения времени с `dies-` стоят в Akkusativ: *Gehen wir **dieses** Wochenende ins Kino?* (Пойдём в эти выходные в кино?)"
+        "text": "• К `dieser` часто добавляют `hier` (вот этот здесь), `da` или `dort` (вон тот там): *Welche Jacke meinst du? — Diese hier.* Если вещь уже назвали, существительное в ответе можно опустить.\n• Выражения времени с `dies-` стоят в Akkusativ: *Gehen wir **dieses** Wochenende ins Kino?* (Пойдём в эти выходные в кино?)"
       },
       "swissNote": {
-        "title": "Швейцарские слова в вопросах с welcher и dieser",
-        "text": "В повседневных вопросах следи за родом швейцарских слов: **der Jupe** (м. р. → *Welcher Jupe gefällt dir? — Dieser hier.*), **das Velo** (ср. р. → *Welches Velo gehört dir? — Dieses da.*), а глагол «жарить на гриле» в Швейцарии — **grillieren** *(в Германии grillen)*: *Diese Würste kann man gut grillieren.*"
+        "title": "Швейцарские слова с welcher и dieser",
+        "text": "В вопросах следи за родом швейцарских слов: **der Jupe** (м. р. → *Welcher Jupe gefällt dir? — Dieser hier.*), **das Velo** (ср. р. → *Welches Velo gehört dir? — Dieses da.*), а глагол «жарить на гриле» в Швейцарии — **grillieren** *(в Германии grillen)*: *Diese Würste kann man gut grillieren.*"
       },
       "examples": [
         {
@@ -387,8 +569,8 @@
           "ru": "Какую куртку ты имеешь в виду? — Вот эту. — Это что, шутка? Она же совсем скучная."
         },
         {
-          "de": "Welcher Koffer gehört Tom? — Ich glaube, dieser da.",
-          "ru": "Какой чемодан принадлежит Тому? — Думаю, вон тот."
+          "de": "Welcher Koffer gehört Tom? — Ich glaube, dieser da. Und wem gehört dieser Koffer?",
+          "ru": "Какой чемодан принадлежит Тому? — Думаю, вон тот. А кому принадлежит этот чемодан?"
         },
         {
           "de": "Welchen Koffer findest du schön? — Diesen hier. Und du?",
@@ -400,8 +582,8 @@
       "id": "ins-13-4b",
       "variant": "rule",
       "badge": "Глагол mögen",
-      "title": "Спряжение и употребление глагола mögen («любить / нравиться»)",
-      "body": "Глагол `mögen` (любить, относиться с симпатией) ставят обычно с **существительным** в Akkusativ: цветом, едой, днём недели, человеком (*Ich mag Rot*, *Ich mag den Montag nicht*). Спрягается он как модальный глагол: в единственном числе гласная `ö` меняется на `a`, а у `ich` и `er / es / sie` нет личных окончаний.\n\n## Когда mögen, а когда gefallen или gern\n• **mögen + существительное (Akkusativ)** — *Welchen Wochentag magst du am liebsten?* (Какой день недели ты любишь больше всего?)\n• **gefallen + Dativ** — *Mir gefällt Blau besser.* (Мне больше нравится синий.)\n• **глагол + gern / lieber** — *Welche Musik hörst du gern?* (Какую музыку ты любишь слушать?)",
+      "title": "Спряжение глагола mögen и отличие от möchten",
+      "body": "Глагол `mögen` (любить, относиться с симпатией) обычно стоит с **существительным** в Akkusativ: цветом, едой, днём недели, человеком (*Ich mag Rot*, *Ich mag den Montag nicht*). Спрягается он по образцу модальных глаголов: в единственном числе гласная `ö` меняется на `a`, а у `ich` и `er / es / sie` нет личных окончаний.\n\n## Когда mögen, а когда gefallen или gern\n• **mögen + существительное (Akkusativ)** — *Welchen Wochentag magst du am liebsten?* (Какой день недели ты любишь больше всего?)\n• **gefallen + Dativ** — *Mir gefällt Blau besser.* (Мне больше нравится синий.)\n• **глагол + gern / lieber** — *Welche Musik hörst du gern?* (Какую музыку ты любишь слушать?)",
       "table": {
         "caption": "Спряжение глагола mögen (Perfekt: hat gemocht)",
         "headers": [
@@ -444,7 +626,7 @@
       },
       "tip": {
         "title": "Не путай mögen и möchten",
-        "text": "`mögen` говорит о постоянном вкусе (*Ich **mag** Fisch* — Я люблю рыбу), а `möchten` — о вежливом желании прямо сейчас (*Ich **möchte** ein Spiel kaufen* — Я хотел бы купить игру). С `mögen` в единственном числе буква `ö` всегда исчезает (`mag / magst / mag`)."
+        "text": "`mögen` говорит о постоянном вкусе (*Ich **mag** Fisch* — Я люблю рыбу), а `möchten` — о вежливом желании прямо сейчас (*Ich **möchte** ein Spiel kaufen* — Я хотел бы купить игру). С `mögen` в единственном числе буква `ö` всегда исчезает (`mag / magst / mag`), а во множественном возвращается (`mögen / mögt`)."
       },
       "examples": [
         {
@@ -464,9 +646,9 @@
     {
       "id": "ins-13-5a",
       "variant": "rule",
-      "badge": "В универмаге",
-      "title": "Этажи в Warenhaus, примерка одежды и касса",
-      "body": "В большом универмаге (`das Warenhaus`) ориентируются по трём этажам: `das Untergeschoss` (нижний / цокольный), `das Erdgeschoss` (первый, на уровне улицы) и `das Obergeschoss` (верхний). На стойке информации (`der Kundendienst`) и у продавца выручают короткие вежливые вопросы.\n\n## Где (im) и куда (ins)\n• **Wo? (где?) → im** (`in + dem`, Dativ) — *Die Drogerie finden Sie **im Erdgeschoss**.* (Дрогерию Вы найдёте на первом этаже.)\n• **Wohin? (куда?) → ins** (`in + das`, Akkusativ) — *Da müssen Sie **ins Obergeschoss** gehen.* (Вам нужно подняться на верхний этаж.)\n• **Отделы** — `Damenmode / Herrenmode / Kindermode` (одежда), `Drogerie / Kosmetik` (`Zahnbürste`, `Zahnpasta`, `Seife`), `Schmuck` (украшения), `Glas und Geschirr` (стекло и посуда), `Eingang` (вход), `Ausgang` (выход).",
+      "badge": "Универмаг · Этажи",
+      "title": "Ориентация в Warenhaus: этажи, отделы и im / ins",
+      "body": "В большом универмаге (`das Warenhaus`) ориентируются по трём этажам: `das Untergeschoss` (нижний / цокольный), `das Erdgeschoss` (первый, на уровне улицы) и `das Obergeschoss` (верхний). Все три слова среднего рода (`das`), поэтому предлог `in` сливается с артиклем в короткую форму.\n\n## Где (im) и куда (ins)\n• **Wo? (где? — Dativ)** — `in + dem = im`: *Die Drogerie finden Sie **im Erdgeschoss**.* (Дрогерию Вы найдёте на первом этаже.)\n• **Wohin? (куда? — Akkusativ)** — `in + das = ins`: *Da müssen Sie **ins Obergeschoss** gehen.* (Вам нужно подняться на верхний этаж.)\n• **Отделы и ориентиры** — `Damenmode / Herrenmode / Kindermode` (одежда), `Drogerie / Kosmetik` (`Zahnbürste`, `Zahnpasta`, `Seife`), `Schmuck` (украшения), `Glas und Geschirr` (стекло и посуда), `Eingang` (вход), `Ausgang` (выход).",
       "cards": [
         {
           "title": "На стойке информации (Kundendienst)",
@@ -476,25 +658,15 @@
             "**Wissen Sie das vielleicht? / Wo finde ich Kinderkleider?**\nВы случайно не знаете? / Где мне найти детскую одежду?",
             "**Da müssen Sie ins Obergeschoss gehen. / Die finden Sie im Erdgeschoss.**\nВам нужно пройти на верхний этаж. / Их Вы найдёте на первом этаже."
           ]
-        },
-        {
-          "title": "Примерка, размер и касса",
-          "badge": "У продавца",
-          "lines": [
-            "**Entschuldigung, können Sie mir bitte helfen? Ich brauche eine Hose.**\nИзвините, Вы не могли бы мне помочь? Мне нужны брюки.",
-            "**Haben Sie die Hose auch in Grösse 38 / in Rot?**\nУ Вас есть эти брюки также 38-го размера / красного цвета?",
-            "**Ist die Grösse so richtig? / Danke, dann probiere ich sie gern mal.**\nРазмер подходит? / Спасибо, тогда я с удовольствием их примерю.",
-            "**Ja, die passt mir. Die nehme ich. Wo ist denn die Kasse?**\nДа, она мне подходит. Я её беру. А где касса?"
-          ]
         }
       ],
       "tip": {
-        "title": "Глагол wissen («знать») и отделяемое anziehen",
-        "text": "• `wissen` в единственном числе меняет гласную на `ei`, а у `ich` и `er/es/sie` нет окончания: `ich weiss`, `du weisst`, `er weiss`, `wir wissen`, `Sie wissen` (*Weisst du das?* — Ты это знаешь?).\n• `anziehen` (надевать) — отделяемый глагол: *Ich **ziehe** sie mal **an**.* (Я примерю/надену её.) · *Welchen Pullover soll ich **anziehen**?*"
+        "title": "Особый глагол wissen («знать»)",
+        "text": "Глагол `wissen` в единственном числе меняет гласную на `ei`, а у `ich` и `er / es / sie` нет личных окончаний: `ich weiss`, `du weisst`, `er weiss`, `wir wissen`, `ihr wisst`, `Sie wissen` (Perfekt: `hat gewusst`). Пример: *Weisst du das?* (Ты это знаешь?)"
       },
       "swissNote": {
-        "title": "В Швейцарии: das Warenhaus, probieren и Grösse через ss",
-        "text": "• **das Warenhaus** (`¨-er`) — стандартное швейцарское слово для универмага *(в Германии чаще Kaufhaus)*.\n• **probieren** (`hat probiert`) в Швейцарии означает «примерять одежду» *(в Германии обычно anprobieren)*: *Danke, dann probiere ich sie gern mal.*\n• В словах **die Grösse** (`-n`), **weiss / weisst** и **Erdgeschoss / Obergeschoss / Untergeschoss** в Швейцарии всегда пишут `ss`."
+        "title": "В Швейцарии: das Warenhaus и ss в словах weiss / Geschoss",
+        "text": "• **das Warenhaus** (`¨-er`) — стандартное швейцарское слово для универмага *(в Германии чаще Kaufhaus)*.\n• В словах **weiss / weisst** и **Erdgeschoss / Obergeschoss / Untergeschoss** в Швейцарии всегда пишут `ss`."
       },
       "examples": [
         {
@@ -502,8 +674,49 @@
           "ru": "Извините, пожалуйста, где мне найти украшения? — Они на первом этаже."
         },
         {
-          "de": "Haben Sie den Jupe auch in Grösse 40? — Leider nicht. In Grösse 40 haben wir ihn nur noch in Blau.",
-          "ru": "У Вас есть эта юбка также 40-го размера? — К сожалению, нет. В 40-м размере она осталась только синего цвета."
+          "de": "Ich möchte ein Spiel für meine Tochter kaufen. Wo finde ich das? — Da müssen Sie ins Obergeschoss gehen.",
+          "ru": "Я хочу купить игру для дочки. Где мне её найти? — Вам нужно подняться на верхний этаж."
+        },
+        {
+          "de": "Wo gibt es denn hier Blusen? Weisst du das? — Ja, im Erdgeschoss.",
+          "ru": "А где тут продаются блузки? Ты знаешь? — Да, на первом этаже."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5b",
+      "variant": "rule",
+      "badge": "Универмаг · Примерка",
+      "title": "Примерка одежды, размер, цвет и касса",
+      "body": "В отделе одежды общение с продавцом строится вокруг четырёх вопросов: попросить помощь, уточнить размер (`die Grösse`), спросить другой цвет (`in Rot / in Weiss`) и найти кассу (`die Kasse`).\n\nЕсли вещь подходит, говорят коротко: *Die passt mir. Die nehme ich.* (Она мне подходит. Я её беру.)",
+      "cards": [
+        {
+          "title": "Диалог с продавцом",
+          "badge": "Примерка и покупка",
+          "lines": [
+            "**Entschuldigung, können Sie mir bitte helfen? Ich brauche eine Hose.**\nИзвините, Вы не могли бы мне помочь? Мне нужны брюки.",
+            "**Haben Sie die Hose auch in Grösse 38 / in Rot?**\nУ Вас есть эти брюки также 38-го размера / красного цвета?",
+            "**Ist die Grösse so richtig? / Danke, dann probiere ich sie gern mal.**\nРазмер подходит? / Спасибо, тогда я с удовольствием их примерю.",
+            "**Ja, die passt mir. Die nehme ich. Wo ist denn die Kasse?**\nДа, она мне подходит. Я её беру. А где касса?"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Отделяемый глагол anziehen («надевать»)",
+        "text": "У `anziehen` (Perfekt: `hat angezogen`) приставка `an-` отделяется и уходит в конец фразы: *Ich **ziehe** sie mal **an**.* (Я примерю/надену её.) С модальным глаголом `anziehen` стоит целиком в конце: *Welchen Pullover soll ich **anziehen**?* (Какой свитер мне надеть?)"
+      },
+      "swissNote": {
+        "title": "В Швейцарии: probieren и die Grösse через ss",
+        "text": "• **probieren** (`hat probiert`) в Швейцарии означает «примерять одежду» *(в Германии обычно anprobieren)*: *Sie haben eine blaue Jacke probiert.* (Вы примерили синюю куртку.)\n• Слово **die Grösse** (`-n`, размер) в Швейцарии всегда пишется через `ss`."
+      },
+      "examples": [
+        {
+          "de": "Hm, die Hose ist ein bisschen klein. Haben Sie die auch in Grösse 38? — Leider nicht in Schwarz. Aber in Weiss habe ich sie auch in 38.",
+          "ru": "Хм, эти брюки немного малы. У Вас есть они 38-го размера? — К сожалению, нет в чёрном. Но в белом они есть в 38-м."
+        },
+        {
+          "de": "Haben Sie den Jupe auch in Grösse 40? — In Grösse 40 haben wir ihn nur noch in Blau.",
+          "ru": "У Вас есть эта юбка также 40-го размера? — В 40-м размере она осталась только синего цвета."
         },
         {
           "de": "Entschuldigung, wo ist denn die Kasse? — Dort vor dem Ausgang können Sie bezahlen.",
@@ -512,39 +725,38 @@
       ]
     },
     {
-      "id": "ins-13-5b",
+      "id": "ins-13-5c",
       "variant": "swiss",
-      "badge": "В Швейцарии · Скидки и работа",
-      "title": "Скидки в магазине, вывески и защитная одежда (Schutzkleidung)",
-      "body": "В швейцарских магазинах цены фиксированы, но при мелком браке (`ein kleiner Fehler`) можно вежливо попросить скидку (**einen Rabatt aushandeln**) — главное, чтобы товар продавался по обычной цене (**Normalpreis**), а не по акции (**Aktion**).\n\nНа многих рабочих местах в Швейцарии обязательна специальная защитная одежда (**die Schutzkleidung**), которая снижает риск производственных травм (`der Arbeitsunfall = der Berufsunfall`, около 250'000 случаев в год).",
+      "badge": "В Швейцарии · Скидки",
+      "title": "Когда просить скидку (Rabatt) и как читать вывески",
+      "body": "В швейцарских магазинах цены фиксированы, но при мелком браке (`ein kleiner Fehler`) можно вежливо попросить скидку (**einen Rabatt aushandeln**). Главное условие — товар продаётся по обычной цене (**Normalpreis**), а не по акции (**Aktion**).\n\nВ объявлениях о распродаже и часах работы важно читать формулировки буквально: от этого зависит цена и то, открыт ли магазин.",
       "cards": [
         {
-          "title": "Когда можно попросить скидку (Rabatt)",
-          "badge": "Магазин и вывески",
+          "title": "Как обсудить скидку у кассы",
+          "badge": "Rabatt",
           "lines": [
             "**Повод для скидки** — `Ein Knopf fehlt.` (Нет пуговицы.) · `Das T-Shirt hat einen Fleck.` (На футболке пятно.) · `Die Farbe ist weg.` (Слезла краска.)",
-            "**Фраза у кассы** — *Schauen Sie, der Velohelm hat hier einen kleinen Fehler. Gibt es da einen Rabatt?* (Посмотрите, у шлема тут небольшой дефект. Можно получить скидку?)",
-            "**Вывески** — `Grosser Winter-Ausverkauf: Alles muss raus — nur noch 50 %` (Зимняя распродажа: скидка 50 %) · `Wir machen Betriebsferien!` (Фирма в отпуске с ... по ...)"
+            "**Вежливый вопрос** — *Schauen Sie, der Velohelm hat hier einen kleinen Fehler. Gibt es da einen Rabatt?* (Посмотрите, у велошлема тут небольшой дефект. Возможна ли скидка?)",
+            "**Ответ продавца** — *Hm, wir können Ihnen einen Rabatt von 5 Franken geben. In Ordnung?* (Мы можем дать Вам скидку 5 франков. Подойдёт?)"
           ]
         },
         {
-          "title": "Защитная одежда на работе (Schutzkleidung)",
-          "badge": "Профессии",
+          "title": "Частые вывески в магазинах",
+          "badge": "Вывески",
           "lines": [
-            "**Голова и глаза** — `der Schutzhelm` (каска) · `die Schutzbrille` (защитные очки)",
-            "**Руки и тело** — `die Schutzhandschuhe` (защитные перчатки) · `der Schutzanzug` (защитный костюм)",
-            "**Ноги** — `die Sicherheitsschuhe` (защитные ботинки)",
-            "**Кто носит** — `der Bauarbeiter` (строитель), `der Automechaniker` (автомеханик), `der Chemiker` (химик), `der Schweisser` (сварщик), `der Feuerwehrmann` (пожарный)"
+            "**Grosser Winter-Ausverkauf: Alles muss raus — nur noch 50 %** — зимняя распродажа: товар стоит лишь половину прежней цены",
+            "**Wir machen Betriebsferien! Vom 03.07. – 24.07. geschlossen** — отпуск магазина; снова откроется 25.07",
+            "**Samstag 8.00 – 13.00 Uhr** — по субботам многие пекарни и лавки закрываются уже в обед"
           ]
         }
       ],
       "tip": {
-        "title": "Как читать вывески о распродаже и часах работы",
-        "text": "• `Ab sofort nur noch 50 %` значит «теперь стоит лишь половину цены» (дешевле, а не дороже).\n• `Vom 03.07. – 24.07. geschlossen` значит, что магазин откроется снова 25.07.\n• По субботам многие пекарни и лавки закрываются уже в обед, например `Samstag 8.00 – 13.00 Uhr` — во второй половине дня хлеб уже не купить."
+        "title": "Не путай «nur noch 50 %» с наценкой",
+        "text": "Формулировка `Ab sofort nur noch 50 %` означает «отныне всего 50 % от цены», то есть вещи стали вдвое дешевле, а не дороже. А если написано `10–25 % Rabatt`, то от цены вычитают от 10 до 25 процентов."
       },
       "swissNote": {
-        "title": "Швейцарские обозначения: Aktion, Fr., 250'000 и das E-Mail",
-        "text": "• **die Aktion** (`-en`) — товар со скидкой по акции в магазине; на акционные товары дополнительный `Rabatt` обычно не дают.\n• Цены пишут через `Fr.` с точкой перед раппенами (`Fr. 55.00`, `Fr. 69.95`), а тысячи в числах отделяют апострофом: `250'000`.\n• «Сварщик» пишется через `ss`: **der Schweisser**.\n• Электронное письмо в Швейцарии среднего рода: **ein E-Mail schreiben** (`das E-Mail`)."
+        "title": "Швейцарские обозначения: Aktion, Fr. и das E-Mail",
+        "text": "• **die Aktion** (`-en`) — товар по акции в магазине; на акционные товары дополнительный `Rabatt` обычно не дают.\n• Цены пишут через `Fr.` с точкой перед раппенами (`Fr. 55.00`, `Fr. 69.95`).\n• Электронное письмо в Швейцарии среднего рода: **ein E-Mail schreiben** (`das E-Mail`)."
       },
       "examples": [
         {
@@ -552,12 +764,70 @@
           "ru": "Я бы взял этот велошлем, но у него небольшой дефект. Возможна ли скидка?"
         },
         {
-          "de": "Hm, wir können Ihnen einen Rabatt von 5 Franken geben. In Ordnung? — Okay, dann nehme ich ihn.",
-          "ru": "Хм, мы можем дать Вам скидку 5 франков. Подойдёт? — Хорошо, тогда я его беру."
+          "de": "Hm, wir können Ihnen einen Rabatt von 5 Franken geben. In Ordnung? — Okay, dann nehme ich ihn.",
+          "ru": "Хм, мы можем дать Вам скидку 5 франков. Подойдёт? — Хорошо, тогда я его беру."
         },
+        {
+          "de": "Unser Geschäft ist vom 03.07. bis 24.07. geschlossen. Ab dem 25.07. sind wir wieder da.",
+          "ru": "Наш магазин закрыт с 03.07 по 24.07. С 25.07 мы снова работаем."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5d",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Работа",
+      "title": "Защитная одежда на работе (Schutzkleidung)",
+      "body": "На многих рабочих местах в Швейцарии обязательна специальная защитная одежда (**die Schutzkleidung**). Она снижает риск производственных травм (`der Arbeitsunfall = der Berufsunfall`, около 250'000 случаев в год), особенно травм рук и кистей.\n\nНазвания элементов спецодежды легко собирать из двух корней: `Schutz-` (защита) или `Sicherheits-` (безопасность) + предмет одежды.",
+      "table": {
+        "caption": "Элементы Schutzkleidung и что они защищают",
+        "headers": [
+          "Часть тела",
+          "Защитная одежда и перевод"
+        ],
+        "rows": [
+          [
+            "Голова (`der Kopf`)",
+            "**der Schutzhelm** (`-e`) — защитная каска"
+          ],
+          [
+            "Глаза (`die Augen`)",
+            "**die Schutzbrille** (`-n`) — защитные очки"
+          ],
+          [
+            "Руки (`die Hände`)",
+            "**die Schutzhandschuhe** (`Pl.`) — защитные перчатки"
+          ],
+          [
+            "Тело (`der Körper`)",
+            "**der Schutzanzug** (`¨-e`) — защитный костюм"
+          ],
+          [
+            "Ноги (`die Füsse`)",
+            "**die Sicherheitsschuhe** (`Pl.`) — защитные ботинки"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Кому какая защита нужна на работе",
+        "text": "В рабочих диалогах часто упоминают профессии: `der Bauarbeiter` (строитель), `der Automechaniker` (автомеханик), `der Chemiker` (химик), `der Schweisser` (сварщик) и `der Feuerwehrmann` (пожарный). Например, сварщику и химику нужны `Schutzbrille` и `Schutzhandschuhe`, а строителю и пожарному — `Schutzhelm` и `Sicherheitsschuhe`."
+      },
+      "swissNote": {
+        "title": "В Швейцарии: 250'000 и der Schweisser через ss",
+        "text": "• Тысячи в числах в Швейцарии отделяют апострофом: `250'000` (двести пятьдесят тысяч).\n• «Сварщик» (`der Schweisser`) и «ступни» (`die Füsse`) пишутся через `ss`."
+      },
+      "examples": [
         {
           "de": "Ich bin Feuerwehrmann. Da brauche ich einen Schutzhelm und Sicherheitsschuhe.",
           "ru": "Я пожарный. Для этого мне нужны защитная каска и защитные ботинки."
+        },
+        {
+          "de": "Ich denke, ein Automechaniker braucht eine Schutzbrille, Handschuhe und Sicherheitsschuhe.",
+          "ru": "Я думаю, автомеханику нужны защитные очки, перчатки и защитные ботинки."
+        },
+        {
+          "de": "Ich arbeite als Verkäuferin. Ich brauche keine Schutzkleidung.",
+          "ru": "Я работаю продавщицей. Мне защитная одежда не нужна."
         }
       ]
     },
@@ -566,7 +836,7 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Пять частых ошибок перед проверкой",
-      "body": "Проверь эти пять точек — на них чаще всего теряют баллы в итоговом тесте.\n\n• **Мужской род: Nominativ или Akkusativ**\n  С `gefallen`, `stehen`, `passen`, `gehören`, `sein` — `der / welcher / dieser` (*Welcher Mantel gefällt dir? — Dieser.*). С `finden`, `kaufen`, `nehmen`, `mögen` — `den / welchen / diesen` (*Den finde ich schön.*).\n• **Глагол согласуется с вещью, а не с человеком**\n  *Die Hose **passt** mir* (ед. ч.), но *Die Schuhe **passen** mir* (мн. ч.). И не путай `ihm` (ему) с `ihr` (ей).\n• **besser, lieber или mehr**\n  Качество и самочувствие — `besser / am besten`; предпочтение в действии — `lieber / am liebsten`; количество и цена — `mehr / am meisten`.\n• **Особые формы mögen и wissen**\n  В 1-м и 3-м лице нет окончаний: `ich mag / er mag`, `ich weiss / er weiss`. Во множественном числе снова `ö` (`wir mögen`, `ihr mögt`).\n• **Этажи и швейцарские слова**\n  «Где?» — `im Erdgeschoss`, «куда?» — `ins Obergeschoss gehen`. В Швейцарии: `der Jupe`, `das Foulard`, `das Velo`, `probieren` (примерять), `die Aktion`, `Grösse` и `weiss` через `ss`.",
+      "body": "Проверь эти пять точек — на них чаще всего теряют баллы в итоговом тесте.\n\n• **Мужской род: Nominativ или Akkusativ**\n  С `gefallen`, `stehen`, `passen`, `gehören`, `sein` — `der / welcher / dieser` (*Welcher Mantel gefällt dir? — Dieser.*). С `finden`, `kaufen`, `nehmen`, `mögen` — `den / welchen / diesen` (*Den finde ich schön.*).\n• **Глагол согласуется с вещью, а не с человеком**\n  *Die Hose **passt** mir* (ед. ч.), но *Die Schuhe **passen** mir* (мн. ч.). И не путай `ihm` (ему) с `ihr` (ей).\n• **besser, lieber или mehr**\n  Качество и самочувствие — `besser / am besten`; предпочтение в действии — `lieber / am liebsten`; количество и цена — `mehr / am meisten`.\n• **Особые формы mögen и wissen**\n  В 1-м и 3-м лице нет окончаний: `ich mag / er mag`, `ich weiss / er weiss`. Во множественном числе снова `ö` (`wir mögen`, `ihr mögt`).\n• **Этажи и швейцарские слова**\n  «Где?» — `im Erdgeschoss`, «куда?» — `ins Obergeschoss gehen`. В Швейцарии: `der Jupe`, `das Foulard`, `das Velo`, `probieren` (примерять), `die Aktion`, `Grösse`, `weiss` и `Schweisser` через `ss`.",
       "examples": [
         {
           "de": "Welcher Mantel gefällt dir? — Dieser dort. — Hm, den finde ich nicht so schön.",
@@ -635,8 +905,8 @@
       "order": 1,
       "badge": "Урок 1",
       "title": "Одежда и указательные der / das / die",
-      "subtitle": "Вещи из гардероба, der Jupe / das Foulard и Nominativ vs Akkusativ",
-      "minutes": 6,
+      "subtitle": "Гардероб, антонимы с zu, der Jupe / das Foulard и Nominativ vs Akkusativ",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -647,12 +917,16 @@
           "exerciseId": "l13-s1-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-13-1b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l13-s1-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-13-1b"
+          "insightId": "ins-13-1c"
         },
         {
           "kind": "exercise",
@@ -669,8 +943,8 @@
       "order": 2,
       "badge": "Урок 2",
       "title": "Dativ: нравится, идёт и подходит",
-      "subtitle": "mir / dir / ihm / ihr / Ihnen, глаголы с Dativ, реакции и фонетика",
-      "minutes": 6,
+      "subtitle": "mir / dir / ihm / ihr / Ihnen, 5 глаголов с Dativ, реакции и фонетика",
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
@@ -681,20 +955,28 @@
           "exerciseId": "l13-s2-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l13-s2-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-13-2b"
         },
         {
           "kind": "exercise",
-          "exerciseId": "l13-s2-03"
+          "exerciseId": "l13-s2-02"
         },
         {
           "kind": "exercise",
           "exerciseId": "l13-s2-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s2-03"
         }
       ]
     },
@@ -703,8 +985,8 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Сравнения: gut, gern, viel",
-      "subtitle": "besser / am besten, lieber / am liebsten, mehr / am meisten и идиомы",
-      "minutes": 5,
+      "subtitle": "besser / lieber / mehr, Superlativ, das Velo и идиомы про одежду",
+      "minutes": 6,
       "items": [
         {
           "kind": "insight",
@@ -715,20 +997,24 @@
           "exerciseId": "l13-s3-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l13-s3-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-13-3b"
         },
         {
           "kind": "exercise",
-          "exerciseId": "l13-s3-03"
+          "exerciseId": "l13-s3-02"
         },
         {
           "kind": "exercise",
           "exerciseId": "l13-s3-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s3-03"
         }
       ]
     },
@@ -772,7 +1058,7 @@
       "badge": "Урок 5",
       "title": "В универмаге, скидки и спецодежда",
       "subtitle": "Этажи Warenhaus, примерка (probieren), Rabatt и Schutzkleidung",
-      "minutes": 6,
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
@@ -783,16 +1069,24 @@
           "exerciseId": "l13-s5-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l13-s5-02"
-        },
-        {
           "kind": "insight",
           "insightId": "ins-13-5b"
         },
         {
           "kind": "exercise",
+          "exerciseId": "l13-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5c"
+        },
+        {
+          "kind": "exercise",
           "exerciseId": "l13-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5d"
         },
         {
           "kind": "exercise",

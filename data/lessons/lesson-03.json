@@ -6,7 +6,7 @@
       "variant": "rule",
       "badge": "Продукты и список покупок",
       "title": "Базовые продукты и глаголы для покупок",
-      "body": "В магазине и на кухне постоянно нужны четыре глагола: `haben` (иметь), `brauchen` (нуждаться), `kaufen` (покупать) и `helfen` (помогать). Вещества и напитки вроде `Milch`, `Zucker`, `Salz` и `Mehl` обычно стоят в единственном числе без артикля.\n\n## Главные фразы перед походом в магазин\n• **Что уже есть дома** — *Wir haben Milch, Butter, Zucker und Mehl.* (У нас есть молоко, масло, сахар и мука.)\n• **Что нужно купить** — *Sie brauchen Eier. · Kaufst du bitte Brot?* (Им нужны яйца. · Купишь, пожалуйста, хлеб?)\n• **Голод и жажда** — *Ich habe Hunger.* (Я хочу есть.) · *Ich habe Durst.* (Я хочу пить.)\n• **Предложить помощь** — *Kann ich dir helfen?* (Могу я тебе помочь?) · *Kann ich Ihnen helfen?* (Могу я Вам помочь?)",
+      "body": "В магазине и на кухне постоянно нужны четыре глагола: `haben` (иметь), `brauchen` (нуждаться), `kaufen` (покупать) и `helfen` (помогать). Вещества и напитки вроде `Milch`, `Zucker`, `Salz` и `Mehl` не считают поштучно, поэтому в списке покупок и вопросах они стоят **без артикля** (нулевой артикль).\n\n## Главные фразы перед походом в магазин\n• **Что уже есть дома** — *Wir haben Milch, Butter, Zucker und Mehl.* (У нас есть молоко, масло, сахар и мука.)\n• **Что нужно купить** — *Sie brauchen Eier. · Kaufst du bitte Brot?* (Им нужны яйца. · Купишь, пожалуйста, хлеб?)\n• **Голод и жажда** — *Ich habe Hunger.* (Я хочу есть.) · *Ich habe Durst.* (Я хочу пить.)\n• **Предложить помощь** — *Kann ich dir helfen?* (Могу я тебе помочь?) · *Kann ich Ihnen helfen?* (Могу я Вам помочь?)",
       "table": {
         "caption": "Базовые продукты и напитки",
         "headers": [
@@ -63,8 +63,8 @@
       "id": "ins-03-1b",
       "variant": "rule",
       "badge": "Вопросы · Ja-/Nein-Frage",
-      "title": "Вопрос «Да / Нет»: глагол на 1-м месте",
-      "body": "В обычном утверждении (*Aussage*) и в вопросе с вопросительным словом (*W-Frage*, например с `Was?` или `Wo?`) глагол стоит на 2-м месте. Если вопросительного слова нет и ждут ответ «да» или «нет», это *Ja-/Nein-Frage* — в ней глагол переходит на **1-е место**, а подлежащее встаёт сразу за ним.",
+      "title": "Вопрос «Да / Нет» в магазине и вежливые ответы",
+      "body": "В утверждении (*Aussage*) и в вопросе с вопросительным словом (*W-Frage*, например с `Was?` или `Wo?`) глагол стоит на 2-м месте. Если вопросительного слова нет и ждут ответ «да» или «нет», это *Ja-/Nein-Frage* — в ней глагол переходит на **1-е место**, а подлежащее встаёт сразу за ним.",
       "cards": [
         {
           "title": "Два типа вопросов",
@@ -135,19 +135,11 @@
           ]
         ]
       },
-      "tip": {
-        "title": "Отрицание у неисчисляемых продуктов",
-        "text": "Перед `Milch`, `Schokolade`, `Brot`, `Zucker` артикль `ein` обычно не ставят, но при отрицании с «Das ist» артикль `kein / keine` нужен обязательно и зависит от рода: *Das ist **keine** Schokolade* (`die`), *Das ist **kein** Brot* (`das`), *Das ist **kein** Zucker* (`der`)."
-      },
       "swissNote": {
         "title": "Выпечка и йогурт в Швейцарии",
         "text": "• Обычную булочку в Швейцарии называют **das Brötli**, а круассан — **das Gipfeli** *(в Германии — Brötchen и Hörnchen, в Австрии — Semmel и Kipferl)*.\n• Слово **das Joghurt** в Швейцарии среднего рода: *ein Joghurt*, *kein Joghurt* *(в Германии чаще der Joghurt)*."
       },
       "examples": [
-        {
-          "de": "Das ist doch kein Ei! Das ist Schokolade. — Nein, das ist keine Schokolade. Das ist ein Schokolade-Ei.",
-          "ru": "Это же не яйцо! Это шоколад. — Нет, это не шоколад. Это шоколадное яйцо."
-        },
         {
           "de": "Das ist kein Apfel. Das ist eine Tomate.",
           "ru": "Это не яблоко. Это помидор."
@@ -160,6 +152,41 @@
     },
     {
       "id": "ins-03-2b",
+      "variant": "rule",
+      "badge": "Ловушки отрицания · kein vs nicht",
+      "title": "Когда нужен kein, а когда nicht (и как быть с Milch / Brot)",
+      "body": "Частый вопрос на старте: почему в одних фразах стоит `kein`, а в других `nicht`? Разделение простое — всё зависит от того, **что именно** ты отрицаешь.",
+      "cards": [
+        {
+          "title": "kein / keine — отрицает существительное",
+          "badge": "ein или без артикля",
+          "lines": [
+            "Считаемые предметы с `ein / eine`: *Das ist **kein** Apfel. · Das ist **keine** Birne.*\nЭто не яблоко. · Это не груша.",
+            "Неисчисляемые продукты (`Milch`, `Brot`, `Zucker`, `Schokolade`): в утверждении артикля нет (*Das ist Schokolade*), но при отрицании `kein / keine` обязателен и зависит от рода:\n*Das ist **keine** Schokolade* (`die`) · *Das ist **kein** Brot* (`das`) · *Das ist **kein** Zucker* (`der`)."
+          ]
+        },
+        {
+          "title": "nicht — отрицает всё остальное",
+          "badge": "глагол, имя, der / mein",
+          "lines": [
+            "Глаголы, места, прилагательные: *Ich wohne **nicht** in Bern.* (Я живу не в Берне.) · *Nicht so gut.* (Не очень хорошо.)",
+            "Существительные с определённым или притяжательным артиклем (`der / die / das`, `mein`): *Tim ist **nicht** der Deutschlehrer.* (Тим не учитель немецкого.) · *Das ist **nicht** mein Bruder.* (Это не мой брат.)"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das ist doch kein Ei! Das ist Schokolade. — Nein, das ist keine Schokolade. Das ist ein Schokolade-Ei.",
+          "ru": "Это же не яйцо! Это шоколад. — Нет, это не шоколад. Это шоколадное яйцо."
+        },
+        {
+          "de": "Ich habe kein Brot und keine Milch zu Hause.",
+          "ru": "У меня дома нет хлеба и нет молока."
+        }
+      ]
+    },
+    {
+      "id": "ins-03-2c",
       "variant": "rule",
       "badge": "Переспрос и ударение",
       "title": "Как спросить «Как это по-немецки?» и ударные гласные",
@@ -240,8 +267,8 @@
         ]
       },
       "tip": {
-        "title": "Две удобные опоры для памяти",
-        "text": "• Слова на `-chen` (`das Brötchen`, `das Würstchen`) и на `-en` (`der Kuchen`) во множественном числе **не меняются**: *fünf Würstchen*, *vier Kuchen*.\n• Фрукты и овощи женского рода на `-e` и `-el` почти всегда берут `-n`: *Tomaten*, *Orangen*, *Birnen*, *Kartoffeln*, *Zwiebeln*."
+        "title": "Опоры для памяти и расшифровка словаря",
+        "text": "• **Как читать словарь:** `-` значит «без окончания» (`der Kuchen, -`), две точки `¨` — появляется умлаут (`der Apfel, ¨-` → *Äpfel*), а буквы после дефиса просто добавляются к слову (`das Ei, -er` → *Eier*, `die Birne, -n` → *Birnen*).\n• Слова на `-chen` (`das Brötchen`, `das Würstchen`) и на `-en` (`der Kuchen`) во множественном числе **не меняются**: *fünf Würstchen*, *vier Kuchen*.\n• Фрукты и овощи женского рода на `-e` и `-el` почти всегда берут `-n`: *Tomaten*, *Orangen*, *Birnen*, *Kartoffeln*, *Zwiebeln*."
       },
       "examples": [
         {
@@ -305,10 +332,67 @@
     },
     {
       "id": "ins-03-4a",
+      "variant": "rule",
+      "badge": "Числа 20–100",
+      "title": "Десятки и двузначные числа до 100",
+      "body": "Десятки до ста строятся с суффиксом `-zig`, но три числа меняют основу. Двузначные числа в немецком называют **с конца к началу** через союз `und` и пишут в одно слово: `25` — буквально «пять и двадцать» (`fünfundzwanzig`), `41` — `einundvierzig`.",
+      "table": {
+        "caption": "Десятки от 20 до 100",
+        "headers": [
+          "20–50",
+          "60–100"
+        ],
+        "rows": [
+          [
+            "20 — **zwanzig**",
+            "60 — **sechzig** *(без s)*"
+          ],
+          [
+            "30 — **dreissig** *(через -ssig)*",
+            "70 — **siebzig** *(без en)*"
+          ],
+          [
+            "40 — **vierzig**",
+            "80 — **achtzig**"
+          ],
+          [
+            "50 — **fünfzig**",
+            "90 — **neunzig** · 100 — **hundert**"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Как собирать двузначные числа",
+          "badge": "единицы + und + десятки",
+          "lines": [
+            "`21` = **ein**undzwanzig *(у 1 пропадает `-s`: не einsundzwanzig)*",
+            "`35` = **fünfunddreissig** · `48` = **achtundvierzig** · `79` = **neunundsiebzig**",
+            "На слух держи контраст: `16` = **sechzehn** (конец `-zehn`) vs `60` = **sechzig** (конец `-zig`); `17` = **siebzehn** vs `70` = **siebzig**."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Правописание dreissig в Швейцарии",
+        "text": "Число **dreissig** (30) и все числа с ним (`einunddreissig`, `fünfunddreissig`) в Швейцарии всегда пишутся через `ss` (буквы `ß` нет)."
+      },
+      "examples": [
+        {
+          "de": "Einundzwanzig, fünfunddreissig, achtundvierzig, siebenundneunzig.",
+          "ru": "Двадцать один, тридцать пять, сорок восемь, девяносто семь."
+        },
+        {
+          "de": "Sechzehn und sechzig, siebzehn und siebzig.",
+          "ru": "Шестнадцать и шестьдесят, семнадцать и семьдесят."
+        }
+      ]
+    },
+    {
+      "id": "ins-03-4b",
       "variant": "swiss",
-      "badge": "Цены в CH · Числа 20–100",
-      "title": "Числа до 100, франки и раппены",
-      "body": "Десятки до ста строятся с суффиксом `-zig`, но три числа меняют основу. Двузначные числа в немецком называют **с конца к началу** через союз `und` и пишут в одно слово: `25` — буквально «пять и двадцать» (`fünfundzwanzig`), `41` — `einundvierzig`.\n\n## Десятки от 20 до 100\n• **20–50** — `zwanzig` (20) · `dreissig` (30) · `vierzig` (40) · `fünfzig` (50)\n• **60–100** — `sechzig` (60) · `siebzig` (70) · `achtzig` (80) · `neunzig` (90) · `hundert` (100)",
+      "badge": "Цены в Швейцарии",
+      "title": "Швейцарские ценники: франки, раппены и Aktion",
+      "body": "Валюта Швейцарии — **der Franken** (1 франк = **100 Rappen**). На ценниках обычно пишут **Fr.** и точку (`Fr. 3.45`), а ровные суммы — с тире (`Fr. 12.–`). Когда в сумме есть и франки, и раппены, слово `Rappen` вслух обычно опускают.",
       "table": {
         "caption": "Как читать швейцарские ценники вслух",
         "headers": [
@@ -342,13 +426,9 @@
           ]
         ]
       },
-      "tip": {
-        "title": "Три особых десятка и число 1",
-        "text": "• **dreissig** (30) берёт `-ssig`, а не `-zig`.\n• **sechzig** (60) теряет `s` из `sechs`, а **siebzig** (70) теряет `en` из `sieben`.\n• В составных числах `21, 31, 41…` у единицы пропадает `-s`: `einundzwanzig` (21), `einundvierzig` (41)."
-      },
       "swissNote": {
-        "title": "Валюта, ценники и скидки в Швейцарии",
-        "text": "• Валюта Швейцарии — **der Franken** (1 франк = **100 Rappen**). На ценниках пишут **Fr.** и точку: *Fr. 2.50*, а ровные суммы часто обозначают *Fr. 12.–*. Слово `Rappen` после франков в речи обычно опускают: *drei Franken fünfundvierzig*.\n• Число **dreissig** в Швейцарии всегда пишется через `ss` (буквы `ß` нет).\n• Специальная скидка в проспекте (*der Prospekt*) и на прилавке называется **die Aktion**: *Heute Aktion: 4 Kiwis für Fr. 3.00!*"
+        "title": "Скидки и итоговая сумма на кассе",
+        "text": "• Специальная скидка в проспекте (*der Prospekt*) и на прилавке в Швейцарии называется **die Aktion**: *Heute Aktion: 4 Kiwis für Fr. 3.00!*\n• На кассе продавец называет итог фразой **Das macht (dann) zusammen …** (Итого с Вас …)."
       },
       "examples": [
         {
@@ -366,7 +446,7 @@
       ]
     },
     {
-      "id": "ins-03-4b",
+      "id": "ins-03-4c",
       "variant": "rule",
       "badge": "Меры, упаковки и kosten",
       "title": "Вес, упаковки и вопрос Was kostet / Was kosten?",
@@ -414,7 +494,7 @@
       },
       "tip": {
         "title": "Pfund = 500 g и форма мер после чисел",
-        "text": "• **ein Pfund** в немецкоязычных странах — это ровно **500 g** (полкило).\n• Слова `Gramm`, `Kilo`, `Pfund`, `Liter` и `Becher` после чисел не получают окончания: *200 Gramm Käse*, *zwei Kilo Kartoffeln*, *zwei Liter Milch*, *zwei Becher Joghurt*.\n• Женские упаковки `Flasche`, `Dose`, `Packung` во множественном числе меняются: *zwei Flaschen Mineralwasser*, *zwei Dosen Tomaten*."
+        "text": "• **ein Pfund** в немецкоязычных странах — это ровно **500 g** (полкило).\n• Мужские и средние меры (`Gramm`, `Kilo`, `Pfund`, `Liter`, `Becher`) после чисел не получают окончания: *200 Gramm Käse*, *zwei Kilo Kartoffeln*, *zwei Liter Milch*, *zwei Becher Joghurt*.\n• Женские упаковки (`Flasche`, `Dose`, `Packung`) во множественном числе меняются: *zwei Flaschen Mineralwasser*, *zwei Dosen Tomaten*, *drei Packungen Tee*."
       },
       "swissNote": {
         "title": "Сливки и сметана в Швейцарии",
@@ -438,9 +518,9 @@
     {
       "id": "ins-03-5a",
       "variant": "rule",
-      "badge": "Рынок и глагол möchte",
-      "title": "Вежливая покупка: möchte, Ich hätte gern и диалог у прилавка",
-      "body": "В магазине и на рынке заказ звучит вежливо с формой `möchte` (хочу / хотелось бы) или фразой `Ich hätte gern …` (Я бы взял / мне бы …). У глагола `möchte` есть важная особенность: в 1-м и 3-м лице единственного числа формы полностью совпадают.\n\n## Диалог у прилавка\n• **Продавец (Verkäufer / Verkäuferin)** — *Kann ich Ihnen helfen? · Was möchten Sie? · Wie viel möchten Sie denn? · Hier, bitte. Sonst noch etwas? · Das macht dann fünf Franken, bitte.*\n• **Покупатель (Kunde / Kundin)** — *Ich hätte gern Kartoffeln. · Ich möchte Birnen. · Wo finde ich Spinat? · Ein Kilo, bitte. · Nein, danke. Das ist alles.*",
+      "badge": "Глагол möchte",
+      "title": "Вежливый заказ: möchte и Ich hätte gern",
+      "body": "В магазине, пекарне и на рынке заказ звучит вежливо с формой `möchte` (хочу / хотелось бы) или фразой `Ich hätte gern …` (Я бы взял / мне бы …). У `möchte` есть важное отличие от обычных глаголов: в 1-м и 3-м лице единственного числа формы полностью совпадают — без окончания `-t`.",
       "table": {
         "caption": "Спряжение глагола möchte во всех шести лицах",
         "headers": [
@@ -474,19 +554,64 @@
           ]
         ]
       },
+      "cards": [
+        {
+          "title": "Три способа назвать покупку",
+          "badge": "Оттенки вежливости",
+          "lines": [
+            "**Ich hätte gern …** — самый вежливый вариант у прилавка (*Ich hätte gern 200 Gramm Speck.* — Мне бы 200 г бекона.)",
+            "**Ich möchte (gern) …** — вежливое «я хочу / хотелось бы» (*Ich möchte ein Kilo Birnen.* — Я хотел бы килограмм груш.)",
+            "**Ich brauche …** — деловое «мне нужно» (*Ich brauche noch zehn Eier.* — Мне нужны ещё десять яиц.)"
+          ]
+        }
+      ],
       "tip": {
         "title": "Главная ловушка: er / sie möchte без -t",
         "text": "В отличие от обычных глаголов (`er kauft`, `sie braucht`), у `möchte` в 3-м лице **нет** `-t`: *Mein Sohn **möchte** Bananen-Crêpes*, *Meine Tochter **möchte** Crêpes mit Zucker*. Окончание `-t` появляется только у `ihr` (вы, друзья): ***Möchtet** ihr Crêpes?*"
       },
+      "examples": [
+        {
+          "de": "Mein Sohn möchte Bananen-Crêpes und meine Tochter möchte Crêpes mit Zucker.",
+          "ru": "Мой сын хочет блинчики с бананом, а моя дочь хочет блинчики с сахаром."
+        },
+        {
+          "de": "Guten Tag, was möchten Sie? — Ich hätte gern 200 Gramm Speck.",
+          "ru": "Добрый день, чего Вы желаете? — Мне, пожалуйста, 200 граммов бекона."
+        }
+      ]
+    },
+    {
+      "id": "ins-03-5b",
+      "variant": "swiss",
+      "badge": "Рынок и магазины в CH",
+      "title": "Диалог у прилавка и швейцарские отделы",
+      "body": "На рынке, в пекарне и у свежего прилавка в супермаркете диалог между продавцом (`der Verkäufer / die Verkäuferin`) и покупателем (`der Kunde / die Kundin`) всегда идёт по одной короткой схеме.",
+      "cards": [
+        {
+          "title": "Реплики продавца (Verkäufer / Verkäuferin)",
+          "badge": "5 шагов",
+          "lines": [
+            "Приветствие: **Guten Tag, was möchten Sie?** / **Kann ich Ihnen helfen?**\nДобрый день, чего Вы желаете? / Могу я Вам помочь?",
+            "Уточнить вес или количество: **Gern. Wie viel möchten Sie denn?**\nПожалуйста. Сколько Вы хотите?",
+            "Предложить ещё: **Hier, bitte. Möchten Sie sonst noch etwas?**\nВот, пожалуйста. Что-нибудь ещё?",
+            "Назвать сумму: **Das macht dann fünf Franken, bitte.**\nТогда с Вас пять франков, пожалуйста."
+          ]
+        },
+        {
+          "title": "Реплики покупателя (Kunde / Kundin)",
+          "badge": "Ответы",
+          "lines": [
+            "Заказ и поиск: **Ich hätte gern Kartoffeln.** · **Wo finde ich Spinat?**\nМне бы картофель. · Где мне найти шпинат?",
+            "Количество: **Ein Kilo, bitte.** / **100 Gramm, bitte.**\nКилограмм, пожалуйста. / 100 граммов, пожалуйста.",
+            "Завершить покупку: **Nein, danke. Das ist alles.**\nНет, спасибо. Это всё."
+          ]
+        }
+      ],
       "swissNote": {
         "title": "Отделы и выпечка в Швейцарии",
         "text": "• **im Offenverkauf** — свежий прилавок в супермаркете, где мясо, сыр или колбасу продают на развес *(также в мясной лавке — in der Metzgerei)*.\n• **im Früchte- und Gemüseladen** — фруктово-овощной магазин: в Швейцарии чаще говорят **Früchte** *(в Германии — Obst)*.\n• В швейцарской пекарне (*in der Bäckerei*) рядом с **Brötli** и **Gipfeli** продают **die Apfelwähe** (открытый яблочный пирог), а в киоске — **die Glace** (мороженое)."
       },
       "examples": [
-        {
-          "de": "Guten Tag, was möchten Sie? — Ich hätte gern 200 Gramm Speck.",
-          "ru": "Добрый день, чего Вы желаете? — Мне, пожалуйста, 200 граммов бекона."
-        },
         {
           "de": "Gern. Möchten Sie sonst noch etwas? — Ja, ich brauche noch ein Kilo Birnen.",
           "ru": "Пожалуйста. Что-нибудь ещё? — Да, мне нужен ещё килограмм груш."
@@ -498,7 +623,7 @@
       ]
     },
     {
-      "id": "ins-03-5b",
+      "id": "ins-03-5c",
       "variant": "tip",
       "badge": "Рецепты и этикетки",
       "title": "Простые рецепты и информация на упаковке",
@@ -547,7 +672,7 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Пять частых ошибок перед проверкой",
-      "body": "Короткая сверка пяти правил, на которых чаще всего спотыкаются в теме покупок.\n\n## На что смотреть\n• **Ja-/Nein-Frage против W-Frage**\n  без вопросительного слова глагол идёт на 1-е место (*Brauchen wir Orangen? · Kaufst du bitte Brot?*), с W-словом — на 2-е (*Was brauchen wir? · Was möchten Sie?*)\n• **ein / kein в единственном и множественном числе**\n  в ед. ч. `ein / kein` для `der / das` и `eine / keine` для `die` (*ein Brötchen*, *keine Birne*); во мн. ч. без `ein`, а отрицание всегда `keine` (*Das sind Äpfel. / Ich habe keine Äpfel.*)\n• **Формы глагола möchte**\n  `ich möchte` и `er / sie möchte` совпадают (без `-t`), `du möchtest`, `ihr möchtet`, `wir / Sie möchten`\n• **kostet против kosten**\n  одна штука или одна единица меры → `kostet` (*ein Pfund Brot*, *eine Flasche Saft*); несколько штук или `100 Gramm` → `kosten` (*100 Gramm Speck*, *sechs Eier*)\n• **Числа 30, 60, 70 и вес**\n  `dreissig` (через `ss`), `sechzig`, `siebzig`; двузначные с конца (`25` = `fünfundzwanzig`); `ein Pfund` = `500 g`",
+      "body": "Короткая сверка пяти правил, на которых чаще всего спотыкаются в теме покупок.\n\n## На что смотреть\n• **Ja-/Nein-Frage против W-Frage**\n  без вопросительного слова глагол идёт на 1-е место (*Brauchen wir Orangen? · Kaufst du bitte Brot?*), с W-словом — на 2-е (*Was brauchen wir? · Was möchten Sie?*)\n• **ein / kein в единственном и множественном числе**\n  в ед. ч. `ein / kein` для `der / das` и `eine / keine` для `die` (*ein Brötchen*, *keine Birne*, *keine Schokolade*); во мн. ч. без `ein`, а отрицание всегда `keine` (*Das sind Äpfel. / Ich habe keine Äpfel.*)\n• **Формы глагола möchte**\n  `ich möchte` и `er / sie möchte` совпадают (без `-t`), `du möchtest`, `ihr möchtet`, `wir / Sie möchten`\n• **kostet против kosten**\n  одна штука или одна единица меры → `kostet` (*ein Pfund Brot*, *eine Flasche Saft*); несколько штук или `100 Gramm` → `kosten` (*100 Gramm Speck*, *sechs Eier*)\n• **Числа 30, 60, 70 и вес**\n  `dreissig` (через `ss`), `sechzig`, `siebzig`; двузначные с конца (`25` = `fünfundzwanzig`); `ein Pfund` = `500 g`",
       "swissNote": {
         "title": "Швейцарские маркеры урока",
         "text": "`Fr. 2.50` (`Franken` и `Rappen`) · `dreissig` и `heisst` (всегда `ss`) · `der Rahm` · `das Brötli` · `das Gipfeli` · `das Joghurt` · `die Glace` · `die Apfelwähe` · `das Schokolade-Ei` · `im Offenverkauf` · `Früchteladen` · `die Aktion`"
@@ -650,8 +775,8 @@
       "order": 2,
       "badge": "Урок 2",
       "title": "Артикли ein / eine и kein / keine",
-      "subtitle": "Неопределённый артикль, отрицание, переспрос и ударные гласные",
-      "minutes": 6,
+      "subtitle": "Неопределённый артикль, kein vs nicht, переспрос и ударные гласные",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -662,12 +787,16 @@
           "exerciseId": "l03-s2-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-03-2b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l03-s2-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-03-2b"
+          "insightId": "ins-03-2c"
         },
         {
           "kind": "exercise",
@@ -718,24 +847,28 @@
       "order": 4,
       "badge": "Урок 4",
       "title": "Числа до 100, цены в CH и меры",
-      "subtitle": "Франки, раппены, упаковки, Pfund и глагол kostet / kosten",
-      "minutes": 6,
+      "subtitle": "Двузначные числа, франки, раппены, упаковки, Pfund и kostet / kosten",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-03-4a"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-03-4b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l03-s4-01"
         },
         {
-          "kind": "exercise",
-          "exerciseId": "l03-s4-02"
+          "kind": "insight",
+          "insightId": "ins-03-4c"
         },
         {
-          "kind": "insight",
-          "insightId": "ins-03-4b"
+          "kind": "exercise",
+          "exerciseId": "l03-s4-02"
         },
         {
           "kind": "exercise",
@@ -752,8 +885,8 @@
       "order": 5,
       "badge": "Урок 5",
       "title": "На рынке, möchte, рецепты и этикетки",
-      "subtitle": "Вежливый заказ, швейцарские отделы, Teigtaschen и упаковка",
-      "minutes": 6,
+      "subtitle": "Вежливый заказ, диалог у прилавка, швейцарские отделы и упаковка",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -764,12 +897,16 @@
           "exerciseId": "l03-s5-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-03-5b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l03-s5-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-03-5b"
+          "insightId": "ins-03-5c"
         },
         {
           "kind": "exercise",
@@ -2982,6 +3119,7 @@
       "word": "Aktion",
       "wordNote": "-en",
       "partOfSpeech": "noun",
+      "isSwiss": true,
       "translationRu": "акция, скидка",
       "exampleDe": "Heute Aktion: 4 Kiwis für Fr. 3.00!",
       "exampleRu": "Сегодня акция: 4 киви за 3 франка!"

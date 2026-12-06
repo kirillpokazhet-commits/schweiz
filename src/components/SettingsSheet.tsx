@@ -8,7 +8,9 @@ import type {
   SpeechEngine,
   SpeechLangPref,
   SpeechRate,
+  UiLang,
 } from '../types/lesson';
+import { useUi } from '../utils/i18n';
 import {
   getGermanVoices,
   type GermanVoiceOption,
@@ -40,29 +42,17 @@ interface SettingsSheetProps {
 
 const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
 
-const SPEECH_ENGINE_OPTIONS: { value: SpeechEngine; label: string }[] = [
-  { value: 'swiss', label: 'Встроенный (Katja)' },
-  { value: 'system', label: 'Голос устройства' },
+const UI_LANG_OPTIONS: { value: UiLang; label: string }[] = [
+  { value: 'ru', label: 'Русский' },
+  { value: 'uk', label: 'Українська' },
 ];
 
-const SPEECH_LANG_OPTIONS: { value: SpeechLangPref; label: string; sample: string }[] = [
-  { value: 'auto', label: 'Авто', sample: 'Grüezi! Ich wohne in der Schweiz.' },
-  { value: 'de-CH', label: 'CH', sample: 'Grüezi! Ich fahre mit dem Velo auf das Amt.' },
-  { value: 'de-DE', label: 'DE', sample: 'Guten Tag! Ich lerne jeden Tag Deutsch.' },
-  { value: 'de-AT', label: 'AT', sample: 'Grüss Gott! Wie geht es Ihnen heute?' },
-];
-
-const SPEECH_RATE_OPTIONS: { value: SpeechRate; label: string }[] = [
-  { value: 0.7, label: 'Медленно' },
-  { value: 0.92, label: 'Обычно' },
-  { value: 1.1, label: 'Быстро' },
-];
-
-const DIRECTION_OPTIONS: { value: CardDirection; label: string }[] = [
-  { value: 'de-ru', label: 'DE → RU' },
-  { value: 'ru-de', label: 'RU → DE' },
-  { value: 'mixed', label: 'Смешанно' },
-];
+const SPEECH_LANG_SAMPLES: Record<SpeechLangPref, string> = {
+  auto: 'Grüezi! Ich wohne in der Schweiz.',
+  'de-CH': 'Grüezi! Ich fahre mit dem Velo auf das Amt.',
+  'de-DE': 'Guten Tag! Ich lerne jeden Tag Deutsch.',
+  'de-AT': 'Grüss Gott! Wie geht es Ihnen heute?',
+};
 
 const CUTOFF_OPTIONS: { value: DayCutoffHour; label: string }[] = [
   { value: 0, label: '00:00' },
@@ -75,9 +65,9 @@ type ResetTarget =
   | { kind: 'lesson'; lessonId: number }
   | { kind: 'all' };
 
-function formatBackupDateRu(ts: number): string {
+function formatBackupDate(ts: number, locale: string): string {
   try {
-    return new Intl.DateTimeFormat('ru-RU', {
+    return new Intl.DateTimeFormat(locale, {
       day: 'numeric',
       month: 'short',
       year: 'numeric',
@@ -102,6 +92,7 @@ export function SettingsSheet({
   onResetLessonAll,
   onResetAllProgress,
 }: SettingsSheetProps) {
+  const { t } = useUi();
   const [backupMsg, setBackupMsg] = useState<{ kind: 'ok' | 'err'; text: string } | null>(null);
   const [pendingImportText, setPendingImportText] = useState<string | null>(null);
   const [pendingReset, setPendingReset] = useState<ResetTarget | null>(null);
@@ -111,6 +102,30 @@ export function SettingsSheet({
   const canSpeak = isSpeechSupported();
   const canSystemSpeak = isSystemSpeechSupported();
   const { settings } = storage;
+
+  const speechEngineOptions: { value: SpeechEngine; label: string }[] = [
+    { value: 'swiss', label: t.engineKatja },
+    { value: 'system', label: t.engineSystem },
+  ];
+
+  const speechLangOptions: { value: SpeechLangPref; label: string }[] = [
+    { value: 'auto', label: t.regionAuto },
+    { value: 'de-CH', label: 'CH' },
+    { value: 'de-DE', label: 'DE' },
+    { value: 'de-AT', label: 'AT' },
+  ];
+
+  const speechRateOptions: { value: SpeechRate; label: string }[] = [
+    { value: 0.7, label: t.rateSlow },
+    { value: 0.92, label: t.rateNormal },
+    { value: 1.1, label: t.rateFast },
+  ];
+
+  const directionOptions: { value: CardDirection; label: string }[] = [
+    { value: 'de-ru', label: 'DE → RU' },
+    { value: 'ru-de', label: 'RU → DE' },
+    { value: 'mixed', label: t.dirMixed },
+  ];
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -151,8 +166,7 @@ export function SettingsSheet({
   const sampleText =
     settings.speechEngine === 'swiss'
       ? 'Grüezi! Ich fahre mit dem Velo auf das Amt.'
-      : (SPEECH_LANG_OPTIONS.find((o) => o.value === settings.speechLang)?.sample ??
-        'Grüezi! Ich wohne in der Schweiz.');
+      : (SPEECH_LANG_SAMPLES[settings.speechLang] ?? 'Grüezi! Ich wohne in der Schweiz.');
 
   const handleTestSpeech = () => {
     speakGerman(sampleText, {
@@ -163,24 +177,48 @@ export function SettingsSheet({
     });
   };
 
-  const handleExport = () => {
+  const handleExport = async () => {
     try {
       const now = Date.now();
       const nextStateForFile: AppStorageState = { ...storage, lastBackupAt: now };
       const json = exportStorageJson(nextStateForFile);
+      const filename = `schritte-a1-backup-${getStudyDayKey(now, settings.dayCutoffHour)}.json`;
       const blob = new Blob([json], { type: 'application/json;charset=utf-8' });
+
+      if (typeof File === 'function' && typeof navigator !== 'undefined' && navigator.share) {
+        const shareFile = new File([blob], filename, { type: 'application/json' });
+        const canShareFiles =
+          typeof navigator.canShare === 'function' && navigator.canShare({ files: [shareFile] });
+        if (canShareFiles) {
+          try {
+            await navigator.share({
+              files: [shareFile],
+              title: 'Schritte Plus A1 Backup',
+            });
+            onMarkBackupSaved();
+            setBackupMsg({ kind: 'ok', text: t.msgBackupSaved });
+            return;
+          } catch (err) {
+            if (err instanceof DOMException && err.name === 'AbortError') {
+              return;
+            }
+            // Fall through to standard download if share fails
+          }
+        }
+      }
+
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `schritte-a1-backup-${getStudyDayKey(now, settings.dayCutoffHour)}.json`;
+      a.download = filename;
       document.body.appendChild(a);
       a.click();
       a.remove();
       window.setTimeout(() => URL.revokeObjectURL(url), 1500);
       onMarkBackupSaved();
-      setBackupMsg({ kind: 'ok', text: 'Резервная копия сохранена в файл.' });
+      setBackupMsg({ kind: 'ok', text: t.msgBackupSaved });
     } catch {
-      setBackupMsg({ kind: 'err', text: 'Не удалось сохранить файл.' });
+      setBackupMsg({ kind: 'err', text: t.msgBackupSaveErr });
     }
   };
 
@@ -193,7 +231,7 @@ export function SettingsSheet({
       setPendingImportText(text);
       setBackupMsg(null);
     } catch {
-      setBackupMsg({ kind: 'err', text: 'Файл повреждён или не является JSON.' });
+      setBackupMsg({ kind: 'err', text: t.msgInvalidJson });
     } finally {
       e.target.value = '';
     }
@@ -205,12 +243,12 @@ export function SettingsSheet({
       const restored = importStorageJson(pendingImportText);
       onImportState(restored);
       setPendingImportText(null);
-      setBackupMsg({ kind: 'ok', text: 'Прогресс успешно восстановлен.' });
+      setBackupMsg({ kind: 'ok', text: t.msgRestoreOk });
     } catch (err) {
       setPendingImportText(null);
       setBackupMsg({
         kind: 'err',
-        text: err instanceof Error ? err.message : 'Файл повреждён или неверного формата.',
+        text: err instanceof Error ? err.message : t.msgRestoreErr,
       });
     }
   };
@@ -219,26 +257,26 @@ export function SettingsSheet({
     if (!pendingReset) return;
     if (pendingReset.kind === 'anki') {
       onResetAllAnki();
-      setBackupMsg({ kind: 'ok', text: 'История общего Anki сброшена.' });
+      setBackupMsg({ kind: 'ok', text: t.msgAnkiReset });
     } else if (pendingReset.kind === 'lesson') {
       onResetLessonAll(pendingReset.lessonId);
       setBackupMsg({
         kind: 'ok',
-        text: `Прогресс Лекции ${pendingReset.lessonId} сброшен.`,
+        text: t.msgLessonReset(pendingReset.lessonId),
       });
     } else {
       onResetAllProgress();
-      setBackupMsg({ kind: 'ok', text: 'Весь прогресс очищен (настройки сохранены).' });
+      setBackupMsg({ kind: 'ok', text: t.msgAllReset });
     }
     setPendingReset(null);
   };
 
   const resetConfirmText = pendingReset
     ? pendingReset.kind === 'anki'
-      ? 'Сбросить всю историю повторений во вкладке «Слова» (общий Anki)?'
+      ? t.confirmResetAnki
       : pendingReset.kind === 'lesson'
-        ? `Сбросить теорию, практику и слова Лекции ${pendingReset.lessonId}?`
-        : 'Удалить весь прогресс по курсу? Настройки сохранятся.'
+        ? t.confirmResetLesson(pendingReset.lessonId)
+        : t.confirmResetAll
     : '';
 
   return (
@@ -246,7 +284,7 @@ export function SettingsSheet({
       className="sheet-backdrop"
       role="dialog"
       aria-modal="true"
-      aria-label="Настройки и прогресс"
+      aria-label={t.settingsDialogAria}
       onClick={() => {
         stopSpeaking();
         onClose();
@@ -255,7 +293,7 @@ export function SettingsSheet({
       <div className="sheet-panel sheet-panel-tall" onClick={(e) => e.stopPropagation()}>
         <div className="sheet-handle" aria-hidden="true" />
         <div className="sheet-header">
-          <h2 className="sheet-title">Настройки и прогресс</h2>
+          <h2 className="sheet-title">{t.settingsTitle}</h2>
           <button
             type="button"
             className="icon-circle-btn"
@@ -263,7 +301,7 @@ export function SettingsSheet({
               stopSpeaking();
               onClose();
             }}
-            aria-label="Закрыть настройки"
+            aria-label={t.closeSettingsAria}
           >
             <IconClose />
           </button>
@@ -271,37 +309,54 @@ export function SettingsSheet({
 
         <div className="sheet-scroll-body">
           {/* Compact progress summary */}
-          <div className="settings-stats-grid" aria-label="Сводка прогресса">
+          <div className="settings-stats-grid" aria-label={t.progressSummaryAria}>
             <div className="settings-stat-box">
               <span className="settings-stat-num">{streakDays}</span>
-              <span className="settings-stat-label">Серия дней</span>
+              <span className="settings-stat-label">{t.statStreakDays}</span>
             </div>
             <div className="settings-stat-box">
               <span className="settings-stat-num">{totalActiveDays}</span>
-              <span className="settings-stat-label">Дней занятий</span>
+              <span className="settings-stat-label">{t.statActiveDays}</span>
             </div>
             <div className="settings-stat-box">
               <span className="settings-stat-num">
                 {ankiLearnedCount}/{ankiTotalCount}
               </span>
-              <span className="settings-stat-label">Слов в Anki</span>
+              <span className="settings-stat-label">{t.statAnkiWords}</span>
             </div>
           </div>
 
+          {/* 0. UI LANGUAGE */}
+          <section className="sheet-section">
+            <div className="sheet-label">{t.sectionLanguage}</div>
+            <div className="seg-grid-2" style={{ marginTop: 10 }}>
+              {UI_LANG_OPTIONS.map((opt) => (
+                <button
+                  key={opt.value}
+                  type="button"
+                  className={`limit-chip limit-chip-sm ${
+                    settings.uiLang === opt.value ? 'active' : ''
+                  }`}
+                  onClick={() => onUpdateSettings({ uiLang: opt.value })}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
+          </section>
+
           {/* 1. SPEECH / TTS */}
           <section className="sheet-section">
-            <div className="sheet-label">Озвучка</div>
+            <div className="sheet-label">{t.sectionSpeech}</div>
             {!canSpeak ? (
-              <p className="voice-warning">
-                Этот браузер не поддерживает воспроизведение озвучки.
-              </p>
+              <p className="voice-warning">{t.speechUnsupported}</p>
             ) : (
               <>
                 <div className="setting-sublabel" style={{ marginTop: 10 }}>
-                  Голос
+                  {t.voiceLabel}
                 </div>
                 <div className="seg-grid-2">
-                  {SPEECH_ENGINE_OPTIONS.map((opt) => (
+                  {speechEngineOptions.map((opt) => (
                     <button
                       key={opt.value}
                       type="button"
@@ -323,19 +378,19 @@ export function SettingsSheet({
                     onClick={handleTestSpeech}
                   >
                     <IconPlay size={14} />
-                    <span>Проверить голос Katja</span>
+                    <span>{t.testKatjaBtn}</span>
                   </button>
                 ) : !canSystemSpeak ? (
                   <p className="voice-warning" style={{ marginTop: 10 }}>
-                    Этот браузер не поддерживает системный синтез речи.
+                    {t.systemSpeechUnsupported}
                   </p>
                 ) : (
                   <>
                     <div className="setting-sublabel" style={{ marginTop: 14 }}>
-                      Регион немецкого
+                      {t.germanRegionLabel}
                     </div>
                     <div className="seg-grid-4">
-                      {SPEECH_LANG_OPTIONS.map((opt) => (
+                      {speechLangOptions.map((opt) => (
                         <button
                           key={opt.value}
                           type="button"
@@ -350,19 +405,15 @@ export function SettingsSheet({
                     </div>
 
                     <div className="setting-sublabel" style={{ marginTop: 14 }}>
-                      Голос устройства
+                      {t.deviceVoiceLabel}
                     </div>
                     {voices.length === 0 ? (
-                      <p className="voice-warning">
-                        В системе не найдены немецкие голоса (de). На iPhone: Настройки →
-                        Универсальный доступ → Устный контент → Голоса → Немецкий. На Android:
-                        Настройки → Синтез речи Google → Установить голосовые данные (Deutsch).
-                      </p>
+                      <p className="voice-warning">{t.noGermanVoicesWarning}</p>
                     ) : (
                       <div className="voice-select-row">
                         <select
                           className="voice-select"
-                          aria-label="Выбор голоса озвучки"
+                          aria-label={t.voiceSelectAria}
                           value={settings.speechVoiceURI ?? ''}
                           onChange={(e) => {
                             const val = e.target.value || null;
@@ -382,9 +433,7 @@ export function SettingsSheet({
                             });
                           }}
                         >
-                          <option value="">
-                            Авто ({settings.speechLang === 'auto' ? 'CH → DE' : settings.speechLang})
-                          </option>
+                          <option value="">{t.voiceAutoOption(settings.speechLang)}</option>
                           {voices.map((v) => (
                             <option key={v.voiceURI} value={v.voiceURI}>
                               {v.name} ({v.lang})
@@ -395,10 +444,10 @@ export function SettingsSheet({
                           type="button"
                           className="voice-test-btn"
                           onClick={handleTestSpeech}
-                          aria-label="Проверить выбранный голос"
+                          aria-label={t.testVoiceAria}
                         >
                           <IconPlay size={14} />
-                          <span>Тест</span>
+                          <span>{t.testVoiceBtn}</span>
                         </button>
                       </div>
                     )}
@@ -411,17 +460,17 @@ export function SettingsSheet({
                         onClick={handleTestSpeech}
                       >
                         <IconPlay size={14} />
-                        <span>Проверить озвучку</span>
+                        <span>{t.testSpeechBtn}</span>
                       </button>
                     )}
                   </>
                 )}
 
                 <div className="setting-sublabel" style={{ marginTop: 14 }}>
-                  Скорость речи
+                  {t.speechRateLabel}
                 </div>
                 <div className="seg-grid-3">
-                  {SPEECH_RATE_OPTIONS.map((opt) => (
+                  {speechRateOptions.map((opt) => (
                     <button
                       key={opt.value}
                       type="button"
@@ -435,39 +484,39 @@ export function SettingsSheet({
                   ))}
                 </div>
 
-                <div className="setting-row-toggle" style={{ marginTop: 14 }}>
-                  <div className="setting-toggle-texts">
-                    <span className="setting-toggle-title">Автоозвучка карточек</span>
-                    <span className="setting-toggle-sub">
-                      Произносить немецкое слово при показе и перевороте
-                    </span>
-                  </div>
-                  <button
-                    type="button"
-                    role="switch"
-                    aria-checked={settings.autoSpeakCards}
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={settings.autoSpeakCards}
+                  className="setting-row-toggle"
+                  style={{ marginTop: 14 }}
+                  onClick={() =>
+                    onUpdateSettings({ autoSpeakCards: !settings.autoSpeakCards })
+                  }
+                >
+                  <span className="setting-toggle-texts">
+                    <span className="setting-toggle-title">{t.autoSpeakTitle}</span>
+                    <span className="setting-toggle-sub">{t.autoSpeakSub}</span>
+                  </span>
+                  <span
                     className={`toggle-switch ${settings.autoSpeakCards ? 'on' : ''}`}
-                    onClick={() =>
-                      onUpdateSettings({ autoSpeakCards: !settings.autoSpeakCards })
-                    }
+                    aria-hidden="true"
                   >
                     <span className="toggle-thumb" />
-                  </button>
-                </div>
+                  </span>
+                </button>
               </>
             )}
           </section>
 
           {/* 2. STUDY & CARDS */}
           <section className="sheet-section">
-            <div className="sheet-label">Карточки и ритм</div>
+            <div className="sheet-label">{t.sectionCards}</div>
 
             <div className="setting-sublabel" style={{ marginTop: 10 }}>
-              Новых слов в день (общий Anki)
+              {t.dailyNewLimitLabel}
             </div>
-            <p className="sheet-hint">
-              Действует только во вкладке «Слова». Карточки внутри лекций без лимита.
-            </p>
+            <p className="sheet-hint">{t.dailyNewLimitHint}</p>
             <div className="seg-grid-4">
               {DAILY_LIMIT_OPTIONS.map((num) => (
                 <button
@@ -482,10 +531,10 @@ export function SettingsSheet({
             </div>
 
             <div className="setting-sublabel" style={{ marginTop: 16 }}>
-              Направление карточек
+              {t.cardDirectionLabel}
             </div>
             <div className="seg-grid-3" style={{ marginTop: 6 }}>
-              {DIRECTION_OPTIONS.map((opt) => (
+              {directionOptions.map((opt) => (
                 <button
                   key={opt.value}
                   type="button"
@@ -499,54 +548,57 @@ export function SettingsSheet({
               ))}
             </div>
 
-            <div className="setting-row-toggle" style={{ marginTop: 14 }}>
-              <div className="setting-toggle-texts">
-                <span className="setting-toggle-title">Скрывать артикль до ответа</span>
-                <span className="setting-toggle-sub">
-                  Тренируй род (der / die / das) до переворота карточки
-                </span>
-              </div>
-              <button
-                type="button"
-                role="switch"
-                aria-checked={settings.hideArticleOnFront}
+            <button
+              type="button"
+              role="switch"
+              aria-checked={settings.hideArticleOnFront}
+              className="setting-row-toggle"
+              style={{ marginTop: 14 }}
+              onClick={() =>
+                onUpdateSettings({ hideArticleOnFront: !settings.hideArticleOnFront })
+              }
+            >
+              <span className="setting-toggle-texts">
+                <span className="setting-toggle-title">{t.hideArticleTitle}</span>
+                <span className="setting-toggle-sub">{t.hideArticleSub}</span>
+              </span>
+              <span
                 className={`toggle-switch ${settings.hideArticleOnFront ? 'on' : ''}`}
-                onClick={() =>
-                  onUpdateSettings({ hideArticleOnFront: !settings.hideArticleOnFront })
-                }
+                aria-hidden="true"
               >
                 <span className="toggle-thumb" />
-              </button>
-            </div>
+              </span>
+            </button>
 
-            <div className="setting-row-toggle">
-              <div className="setting-toggle-texts">
-                <span className="setting-toggle-title">Подсвечивать род цветом</span>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={settings.colorizeArticles}
+              className="setting-row-toggle"
+              onClick={() =>
+                onUpdateSettings({ colorizeArticles: !settings.colorizeArticles })
+              }
+            >
+              <span className="setting-toggle-texts">
+                <span className="setting-toggle-title">{t.colorizeArticlesTitle}</span>
                 <span className="setting-toggle-sub">
                   <span className="art-swatch der">der</span> ·{' '}
                   <span className="art-swatch die">die</span> ·{' '}
-                  <span className="art-swatch das">das</span> на карточках и в словаре
+                  <span className="art-swatch das">das</span> {t.colorizeArticlesSubSuffix}
                 </span>
-              </div>
-              <button
-                type="button"
-                role="switch"
-                aria-checked={settings.colorizeArticles}
+              </span>
+              <span
                 className={`toggle-switch ${settings.colorizeArticles ? 'on' : ''}`}
-                onClick={() =>
-                  onUpdateSettings({ colorizeArticles: !settings.colorizeArticles })
-                }
+                aria-hidden="true"
               >
                 <span className="toggle-thumb" />
-              </button>
-            </div>
+              </span>
+            </button>
 
             <div className="setting-sublabel" style={{ marginTop: 16 }}>
-              Начало учебного дня
+              {t.dayCutoffLabel}
             </div>
-            <p className="sheet-hint">
-              Если занимаешься после полуночи, выбери 03:00 или 05:00 — ночной заход не разорвёт серию.
-            </p>
+            <p className="sheet-hint">{t.dayCutoffHint}</p>
             <div className="seg-grid-3">
               {CUTOFF_OPTIONS.map((opt) => (
                 <button
@@ -563,19 +615,18 @@ export function SettingsSheet({
 
           {/* 3. BACKUP & RESET */}
           <section className="sheet-section">
-            <div className="sheet-label">Резервная копия и сброс</div>
+            <div className="sheet-label">{t.sectionBackup}</div>
             <p className="sheet-hint">
               {storage.lastBackupAt
-                ? `Последняя копия: ${formatBackupDateRu(storage.lastBackupAt)}.`
-                : 'Резервная копия ещё не сохранялась.'}
-              {shouldRemindBackup &&
-                ' Сохрани JSON-файл, чтобы не потерять прогресс при смене телефона.'}
+                ? t.lastBackupLine(formatBackupDate(storage.lastBackupAt, t.dateLocale))
+                : t.noBackupYet}
+              {shouldRemindBackup && t.backupReminder}
             </p>
 
             <div className="backup-actions">
               <button type="button" className="btn-secondary" onClick={handleExport}>
                 <IconDownload />
-                <span>Скачать резервную копию</span>
+                <span>{t.downloadBackupBtn}</span>
               </button>
               <button
                 type="button"
@@ -583,7 +634,7 @@ export function SettingsSheet({
                 onClick={() => fileInputRef.current?.click()}
               >
                 <IconUpload />
-                <span>Восстановить из файла</span>
+                <span>{t.restoreBackupBtn}</span>
               </button>
               <input
                 ref={fileInputRef}
@@ -596,24 +647,24 @@ export function SettingsSheet({
 
             {pendingImportText && (
               <div className="reset-confirm-bar" style={{ marginTop: 12 }}>
-                <span>Данные из файла заменят текущий прогресс. Продолжить?</span>
+                <span>{t.importConfirmText}</span>
                 <div className="confirm-bar-actions">
                   <button
                     type="button"
                     className="btn-ghost-sm"
                     onClick={() => setPendingImportText(null)}
                   >
-                    Отмена
+                    {t.cancel}
                   </button>
                   <button type="button" className="btn-danger-sm" onClick={confirmImport}>
-                    Заменить
+                    {t.replace}
                   </button>
                 </div>
               </div>
             )}
 
             <div className="setting-sublabel" style={{ marginTop: 16 }}>
-              Точечный сброс прогресса
+              {t.targetedResetLabel}
             </div>
             <div className="reset-pills-row">
               <button
@@ -622,7 +673,7 @@ export function SettingsSheet({
                 onClick={() => setPendingReset({ kind: 'anki' })}
               >
                 <IconReset />
-                <span>Общий Anki</span>
+                <span>{t.resetGlobalAnkiBtn}</span>
               </button>
               {availableLessons.map((lesson) => (
                 <button
@@ -632,7 +683,7 @@ export function SettingsSheet({
                   onClick={() => setPendingReset({ kind: 'lesson', lessonId: lesson.id })}
                 >
                   <IconReset />
-                  <span>Лекция {lesson.id}</span>
+                  <span>{t.lessonN(lesson.id)}</span>
                 </button>
               ))}
               <button
@@ -641,7 +692,7 @@ export function SettingsSheet({
                 onClick={() => setPendingReset({ kind: 'all' })}
               >
                 <IconReset />
-                <span>Всё</span>
+                <span>{t.resetAllBtn}</span>
               </button>
             </div>
 
@@ -654,10 +705,10 @@ export function SettingsSheet({
                     className="btn-ghost-sm"
                     onClick={() => setPendingReset(null)}
                   >
-                    Отмена
+                    {t.cancel}
                   </button>
                   <button type="button" className="btn-danger-sm" onClick={confirmResetAction}>
-                    Сбросить
+                    {t.reset}
                   </button>
                 </div>
               </div>

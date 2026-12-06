@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type {
   BuilderExercise,
   ClozeExercise,
@@ -10,8 +10,9 @@ import type {
   StepInsight,
   StepItemRef,
 } from '../types/lesson';
+import { useUi } from '../utils/i18n';
 import { getStepInsights } from '../utils/lessonMetrics';
-import { isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
+import { stopSpeaking } from '../utils/speech';
 import { ArticleCheatsheet, InsightArticle } from './ArticleBlocks';
 import { SwissVictoryBanner } from './BannerArtwork';
 import { FormattedText } from './FormattedText';
@@ -23,9 +24,9 @@ import {
   IconCircleOutline,
   IconClose,
   IconQuestion,
-  IconSpeaker,
   IconXCircle,
 } from './Icons';
+import { SpeakButton } from './SpeakButton';
 
 interface StepRunnerViewProps {
   lesson: LessonData;
@@ -131,21 +132,6 @@ function buildVariedPracticeQueue(exercises: Exercise[], seedStr: string): Exerc
   return result;
 }
 
-function getTypeLabel(type: Exercise['type']): string {
-  switch (type) {
-    case 'choice':
-      return 'Выбор ответа';
-    case 'dialogue':
-      return 'Живой диалог';
-    case 'cloze':
-      return 'Вставка слова';
-    case 'builder':
-      return 'Сбор фразы';
-    case 'match':
-      return 'Соединение пар';
-  }
-}
-
 export function StepRunnerView({
   lesson,
   allLessons,
@@ -161,6 +147,7 @@ export function StepRunnerView({
   onCompleteStep,
   onStartNextStep,
 }: StepRunnerViewProps) {
+  const { t } = useUi();
   const isPracticeMode = mode === 'practice' || mode === 'practice-mistakes';
   const isGlobalPractice = isPracticeMode && Boolean(allLessons && allLessons.length > 0);
 
@@ -272,6 +259,7 @@ export function StepRunnerView({
   const [stepMarkedDone, setStepMarkedDone] = useState(false);
   const [hintOpen, setHintOpen] = useState(false);
   const [hintTabId, setHintTabId] = useState<string | null>(null);
+  const feedbackRef = useRef<HTMLDivElement | null>(null);
 
   const [clozeBankIndices, setClozeBankIndices] = useState<(number | null)[]>(() => {
     const first = initialQueue[0];
@@ -287,8 +275,6 @@ export function StepRunnerView({
     idx: number;
   } | null>(null);
   const [matchPairs, setMatchPairs] = useState<Record<number, number>>({});
-
-  const canSpeak = isSpeechSupported();
 
   const resetDraftForRef = (ref: QueueItem | undefined) => {
     setBuilderSelectedIndices([]);
@@ -313,6 +299,25 @@ export function StepRunnerView({
     currentRef?.kind === 'exercise' ? exerciseMap.get(currentRef.exerciseId) : undefined;
   const currentOutcome = stepsOutcome[cursor];
   const isRetryStep = Boolean(currentRef?.isRetry);
+
+  useEffect(() => {
+    if (!currentOutcome) return;
+    const raf = window.requestAnimationFrame(() => {
+      feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+    return () => window.cancelAnimationFrame(raf);
+  }, [currentOutcome, cursor]);
+
+  useEffect(() => {
+    if (!hintOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setHintOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [hintOpen]);
 
   const shuffleSeed = `${nonce}-${cursor}-${currentEx?.id ?? ''}`;
 
@@ -375,7 +380,7 @@ export function StepRunnerView({
     if (outcome.isCorrect) {
       const wasMissedEarlier = Boolean(requeuedExIds[currentEx.id]);
       onCompleteExercise(currentEx.id, {
-        clearMistake: !wasMissedEarlier,
+        clearMistake: mode === 'practice-mistakes' ? true : !wasMissedEarlier,
         lessonId: targetLessonId,
       });
     } else {
@@ -614,17 +619,42 @@ export function StepRunnerView({
     cursor,
   ]);
 
+  const correctAudioDe = useMemo(() => {
+    if (!currentEx) return '';
+    if (currentEx.type === 'dialogue') {
+      return currentEx.options[currentEx.correctIndex] ?? '';
+    }
+    if (currentEx.type === 'choice') {
+      const ans = currentEx.options[currentEx.correctIndex] ?? '';
+      if (currentEx.contextDe && /_{2,}/.test(currentEx.contextDe)) {
+        return currentEx.contextDe.replace(/_{2,}/, ans);
+      }
+      return ans;
+    }
+    if (currentEx.type === 'cloze') {
+      return currentEx.parts
+        .map((part, i) => part + (i < currentEx.answers.length ? currentEx.answers[i] : ''))
+        .join('');
+    }
+    if (currentEx.type === 'builder') {
+      return currentEx.correctTokens.join(' ');
+    }
+    return '';
+  }, [currentEx]);
+
   const headerLabel = useMemo(() => {
     if (mode === 'step' && step) return step.badge;
-    if (mode === 'practice-mistakes') return 'Работа над ошибками';
+    if (mode === 'practice-mistakes') return t.practiceMistakesHeader;
     if (isGlobalPractice) {
-      return currentEx ? `Практика · Лекция ${activeLessonForCurrentEx.id}` : 'Практика · Все лекции';
+      return currentEx
+        ? t.practiceLessonHeader(activeLessonForCurrentEx.id)
+        : t.practiceAllHeader;
     }
     if (practiceTopicId) {
-      const t = lesson.practiceTopics.find((p) => p.id === practiceTopicId);
-      if (t) return `Практика · ${t.badge}`;
+      const topic = lesson.practiceTopics.find((p) => p.id === practiceTopicId);
+      if (topic) return t.practiceTopicHeader(topic.badge);
     }
-    return `Практика · Лекция ${lesson.id}`;
+    return t.practiceLessonHeader(lesson.id);
   }, [
     mode,
     step,
@@ -634,6 +664,7 @@ export function StepRunnerView({
     practiceTopicId,
     lesson.practiceTopics,
     lesson.id,
+    t,
   ]);
 
   return (
@@ -646,7 +677,7 @@ export function StepRunnerView({
             stopSpeaking();
             onClose();
           }}
-          aria-label="Выйти"
+          aria-label={t.exit}
         >
           <IconClose />
         </button>
@@ -668,8 +699,8 @@ export function StepRunnerView({
             setHintTabId(defaultHintTabId);
             setHintOpen(true);
           }}
-          aria-label="Подсмотреть шпаргалку"
-          title="Шпаргалка по правилу"
+          aria-label={t.openCheatsheetAria}
+          title={t.openCheatsheetTitle}
         >
           <IconQuestion />
         </button>
@@ -679,15 +710,13 @@ export function StepRunnerView({
         {isEmptySession ? (
           <div className="empty-state-card">
             <h1 className="victory-title">
-              {mode === 'practice-mistakes' ? 'Ошибок нет!' : 'Заданий нет'}
+              {mode === 'practice-mistakes' ? t.noMistakesTitle : t.noExercisesTitle}
             </h1>
             <p className="victory-sub">
-              {mode === 'practice-mistakes'
-                ? 'Все сложные задания уже разобраны без промахов.'
-                : 'В этом разделе пока нет заданий.'}
+              {mode === 'practice-mistakes' ? t.noMistakesSub : t.noExercisesSub}
             </p>
             <button type="button" className="btn-primary" onClick={onClose}>
-              {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
+              {isPracticeMode ? t.backToPractice : t.backToLesson}
             </button>
           </div>
         ) : isFinished ? (
@@ -695,26 +724,26 @@ export function StepRunnerView({
             <SwissVictoryBanner
               badge={
                 mode === 'step' && step
-                  ? `${step.badge} · пройден`
+                  ? t.stepPassedBadge(step.badge)
                   : mode === 'practice-mistakes'
-                    ? 'Ошибки закрыты'
-                    : 'Практика · 100%'
+                    ? t.mistakesClosedBadge
+                    : t.practice100Badge
               }
             />
             <div className="victory-card-body">
               <h1 className="victory-title">
                 {mode === 'step' && step
-                  ? `${step.badge} пройден!`
+                  ? t.stepPassedTitle(step.badge)
                   : mode === 'practice-mistakes'
-                    ? 'Ошибки отработаны!'
-                    : '100% — практика пройдена!'}
+                    ? t.mistakesWorkedTitle
+                    : t.practice100Title}
               </h1>
               <p className="victory-sub">
                 {mode === 'step' && step
-                  ? `Теория и задания по теме «${step.title}» пройдены.`
+                  ? t.stepPassedSub(step.title)
                   : mode === 'practice-mistakes'
-                    ? 'Сложные задания успешно закрыты.'
-                    : 'Все задания этого блока пройдены без пропусков.'}
+                    ? t.mistakesWorkedSub
+                    : t.practice100Sub}
               </p>
               {(() => {
                 const answered = Object.values(stepsOutcome);
@@ -724,11 +753,11 @@ export function StepRunnerView({
                   <div className="victory-stats">
                     <div className="victory-stat">
                       <span className="victory-stat-num">100%</span>
-                      <span className="victory-stat-label">Прогресс</span>
+                      <span className="victory-stat-label">{t.progressLabel}</span>
                     </div>
                     <div className="victory-stat">
                       <span className="victory-stat-num">{acc}%</span>
-                      <span className="victory-stat-label">Точность</span>
+                      <span className="victory-stat-label">{t.accuracyLabel}</span>
                     </div>
                   </div>
                 );
@@ -740,7 +769,7 @@ export function StepRunnerView({
                     className="btn-primary"
                     onClick={() => onStartNextStep(nextStep.id)}
                   >
-                    <span>Дальше: {nextStep.badge}</span>
+                    <span>{t.nextStepBtn(nextStep.badge)}</span>
                     <IconArrowRight />
                   </button>
                 )}
@@ -749,7 +778,7 @@ export function StepRunnerView({
                   className={nextStep && onStartNextStep ? 'btn-secondary' : 'btn-primary'}
                   onClick={onClose}
                 >
-                  {isPracticeMode ? 'Вернуться в практику' : 'Вернуться в лекцию'}
+                  {isPracticeMode ? t.backToPractice : t.backToLesson}
                 </button>
               </div>
             </div>
@@ -759,8 +788,8 @@ export function StepRunnerView({
         ) : currentEx ? (
           <article className="exercise-stage">
             <div className="exercise-stage-meta">
-              <span className="stage-type-pill">{getTypeLabel(currentEx.type)}</span>
-              {isRetryStep && <span className="stage-retry-pill">Повтор</span>}
+              <span className="stage-type-pill">{t.exerciseTypeLabel(currentEx.type)}</span>
+              {isRetryStep && <span className="stage-retry-pill">{t.retryBadge}</span>}
             </div>
 
             {currentEx.type === 'dialogue' && (
@@ -773,16 +802,11 @@ export function StepRunnerView({
                 <div className="chat-bubble-incoming">
                   <div className="chat-bubble-top">
                     <span className="chat-speaker">{currentEx.speakerName}</span>
-                    {canSpeak && (
-                      <button
-                        type="button"
-                        className="speak-icon-btn"
-                        onClick={() => speakGerman(currentEx.speakerLineDe)}
-                        aria-label="Озвучить реплику"
-                      >
-                        <IconSpeaker size={18} />
-                      </button>
-                    )}
+                    <SpeakButton
+                      text={currentEx.speakerLineDe}
+                      size={18}
+                      ariaLabel={t.speakReplicaAria}
+                    />
                   </div>
                   <div className="chat-line-de" lang="de">
                     {currentEx.speakerLineDe}
@@ -792,7 +816,7 @@ export function StepRunnerView({
                   )}
                 </div>
 
-                <div className="dialogue-prompt-label">Выбери естественный ответ:</div>
+                <div className="dialogue-prompt-label">{t.chooseNaturalReply}</div>
 
                 <div className="options-stack">
                   {currentEx.options.map((opt, idx) => {
@@ -842,16 +866,11 @@ export function StepRunnerView({
                       <h1 className="exercise-prompt exercise-prompt-de" lang="de">
                         {currentEx.contextDe}
                       </h1>
-                      {canSpeak && (
-                        <button
-                          type="button"
-                          className="speak-icon-btn"
-                          onClick={() => speakGerman(currentEx.contextDe!)}
-                          aria-label="Озвучить предложение"
-                        >
-                          <IconSpeaker size={19} />
-                        </button>
-                      )}
+                      <SpeakButton
+                        text={currentEx.contextDe}
+                        size={19}
+                        ariaLabel={t.speakSentenceAria}
+                      />
                     </div>
                     <p className="exercise-subprompt">{currentEx.promptRu}</p>
                     {currentEx.hintRu && <p className="exercise-hint">{currentEx.hintRu}</p>}
@@ -938,7 +957,7 @@ export function StepRunnerView({
                   ))}
                 </div>
 
-                <div className="chips-zone" aria-label="Варианты для вставки">
+                <div className="chips-zone" aria-label={t.clozeBankAria}>
                   {clozeBank.map((word, bIdx) => {
                     const isUsed = activeClozeIndices.includes(bIdx);
                     return (
@@ -962,11 +981,9 @@ export function StepRunnerView({
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
                 <div className="context-box">{currentEx.translationRu}</div>
 
-                <div className="builder-dropzone" aria-label="Собранная фраза">
+                <div className="builder-dropzone" aria-label={t.builderZoneAria}>
                   {activeBuilderIndices.length === 0 ? (
-                    <span className="builder-placeholder">
-                      Нажимай на слова ниже, чтобы собрать фразу…
-                    </span>
+                    <span className="builder-placeholder">{t.builderPlaceholder}</span>
                   ) : (
                     activeBuilderIndices.map((bIdx, pos) => (
                       <button
@@ -988,7 +1005,7 @@ export function StepRunnerView({
                   )}
                 </div>
 
-                <div className="chips-zone" aria-label="Банк слов">
+                <div className="chips-zone" aria-label={t.wordBankAria}>
                   {builderBank.map((tok, bIdx) => {
                     const isUsed = activeBuilderIndices.includes(bIdx);
                     return (
@@ -1010,7 +1027,7 @@ export function StepRunnerView({
             {currentEx.type === 'match' && (
               <>
                 <h1 className="exercise-prompt">{currentEx.promptRu}</h1>
-                <p className="match-hint">Выбери карточку в любой колонке, затем пару к ней.</p>
+                <p className="match-hint">{t.matchHint}</p>
                 <div className="match-grid">
                   <div className="match-col">
                     {currentEx.pairs.map((pair, leftIdx) => {
@@ -1094,9 +1111,21 @@ export function StepRunnerView({
             )}
 
             {currentOutcome && (
-              <div className={`feedback-box ${currentOutcome.isCorrect ? 'ok' : 'err'}`}>
-                <div className="feedback-head">
-                  {currentOutcome.isCorrect ? 'Правильно!' : 'Есть ошибка — разберём'}
+              <div
+                ref={feedbackRef}
+                className={`feedback-box ${currentOutcome.isCorrect ? 'ok' : 'err'}`}
+              >
+                <div className="feedback-head-row">
+                  <div className="feedback-head">
+                    {currentOutcome.isCorrect ? t.feedbackCorrect : t.feedbackWrong}
+                  </div>
+                  {correctAudioDe && (
+                    <SpeakButton
+                      text={correctAudioDe}
+                      size={18}
+                      ariaLabel={t.speakCorrectAria}
+                    />
+                  )}
                 </div>
 
                 {!currentOutcome.isCorrect && currentEx.type === 'cloze' && (
@@ -1116,7 +1145,7 @@ export function StepRunnerView({
 
                 {!currentOutcome.isCorrect && currentEx.type === 'builder' && (
                   <div className="feedback-answer" lang="de">
-                    Правильно: {currentEx.correctTokens.join(' ')}
+                    {t.correctPrefix} {currentEx.correctTokens.join(' ')}
                   </div>
                 )}
 
@@ -1152,12 +1181,12 @@ export function StepRunnerView({
             disabled={cursor === 0}
           >
             <IconArrowLeft size={17} />
-            <span>Назад</span>
+            <span>{t.back}</span>
           </button>
 
           {currentInsight ? (
             <button type="button" className="btn-primary btn-nav-next" onClick={handleNext}>
-              <span>Понятно, дальше</span>
+              <span>{t.understoodNext}</span>
               <IconArrowRight size={17} />
             </button>
           ) : currentEx &&
@@ -1170,7 +1199,7 @@ export function StepRunnerView({
               onClick={handleCheckManual}
               disabled={!canCheckManual}
             >
-              Проверить
+              {t.check}
             </button>
           ) : (
             <button
@@ -1179,7 +1208,7 @@ export function StepRunnerView({
               onClick={handleNext}
               disabled={!currentOutcome}
             >
-              <span>{cursor + 1 >= queue.length ? 'Завершить' : 'Далее'}</span>
+              <span>{cursor + 1 >= queue.length ? t.finish : t.next}</span>
               <IconArrowRight size={17} />
             </button>
           )}
@@ -1192,18 +1221,18 @@ export function StepRunnerView({
           className="sheet-backdrop"
           role="dialog"
           aria-modal="true"
-          aria-label="Шпаргалка по лекции"
+          aria-label={t.cheatsheetDialogAria}
           onClick={() => setHintOpen(false)}
         >
           <div className="sheet-panel sheet-panel-tall" onClick={(e) => e.stopPropagation()}>
             <div className="sheet-handle" aria-hidden="true" />
             <div className="sheet-header">
-              <h2 className="sheet-title">Шпаргалка · Лекция {activeLessonForCurrentEx.id}</h2>
+              <h2 className="sheet-title">{t.cheatsheetTitle(activeLessonForCurrentEx.id)}</h2>
               <button
                 type="button"
                 className="icon-circle-btn"
                 onClick={() => setHintOpen(false)}
-                aria-label="Закрыть шпаргалку"
+                aria-label={t.closeCheatsheetAria}
               >
                 <IconClose />
               </button>
@@ -1225,7 +1254,7 @@ export function StepRunnerView({
                 className={`filter-chip filter-chip-sm ${effectiveHintTabId === 'CHEAT' ? 'active' : ''}`}
                 onClick={() => setHintTabId('CHEAT')}
               >
-                10 фраз
+                {t.tenPhrases}
               </button>
             </div>
 

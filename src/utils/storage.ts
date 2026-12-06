@@ -9,6 +9,7 @@ import type {
   SpeechLangPref,
   SpeechRate,
   SrsState,
+  UiLang,
 } from '../types/lesson';
 import { formatLocalDateKey, getStudyDayDate, getStudyDayKey } from './srs.ts';
 
@@ -22,6 +23,7 @@ export function hasStorageWriteError(): boolean {
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
+  uiLang: 'ru',
   dailyNewLimit: 10,
   cardDirection: 'de-ru',
   hideArticleOnFront: false,
@@ -86,14 +88,11 @@ function strArray(val: unknown): string[] {
 function sanitizeLessonProgress(raw: unknown): LessonProgress {
   if (!raw || typeof raw !== 'object') return createEmptyLessonProgress();
   const r = raw as Record<string, unknown>;
-  const practiceMistakenIds = strArray(r.practiceMistakenIds);
-  const mistakenSet = new Set(practiceMistakenIds);
-  const practiceCompletedIds = strArray(r.practiceCompletedIds).filter((id) => !mistakenSet.has(id));
   return {
     completedExerciseIds: strArray(r.completedExerciseIds),
     completedStepIds: strArray(r.completedStepIds),
-    practiceCompletedIds,
-    practiceMistakenIds,
+    practiceCompletedIds: strArray(r.practiceCompletedIds),
+    practiceMistakenIds: strArray(r.practiceMistakenIds),
     knownWordIds: strArray(r.knownWordIds),
   };
 }
@@ -101,6 +100,7 @@ function sanitizeLessonProgress(raw: unknown): LessonProgress {
 function sanitizeSettings(raw: unknown): AppSettings {
   if (!raw || typeof raw !== 'object') return { ...DEFAULT_SETTINGS };
   const r = raw as Record<string, unknown>;
+  const uiLang: UiLang = r.uiLang === 'uk' ? 'uk' : 'ru';
   const dailyNewLimit =
     typeof r.dailyNewLimit === 'number' && r.dailyNewLimit >= 5 && r.dailyNewLimit <= 100
       ? Math.round(r.dailyNewLimit)
@@ -130,6 +130,7 @@ function sanitizeSettings(raw: unknown): AppSettings {
     r.dayCutoffHour === 3 || r.dayCutoffHour === 5 ? r.dayCutoffHour : 0;
 
   return {
+    uiLang,
     dailyNewLimit,
     cardDirection,
     hideArticleOnFront,
@@ -277,7 +278,8 @@ export function isDayActive(activity: DayActivity | undefined): boolean {
 export function computeStreak(
   activityLog: Record<string, DayActivity>,
   now = Date.now(),
-  cutoffHour = 0
+  cutoffHour = 0,
+  uiLang: UiLang = 'ru'
 ): {
   streakDays: number;
   activeToday: boolean;
@@ -311,7 +313,10 @@ export function computeStreak(
 
   const jsDay = todayDate.getDay();
   const mondayDelta = jsDay === 0 ? -6 : 1 - jsDay;
-  const labels = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+  const labels =
+    uiLang === 'uk'
+      ? ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд']
+      : ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
   const weekDays = labels.map((label, idx) => {
     const key = formatLocalDateKey(new Date(y, m, d + mondayDelta + idx));
     return {
@@ -508,6 +513,36 @@ export function markLessonWordStatus(
   return next;
 }
 
+export function restoreLessonWordStatus(
+  state: AppStorageState,
+  lessonId: number,
+  cardId: string,
+  wasKnown: boolean
+): AppStorageState {
+  const prog = getLessonProg(state, lessonId);
+  const hasKnown = prog.knownWordIds.includes(cardId);
+  const nextKnown = wasKnown
+    ? hasKnown
+      ? prog.knownWordIds
+      : [...prog.knownWordIds, cardId]
+    : hasKnown
+      ? prog.knownWordIds.filter((id) => id !== cardId)
+      : prog.knownWordIds;
+
+  const next: AppStorageState = {
+    ...state,
+    lessonProgress: {
+      ...state.lessonProgress,
+      [lessonId]: {
+        ...prog,
+        knownWordIds: nextKnown,
+      },
+    },
+  };
+  saveStorageState(next);
+  return next;
+}
+
 export function resetLessonWords(
   state: AppStorageState,
   lessonId: number
@@ -556,6 +591,39 @@ export function updateCardSrs(
     },
     dailyNewLog: nextDailyLog,
     activityLog: bumpTodayActivity(state.activityLog, { cards: 1 }, now, cutoff),
+  };
+  saveStorageState(next);
+  return next;
+}
+
+export function restoreCardSrs(
+  state: AppStorageState,
+  cardId: string,
+  prevState: SrsState | undefined,
+  wasNewCard: boolean,
+  now = Date.now()
+): AppStorageState {
+  const cutoff = state.settings.dayCutoffHour;
+  const dayKey = getStudyDayKey(now, cutoff);
+  const nextSrs = { ...state.srsCards };
+  if (prevState) {
+    nextSrs[cardId] = prevState;
+  } else {
+    delete nextSrs[cardId];
+  }
+
+  let nextDailyLog = state.dailyNewLog;
+  if (wasNewCard && state.dailyNewLog[dayKey]?.includes(cardId)) {
+    nextDailyLog = {
+      ...state.dailyNewLog,
+      [dayKey]: state.dailyNewLog[dayKey].filter((id) => id !== cardId),
+    };
+  }
+
+  const next: AppStorageState = {
+    ...state,
+    srsCards: nextSrs,
+    dailyNewLog: nextDailyLog,
   };
   saveStorageState(next);
   return next;

@@ -4,9 +4,9 @@
     {
       "id": "ins-09-1a",
       "variant": "rule",
-      "badge": "müssen и порядок слов",
+      "badge": "müssen и рамка",
       "title": "Модальный глагол müssen («должен / нужно»)",
-      "body": "`müssen` — модальный глагол (*Modalverb* — показывает, надо ли делать действие, можно ли, умеешь ли или хочешь ли). Его ставят, когда что-то обязательно.\n\n## Как меняется и где стоит\n• **В единственном числе ü меняется на u** — `ich muss`, `du musst`, `er / es / sie / man muss`\n• **Глагол-рамка (Satzklammer)** — `müssen` стоит на 2-м месте и меняется по лицам, а второй глагол в начальной форме (**Infinitiv**, как в словаре) уходит в самый конец\n  *Er **muss** ein Gesuch **ausfüllen**.* (Ему нужно заполнить заявление.)\n• **В вопросе** — с вопросительным словом `müssen` на 2-м месте, без него — на 1-м; второй глагол всё равно в конце\n  *Was **müssen** wir **ankreuzen**?* (Что нам отметить?) · *Musst du am Samstag **arbeiten**?* (Тебе нужно работать в субботу?)",
+      "body": "`müssen` — модальный глагол (*Modalverb* — показывает обязанность, разрешение, умение или желание). Его ставят, когда действие обязательно.\n\n## Как меняется и где стоит\n• **В единственном числе ü меняется на u** — `ich muss`, `du musst`, `er / es / sie / man muss` (у `ich` и `er / sie / es` нет окончания)\n• **Глагольная рамка (Satzklammer)** — `müssen` стоит на 2-м месте и меняется по лицам, а второй глагол в начальной форме (**Infinitiv**, как в словаре) уходит в самый конец\n  *Er **muss** ein Gesuch **ausfüllen**.* (Ему нужно заполнить заявление.)\n• **Отделяемые глаголы склеиваются обратно** — в обычной фразе приставка отрывается (*Ich fülle das Gesuch aus*), а после `müssen` глагол стоит в конце целиком (*Ich muss das Gesuch **ausfüllen***)\n• **В вопросе** — с вопросительным словом `müssen` на 2-м месте, без него — на 1-м; второй глагол всё равно в конце\n  *Was **müssen** wir **ankreuzen**?* (Что нам отметить?) · *Musst du am Samstag **arbeiten**?* (Тебе нужно работать в субботу?)",
       "table": {
         "caption": "Спряжение глагола müssen",
         "headers": [
@@ -72,15 +72,82 @@
     },
     {
       "id": "ins-09-1b",
+      "variant": "tip",
+      "badge": "Отрицание с müssen",
+      "title": "Куда ставить nicht и почему muss nicht — не запрет",
+      "body": "В русском «не должен» часто звучит как запрет. В немецком у `müssen` с отрицанием другой смысл: **делать не обязательно**, но никто не запрещает.\n\n## Как строить отрицание\n• **Отрицаем действие (nicht)** — `nicht` стоит **перед вторым глаголом в конце**, а не сразу после `muss`\n  *Ich muss heute **nicht arbeiten**.* (Мне сегодня не нужно работать — выходной.)\n• **Отрицаем существительное без артикля или с ein (kein)** — ставим `kein / keine / keinen` прямо перед существительным\n  *Du musst **kein Foto** mitbringen.* (Тебе не нужно приносить фото.)\n• **Если действие запрещено** — берут не `nicht müssen`, а `nicht dürfen` (подробно в Уроке 3)",
+      "cards": [
+        {
+          "title": "müssen + nicht / kein",
+          "badge": "не обязательно",
+          "subtitle": "Свобода выбора: хочешь — делай, хочешь — нет",
+          "lines": [
+            "Kinder bis sechs Jahre **müssen keinen** Eintritt bezahlen.\nДетям до 6 лет не нужно платить за вход.",
+            "Sie **müssen** das Formular heute **nicht** abgeben.\nВам не обязательно сдавать бланк сегодня.",
+            "Ich **muss** morgen **nicht** früh aufstehen.\nМне завтра не нужно рано вставать."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Ich muss heute nicht arbeiten.",
+          "ru": "Мне сегодня не нужно работать."
+        },
+        {
+          "de": "Du musst kein Foto mitbringen.",
+          "ru": "Тебе не нужно приносить фото."
+        }
+      ]
+    },
+    {
+      "id": "ins-09-1c",
+      "variant": "rule",
+      "badge": "Безличное man",
+      "title": "Как говорить про правила вообще: местоимение man",
+      "body": "В общих правилах («здесь нужно выбрать зоны», «тут нельзя курить») по-русски обходятся без подлежащего. В немецком предложение без подлежащего не работает — на его место ставят безличное местоимение (*unpersönliches Pronomen*) `man` («люди вообще / каждый»).\n\n## Главные правила для man\n• **Всегда с маленькой буквы и с одной n** — не путай с существительным `der Mann` (мужчина)\n• **Глагол как для er / sie / es** — `man muss` (нужно), `man darf` (можно), `man kann` (можно / реально), `man wählt` (выбирают)\n• **Конкретный человек vs правило для всех** — `ich / du / er / Sie` называют конкретного участника, а `man` — любого человека в этой ситуации\n• **Притяжательное слово к man — всегда sein** (как у `er`)\n  *Man darf **sein** Velo mitnehmen.* (Можно взять с собой свой велосипед.)",
+      "table": {
+        "caption": "Конкретный человек против общего правила",
+        "headers": [
+          "Конкретный человек",
+          "Общее правило (man)"
+        ],
+        "rows": [
+          [
+            "Ich **muss** ein Billett kaufen.\n*Мне нужно купить билет.*",
+            "Hier **muss man** ein Billett kaufen.\n*Здесь нужно покупать билет.*"
+          ],
+          [
+            "Sie **dürfen** hier nicht parkieren.\n*Вам здесь нельзя парковаться.*",
+            "Hier **darf man** nicht parkieren.\n*Здесь нельзя парковаться.*"
+          ],
+          [
+            "Du **nimmst** das Retourgeld.\n*Ты забираешь сдачу.*",
+            "Am Schluss **nimmt man** das Retourgeld.\n*В конце забирают сдачу.*"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "de": "Man muss zuerst die Zonen wählen.",
+          "ru": "Сначала нужно выбрать зоны."
+        },
+        {
+          "de": "In der Schweiz darf man sein Velo im Zug mitnehmen.",
+          "ru": "В Швейцарии можно брать велосипед с собой в поезд."
+        }
+      ]
+    },
+    {
+      "id": "ins-09-1d",
       "variant": "swiss",
-      "badge": "В Швейцарии · man и автомат",
-      "title": "Безличное «man» и шаги у билетного автомата",
-      "body": "В общих правилах («нужно выбрать зоны», «здесь нельзя курить») по-русски обходятся без подлежащего. В немецком на его место ставят безличное местоимение (*unpersönliches Pronomen*) `man` («люди вообще / каждый»).\n\n## Два правила для man\n• **С маленькой буквы и с одной n** — не путать с `der Mann` (мужчина)\n• **Глагол как для er / sie / es** — `man muss` (нужно), `man darf` (можно), `man kann` (реально / можно), `man wählt` (выбирают)",
+      "badge": "В Швейцарии · Шаги и автомат",
+      "title": "Порядок действий (Zuerst … Am Schluss) и инверсия",
+      "body": "Чтобы объяснить инструкцию по шагам, используют слова-связки: `Zuerst` (сначала), `Dann` (потом), `Danach` (после этого), `Und dann` (а потом), `Am Schluss` (в конце).\n\n## Важно про порядок слов (инверсия)\n• **Глагол всегда на 2-м месте** — если на 1-е место встаёт `Zuerst`, `Danach` или `Am Schluss`, подлежащее (`man`, `ich`, `Sie`) уходит **сразу после глагола**\n  *Zuerst **muss man** die Zonen wählen.* (Правильно) — не *Zuerst man muss …*\n• **Союз und не занимает места** — поэтому `Und dann` вместе считаются 1-м элементом, и сразу за ними идёт глагол\n  *Und dann **muss man** eine Stunde wählen.*",
       "cards": [
         {
           "title": "Покупка билета (Billettautomat)",
-          "badge": "Zuerst … Am Schluss",
-          "subtitle": "Слова-связки, чтобы объяснить порядок действий",
+          "badge": "4 шага",
+          "subtitle": "Готовый сценарий у автомата SBB или ZVV",
           "lines": [
             "**Zuerst** muss man die Zonen wählen.\nСначала нужно выбрать тарифные зоны.",
             "**Danach** muss man mit oder ohne **Halbtax** auswählen.\nПосле этого выбрать: со скидочной картой Halbtax (50%) или без.",
@@ -91,7 +158,7 @@
       ],
       "swissNote": {
         "title": "Швейцарские слова для транспорта",
-        "text": "• **das Billett** (`-e`) / **der Billettautomat** — билет / билетный автомат *(в Германии Fahrkarte / Fahrkartenautomat)*\n• **das Halbtax** — скидочная карта SBB на полцены\n• **das Retourgeld** — сдача *(в Германии Wechselgeld)*\n• **der Führerausweis** — водительские права *(в Германии Führerschein)*"
+        "text": "• **das Billett** (`-e`) / **der Billettautomat** — билет / билетный автомат *(в Германии Fahrkarte / Fahrkartenautomat)*\n• **das Halbtax** — скидочная карта SBB на полцены\n• **das Retourgeld** — сдача *(в Германии Wechselgeld)*"
       },
       "examples": [
         {
@@ -107,38 +174,18 @@
     {
       "id": "ins-09-2a",
       "variant": "rule",
-      "badge": "Imperativ · du и ihr",
-      "title": "Просьбы и советы на «ты» (du) и «вы» (ihr)",
-      "body": "**Imperativ** — форма глагола для просьб, советов и указаний (*Посмотри! Подождите!*). Её просто получить из обычного настоящего времени (**Präsens**), если убрать лишнее.\n\nУ глаголов с отделяемой приставкой (*trennbare Verben*: `mitkommen`, `zuhören`, `ausschalten`) приставка всегда уходит в конец фразы.",
+      "badge": "Imperativ · du",
+      "title": "Просьбы на «ты» (du): базовое правило и буква -e",
+      "body": "**Imperativ** — форма глагола для просьб, советов и указаний (*Посмотри! Подожди!*). Для одного человека на «ты» её легко получить из обычного настоящего времени (**Präsens**).\n\n## Пошаговый алгоритм для du\n1. Берёшь форму с `du`: *du schaust*, *du kommst mit*, *du wartest*.\n2. Убираешь слово `du` и окончание `-st`.\n3. Если есть отделяемая приставка (*mit*, *auf*, *aus*, *ab*, *zu*), она уходит в самый конец фразы.\n\n## Когда в конце остаётся -e\n• **Обычные глаголы** — в живой речи `-e` опускают: *Komm!* (Подойди!), *Schau mal!* (Посмотри-ка!), *Geh!* (Иди!)\n• **Основа на -t, -d, -ig или -m / -n после согласной** — `-e` остаётся, иначе слово трудно произнести\n  *du wartest → **Warte!*** (Подожди!) · *du antwortest → **Antworte!*** (Ответь!) · *du öffnest → **Öffne!*** (Открой!) · *du entschuldigst → **Entschuldige!*** (Извини!)",
       "cards": [
         {
-          "title": "Одному на «ты» (du)",
+          "title": "Примеры на «ты» (du)",
           "badge": "убери du и -st",
-          "subtitle": "Берём форму с du и вычёркиваем du и окончание -st",
           "lines": [
-            "Schaust du? → **Schau mal!**\nПосмотри-ка!",
-            "Kommst du mit? → **Komm mit!**\nПойдём со мной! (приставка `mit` в конце)",
-            "Wartest du? / Schaltest du aus? → **Warte!** / **Schalte aus!**\nПодожди! / Выключи! (после основы на `-t` или `-d` остаётся `-e`)"
-          ]
-        },
-        {
-          "title": "Три исключения для du",
-          "badge": "Особые глаголы",
-          "subtitle": "У сильных глаголов и у sein действуют три правила",
-          "lines": [
-            "Умлаут `a → ä` **исчезает**\n*du fährst → **Fahr** langsam!* (Езжай медленно!) · *du schläfst → **Schlaf** gut!* (Спокойной ночи!)",
-            "Смена `e → i / ie` **остаётся**\n*du liest → **Lies** den Text!* (Прочитай текст!) · *du isst → **Iss** langsam!* (Ешь медленно!) · *du nimmst → **Nimm** einen Apfel!* (Возьми яблоко!)",
-            "Особый глагол **sein**\n*du bist → **Sei** leise!* (Будь потише!) · *Sei pünktlich!* (Будь вовремя!)"
-          ]
-        },
-        {
-          "title": "Друзьям или детям на «вы» (ihr)",
-          "badge": "просто убери ihr",
-          "subtitle": "Окончание -t вообще не меняется",
-          "lines": [
-            "Hört ihr zu? → **Hört** doch bitte **zu**!\nПослушайте же, пожалуйста!",
-            "Schaltet ihr aus? → **Schaltet** die Handys **aus**!\nВыключите телефоны!",
-            "Seid ihr leise? → **Seid** bitte nicht so laut!\nНе шумите так, пожалуйста!"
+            "du schaust → **Schau mal!**\nПосмотри-ка!",
+            "du kommst mit → **Komm mit!**\nПойдём со мной! (приставка `mit` в конце)",
+            "du wartest / du schaltest aus → **Warte!** / **Schalte das Handy aus!**\nПодожди! / Выключи телефон! (после `-t` остаётся `-e`)",
+            "du holst … ab → **Hol Lili ab!**\nЗабери Лили! (приставка `ab` замыкает фразу)"
           ]
         }
       ],
@@ -148,47 +195,146 @@
           "ru": "Слушай, посмотри! Впереди прокат машин. Пойдём!"
         },
         {
-          "de": "Fahr zu Walter und hol Lili ab!",
-          "ru": "Поезжай к Вальтеру и забери Лили!"
-        },
-        {
-          "de": "Schaltet bitte die Handys aus und hört zu!",
-          "ru": "Выключите, пожалуйста, телефоны и слушайте!"
+          "de": "Warte mal! Bring bitte ein Wasser für mich mit!",
+          "ru": "Подожди-ка! Принеси, пожалуйста, мне воды!"
         }
       ]
     },
     {
       "id": "ins-09-2b",
       "variant": "tip",
-      "badge": "Imperativ · вежливое Sie",
-      "title": "Вежливые просьбы на «Вы» и мягкий тон",
-      "body": "В ведомствах, языковой школе и с незнакомыми людьми используют вежливый **Imperativ** на `Sie`. Просто поменяй местами глагол и `Sie` — само слово `Sie` остаётся во фразе.",
-      "cards": [
-        {
-          "title": "Вежливо на «Вы» (Sie)",
-          "badge": "Глагол + Sie",
-          "subtitle": "Гласные в корне не меняются, приставка уходит в конец",
-          "lines": [
-            "Sie warten → **Warten Sie** bitte im Wartebereich!\nПодождите, пожалуйста, в зоне ожидания.",
-            "Sie bringen … mit → **Bringen Sie** bitte Ihren Pass **mit**!\nПринесите, пожалуйста, Ваш паспорт.",
-            "Sie sind leise → **Seien Sie** bitte leise!\nСоблюдайте, пожалуйста, тишину (особая форма от `sein`: **Seien Sie!**)."
+      "badge": "Imperativ · исключения du",
+      "title": "Сильные глаголы, sein и haben в Imperativ для du",
+      "body": "У сильных глаголов (тех, у которых в `du`-форме меняется гласная в корне) и у глаголов `sein / haben` действуют чёткие правила — без них легко ошибиться в самых частых фразах.\n\n## Четыре особых случая\n• **Умлаут a → ä исчезает** — возвращаем чистую `a`\n  *du fährst → **Fahr** langsam!* (Езжай медленно!) · *du schläfst → **Schlaf** gut!* (Спокойной ночи!)\n• **Смена e → i / ie остаётся** (и `-e` в конце никогда не добавляется)\n  *du liest → **Lies** den Text!* (Прочитай текст!) · *du isst → **Iss** langsam!* (Ешь медленно!) · *du nimmst → **Nimm** das Billett!* (Возьми билет!) · *du gibst ab → **Gib** das Formular **ab**!* (Сдай бланк!) · *du hilfst → **Hilf** mir!* (Помоги мне!)\n• **Глагол sein** — особая форма `Sei!`\n  *du bist leise → **Sei** leise!* (Будь потише!) · ***Sei** pünktlich!* (Будь вовремя!)\n• **Глагол haben** — форма `Hab!`\n  ***Hab** keine Angst!* (Не бойся!)",
+      "table": {
+        "caption": "Как меняется гласная в Imperativ для du",
+        "headers": [
+          "Инфинитив → du",
+          "Imperativ (du)",
+          "Что произошло"
+        ],
+        "rows": [
+          [
+            "fahren → du fährst",
+            "**Fahr!**",
+            "умлаут исчез"
+          ],
+          [
+            "schlafen → du schläfst",
+            "**Schlaf!**",
+            "умлаут исчез"
+          ],
+          [
+            "lesen → du liest",
+            "**Lies!**",
+            "смена e → ie осталась"
+          ],
+          [
+            "essen → du isst",
+            "**Iss!**",
+            "смена e → i осталась"
+          ],
+          [
+            "nehmen → du nimmst",
+            "**Nimm!**",
+            "смена e → i осталась"
+          ],
+          [
+            "geben → du gibst",
+            "**Gib!**",
+            "смена e → i осталась"
+          ],
+          [
+            "helfen → du hilfst",
+            "**Hilf!**",
+            "смена e → i осталась"
+          ],
+          [
+            "sein → du bist",
+            "**Sei!**",
+            "особая форма"
           ]
-        },
-        {
-          "title": "Как звучать вежливо, а не как приказ",
-          "badge": "bitte / doch bitte",
-          "subtitle": "Голый глагол звучит резко — добавляй смягчающие слова",
-          "lines": [
-            "Резко: *Komm!* (Иди!) · *Hört zu!* (Слушайте!)",
-            "Вежливо: *Komm **bitte**!* (Подойди, пожалуйста!) · *Komm **doch bitte**!* (Подойди же, пожалуйста!)"
-          ]
-        }
-      ],
-      "tip": {
-        "title": "Вопрос или просьба — различаем по интонации (Satzmelodie)",
-        "text": "Слова стоят одинаково, но мелодия голоса и знак в конце разные:\n• **Warten Sie einen Moment?** — Вы подождёте минутку? *(вопрос — голос вверх)*\n• **Warten Sie einen Moment!** — Подождите минутку! *(просьба — голос вниз)*"
+        ]
       },
       "examples": [
+        {
+          "de": "Fahr zu Walter und hol Lili ab!",
+          "ru": "Поезжай к Вальтеру и забери Лили!"
+        },
+        {
+          "de": "Lies bitte den Text und gib das Formular ab!",
+          "ru": "Прочитай, пожалуйста, текст и сдай бланк!"
+        },
+        {
+          "de": "Sei bitte leise und hilf mir kurz!",
+          "ru": "Будь, пожалуйста, потише и помоги мне на минутку!"
+        }
+      ]
+    },
+    {
+      "id": "ins-09-2c",
+      "variant": "rule",
+      "badge": "Imperativ · ihr и Sie",
+      "title": "Просьбы к группе (ihr) и вежливо на «Вы» (Sie)",
+      "body": "В отличие от `du`, формы для `ihr` и `Sie` строятся совсем просто — здесь нет смены гласных в корне.\n\n## Два простых правила\n• **Друзьям, детям или группе на «вы» (ihr)** — берёшь обычную форму на `-t` и просто убираешь слово `ihr`\n  *Ihr hört zu → **Hört zu!*** (Слушайте!) · *Ihr seid leise → **Seid leise!*** (Будьте потише!)\n• **Вежливо на «Вы» (Sie)** — меняешь местами глагол и `Sie`; слово `Sie` обязательно остаётся во фразе\n  *Sie warten → **Warten Sie!*** (Подождите!) · *Sie sind leise → **Seien Sie** bitte leise!* (Особая форма от `sein`: **Seien Sie!**)",
+      "table": {
+        "caption": "Сводная таблица всех трёх форм Imperativ",
+        "headers": [
+          "Глагол",
+          "du",
+          "ihr",
+          "Sie"
+        ],
+        "rows": [
+          [
+            "warten",
+            "**Warte!**",
+            "**Wartet!**",
+            "**Warten Sie!**"
+          ],
+          [
+            "mitbringen",
+            "**Bring … mit!**",
+            "**Bringt … mit!**",
+            "**Bringen Sie … mit!**"
+          ],
+          [
+            "zuhören",
+            "**Hör … zu!**",
+            "**Hört … zu!**",
+            "**Hören Sie … zu!**"
+          ],
+          [
+            "ausschalten",
+            "**Schalte … aus!**",
+            "**Schaltet … aus!**",
+            "**Schalten Sie … aus!**"
+          ],
+          [
+            "fahren",
+            "**Fahr!**",
+            "**Fahrt!**",
+            "**Fahren Sie!**"
+          ],
+          [
+            "lesen",
+            "**Lies!**",
+            "**Lest!**",
+            "**Lesen Sie!**"
+          ],
+          [
+            "sein",
+            "**Sei!**",
+            "**Seid!**",
+            "**Seien Sie!**"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "de": "Schaltet bitte die Handys aus und hört zu!",
+          "ru": "Выключите, пожалуйста, телефоны и слушайте!"
+        },
         {
           "de": "Bringen Sie bitte Ihren Pass zur Anmeldung mit.",
           "ru": "Принесите, пожалуйста, Ваш паспорт на регистрацию."
@@ -196,10 +342,43 @@
         {
           "de": "Seien Sie bitte leise. Die anderen haben Unterricht.",
           "ru": "Соблюдайте, пожалуйста, тишину. У других идёт занятие."
-        },
+        }
+      ]
+    },
+    {
+      "id": "ins-09-2d",
+      "variant": "tip",
+      "badge": "Imperativ · тон и отрицание",
+      "title": "Как звучать вежливо и строить отрицание в Imperativ",
+      "body": "Голый глагол (*Komm!*, *Warten Sie!*) часто звучит как резкий приказ. В живой речи его смягчают маленькими словами, а для запретов и просьб «не делай» добавляют `nicht` или `kein`.\n\n## Отрицание в Imperativ\n• **Отрицаем действие (nicht)** — ставим `nicht` в конец фразы или перед отделяемой приставкой / прилагательным\n  *Rauch **nicht**!* (Не кури!) · *Steht bitte **nicht** auf!* (Не вставайте, пожалуйста!) · *Seid bitte **nicht** so laut!* (Не шумите так, пожалуйста!)\n• **Отрицаем существительное (kein)** — ставим `kein / keine / keinen` перед существительным\n  *Geben Sie **keine** Hausaufgaben!* (Не задавайте домашние задания!)",
+      "cards": [
+        {
+          "title": "Слова, которые смягчают тон",
+          "badge": "bitte / mal / doch",
+          "subtitle": "Ставятся сразу после глагола (или после Sie)",
+          "lines": [
+            "**bitte** — вежливая просьба\n*Warten Sie **bitte**!* (Подождите, пожалуйста!)",
+            "**mal** — мягкое «попробуй / глянь / на минутку»\n*Schau **mal**!* (Посмотри-ка!) · *Warte **mal**!* (Подожди-ка!)",
+            "**doch bitte** — тёплая, дружелюбная настойчивость\n*Komm **doch bitte**!* (Подойди же, пожалуйста!) · *Hört **doch bitte** zu!* (Послушайте же, пожалуйста!)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Вопрос или просьба — различаем по интонации (Satzmelodie)",
+        "text": "В форме с `Sie` слова стоят одинаково, но мелодия голоса и знак в конце разные:\n• **Warten Sie einen Moment?** — Вы подождёте минутку? *(вопрос — голос идёт вверх)*\n• **Warten Sie einen Moment!** — Подождите минутку! *(просьба — голос идёт вниз)*"
+      },
+      "examples": [
         {
           "de": "Kommt doch bitte pünktlich!",
           "ru": "Приходите же, пожалуйста, вовремя!"
+        },
+        {
+          "de": "Steht bitte nicht auf und seid nicht so laut!",
+          "ru": "Не вставайте, пожалуйста, и не шумите так!"
+        },
+        {
+          "de": "Geben Sie bitte keine Hausaufgaben!",
+          "ru": "Не задавайте, пожалуйста, домашние задания!"
         }
       ]
     },
@@ -207,8 +386,8 @@
       "id": "ins-09-3a",
       "variant": "rule",
       "badge": "Модальный глагол dürfen",
-      "title": "Разрешено и запрещено: глагол dürfen",
-      "body": "`dürfen` отвечает за разрешение и правила: можно ли здесь курить, парковаться или водить по иностранным правам.\n\nКак и у `müssen`, в единственном числе меняется гласная (`ü → a`), а второй глагол (**Infinitiv**) уходит в конец предложения (**Satzklammer**).",
+      "title": "Разрешение, запрет и просьбы: глагол dürfen",
+      "body": "`dürfen` отвечает за разрешение и правила: можно ли здесь курить, парковаться, водить по иностранным правам или задать вопрос.\n\nКак и у `müssen`, в единственном числе меняется гласная (`ü → a`), у `ich` и `er / es / sie / man` нет окончания, а второй глагол (**Infinitiv**) уходит в конец предложения (**Satzklammer**).",
       "table": {
         "caption": "Спряжение глагола dürfen",
         "headers": [
@@ -249,10 +428,17 @@
           ]
         ]
       },
-      "tip": {
-        "title": "Не путай: nicht dürfen ≠ nicht müssen",
-        "text": "• **nicht dürfen** — **запрещено** (*verboten*)\n  *Hunde **dürfen nicht** ins Schwimmbad.* — Собакам в бассейн нельзя.\n• **nicht / kein müssen** — **не обязательно** (запрета нет)\n  *Kinder bis sechs Jahre **müssen keinen** Eintritt bezahlen.* — Детям до 6 лет платить за вход не нужно."
-      },
+      "cards": [
+        {
+          "title": "Как спросить разрешение и ответить",
+          "badge": "Darf ich …?",
+          "lines": [
+            "**Darf ich Sie etwas fragen?** / **Darf ich hier sitzen?**\nМожно Вас спросить? / Можно мне здесь сесть?",
+            "Согласие: **Ja, gerne!** / **Ja, natürlich!** / **Klar!**\nДа, пожалуйста! / Да, конечно!",
+            "Вежливый отказ: **Tut mir leid, hier darf man nicht …**\nИзвините, здесь нельзя …"
+          ]
+        }
+      ],
       "examples": [
         {
           "de": "Mit einem ausländischen Führerausweis darf man zwölf Monate in der Schweiz Auto fahren.",
@@ -266,10 +452,47 @@
     },
     {
       "id": "ins-09-3b",
+      "variant": "tip",
+      "badge": "Ловушки модальных",
+      "title": "nicht dürfen, nicht müssen, nicht können — и куда девается глагол",
+      "body": "Две частые трудности в теме модальных глаголов: разница трёх отрицаний и короткие фразы, в которых второй глагол опускают.",
+      "cards": [
+        {
+          "title": "Три отрицания — три разных смысла",
+          "badge": "Не путай",
+          "lines": [
+            "**nicht dürfen** — запрещено (правило / закон)\n*Hier **darf** man **nicht** rauchen.* (Здесь нельзя курить.)",
+            "**nicht / kein müssen** — не обязательно (запрета нет)\n*Kinder bis sechs Jahre **müssen keinen** Eintritt bezahlen.* (Детям до 6 лет платить за вход не нужно.)",
+            "**nicht können** — нет умения или физической возможности\n*Ich **kann** heute **nicht** kommen.* (Я не могу сегодня прийти.)"
+          ]
+        },
+        {
+          "title": "Когда второй глагол в конце опускают",
+          "badge": "Короткая форма",
+          "subtitle": "Если смысл ясен из направления или языка, Infinitiv часто не говорят",
+          "lines": [
+            "С направлением (подразумевается `gehen / fahren`)\n*Hunde **dürfen nicht ins Schwimmbad**.* (Собакам нельзя в бассейн.) · *Ich **muss aufs Amt**.* (Мне нужно в ведомство.)",
+            "С языками (подразумевается `sprechen`)\n*Ich **kann** noch nicht so gut **Deutsch**.* (Я ещё не так хорошо говорю по-немецки.)"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Hunde dürfen nicht ins Schwimmbad.",
+          "ru": "Собакам нельзя в бассейн."
+        },
+        {
+          "de": "Kinder bis sechs Jahre müssen keinen Eintritt bezahlen.",
+          "ru": "Детям до шести лет не нужно платить за вход."
+        }
+      ]
+    },
+    {
+      "id": "ins-09-3c",
       "variant": "swiss",
       "badge": "4 модальных и знаки CH",
       "title": "müssen, dürfen, können или wollen — как выбрать",
-      "body": "Все четыре модальных глагола (**Modalverben**) строят одинаковую рамку (модальный на 2-м месте, второй глагол в конце), но передают разный смысл.",
+      "body": "Все четыре модальных глагола (**Modalverben**) строят одинаковую рамку (модальный на 2-м месте, второй глагол в конце), но передают разный оттенок смысла.",
       "cards": [
         {
           "title": "Четыре модальных глагола по смыслу",
@@ -285,7 +508,7 @@
           "title": "Правила в транспорте и на улице",
           "badge": "erlaubt / verboten",
           "lines": [
-            "**erlaubt** (разрешено) · **verboten** (запрещено)\n*Im Bus essen ist verboten.* (Есть в автобусе запрещено.)",
+            "**erlaubt** (разрешено) · **verboten** (запрещено)\n*Im Bus essen ist verboten.* = *Im Bus darf man nicht essen.* (В автобусе есть запрещено.)",
             "**das Gepäck abgeben** (сдать багаж) · **die Zigaretten ausmachen** (потушить сигареты)\n*Man muss das Gepäck abgeben.* (Нужно сдать багаж.)"
           ]
         }
@@ -308,11 +531,11 @@
     {
       "id": "ins-09-4a",
       "variant": "swiss",
-      "badge": "В Швейцарии · Переезд и helfen",
-      "title": "Бланк переезда (Umzugsmeldung) и глагол helfen",
-      "body": "После переезда в новую квартиру нужно подать уведомление о смене адреса — `die Umzugsmeldung`. В таблице — основные поля бланка, которые встречаются в каждом кантоне.",
+      "badge": "В Швейцарии · Umzugsmeldung",
+      "title": "Бланк переезда и поля швейцарских анкет",
+      "body": "После переезда в новую квартиру нужно подать уведомление о смене адреса — `die Umzugsmeldung`. Поля из таблицы встречаются почти в каждой анкете — от регистрации жителей до записи на языковой курс.",
       "table": {
-        "caption": "Поля бланка Umzugsmeldung",
+        "caption": "Основные поля бланков",
         "headers": [
           "В бланке",
           "Что писать"
@@ -327,6 +550,10 @@
             "прежний (старый) адрес"
           ],
           [
+            "**PLZ / Wohnort**",
+            "индекс (в Швейцарии 4 цифры, например `8703`) / населённый пункт"
+          ],
+          [
             "**Familienname**\n**/ Geburtsname**",
             "фамилия /\nфамилия при рождении"
           ],
@@ -335,26 +562,30 @@
             "имя (имена)"
           ],
           [
+            "**Geburtsdatum**",
+            "дата рождения"
+          ],
+          [
             "**Geschlecht**",
-            "пол:\n**männlich** (м) / **weiblich** (ж)"
+            "пол: **männlich** (`m`) / **weiblich** (`w`)"
           ],
           [
             "**Familienstand**",
-            "семейное положение:\n*ledig* (холост) · *verheiratet* (в браке) · *getrennt lebend* (раздельно)"
+            "семейное положение:\n*ledig* (холост) · *verheiratet* (в браке) · *getrennt lebend* (раздельно) · *geschieden* (в разводе)"
           ],
           [
             "**der / die Angehörige**",
             "член семьи / родственник"
+          ],
+          [
+            "**Unterschrift**",
+            "подпись"
           ]
         ]
       },
-      "tip": {
-        "title": "Глагол helfen (помогать): смена e → i",
-        "text": "`helfen` — сильный глагол (*starkes Verb*): у `du` и `er / es / sie` буква `e` в корне меняется на `i`.\n• **Без смены (e)** — `ich helfe` · `wir helfen` · `ihr helft` · `sie / Sie helfen`\n• **Со сменой (i)** — `du hilfst` · `er / es / sie hilft`\n  *Hilfst du mir?* (Поможешь мне?) · *Die Sekretärin hilft Herrn Greco.* (Секретарь помогает господину Греко.)"
-      },
       "swissNote": {
         "title": "Регистрация переезда в Швейцарии",
-        "text": "• Бланк подают на `Personenmeldeamt` или `Einwohneramt` (бюро регистрации жителей), а в кантоне Цюрих — онлайн через `eUmzug`.\n• С улицами в Швейцарии часто ставят предлог **an**: *Sie wohnt an der Ritterhausstrasse 25* *(в Германии чаще in der …strasse)*."
+        "text": "• Бланк подают на `Personenmeldeamt` или `Einwohneramt` (бюро регистрации жителей), а во многих кантонах — онлайн через `eUmzug`.\n• С улицами в Швейцарии часто ставят предлог **an**: *Sie wohnt an der Ritterhausstrasse 25* *(в Германии чаще in der …strasse)*."
       },
       "examples": [
         {
@@ -370,9 +601,63 @@
     {
       "id": "ins-09-4b",
       "variant": "rule",
+      "badge": "Глагол helfen + Dativ",
+      "title": "Глагол helfen: смена e → i и почему «mir», а не «mich»",
+      "body": "`helfen` (помогать) — сильный глагол (*starkes Verb*): у `du` и `er / es / sie` буква `e` в корне меняется на `i`.\n\n## Почему после helfen стоит mir / Ihnen\n`helfen` требует падежа **Dativ** (вопрос *Wem?* — «кому?»). Поэтому в просьбе говорят `Können Sie **mir** helfen?` (мне), а не `mich`.",
+      "table": {
+        "caption": "Спряжение helfen и местоимения в Dativ",
+        "headers": [
+          "Кто помогает (helfen)",
+          "Кому помогают (Dativ)"
+        ],
+        "rows": [
+          [
+            "ich **helfe**",
+            "**mir** — мне\n*Hilfst du mir?*"
+          ],
+          [
+            "du **hilfst**",
+            "**dir** — тебе\n*Ich helfe dir.*"
+          ],
+          [
+            "er / es / sie **hilft**",
+            "**ihm** (ему) · **ihr** (ей)\n*Wir helfen ihm / ihr.*"
+          ],
+          [
+            "wir **helfen**",
+            "**uns** — нам\n*Helfen Sie uns bitte?*"
+          ],
+          [
+            "ihr **helft**",
+            "**euch** — вам (друзьям)\n*Ich helfe euch gern.*"
+          ],
+          [
+            "sie / Sie **helfen**",
+            "**ihnen** (им) · **Ihnen** (Вам)\n*Ich helfe Ihnen gern.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Imperativ от helfen",
+        "text": "В просьбе на «ты» смена `e → i` сохраняется: ***Hilf** mir bitte!* (Помоги мне, пожалуйста!). На «вы» и «Вы» смены нет: ***Helft** mir!* / ***Helfen Sie** mir bitte!*"
+      },
+      "examples": [
+        {
+          "de": "Können Sie mir bitte bei der Anmeldung helfen?",
+          "ru": "Вы не могли бы помочь мне с регистрацией?"
+        },
+        {
+          "de": "Die Sekretärin hilft Herrn Greco beim Formular.",
+          "ru": "Секретарь помогает господину Греко с бланком."
+        }
+      ]
+    },
+    {
+      "id": "ins-09-4c",
+      "variant": "rule",
       "badge": "Вежливые переспросы",
       "title": "Что сказать, если непонятно",
-      "body": "Короткие вежливые фразы на случай, если сотрудник ведомства или коллега говорит слишком быстро или называет незнакомое слово.",
+      "body": "Четыре коротких блока фраз на случай, если сотрудник ведомства или коллега говорит слишком быстро или называет незнакомое слово.",
       "cards": [
         {
           "title": "1. Обратиться за помощью",
@@ -383,18 +668,24 @@
           ]
         },
         {
-          "title": "2. Попросить повторить или объяснить",
-          "badge": "Непонятно",
+          "title": "2. Не расслышал или слишком быстро",
+          "badge": "Повторить",
           "lines": [
             "**Wie bitte?** / **Noch einmal, bitte.**\nПростите, что Вы сказали? / Ещё раз, пожалуйста.",
-            "**Können Sie das bitte wiederholen?**\nВы не могли бы это повторить?",
-            "**Das habe ich nicht verstanden. Ich kann noch nicht so gut Deutsch.**\nЯ этого не понял. Я ещё не так хорошо говорю по-немецки.",
+            "**Nicht so schnell, bitte.** / **Können Sie das bitte wiederholen?**\nНе так быстро, пожалуйста. / Вы не могли бы это повторить?",
+            "**Das habe ich nicht verstanden. Ich kann noch nicht so gut Deutsch.**\nЯ этого не понял. Я ещё не так хорошо говорю по-немецки."
+          ]
+        },
+        {
+          "title": "3. Спросить значение слова",
+          "badge": "Объяснить",
+          "lines": [
             "**Was bedeutet / heisst «bisherige Adresse»?**\nЧто означает «bisherige Adresse»?",
             "**Können Sie das bitte erklären?**\nВы можете это объяснить?"
           ]
         },
         {
-          "title": "3. Уточнить на работе",
+          "title": "4. Перепроверить и подтвердить",
           "badge": "Проверка",
           "lines": [
             "**Stimmt das?** / **Richtig?**\nЭто верно? / Правильно?",
@@ -416,9 +707,9 @@
     {
       "id": "ins-09-5a",
       "variant": "swiss",
-      "badge": "В Швейцарии · Виза и документы",
-      "title": "Въезд в Швейцарию: виза и посольство",
-      "body": "Гостевая виза в Швейцарию (`das Besuchervisum`) даёт право на поездку до 90 дней. Для неё нужен пакет документов и визит в посольство (`die Botschaft`).",
+      "badge": "В Швейцарии · Виза и ohne",
+      "title": "Въезд в Швейцарию: виза, документы и предлог ohne",
+      "body": "Гостевая виза в Швейцарию (`das Besuchervisum`) даёт право на поездку до 90 дней. Для неё нужен пакет документов и визит в посольство (`die Botschaft`).\n\n## Предлог ohne («без»)\nПосле `ohne` существительное в общих правилах часто стоит **без артикля**: *ohne Visum* (без визы), *ohne Reservation* (без брони), *ohne Krankenversicherung* (без медстраховки). Если артикль всё же нужен, после `ohne` идёт **Akkusativ** (*ohne **einen** gültigen Pass*).",
       "cards": [
         {
           "title": "Документы на гостевую визу",
@@ -429,16 +720,6 @@
             "**das Einladungsschreiben**\nписьменное приглашение (кто едет, откуда знакомы, зачем и на сколько)",
             "**die Reservation** für den Hin- und Rückflug\nбронь авиабилетов туда и обратно",
             "**die Reisekrankenversicherung** + **die Gebühr**\nтуристическая медстраховка + визовый сбор (оплата картой или наличными `bar`)"
-          ]
-        },
-        {
-          "title": "Четыре глагола темы",
-          "badge": "Формы и Perfekt",
-          "lines": [
-            "**abgeben** (du gibst ab, er gibt ab, hat abgegeben) — сдавать документы\n*Sie gibt das Gesuch ab.* (Она сдаёт заявление.)",
-            "**einladen** (er lädt ein, hat eingeladen) — приглашать\n*Eva lädt Juliette ein.* (Ева приглашает Джульетту.)",
-            "**kennenlernen** (er lernt kennen, hat kennengelernt) — знакомиться\n*Ich habe sie vor zwei Jahren kennengelernt.* (Я познакомилась с ней два года назад.)",
-            "**reisen** (ist gereist — в Perfekt с `sein`) — ехать, путешествовать\n*Sie darf nicht ohne Visum reisen.* (Ей нельзя ехать без визы.)"
           ]
         }
       ],
@@ -459,10 +740,57 @@
     },
     {
       "id": "ins-09-5b",
-      "variant": "tip",
-      "badge": "Повседневность CH · Жильё и ударение",
-      "title": "Онлайн-бланки, кооператив и ударение во фразе",
-      "body": "Повседневные фразы для сайтов кантона, жилищного кооператива и вечернего отдыха, плюс правило фразового ударения с модальными глаголами.",
+      "variant": "rule",
+      "badge": "Глаголы в Präsens и Perfekt",
+      "title": "Четыре важных глагола раздела: формы и Perfekt",
+      "body": "В текстах про визу и документы постоянно встречаются четыре глагола с приставками и сменой гласной. У отделяемых глаголов в прошедшем времени (**Perfekt**) приставка `ge-` встаёт **между** отделяемой приставкой и корнем: `ab-ge-geben`, `ein-ge-laden`, `kennen-ge-lernt`.",
+      "table": {
+        "caption": "Формы четырёх глаголов",
+        "headers": [
+          "Глагол и перевод",
+          "er / sie (Präsens)",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "**abgeben**\n*сдавать документы*",
+            "**gibt … ab**\n*(e → i)*",
+            "**hat abgegeben**"
+          ],
+          [
+            "**einladen**\n*приглашать*",
+            "**lädt … ein**\n*(a → ä)*",
+            "**hat eingeladen**"
+          ],
+          [
+            "**kennenlernen**\n*знакомиться*",
+            "**lernt … kennen**",
+            "**hat kennengelernt**"
+          ],
+          [
+            "**reisen**\n*ехать, путешествовать*",
+            "**reist**",
+            "**ist gereist**\n*(движение → sein)*"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "de": "Ich habe Juliette vor zwei Jahren im Internet kennengelernt.",
+          "ru": "Я познакомилась с Джульеттой два года назад в интернете."
+        },
+        {
+          "de": "Juliette hat das Visumsgesuch und zwei Passfotos auf der Botschaft abgegeben.",
+          "ru": "Джульетта сдала заявление на визу и две фотографии в посольстве."
+        }
+      ]
+    },
+    {
+      "id": "ins-09-5c",
+      "variant": "swiss",
+      "badge": "Повседневность CH · Онлайн и жильё",
+      "title": "Онлайн-бланки, жилищный кооператив и вежливый спор",
+      "body": "Практические фразы для сайтов швейцарских кантонов, общения в жилищном кооперативе и отдыха после работы.",
       "cards": [
         {
           "title": "Цепочка работы с бланком",
@@ -492,14 +820,6 @@
           ]
         }
       ],
-      "tip": {
-        "title": "Фразовое ударение (Satzakzent) с модальными глаголами",
-        "text": "• **В обычной фразе** голос выделяет действие в конце:\n  *Ich muss jetzt **gehen**.* (Мне пора идти.) · *Ich kann **stricken**.* (Я умею вязать.)\n• **В споре или когда настаиваешь** ударение переходит на сам модальный глагол:\n  *Doch, ich **muss** gehen.* (Нет, мне правда нужно идти.) · *Du **kannst** kommen, aber du **willst** nicht.* (Ты можешь прийти, но не хочешь.)"
-      },
-      "swissNote": {
-        "title": "Швейцарское написание: ss вместо ß",
-        "text": "Буквы `ß` в Швейцарии нет — везде пишут `ss`: `Strassenverkehrsamt`, `müssen`, `heisst`, `Fussball`, `Grossmama`, `schliesst`."
-      },
       "examples": [
         {
           "de": "Am Wochenende möchte ich lange ausschlafen und entspannen.",
@@ -512,11 +832,32 @@
       ]
     },
     {
+      "id": "ins-09-5d",
+      "variant": "tip",
+      "badge": "Фонетика и орфография",
+      "title": "Ударение с модальными глаголами и правило ss",
+      "body": "В немецком смысл фразы с модальным глаголом сильно зависит от того, на какое слово падает фразовое ударение (**Satzakzent**).\n\n## Как работает Satzakzent\n• **Обычное спокойное сообщение** — голос выделяет действие в конце фразы\n  *Ich muss jetzt **gehen**.* (Мне пора идти.) · *Ich kann **stricken**.* (Я умею вязать.)\n• **Спор, возражение или контраст** — ударение переходит на сам модальный глагол\n  *Doch, ich **muss** gehen.* (Нет, мне правда нужно идти.) · *Du **kannst** kommen, aber du **willst** nicht.* (Ты можешь прийти, но не хочешь.)",
+      "swissNote": {
+        "title": "Швейцарское написание: ss вместо ß",
+        "text": "Буквы `ß` в Швейцарии нет — везде пишут `ss`: `Strassenverkehrsamt`, `müssen`, `heisst`, `Fussball`, `Grossmama`, `schliesst`."
+      },
+      "examples": [
+        {
+          "de": "Ich muss jetzt gehen.",
+          "ru": "Мне сейчас нужно идти."
+        },
+        {
+          "de": "Du kannst kommen, aber du willst nicht.",
+          "ru": "Ты можешь прийти, но не хочешь."
+        }
+      ]
+    },
+    {
       "id": "ins-09-6a",
       "variant": "tip",
       "badge": "Итог · Чек-лист",
-      "title": "Пять частых ошибок перед проверкой",
-      "body": "Короткая проверка пяти мест, где чаще всего путаются в этой теме.\n\n## На что смотреть\n• **dürfen и müssen — смысл и формы**\n  `du darfst / ihr dürft`, `du musst / ihr müsst`; запрет = `dürfen nicht`, не обязательно = `müssen kein / nicht`\n• **Три исключения в Imperativ для du**\n  умлаут `ä` исчезает (*Fahr!*, *Schlaf!*), смена `e → i / ie` остаётся (*Lies!*, *Nimm!*, *Iss!*), а `sein` даёт *Sei! / Seid! / Seien Sie!*\n• **Отделяемые приставки в Imperativ**\n  приставка всегда в самом конце: *Hör Frau Müller **zu**!* · *Gib das Formular **ab**!* · *Schaltet die Handys **aus**!*\n• **Безличное man**\n  пишется с маленькой буквы и с одной `n`, глагол как для `er / sie / es` (*man muss, man darf*)\n• **Сильный глагол helfen**\n  для `du` и `er / es / sie` буква `e` меняется на `i`: *du hilfst*, *sie hilft*",
+      "title": "Семь частых ошибок перед проверкой",
+      "body": "Короткая проверка семи мест, где чаще всего спотыкаются в этой теме.\n\n## На что смотреть\n• **Отрицания: nicht dürfen ≠ nicht müssen ≠ nicht können**\n  запрет = `dürfen nicht`, не обязательно = `müssen kein / nicht`, нет возможности = `können nicht`\n• **Формы dürfen и müssen**\n  `du darfst / ihr dürft`, `du musst / ihr müsst`; после модального отделяемый глагол в конце пишется слитно (*ausfüllen*, *mitbringen*)\n• **Инверсия после Zuerst / Danach / Am Schluss**\n  глагол остаётся на 2-м месте: *Zuerst **muss man** …*\n• **Исключения Imperativ для du**\n  умлаут `ä` исчезает (*Fahr!*, *Schlaf!*), смена `e → i / ie` остаётся (*Lies!*, *Nimm!*, *Iss!*, *Gib!*, *Hilf!*), после `-t / -d` остаётся `-e` (*Warte!*), а `sein` даёт *Sei! / Seid! / Seien Sie!*\n• **Приставки и отрицание в Imperativ**\n  приставка всегда в самом конце (*Hör Frau Müller **zu**!* · *Steht **nicht** auf!*)\n• **Безличное man**\n  с маленькой буквы и одной `n`, глагол как для `er / sie / es`, притяжательное слово — `sein`\n• **Глагол helfen + Dativ**\n  `du hilfst`, `sie hilft`, и всегда Dativ: *Hilfst du **mir**?*, *Können Sie **mir** helfen?*",
       "swissNote": {
         "title": "Швейцарские маркеры урока",
         "text": "`auf dem Strassenverkehrsamt` · `auf der Botschaft` · `der Führerausweis` · `die Identitätskarte` · `das Gesuch` · `das Billett` · `das Retourgeld` · `die Reservation` · `parkieren` · `das Velo` · `die Glace` · всегда `ss` вместо `ß`"
@@ -585,12 +926,16 @@
       "order": 1,
       "badge": "Урок 1",
       "title": "müssen, безличное man и билетный автомат",
-      "subtitle": "Спряжение, рамочная конструкция и порядок шагов (Zuerst … Am Schluss)",
-      "minutes": 6,
+      "subtitle": "Спряжение, отрицание, man и инверсия в шагах (Zuerst … Am Schluss)",
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-09-1a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-1b"
         },
         {
           "kind": "exercise",
@@ -602,7 +947,11 @@
         },
         {
           "kind": "insight",
-          "insightId": "ins-09-1b"
+          "insightId": "ins-09-1c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-1d"
         },
         {
           "kind": "exercise",
@@ -619,12 +968,16 @@
       "order": 2,
       "badge": "Урок 2",
       "title": "Повелительное наклонение (Imperativ)",
-      "subtitle": "Формы для du, ihr и Sie, исключения и вежливое doch bitte",
-      "minutes": 6,
+      "subtitle": "Формы для du, ihr и Sie, исключения, отрицание и вежливый тон",
+      "minutes": 9,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-09-2a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-2b"
         },
         {
           "kind": "exercise",
@@ -636,7 +989,11 @@
         },
         {
           "kind": "insight",
-          "insightId": "ins-09-2b"
+          "insightId": "ins-09-2c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-2d"
         },
         {
           "kind": "exercise",
@@ -653,8 +1010,8 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Разрешено и запрещено: dürfen vs müssen",
-      "subtitle": "Спряжение dürfen, запреты, 4 модальных и швейцарские знаки",
-      "minutes": 6,
+      "subtitle": "Спряжение dürfen, три отрицания, 4 модальных и знаки CH",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -665,12 +1022,16 @@
           "exerciseId": "l09-s3-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-09-3b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l09-s3-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-09-3b"
+          "insightId": "ins-09-3c"
         },
         {
           "kind": "exercise",
@@ -686,9 +1047,9 @@
       "id": "step-4",
       "order": 4,
       "badge": "Урок 4",
-      "title": "Umzugsmeldung, helfen и вежливые переспросы",
-      "subtitle": "Поля швейцарского бланка и фразы «Повторите / объясните»",
-      "minutes": 5,
+      "title": "Umzugsmeldung, helfen + Dativ и переспросы",
+      "subtitle": "Поля швейцарских бланков, глагол helfen и фразы «Повторите / объясните»",
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -699,12 +1060,16 @@
           "exerciseId": "l09-s4-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-09-4b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l09-s4-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-09-4b"
+          "insightId": "ins-09-4c"
         },
         {
           "kind": "exercise",
@@ -720,13 +1085,17 @@
       "id": "step-5",
       "order": 5,
       "badge": "Урок 5",
-      "title": "Виза, посольство и повседневность в Швейцарии",
-      "subtitle": "Документы на визу, онлайн-бланки, кооператив и фразовое ударение",
-      "minutes": 6,
+      "title": "Виза, глаголы в Perfekt, онлайн-бланки и фонетика",
+      "subtitle": "Документы, предлог ohne, кооператив и ударение с модальными",
+      "minutes": 8,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-09-5a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-5b"
         },
         {
           "kind": "exercise",
@@ -738,7 +1107,11 @@
         },
         {
           "kind": "insight",
-          "insightId": "ins-09-5b"
+          "insightId": "ins-09-5c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-09-5d"
         },
         {
           "kind": "exercise",
@@ -754,9 +1127,9 @@
       "id": "step-6",
       "order": 6,
       "badge": "Итог",
-      "title": "Пять частых ошибок",
+      "title": "Семь частых ошибок",
       "subtitle": "Проверка главных правил перед практикой",
-      "minutes": 4,
+      "minutes": 5,
       "isTest": true,
       "items": [
         {

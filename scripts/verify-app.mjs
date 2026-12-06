@@ -13,6 +13,8 @@ import {
 import {
   computeStreak,
   createEmptyState,
+  exportStorageJson,
+  importStorageJson,
   markBackupSaved,
   markLessonWordStatus,
   markPracticeCompleted,
@@ -99,6 +101,9 @@ assert.equal(sLapsed.dueAt, nextMorning);
 assert.equal(formatIntervalRu(1), '1 день');
 assert.equal(formatIntervalRu(3), '3 дня');
 assert.equal(formatIntervalRu(8), '8 дней');
+assert.equal(formatIntervalRu(3, 'uk'), '3 дні');
+assert.equal(formatIntervalRu(8, 'uk'), '8 днів');
+assert.equal(formatIntervalRu(0, 'uk'), 'зараз');
 
 // 3. Verify due reviews ALWAYS come before unseen cards regardless of card order
 const cards = [{ id: 'unseen-1' }, { id: 'future-1' }, { id: 'due-1' }, { id: 'unseen-2' }];
@@ -145,13 +150,25 @@ assert.ok(state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
 state = markPracticeMistake(state, 8, 'l08-p-01');
 assert.ok(!state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
 assert.ok(state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
+// Retry solved inside same practice session keeps mistake flag AND persists completion across reload
+state = markPracticeCompleted(state, 8, 'l08-p-01', { clearMistake: false });
+assert.ok(state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
+assert.ok(state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
+const reloaded = importStorageJson(exportStorageJson(state));
+assert.ok(
+  reloaded.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'),
+  'Completed practice exercise must survive reload even when still flagged in practiceMistakenIds'
+);
+assert.ok(reloaded.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
 state = markPracticeCompleted(state, 8, 'l08-p-01', { clearMistake: true });
 assert.ok(state.lessonProgress[8].practiceCompletedIds.includes('l08-p-01'));
 assert.ok(!state.lessonProgress[8].practiceMistakenIds.includes('l08-p-01'));
 
 // Verify settings updates, backup timestamp, and targeted resets preserve user settings
-assert.equal(state.settings.speechEngine, 'swiss', 'Default speechEngine must be swiss (Leni)');
+assert.equal(state.settings.uiLang, 'ru', 'Default uiLang must be ru');
+assert.equal(state.settings.speechEngine, 'swiss', 'Default speechEngine must be swiss (Katja)');
 state = updateSettings(state, {
+  uiLang: 'uk',
   speechEngine: 'system',
   speechLang: 'de-DE',
   speechRate: 0.7,
@@ -160,6 +177,7 @@ state = updateSettings(state, {
   dayCutoffHour: 5,
   colorizeArticles: false,
 });
+assert.equal(state.settings.uiLang, 'uk');
 assert.equal(state.settings.speechEngine, 'system');
 assert.equal(state.settings.speechLang, 'de-DE');
 assert.equal(state.settings.speechRate, 0.7);

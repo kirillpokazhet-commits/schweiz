@@ -6,9 +6,9 @@
       "variant": "rule",
       "badge": "Отделяемые приставки",
       "title": "Глаголы с отделяемой приставкой (trennbare Verben)",
-      "body": "В немецком многие глаголы распорядка дня состоят из приставки и корня — это отделяемые глаголы (*trennbare Verben*). В настоящем времени приставка отрывается и уходит в самый конец предложения, а основа с личным окончанием остаётся на 2-м месте.\n\n## Как строится фраза\n• **Утверждение**\n  `Lara steht früh auf.` (Лара встаёт рано.) · `Ich kaufe im Supermarkt ein.` (Я закупаюсь в супермаркете.)\n• **Вопрос на «да / нет» (Ja/Nein-Frage)**\n  `Stehst du gern früh auf?` (Ты любишь вставать рано?) · `Räumst du die Küche auf?` (Ты убираешь на кухне?)\n• **Отрицание**\n  `Ich sehe heute nicht fern.` (Я сегодня не смотрю телевизор.)",
+      "body": "Часть глаголов распорядка дня состоит из приставки и корня — это отделяемые глаголы (*trennbare Verben*). В предложении они образуют рамку: основа с личным окончанием держит 2-е место, а приставка уходит в самый конец и закрывает мысль.\n\n## Как строится фраза\n• **Утверждение**\n  `Lara steht früh auf.` (Лара встаёт рано.) · `Ich kaufe im Supermarkt ein.` (Я закупаюсь в супермаркете.)\n• **Вопрос на «да / нет» (Ja/Nein-Frage)**\n  `Stehst du gern früh auf?` (Ты любишь вставать рано?) · `Räumst du die Küche auf?` (Ты убираешь на кухне?)\n• **Отрицание**\n  `Ich sehe heute nicht fern.` (Я сегодня не смотрю телевизор.)",
       "table": {
-        "caption": "Семь главных отделяемых глаголов урока",
+        "caption": "Семь главных отделяемых глаголов",
         "headers": [
           "Глагол",
           "Пример и перевод"
@@ -50,7 +50,7 @@
       },
       "swissNote": {
         "title": "Приёмы пищи и приветствия в Швейцарии",
-        "text": "• В Швейцарии ужин часто называют `das Nachtessen` (наряду с `das Abendessen`), а завтрак в повседневной речи — `das Morgenessen` (наряду с `das Frühstück`).\n• В неформальных сообщениях друзьям вместо `Hallo` в Швейцарии часто пишут `Hoi` (*Hoi, Flori, kochen und essen wir zusammen?* — Привет, Флори, приготовим и поедим вместе?)"
+        "text": "• В Швейцарии ужин часто называют `das Nachtessen` (наряду с `das Abendessen`), а завтрак в повседневной речи — `das Morgenessen` (наряду с `das Frühstück`).\n• В неформальных сообщениях друзьям вместо `Hallo` часто пишут `Hoi` (*Hoi, Flori, kochen und essen wir zusammen?* — Привет, Флори, приготовим и поедим вместе?)"
       },
       "examples": [
         {
@@ -70,73 +70,53 @@
     {
       "id": "ins-05-1b",
       "variant": "rule",
-      "badge": "Спряжение и gern",
-      "title": "Смена гласной в глаголах и «люблю / не люблю» (gern)",
-      "body": "У части глаголов распорядка при спряжении (*Verbkonjugation* — изменении глагола по лицам) меняется гласная в корне или добавляется `-e-` перед окончанием. Чтобы сказать, что ты делаешь что-то с удовольствием, к глаголу добавляют слово `gern`.\n\n## Как меняется основа глагола\n• **a → ä** в формах `du` и `er/es/sie`\n  `anfangen` → `du fängst an, er fängt an` (начинаться) · `schlafen` → `du schläfst, sie schläft` (спать)\n• **e → i / ie** в формах `du` и `er/es/sie`\n  `essen` → `du isst, er isst` (есть) · `fernsehen` → `du siehst fern, sie sieht fern` (смотреть телевизор)\n• **Добавочная -e-** после основы на `-t` или `-d`\n  `arbeiten` → `du arbeitest, er arbeitet, ihr arbeitet` (работать) · `enden` → `es endet` (заканчиваться) · `finden` → `er findet` (находить)\n\n## Люблю и не люблю: gern / nicht gern\n• **Нравится** — `gern` стоит после глагола: *Ich arbeite gern.* (Я люблю работать.) · *Stehst du gern früh auf?* (Ты любишь рано вставать?)\n• **Не нравится** — `nicht gern` стоит после глагола: *Ich stehe nicht gern früh auf.* (Я не люблю рано вставать.)",
+      "badge": "Спряжение глаголов",
+      "title": "Смена гласной (a → ä, e → i / ie) и добавочная -e-",
+      "body": "У части глаголов при спряжении (*Verbkonjugation* — изменении глагола по лицам) меняется гласная в корне или появляется буферная `-e-` перед окончанием.\n\n## Почему так меняется форма\n• **Корневая гласная меняется только в du и er/es/sie**\n  `a → ä`: `anfangen` → `du fängst an, er fängt an` (начинаться) · `schlafen` → `du schläfst, sie schläft` (спать)\n  `e → i / ie`: `essen` → `du isst, er isst` (есть) · `fernsehen` → `du siehst fern, sie sieht fern` (смотреть телевизор)\n• **Добавочная -e- после основы на -t или -d**\n  Без неё два согласных слиплись бы и слово стало бы непроизносимым: `arbeiten` → `du arbeitest, er arbeitet, ihr arbeitet` (работать) · `enden` → `es endet` (заканчиваться) · `finden` → `er findet` (находить)",
       "table": {
-        "caption": "Спряжение пяти ключевых глаголов",
+        "caption": "Формы du, er/es/sie и ihr для сравнения",
         "headers": [
-          "Кто",
-          "anfangen\n*начинаться*",
-          "arbeiten\n*работать*",
-          "essen\n*есть*",
-          "fernsehen\n*смотреть ТВ*",
-          "schlafen\n*спать*"
+          "Глагол",
+          "du",
+          "er / es / sie",
+          "ihr"
         ],
         "rows": [
           [
-            "ich\n*я*",
-            "fang**e** an",
-            "arbeit**e**",
-            "ess**e**",
-            "seh**e** fern",
-            "schlaf**e**"
-          ],
-          [
-            "du\n*ты*",
+            "**an·fangen**\n*начинаться*",
             "f**ä**ng**st** an",
-            "arbeit**est**",
-            "**i**ss**t**",
-            "s**ie**h**st** fern",
-            "schl**ä**f**st**"
-          ],
-          [
-            "er / es / sie\n*он / оно / она*",
             "f**ä**ng**t** an",
-            "arbeit**et**",
-            "**i**ss**t**",
-            "s**ie**h**t** fern",
-            "schl**ä**f**t**"
+            "fang**t** an"
           ],
           [
-            "wir\n*мы*",
-            "fang**en** an",
-            "arbeit**en**",
-            "ess**en**",
-            "seh**en** fern",
-            "schlaf**en**"
-          ],
-          [
-            "ihr\n*вы (друзья)*",
-            "fang**t** an",
-            "arbeit**et**",
-            "ess**t**",
-            "seh**t** fern",
+            "**schlafen**\n*спать*",
+            "schl**ä**f**st**",
+            "schl**ä**f**t**",
             "schlaf**t**"
           ],
           [
-            "sie / Sie\n*они / Вы*",
-            "fang**en** an",
-            "arbeit**en**",
-            "ess**en**",
-            "seh**en** fern",
-            "schlaf**en**"
+            "**essen**\n*есть*",
+            "**i**ss**t**",
+            "**i**ss**t**",
+            "ess**t**"
+          ],
+          [
+            "**fern·sehen**\n*смотреть ТВ*",
+            "s**ie**h**st** fern",
+            "s**ie**h**t** fern",
+            "seh**t** fern"
+          ],
+          [
+            "**arbeiten**\n*работать*",
+            "arbeit**est**",
+            "arbeit**et**",
+            "arbeit**et**"
           ]
         ]
       },
       "tip": {
-        "title": "Где меняется гласная, а где нет",
-        "text": "Корневая гласная меняется только в `du` и `er/es/sie`. В `wir`, `ihr` и `sie/Sie` основа остаётся прежней: *ihr fangt an*, *ihr esst*, *ihr seht fern*, *ihr schlaft*. У `essen` в форме `du` не добавляют третью `s`: `du isst` и `er isst` выглядят одинаково."
+        "title": "В ich, wir, ihr и sie/Sie гласная не меняется",
+        "text": "В формах `ich`, `wir`, `ihr` и `sie/Sie` корень остаётся прежним: *ich fange an*, *ihr fangt an*, *ihr esst*, *ihr seht fern*, *ihr schlaft*. У глагола `essen` в `du` не пишут третью `s`: формы `du isst` и `er isst` совпадают."
       },
       "examples": [
         {
@@ -148,8 +128,49 @@
           "ru": "Дедушка смотрит телевизор и ест шоколад."
         },
         {
+          "de": "Frau Burkhardt arbeitet viel am Computer.",
+          "ru": "Госпожа Буркхардт много работает за компьютером."
+        }
+      ]
+    },
+    {
+      "id": "ins-05-1c",
+      "variant": "rule",
+      "badge": "Предпочтения · gern",
+      "title": "Как сказать «люблю» и «не люблю»: gern и nicht gern",
+      "body": "Чтобы сказать, что тебе нравится какое-то занятие, в немецком не добавляют отдельный глагол «любить» — к обычному глаголу просто ставят слово `gern` (с удовольствием). Для отрицания перед `gern` ставят `nicht`.\n\n## Куда ставить gern и nicht gern\n• **После спрягаемого глагола** — в утверждении и вопросе: *Ich arbeite gern.* (Я люблю работать.) · *Stehst du gern früh auf?* (Ты любишь вставать рано?)\n• **Перед приставкой** — если глагол отделяемый, `gern / nicht gern` стоит в середине, а приставка остаётся в самом конце: *Ich stehe nicht gern früh auf.* (Я не люблю вставать рано.)",
+      "cards": [
+        {
+          "title": "Нравится (gern)",
+          "badge": "С удовольствием",
+          "lines": [
+            "**Ich arbeite gern.**\nЯ люблю работать.",
+            "**Ich höre gern Musik.**\nЯ люблю слушать музыку.",
+            "**Omar steht gern früh auf.**\nОмар любит вставать рано."
+          ]
+        },
+        {
+          "title": "Не нравится (nicht gern)",
+          "badge": "Без желания",
+          "lines": [
+            "**Ich stehe nicht gern früh auf.**\nЯ не люблю вставать рано.",
+            "**Ich koche nicht gern.**\nЯ не люблю готовить.",
+            "**Sie sieht nicht gern fern.**\nОна не любит смотреть телевизор."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Порядок слов с nicht gern",
+        "text": "Отрицание `nicht` всегда стоит сразу перед `gern`, а не после него: правильно *ich stehe nicht gern früh auf*, а не *ich stehe gern nicht früh auf*. Чтобы вернуть вопрос собеседнику на «ты», добавляют *Und du?*, а на «Вы» — *Und Sie?*"
+      },
+      "examples": [
+        {
           "de": "Arbeitest du gern? — Ja, ich arbeite gern, aber ich stehe nicht gern früh auf.",
           "ru": "Ты любишь работать? — Да, работать люблю, но рано вставать не люблю."
+        },
+        {
+          "de": "Ach nein, ich koche nicht gern. Ich gehe gern ins Kino.",
+          "ru": "Ой нет, готовить я не люблю. Я люблю ходить в кино."
         }
       ]
     },
@@ -157,18 +178,22 @@
       "id": "ins-05-2a",
       "variant": "rule",
       "badge": "Время · Бытовое (privat)",
-      "title": "Который час в живой речи: Viertel, halb, kurz vor",
-      "body": "Чтобы спросить время, говорят `Wie spät ist es (jetzt)?` (Который сейчас час?). В разговоре с семьёй и друзьями (*privat* — бытовой формат) пользуются 12-часовым циферблатом и отсчитывают минуты от ближайшего часа или половины.\n\n## Главные ориентиры на циферблате\n• **Целый час** — `ein Uhr` или `eins` (час), `zwei Uhr` или `zwei` (два)\n• **Четверть часа (das Viertel)** — `Viertel nach …` (четверть после) и `Viertel vor …` (без четверти)\n• **Половина (halb)** — называет следующий час: `01.30` — это `halb zwei` (половина второго), `08.30` — `halb neun` (половина девятого)\n• **Вокруг половины** — `fünf vor halb …` (25 минут) и `fünf nach halb …` (35 минут)\n• **Почти ровно и чуть после** — `kurz vor zwölf` или `gleich zwölf` (11.58), `kurz nach zwölf` (12.03)",
+      "title": "Циферблат в живой речи: nach, vor, Viertel и halb",
+      "body": "Чтобы спросить текущее время, говорят `Wie spät ist es (jetzt)?` (Который сейчас час?). В разговоре с семьёй и друзьями (*privat* — бытовой формат) пользуются 12-часовым циферблатом и отсчитывают минуты от ближайшего часа.\n\n## Логика циферблата\n• **Правая половина — nach (после)**\n  Минуты идут после прошедшего часа: `01.10` → `zehn nach eins` (десять минут после часа), `01.15` → `Viertel nach eins` (четверть второго).\n• **Левая половина — vor (до)**\n  Минуты считают до следующего часа: `01.45` → `Viertel vor zwei` (без четверти два), `01.55` → `fünf vor zwei` (без пяти два).\n• **Половина — halb (+1 час)**\n  `halb` всегда называет следующий час, как в русском «половина второго»: `01.30` → `halb zwei`, `08.30` → `halb neun`.\n• **Ровно час — ein Uhr или eins**\n  С `Uhr` говорят `ein Uhr` (без `-s`), а без слова `Uhr` — `eins` (*Es ist eins* — Сейчас час).",
       "table": {
         "caption": "Бытовое время на циферблате",
         "headers": [
           "Часы",
-          "Как сказать в разговоре"
+          "Как сказать (privat)"
         ],
         "rows": [
           [
             "**01.00 / 13.00**",
             "ein Uhr / eins"
+          ],
+          [
+            "**01.05 / 13.05**",
+            "fünf nach eins"
           ],
           [
             "**01.10 / 13.10**",
@@ -179,38 +204,73 @@
             "Viertel nach eins"
           ],
           [
-            "**01.25 / 13.25**",
-            "fünf vor halb zwei"
+            "**01.20 / 13.20**",
+            "zwanzig nach eins"
           ],
           [
             "**01.30 / 13.30**",
             "halb zwei"
           ],
           [
-            "**01.35 / 13.35**",
-            "fünf nach halb zwei"
+            "**01.40 / 13.40**",
+            "zwanzig vor zwei"
           ],
           [
             "**01.45 / 13.45**",
             "Viertel vor zwei"
           ],
           [
-            "**11.58**",
-            "kurz vor zwölf / gleich zwölf"
-          ],
-          [
-            "**12.03**",
-            "kurz nach zwölf"
+            "**01.55 / 13.55**",
+            "fünf vor zwei"
           ]
         ]
-      },
-      "tip": {
-        "title": "Разница между schon и erst",
-        "text": "• **schon** (уже) — когда времени прошло больше, чем ожидалось: *Oh je! Schon zwanzig nach sieben. Ich komme zu spät.* (Ой! Уже двадцать минут восьмого. Я опаздываю.)\n• **erst** (ещё только) — когда времени ещё достаточно: *Ist es schon zwölf? — Nein, es ist erst Viertel vor zwölf.* (Уже двенадцать? — Нет, ещё только без четверти двенадцать.)"
       },
       "swissNote": {
         "title": "«Viertel ab» в живой речи Швейцарии",
         "text": "В стандартном немецком и на курсах говорят `Viertel nach eins` и `zehn nach acht`. В повседневной речи по всей Швейцарии вместо `nach` часто услышишь `ab`: *Viertel ab eins* (1:15), *zehn ab acht* (8:10). В письменных заданиях надёжнее `nach`, а на слух полезно понимать оба варианта."
+      },
+      "examples": [
+        {
+          "de": "Wie spät ist es? — Es ist Viertel nach eins.",
+          "ru": "Который час? — Четверть второго."
+        },
+        {
+          "de": "Es ist halb neun.",
+          "ru": "Половина девятого."
+        },
+        {
+          "de": "Es ist Viertel vor zwei.",
+          "ru": "Без четверти два."
+        }
+      ]
+    },
+    {
+      "id": "ins-05-2b",
+      "variant": "rule",
+      "badge": "Время · Оттенки",
+      "title": "Вокруг половины, kurz vor / nach, schon и erst",
+      "body": "В живой речи минуты рядом с половиной и рядом с ровным часом считают от ближайшего ориентира, а отношение ко времени передают словами `schon` и `erst`.\n\n## Минуты вокруг половины и ровного часа\n• **25 минут — fünf vor halb …**\n  `01.25` → `fünf vor halb zwei` (без пяти полвторого, то есть 5 минут до `halb zwei`).\n• **35 минут — fünf nach halb …**\n  `01.35` → `fünf nach halb zwei` (пять минут после половины второго).\n• **Почти ровно — kurz vor / gleich**\n  `11.58` → `kurz vor zwölf` или `gleich zwölf` (почти двенадцать).\n• **Чуть после — kurz nach**\n  `12.03` → `kurz nach zwölf` (чуть после двенадцати).",
+      "cards": [
+        {
+          "title": "schon — уже",
+          "badge": "Позже, чем думали",
+          "lines": [
+            "**Oh je! Schon zwanzig nach sieben. Ich komme zu spät.**\nОй! Уже двадцать минут восьмого. Я опаздываю.",
+            "**Es ist schon zehn vor vier.**\nУже без десяти четыре."
+          ]
+        },
+        {
+          "title": "erst — ещё только",
+          "badge": "Время ещё есть",
+          "lines": [
+            "**Ist es schon zwölf? — Nein, es ist erst Viertel vor zwölf.**\nУже двенадцать? — Нет, ещё только без четверти двенадцать.",
+            "**Erst fünf vor halb eins. Oh je! Noch so lange!**\nЕщё только без пяти полпервого. Ой, ещё так долго!"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Как не запутаться с fünf vor halb",
+        "text": "Сначала мысленно назови половину (`01.30 = halb zwei`), а потом сделай шаг на 5 минут назад (`fünf vor halb zwei` = 01.25) или вперёд (`fünf nach halb zwei` = 01.35)."
       },
       "examples": [
         {
@@ -228,7 +288,7 @@
       ]
     },
     {
-      "id": "ins-05-2b",
+      "id": "ins-05-2c",
       "variant": "rule",
       "badge": "Время · Официальное (offiziell)",
       "title": "24-часовой формат в расписании, на радио и на вывесках",
@@ -283,31 +343,56 @@
       "variant": "rule",
       "badge": "Дни недели и предлоги",
       "title": "Wochentage и предлоги времени: am, um, von … bis …",
-      "body": "Предлоги времени (*temporale Präpositionen*) показывают, когда начинается событие и сколько оно длится. Выбор предлога жёстко привязан к тому, называешь ты день, точный час или отрезок.\n\n## Семь дней недели (Wochentage)\nВсе дни недели мужского рода (`der`): `Montag` (понедельник), `Dienstag` (вторник), `Mittwoch` (среда), `Donnerstag` (четверг), `Freitag` (пятница), `Samstag` (суббота), `Sonntag` (воскресенье). Суббота и воскресенье вместе — `das Wochenende` (выходные).",
+      "body": "Предлоги времени (*temporale Präpositionen*) показывают, когда начинается событие и сколько оно длится. Выбор предлога жёстко привязан к тому, называешь ты день, точный час или отрезок.\n\n## Три главных предлога времени\n• **am** (`an + dem`) — дни недели и выходные: *am Montag* (в понедельник), *am Wochenende* (на выходных)\n• **um** — точный час на часах: *um zehn Uhr* (в десять), *um Viertel nach acht* (в четверть девятого)\n• **von … bis …** — отрезок по дням или часам (без артикля): *von Montag bis Freitag* (с пн по пт), *von neun bis fünf Uhr* (с 9 до 17)",
       "table": {
-        "caption": "Три главных предлога времени",
+        "caption": "Дни недели (все мужского рода — der) и сокращения на вывесках",
         "headers": [
-          "Предлог",
-          "Когда нужен и пример"
+          "День",
+          "Сокр.",
+          "Перевод"
         ],
         "rows": [
           [
-            "**am**",
-            "дни недели и выходные: *am Montag* (в понедельник), *am Wochenende* (на выходных)"
+            "**der Montag**",
+            "Mo",
+            "понедельник"
           ],
           [
-            "**um**",
-            "точное время на часах: *um zehn Uhr* (в десять), *um Viertel nach acht* (в четверть девятого)"
+            "**der Dienstag**",
+            "Di",
+            "вторник"
           ],
           [
-            "**von … bis …**",
-            "отрезок по дням или часам: *von Montag bis Freitag* (с пн по пт), *von neun bis fünf Uhr* (с 9 до 17)"
+            "**der Mittwoch**",
+            "Mi",
+            "среда"
+          ],
+          [
+            "**der Donnerstag**",
+            "Do",
+            "четверг"
+          ],
+          [
+            "**der Freitag**",
+            "Fr",
+            "пятница"
+          ],
+          [
+            "**der Samstag**",
+            "Sa",
+            "суббота"
+          ],
+          [
+            "**der Sonntag**",
+            "So",
+            "воскресенье"
+          ],
+          [
+            "**das Wochenende**",
+            "Sa–So",
+            "выходные (*am Wochenende*)"
           ]
         ]
-      },
-      "tip": {
-        "title": "Wann, Um wie viel Uhr или Wie spät",
-        "text": "• **Wie spät ist es?** — только о текущем времени на часах (*Kurz nach drei.* — Чуть после трёх.)\n• **Um wie viel Uhr …?** — ждёт конкретный час (*Um acht.* — В восемь.)\n• **Wann …?** — универсальный вопрос: подходит для часа (*Um acht*), дня (*Am Sonntag*) и отрезка (*Von Montag bis Freitag*)."
       },
       "swissNote": {
         "title": "Fussball через ss",
@@ -331,9 +416,59 @@
     {
       "id": "ins-05-3b",
       "variant": "rule",
+      "badge": "Вопросы о времени",
+      "title": "Wie spät ist es, Um wie viel Uhr или Wann",
+      "body": "Три вопроса о времени в немецком чётко разделены по ситуации: один спрашивает текущий час на циферблате, второй — точное время события, третий — день или отрезок.",
+      "table": {
+        "caption": "Какой вопрос выбрать",
+        "headers": [
+          "Вопрос",
+          "Когда спрашивать",
+          "Типичный ответ"
+        ],
+        "rows": [
+          [
+            "**Wie spät ist es?**",
+            "только о текущем времени на часах",
+            "*Kurz nach drei.* (Чуть после трёх.)"
+          ],
+          [
+            "**Um wie viel Uhr …?**",
+            "нужен конкретный час действия",
+            "*Um halb zwölf.* (В полдвенадцатого.)"
+          ],
+          [
+            "**Wann …?**",
+            "универсально: час, день или отрезок",
+            "*Am Sonntag. / Von Montag bis Freitag.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Вопрос с отделяемым глаголом",
+        "text": "В вопросе с `Wann` или `Um wie viel Uhr` глагол стоит на 2-м месте, а приставка уходит в самый конец: *Wann fängt der Deutschkurs an?* (Когда начинается курс немецкого?) · *Um wie viel Uhr stehst du am Wochenende auf?* (Во сколько ты встаёшь на выходных?)"
+      },
+      "examples": [
+        {
+          "de": "Wie spät ist es, bitte? — Kurz nach drei.",
+          "ru": "Который час, пожалуйста? — Чуть после трёх."
+        },
+        {
+          "de": "Um wie viel Uhr gehst du ins Bett? — Um halb zwölf.",
+          "ru": "Во сколько ты идёшь спать? — В полдвенадцатого."
+        },
+        {
+          "de": "Wann gehen wir spazieren? — Am Sonntag.",
+          "ru": "Когда мы пойдём гулять? — В воскресенье."
+        }
+      ]
+    },
+    {
+      "id": "ins-05-3c",
+      "variant": "rule",
       "badge": "Договорённости · Verabredung",
       "title": "Как пригласить и договориться о встрече",
-      "body": "Чтобы договориться о встрече (*eine Verabredung*), уточняют день, спрашивают, есть ли свободное время, и называют час начала. Если прийти не получается, коротко называют причину — работу, курс или визит семьи.",
+      "body": "Чтобы договориться о встрече (*eine Verabredung*), уточняют день, спрашивают, есть ли свободное время, и называют час начала (`anfangen` → `fängt … an`) или конца (`enden` → `endet`). Если прийти не получается, коротко называют причину — работу, курс или визит семьи.",
       "cards": [
         {
           "title": "Пригласить и уточнить время",
@@ -378,37 +513,44 @@
       "variant": "rule",
       "badge": "Время суток · Tageszeiten",
       "title": "Части суток: am Morgen, но in der Nacht",
-      "body": "В немецком сутки делят на шесть отрезков (*Tageszeiten*). Пять из них мужского рода (`der`) и идут с предлогом `am`, а `die Nacht` (ночь) — женского рода, поэтому с ней всегда говорят `in der Nacht`.\n\n## Регулярность: jeden и jede\nЧтобы сказать «каждый день» или «каждую неделю», ставят `jeden` для мужского рода и `jede` для женского: `jeden Tag` (каждый день), `jeden Morgen` (каждое утро), `jeden Abend` (каждый вечер), `jede Woche` (каждую неделю), `jede Nacht` (каждую ночь).",
+      "body": "В немецком сутки делят на шесть отрезков (*Tageszeiten*). Пять из них мужского рода (`der`) и идут с предлогом `am` (`an + dem`), а `die Nacht` (ночь) — женского рода, поэтому с ней всегда говорят `in der Nacht`.\n\n## Регулярность: jeden и jede\nЧтобы сказать «каждый день» или «каждую неделю», ставят `jeden` для мужского рода и `jede` для женского: `jeden Tag` (каждый день), `jeden Morgen` (каждое утро), `jeden Abend` (каждый вечер), `jede Woche` (каждую неделю), `jede Nacht` (каждую ночь).",
       "table": {
         "caption": "Шесть частей суток с предлогом",
         "headers": [
+          "Часы",
           "С предлогом",
-          "Когда и перевод"
+          "Перевод"
         ],
         "rows": [
           [
+            "5–9 Uhr",
             "**am Morgen**",
-            "примерно 5–9 Uhr — утром (*der Morgen*)"
+            "утром (*der Morgen*)"
           ],
           [
+            "9–12 Uhr",
             "**am Vormittag**",
-            "примерно 9–12 Uhr — до обеда (*der Vormittag*)"
+            "до обеда (*der Vormittag*)"
           ],
           [
+            "12–13 Uhr",
             "**am Mittag**",
-            "примерно 12–13 Uhr — в полдень (*der Mittag*)"
+            "в полдень (*der Mittag*)"
           ],
           [
+            "13–17 Uhr",
             "**am Nachmittag**",
-            "примерно 13–17 Uhr — после обеда, днём (*der Nachmittag*)"
+            "после обеда, днём (*der Nachmittag*)"
           ],
           [
+            "17–22 Uhr",
             "**am Abend**",
-            "примерно 17–22 Uhr — вечером (*der Abend*)"
+            "вечером (*der Abend*)"
           ],
           [
+            "22–5 Uhr",
             "**in der Nacht**",
-            "примерно 22–5 Uhr — ночью (*die Nacht*, исключение)"
+            "ночью (*die Nacht*, исключение)"
           ]
         ]
       },
@@ -434,9 +576,9 @@
     {
       "id": "ins-05-4b",
       "variant": "rule",
-      "badge": "Порядок слов и фонетика",
-      "title": "Глагол на 2-м месте (Position 2) и длина гласных",
-      "body": "В простом утверждении (*Hauptsatz* — главное предложение) спрягаемый глагол всегда стоит на 2-м месте (*Position 2*). Если вынести на 1-е место время (`Am Nachmittag`, `Um neun Uhr`, `Dann`), глагол остаётся на 2-м месте, а подлежащее (`Robert`, `sie`, `ich`) сразу сдвигается на 3-е место после глагола.",
+      "badge": "Порядок слов · Position 2",
+      "title": "Глагол на 2-м месте (Position 2) и инверсия",
+      "body": "В немецком рассказе о дне предложения редко начинают одно за другим с `Ich … Ich … Ich …`. Чтобы речь звучала живо, на 1-е место выносят время (`Am Nachmittag`, `Um neun Uhr`, `Dann`). Но в главном предложении (*Hauptsatz*) спрягаемый глагол жёстко закреплён на 2-м месте (*Position 2*), поэтому подлежащее (`Robert`, `sie`, `ich`) сразу переходит на 3-е место после глагола.\n\n## Как считать места в предложении\n• **1-е место — один смысловой блок**, даже если в нём два-три слова: `Am Nachmittag`, `Um neun Uhr`, `Am Wochenende`\n• **2-е место — спрягаемый глагол**: `macht`, `steht`, `ruft`\n• **3-е место — подлежащее**: `Robert`, `Fatima`, `sie`\n• **Конец фразы — отделяемая приставка**, если она есть: `auf`, `an`, `ein`",
       "cards": [
         {
           "title": "Подлежащее на 1-м месте",
@@ -458,8 +600,8 @@
         }
       ],
       "tip": {
-        "title": "Долгие и краткие гласные (Phonetik)",
-        "text": "Длина гласного звука зависит от букв сразу после него:\n• **Долгий звук** — после гласной одна согласная, немое `h`, `ie` или `ee`: *Abend*, *Jahr*, *zehn*, *Tee*, *Dienstag*, *du siehst fern*, *Montag*, *Wohnung*, *Uhr*, *spät*, *hören*, *Söhne*, *frühstücken*, *müde*.\n• **Краткий звук** — после гласной двойная согласная (`tt`, `nn`, `ss`, `ff`) или группа согласных: *Mann*, *wann*, *essen*, *Bett*, *Mittwoch*, *Donnerstag*, *geschlossen*, *Butter*, *geöffnet*, *Mütter*."
+        "title": "Союзы und и aber не занимают место",
+        "text": "После `und` (и) и `aber` (но) счёт мест начинается заново: *Um neun Uhr hat Fatima Deutschkurs, **und** am Nachmittag **macht** sie Hausaufgaben.* Здесь `am Nachmittag` — снова 1-е место, а `macht` — 2-е."
       },
       "examples": [
         {
@@ -477,11 +619,62 @@
       ]
     },
     {
+      "id": "ins-05-4c",
+      "variant": "rule",
+      "badge": "Фонетика · Гласные",
+      "title": "Долгие и краткие гласные (lange und kurze Vokale)",
+      "body": "В немецком длина гласного звука зависит от букв сразу после него. Это помогает правильно читать незнакомые слова с листа и чётко различать похожие слова на слух.",
+      "table": {
+        "caption": "Как узнать длину гласной по написанию",
+        "headers": [
+          "Звук",
+          "Признак в слове",
+          "Примеры из урока"
+        ],
+        "rows": [
+          [
+            "**Долгий**",
+            "одна согласная после гласной",
+            "*Abend* (вечер), *Montag* (понедельник), *spät* (поздно), *müde* (уставший)"
+          ],
+          [
+            "**Долгий**",
+            "немое `h` (Dehnung-h), `ie` или `ee`",
+            "*Jahr* (год), *zehn* (десять), *Uhr* (час), *Tee* (чай), *Dienstag* (вторник), *du siehst fern* (смотришь ТВ)"
+          ],
+          [
+            "**Краткий**",
+            "двойная согласная (`nn`, `ss`, `tt`, `ff`)",
+            "*wann* (когда), *Mann* (мужчина), *essen* (есть), *Bett* (кровать), *Mittwoch* (среда), *Donnerstag* (четверг), *geöffnet* (открыто)"
+          ],
+          [
+            "**Краткий**",
+            "группа разных согласных",
+            "*geschlossen* (закрыто), *Butter* (масло), *Mütter* (матери)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Умлауты ä, ö, ü работают по тому же правилу",
+        "text": "Перед одной согласной или немым `h` умлаут тянется (*spät*, *hören*, *Söhne*, *frühstücken*), а перед двойной согласной звучит коротко и отрывисто (*geöffnet*, *Mütter*)."
+      },
+      "examples": [
+        {
+          "de": "Am Montag und Dienstag trinke ich Tee und höre Musik.",
+          "ru": "В понедельник и вторник я пью чай и слушаю музыку."
+        },
+        {
+          "de": "Am Mittwoch und Donnerstag essen wir zusammen.",
+          "ru": "В среду и четверг мы едим вместе."
+        }
+      ]
+    },
+    {
       "id": "ins-05-5a",
       "variant": "swiss",
       "badge": "В Швейцарии · Часы работы",
       "title": "Вывески (Öffnungszeiten): öffnen / schliessen и geöffnet / geschlossen",
-      "body": "На дверях магазинов, библиотек и врачебных кабинетов указывают часы работы (*Öffnungszeiten*), офисные часы (*Bürozeiten*) или часы приёма врача (*Sprechstunden*). Важно не путать глагол действия и прилагательное состояния.\n\n## Действие или состояние\n• **Глаголы öffnen и schliessen** — называют момент открытия или закрытия (без `ist`)\n  *Die Bibliothek öffnet um 13 Uhr.* (Библиотека открывается в 13 часов.) · *Die Praxis schliesst um 16.30 Uhr.* (Кабинет врача закрывается в 16:30.)\n• **Прилагательные geöffnet и geschlossen** — называют состояние вместе с глаголом `sein`\n  *Die Kinderkrippe ist bis 17 Uhr geöffnet.* (Ясли открыты до 17 часов.) · *An gesetzlichen Feiertagen ist die Bibliothek geschlossen.* (В государственные праздники библиотека закрыта.)",
+      "body": "На дверях магазинов, библиотек и врачебных кабинетов указывают часы работы (*Öffnungszeiten*), офисные часы (*Bürozeiten*) или часы приёма врача (*Sprechstunden*). Главное — не путать глагол действия и прилагательное состояния.\n\n## Действие или состояние\n• **Глаголы öffnen и schliessen** — называют момент открытия или закрытия (без `ist`)\n  *Die Bibliothek öffnet um 13 Uhr.* (Библиотека открывается в 13 часов.) · *Die Praxis schliesst um 16.30 Uhr.* (Кабинет врача закрывается в 16:30.)\n• **Прилагательные geöffnet и geschlossen** — называют состояние вместе с глаголом `sein`\n  *Die Kinderkrippe ist bis 17 Uhr geöffnet.* (Ясли открыты до 17 часов.) · *An gesetzlichen Feiertagen ist die Bibliothek geschlossen.* (В государственные праздники библиотека закрыта.)",
       "table": {
         "caption": "Основные слова на вывесках",
         "headers": [
@@ -537,11 +730,11 @@
     {
       "id": "ins-05-5b",
       "variant": "swiss",
-      "badge": "В Швейцарии · Семья и работа",
-      "title": "Присмотр за детьми (Kita, Spielgruppe) и запись (Termin)",
-      "body": "В Швейцарии работают четыре основных формата присмотра за детьми (*Kinderbetreuung*), которые выбирают по возрасту ребёнка и графику родителей. А если нужно отлучиться с работы или курсов на назначенную встречу (`der Termin`), об этом заранее предупреждают короткими вежливыми фразами.",
+      "badge": "В Швейцарии · Семья",
+      "title": "Присмотр за детьми (Kinderbetreuung): Kita, Spielgruppe, Mittagstisch",
+      "body": "В Швейцарии работают четыре основных формата присмотра за детьми (*Kinderbetreuung*). Родители выбирают их по возрасту ребёнка и своему рабочему графику.",
       "table": {
-        "caption": "Форматы присмотра за детьми",
+        "caption": "Форматы присмотра за детьми в Швейцарии",
         "headers": [
           "Формат",
           "Возраст и график"
@@ -565,21 +758,13 @@
           ]
         ]
       },
-      "cards": [
-        {
-          "title": "Предупредить о записи (Termin)",
-          "badge": "Работа и курсы",
-          "lines": [
-            "**Ich komme am Montag nicht.**\nВ понедельник я не приду.",
-            "**Ich gehe heute um 11 Uhr zum Arzt / zur Sprachberatung.**\nСегодня в 11 часов я иду к врачу / на языковую консультацию.",
-            "**Ich gehe morgen schon um 14.30 Uhr zum Konsulat. Ist das in Ordnung?**\nЗавтра я ухожу уже в 14:30 в консульство. Это нормально?",
-            "**Kein Problem. / Ja, ist gut. / Alles klar! / Das ist in Ordnung.**\nБез проблем. / Да, хорошо. / Всё понятно! / Договорились."
-          ]
-        }
-      ],
+      "tip": {
+        "title": "Отвести и забрать: bringen и abholen",
+        "text": "• **bringen** (отводить, обычный глагол): *Um 7.15 Uhr bringt Vera die Kinder in die Kita.* (В 7:15 Вера отводит детей в ясли.)\n• **ab·holen** (забирать, отделяемый глагол): *Um 17 Uhr holt sie die Kinder von der Kita ab.* (В 17 часов она забирает детей из яслей.)"
+      },
       "swissNote": {
-        "title": "RAV, Sprachberatung и цены в франках",
-        "text": "• `RAV` (*Regionales Arbeitsvermittlungszentrum*) — региональный центр занятости в Швейцарии. Для людей, направленных от `RAV`, языковой тест (`Deutsch-Test`) часто бесплатный (`Fr. 0.–`), а для остальных участников платный (например, `Fr. 85.–`).\n• При языковых школах работает `die Sprachberatung` (консультация по выбору курса) и проходит `der Einstufungstest` (тест на определение уровня)."
+        "title": "Kita, Kinderkrippe и Primarschule",
+        "text": "`Kita` — сокращение от `Kindertagesstätte`, на вывесках и в объявлениях часто пишут и `Kinderkrippe`. Начальную школу в Швейцарии называют `die Primarschule` (в Германии — `Grundschule`)."
       },
       "examples": [
         {
@@ -589,10 +774,50 @@
         {
           "de": "Meine Tochter ist zwei Jahre alt und braucht einen Platz in einer kleinen Gruppe.",
           "ru": "Моей дочери два года, и ей нужно место в небольшой группе."
+        }
+      ]
+    },
+    {
+      "id": "ins-05-5c",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Работа и курсы",
+      "title": "Как предупредить о записи (Termin), RAV и Sprachberatung",
+      "body": "Если нужно отлучиться с работы или курсов на назначенную встречу (`der Termin` — к врачу, в консульство, на тест), преподавателя или коллегу предупреждают заранее короткими вежливыми фразами с днём, временем и целью.",
+      "cards": [
+        {
+          "title": "Предупредить о записи (Termin)",
+          "badge": "Работа и курсы",
+          "lines": [
+            "**Ich komme am Montag nicht.**\nВ понедельник я не приду.",
+            "**Ich gehe heute um 11 Uhr zum Arzt / zur Sprachberatung.**\nСегодня в 11 часов я иду к врачу / на языковую консультацию.",
+            "**Ich gehe morgen schon um 14.30 Uhr zum Konsulat. Ist das in Ordnung?**\nЗавтра я ухожу уже в 14:30 в консульство. Это нормально?"
+          ]
         },
+        {
+          "title": "Короткое согласие в ответ",
+          "badge": "Реакция",
+          "lines": [
+            "**Kein Problem.** / **Ja, ist gut.**\nБез проблем. / Да, хорошо.",
+            "**Alles klar!** / **Das ist in Ordnung.**\nВсё понятно! / Договорились."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Почему zum Arzt, но zur Sprachschule",
+        "text": "Предлог `zu` сливается с артиклем в дательном падеже (*Dativ*): для мужского и среднего рода (`der Arzt`, `das Konsulat`) получается `zum` (`zu + dem`), а для женского рода (`die Sprachschule`, `die Sprachberatung`) — `zur` (`zu + der`)."
+      },
+      "swissNote": {
+        "title": "RAV, Sprachberatung и цены в франках",
+        "text": "• `RAV` (*Regionales Arbeitsvermittlungszentrum*) — региональный центр занятости в Швейцарии. Для людей, направленных от `RAV`, языковой тест (`Deutsch-Test`) часто бесплатный (`Fr. 0.–`), а для остальных участников платный (например, `Fr. 85.–`).\n• При языковых школах работает `die Sprachberatung` (консультация по выбору курса) и проходит `der Einstufungstest` (тест на определение уровня)."
+      },
+      "examples": [
         {
           "de": "Herr Weber, ich gehe am Freitag um 9 Uhr zur Sprachschule. Ist das in Ordnung? — Kein Problem.",
           "ru": "Господин Вебер, в пятницу в 9 часов я иду в языковую школу. Это нормально? — Без проблем."
+        },
+        {
+          "de": "Frau Jackson kommt am Freitagmorgen nicht. Sie geht zur Sprachberatung.",
+          "ru": "Госпожа Джексон не придёт в пятницу утром. Она идёт на языковую консультацию."
         }
       ]
     },
@@ -671,7 +896,7 @@
       "badge": "Урок 1",
       "title": "Распорядок дня и отделяемые глаголы",
       "subtitle": "trennbare Verben, ударение, смена гласной и gern / nicht gern",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -694,6 +919,10 @@
           "exerciseId": "l05-s1-03"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-05-1c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l05-s1-04"
         }
@@ -705,11 +934,15 @@
       "badge": "Урок 2",
       "title": "Который час: privat и offiziell",
       "subtitle": "Viertel, halb, kurz vor/nach, schon / erst и 24-часовой формат",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
           "insightId": "ins-05-2a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-05-2b"
         },
         {
           "kind": "exercise",
@@ -721,7 +954,7 @@
         },
         {
           "kind": "insight",
-          "insightId": "ins-05-2b"
+          "insightId": "ins-05-2c"
         },
         {
           "kind": "exercise",
@@ -738,8 +971,8 @@
       "order": 3,
       "badge": "Урок 3",
       "title": "Дни недели, предлоги и встречи",
-      "subtitle": "Wochentage, am / um / von … bis …, приглашение и отказы",
-      "minutes": 5,
+      "subtitle": "Wochentage, am / um / von … bis …, вопросы о времени и приглашения",
+      "minutes": 6,
       "items": [
         {
           "kind": "insight",
@@ -750,12 +983,16 @@
           "exerciseId": "l05-s3-01"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-05-3b"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l05-s3-02"
         },
         {
           "kind": "insight",
-          "insightId": "ins-05-3b"
+          "insightId": "ins-05-3c"
         },
         {
           "kind": "exercise",
@@ -773,7 +1010,7 @@
       "badge": "Урок 4",
       "title": "Время суток, Position 2 и фонетика",
       "subtitle": "Tageszeiten, in der Nacht, инверсия, doch / stimmt и гласные",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -796,6 +1033,10 @@
           "exerciseId": "l05-s4-03"
         },
         {
+          "kind": "insight",
+          "insightId": "ins-05-4c"
+        },
+        {
           "kind": "exercise",
           "exerciseId": "l05-s4-04"
         }
@@ -807,7 +1048,7 @@
       "badge": "Урок 5",
       "title": "Вывески, семья в Швейцарии и работа",
       "subtitle": "öffnen / schliessen, Kita, Spielgruppe, Mittagstisch, RAV и Termin",
-      "minutes": 6,
+      "minutes": 7,
       "items": [
         {
           "kind": "insight",
@@ -828,6 +1069,10 @@
         {
           "kind": "exercise",
           "exerciseId": "l05-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-05-5c"
         },
         {
           "kind": "exercise",

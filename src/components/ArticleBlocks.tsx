@@ -5,9 +5,10 @@ import type {
   LessonCheatsheet,
   StepInsight,
 } from '../types/lesson';
-import { isSpeechSupported, speakGerman } from '../utils/speech';
+import { useUi } from '../utils/i18n';
 import { FormattedSubline, FormattedText, isLikelyGerman, parseInline } from './FormattedText';
-import { IconLightbulb, IconSpeaker, IconSwiss } from './Icons';
+import { IconLightbulb, IconSwiss } from './Icons';
+import { SpeakButton } from './SpeakButton';
 
 export function ArticleTable({ table }: { table: InsightTable }) {
   const isTwoCol = table.headers.length === 2;
@@ -140,7 +141,7 @@ export function ArticleExamples({
   items: InsightExample[];
   heading?: string;
 }) {
-  const canSpeak = isSpeechSupported();
+  const { t } = useUi();
 
   return (
     <div className="article-examples-section">
@@ -157,16 +158,7 @@ export function ArticleExamples({
               </div>
               {item.note && <div className="example-note">{item.note}</div>}
             </div>
-            {canSpeak && (
-              <button
-                type="button"
-                className="speak-icon-btn"
-                onClick={() => speakGerman(item.de)}
-                aria-label={`Озвучить: ${item.de}`}
-              >
-                <IconSpeaker size={18} />
-              </button>
-            )}
+            <SpeakButton text={item.de} size={18} ariaLabel={t.speakLabel(item.de)} />
           </div>
         ))}
       </div>
@@ -175,7 +167,7 @@ export function ArticleExamples({
 }
 
 export function ArticleCheatsheet({ cheatsheet }: { cheatsheet: LessonCheatsheet }) {
-  const canSpeak = isSpeechSupported();
+  const { t } = useUi();
 
   return (
     <div className="cheatsheet-card">
@@ -190,16 +182,7 @@ export function ArticleCheatsheet({ cheatsheet }: { cheatsheet: LessonCheatsheet
               </div>
               <div className="cheatsheet-ru">{item.ru}</div>
             </div>
-            {canSpeak && (
-              <button
-                type="button"
-                className="speak-icon-btn"
-                onClick={() => speakGerman(item.de)}
-                aria-label={`Озвучить: ${item.de}`}
-              >
-                <IconSpeaker size={18} />
-              </button>
-            )}
+            <SpeakButton text={item.de} size={18} ariaLabel={t.speakLabel(item.de)} />
           </div>
         ))}
       </div>
@@ -220,6 +203,7 @@ export function InsightArticle({
   headingLevel?: 'h1' | 'h3';
   showExamples?: boolean;
 }) {
+  const { t } = useUi();
   const HeadingTag = headingLevel;
 
   return (
@@ -263,7 +247,7 @@ export function InsightArticle({
       )}
 
       {showExamples && insight.examples && insight.examples.length > 0 && (
-        <ArticleExamples items={insight.examples} heading="Примеры с озвучкой" />
+        <ArticleExamples items={insight.examples} heading={t.examplesHeading} />
       )}
     </article>
   );

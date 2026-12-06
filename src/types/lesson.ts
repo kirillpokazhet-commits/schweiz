@@ -235,6 +235,7 @@ export interface LessonProgress {
   knownWordIds: string[];
 }
 
+export type UiLang = 'ru' | 'uk';
 export type CardDirection = 'de-ru' | 'ru-de' | 'mixed';
 export type SpeechEngine = 'swiss' | 'system';
 export type SpeechLangPref = 'auto' | 'de-CH' | 'de-DE' | 'de-AT';
@@ -242,6 +243,7 @@ export type SpeechRate = 0.7 | 0.92 | 1.1;
 export type DayCutoffHour = 0 | 3 | 5;
 
 export interface AppSettings {
+  uiLang: UiLang;
   dailyNewLimit: number;
   cardDirection: CardDirection;
   hideArticleOnFront: boolean;

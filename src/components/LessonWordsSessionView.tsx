@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppSettings, CardDirection, Flashcard, LessonData } from '../types/lesson';
+import { getDirectionLabel, useUi } from '../utils/i18n';
 import { formatCardSpeechText, isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
 import { shuffleItems } from '../utils/srs';
 import { SwissVictoryBanner } from './BannerArtwork';
@@ -10,10 +11,10 @@ import {
   IconEye,
   IconFlip,
   IconReset,
-  IconSpeaker,
   IconSwap,
   SwissFlagBadge,
 } from './Icons';
+import { SpeakButton } from './SpeakButton';
 
 interface LessonWordsSessionViewProps {
   lesson: LessonData;
@@ -22,8 +23,15 @@ interface LessonWordsSessionViewProps {
   settings: AppSettings;
   onClose: () => void;
   onMarkWord: (cardId: string, known: boolean) => void;
+  onUndoMarkWord: (cardId: string, wasKnown: boolean) => void;
   onResetLessonWords: () => void;
   onUpdateSettings: (patch: Partial<AppSettings>) => void;
+}
+
+interface LessonWordUndo {
+  cardId: string;
+  wasKnown: boolean;
+  prevQueue: string[];
 }
 
 function getArticleColorClass(article: Flashcard['article'], colorize: boolean): string {
@@ -39,31 +47,13 @@ function nextCardDirection(cur: CardDirection): CardDirection {
   return 'de-ru';
 }
 
-function getDirectionLabel(dir: CardDirection): string {
-  if (dir === 'ru-de') return 'RU → DE';
-  if (dir === 'mixed') return 'Смешанно';
-  return 'DE → RU';
-}
-
-function getPosBadge(card: Flashcard, colorize: boolean): { label: string; cls: string } {
-  if (card.partOfSpeech === 'noun') {
-    if (card.article === 'der') return { label: 'der · м. р.', cls: colorize ? 'der' : 'neutral' };
-    if (card.article === 'die') return { label: 'die · ж. р.', cls: colorize ? 'die' : 'neutral' };
-    if (card.article === 'das') return { label: 'das · ср. р.', cls: colorize ? 'das' : 'neutral' };
-    if (card.article === 'die (Pl.)') {
-      return { label: 'die · мн. ч.', cls: colorize ? 'die' : 'neutral' };
-    }
+function getPosBadgeCls(card: Flashcard, colorize: boolean): string {
+  if (card.partOfSpeech === 'noun' && colorize) {
+    if (card.article === 'der') return 'der';
+    if (card.article === 'das') return 'das';
+    if (card.article === 'die' || card.article === 'die (Pl.)') return 'die';
   }
-  const map: Record<Flashcard['partOfSpeech'], string> = {
-    noun: 'сущ.',
-    verb: 'глагол',
-    adj: 'прилаг.',
-    adv: 'наречие',
-    prep: 'предлог',
-    pron: 'местоим.',
-    phrase: 'фраза',
-  };
-  return { label: map[card.partOfSpeech], cls: 'neutral' };
+  return 'neutral';
 }
 
 /**
@@ -77,9 +67,11 @@ export function LessonWordsSessionView({
   settings,
   onClose,
   onMarkWord,
+  onUndoMarkWord,
   onResetLessonWords,
   onUpdateSettings,
 }: LessonWordsSessionViewProps) {
+  const { lang, t } = useUi();
   const [mode, setMode] = useState<'study' | 'browse'>(initialMode);
   const [queueIds, setQueueIds] = useState<string[]>([]);
   const [sessionInitialLen, setSessionInitialLen] = useState(0);
@@ -88,6 +80,7 @@ export function LessonWordsSessionView({
   const [turnId, setTurnId] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [lastUndo, setLastUndo] = useState<LessonWordUndo | null>(null);
   const [mixedIsRuToDe, setMixedIsRuToDe] = useState(() => Math.random() < 0.5);
   const spokenTurnRef = useRef(-1);
 
@@ -103,6 +96,7 @@ export function LessonWordsSessionView({
     stopSpeaking();
     setRevealed(false);
     setConfirmReset(false);
+    setLastUndo(null);
     setMixedIsRuToDe(Math.random() < 0.5);
     spokenTurnRef.current = -1;
     setTurnId((t) => t + 1);
@@ -151,6 +145,7 @@ export function LessonWordsSessionView({
 
   const triggerFlip = (nextRevealed: boolean) => {
     setRevealed(nextRevealed);
+    if (nextRevealed) setLastUndo(null);
     if (nextRevealed && settings.autoSpeakCards && canSpeak && currentCard) {
       if (isRuToDe || spokenTurnRef.current !== turnId) {
         spokenTurnRef.current = turnId;
@@ -161,6 +156,11 @@ export function LessonWordsSessionView({
 
   const handleDecision = (known: boolean) => {
     if (!currentCard || mode !== 'study') return;
+    setLastUndo({
+      cardId: currentCard.id,
+      wasKnown: knownWordIds.includes(currentCard.id),
+      prevQueue: queueIds,
+    });
     onMarkWord(currentCard.id, known);
 
     const [head, ...rest] = queueIds;
@@ -225,6 +225,16 @@ export function LessonWordsSessionView({
     }
   };
 
+  const handleUndo = () => {
+    if (!lastUndo) return;
+    stopSpeaking();
+    onUndoMarkWord(lastUndo.cardId, lastUndo.wasKnown);
+    setQueueIds(lastUndo.prevQueue);
+    setRevealed(false);
+    setTurnId((v) => v + 1);
+    setLastUndo(null);
+  };
+
   const handleConfirmReset = () => {
     onResetLessonWords();
     setConfirmReset(false);
@@ -260,7 +270,7 @@ export function LessonWordsSessionView({
             stopSpeaking();
             onClose();
           }}
-          aria-label="Вернуться к словам лекции"
+          aria-label={t.backToLessonWordsAria}
         >
           <IconClose />
         </button>
@@ -268,13 +278,13 @@ export function LessonWordsSessionView({
         <div className="focus-progress-col">
           <div className="focus-progress-meta">
             <span>
-              Лекция {lesson.id} · {mode === 'study' ? 'Карточки лекции' : 'Просмотр'}
+              {t.lessonN(lesson.id)} · {mode === 'study' ? t.lessonCardsMode : t.browseMode}
             </span>
             <span>
               {mode === 'study'
                 ? queueIds.length > 0
-                  ? `Осталось: ${queueIds.length}`
-                  : 'Готово'
+                  ? t.remainingCount(queueIds.length)
+                  : t.done
                 : `${browseIdx + 1} / ${lesson.cards.length}`}
             </span>
           </div>
@@ -287,8 +297,8 @@ export function LessonWordsSessionView({
           type="button"
           className="icon-circle-btn"
           onClick={() => setConfirmReset((v) => !v)}
-          aria-label="Сбросить слова этой лекции"
-          title="Сбросить слова этой лекции"
+          aria-label={t.resetLessonCardsAria}
+          title={t.resetLessonCardsAria}
         >
           <IconReset />
         </button>
@@ -297,17 +307,17 @@ export function LessonWordsSessionView({
       <main className="focus-main">
         {confirmReset && (
           <div className="reset-confirm-bar">
-            <span>Сбросить прогресс карточек Лекции {lesson.id}?</span>
+            <span>{t.resetLessonCardsConfirm(lesson.id)}</span>
             <div className="confirm-bar-actions">
               <button
                 type="button"
                 className="btn-ghost-sm"
                 onClick={() => setConfirmReset(false)}
               >
-                Отмена
+                {t.cancel}
               </button>
               <button type="button" className="btn-danger-sm" onClick={handleConfirmReset}>
-                Сбросить
+                {t.reset}
               </button>
             </div>
           </div>
@@ -324,7 +334,7 @@ export function LessonWordsSessionView({
             }}
           >
             <IconSwap />
-            <span>{getDirectionLabel(settings.cardDirection)}</span>
+            <span>{getDirectionLabel(settings.cardDirection, lang)}</span>
           </button>
 
           {!isRuToDe && (
@@ -336,7 +346,7 @@ export function LessonWordsSessionView({
               }
             >
               <IconEye hidden={settings.hideArticleOnFront} />
-              <span>{settings.hideArticleOnFront ? 'Артикль скрыт' : 'Скрыть артикль'}</span>
+              <span>{settings.hideArticleOnFront ? t.articleHidden : t.hideArticle}</span>
             </button>
           )}
 
@@ -346,18 +356,27 @@ export function LessonWordsSessionView({
             onClick={() => setMode((m) => (m === 'study' ? 'browse' : 'study'))}
           >
             <span>
-              {mode === 'study' ? `Просмотр (${lesson.cards.length})` : 'Учить карточки'}
+              {mode === 'study'
+                ? t.browseModeChip(lesson.cards.length)
+                : t.studyCardsModeChip}
             </span>
           </button>
+
+          {lastUndo && (
+            <button type="button" className="option-pill-btn undo-pill" onClick={handleUndo}>
+              <IconReset />
+              <span>{t.undoLabel}</span>
+            </button>
+          )}
         </div>
 
         {!currentCard ? (
           <div className="victory-card victory-card-photo">
-            <SwissVictoryBanner badge={`Лекция ${lesson.id} · слова пройдены`} />
+            <SwissVictoryBanner badge={t.lessonWordsDoneBadge(lesson.id)} />
             <div className="victory-card-body">
-              <h1 className="victory-title">Карточки лекции пройдены!</h1>
+              <h1 className="victory-title">{t.lessonWordsDoneTitle}</h1>
               <p className="victory-sub">
-                В Лекции {lesson.id} отмечено как изученные: {knownCount} из {lesson.cards.length}.
+                {t.lessonWordsDoneSub(lesson.id, knownCount, lesson.cards.length)}
               </p>
               <div className="victory-actions">
                 <button
@@ -368,13 +387,13 @@ export function LessonWordsSessionView({
                     setQueueIds(shuffled);
                     setSessionInitialLen(shuffled.length);
                     setRevealed(false);
-                    setTurnId((t) => t + 1);
+                    setTurnId((v) => v + 1);
                   }}
                 >
-                  Повторить всю лекцию ещё раз
+                  {t.repeatWholeLesson}
                 </button>
                 <button type="button" className="btn-secondary" onClick={onClose}>
-                  Вернуться к списку слов
+                  {t.backToWordsList}
                 </button>
               </div>
             </div>
@@ -386,7 +405,7 @@ export function LessonWordsSessionView({
               onClick={() => triggerFlip(!revealed)}
               role="button"
               tabIndex={0}
-              aria-label={revealed ? 'Перевернуть карточку обратно' : 'Перевернуть карточку'}
+              aria-label={revealed ? t.flipCardBackAria : t.flipCardAria}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' || e.key === ' ') {
                   e.preventDefault();
@@ -402,14 +421,14 @@ export function LessonWordsSessionView({
                 <div className="study-card-top">
                   <div className="study-card-badges">
                     {(() => {
-                      const badge = getPosBadge(currentCard, settings.colorizeArticles);
+                      const cls = getPosBadgeCls(currentCard, settings.colorizeArticles);
                       if (hideArticle && !isRuToDe) {
-                        return <span className="pos-pill neutral">артикль скрыт</span>;
+                        return <span className="pos-pill neutral">{t.articleHiddenBadge}</span>;
                       }
                       if (isRuToDe) {
-                        return <span className="pos-pill neutral">переведи на DE</span>;
+                        return <span className="pos-pill neutral">{t.translateToDeBadge}</span>;
                       }
-                      return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
+                      return <span className={`pos-pill ${cls}`}>{t.posBadgeLabel(currentCard)}</span>;
                     })()}
                     {currentCard.isSwiss && (
                       <span className="swiss-mini-pill">
@@ -419,18 +438,13 @@ export function LessonWordsSessionView({
                     )}
                   </div>
 
-                  {canSpeak && !isRuToDe && (
-                    <button
-                      type="button"
-                      className="speak-icon-btn"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        speakGerman(fullGermanText);
-                      }}
-                      aria-label={`Произнести ${fullGermanText}`}
-                    >
-                      <IconSpeaker size={20} />
-                    </button>
+                  {!isRuToDe && (
+                    <SpeakButton
+                      text={fullGermanText}
+                      size={20}
+                      ariaLabel={t.pronounceLabel(fullGermanText)}
+                      stopPropagation
+                    />
                   )}
                 </div>
 
@@ -461,7 +475,7 @@ export function LessonWordsSessionView({
 
                 <div className="card-tap-hint">
                   <IconFlip size={15} />
-                  <span>Нажми, чтобы перевернуть</span>
+                  <span>{t.tapToFlip}</span>
                 </div>
               </article>
 
@@ -472,10 +486,14 @@ export function LessonWordsSessionView({
               >
                 <div className="study-card-top">
                   <div className="study-card-badges">
-                    {(() => {
-                      const badge = getPosBadge(currentCard, settings.colorizeArticles);
-                      return <span className={`pos-pill ${badge.cls}`}>{badge.label}</span>;
-                    })()}
+                    <span
+                      className={`pos-pill ${getPosBadgeCls(
+                        currentCard,
+                        settings.colorizeArticles
+                      )}`}
+                    >
+                      {t.posBadgeLabel(currentCard)}
+                    </span>
                     {currentCard.isSwiss && (
                       <span className="swiss-mini-pill">
                         <SwissFlagBadge size={13} />
@@ -484,19 +502,12 @@ export function LessonWordsSessionView({
                     )}
                   </div>
 
-                  {canSpeak && (
-                    <button
-                      type="button"
-                      className="speak-icon-btn"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        speakGerman(fullGermanText);
-                      }}
-                      aria-label={`Произнести ${fullGermanText}`}
-                    >
-                      <IconSpeaker size={20} />
-                    </button>
-                  )}
+                  <SpeakButton
+                    text={fullGermanText}
+                    size={20}
+                    ariaLabel={t.pronounceLabel(fullGermanText)}
+                    stopPropagation
+                  />
                 </div>
 
                 <div className="study-card-back-main">
@@ -526,19 +537,12 @@ export function LessonWordsSessionView({
                     </div>
                     <div className="example-ru">{currentCard.exampleRu}</div>
                   </div>
-                  {canSpeak && (
-                    <button
-                      type="button"
-                      className="speak-icon-btn"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        speakGerman(currentCard.exampleDe);
-                      }}
-                      aria-label={`Озвучить пример: ${currentCard.exampleDe}`}
-                    >
-                      <IconSpeaker size={19} />
-                    </button>
-                  )}
+                  <SpeakButton
+                    text={currentCard.exampleDe}
+                    size={19}
+                    ariaLabel={t.speakExampleAria(currentCard.exampleDe)}
+                    stopPropagation
+                  />
                 </div>
               </article>
             </div>
@@ -556,7 +560,7 @@ export function LessonWordsSessionView({
                 onClick={() => handleBrowseStep(-1)}
               >
                 <IconChevronLeft />
-                <span>Назад</span>
+                <span>{t.back}</span>
               </button>
               {!revealed ? (
                 <button
@@ -564,7 +568,7 @@ export function LessonWordsSessionView({
                   className="btn-primary"
                   onClick={() => triggerFlip(true)}
                 >
-                  Показать ответ
+                  {t.showAnswer}
                 </button>
               ) : (
                 <button
@@ -572,14 +576,14 @@ export function LessonWordsSessionView({
                   className="btn-primary"
                   onClick={() => handleBrowseStep(1)}
                 >
-                  <span>Дальше</span>
+                  <span>{t.nextShort}</span>
                   <IconChevronRight />
                 </button>
               )}
             </div>
           ) : !revealed ? (
             <button type="button" className="btn-primary" onClick={() => triggerFlip(true)}>
-              Показать ответ
+              {t.showAnswer}
             </button>
           ) : (
             <div className="lesson-word-grid-2">
@@ -588,16 +592,16 @@ export function LessonWordsSessionView({
                 className="srs-rate-btn again"
                 onClick={() => handleDecision(false)}
               >
-                <span className="srs-rate-title">Ещё раз</span>
-                <span className="srs-rate-sub">вернётся скоро</span>
+                <span className="srs-rate-title">{t.lessonAgainTitle}</span>
+                <span className="srs-rate-sub">{t.lessonAgainSub}</span>
               </button>
               <button
                 type="button"
                 className="srs-rate-btn good"
                 onClick={() => handleDecision(true)}
               >
-                <span className="srs-rate-title">Знаю</span>
-                <span className="srs-rate-sub">отметить в лекции</span>
+                <span className="srs-rate-title">{t.lessonKnowTitle}</span>
+                <span className="srs-rate-sub">{t.lessonKnowSub}</span>
               </button>
             </div>
           )}

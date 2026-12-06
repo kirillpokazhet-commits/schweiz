@@ -8,6 +8,7 @@ import './styles/main.css';
 declare global {
   interface Window {
     __applyPwaUpdate?: () => Promise<void>;
+    __pwaUpdateReady?: boolean;
   }
 }
 
@@ -15,6 +16,7 @@ if (import.meta.env.PROD) {
   const updateSW = registerSW({
     immediate: true,
     onNeedRefresh() {
+      window.__pwaUpdateReady = true;
       window.__applyPwaUpdate = () => updateSW(true);
       window.dispatchEvent(new CustomEvent('pwa:update-available'));
     },
