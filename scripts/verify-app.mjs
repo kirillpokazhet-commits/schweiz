@@ -305,13 +305,12 @@ for (const meta of index.lessons.filter((l) => l.status === 'available')) {
   assert.ok(swContent.includes(lessonRel), `Workbox sw.js must precache ${lessonRel}`);
 }
 
-const ukIndexDist = path.join(distDir, 'data/lessons/uk/index.json');
-if (fs.existsSync(path.resolve(process.cwd(), 'data/lessons/uk/index.json'))) {
-  assert.ok(fs.existsSync(ukIndexDist), 'Missing data/lessons/uk/index.json in dist/');
-  assert.ok(
-    swContent.includes('data/lessons/uk/index.json'),
-    'Workbox sw.js must precache data/lessons/uk/index.json'
-  );
+for (const locale of ['uk', 'es']) {
+  const locIndexRel = `data/lessons/${locale}/index.json`;
+  if (fs.existsSync(path.resolve(process.cwd(), locIndexRel))) {
+    assert.ok(fs.existsSync(path.join(distDir, locIndexRel)), `Missing ${locIndexRel} in dist/`);
+    assert.ok(swContent.includes(locIndexRel), `Workbox sw.js must precache ${locIndexRel}`);
+  }
 }
 
 console.log(

@@ -45,6 +45,7 @@ const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
 const UI_LANG_OPTIONS: { value: UiLang; label: string }[] = [
   { value: 'ru', label: 'Русский' },
   { value: 'uk', label: 'Українська' },
+  { value: 'es', label: 'Español' },
 ];
 
 const SPEECH_LANG_SAMPLES: Record<SpeechLangPref, string> = {
@@ -121,9 +122,10 @@ export function SettingsSheet({
     { value: 1.1, label: t.rateFast },
   ];
 
+  const langCode = settings.uiLang === 'es' ? 'ES' : settings.uiLang === 'uk' ? 'UK' : 'RU';
   const directionOptions: { value: CardDirection; label: string }[] = [
-    { value: 'de-ru', label: settings.uiLang === 'uk' ? 'DE → UK' : 'DE → RU' },
-    { value: 'ru-de', label: settings.uiLang === 'uk' ? 'UK → DE' : 'RU → DE' },
+    { value: 'de-ru', label: `DE → ${langCode}` },
+    { value: 'ru-de', label: `${langCode} → DE` },
     { value: 'mixed', label: t.dirMixed },
   ];
 

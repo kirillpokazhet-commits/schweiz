@@ -235,7 +235,7 @@ export interface LessonProgress {
   knownWordIds: string[];
 }
 
-export type UiLang = 'ru' | 'uk';
+export type UiLang = 'ru' | 'uk' | 'es';
 export type CardDirection = 'de-ru' | 'ru-de' | 'mixed';
 export type SpeechEngine = 'swiss' | 'system';
 export type SpeechLangPref = 'auto' | 'de-CH' | 'de-DE' | 'de-AT';

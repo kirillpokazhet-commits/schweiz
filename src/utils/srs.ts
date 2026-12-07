@@ -129,7 +129,13 @@ export function reviewCard(
 }
 
 export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
-  if (days <= 0) return lang === 'uk' ? 'зараз' : 'сейчас';
+  if (days <= 0) {
+    if (lang === 'es') return 'ahora';
+    return lang === 'uk' ? 'зараз' : 'сейчас';
+  }
+  if (lang === 'es') {
+    return days === 1 ? '1 día' : `${days} días`;
+  }
   const mod10 = days % 10;
   const mod100 = days % 100;
   if (mod10 === 1 && mod100 !== 11) return `${days} день`;
@@ -140,7 +146,11 @@ export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
 }
 
 export function formatIntervalShortRu(days: number, lang: UiLang = 'ru'): string {
-  if (days <= 0) return lang === 'uk' ? 'зараз' : 'сейчас';
+  if (days <= 0) {
+    if (lang === 'es') return 'ahora';
+    return lang === 'uk' ? 'зараз' : 'сейчас';
+  }
+  if (lang === 'es') return `${days} d`;
   return `${days} дн.`;
 }
 

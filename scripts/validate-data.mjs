@@ -549,34 +549,51 @@ for (const meta of available) {
   );
 }
 
-// Optional Ukrainian localization parity check (data/lessons/uk/)
-const ukDir = path.join(dataDir, 'uk');
-const ukIndexPath = path.join(ukDir, 'index.json');
-if (fs.existsSync(ukIndexPath)) {
-  const ukIndex = JSON.parse(fs.readFileSync(ukIndexPath, 'utf8'));
-  if (!Array.isArray(ukIndex.lessons) || ukIndex.lessons.length !== index.lessons.length) {
-    throw new Error('uk/index.json lesson count must match index.json');
+// Localization parity checks (data/lessons/uk/ and data/lessons/es/)
+const CYRILLIC_RE = /[А-Яа-яЁёІіЇїЄєҐґ]/;
+for (const locale of ['uk', 'es']) {
+  const locDir = path.join(dataDir, locale);
+  const locIndexPath = path.join(locDir, 'index.json');
+  if (!fs.existsSync(locIndexPath)) continue;
+
+  const locIndexRaw = fs.readFileSync(locIndexPath, 'utf8');
+  if (locale === 'es' && CYRILLIC_RE.test(locIndexRaw)) {
+    throw new Error('es/index.json contains untranslated Cyrillic characters');
+  }
+  const locIndex = JSON.parse(locIndexRaw);
+  if (!Array.isArray(locIndex.lessons) || locIndex.lessons.length !== index.lessons.length) {
+    throw new Error(`${locale}/index.json lesson count must match index.json`);
   }
   for (let i = 0; i < index.lessons.length; i++) {
     const ruMeta = index.lessons[i];
-    const ukMeta = ukIndex.lessons[i];
-    if (ukMeta.id !== ruMeta.id || ukMeta.file !== ruMeta.file || ukMeta.level !== ruMeta.level) {
-      throw new Error(`uk/index.json metadata mismatch at lesson ${ruMeta.id}`);
+    const locMeta = locIndex.lessons[i];
+    if (locMeta.id !== ruMeta.id || locMeta.file !== ruMeta.file || locMeta.level !== ruMeta.level) {
+      throw new Error(`${locale}/index.json metadata mismatch at lesson ${ruMeta.id}`);
     }
-    if (!ukMeta.titleRu?.trim() || !ukMeta.subtitleRu?.trim() || !Array.isArray(ukMeta.goalsRu) || ukMeta.goalsRu.length !== ruMeta.goalsRu.length) {
-      throw new Error(`uk/index.json incomplete text fields for lesson ${ruMeta.id}`);
+    if (
+      !locMeta.titleRu?.trim() ||
+      !locMeta.subtitleRu?.trim() ||
+      !Array.isArray(locMeta.goalsRu) ||
+      locMeta.goalsRu.length !== ruMeta.goalsRu.length
+    ) {
+      throw new Error(`${locale}/index.json incomplete text fields for lesson ${ruMeta.id}`);
     }
   }
   for (const meta of available) {
-    const ukFilePath = path.join(ukDir, meta.file);
-    if (!fs.existsSync(ukFilePath)) continue;
+    const locFilePath = path.join(locDir, meta.file);
+    if (!fs.existsSync(locFilePath)) continue;
+    const locRaw = fs.readFileSync(locFilePath, 'utf8');
+    if (locale === 'es' && CYRILLIC_RE.test(locRaw)) {
+      const badLine = locRaw.split(/\r?\n/).findIndex((l) => CYRILLIC_RE.test(l)) + 1;
+      throw new Error(`es/${meta.file} contains untranslated Cyrillic at line ${badLine}`);
+    }
     const ruLesson = JSON.parse(fs.readFileSync(path.join(dataDir, meta.file), 'utf8'));
-    const ukLesson = JSON.parse(fs.readFileSync(ukFilePath, 'utf8'));
+    const locLesson = JSON.parse(locRaw);
     const checkIds = (field) => {
       const ruIds = ruLesson[field].map((x) => x.id);
-      const ukIds = ukLesson[field].map((x) => x.id);
-      if (ruIds.length !== ukIds.length || ruIds.some((id, idx) => id !== ukIds[idx])) {
-        throw new Error(`uk/${meta.file} ${field} IDs mismatch with RU version`);
+      const locIds = locLesson[field].map((x) => x.id);
+      if (ruIds.length !== locIds.length || ruIds.some((id, idx) => id !== locIds[idx])) {
+        throw new Error(`${locale}/${meta.file} ${field} IDs mismatch with RU version`);
       }
     };
     checkIds('insights');
@@ -585,23 +602,23 @@ if (fs.existsSync(ukIndexPath)) {
     checkIds('practiceTopics');
     checkIds('practiceExercises');
     checkIds('cards');
-    for (const ins of ukLesson.insights) {
-      assertEditorialHygiene(ins.title, `uk/${meta.file} ${ins.id}.title`);
-      assertEditorialHygiene(ins.body, `uk/${meta.file} ${ins.id}.body`);
-      if (ins.tip) assertEditorialHygiene(ins.tip.text, `uk/${meta.file} ${ins.id}.tip.text`);
-      if (ins.swissNote) assertEditorialHygiene(ins.swissNote.text, `uk/${meta.file} ${ins.id}.swissNote.text`);
+    for (const ins of locLesson.insights) {
+      assertEditorialHygiene(ins.title, `${locale}/${meta.file} ${ins.id}.title`);
+      assertEditorialHygiene(ins.body, `${locale}/${meta.file} ${ins.id}.body`);
+      if (ins.tip) assertEditorialHygiene(ins.tip.text, `${locale}/${meta.file} ${ins.id}.tip.text`);
+      if (ins.swissNote) assertEditorialHygiene(ins.swissNote.text, `${locale}/${meta.file} ${ins.id}.swissNote.text`);
       for (const ex of ins.examples || []) {
         if (GERMAN_ESZETT_RE.test(ex.de)) {
-          throw new Error(`Swiss orthography violation (ß) in uk/${meta.file} ${ins.id} example "${ex.de}"`);
+          throw new Error(`Swiss orthography violation (ß) in ${locale}/${meta.file} ${ins.id} example "${ex.de}"`);
         }
       }
     }
-    for (const card of ukLesson.cards) {
+    for (const card of locLesson.cards) {
       if (JSON.stringify(card).includes('ß')) {
-        throw new Error(`Swiss orthography violation (ß) in uk/${meta.file} card ${card.id}`);
+        throw new Error(`Swiss orthography violation (ß) in ${locale}/${meta.file} card ${card.id}`);
       }
     }
   }
-  const ukCount = available.filter((m) => fs.existsSync(path.join(ukDir, m.file))).length;
-  console.log(`✓ Validated uk/ localization parity: index.json + ${ukCount}/${available.length} lessons.`);
+  const locCount = available.filter((m) => fs.existsSync(path.join(locDir, m.file))).length;
+  console.log(`✓ Validated ${locale}/ localization parity: index.json + ${locCount}/${available.length} lessons.`);
 }

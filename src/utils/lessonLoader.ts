@@ -22,7 +22,9 @@ export function clearLoaderCaches(): void {
 }
 
 function langBasePath(lang: UiLang): string {
-  return lang === 'uk' ? './data/lessons/uk' : './data/lessons';
+  if (lang === 'uk') return './data/lessons/uk';
+  if (lang === 'es') return './data/lessons/es';
+  return './data/lessons';
 }
 
 export async function fetchLessonsIndex(lang: UiLang = 'ru'): Promise<LessonsIndex> {
