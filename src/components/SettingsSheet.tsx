@@ -42,10 +42,10 @@ interface SettingsSheetProps {
 
 const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
 
-const UI_LANG_OPTIONS: { value: UiLang; label: string }[] = [
-  { value: 'ru', label: 'Русский' },
-  { value: 'uk', label: 'Українська' },
-  { value: 'es', label: 'Español' },
+const UI_LANG_OPTIONS: { value: UiLang; label: string; spanishLabel: string }[] = [
+  { value: 'ru', label: 'Русский', spanishLabel: 'Ruso' },
+  { value: 'uk', label: 'Українська', spanishLabel: 'Ucraniano' },
+  { value: 'es', label: 'Español', spanishLabel: 'Español' },
 ];
 
 const SPEECH_LANG_SAMPLES: Record<SpeechLangPref, string> = {
@@ -195,7 +195,7 @@ export function SettingsSheet({
           try {
             await navigator.share({
               files: [shareFile],
-              title: 'Schritte Plus A1 Backup',
+              title: settings.uiLang === 'es' ? 'Copia de seguridad de Schritte Plus A1' : 'Schritte Plus A1 Backup',
             });
             onMarkBackupSaved();
             setBackupMsg({ kind: 'ok', text: t.msgBackupSaved });
@@ -250,7 +250,7 @@ export function SettingsSheet({
       setPendingImportText(null);
       setBackupMsg({
         kind: 'err',
-        text: err instanceof Error ? err.message : t.msgRestoreErr,
+        text: settings.uiLang !== 'es' && err instanceof Error ? err.message : t.msgRestoreErr,
       });
     }
   };
@@ -341,7 +341,7 @@ export function SettingsSheet({
                   }`}
                   onClick={() => onUpdateSettings({ uiLang: opt.value })}
                 >
-                  {opt.label}
+                  {settings.uiLang === 'es' ? opt.spanishLabel : opt.label}
                 </button>
               ))}
             </div>

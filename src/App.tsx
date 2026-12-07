@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { GlobalShell } from './components/GlobalShell';
 import { HomeView } from './components/HomeView';
 import { LessonView } from './components/LessonView';
@@ -70,11 +70,13 @@ import {
 export function App() {
   const [route, setRoute] = useState<AppRoute>(() => parseHashRoute());
   const [index, setIndex] = useState<LessonsIndex | null>(null);
+  const [dataLang, setDataLang] = useState<AppSettings['uiLang']>();
+  const loadSequence = useRef(0);
   const [availableLessons, setAvailableLessons] = useState<Record<number, LessonData>>({});
   const [failedLessonIds, setFailedLessonIds] = useState<number[]>([]);
   const [storage, setStorage] = useState<AppStorageState>(() => loadStorageState());
   const [storageError, setStorageError] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<{ lang: AppSettings['uiLang']; text: string } | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [streakOpen, setStreakOpen] = useState(false);
   const [pwaUpdateReady, setPwaUpdateReady] = useState(() => Boolean(window.__pwaUpdateReady));
@@ -88,12 +90,14 @@ export function App() {
   }, [uiLang]);
 
   const loadData = useCallback(async (forceRefresh = false) => {
+    const sequence = ++loadSequence.current;
     if (forceRefresh) clearLoaderCaches();
     setError(null);
     const lang = storage.settings.uiLang;
     try {
       const idx = await fetchLessonsIndex(lang);
       const { loaded, failedIds } = await fetchAllAvailableLessons(idx, lang);
+      if (sequence !== loadSequence.current) return;
       if (loaded.length === 0) {
         throw new Error(UI_STRINGS[lang].loadErrorNoLessons);
       }
@@ -102,12 +106,15 @@ export function App() {
         map[lesson.id] = lesson;
       }
       setIndex(idx);
+      setDataLang(lang);
       setAvailableLessons(map);
       setFailedLessonIds(failedIds);
     } catch (err) {
-      setError(
-        err instanceof Error ? err.message : UI_STRINGS[lang].loadErrorFallback
-      );
+      if (sequence !== loadSequence.current) return;
+      const text = lang === 'es'
+        ? UI_STRINGS.es.loadErrorNoLessons
+        : err instanceof Error ? err.message : UI_STRINGS[lang].loadErrorFallback;
+      setError({ lang, text });
     }
   }, [storage.settings.uiLang]);
 
@@ -317,13 +324,13 @@ export function App() {
     }
   };
 
-  if (error) {
+  if (error && error.lang === uiLang) {
     return (
       <UiLangContext.Provider value={uiLang}>
         <div className="app-shell">
           <main className="main-scroll">
             <div className="error-panel">
-              <strong>{t.loadErrorTitle}</strong> {error}
+              <strong>{t.loadErrorTitle}</strong> {error.text}
               <div style={{ marginTop: 16 }}>
                 <button type="button" className="btn-primary" onClick={() => void loadData(true)}>
                   {t.retry}
@@ -336,7 +343,7 @@ export function App() {
     );
   }
 
-  if (!index || !activeLesson) {
+  if (!index || !activeLesson || (uiLang === 'es' && dataLang !== 'es')) {
     return (
       <UiLangContext.Provider value={uiLang}>
         <div className="app-shell">

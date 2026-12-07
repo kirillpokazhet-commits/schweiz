@@ -303,6 +303,9 @@ for (const meta of index.lessons.filter((l) => l.status === 'available')) {
   const lessonRel = `data/lessons/${meta.file}`;
   assert.ok(fs.existsSync(path.join(distDir, lessonRel)), `Missing ${lessonRel} in dist/`);
   assert.ok(swContent.includes(lessonRel), `Workbox sw.js must precache ${lessonRel}`);
+  const spanishRel = `data/lessons/es/${meta.file}`;
+  assert.ok(fs.existsSync(path.join(distDir, spanishRel)), `Missing ${spanishRel} in dist/`);
+  assert.ok(uniquePrecacheUrls.has(spanishRel), `Workbox sw.js must precache ${spanishRel}`);
 }
 
 for (const locale of ['uk', 'es']) {

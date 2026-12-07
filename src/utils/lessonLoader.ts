@@ -32,10 +32,11 @@ export async function fetchLessonsIndex(lang: UiLang = 'ru'): Promise<LessonsInd
   if (cached) return cached;
 
   let res = await fetch(`${langBasePath(lang)}/index.json`);
-  if (!res.ok && lang !== 'ru') {
+  if (!res.ok && lang === 'uk') {
     res = await fetch('./data/lessons/index.json');
   }
   if (!res.ok) {
+    if (lang === 'es') throw new Error(`No se pudo cargar el catálogo de lecciones (${res.status}).`);
     throw new Error(`Не удалось загрузить каталог лекций (${res.status})`);
   }
   const data = (await res.json()) as LessonsIndex;
@@ -54,10 +55,11 @@ export async function fetchLessonData(
   const padded = String(meta.id).padStart(2, '0');
   const targetFile = meta.file ?? `lesson-${padded}.json`;
   let res = await fetch(`${langBasePath(lang)}/${targetFile}`);
-  if (!res.ok && lang !== 'ru') {
+  if (!res.ok && lang === 'uk') {
     res = await fetch(`./data/lessons/${targetFile}`);
   }
   if (!res.ok) {
+    if (lang === 'es') throw new Error(`No se pudo cargar la lección ${meta.id} (${res.status}).`);
     throw new Error(`Не удалось загрузить лекцию ${meta.id} (${res.status})`);
   }
   const payload = (await res.json()) as LessonPayload;
