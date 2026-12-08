@@ -12,8 +12,8 @@
           "title": "Preguntar «¿Qué tal?» (du vs Sie)",
           "badge": "Diálogo",
           "lines": [
-            "De «tú»: **Wie geht es dir?** / **Wie geht's?** → vuelta: **Und dir?**\n¿Cómo estás? — ¿Y tú?",
-            "De «usted»: **Wie geht es Ihnen?** / **Wie geht's?** → vuelta: **Und Ihnen?**\n¿Cómo está usted? — ¿Y usted?"
+            "**De «tú»**: **Wie geht es dir?** / **Wie geht's?** → para devolverla: **Und dir?**\n¿Cómo estás? — ¿Y tú?",
+            "**De «usted»**: **Wie geht es Ihnen?** / **Wie geht's?** → para devolverla: **Und Ihnen?**\n¿Cómo está usted? — ¿Y usted?"
           ]
         }
       ],
@@ -70,7 +70,7 @@
       "variant": "rule",
       "badge": "Familia",
       "title": "Miembros de la familia y palabras solo en plural",
-      "body": "Los nombres de parientes se aprenden bien por parejas (`der` y `die`). Recuerda aparte tres palabras colectivas sin singular que van siempre con `die` (**Plural**): `die Eltern`, `die Grosseltern`, `die Geschwister`.",
+      "body": "Conviene aprender los nombres de familiares en parejas (`der` y `die`). Recuerda aparte tres palabras colectivas sin singular que van siempre con `die` (**Plural**): `die Eltern`, `die Grosseltern`, `die Geschwister`.",
       "table": {
         "caption": "Vocabulario de la familia",
         "headers": [
@@ -92,7 +92,7 @@
           [
             "der Sohn\n*hijo*",
             "die Tochter\n*hija*",
-            "**die Kinder**\n*(das Kind — niño/a)*"
+            "**die Kinder**\n*(das Kind — niño o niña)*"
           ],
           [
             "der Mann / Ehemann\n*marido*",
@@ -113,7 +113,7 @@
       },
       "swissNote": {
         "title": "Abuela y abuelo en Suiza",
-        "text": "En el alemán estándar de Suiza se dice **Grossmutter** y **Grossvater**, y en el dialecto de Zúrich — **Grosi** y **Grosspapi**."
+        "text": "En el alemán estándar de Suiza se dice **Grossmutter** y **Grossvater**, y en el dialecto de Zúrich, **Grosi** y **Grosspapi**."
       },
       "examples": [
         {
@@ -213,7 +213,7 @@
       },
       "tip": {
         "title": "Por qué Ihr lleva mayúscula",
-        "text": "El formal **Ihr / Ihre** («su / sus» de usted) lleva siempre mayúscula inicial incluso en medio de la frase para distinguirse de `ihr` («vosotros») e `ihr` («su» de ella)."
+        "text": "El formal **Ihr / Ihre** («su / sus» de usted) lleva siempre mayúscula inicial incluso en medio de la frase para distinguirse de `ihr` («ustedes» informal) e `ihr` («su» de ella)."
       },
       "examples": [
         {
@@ -312,7 +312,7 @@
       "variant": "rule",
       "badge": "Pronombres · las 6 personas",
       "title": "Pronombres personales: er, sie, wir, ihr, sie / Sie",
-      "body": "Para hablar de la familia, amigos o colegas necesitas todos los pronombres personales (*Personalpronomen*). En alemán hay dos formas para plural «vosotros/ustedes»: `ihr` (amigos, niños) y `Sie` (formal, a una o varias personas).",
+      "body": "Para hablar de la familia, amigos o colegas necesitas todos los pronombres personales (*Personalpronomen*). En alemán hay dos formas para «ustedes»: `ihr` (informal: amigos, familia, niños) y `Sie` (formal, a una o varias personas).",
       "table": {
         "caption": "Todos los pronombres personales",
         "headers": [
@@ -322,7 +322,7 @@
         "rows": [
           [
             "**ich** / **du**",
-            "yo / tú — *Ich bin Lara. Wer bist du?*"
+            "yo / tú — *Ich bin Lara. Wer bist du?* (Soy Lara. ¿Quién eres?)"
           ],
           [
             "**er**",
@@ -338,11 +338,11 @@
           ],
           [
             "**ihr**",
-            "vosotros (amigos, niños) — *Wer seid ihr? Woher kommt ihr?*"
+            "ustedes (informal: amigos, niños) — *Wer seid ihr? Woher kommt ihr?* (¿Quiénes son? ¿De dónde son?)"
           ],
           [
             "**sie** *(Pl.)*",
-            "ellos/ellas — *Lara und Tim → **Sie** wohnen in Zürich.*"
+            "ellos, ellas — *Lara und Tim → **Sie** wohnen in Zürich.* (Viven en Zúrich.)"
           ],
           [
             "**Sie**",
@@ -352,7 +352,7 @@
       },
       "tip": {
         "title": "Cómo distinguir los tres «sie»",
-        "text": "Fíjate en la terminación del verbo y la mayúscula:\n• **sie** (ella) → verbo en `-t` o `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (ellos/as) → verbo en `-en` o `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (usted/es) → siempre con mayúscula incluso en medio de la frase (*Woher kommen **Sie**?*)"
+        "text": "Fíjate en la terminación del verbo y la mayúscula:\n• **sie** (ella) → verbo en `-t` o `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.* — Vive en Francia. Tiene 20 años.)\n• **sie** (ellos, ellas) → verbo en `-en` o `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.* — Viven en Lucerna. Están divorciados.)\n• **Sie** (usted, ustedes) → siempre con mayúscula incluso en medio de la frase (*Woher kommen **Sie**?* — ¿De dónde es usted?)"
       },
       "examples": [
         {
@@ -361,7 +361,7 @@
         },
         {
           "de": "Hallo, wer seid ihr? — Wir sind Merima und Anisa.",
-          "ru": "Hola, ¿quiénes sois? — Somos Merima y Anisa."
+          "ru": "Hola, ¿quiénes son ustedes? — Somos Merima y Anisa."
         },
         {
           "de": "Das ist meine Familie. Sie ist international.",
@@ -376,7 +376,7 @@
       "title": "Verbos regulares y dos particularidades: heissen y sprechen",
       "body": "Los verbos regulares (`leben`, `wohnen`, `lernen`, `kommen`) siguen el mismo patrón en las seis personas: raíz sin `-en` + `-e, -st, -t, -en, -t, -en`. `heissen` y `sprechen` tienen una particularidad cada uno.",
       "table": {
-        "caption": "Conjugación de leben, heissen, sprechen (Präsens)",
+        "caption": "Conjugación en presente (Präsens) de leben, heissen y sprechen",
         "headers": [
           "Quién",
           "leben\n*vivir*",
@@ -424,7 +424,7 @@
       },
       "tip": {
         "title": "Tres detalles y la preposición in",
-        "text": "• **heissen**: la raíz ya acaba en `ss`, así que con `du` solo añade `-t` (**du heisst**, no *heissst*).\n• **sprechen**: el cambio `e → i` ocurre solo en `du` y `er/sie` (`du sprichst`, `er spricht`); en `ihr` vuelve `e` — **ihr sprecht**.\n• **leben / wohnen + in**: ciudades y casi todos los países van sin artículo (*in Bern*, *in Polen*), pero Suiza siempre lleva artículo (*in der Schweiz*)."
+        "text": "• **heissen**: la raíz ya acaba en `ss`, así que con `du` solo añade `-t` (**du heisst**, no *heissst*).\n• **sprechen**: el cambio `e → i` ocurre solo en `du` y `er/sie` (`du sprichst`, `er spricht`); en `ihr` vuelve la `e`: **ihr sprecht**.\n• **leben / wohnen + in**: ciudades y casi todos los países van sin artículo (*in Bern*, *in Polen*), pero Suiza siempre lleva artículo (*in der Schweiz*)."
       },
       "examples": [
         {
@@ -433,7 +433,7 @@
         },
         {
           "de": "Ihr sprecht gut Deutsch! — Danke, wir lernen zusammen.",
-          "ru": "¡Habláis bien alemán! — Gracias, estudiamos juntos."
+          "ru": "¡Hablan bien alemán! — Gracias, estudiamos juntos."
         }
       ]
     },
@@ -494,7 +494,7 @@
         },
         {
           "de": "Seid ihr verheiratet? Habt ihr Kinder? — Ja, wir haben ein Kind.",
-          "ru": "¿Estáis casados? ¿Tenéis hijos? — Sí, tenemos un hijo."
+          "ru": "¿Están casados? ¿Tienen hijos? — Sí, tenemos un hijo."
         }
       ]
     },
@@ -563,8 +563,8 @@
       "id": "ins-02-4b",
       "variant": "rule",
       "badge": "Preguntas de formulario",
-      "title": "Entrevista: W-Fragen y preguntas de «sí / no»",
-      "body": "En una entrevista de datos personales se alternan preguntas con palabra interrogativa (`Wo`, `Wie` — verbo en 2.º lugar) y preguntas de «sí / no» (el verbo pasa al 1.er lugar).",
+      "title": "Entrevista: W-Fragen y preguntas cerradas (sí/no)",
+      "body": "En una entrevista de datos personales se alternan preguntas con palabra interrogativa (`Wo`, `Wie` — verbo en 2.º lugar) y preguntas cerradas (sí/no) (el verbo pasa al 1.er lugar).",
       "table": {
         "caption": "Orden de palabras en la entrevista",
         "headers": [
@@ -584,7 +584,7 @@
             "Sí / no",
             "**Sind**",
             "Sie",
-            "verheiratet? *(¿Está casado/a?)*"
+            "verheiratet? *(¿Está casado?)*"
           ],
           [
             "Sí / no",
@@ -605,19 +605,19 @@
           "title": "Respuestas naturales en la entrevista",
           "badge": "Ja / Nein",
           "lines": [
-            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\n¿Está casado/a? — Sí, estoy casado/a. / No, soy soltero/a.",
+            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\n¿Está casado? — Sí, estoy casado. / No, soy soltero.",
             "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\n¿Tiene hijos? — Sí, dos. / No, no tengo hijos."
           ]
         }
       ],
       "tip": {
-        "title": "Entonación de preguntas de «sí / no»",
-        "text": "En preguntas sin palabra W la voz sube siempre al final: *Sind Sie verheiratet? · Haben Sie Kinder?*"
+        "title": "Entonación de preguntas cerradas (sí/no)",
+        "text": "En las preguntas cerradas (sin palabra interrogativa) la voz sube siempre al final: *Sind Sie verheiratet? · Haben Sie Kinder?*"
       },
       "examples": [
         {
           "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
-          "ru": "¿Está casado/a? — No, estoy divorciado/a."
+          "ru": "¿Está casado? — No, estoy divorciado."
         },
         {
           "de": "Haben Sie Kinder? — Ja, ich habe drei Kinder.",
@@ -656,7 +656,7 @@
           ],
           [
             "**der Familienstand**",
-            "estado civil:\n**ledig** (soltero/a)\n**verheiratet** (casado/a)\n**geschieden** (divorciado/a)\n**verwitwet** (viudo/a)"
+            "estado civil:\n**ledig** (soltero)\n**verheiratet** (casado)\n**geschieden** (divorciado)\n**verwitwet** (viudo)"
           ],
           [
             "**das Alter**",
@@ -768,7 +768,7 @@
         {
           "title": "Formulario de biblioteca (Gemeindebibliothek)",
           "badge": "Inscripción infantil",
-          "subtitle": "Con carné escolar (Schülerausweis)",
+          "subtitle": "Con carnet escolar (Schülerausweis)",
           "lines": [
             "**das Geburtsdatum** — fecha de nacimiento · **die Nationalität** — nacionalidad · **das Datum** — fecha",
             "**weiblich** (femenino) / **männlich** (masculino) · **die Unterschrift** — firma",
@@ -779,7 +779,7 @@
       ],
       "swissNote": {
         "title": "Biblioteca y escuela en Suiza",
-        "text": "• **die Gemeindebibliothek** — biblioteca municipal, presente en casi todos los municipios suizos (*Gemeinde*).\n• **die Primarschule** — escuela primaria en Suiza (en el carné escolar `Schülerausweis` figuran la clase y la escuela)."
+        "text": "• **die Gemeindebibliothek** — biblioteca municipal, presente en casi todos los municipios suizos (*Gemeinde*).\n• **die Primarschule** — escuela primaria en Suiza (en el carnet escolar `Schülerausweis` figuran la clase y la escuela)."
       },
       "examples": [
         {
@@ -797,7 +797,7 @@
       "variant": "tip",
       "badge": "Resumen · Revisión",
       "title": "Cinco errores frecuentes antes del test",
-      "body": "Comprobación rápida de los cinco puntos donde más se falla en esta lección.",
+      "body": "Repaso rápido de los cinco puntos donde más se suele fallar.",
       "table": {
         "caption": "Error frecuente y forma correcta",
         "headers": [
@@ -811,7 +811,7 @@
           ],
           [
             "Sie leben (para una mujer)",
-            "**Sie lebt** (ella — `-t`) vs **Sie leben** (ellos/as — `-en`) vs **Sie leben** (usted/es — mayúscula)"
+            "**Sie lebt** (ella — `-t`) vs **Sie leben** (ellos, ellas — `-en`) vs **Sie leben** (usted, ustedes — mayúscula)"
           ],
           [
             "ihr spricht / ihr seind / du habst",
@@ -838,7 +838,7 @@
         },
         {
           "de": "Seid ihr verheiratet? Habt ihr Kinder? — Nein, ich bin ledig und habe keine Kinder.",
-          "ru": "¿Estáis casados? ¿Tenéis hijos? — No, soy soltera y no tengo hijos."
+          "ru": "¿Están casados? ¿Tienen hijos? — No, soy soltera y no tengo hijos."
         }
       ]
     }
@@ -853,7 +853,7 @@
       },
       {
         "de": "Wie geht es dir? — Gut, danke. Und dir? — Es geht.",
-        "ru": "¿Qué tal estás? — Bien, gracias. ¿Y tú? — Tirando."
+        "ru": "¿Qué tal estás? — Bien, gracias. ¿Y tú? — Más o menos."
       },
       {
         "de": "Das ist mein Bruder und das ist meine Schwester.",
@@ -869,7 +869,7 @@
       },
       {
         "de": "Hallo, wer seid ihr? Woher kommt ihr? — Wir kommen aus Bosnien.",
-        "ru": "Hola, ¿quiénes sois? ¿De dónde sois? — Somos de Bosnia."
+        "ru": "Hola, ¿quiénes son? ¿De dónde son? — Somos de Bosnia."
       },
       {
         "de": "Wo sind Sie geboren? — In Madrid. Jetzt wohne ich in Basel.",
@@ -877,7 +877,7 @@
       },
       {
         "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
-        "ru": "¿Está usted casado/a? — No, estoy divorciado/a."
+        "ru": "¿Está usted casado? — No, estoy divorciado."
       },
       {
         "de": "Haben Sie Kinder? — Ja, zwei. Sie sind acht und fünf Jahre alt.",
@@ -1008,7 +1008,7 @@
       "id": "step-4",
       "order": 4,
       "badge": "Paso 4",
-      "title": "Números 0–20, preguntas de sí / no y formulario",
+      "title": "Números 0–20, preguntas cerradas (sí/no) y formulario",
       "subtitle": "Contar hasta 20, verbo en 1.ª posición, estado civil y dirección",
       "minutes": 7,
       "items": [
@@ -1125,7 +1125,7 @@
         "Ich komme aus Bern."
       ],
       "correctIndex": 0,
-      "explanationRu": "Con el trato formal de «usted», la pregunta de vuelta es **Und Ihnen?**"
+      "explanationRu": "Con el trato formal de «usted», la pregunta para devolver el saludo es **Und Ihnen?**"
     },
     {
       "id": "l02-s1-02",
@@ -1144,7 +1144,7 @@
         },
         {
           "left": "Es geht.",
-          "right": "Tirando, regular."
+          "right": "Más o menos, regular."
         },
         {
           "left": "Ach, nicht so gut.",
@@ -1180,7 +1180,7 @@
     {
       "id": "l02-s1-04",
       "stepId": "step-1",
-      "topic": "Lección 1 · Familia en plural",
+      "topic": "Paso 1 · Familia en plural",
       "type": "choice",
       "promptRu": "¿Qué artículo lleva siempre la palabra «abuelos»?",
       "options": [
@@ -1213,7 +1213,7 @@
       "stepId": "step-2",
       "topic": "Paso 2 · Das ist vs Das sind",
       "type": "cloze",
-      "promptRu": "Completa con las formas adecuadas del verbo y del posesivo:",
+      "promptRu": "Completa con la forma adecuada del verbo sein (ist o sind):",
       "parts": [
         "Das ",
         " mein Sohn Lukas, und das ",
@@ -1237,7 +1237,7 @@
       "stepId": "step-2",
       "topic": "Paso 2 · Cambio Ihr ↔ mein",
       "type": "dialogue",
-      "situationRu": "Le enseñas a un compañero la foto de tu nieta Lili",
+      "situationRu": "Le muestras a un compañero la foto de tu nieta Lili",
       "speakerName": "Compañero",
       "speakerLineDe": "Wer ist das? Ihre Tochter?",
       "speakerLineRu": "¿Quién es? ¿Su hija?",
@@ -1292,7 +1292,7 @@
       "stepId": "step-3",
       "topic": "Paso 3 · Los tres valores de sie",
       "type": "choice",
-      "promptRu": "Hablamos de Amir y Maja (ellos dos). ¿Qué forma verbal corresponde?",
+      "promptRu": "Hablamos de Amir y Maya (ellos dos). ¿Qué forma verbal corresponde?",
       "contextDe": "Das sind Amir und Maya. Sie ___ in der Schweiz.",
       "options": [
         "lebt",
@@ -1332,7 +1332,7 @@
       "stepId": "step-3",
       "topic": "Paso 3 · Formas de ihr",
       "type": "choice",
-      "promptRu": "Hablas con dos nuevos conocidos tratándolos de «vosotros» (ihr). ¿Qué par de verbos es correcto?",
+      "promptRu": "Hablas con dos nuevos conocidos en trato informal plural (ihr). ¿Qué par de verbos es correcto?",
       "contextDe": "Hallo, wer ___ ihr? Woher ___ ihr?",
       "options": [
         "sind / kommen",
@@ -1341,7 +1341,7 @@
         "ist / kommt"
       ],
       "correctIndex": 1,
-      "explanationRu": "Con `ihr` (vosotros): de `sein` es **seid** y de `kommen` es **kommt**."
+      "explanationRu": "Con `ihr` (ustedes informal): de `sein` es **seid** y de `kommen` es **kommt**."
     },
     {
       "id": "l02-s3-04",
@@ -1427,8 +1427,8 @@
         "geschieden",
         "Haben"
       ],
-      "translationRu": "¿Está usted casado/a? — No, estoy divorciado/a. — ¿Tiene usted hijos? — Sí, dos.",
-      "explanationRu": "En las preguntas de sí / no el verbo pasa a la 1.ª posición: **Sind Sie…?**, **Haben Sie…?**"
+      "translationRu": "¿Está usted casado? — No, estoy divorciado. — ¿Tiene usted hijos? — Sí, dos.",
+      "explanationRu": "En las preguntas cerradas (sí/no) el verbo pasa a la 1.ª posición: **Sind Sie…?**, **Haben Sie…?**"
     },
     {
       "id": "l02-s4-04",
@@ -1556,7 +1556,7 @@
         "spricht",
         "seid"
       ],
-      "translationRu": "Somos de Rusia. Mascha también habla bien inglés. ¿Y vosotros estáis casados?",
+      "translationRu": "Somos de Rusia. Mascha también habla bien inglés. ¿Y ustedes están casados?",
       "explanationRu": "`wir kommen`, `Mascha (sie) spricht`, `ihr seid`."
     },
     {
@@ -1607,7 +1607,7 @@
       "topic": "Resumen · Pregunta a amigos",
       "type": "builder",
       "promptRu": "Ordena la pregunta a unos amigos (ihr) sobre si tienen hijos:",
-      "translationRu": "¿Y vosotros? ¿Tenéis hijos?",
+      "translationRu": "¿Y ustedes? ¿Tienen hijos?",
       "correctTokens": [
         "Und",
         "ihr",
@@ -1619,7 +1619,7 @@
         "Haben",
         "Seid"
       ],
-      "explanationRu": "La forma de `haben` para `ihr` es **habt**, y en una pregunta de sí / no va en 1.ª posición."
+      "explanationRu": "La forma de `haben` para `ihr` es **habt**, y en una pregunta cerrada (sí/no) va en 1.ª posición."
     }
   ],
   "practiceTopics": [
@@ -1684,7 +1684,7 @@
         "dir",
         "Es geht"
       ],
-      "translationRu": "Hola, Tanja. ¿Qué tal? — ¡Genial! ¿Y tú? — Tirando.",
+      "translationRu": "Hola, Tanja. ¿Qué tal? — ¡Genial! ¿Y tú? — Más o menos.",
       "explanationRu": "De «tú» siempre se usa `Wie geht es dir?` y de vuelta `Und dir?`"
     },
     {
@@ -1875,7 +1875,7 @@
         "Enkel und Enkelin"
       ],
       "correctIndex": 0,
-      "explanationRu": "En el estándar suizo se dice `Grossmutter` y `Grossvater`, y en dialecto de Zúrich — **Grosi** y **Grosspapi**."
+      "explanationRu": "En el estándar suizo se dice `Grossmutter` y `Grossvater`, y en dialecto de Zúrich, **Grosi** y **Grosspapi**."
     },
     {
       "id": "l02-p-11",
@@ -1898,7 +1898,7 @@
       "id": "l02-p-12",
       "stepId": "step-3",
       "practiceTopicId": "pt-02-b",
-      "topic": "C · ihr (vosotros)",
+      "topic": "C · ihr (ustedes informal)",
       "type": "choice",
       "promptRu": "Elige la forma verbal correcta para «ihr»:",
       "contextDe": "Ihr ___ in Vaduz.",
@@ -1909,7 +1909,7 @@
         "wohne"
       ],
       "correctIndex": 2,
-      "explanationRu": "Con `ihr` (vosotros) los verbos terminan en `-t`: **ihr wohnt**."
+      "explanationRu": "Con `ihr` (ustedes informal) los verbos terminan en `-t`: **ihr wohnt**."
     },
     {
       "id": "l02-p-13",
@@ -2056,10 +2056,10 @@
       "practiceTopicId": "pt-02-b",
       "topic": "C · Diálogo en el trabajo",
       "type": "dialogue",
-      "situationRu": "En tu primer día de trabajo os preguntan a ti y a tu amiga de «vosotras» (ihr)",
+      "situationRu": "En tu primer día de trabajo les preguntan a ti y a tu amiga en trato informal plural (ihr)",
       "speakerName": "Anna",
       "speakerLineDe": "Hallo! Wie heisst ihr und woher kommt ihr?",
-      "speakerLineRu": "¡Hola! ¿Cómo os llamáis y de dónde sois?",
+      "speakerLineRu": "¡Hola! ¿Cómo se llaman y de dónde son?",
       "options": [
         "Wir sind Merima und Anisa. Wir kommen aus Bosnien.",
         "Wir seid Merima und Anisa. Wir kommt aus Bosnien.",
@@ -2161,7 +2161,7 @@
       "practiceTopicId": "pt-02-c",
       "topic": "D · Verbo haben (ihr / wir)",
       "type": "cloze",
-      "promptRu": "Completa el diálogo breve sobre los hijos (tratando de «vosotros»):",
+      "promptRu": "Completa el diálogo breve sobre los hijos (trato informal plural, ihr):",
       "parts": [
         "Und ihr? ",
         " ihr Kinder? — Ja, wir ",
@@ -2177,8 +2177,8 @@
         "Habt",
         "haben"
       ],
-      "translationRu": "¿Y vosotros? ¿Tenéis hijos? — Sí, tenemos un hijo.",
-      "explanationRu": "Con `ihr` se conserva la `b` — **ihr habt**; con `wir` — **wir haben**."
+      "translationRu": "¿Y ustedes? ¿Tienen hijos? — Sí, tenemos un hijo.",
+      "explanationRu": "Con `ihr` se conserva la `b` (**ihr habt**); con `wir` es **wir haben**."
     },
     {
       "id": "l02-p-25",
@@ -2190,19 +2190,19 @@
       "pairs": [
         {
           "left": "ledig",
-          "right": "soltero/a"
+          "right": "soltero"
         },
         {
           "left": "verheiratet",
-          "right": "casado/a"
+          "right": "casado"
         },
         {
           "left": "geschieden",
-          "right": "divorciado/a"
+          "right": "divorciado"
         },
         {
           "left": "verwitwet",
-          "right": "viudo/a"
+          "right": "viudo"
         }
       ],
       "explanationRu": "Los cuatro estados civiles básicos en la casilla `Familienstand`."
@@ -2232,7 +2232,7 @@
           "right": "052 181 78 13."
         }
       ],
-      "explanationRu": "Preguntas y respuestas habituales al matricularse en un curso o rellenar un formulario."
+      "explanationRu": "Preguntas y respuestas habituales al inscribirse en un curso o completar un formulario."
     },
     {
       "id": "l02-p-27",
@@ -2280,7 +2280,7 @@
       "practiceTopicId": "pt-02-c",
       "topic": "D · Casillas del formulario",
       "type": "choice",
-      "promptRu": "En el formulario pone «Geburtsort: Lissabon. Wohnort: 7000 Chur». ¿Dónde vive Manuel ahora?",
+      "promptRu": "En el formulario dice «Geburtsort: Lissabon. Wohnort: 7000 Chur». ¿Dónde vive Manuel ahora?",
       "options": [
         "In Chur",
         "In Lissabon",
@@ -2451,7 +2451,7 @@
       "practiceTopicId": "pt-02-d",
       "topic": "E · Escuela suiza",
       "type": "choice",
-      "promptRu": "En el carné escolar de Martha pone «Primarschule Buchholz». ¿Qué es una «Primarschule» en Suiza?",
+      "promptRu": "En el carnet escolar de Martha dice «Primarschule Buchholz». ¿Qué es una «Primarschule» en Suiza?",
       "options": [
         "escuela primaria",
         "universidad",
@@ -2661,7 +2661,7 @@
       "practiceTopicId": "pt-02-test",
       "topic": "Resumen · Conjugación (Dascha y Mascha)",
       "type": "choice",
-      "promptRu": "Elige el trío correcto de formas verbales:",
+      "promptRu": "Elige las cuatro formas verbales correctas:",
       "contextDe": "Ich ___ ledig und ___ keine Kinder. Mascha ___ verheiratet und ___ eine Tochter.",
       "options": [
         "bin / habe / ist / hat",
@@ -2694,7 +2694,7 @@
         "dir",
         "Ihnen"
       ],
-      "translationRu": "Hola, Sara. ¿Qué tal? — Gracias, bien. ¿Y tú? — Buenas tardes, señor Mbuta. ¿Y usted?",
+      "translationRu": "Hola, Sarah. ¿Qué tal? — Gracias, bien. ¿Y tú? — Buenas tardes, señor Mbuta. ¿Y usted?",
       "explanationRu": "Con `Wie geht es …?` siempre va `dir` (de «tú») e `Ihnen` (de «usted»), nunca `du / Sie`."
     },
     {
@@ -2741,7 +2741,7 @@
       "practiceTopicId": "pt-02-test",
       "topic": "Resumen · Diálogo en clase",
       "type": "dialogue",
-      "situationRu": "En clase hablas con un compañero sobre tu familia tratándoos de «tú»",
+      "situationRu": "En clase hablas con un compañero sobre tu familia de «tú»",
       "speakerName": "Matteo",
       "speakerLineDe": "Ich habe zwei Geschwister. Hast du auch Geschwister?",
       "speakerLineRu": "Yo tengo un hermano y una hermana. ¿Tú también tienes hermanos?",
@@ -2934,9 +2934,9 @@
       "article": null,
       "word": "Es geht",
       "partOfSpeech": "phrase",
-      "translationRu": "tirando, regular",
+      "translationRu": "más o menos, regular",
       "exampleDe": "Wie geht es dir? — Es geht.",
-      "exampleRu": "¿Qué tal estás? — Tirando."
+      "exampleRu": "¿Cómo estás? — Más o menos."
     },
     {
       "id": "l02-super",
@@ -3192,9 +3192,9 @@
       "article": null,
       "word": "geschieden",
       "partOfSpeech": "adj",
-      "translationRu": "divorciado/a",
+      "translationRu": "divorciado",
       "exampleDe": "Nein, ich bin geschieden.",
-      "exampleRu": "No, estoy divorciado/a."
+      "exampleRu": "No, estoy divorciado."
     },
     {
       "id": "l02-er",
@@ -3234,9 +3234,9 @@
       "word": "ihr",
       "wordNote": "ihr seid / habt",
       "partOfSpeech": "pron",
-      "translationRu": "vosotros/as (amigos, niños)",
+      "translationRu": "ustedes (informal: amigos, niños)",
       "exampleDe": "Wer seid ihr? Woher kommt ihr?",
-      "exampleRu": "¿Quiénes sois? ¿De dónde sois?"
+      "exampleRu": "¿Quiénes son? ¿De dónde son?"
     },
     {
       "id": "l02-wir",
@@ -3244,7 +3244,7 @@
       "article": null,
       "word": "wir",
       "partOfSpeech": "pron",
-      "translationRu": "nosotros/as",
+      "translationRu": "nosotros, nosotras",
       "exampleDe": "Wir kommen aus Bosnien.",
       "exampleRu": "Somos de Bosnia."
     },
@@ -3326,7 +3326,7 @@
       "word": "geboren",
       "wordNote": "sein + geboren",
       "partOfSpeech": "adj",
-      "translationRu": "nacido/a",
+      "translationRu": "nacido",
       "exampleDe": "Ich bin in Madrid geboren.",
       "exampleRu": "Nací en Madrid."
     },
@@ -3358,9 +3358,9 @@
       "article": null,
       "word": "verheiratet",
       "partOfSpeech": "adj",
-      "translationRu": "casado/a",
+      "translationRu": "casado",
       "exampleDe": "Sind Sie verheiratet?",
-      "exampleRu": "¿Está usted casado/a?"
+      "exampleRu": "¿Está usted casado?"
     },
     {
       "id": "l02-haben",
@@ -3415,7 +3415,7 @@
       "partOfSpeech": "noun",
       "translationRu": "estado civil",
       "exampleDe": "Familienstand: geschieden.",
-      "exampleRu": "Estado civil: divorciado/a."
+      "exampleRu": "Estado civil: divorciado."
     },
     {
       "id": "l02-ledig",
@@ -3423,9 +3423,9 @@
       "article": null,
       "word": "ledig",
       "partOfSpeech": "adj",
-      "translationRu": "soltero/a",
+      "translationRu": "soltero",
       "exampleDe": "Ich bin ledig.",
-      "exampleRu": "Estoy soltero/a."
+      "exampleRu": "Soy soltero."
     },
     {
       "id": "l02-verwitwet",
@@ -3433,7 +3433,7 @@
       "article": null,
       "word": "verwitwet",
       "partOfSpeech": "adj",
-      "translationRu": "viudo/a",
+      "translationRu": "viudo",
       "exampleDe": "Mein Grossvater ist verwitwet.",
       "exampleRu": "Mi abuelo es viudo."
     },
