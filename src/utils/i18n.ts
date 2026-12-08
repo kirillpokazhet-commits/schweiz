@@ -69,7 +69,6 @@ export interface UiStrings {
   searchEmpty: string;
   openTheoryBtn: string;
   openPracticeBtn: string;
-  levelAllPctChip: (level: string, pct: number) => string;
   practiceLevelTitle: (level: string) => string;
   practiceLevelSub: (level: string) => string;
 
@@ -97,7 +96,6 @@ export interface UiStrings {
   studyCardsCount: (count: number) => string;
   repeatAllCards: string;
   browseAllCount: (count: number) => string;
-  lessonWordsFootnote: string;
   lessonDictAria: string;
   searchLessonPlaceholder: string;
   searchLessonAria: string;
@@ -133,17 +131,14 @@ export interface UiStrings {
 
   // PracticeHubView
   practiceScopeAria: string;
-  allPctChip: (pct: number) => string;
   practiceLessonAria: string;
   startPractice: string;
-  continuePracticePct: (pct: number) => string;
+  continuePractice: string;
   restartPractice: string;
-  practiceLessonFootnote: string;
   globalPracticeAria: string;
   globalPracticeKicker: string;
   globalPracticeTitle: string;
   globalPracticeSub: string;
-  globalPracticeFootnote: string;
   mistakesTitle: string;
   mistakesSub: string;
   practiceTopicsAria: (lessonId: number) => string;
@@ -384,7 +379,6 @@ const RU: UiStrings = {
   searchEmpty: 'Ничего не найдено. Попробуй другое слово или название правила.',
   openTheoryBtn: 'Теория',
   openPracticeBtn: 'Практика',
-  levelAllPctChip: (level, pct) => `Весь ${level} · ${pct}%`,
   practiceLevelTitle: (level) => `Практика · ${level}`,
   practiceLevelSub: (level) => `Задания по всем лекциям ${level} вперемешку`,
 
@@ -410,8 +404,6 @@ const RU: UiStrings = {
   studyCardsCount: (count) => `Учить карточки (${count})`,
   repeatAllCards: 'Повторить все карточки',
   browseAllCount: (count) => `Полистать все (${count})`,
-  lessonWordsFootnote:
-    'Прогресс слов внутри лекции отделён от интервального повторения во вкладке «Слова».',
   lessonDictAria: 'Список слов лекции',
   searchLessonPlaceholder: 'Найти слово в лекции (DE или RU)…',
   searchLessonAria: 'Поиск по словам лекции',
@@ -446,18 +438,14 @@ const RU: UiStrings = {
   showMore: (batch, remaining) => `Показать ещё (${batch} из ${remaining})`,
 
   practiceScopeAria: 'Выбор раздела практики',
-  allPctChip: (pct) => `Все · ${pct}%`,
   practiceLessonAria: 'Практика лекции',
   startPractice: 'Начать практику',
-  continuePracticePct: (pct) => `Продолжить практику (${pct}%)`,
+  continuePractice: 'Продолжить практику',
   restartPractice: 'Пройти практику заново',
-  practiceLessonFootnote:
-    'Прогресс сохраняется после каждого ответа · шпаргалка «?» внутри заданий',
   globalPracticeAria: 'Общая практика',
   globalPracticeKicker: 'Общая практика',
   globalPracticeTitle: 'Практика по всем темам',
   globalPracticeSub: 'Задания из всех открытых лекций вперемешку',
-  globalPracticeFootnote: 'Без клавиатуры · шпаргалка «?» открывается внутри заданий',
   mistakesTitle: 'Работа над ошибками',
   mistakesSub: 'Отработать задания с промахами',
   practiceTopicsAria: (id) => `Темы практики Лекции ${id}`,
@@ -726,7 +714,6 @@ const UK: UiStrings = {
   searchEmpty: 'Нічого не знайдено. Спробуй інше слово або назву правила.',
   openTheoryBtn: 'Теорія',
   openPracticeBtn: 'Практика',
-  levelAllPctChip: (level, pct) => `Увесь ${level} · ${pct}%`,
   practiceLevelTitle: (level) => `Практика · ${level}`,
   practiceLevelSub: (level) => `Завдання з усіх лекцій ${level} упереміш`,
 
@@ -752,8 +739,6 @@ const UK: UiStrings = {
   studyCardsCount: (count) => `Вчити картки (${count})`,
   repeatAllCards: 'Повторити всі картки',
   browseAllCount: (count) => `Погортати всі (${count})`,
-  lessonWordsFootnote:
-    'Прогрес слів усередині лекції відокремлений від інтервального повторення у вкладці «Слова».',
   lessonDictAria: 'Список слів лекції',
   searchLessonPlaceholder: 'Знайти слово в лекції (DE або UK)…',
   searchLessonAria: 'Пошук за словами лекції',
@@ -788,18 +773,14 @@ const UK: UiStrings = {
   showMore: (batch, remaining) => `Показати ще (${batch} із ${remaining})`,
 
   practiceScopeAria: 'Вибір розділу практики',
-  allPctChip: (pct) => `Усі · ${pct}%`,
   practiceLessonAria: 'Практика лекції',
   startPractice: 'Почати практику',
-  continuePracticePct: (pct) => `Продовжити практику (${pct}%)`,
+  continuePractice: 'Продовжити практику',
   restartPractice: 'Пройти практику заново',
-  practiceLessonFootnote:
-    'Прогрес зберігається після кожної відповіді · шпаргалка «?» всередині завдань',
   globalPracticeAria: 'Спільна практика',
   globalPracticeKicker: 'Спільна практика',
   globalPracticeTitle: 'Практика з усіх тем',
   globalPracticeSub: 'Завдання з усіх відкритих лекцій упереміш',
-  globalPracticeFootnote: 'Без клавіатури · шпаргалка «?» відкривається всередині завдань',
   mistakesTitle: 'Робота над помилками',
   mistakesSub: 'Відпрацювати завдання з промахами',
   practiceTopicsAria: (id) => `Теми практики Лекції ${id}`,
@@ -1068,7 +1049,6 @@ const ES: UiStrings = {
   searchEmpty: 'No se encontró nada. Prueba con otra palabra o regla.',
   openTheoryBtn: 'Teoría',
   openPracticeBtn: 'Práctica',
-  levelAllPctChip: (level, pct) => `Todo ${level} · ${pct}%`,
   practiceLevelTitle: (level) => `Práctica · ${level}`,
   practiceLevelSub: (level) => `Ejercicios mezclados de todas las lecciones de ${level}`,
 
@@ -1094,8 +1074,6 @@ const ES: UiStrings = {
   studyCardsCount: (count) => `Estudiar tarjetas (${count})`,
   repeatAllCards: 'Repasar todas las tarjetas',
   browseAllCount: (count) => `Ver todas (${count})`,
-  lessonWordsFootnote:
-    'El progreso dentro de la lección es independiente de la repetición espaciada en «Palabras».',
   lessonDictAria: 'Lista de palabras de la lección',
   searchLessonPlaceholder: 'Buscar palabra en la lección (DE o ES)…',
   searchLessonAria: 'Buscar en las palabras de la lección',
@@ -1130,18 +1108,14 @@ const ES: UiStrings = {
   showMore: (batch, remaining) => `Mostrar más (${batch} de ${remaining})`,
 
   practiceScopeAria: 'Seleccionar sección de práctica',
-  allPctChip: (pct) => `Todo · ${pct}%`,
   practiceLessonAria: 'Práctica de la lección',
   startPractice: 'Empezar práctica',
-  continuePracticePct: (pct) => `Continuar práctica (${pct}%)`,
+  continuePractice: 'Continuar práctica',
   restartPractice: 'Repetir práctica desde cero',
-  practiceLessonFootnote:
-    'El progreso se guarda tras cada respuesta · chuleta «?» disponible dentro de los ejercicios',
   globalPracticeAria: 'Práctica general',
   globalPracticeKicker: 'Práctica general',
   globalPracticeTitle: 'Práctica de todos los temas',
   globalPracticeSub: 'Ejercicios mezclados de todas las lecciones abiertas',
-  globalPracticeFootnote: 'Sin teclado · abre la chuleta «?» dentro de cualquier ejercicio',
   mistakesTitle: 'Repaso de errores',
   mistakesSub: 'Practicar los ejercicios fallados',
   practiceTopicsAria: (id) => `Temas de práctica de la Lección ${id}`,

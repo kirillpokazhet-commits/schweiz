@@ -152,10 +152,9 @@ export function PracticeHubView({
               onSelectLesson(undefined);
             }}
           >
-            {hasBothLevels ? t.levelAllPctChip(selectedLevel, levelPct) : t.allPctChip(levelPct)}
+            {hasBothLevels ? `${t.all} ${selectedLevel}` : t.all}
           </button>
           {levelLessons.map((l) => {
-            const pct = getLessonPracticePct(l, storage);
             const isSelected = selectedLesson?.id === l.id;
             return (
               <button
@@ -167,7 +166,7 @@ export function PracticeHubView({
                   onSelectLesson(l.id);
                 }}
               >
-                L{l.id} · {pct}%
+                L{l.id}
               </button>
             );
           })}
@@ -227,26 +226,17 @@ export function PracticeHubView({
                 {selectedPct === 0
                   ? t.startPractice
                   : selectedPct < 100
-                    ? t.continuePracticePct(selectedPct)
+                    ? t.continuePractice
                     : t.restartPractice}
               </span>
             </button>
-
-            <p className="quiet-footnote">{t.practiceLessonFootnote}</p>
           </div>
         </section>
       ) : (
         <section className="card-block" aria-label={t.globalPracticeAria}>
           <div className="practice-head-row">
             <div className="practice-head-texts">
-              <span className="quiet-kicker">
-                {t.globalPracticeKicker}
-                {levelLessons.length > 1
-                  ? ` · ${t.lessonsRange(levelLessons[0].id, levelLessons[levelLessons.length - 1].id)}`
-                  : levelLessons.length === 1
-                    ? ` · ${t.lessonN(levelLessons[0].id)}`
-                    : ''}
-              </span>
+              {!hasBothLevels && <span className="quiet-kicker">{t.globalPracticeKicker}</span>}
               <h1 className="hub-card-title">
                 {hasBothLevels ? t.practiceLevelTitle(selectedLevel) : t.globalPracticeTitle}
               </h1>
@@ -268,12 +258,10 @@ export function PracticeHubView({
                 {levelPct === 0
                   ? t.startPractice
                   : levelPct < 100
-                    ? t.continuePracticePct(levelPct)
+                    ? t.continuePractice
                     : t.restartPractice}
               </span>
             </button>
-
-            <p className="quiet-footnote">{t.globalPracticeFootnote}</p>
           </div>
         </section>
       )}

@@ -108,9 +108,6 @@ export function LessonWordsView({
                     : t.lessonWordsAllDone(lesson.cards.length)}
                 </p>
               </div>
-              <span className="words-limit-pill">
-                {knownCount}/{lesson.cards.length}
-              </span>
             </div>
 
             <div className="progress-track">
@@ -141,8 +138,6 @@ export function LessonWordsView({
                 {t.browseAllCount(lesson.cards.length)}
               </button>
             </div>
-
-            <p className="quiet-footnote">{t.lessonWordsFootnote}</p>
           </section>
 
           {/* Searchable Lesson Dictionary */}

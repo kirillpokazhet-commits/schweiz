@@ -93,7 +93,7 @@ export function LessonView({
                   })}
                 </div>
                 <span className="bento-hero-caption">
-                  {t.theoryPracticeMeta(metrics.doneSteps, metrics.totalSteps, metrics.practicePct)}
+                  {t.openTheoryBtn} {metrics.doneSteps}/{metrics.totalSteps}
                 </span>
               </div>
 
