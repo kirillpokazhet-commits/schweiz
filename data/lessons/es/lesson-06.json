@@ -4,11 +4,11 @@
     {
       "id": "ins-06-1a",
       "variant": "rule",
-      "badge": "Tiempo y temperatura",
-      "title": "Cómo describir el tiempo y decir la temperatura",
-      "body": "En alemán toda frase necesita sujeto. Por eso el tiempo se expresa con el impersonal `es` (*Es regnet* — llueve, *Es ist warm* — hace calor) o nombrando el fenómeno (*Die Sonne scheint* — brilla el sol).\n\n## Cambios y negación en el pronóstico\n• **Negación** — *Es regnet nicht* (no llueve) · *Es ist nicht windig* (no hace viento)\n• **Pronóstico** — *Es fällt Regen* (cae lluvia) · *Es bleibt trocken* (sigue seco) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad*",
+      "badge": "Clima y temperatura",
+      "title": "Cómo describir el clima y decir la temperatura",
+      "body": "En alemán toda frase necesita sujeto. Por eso el clima se expresa con el impersonal `es` (*Es regnet* — llueve, *Es ist warm* — hace calor) o nombrando el fenómeno (*Die Sonne scheint* — brilla el sol).\n\n## Cambios y negación en el pronóstico\n• **Negación** — *Es regnet nicht* (no llueve) · *Es ist nicht windig* (no hace viento)\n• **Pronóstico** — *Es fällt Regen* (cae lluvia) · *Es bleibt trocken* (sigue seco) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad*",
       "table": {
-        "caption": "El tiempo y la temperatura",
+        "caption": "El clima y la temperatura",
         "headers": [
           "En alemán",
           "Traducción"
@@ -42,7 +42,7 @@
       },
       "tip": {
         "title": "¿Por qué Es ist con una unidad y Es sind con otros números?",
-        "text": "En alemán, la temperatura coincide con el número de grados: una unidad necesita un verbo en un solo número — `Es ist ein Grad` / `Es ist minus ein Grad`, y con todos los demás números (incluido 0) en plural `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. La palabra `Grad` después de los números, el final no cambia."
+        "text": "En alemán, el verbo concuerda con el número de grados: el singular (1 o -1) lleva `Es ist ein Grad` / `Es ist minus ein Grad`, y todos los demás números (incluido el 0) llevan plural `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. La palabra `Grad` no cambia después de los números."
       },
       "swissNote": {
         "title": "Regiones en el parte del tiempo suizo",
@@ -51,38 +51,38 @@
       "examples": [
         {
           "de": "Wie ist das Wetter in Locarno? — Die Sonne scheint und es sind 25 Grad.",
-          "ru": "¿Qué tiempo hay en Locarno?"
+          "ru": "¿Qué tiempo hace en Locarno? — Brilla el sol y hay 25 grados."
         },
         {
           "de": "Vor allem in der Ostschweiz fällt am Vormittag Regen.",
-          "ru": "En primer lugar, está lloviendo en Suiza oriental antes del almuerzo."
+          "ru": "Sobre todo en la Suiza oriental cae lluvia a media mañana."
         },
         {
           "de": "Am Nachmittag bleibt es trocken und die Temperaturen steigen auf 16 Grad.",
-          "ru": "Después de la cena, se secará y la temperatura subirá a 16 grados."
+          "ru": "Por la tarde sigue seco y las temperaturas suben a 16 grados."
         }
       ]
     },
     {
       "id": "ins-06-1b",
       "variant": "rule",
-      "badge": "Tiempos del año y la luz",
+      "badge": "Estaciones y puntos cardinales",
       "title": "Estaciones, puntos cardinales y preposiciones: im, am, um, in",
-      "body": "Las cuatro estaciones del año (*die Jahreszeiten*) y cuatro lados del mundo (*die Himmelsrichtungen*) hombres alemanes (`der`). ¿Cuándo? ¿Dónde? `in` se funde con el artículo masculino `dem` en forma corta `im`.\n\n## Las cuatro estaciones del año y los lados de la luz\n• **Tiempos del año** — `der Frühling` → `im Frühling` (en primavera) · `der Sommer` → `im Sommer` (en el verano) · `der Herbst` → `im Herbst` (otoño) · `der Winter` → `im Winter` (invierno)\n• **Partes de la luz** — `der Norden` → `im Norden` (norte) · `der Osten` → `im Osten` (al este) · `der Süden` → `im Süden` (en el sur) · `der Westen` → `im Westen` (en el oeste)\n• **Ámbitos constitutivos** — `im Südwesten` (en el sudoeste) · `im Nordosten` (nordeste)",
+      "body": "Las cuatro estaciones del año (*die Jahreszeiten*) y los cuatro puntos cardinales (*die Himmelsrichtungen*) son masculinos en alemán (`der`). Para responder «¿cuándo?» o «¿dónde?», `in` se fusiona con `dem` en la forma corta `im`.\n\n## Las cuatro estaciones y los puntos cardinales\n• **Estaciones** — `der Frühling` → `im Frühling` (en primavera) · `der Sommer` → `im Sommer` (en verano) · `der Herbst` → `im Herbst` (en otoño) · `der Winter` → `im Winter` (en invierno)\n• **Puntos cardinales** — `der Norden` → `im Norden` (en el norte) · `der Osten` → `im Osten` (en el este) · `der Süden` → `im Süden` (en el sur) · `der Westen` → `im Westen` (en el oeste)\n• **Combinaciones** — `im Südwesten` (en el suroeste) · `im Nordosten` (en el noreste)",
       "table": {
-        "caption": "Los pretextos del tiempo y el lugar están cerca",
+        "caption": "Preposiciones de tiempo y lugar juntas",
         "headers": [
           "Preposición",
-          "Con qué se utilizan también los ejemplos"
+          "Cuándo se usa y ejemplos"
         ],
         "rows": [
           [
             "**im**",
-            "los tiempos del año y el lado de la luz:\n*im Frühling, im Sommer, im Osten, im Südwesten*"
+            "estaciones del año y puntos cardinales:\n*im Frühling, im Sommer, im Osten, im Südwesten*"
           ],
           [
             "**am**",
-            "días de la semana y parte del día:\n*am Montag, am Vormittag, am Abend*"
+            "días de la semana y partes del día:\n*am Montag, am Vormittag, am Abend*"
           ],
           [
             "**um**",
@@ -90,45 +90,45 @@
           ],
           [
             "**in**",
-            "ciudades, países y noches:\n*in Genf, in Italien, in der Schweiz, in der Nacht*"
+            "ciudades, países y la noche:\n*in Genf, in Italien, in der Schweiz, in der Nacht*"
           ]
         ]
       },
       "tip": {
         "title": "¿Por qué in der Nacht y in der Schweiz, no im?",
-        "text": "Palabras `die Nacht` (de la noche) y `die Schweiz` (Suiza) - la mujer, por lo tanto c `in` lo hacen `in der Nacht` y `in der Schweiz`. Las ciudades y la mayoría de los países no tienen articulo: `in Bern`, `in Italien`."
+        "text": "Las palabras `die Nacht` (noche) y `die Schweiz` (Suiza) son femeninas, por eso con `in` forman `in der Nacht` y `in der Schweiz`. Las ciudades y la mayoría de los países van sin artículo: `in Bern`, `in Italien`."
       },
       "examples": [
         {
           "de": "Basel liegt im Norden, Genf im Südwesten und Chur im Osten.",
-          "ru": "Basilea está situada en el norte, Ginebra, en el suroeste, y Kur, en el este."
+          "ru": "Basilea está en el norte, Ginebra en el suroeste y Chur en el este."
         },
         {
           "de": "Im Sommer ist es heiss und es sind circa 30 Grad. Im Winter schneit es oft.",
-          "ru": "El verano hace calor, unos 30 grados."
+          "ru": "En verano hace calor y hay unos 30 grados. En invierno nieva a menudo."
         },
         {
           "de": "Am Montag arbeiten wir um drei Uhr und in der Nacht schneit es.",
-          "ru": "El lunes trabajamos a las tres, y por la noche está nevando."
+          "ru": "El lunes trabajamos a las tres y por la noche nieva."
         }
       ]
     },
     {
       "id": "ins-06-1c",
       "variant": "rule",
-      "badge": "El tiempo favorito",
-      "title": "Cómo decir qué tiempo te gusta con finden y mögen",
-      "body": "Para discutir el tiempo favorito (*das Lieblingswetter*), la mayoría de las veces usa el verbo `mögen` (amar, gustar con el sustantivo: *Ich mag Wind*) o evaluación mediante: `finden` (*Ich finde warme Tage gut* — me gustan los días cálidos.\n\n## ¿ Por qué cambia el orden de las palabras de mag?\n• **Orden normal** — `Ich mag Sonne.` (Me gusta el sol.) âTMa en primer lugar, verbo en segundo lugar\n• **El énfasis en el fenómeno** — `Regen mag ich gar nicht.` (No me gusta la lluvia `Regen` en primer lugar para un golpe de sentido, verbo `mag` se queda en la segunda, y `ich` se va a la tercera",
+      "badge": "Clima favorito",
+      "title": "Cómo decir qué clima te gusta con finden y mögen",
+      "body": "Para hablar de tu clima favorito (*das Lieblingswetter*), se suele usar el verbo `mögen` (gustar con un sustantivo: *Ich mag Wind*) o una valoración con `finden` (*Ich finde warme Tage gut* — me parecen buenos los días cálidos).\n\n## Por qué cambia el orden de palabras con mag\n• **Orden normal** — `Ich mag Sonne.` (Me gusta el sol.) `ich` va en 1.ª posición y el verbo en 2.ª.\n• **Énfasis en el fenómeno** — `Regen mag ich gar nicht.` (La lluvia no me gusta nada.) `Regen` pasa a la 1.ª posición para dar énfasis, el verbo `mag` sigue en 2.ª posición e `ich` pasa a la 3.ª.",
       "table": {
-        "caption": "Formas del verbo mögen y notas vivas",
+        "caption": "Formas de mögen y expresiones de valoración",
         "headers": [
-          "Texto",
-          "Traducción y significado"
+          "Expresión",
+          "Traducción y uso"
         ],
         "rows": [
           [
             "**Ich mag** Wind / Schnee.",
-            "Me encanta el viento y la nieve."
+            "Me gustan el viento / la nieve."
           ],
           [
             "**Du magst** warme Tage.",
@@ -136,30 +136,30 @@
           ],
           [
             "**Er / Sie mag** Regen gar nicht.",
-            "No le gusta la lluvia."
+            "No le gusta nada la lluvia."
           ],
           [
             "**Ich finde** warme Tage gut / toll.",
-            "Me gustan los días cálidos."
+            "Me gustan / me parecen geniales los días cálidos."
           ],
           [
             "Sonne **ist** schön / angenehm / super.",
-            "El sol es bonito y lindo."
+            "El sol es agradable / genial."
           ]
         ]
       },
       "tip": {
-        "title": "Cómo mejorar o mitigar la evaluación",
-        "text": "Conexión `gar nicht` («no, no lo es) hace que la negativa sea categórica (*Wind mag ich gar nicht* — no me gusta el viento `nicht so` («no tanto, no lo es, pero reduce la evaluación (*Das Wetter ist nicht so schön* — el clima no es bueno."
+        "title": "Cómo reforzar o suavizar la valoración",
+        "text": "La expresión `gar nicht` («para nada») hace la negación categórica (*Wind mag ich gar nicht* — no me gusta nada el viento), mientras que `nicht so` («no tan / no muy») suaviza la valoración (*Das Wetter ist nicht so schön* — el clima no está tan lindo)."
       },
       "examples": [
         {
           "de": "Was ist dein Lieblingswetter? — Ich mag Sonne, aber Regen mag ich gar nicht.",
-          "ru": "¿Cuál es tu clima favorito? Me encanta el sol y no me gusta la lluvia."
+          "ru": "¿Cuál es tu clima favorito? — Me gusta el sol, pero la lluvia no me gusta nada."
         },
         {
           "de": "Ich mag Wind. Dann gehe ich spazieren. Das ist schön.",
-          "ru": "Me gusta el viento, así que voy a caminar."
+          "ru": "Me gusta el viento. Entonces salgo a caminar. Eso es agradable."
         },
         {
           "de": "Ich finde warme Tage gut, aber im Winter mag ich auch Schnee.",
@@ -172,22 +172,22 @@
       "variant": "rule",
       "badge": "Gramática · Akkusativ",
       "title": "Akkusativ: por qué solo cambia el masculino",
-      "body": "**Akkusativ** — reducción de la culpa para un complemento directo (respuesta a la pregunta) *Wen? / Was?* — ¿A quién?: muestra el objetivo de la acción, a diferencia de **Nominativ** (*Wer? / Was?* — ¿ Quién es el autor de la acción?\n\n## Cuando necesitas a Akkusativ\n• **Después de verbos de acción** — `haben` (tener), `möchten` (¿Querrás?), `nehmen` (tomar), `kaufen` (comprar), `essen` (sí), `trinken` (beber), `brauchen` (necesitar), `suchen` (buscar), `finden` (buscar), `vergessen` (olvidar), `kennen` (saber), `verkaufen` (vender)\n• **Solo cambia el sexo masculino (der))** — añadido al artíclico y a la palabra de atracción `-en`: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **Los formularios restantes no se han modificado** — media (`das`), femenino (`die`) y plural (`Plural`) coincide totalmente con Nominativ",
+      "body": "El **Akkusativ** es el caso del complemento directo (*Wen? / Was?* — ¿A quién? / ¿Qué?): señala el objeto de la acción, a diferencia del **Nominativ** (*Wer? / Was?* — ¿Quién realiza la acción?).\n\n## Cuándo se usa el Akkusativ\n• **Después de verbos de acción** — `haben` (tener), `möchten` (querer), `nehmen` (tomar), `kaufen` (comprar), `essen` (comer), `trinken` (beber), `brauchen` (necesitar), `suchen` (buscar), `finden` (encontrar / opinar), `vergessen` (olvidar), `kennen` (conocer), `verkaufen` (vender)\n• **Solo cambia el masculino (der)** — al artículo y a los posesivos se les añade `-en`: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **Las demás formas no cambian** — el neutro (`das`), el femenino (`die`) y el plural (`Plural`) coinciden por completo con el Nominativ",
       "table": {
         "caption": "Nominativ y Akkusativ en una tabla",
         "headers": [
           "Género",
-          "Nominativ (¿Quién??)",
-          "Akkusativ (¿Quién??)"
+          "Nominativ (¿Quién?)",
+          "Akkusativ (¿A quién? / ¿Qué?)"
         ],
         "rows": [
           [
-            "**der**\n*hombres*",
+            "**der**\n*masculino*",
             "**der** Apfelsaft\n**ein / kein / mein** Apfelsaft",
             "**den** Apfelsaft\n**einen / keinen / meinen** Apfelsaft"
           ],
           [
-            "**das**\n*media*",
+            "**das**\n*neutro*",
             "**das** Brötchen\n**ein / kein / mein** Brötchen",
             "**das** Brötchen\n**ein / kein / mein** Brötchen"
           ],
@@ -197,7 +197,7 @@
             "**die** Bratwurst\n**eine / keine / meine** Bratwurst"
           ],
           [
-            "**Plural**\n*cc.*",
+            "**Plural**\n*pl.*",
             "**die** Salate\n**— / keine / meine** Salate",
             "**die** Salate\n**— / keine / meine** Salate"
           ]
@@ -205,44 +205,44 @@
       },
       "tip": {
         "title": "Después de sein, siempre Nominativ",
-        "text": "Glogol `sein` (*ist / sind*) no transmite la acción a la vista, así que siempre hay un Nominativ: *Wo ist denn **der** Käse?* (¿Dónde está el queso? *Hast du **den** Käse?* (¿Tienes queso?"
+        "text": "El verbo `sein` (*ist / sind*) no dirige la acción hacia un objeto, así que después siempre va Nominativ: *Wo ist denn **der** Käse?* (¿Dónde está el queso?). Pero con `haben` va Akkusativ: *Hast du **den** Käse?* (¿Tienes el queso?)."
       },
       "examples": [
         {
           "de": "Sag mal, Sofia: Hast du den Käse? — Moment, wo ist denn der Käse?",
-          "ru": "¿Tienes queso, Sophia?"
+          "ru": "Dime, Sofia: ¿tienes el queso? — Un momento, ¿dónde está el queso?"
         },
         {
           "de": "Ich verkaufe meinen Schrank und meine Schreibtischlampe.",
-          "ru": "Vendo mi armario y mi lámpara de mesa."
+          "ru": "Vendo mi armario y mi lámpara de escritorio."
         },
         {
           "de": "Kennst du den Bruder von Kim? — Nein, ich kenne nur die Schwester.",
-          "ru": "¿Conoces al hermano de Kim?"
+          "ru": "¿Conoces al hermano de Kim? — No, solo conozco a la hermana."
         }
       ]
     },
     {
       "id": "ins-06-2b",
       "variant": "rule",
-      "badge": "Orden de las palabras y la fontanería",
+      "badge": "Orden de palabras y entonación",
       "title": "Cómo crear contraste colocando el Akkusativ en primera posición",
-      "body": "En el diálogo vivo, el tema en `Akkusativ` a menudo se ponen frases al principio para contrarrestarlas con otras `aber`. No obstante, el arterio masculino sigue siendo masculino `den` o `deinen`, porque el que debe (`ich`) detrás del verbo.\n\n## Cómo funciona el contraste y el impacto (Satzakzent))\n• **Posición 1** — objeto que se le preguntó (*Den Zucker…*, *Deine Lampe…*)\n• **Posición 2** — verbo (*habe*, *brauche*, *hat*), inmediatamente después de él (*ich*, *Mira*)\n• **Pulso fraccionado (Satzakzent))** — en la respuesta, las dos palabras opuestas son seleccionadas por voz: *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*",
+      "body": "En el diálogo real, el objeto en `Akkusativ` suele colocarse al principio de la frase para contrastarlo con otro usando `aber`. Aun así, el artículo masculino sigue siendo `den` o `deinen`, porque quien realiza la acción (`ich`) va detrás del verbo.\n\n## Cómo funcionan el contraste y el acento de frase (Satzakzent)\n• **Posición 1** — el objeto por el que preguntaron (*Den Zucker…*, *Deine Lampe…*)\n• **Posición 2** — el verbo (*habe*, *brauche*, *hat*), e inmediatamente después el sujeto (*ich*, *Mira*)\n• **Acento de frase (Satzakzent)** — en la respuesta se destacan con la voz las dos palabras en contraste: *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*",
       "cards": [
         {
-          "title": "Contraposición con haben",
+          "title": "Contraste con haben",
           "badge": "Satzakzent",
           "lines": [
-            "Nina, hast du den **Zucker**? — Nein, **den Zucker** habe ich nicht, aber das **Salz**.\nNina, ¿tienes azúcar?",
-            "Hast du das **Brot**? — Nein, **das Brot** habe ich nicht, aber die **Brötchen**.\nNo, no tengo pan, pero tengo pan."
+            "Nina, hast du den **Zucker**? — Nein, **den Zucker** habe ich nicht, aber das **Salz**.\nNina, ¿tienes el azúcar? — No, el azúcar no lo tengo, pero la sal sí.",
+            "Hast du das **Brot**? — Nein, **das Brot** habe ich nicht, aber die **Brötchen**.\n¿Tienes el pan? — No, el pan no lo tengo, pero los panecillos sí."
           ]
         },
         {
           "title": "Anuncio y selección con mein / dein",
-          "badge": "Akkusativ en primer lugar",
+          "badge": "Akkusativ en posición 1",
           "lines": [
-            "**Deine Lampe** brauche ich nicht. Aber ich kaufe **deinen Schrank**.\nNo necesito tu lámpara, pero compraré tu armario.",
-            "Wo ist der Kaffee? — **Den Kaffee** hat Mira.\n¿Dónde está el café? (`Mira` — que se ha de presentar, `den Kaffee` — Akkusativ)."
+            "**Deine Lampe** brauche ich nicht. Aber ich kaufe **deinen Schrank**.\nTu lámpara no la necesito. Pero compro tu armario.",
+            "Wo ist der Kaffee? — **Den Kaffee** hat Mira.\n¿Dónde está el café? — El café lo tiene Mira (`Mira` es el sujeto, `den Kaffee` es Akkusativ)."
           ]
         }
       ],
@@ -266,25 +266,25 @@
       "variant": "swiss",
       "badge": "En Suiza · Quiosco",
       "title": "Pedir en un quiosco: palabras compuestas y platos suizos",
-      "body": "En un quiosco o en un café para llevar (*Take-away*) ordenados con `Ich möchte …` (Yo, por favor... o `Ich nehme …` (Lo tomaré, así que el nombre de la comida está en la lista `Akkusativ`. Si la palabra tiene dos raíces (**Kompositum** — su especie y su arteria siempre lo hacen **última parte**.",
+      "body": "En un quiosco o cafetería para llevar (*Take-away*) se pide con `Ich möchte …` (Quisiera…) o `Ich nehme …` (Tomo / Llevo…), por eso la comida y la bebida van en `Akkusativ`. Si una palabra tiene dos raíces (**Kompositum**), su género y artículo los define siempre **la última parte**.",
       "cards": [
         {
           "title": "Lo que se pide en el quiosco",
           "badge": "Akkusativ",
           "lines": [
-            "Ich möchte **einen** Hamburger und **ein** Mineralwasser.\nQuiero una hamburguesa (`der Hamburger`) y el agua mineral (`das Mineralwasser`).",
-            "Ich möchte **eine** Bratwurst mit Brot und **eine** Portion Pommes frites mit Ketchup.\nQuiero una salchicha con pan y patatas fritas con ketchup.",
-            "Ich nehme **ein** Käsesandwich und **einen** Salat mit Ei und Speck.\nTomaré un sándwich de queso y una ensalada de huevo y tocino."
+            "Ich möchte **einen** Hamburger und **ein** Mineralwasser.\nQuiero una hamburguesa (`der Hamburger`) y un agua mineral (`das Mineralwasser`).",
+            "Ich möchte **eine** Bratwurst mit Brot und **eine** Portion Pommes frites mit Ketchup.\nQuiero una salchicha asada con pan y una ración de papas fritas con kétchup.",
+            "Ich nehme **ein** Käsesandwich und **einen** Salat mit Ei und Speck.\nLlevo un sándwich de queso y una ensalada con huevo y tocino."
           ]
         },
         {
-          "title": "Palabras complicadas (Komposita))",
-          "badge": "Última palabra de nacimiento",
+          "title": "Palabras compuestas (Komposita)",
+          "badge": "El género lo da la última palabra",
           "lines": [
-            "die Kartoffel + **der** Salat → **der** Kartoffelsalat\nensalada de patatas (masculino como `der Salat`)",
-            "die Orange + n + **der** Saft → **der** Orangensaft\njugo de naranja (conectivo) `-n-`, ♪ ♪ ♪ `der Saft`)",
-            "die Tomate + n + **der** Salat → **der** Tomatensalat\nensalada de tomates (combinación) `-n-`, partida masculina)",
-            "die Früchte + **das** Brot → **das** Früchtebrot\npan frutal (medio, como `das Brot`)"
+            "die Kartoffel + **der** Salat → **der** Kartoffelsalat\nensalada de papa (masculino, como `der Salat`)",
+            "die Orange + n + **der** Saft → **der** Orangensaft\njugo de naranja (vocal de unión `-n-`, masculino como `der Saft`)",
+            "die Tomate + n + **der** Salat → **der** Tomatensalat\nensalada de tomate (vocal de unión `-n-`, masculino)",
+            "die Früchte + **das** Brot → **das** Früchtebrot\npan de frutas (neutro, como `das Brot`)"
           ]
         }
       ],
@@ -295,15 +295,15 @@
       "examples": [
         {
           "de": "Ich möchte keinen Hamburger. Ich glaube, ich trinke nur einen Apfelsaft.",
-          "ru": "No quiero una hamburguesa, creo que solo tomaré jugo de manzana."
+          "ru": "No quiero hamburguesa. Creo que solo tomo un jugo de manzana."
         },
         {
           "de": "Was möchtest du essen? — Ich möchte ein Paar Wienerli und ein Cola.",
-          "ru": "Quiero unas salchichas de Viena y una coca."
+          "ru": "¿Qué quieres comer? — Quiero un par de salchichas de Viena y una cola."
         },
         {
           "de": "Marie möchte Glace, aber Mama hat keine Glace.",
-          "ru": "Marie quiere un helado, pero mamá no tiene helado."
+          "ru": "Marie quiere helado, pero mamá no tiene helado."
         }
       ]
     },
@@ -312,28 +312,28 @@
       "variant": "rule",
       "badge": "Respuestas · Ja, Nein, Doch",
       "title": "Cuándo responder Doch en lugar de Ja",
-      "body": "Una pregunta sin duda (**Ja-/Nein-Frage** — la pregunta que comienza directamente con el verbo) tiene tres respuestas en alemán: `Ja`, `Nein` y `Doch`. La tercera palabra se necesita para eliminar la ambigüedad en las cuestiones negativas: `Nein` siempre confirma la ausencia, y `Doch` siempre desmiente la negación.\n\n## Cómo seleccionar una palabra para contestar\n• **Pregunta sin negación** — consentimiento: `Ja`, rechazo: `Nein`\n• **Pregunta con nicht o kein, y te importa)** — sólo `Doch` («No, en realidad sí, me encanta)\n• **Pregunta con nicht o kein, y confirmas la negación (-)** — `Nein` («No, en realidad no)",
+      "body": "Una pregunta cerrada (**Ja-/Nein-Frage**, que empieza directamente por el verbo) tiene tres respuestas en alemán: `Ja`, `Nein` y `Doch`. La tercera palabra elimina la ambigüedad en las preguntas negativas: `Nein` siempre confirma la ausencia y `Doch` siempre contradice la negación.\n\n## Cómo elegir la palabra de respuesta\n• **Pregunta sin negación** — acuerdo: `Ja`, rechazo: `Nein`\n• **Pregunta con nicht o kein, y tú sí quieres / sí lo tienes (+)** — solo `Doch` («¡Sí, claro que sí!»)\n• **Pregunta con nicht o kein, y confirmas la negación (-)** — `Nein` («No, efectivamente no»)",
       "table": {
         "caption": "Esquema de respuestas Ja, Nein y Doch",
         "headers": [
           "Pregunta",
-          "Positivo (+))",
-          "Negativo (-))"
+          "Positivo (+)",
+          "Negativo (-)"
         ],
         "rows": [
           [
             "**Möchtest du ein Wienerli?**\n*sin negación*",
-            "**Ja**, gern.\n*Sí, me encantaría.*",
+            "**Ja**, gern.\n*Sí, con gusto.*",
             "**Nein**, danke.\n*No, gracias.*"
           ],
           [
-            "**Haben wir den Käse nicht dabei?**\n*hay nicht*",
-            "**Doch!** Hier ist er.\n*Ahí está.*",
-            "**Nein**, leider nicht.\n*No, desafortunadamente.*"
+            "**Haben wir den Käse nicht dabei?**\n*con nicht*",
+            "**Doch!** Hier ist er.\n*¡Sí! Aquí está.*",
+            "**Nein**, leider nicht.\n*No, lamentablemente no.*"
           ],
           [
-            "**Hast du keinen Hunger mehr?**\n*hay keinen*",
-            "**Doch.** Ich möchte Käse.\n*Sí, quiero queso.*",
+            "**Hast du keinen Hunger mehr?**\n*con keinen*",
+            "**Doch.** Ich möchte Käse.\n*Sí. Quiero queso.*",
             "**Nein**, ich habe keinen Hunger.\n*No, no tengo hambre.*"
           ]
         ]
@@ -345,29 +345,29 @@
       "examples": [
         {
           "de": "Sag mal, ist der Kuchen nicht gut? — Doch, er ist sehr gut.",
-          "ru": "No, es delicioso."
+          "ru": "Dime, ¿no está rico el pastel? — ¡Sí, está muy rico!"
         },
         {
           "de": "Spielst du nicht gern Fussball? — Doch. Aber ich habe keine Zeit.",
-          "ru": "¿No te gusta jugar al fútbol?"
+          "ru": "¿No te gusta jugar fútbol? — ¡Sí! Pero no tengo tiempo."
         },
         {
           "de": "Kommt Elisabeth nicht? — Nein, sie hat keine Zeit.",
-          "ru": "No, no tiene tiempo."
+          "ru": "¿No viene Elisabeth? — No, no tiene tiempo."
         }
       ]
     },
     {
       "id": "ins-06-3b",
       "variant": "rule",
-      "badge": "Glogol · nehmen",
+      "badge": "Verbo · nehmen",
       "title": "El verbo nehmen y cómo expresar una preferencia con lieber",
-      "body": "Glogol `nehmen` (\" Tomar, elegir comida o bebidas ,\" se refiere a los verbos fuertes con un cambio de vocal raíz (**Vokalwechsel**). En formularios `du` y `er/es/sie` vocales `e` cambia a corto `i`, por eso es mudo `h` desaparece, y la letra `m` duplicado.",
+      "body": "El verbo `nehmen` («tomar, elegir comida o bebida») es un verbo fuerte con cambio de vocal en la raíz (**Vokalwechsel**). En las formas `du` y `er/es/sie`, la vocal `e` cambia a `i` breve, por eso desaparece la `h` muda y se duplica la `m`.",
       "table": {
-        "caption": "Esconder el verbo nehmen",
+        "caption": "Conjugación del verbo nehmen",
         "headers": [
           "Persona",
-          "Formulario nehmen"
+          "Forma de nehmen"
         ],
         "rows": [
           [
@@ -379,7 +379,7 @@
             "**nimmst**"
           ],
           [
-            "er / es / sie *él / ella / ella*",
+            "er / es / sie *él / ella*",
             "**nimmt**"
           ],
           [
@@ -387,52 +387,52 @@
             "nehm**en**"
           ],
           [
-            "ihr *(amigos))*",
+            "ihr *(ustedes, informal)*",
             "nehm**t**"
           ],
           [
-            "sie / Sie *¡Eres tú!*",
+            "sie / Sie *ellos / usted*",
             "nehm**en**"
           ]
         ]
       },
       "tip": {
         "title": "Sustitución cortés: lieber y Warum nicht?",
-        "text": "• **lieber** (\"Mejor, mejor cazar\" ayuda a dar un nombre cortés a otra opción: *Aber ich möchte lieber Käse* (Pero prefiero queso) · *Marie möchte lieber eine Bratwurst* (Marie va a tomar una salchicha `Aber` es una posición cero, así que el orden de las palabras después de eso es normal.\n• **Warum nicht?** (¿Por qué no?) Una pregunta natural cuando el interlocutor rechaza la oferta."
+        "text": "• **lieber** («mejor / prefiero») sirve para proponer con cortesía otra opción: *Aber ich möchte lieber Käse* (Pero prefiero queso) · *Marie möchte lieber eine Bratwurst* (Marie prefiere una salchicha asada). `Aber` ocupa la posición 0, así que el orden de palabras después sigue normal.\n• **Warum nicht?** («¿Por qué no?») es una respuesta natural cuando alguien rechaza lo que ofreces."
       },
       "examples": [
         {
           "de": "He, Luca! Nimmst du keine Wurst? — Nein, ich habe keinen Hunger.",
-          "ru": "Oye, Luca. ¿No te llevas la salchicha? No, no tengo hambre."
+          "ru": "¡Oye, Luca! ¿No llevas salchicha? — No, no tengo hambre."
         },
         {
           "de": "Nehmen Sie Milch und Zucker in den Kaffee? — Nein, danke.",
-          "ru": "¿Llevas leche y azúcar al café?"
+          "ru": "¿Toma leche y azúcar en el café? — No, gracias."
         },
         {
           "de": "Amélie nimmt den Hamburger. Nimmst du auch einen, Emmanuel?",
-          "ru": "Amélie toma una hamburguesa. ¿Tú también, Emmanuel?"
+          "ru": "Amélie toma la hamburguesa. ¿Tú también tomas una, Emmanuel?"
         }
       ]
     },
     {
       "id": "ins-06-4a",
       "variant": "rule",
-      "badge": "Hobbies y preferencias",
+      "badge": "Aficiones y gustos",
       "title": "El tiempo libre: gern y los compuestos con Lieblings-",
-      "body": "Para decirte que te gusta hacer algo, basta con añadir un adjetivo `gern` (de buena gana, con gusto) después del verbo: *Ich schwimme gern* (Me gusta nadar, y para decir lo que más me gusta, la primera parte se añade a lo esencial `Lieblings-` — la segunda palabra es la de la generación.",
+      "body": "Para decir que te gusta hacer algo, basta añadir el adverbio `gern` (con gusto) después del verbo: *Ich schwimme gern* (Me gusta nadar). Y para hablar de tu favorito, antepones `Lieblings-` al sustantivo; el género lo define la segunda palabra.",
       "cards": [
         {
           "title": "Una conversación sobre el tiempo libre",
           "badge": "Freizeit",
           "lines": [
-            "**Was sind deine / Ihre Hobbys?** — Meine Hobbys sind Kochen und Lesen.\n¿Cuál es tu pasatiempo?",
-            "**Was machst du / machen Sie gern in der Freizeit?** — Ich tanze gern. Das macht Spass.\n¿Qué es lo que te gusta? Me gusta bailar.",
-            "**Ich finde Krimis gut / toll / super / interessant.**\nCreo que los detectives son buenos, geniales, interesantes."
+            "**Was sind deine / Ihre Hobbys?** — Meine Hobbys sind Kochen und Lesen.\n¿Cuáles son tus / sus aficiones? — Mis aficiones son cocinar y leer.",
+            "**Was machst du / machen Sie gern in der Freizeit?** — Ich tanze gern. Das macht Spass.\n¿Qué te / le gusta hacer en tu tiempo libre? — Me gusta bailar. Es divertido.",
+            "**Ich finde Krimis gut / toll / super / interessant.**\nLas novelas policíacas me parecen buenas / geniales / estupendas / interesantes."
           ]
         },
         {
-          "title": "Palabras con la etiqueta Lieblings-",
+          "title": "Palabras con Lieblings-",
           "badge": "mein vs meine",
           "lines": [
             "**mein** Lieblingsfilm / **mein** Lieblingsbuch / **mein** Lieblingsspiel / **mein** Lieblingsessen\nmi película favorita (`der`) / libro (`das`) / juego (`das`) / comida (`das`)",
@@ -447,15 +447,15 @@
       "examples": [
         {
           "de": "Ich spiele gern Fussball und ich schwimme viel.",
-          "ru": "Me gusta jugar al fútbol y nadar mucho."
+          "ru": "Me gusta jugar fútbol y nadar mucho."
         },
         {
           "de": "Mein Lieblingsbuch ist «Die Säulen der Erde», meine Lieblingsmusik ist Rock.",
-          "ru": "Mi libro favorito es la Copa de la Tierra y mi música favorita es el rock."
+          "ru": "Mi libro favorito es «Los pilares de la tierra» y mi música favorita es el rock."
         },
         {
           "de": "Im Sommer fahre ich gern Velo und grilliere.",
-          "ru": "En verano me gusta montar en bicicleta y freír en la parrilla."
+          "ru": "En verano me gusta andar en bicicleta y hacer parrillada."
         }
       ]
     },
@@ -464,9 +464,9 @@
       "variant": "rule",
       "badge": "Gramática · Vokalwechsel",
       "title": "Cambios de vocal e → ie y e → i en lesen, treffen y nehmen",
-      "body": "Parte de los verbos fuertes de la actualidad (*Präsens*) cambia la vocal raíz — **Vokalwechsel**. Regla general: el cambio se produce **sólo en los formularios du y er/es/sie**, ah `ich`, `wir`, `ihr` y `sie/Sie` la base sigue siendo el principio.\n\n## ¿Qué otros verbos cambian e?\n• **e → ie** — `lesen` (`liest` — debe decir), `sehen` (`siehst, sieht` — ver), `fernsehen` (`siehst fern, sieht fern` — ver televisión)\n• **e → i** — `treffen` (`triffst, trifft` — conocer), `nehmen` (`nimmst, nimmt` — tomar), `essen` (`isst` — sí), `sprechen` (`sprichst, spricht` — hablar), `vergessen` (`vergisst` — olvidar)",
+      "body": "Una parte de los verbos fuertes en presente (*Präsens*) cambia la vocal de la raíz (**Vokalwechsel**). Regla general: el cambio ocurre **solo en las formas du y er/es/sie**, mientras que en `ich`, `wir`, `ihr` y `sie/Sie` la raíz se mantiene igual que en el infinitivo.\n\n## Qué otros verbos cambian la e\n• **e → ie** — `lesen` (`liest` — leer), `sehen` (`siehst, sieht` — ver), `fernsehen` (`siehst fern, sieht fern` — ver televisión)\n• **e → i** — `treffen` (`triffst, trifft` — quedar con / encontrarse), `nehmen` (`nimmst, nimmt` — tomar), `essen` (`isst` — comer), `sprechen` (`sprichst, spricht` — hablar), `vergessen` (`vergisst` — olvidar)",
       "table": {
-        "caption": "Escondite lesen, treffen y nehmen",
+        "caption": "Conjugación de lesen, treffen y nehmen",
         "headers": [
           "Persona",
           "lesen\n*e → ie*",
@@ -513,21 +513,21 @@
         ]
       },
       "tip": {
-        "title": "¿Por qué du liest sin más -s-?",
-        "text": "Base `les-` ya termina `s`, por lo tanto, en forma `du` sólo se añade `-t`: `du liest` (coincide con `er/sie liest`). Así es como se comporta `essen` (`du isst`) y `vergessen` (`du vergisst`)."
+        "title": "¿Por qué du liest sin otra -s-?",
+        "text": "La raíz `les-` ya termina en `s`, así que en la forma `du` solo se añade `-t`: `du liest` (coincide con `er/sie liest`). Lo mismo ocurre con `essen` (`du isst`) y `vergessen` (`du vergisst`)."
       },
       "examples": [
         {
           "de": "Liest du viel, Halil? — Ja, sehr viel. Vor allem Krimis.",
-          "ru": "Sí, mucho, primero los detectives."
+          "ru": "¿Lees mucho, Halil? — Sí, muchísimo. Sobre todo novelas policíacas."
         },
         {
           "de": "Und du, Chiara: Triffst du gern deine Freunde?",
-          "ru": "¿Te gusta salir con tus amigos?"
+          "ru": "¿Y tú, Chiara? ¿Te gusta reunirte con tus amigos?"
         },
         {
           "de": "Gut, Jaime und Halil, ihr lest also gern. Trefft ihr auch gern Freunde?",
-          "ru": "Está bien, Jaime y Khalil, así que te gusta leer. ¿Y a tus amigos también les gusta salir?"
+          "ru": "Bien, Jaime y Halil, entonces les gusta leer. ¿También les gusta reunirse con amigos?"
         }
       ]
     },
@@ -538,7 +538,7 @@
       "title": "Cambio a → ä (fahren, schlafen) y orden de palabras sobre aficiones",
       "body": "Otro grupo importante de verbos fuertes cambia `a` por `ä` en `du` y `er/es/sie`: `fahren` (ir en vehículo), `schlafen` (dormir), `anfangen` (`fängt an`), `fallen` (`es fällt Regen`) y `gefallen` (`es gefällt mir`).",
       "table": {
-        "caption": "Conecta los verbos con la transición de a → ä",
+        "caption": "Conjugación de verbos con cambio a → ä",
         "headers": [
           "Persona",
           "fahren\n*ir*",
@@ -588,30 +588,30 @@
         }
       ],
       "tip": {
-        "title": "El formulario ihr nunca cambia la voz",
-        "text": "Cuando hablas con un grupo de amigos `ihr`, la voz raíz siempre es normal: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
+        "title": "En la forma ihr nunca cambia la vocal",
+        "text": "Cuando te diriges a un grupo de amigos (`ihr`), la vocal de la raíz siempre se mantiene normal: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
       },
       "examples": [
         {
           "de": "Du fährst gern Velo? — Ja, und Pauline fährt auch gern Velo.",
-          "ru": "Sí, y a Paulina también le gusta montar en bicicleta."
+          "ru": "¿Te gusta andar en bicicleta? — Sí, y a Pauline también le gusta andar en bicicleta."
         },
         {
           "de": "Chiara? Bist du noch da? Schläfst du?",
-          "ru": "Kiara, ¿aún estás aquí?"
+          "ru": "¿Chiara? ¿Sigues ahí? ¿Estás durmiendo?"
         },
         {
           "de": "In meiner Freizeit treffe ich gern meine Freunde oder ich gehe spazieren.",
-          "ru": "En mi tiempo libre, me gusta salir con amigos o salir."
+          "ru": "En mi tiempo libre me gusta reunirme con mis amigos o salir a pasear."
         }
       ]
     },
     {
       "id": "ins-06-5a",
       "variant": "rule",
-      "badge": "Glagoras · finden y gefallen",
+      "badge": "Verbos · finden y gefallen",
       "title": "Dos significados de finden y cómo funciona gefallen",
-      "body": "Hablar de pasatiempos y cosas siempre tiene verbos `finden` y `gefallen`. U `finden` dos valores diferentes, y en `gefallen` es importante no confundir sus caídas.\n\n## Dos valores del verbo finden\n• **Contar, evaluar** — `finden + Akkusativ + evaluación`: *Chiara findet Hunde super.* (Kiara cree que los perros son súper buenos.) · *Wie findest du das Wetter heute?* (¿Qué tal el clima de hoy?) · *Ich finde Freunde wichtig.* (Mis amigos son importantes para mí.)\n• **Buscar objeto** — `finden + Akkusativ`: *Said findet das Deutschbuch nicht.* (Sayid no puede encontrar un libro de texto alemán.) · *Entschuldigung, wo finde ich Milch?* (Disculpe, ¿dónde puedo encontrar la leche?)\n\n## Cómo se construye la frase de gefallen)\n• **El objeto que se ha de tratar** — por lo tanto, el verbo concuerda con la cosa, no con el hombre: un objeto → `gefällt`, varias → `gefallen`\n• **¿A quién le gusta?** — lo hacen en la caída de la empresa (*Dativ*): `mir` (para mí), `dir` (para ti), `Ihnen` (Para usted)",
+      "body": "Para hablar de aficiones y cosas aparecen siempre los verbos `finden` y `gefallen`. `finden` tiene dos significados distintos, y con `gefallen` es importante no confundir los casos.\n\n## Dos significados del verbo finden\n• **Opinar, valorar** — `finden + Akkusativ + valoración`: *Chiara findet Hunde super.* (A Chiara los perros le parecen geniales.) · *Wie findest du das Wetter heute?* (¿Qué te parece el clima hoy?) · *Ich finde Freunde wichtig.* (Considero importantes a los amigos.)\n• **Encontrar algo** — `finden + Akkusativ`: *Said findet das Deutschbuch nicht.* (Said no encuentra el libro de alemán.) · *Entschuldigung, wo finde ich Milch?* (Disculpe, ¿dónde encuentro leche?)\n\n## Cómo se construye la frase con gefallen\n• **El sujeto es lo que gusta** — por eso el verbo concuerda con la cosa, no con la persona: un objeto → `gefällt`, varios → `gefallen`\n• **¿A quién le gusta?** — va en **Dativ** (el caso del destinatario): `mir` (a mí), `dir` (a ti), `Ihnen` (a usted)",
       "table": {
         "caption": "Comparación de finden y gefallen",
         "headers": [
@@ -620,105 +620,105 @@
         ],
         "rows": [
           [
-            "**finden** (evaluación)\n*+ Akkusativ*",
+            "**finden** (valoración)\n*+ Akkusativ*",
             "Ich finde **den Sommer** schön.\n*Me gusta el verano.*"
           ],
           [
             "**finden** (búsqueda)\n*+ Akkusativ*",
-            "Tim findet **den Käse**.\n*Tim encuentra queso.*"
+            "Tim findet **den Käse**.\n*Tim encuentra el queso.*"
           ],
           [
-            "**gefällt** (ec.)\n*Nominativ + Dativ*",
+            "**gefällt** (sg.)\n*Nominativ + Dativ*",
             "**Das Foto** gefällt mir sehr.\n*Esta foto me gusta mucho.*"
           ],
           [
-            "**gefallen** (cc.)\n*Nominativ + Dativ*",
+            "**gefallen** (pl.)\n*Nominativ + Dativ*",
             "Gefallen dir **Wolken** nicht?\n*¿No te gustan las nubes?*"
           ]
         ]
       },
       "tip": {
-        "title": "der Norden c. den Sommer",
-        "text": "Compara las dos maneras de decir: `finden` el objeto está en Akkusativ (*Ich finde **den** Sommer schön*), a c `gefallen` el objeto en sí mismo es el de Nominativ (*Mir gefällt **der** Norden* / *Der Herbst gefällt mir*)."
+        "title": "der Norden vs den Sommer",
+        "text": "Compara las dos formas de decirlo: con `finden`, el objeto va en Akkusativ (*Ich finde **den** Sommer schön*), mientras que con `gefallen` el objeto es el sujeto y va en Nominativ (*Mir gefällt **der** Norden* / *Der Herbst gefällt mir*)."
       },
       "examples": [
         {
           "de": "Hey, das ist total schön! Das Foto gefällt mir sehr.",
-          "ru": "Vaya, es increíblemente bonito."
+          "ru": "¡Vaya, qué lindo! Esa foto me gusta muchísimo."
         },
         {
           "de": "Ich finde Wolken schön und ich fotografiere gern.",
-          "ru": "Me gustan las nubes, y me gusta tomar fotos."
+          "ru": "Me gustan las nubes y me gusta tomar fotos."
         },
         {
           "de": "Mir gefällt das Hobby von Karim. Ich spiele auch gern.",
-          "ru": "Me gusta el hobby de Karim, también me gusta jugar."
+          "ru": "Me gusta la afición de Karim. A mí también me gusta jugar."
         }
       ]
     },
     {
       "id": "ins-06-5b",
       "variant": "rule",
-      "badge": "Reacciones y fraccionamiento",
+      "badge": "Reacciones y pronunciación",
       "title": "Cómo reaccionar en una conversación y pronunciar las palabras terminadas en -en",
-      "body": "Las conversaciones breves ayudan a empezar naturalmente, a mantener el diálogo, a responder a un fracaso menor o a rechazarlo de manera cortés.",
+      "body": "Las reacciones breves ayudan a iniciar una charla con naturalidad, mantener el diálogo, reaccionar ante un pequeño contratiempo o rechazar algo con cortesía.",
       "table": {
-        "caption": "Reacción corta en el diálogo",
+        "caption": "Reacciones breves en el diálogo",
         "headers": [
-          "Texto",
-          "Cuándo usarlo"
+          "Expresión",
+          "Cuándo se usa"
         ],
         "rows": [
           [
             "**Sag mal, …**",
-            "«Dime"
+            "«Dime…»"
           ],
           [
             "**Schau mal!**",
-            "«¡Mira!"
+            "«¡Mira!»"
           ],
           [
             "**Ja klar, …**",
-            "«Sí, claro"
+            "«Sí, claro…»"
           ],
           [
             "**Also gut.**",
-            "«Muy bien"
+            "«Está bien.»"
           ],
           [
             "**Oh, wie dumm!**",
-            "«¡Qué pena!"
+            "«¡Qué lástima!»"
           ],
           [
             "**Kein Problem.**",
-            "«No hay problema en calmar al interlocutor"
+            "«No hay problema» — para tranquilizar a quien habla"
           ],
           [
             "**Leider nicht.**",
-            "«Desgraciadamente, no hay ninguna negativa cortés"
+            "«Lamentablemente no» — negativa cortés"
           ],
           [
             "**immer dabei**",
-            "«siempre conmigo (*Das Spiel habe ich immer dabei.*)"
+            "«siempre conmigo» (*Das Spiel habe ich immer dabei.*)"
           ]
         ]
       },
       "tip": {
-        "title": "Pronunciación en -en (Phonetik))",
-        "text": "Un final siniestra `-en` en alemán se pronuncia muy brevemente, casi tragando vocales `e`. El impacto se mantiene en la raíz (**Wol**ken, **Wol**kenfotos, **ma**chen, **kei**nen, **spie**len, **kom**men), en el arnés separado `an-` (**an**fangen), después de una insolente `ge-` (ge**fal**(len) o en el sufijo `-ie-` (fotogra**fie**ren)."
+        "title": "Pronunciación de -en (Phonetik)",
+        "text": "La terminación átona `-en` se pronuncia muy breve en alemán, casi sin que suene la `e`. El acento recae en la raíz (**Wol**ken, **Wol**kenfotos, **ma**chen, **kei**nen, **spie**len, **kom**men), en el prefijo separable `an-` (**an**fangen), después del prefijo átono `ge-` (ge**fal**len) o en el sufijo `-ie-` (fotogra**fie**ren)."
       },
       "examples": [
         {
           "de": "Schau mal! Das hier ist mein Lieblingsfoto. — Stimmt, das gefällt mir sehr!",
-          "ru": "Mira, esta es mi foto favorita."
+          "ru": "¡Mira! Esta es mi foto favorita. — Es verdad, ¡me gusta muchísimo!"
         },
         {
           "de": "Oh, wie dumm! Wir haben kein Mehl mehr. — Kein Problem, ich gehe schnell einkaufen.",
-          "ru": "Oh, qué pena, no tenemos más harina."
+          "ru": "¡Qué lástima! Ya no tenemos harina. — No hay problema, voy rápido a comprar."
         },
         {
           "de": "Sag mal, sammelst du etwas? — Ja klar, ich sammle Wolkenfotos.",
-          "ru": "- ¿Estás coleccionando algo?"
+          "ru": "Dime, ¿coleccionas algo? — Sí, claro, colecciono fotos de nubes."
         }
       ]
     },
@@ -727,7 +727,7 @@
       "variant": "swiss",
       "badge": "En Suiza · SBB",
       "title": "Viajar en tren: horarios y billetes de SBB",
-      "body": "En Suiza, los horarios y los pasajes de tren se ven con mayor frecuencia en la página web o en la aplicación **SBB CFF FFS** (*Online-Fahrplan*). Conocer los campos del formulario ayuda a organizar rápidamente el viaje sin errores.",
+      "body": "En Suiza, los horarios y los boletos de tren se consultan sobre todo en el sitio web o la app de **SBB CFF FFS** (*Online-Fahrplan*). Conocer los campos del formulario ayuda a planificar el viaje sin errores.",
       "table": {
         "caption": "Campos principales del formulario SBB",
         "headers": [
@@ -737,11 +737,11 @@
         "rows": [
           [
             "**Einfache Fahrt**",
-            "Un viaje de ida y vuelta"
+            "Viaje solo de ida"
           ],
           [
             "**Hin- und Rückfahrt**",
-            "Viaje de ida y vuelta (`Hinfahrt` — ahí, `Rückfahrt` — retroceder)"
+            "Viaje de ida y vuelta (`Hinfahrt` — ida, `Rückfahrt` — vuelta)"
           ],
           [
             "**1. Klasse / 2. Klasse**",
@@ -749,21 +749,21 @@
           ],
           [
             "**Ermässigung: keine / Halbtax**",
-            "Desgravación: sin descuento / con Halbtax"
+            "Descuento: sin descuento / con Halbtax"
           ],
           [
             "**Eingabe obligatorisch**",
-            "Campo obligatorio para rellenar"
+            "Campo obligatorio"
           ],
           [
             "**Preis CHF / Total CHF**",
-            "Precio/total en francos suizos"
+            "Precio / total en francos suizos"
           ]
         ]
       },
       "tip": {
-        "title": "Donde se compra Zug-Billette",
-        "text": "En el discurso se utilizarán cuatro expresiones: `am Bahnhof` (en la estación), `am Billett-Automaten` (ametralladora expendedora), `im Internet` (en Internet), `mit dem Smartphone` (en un smartphone)."
+        "title": "Dónde comprar Zug-Billette",
+        "text": "En el habla cotidiana se usan cuatro expresiones: `am Bahnhof` (en la estación), `am Billett-Automaten` (en la máquina expendedora), `im Internet` (en internet), `mit dem Smartphone` (con el teléfono)."
       },
       "swissNote": {
         "title": "SBB, Halbtax y normas para la bicicleta",
@@ -776,11 +776,11 @@
         },
         {
           "de": "Er hat ein Halbtax-Abo und kauft seine Zug-Billette im Internet.",
-          "ru": "Tiene una tarjeta de crédito de Halbtax, y está comprando boletos de trenes en internet."
+          "ru": "Tiene un abono Halbtax y compra sus boletos de tren por internet."
         },
         {
           "de": "Zusammengeklappt und in einer Tasche können Sie das Velo kostenlos als Handgepäck mitnehmen.",
-          "ru": "Puedes llevar una bicicleta gratis como equipaje de mano."
+          "ru": "Plegada y dentro de una funda, puede llevar la bicicleta gratis como equipaje de mano."
         }
       ]
     },
@@ -810,17 +810,17 @@
         }
       ],
       "swissNote": {
-        "title": "¿Qué es Spitex y cómo escribe el tiempo en la gráfica?",
-        "text": "• **Spitex** — servicio suizo de atención médica y en el hogar (disminución de *spitalexterne Hilfe und Pflege*).\n• En los calendarios y gráficos suizos, las horas y los minutos suelen compartir puntos: `06.15–11.15 Uhr`."
+        "title": "¿Qué es Spitex y cómo se escribe la hora en el horario?",
+        "text": "• **Spitex** — servicio suizo de atención médica y asistencia en el hogar (abreviatura de *spitalexterne Hilfe und Pflege*).\n• En los horarios y formularios suizos, las horas y los minutos suelen separarse con un punto: `06.15–11.15 Uhr`."
       },
       "examples": [
         {
           "de": "Justyna arbeitet bei Spitex Pfäffikon. Sie hat Frühdienst von 06.15 bis 11.15 Uhr.",
-          "ru": "Justina trabaja en Spitex Pfefficon, tiene un turno matutino entre las 6:15 y las 11:15."
+          "ru": "Justyna trabaja en Spitex Pfäffikon. Tiene turno de mañana de 6:15 a 11:15."
         },
         {
           "de": "Von 09.30 bis 10.00 Uhr hat sie Pause.",
-          "ru": "De las 9:30 a las 10:00 tiene un descanso."
+          "ru": "De 9:30 a 10:00 tiene pausa."
         }
       ]
     },
@@ -866,11 +866,11 @@
       "examples": [
         {
           "de": "Ich finde den Herbst schön. Im Herbst gibt es viele Farben.",
-          "ru": "Me gusta el otoño."
+          "ru": "El otoño me parece hermoso. En otoño hay muchos colores."
         },
         {
           "de": "Gefällt dir das Wetter nicht? — Doch! Im Sommer fahre ich gern Velo und grilliere.",
-          "ru": "¿No te gusta el clima? Me encanta el verano, me gusta montar en bicicleta y asar la parrilla."
+          "ru": "¿No te gusta el clima? — ¡Sí me gusta! En verano me gusta andar en bicicleta y hacer parrillada."
         }
       ]
     }
@@ -881,43 +881,43 @@
     "items": [
       {
         "de": "Wie ist das Wetter heute? — Die Sonne scheint und es sind 22 Grad.",
-        "ru": "¿Cuál es el clima de hoy?"
+        "ru": "¿Qué tiempo hace hoy? — Brilla el sol y hay 22 grados."
       },
       {
         "de": "Im Sommer ist es heiss, im Winter schneit es oft.",
-        "ru": "Hace calor en el verano, y en el invierno, la nieve es frecuente."
+        "ru": "En verano hace calor y en invierno nieva a menudo."
       },
       {
         "de": "Im Norden ist es windig, im Süden bleibt es sonnig.",
-        "ru": "El viento en el norte, el sol en el sur."
+        "ru": "En el norte hace viento; en el sur sigue soleado."
       },
       {
         "de": "Hast du den Käse? — Nein, den Käse habe ich nicht.",
-        "ru": "- ¿Tienes queso?"
+        "ru": "¿Tienes el queso? — No, el queso no lo tengo."
       },
       {
         "de": "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
-        "ru": "Quiero una hamburguesa, salchichas y coca."
+        "ru": "Quiero una hamburguesa, una salchicha asada y una cola."
       },
       {
         "de": "Hast du keinen Hunger mehr? — Doch, aber ich möchte lieber Käse.",
-        "ru": "¿Ya no tienes hambre?"
+        "ru": "¿Ya no tienes hambre? — Sí tengo, pero prefiero queso."
       },
       {
         "de": "Nimmst du noch eine Glace? — Ja, gern!",
-        "ru": "¿Quieres más helado?"
+        "ru": "¿Te sirves otro helado? — ¡Sí, con gusto!"
       },
       {
         "de": "Was machst du gern in der Freizeit? — Ich fahre gern Velo und treffe Freunde.",
-        "ru": "¿Qué te gusta hacer en tu tiempo libre? Me gusta montar en bicicleta y salir con amigos."
+        "ru": "¿Qué te gusta hacer en tu tiempo libre? — Me gusta andar en bicicleta y reunirme con amigos."
       },
       {
         "de": "Liest du gern Krimis? — Ja, mein Lieblingsbuch ist ein Krimi.",
-        "ru": "- ¿Te gusta leer detectives?"
+        "ru": "¿Te gusta leer novelas policíacas? — Sí, mi libro favorito es una novela policíaca."
       },
       {
         "de": "Wie findest du das Foto? — Super, es gefällt mir sehr!",
-        "ru": "¿Qué te parece esta foto?"
+        "ru": "¿Qué te parece la foto? — ¡Genial, me gusta muchísimo!"
       }
     ]
   },
@@ -926,8 +926,8 @@
       "id": "step-1",
       "order": 1,
       "badge": "Paso 1",
-      "title": "El clima, los tiempos del año y los lados del mundo",
-      "subtitle": "Grados, pronósticos meteorológicos, im Sommer / im Norden y el tiempo favorito",
+      "title": "El clima, las estaciones y los puntos cardinales",
+      "subtitle": "Grados, pronósticos meteorológicos, im Sommer / im Norden y clima favorito",
       "minutes": 6,
       "items": [
         {
@@ -965,7 +965,7 @@
       "order": 2,
       "badge": "Paso 2",
       "title": "Akkusativ y pedido en un quiosco",
-      "subtitle": "der → den, contraste de palabras, palabras complejas y menú suizo",
+      "subtitle": "der → den, contraste de palabras, palabras compuestas y menú suizo",
       "minutes": 7,
       "items": [
         {
@@ -1002,8 +1002,8 @@
       "id": "step-3",
       "order": 3,
       "badge": "Paso 3",
-      "title": "La respuesta de Doch y el verbo nehmen",
-      "subtitle": "Ja / Nein / Doch a preguntas negativas, lieber y la escondite de nehmen",
+      "title": "La respuesta Doch y el verbo nehmen",
+      "subtitle": "Ja / Nein / Doch en preguntas negativas, lieber y conjugación de nehmen",
       "minutes": 5,
       "items": [
         {
@@ -1036,8 +1036,8 @@
       "id": "step-4",
       "order": 4,
       "badge": "Paso 4",
-      "title": "Hobby y verbos de Vokalwechsel",
-      "subtitle": "Tiempo libre, Velo fahren, Lieblings- y cambio de voz en lesen / treffen / fahren",
+      "title": "Aficiones y verbos con Vokalwechsel",
+      "subtitle": "Tiempo libre, Velo fahren, Lieblings- y cambio vocálico en lesen / treffen / fahren",
       "minutes": 7,
       "items": [
         {
@@ -1074,8 +1074,8 @@
       "id": "step-5",
       "order": 5,
       "badge": "Paso 5",
-      "title": "Respuestas, visitas a SBB y Spitex",
-      "subtitle": "finden y gefallen, reacciones, pronunciación -en, entradas SBB y gráfico Spitex",
+      "title": "Reacciones, horarios de SBB y Spitex",
+      "subtitle": "finden y gefallen, reacciones, pronunciación de -en, boletos SBB y horario Spitex",
       "minutes": 7,
       "items": [
         {
@@ -1148,9 +1148,9 @@
     {
       "id": "l06-s1-01",
       "stepId": "step-1",
-      "topic": "Lección 1 · Clima y grados",
+      "topic": "Paso 1 · Clima y grados",
       "type": "choice",
-      "promptRu": "En Lokarno, el calor es de 25 grados. ¿Cuál es la frase correcta?",
+      "promptRu": "En Locarno hace 25 grados. ¿Cuál es la frase correcta?",
       "contextDe": "Die Sonne scheint. ___ 25 Grad.",
       "options": [
         "Es ist",
@@ -1159,40 +1159,40 @@
         "Es bleibt"
       ],
       "correctIndex": 1,
-      "explanationRu": "Con todos los números, excepto uno `Es sind`: **Es sind 25 Grad.** (`Es ist` sólo con `ein Grad` o `minus ein Grad`)."
+      "explanationRu": "Con todos los números excepto uno se usa `Es sind`: **Es sind 25 Grad.** (`Es ist` va solo con `ein Grad` o `minus ein Grad`)."
     },
     {
       "id": "l06-s1-02",
       "stepId": "step-1",
-      "topic": "Lección 1 · frases meteorológicas",
+      "topic": "Paso 1 · Frases sobre el clima",
       "type": "match",
-      "promptRu": "Conecta la frase alemana sobre el clima con su traducción:",
+      "promptRu": "Une cada frase alemana sobre el clima con su traducción:",
       "pairs": [
         {
           "left": "Es schneit.",
-          "right": "Está nevando."
+          "right": "Nieva."
         },
         {
           "left": "Es ist bewölkt.",
-          "right": "Nublada."
+          "right": "Está nublado."
         },
         {
           "left": "Die Sonne scheint.",
-          "right": "El sol brilla."
+          "right": "Brilla el sol."
         },
         {
           "left": "Es ist windig.",
-          "right": "Viento."
+          "right": "Hace viento."
         }
       ],
-      "explanationRu": "Glagoras `schneien` y `scheinen` describen el acto y los adjetivos `bewölkt` y `windig` van con `Es ist`."
+      "explanationRu": "Los verbos `schneien` y `scheinen` describen la acción, y los adjetivos `bewölkt` y `windig` van con `Es ist`."
     },
     {
       "id": "l06-s1-03",
       "stepId": "step-1",
-      "topic": "Lección 1 · Tiempos del año y la luz",
+      "topic": "Paso 1 · Estaciones y puntos cardinales",
       "type": "cloze",
-      "promptRu": "Pon los pretextos necesarios para la época del año, el lado de la luz y la ciudad:",
+      "promptRu": "Coloca las preposiciones correctas para la estación, el punto cardinal y la ciudad:",
       "parts": [
         "",
         " Winter ist es kalt. Basel liegt ",
@@ -1210,16 +1210,16 @@
         "im",
         "in"
       ],
-      "translationRu": "En invierno hace frío, Basilea está en el norte y Berna está lloviendo.",
-      "explanationRu": "Los tiempos del año y los lados del mundo siempre van con `im` (`Im Winter`, `im Norden`), a Ciudades `in` (`in Bern`)."
+      "translationRu": "En invierno hace frío. Basilea está en el norte y en Berna llueve.",
+      "explanationRu": "Las estaciones del año y los puntos cardinales siempre van con `im` (`Im Winter`, `im Norden`), y las ciudades con `in` (`in Bern`)."
     },
     {
       "id": "l06-s1-04",
       "stepId": "step-1",
-      "topic": "Lección 1 · El tiempo favorito",
+      "topic": "Paso 1 · Clima favorito",
       "type": "builder",
-      "promptRu": "Reúne la frase de que no te gusta la lluvia. Regen):",
-      "translationRu": "No me gusta la lluvia.",
+      "promptRu": "Forma la frase para decir que no te gusta nada la lluvia (empieza con Regen):",
+      "translationRu": "La lluvia no me gusta nada.",
       "correctTokens": [
         "Regen",
         "mag",
@@ -1231,14 +1231,14 @@
         "finde",
         "kein"
       ],
-      "explanationRu": "Palabra `Regen` por el acento, el verbo **mag** en segundo lugar, detrás de él `ich` y fortalecimiento `gar nicht`."
+      "explanationRu": "`Regen` va en 1.ª posición para dar énfasis, el verbo **mag** en 2.ª, seguido de `ich` y el refuerzo `gar nicht`."
     },
     {
       "id": "l06-s2-01",
       "stepId": "step-2",
-      "topic": "Lección 2 · Akkusativ",
+      "topic": "Paso 2 · Akkusativ",
       "type": "choice",
-      "promptRu": "Escoge el artículo correcto de Akkusativ para hombres (der Käse)):",
+      "promptRu": "Elige el artículo correcto en Akkusativ para el masculino (der Käse):",
       "contextDe": "Sag mal, Sofia: Hast du ___ Käse?",
       "options": [
         "der",
@@ -1247,14 +1247,14 @@
         "die"
       ],
       "correctIndex": 1,
-      "explanationRu": "Después `haben` ¿Qué es lo que necesita Akkusativ? `der` cambia a **den**: **Hast du den Käse?**"
+      "explanationRu": "Después de `haben` hace falta Akkusativ: `der` cambia a **den**: **Hast du den Käse?**"
     },
     {
       "id": "l06-s2-02",
       "stepId": "step-2",
-      "topic": "Lección 2 · Contrasta y orden de las palabras",
+      "topic": "Paso 2 · Contraste y orden de palabras",
       "type": "cloze",
-      "promptRu": "Rellena el diálogo sobre los productos de Akkusativ:",
+      "promptRu": "Completa el diálogo sobre los productos en Akkusativ:",
       "parts": [
         "Hast du ",
         " Apfelsaft? — Tut mir leid, ",
@@ -1272,18 +1272,18 @@
         "den",
         "die"
       ],
-      "translationRu": "¿Tienes jugo de manzana? Lo siento, no tengo jugo de manzana, pero tengo leche.",
-      "explanationRu": "`der Apfelsaft` en Akkusativ → **den Apfelsaft** (incluso cuando se encuentra en el primer lugar; el parto femenino `die Milch` no cambia."
+      "translationRu": "¿Tienes el jugo de manzana? — Lo siento, el jugo de manzana no lo tengo, pero la leche sí.",
+      "explanationRu": "`der Apfelsaft` en Akkusativ → **den Apfelsaft** (incluso en 1.ª posición); el femenino `die Milch` no cambia."
     },
     {
       "id": "l06-s2-03",
       "stepId": "step-2",
-      "topic": "Lección 2 · Orden en el quiosco de CH",
+      "topic": "Paso 2 · Pedido en un quiosco suizo",
       "type": "dialogue",
-      "situationRu": "Pides comida y bebidas en un quiosco suizo",
-      "speakerName": "Vendedor de quiosco",
+      "situationRu": "Pides comida y bebida en un quiosco suizo",
+      "speakerName": "Vendedor del quiosco",
       "speakerLineDe": "Grüezi! Was möchten Sie bitte?",
-      "speakerLineRu": "Hola. ¿Qué quiere?",
+      "speakerLineRu": "¡Buenos días! ¿Qué desea?",
       "options": [
         "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
         "Ich möchte ein Hamburger, eine Bratwurst und einen Cola.",
@@ -1291,40 +1291,40 @@
         "Ich möchte keinen Hamburger, sondern ein Bratwurst."
       ],
       "correctIndex": 0,
-      "explanationRu": "`der Hamburger` → **einen Hamburger**, `die Bratwurst` → **eine Bratwurst**, suiza `das Cola` nivel medio → **ein Cola**."
+      "explanationRu": "`der Hamburger` → **einen Hamburger**, `die Bratwurst` → **eine Bratwurst**, y en Suiza `das Cola` es neutro → **ein Cola**."
     },
     {
       "id": "l06-s2-04",
       "stepId": "step-2",
-      "topic": "Lección 2 · Palabras complicadas y comida suiza",
+      "topic": "Paso 2 · Palabras compuestas y comida suiza",
       "type": "match",
-      "promptRu": "Conecta la palabra con su significado exacto:",
+      "promptRu": "Une cada palabra con su significado exacto:",
       "pairs": [
         {
           "left": "die Glace",
-          "right": "helado (Suiza)"
+          "right": "helado"
         },
         {
           "left": "das Wienerli",
-          "right": "salchicha de Viena"
+          "right": "salchicha vienesa"
         },
         {
           "left": "der Kartoffelsalat",
-          "right": "ensalada de patatas"
+          "right": "ensalada de papa"
         },
         {
           "left": "das Muulörgeli",
           "right": "armónica"
         }
       ],
-      "explanationRu": "`die Glace`, `das Wienerli` y `das Muulörgeli` — palabras suizas; `der Kartoffelsalat` el nacimiento hace la última palabra `der Salat`."
+      "explanationRu": "`die Glace`, `das Wienerli` y `das Muulörgeli` son palabras suizas; en `der Kartoffelsalat`, el género lo define la última palabra (`der Salat`)."
     },
     {
       "id": "l06-s3-01",
       "stepId": "step-3",
-      "topic": "Lección 3 · Ja, Nein, Doch",
+      "topic": "Paso 3 · Ja, Nein, Doch",
       "type": "choice",
-      "promptRu": "Papá pregunta por la negación, pero tienes el queso. ¿Cómo respondes?",
+      "promptRu": "Papá pregunta en negativo, pero tú sí tienes el queso. ¿Cómo respondes?",
       "contextDe": "Haben wir den Käse nicht dabei? — ___, hier ist er!",
       "options": [
         "Ja",
@@ -1333,17 +1333,17 @@
         "Lieber"
       ],
       "correctIndex": 2,
-      "explanationRu": "Hay una pregunta `nicht`. Para refutar la negación y decir: \"No, el queso está comiendo!\" Necesito una respuesta **Doch**."
+      "explanationRu": "La pregunta lleva `nicht`. Para contradecir la negación y decir «¡Sí, aquí está!», hace falta **Doch**."
     },
     {
       "id": "l06-s3-02",
       "stepId": "step-3",
-      "topic": "Lección 3 · Diálogo con Doch",
+      "topic": "Paso 3 · Diálogo con Doch",
       "type": "dialogue",
-      "situationRu": "Un amigo cree que no te gusta el fútbol, pero en realidad lo amas",
+      "situationRu": "Un amigo piensa que no te gusta el fútbol, pero en realidad te encanta",
       "speakerName": "Tim",
       "speakerLineDe": "Warum nicht? Spielst du nicht gern Fussball?",
-      "speakerLineRu": "¿No te gusta jugar al fútbol?",
+      "speakerLineRu": "¿No te gusta jugar fútbol?",
       "options": [
         "Doch. Aber ich habe keine Zeit.",
         "Ja. Aber ich habe keine Zeit.",
@@ -1351,14 +1351,14 @@
         "Doch, ich spiele gar nicht gern Fussball."
       ],
       "correctIndex": 0,
-      "explanationRu": "Negativo (`nicht gern`). La objeción afirmativa se basa únicamente en la **Doch**: **Doch. Aber ich habe keine Zeit.**"
+      "explanationRu": "La pregunta es negativa (`nicht gern`). La respuesta afirmativa que contradice empieza solo con **Doch**: **Doch. Aber ich habe keine Zeit.**"
     },
     {
       "id": "l06-s3-03",
       "stepId": "step-3",
-      "topic": "Lección 3 · Glagol nehmen",
+      "topic": "Paso 3 · Verbo nehmen",
       "type": "cloze",
-      "promptRu": "Introdúzcase la forma correcta del verbo nehmen para \"er/sie \" y \" du \":",
+      "promptRu": "Completa con la forma correcta del verbo nehmen para «er/sie» y «du»:",
       "parts": [
         "Amélie ",
         " den Hamburger. ",
@@ -1374,15 +1374,15 @@
         "nimmt",
         "Nimmst"
       ],
-      "translationRu": "Amélie va a tomar una hamburguesa. ¿Quieres una hamburguesa, Emmanuel?",
-      "explanationRu": "U `nehmen` en `du` y `er/es/sie` vocales `e` cambia a `i`, `h` desaparece `m` duplicado: **Amélie nimmt**, **Nimmst du**."
+      "translationRu": "Amélie toma la hamburguesa. ¿Tú también tomas una hamburguesa, Emmanuel?",
+      "explanationRu": "En `nehmen`, para `du` y `er/es/sie`, la vocal `e` cambia a `i`, desaparece la `h` y se duplica la `m`: **Amélie nimmt**, **Nimmst du**."
     },
     {
       "id": "l06-s3-04",
       "stepId": "step-3",
-      "topic": "Lección 3 · Selección de lieber",
+      "topic": "Paso 3 · Preferencia con lieber",
       "type": "builder",
-      "promptRu": "Reúne la frase para elegir el queso:",
+      "promptRu": "Forma la frase para elegir queso:",
       "translationRu": "Pero prefiero queso.",
       "correctTokens": [
         "Aber",
@@ -1395,14 +1395,14 @@
         "doch",
         "nehmt"
       ],
-      "explanationRu": "Unión `Aber` en posición cero, `ich` — Primera, verbo **möchte** — Dos, luego `lieber Käse`."
+      "explanationRu": "La conjunción `Aber` ocupa la posición 0, `ich` va 1.º, el verbo **möchte** va 2.º y luego sigue `lieber Käse`."
     },
     {
       "id": "l06-s4-01",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Hobby y Lieblings-",
+      "topic": "Paso 4 · Aficiones y Lieblings-",
       "type": "match",
-      "promptRu": "Conecta la palabra con el marcador Lieblings- con la forma correcta de mein / meine:",
+      "promptRu": "Une cada palabra con Lieblings- con la forma correcta de mein / meine:",
       "pairs": [
         {
           "left": "Mein Lieblingsfilm",
@@ -1421,14 +1421,14 @@
           "right": "ist Blau."
         }
       ],
-      "explanationRu": "`der Film` y `das Buch` → **Mein**, y palabras femeninas `die Musik` y `die Farbe` → **Meine**."
+      "explanationRu": "`der Film` y `das Buch` llevan **Mein**, y las palabras femeninas `die Musik` y `die Farbe` llevan **Meine**."
     },
     {
       "id": "l06-s4-02",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Actividades recreativas suizas",
+      "topic": "Paso 4 · Ocio suizo",
       "type": "choice",
-      "promptRu": "¿Cómo es natural decir en Suiza que me gusta montar en bicicleta y freír en la parrilla?",
+      "promptRu": "¿Cómo se dice con naturalidad en Suiza que en verano te gusta andar en bicicleta y hacer parrillada?",
       "options": [
         "Im Sommer fahre ich gern Velo und grilliere.",
         "Im Sommer fahren ich gern Velo und grilliert.",
@@ -1436,14 +1436,14 @@
         "Im Sommer fährst ich gern Velo und grilliere."
       ],
       "correctIndex": 0,
-      "explanationRu": "Los tiempos del año vienen de `im` (`Im Sommer`), para `ich` vocales en `fahren` sin cambios (`fahre`), a Suizo — **Velo** y **grillieren**."
+      "explanationRu": "Las estaciones van con `im` (`Im Sommer`), con `ich` la vocal de `fahren` no cambia (`fahre`), y en Suiza se dice **Velo** y **grillieren**."
     },
     {
       "id": "l06-s4-03",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Vokalwechsel en el chat",
+      "topic": "Paso 4 · Vokalwechsel en el chat",
       "type": "cloze",
-      "promptRu": "Introdúzcase la forma correcta de los verbos lesen, fahren y treffen:",
+      "promptRu": "Completa con la forma correcta de lesen, fahren y treffen:",
       "parts": [
         "",
         " du viel, Halil? — Ja, sehr viel. Und du, Chiara: ",
@@ -1461,16 +1461,16 @@
         "fährst",
         "triffst"
       ],
-      "translationRu": "¿Te gusta montar en bicicleta y salir con tus amigos?",
-      "explanationRu": "En forma `du` los tres turnos de voz funcionan: `lesen → liest`, `fahren → fährst`, `treffen → triffst`."
+      "translationRu": "¿Lees mucho, Halil? — Sí, muchísimo. ¿Y tú, Chiara: te gusta andar en bicicleta y reunirte con amigos?",
+      "explanationRu": "En la forma `du` se aplican los tres cambios de vocal: `lesen → liest`, `fahren → fährst`, `treffen → triffst`."
     },
     {
       "id": "l06-s4-04",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Orden de palabras sobre hobby",
+      "topic": "Paso 4 · Orden de palabras sobre aficiones",
       "type": "builder",
-      "promptRu": "Reúne una frase sobre el tiempo libre (empeza con In meiner Freizeit)):",
-      "translationRu": "En mi tiempo libre, me gusta salir con amigos.",
+      "promptRu": "Forma la frase sobre el tiempo libre (empieza con In meiner Freizeit):",
+      "translationRu": "En mi tiempo libre me gusta reunirme con amigos.",
       "correctTokens": [
         "In",
         "meiner",
@@ -1484,14 +1484,14 @@
         "triffst",
         "trefft"
       ],
-      "explanationRu": "Antecedentes `In meiner Freizeit` ocupa el primer lugar, verbo **treffe** (para `ich` no hay cambio de vocal) parado en la segunda, más adelante `ich gern Freunde`."
+      "explanationRu": "El complemento `In meiner Freizeit` ocupa la 1.ª posición, el verbo **treffe** (con `ich` no cambia la vocal) va 2.º y luego sigue `ich gern Freunde`."
     },
     {
       "id": "l06-s5-01",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Dos valores de finden",
+      "topic": "Paso 5 · Dos significados de finden",
       "type": "choice",
-      "promptRu": "¿En qué frase se refiere el verbo finden a calcular / evaluar en lugar de encontrar el objeto?",
+      "promptRu": "¿En qué frase significa finden «opinar / parecer» y no «encontrar un objeto»?",
       "options": [
         "Ich finde mein Smartphone nicht.",
         "Entschuldigung, wo finde ich Milch?",
@@ -1499,17 +1499,17 @@
         "Tim findet den Käse."
       ],
       "correctIndex": 2,
-      "explanationRu": "**Chiara findet Hunde super** — las otras tres frases se refieren a la búsqueda de una materia."
+      "explanationRu": "**Chiara findet Hunde super** expresa opinión; las otras tres frases hablan de buscar un objeto."
     },
     {
       "id": "l06-s5-02",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Respuestas al diálogo",
+      "topic": "Paso 5 · Reacciones en el diálogo",
       "type": "dialogue",
-      "situationRu": "Un amigo nota que la casa ha terminado con la harina de panqueques, pero vas rápido a la tienda",
+      "situationRu": "Un amigo nota que se acabó la harina para los panqueques, pero tú vas rápido a comprar",
       "speakerName": "Karim",
       "speakerLineDe": "Oh, wie dumm! Wir haben kein Mehl mehr.",
-      "speakerLineRu": "No tenemos más harina.",
+      "speakerLineRu": "¡Qué lástima! Ya no tenemos harina.",
       "options": [
         "Kein Problem. Ich gehe schnell einkaufen.",
         "Leider nicht. Das Foto gefällt mir sehr.",
@@ -1517,14 +1517,14 @@
         "Schau mal! Es sind minus zwei Grad."
       ],
       "correctIndex": 0,
-      "explanationRu": "Una pequeña mierda (`Oh, wie dumm!`) responden con calma **Kein Problem** (Sin problemas) y ofrecen una solución."
+      "explanationRu": "Ante un pequeño contratiempo (`Oh, wie dumm!`) se responde con calma **Kein Problem** (No hay problema) y se ofrece una solución."
     },
     {
       "id": "l06-s5-03",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · SBB y billetes en Suiza",
+      "topic": "Paso 5 · SBB y boletos en Suiza",
       "type": "choice",
-      "promptRu": "Monir tiene una bici en la funda (zusammengeklappt und in einer Tasche). ¿Necesita a Velobillett en el tren de SBB?",
+      "promptRu": "Monir lleva una bicicleta plegable en su funda (zusammengeklappt und in einer Tasche). ¿Necesita un Velobillett en el tren de SBB?",
       "options": [
         "Nein, er kann es kostenlos als Handgepäck mitnehmen.",
         "Ja, jedes Velo braucht immer zwei Billette.",
@@ -1532,40 +1532,40 @@
         "Nein, Velos sind in Zügen verboten."
       ],
       "correctIndex": 0,
-      "explanationRu": "Según las reglas de SBB, una bicicleta normal requiere `Velobillett`, y la bicicleta de la caldera está en camino **es gratis como equipaje de mano** (`kostenlos als Handgepäck`)."
+      "explanationRu": "Según las normas de SBB, una bicicleta normal requiere `Velobillett`, pero una plegable en funda **viaja gratis como equipaje de mano** (`kostenlos als Handgepäck`)."
     },
     {
       "id": "l06-s5-04",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Los trenes de SBB y la gráfica de Spitex",
+      "topic": "Paso 5 · Boletos SBB y horario Spitex",
       "type": "match",
-      "promptRu": "Conecta el término de la gráfica SBB y la gráfica Spitex con su significado:",
+      "promptRu": "Une cada término del horario SBB o del plan de Spitex con su significado:",
       "pairs": [
         {
           "left": "Hin- und Rückfahrt",
-          "right": "viajes de ida y vuelta"
+          "right": "viaje de ida y vuelta"
         },
         {
           "left": "Halbtax",
-          "right": "préstamo con descuento 50%"
+          "right": "abono con 50 % de descuento"
         },
         {
           "left": "Frühdienst",
-          "right": "cambio de turno matutino"
+          "right": "turno de mañana"
         },
         {
           "left": "beim Aufstehen helfen",
           "right": "ayudar a levantarse"
         }
       ],
-      "explanationRu": "`Hin- und Rückfahrt` y `Halbtax` se encuentran en la compra de boletos de SBB, y `Frühdienst` y `beim Aufstehen helfen` — en la agenda de Spitex."
+      "explanationRu": "`Hin- und Rückfahrt` y `Halbtax` aparecen al comprar boletos en SBB, mientras que `Frühdienst` y `beim Aufstehen helfen` pertenecen al plan de turnos de Spitex."
     },
     {
       "id": "l06-s6-01",
       "stepId": "step-6",
-      "topic": "Resultado · der, den, im",
+      "topic": "Resumen · der, den, im",
       "type": "cloze",
-      "promptRu": "Elige la palabra correcta (der, den o im) para la época del año y el lado de la luz:",
+      "promptRu": "Elige la palabra correcta (der, den o im) para la estación y el punto cardinal:",
       "parts": [
         "Ich finde ",
         " Sommer schön. ",
@@ -1583,15 +1583,15 @@
         "Im",
         "der"
       ],
-      "translationRu": "Me gusta el verano, el verano es cálido, me gusta el norte.",
-      "explanationRu": "Después `finden` necesito a Akkusativ (`den Sommer`), «en el verano _____ — `Im Sommer`, a c `gefallen` que se encuentra en Nominativ (`der Norden`)."
+      "translationRu": "El verano me parece lindo. En verano hace calor. Me gusta el norte.",
+      "explanationRu": "Después de `finden` va Akkusativ (`den Sommer`), «en verano» = `Im Sommer`, y con `gefallen` el objeto va en Nominativ (`der Norden`)."
     },
     {
       "id": "l06-s6-02",
       "stepId": "step-6",
-      "topic": "Resultado · Fin de Akkusativ",
+      "topic": "Resumen · Terminaciones de Akkusativ",
       "type": "choice",
-      "promptRu": "Escoge la frase sin un solo error en el arte de Akkusativ:",
+      "promptRu": "Elige la frase sin ningún error en los artículos en Akkusativ:",
       "options": [
         "Mama hat keinen Kuchen, aber sie hat einen Salat und eine Bratwurst.",
         "Mama hat kein Kuchen, aber sie hat einen Salat und eine Bratwurst.",
@@ -1604,9 +1604,9 @@
     {
       "id": "l06-s6-03",
       "stepId": "step-6",
-      "topic": "Resultado · Una pregunta para ti y una respuesta de Doch",
+      "topic": "Resumen · Pregunta con nicht y respuesta Doch",
       "type": "dialogue",
-      "situationRu": "El entrevistador se pregunta si no te gusta el clima de hoy y a ti te gusta mucho",
+      "situationRu": "Tu interlocutora pregunta si no te gusta el clima de hoy, pero a ti te gusta mucho",
       "speakerName": "Pauline",
       "speakerLineDe": "Gefällt dir das Wetter heute nicht?",
       "speakerLineRu": "¿No te gusta el clima hoy?",
@@ -1617,14 +1617,14 @@
         "Doch, das Wetter ist leider schlecht."
       ],
       "correctIndex": 0,
-      "explanationRu": "La pregunta negativa (`nicht`) la objeción afirmativa siempre comienza con **Doch**."
+      "explanationRu": "Ante una pregunta negativa (`nicht`), la respuesta afirmativa que la contradice siempre empieza con **Doch**."
     },
     {
       "id": "l06-s6-04",
       "stepId": "step-6",
-      "topic": "Resultado · Recapitulación de los pasatiempos",
+      "topic": "Resumen · Pregunta sobre aficiones",
       "type": "builder",
-      "promptRu": "Reúne una pregunta sobre el tiempo libre:",
+      "promptRu": "Forma una pregunta sobre el tiempo libre:",
       "translationRu": "¿Qué haces en tu tiempo libre?",
       "correctTokens": [
         "Was",
@@ -1638,43 +1638,43 @@
         "machen",
         "den"
       ],
-      "explanationRu": "En W-, la primera pregunta es: `Was`, en el segundo verbo **machst**, más tarde `du` y expresión `in der Freizeit` (`die Freizeit` después `in` ahí es donde da `in der Freizeit`)."
+      "explanationRu": "En la pregunta con palabra interrogativa, `Was` va 1.º, el verbo **machst** va 2.º, luego `du` y la expresión `in der Freizeit` (`die Freizeit` después de `in` toma `der`)."
     }
   ],
   "practiceTopics": [
     {
       "id": "pt-06-a",
       "badge": "Sección A · Clima",
-      "title": "El clima, los tiempos del año y los lados del mundo",
-      "subtitle": "Grados, pronósticos, im Sommer / im Norden y el clima favorito",
+      "title": "El clima, las estaciones y los puntos cardinales",
+      "subtitle": "Grados, pronósticos, im Sommer / im Norden y clima favorito",
       "stepId": "step-1"
     },
     {
       "id": "pt-06-b",
       "badge": "Sección B · Akkusativ",
       "title": "Akkusativ y pedido en un quiosco",
-      "subtitle": "den / einen / keinen / meinen, palabras complejas y menú suizo",
+      "subtitle": "den / einen / keinen / meinen, palabras compuestas y menú suizo",
       "stepId": "step-2"
     },
     {
       "id": "pt-06-c",
       "badge": "Sección C · Doch",
-      "title": "Respuestas de Ja / Nein / Doch y nehmen",
-      "subtitle": "Cuestiones negativas, elección de lieber y formulario nehmen",
+      "title": "Respuestas Ja / Nein / Doch y nehmen",
+      "subtitle": "Preguntas negativas, preferencia con lieber y formas de nehmen",
       "stepId": "step-3"
     },
     {
       "id": "pt-06-d",
-      "badge": "Secciones de D-E · Hobby",
-      "title": "Hobby, Vokalwechsel, Reacción y SBB",
-      "subtitle": "lesen, treffen, fahren, Lieblings-, finden, gefallen y entradas",
+      "badge": "Secciones D–E · Aficiones",
+      "title": "Aficiones, Vokalwechsel, reacciones y SBB",
+      "subtitle": "lesen, treffen, fahren, Lieblings-, finden, gefallen y boletos",
       "stepId": "step-4"
     },
     {
       "id": "pt-06-test",
       "badge": "Resumen",
       "title": "Práctica final",
-      "subtitle": "Elaboración conjunta de todas las reglas, palabras suizas y ortografías",
+      "subtitle": "Repaso conjunto de todas las reglas, palabras suizas y ortografía",
       "stepId": "step-6"
     }
   ],
@@ -1683,9 +1683,9 @@
       "id": "l06-p-01",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · El tiempo en las ciudades de CH",
+      "topic": "A · El clima en ciudades de Suiza",
       "type": "choice",
-      "promptRu": "En el mapa del tiempo en St. Moritz, 1o de C y la nieve. ¿Cuál es la frase correcta?",
+      "promptRu": "En el mapa del tiempo de St. Moritz marca -1 °C y nieve. ¿Cuál es la frase correcta?",
       "options": [
         "Es ist minus ein Grad und es schneit.",
         "Es sind minus ein Grad und es regnet.",
@@ -1693,15 +1693,15 @@
         "Es sind eins Grad und es ist heiss."
       ],
       "correctIndex": 0,
-      "explanationRu": "Con una unidad `Es ist` (**Es ist minus ein Grad**), a La nieve está nevando — **es schneit**."
+      "explanationRu": "Con 1 grado se usa `Es ist` (**Es ist minus ein Grad**), y «nieva» = **es schneit**."
     },
     {
       "id": "l06-p-02",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Temperatura por debajo de cero",
+      "topic": "A · Temperatura bajo cero",
       "type": "choice",
-      "promptRu": "¿Cómo se dice en alemán a \"minus zwei Grad\"?",
+      "promptRu": "¿De qué otra forma se dice «minus zwei Grad» en alemán?",
       "options": [
         "zwei Grad unter Null",
         "zwei Grad über Null",
@@ -1709,15 +1709,15 @@
         "bis zu zwei Grad"
       ],
       "correctIndex": 0,
-      "explanationRu": "La temperatura negativa se llama dos formas: `minus zwei Grad` o **zwei Grad unter Null** (dos grados por debajo de cero)."
+      "explanationRu": "La temperatura bajo cero se expresa de dos formas: `minus zwei Grad` o **zwei Grad unter Null** (dos grados bajo cero)."
     },
     {
       "id": "l06-p-03",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Proyección meteorológica",
+      "topic": "A · Pronóstico del tiempo",
       "type": "cloze",
-      "promptRu": "Llena el pronóstico del tiempo con palabras del informe:",
+      "promptRu": "Completa el pronóstico del tiempo con palabras del parte meteorológico:",
       "parts": [
         "Am Vormittag ",
         " Regen. Am Nachmittag ",
@@ -1735,16 +1735,16 @@
         "bleibt",
         "steigen"
       ],
-      "translationRu": "Llueve hasta la hora de comer, y después de la hora de comer, la temperatura subirá a 16 grados.",
-      "explanationRu": "Conexiones sostenibles de la previsión: `Es fällt Regen` (llueve), `es bleibt trocken` (seco), `die Temperaturen steigen auf …` (la temperatura se eleva a...)."
+      "translationRu": "A media mañana cae lluvia. Por la tarde sigue seco y las temperaturas suben a 16 grados.",
+      "explanationRu": "Expresiones fijas del pronóstico: `Es fällt Regen` (cae lluvia), `es bleibt trocken` (sigue seco), `die Temperaturen steigen auf …` (las temperaturas suben a…)."
     },
     {
       "id": "l06-p-04",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Negación del tiempo",
+      "topic": "A · Negación del clima",
       "type": "choice",
-      "promptRu": "Elige la negación correcta de la acusación «Es regnet und es ist windig»:",
+      "promptRu": "Elige la negación correcta de la frase «Es regnet und es ist windig»:",
       "options": [
         "Nein, es regnet nicht und es ist nicht windig.",
         "Nein, es nicht regnet und es nicht ist windig.",
@@ -1752,7 +1752,7 @@
         "Nein, es ist nicht regnet und es windig nicht."
       ],
       "correctIndex": 0,
-      "explanationRu": "Con verbo (`es regnet nicht`) y adjetivo (`es ist nicht windig`) lo hacen `nicht` después del verbo."
+      "explanationRu": "Con verbo (`es regnet nicht`) y con adjetivo (`es ist nicht windig`), `nicht` va después del verbo."
     },
     {
       "id": "l06-p-05",
@@ -1760,7 +1760,7 @@
       "practiceTopicId": "pt-06-a",
       "topic": "A · Mapa de Suiza",
       "type": "match",
-      "promptRu": "Conecta la ciudad suiza con su ubicación en el mapa:",
+      "promptRu": "Une cada ciudad suiza con su ubicación en el mapa:",
       "pairs": [
         {
           "left": "Basel",
@@ -1779,15 +1779,15 @@
           "right": "im Südwesten"
         }
       ],
-      "explanationRu": "Las partes del mundo siempre van con `im`: Basilea al norte, Locarno al sur, Kur al este, Ginebra al suroeste."
+      "explanationRu": "Los puntos cardinales siempre van con `im`: Basilea en el norte, Locarno en el sur, Chur en el este, Ginebra en el suroeste."
     },
     {
       "id": "l06-p-06",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Hipótesis del tiempo",
+      "topic": "A · Preposiciones de tiempo",
       "type": "cloze",
-      "promptRu": "Recoge la excusa correcta (im, am, um o in) para cada frase:",
+      "promptRu": "Elige la preposición correcta (im, am, um o in) para cada caso:",
       "parts": [
         "",
         " Frühling ist es angenehm. ",
@@ -1807,8 +1807,8 @@
         "um",
         "in"
       ],
-      "translationRu": "El lunes a las tres, y la nieve está nevando por la noche.",
-      "explanationRu": "Hora del año → `Im Frühling`, día de la semana → `Am Montag`, horas → `um drei Uhr`, exclusión esta noche → `in der Nacht`."
+      "translationRu": "En primavera el clima es agradable. El lunes trabajamos a las tres y por la noche nieva.",
+      "explanationRu": "Estación del año → `Im Frühling`, día de la semana → `Am Montag`, hora → `um drei Uhr`, excepción con la noche → `in der Nacht`."
     },
     {
       "id": "l06-p-07",
@@ -1830,9 +1830,9 @@
       "id": "l06-p-08",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Tiempo del año en Davos",
+      "topic": "A · Estaciones en Davos",
       "type": "cloze",
-      "promptRu": "Rellena la historia del tiempo en España y Davos:",
+      "promptRu": "Completa el relato sobre el clima en España y Davos:",
       "parts": [
         "Der ",
         " in der Schweiz ist super. In Spanien ist es oft sehr ",
@@ -1850,8 +1850,8 @@
         "heiss",
         "Schnee"
       ],
-      "translationRu": "El invierno en Suiza es genial, España hace mucho calor, pero aquí, en Davos, me gusta mucho la nieve.",
-      "explanationRu": "En contraste con el calor de España (`heiss`) y el invierno de Davos (`Winter`, `Schnee`)."
+      "translationRu": "El invierno en Suiza es genial. En España a menudo hace mucho calor. ¡Pero aquí en Davos la nieve me parece estupenda!",
+      "explanationRu": "Contraste entre el calor de España (`heiss`) y el invierno en Davos (`Winter`, `Schnee`)."
     },
     {
       "id": "l06-p-09",
@@ -1859,7 +1859,7 @@
       "practiceTopicId": "pt-06-a",
       "topic": "A · Diálogo sobre el clima",
       "type": "dialogue",
-      "situationRu": "Alguien que conozco pregunta cuál es tu clima favorito",
+      "situationRu": "Un conocido pregunta cuál es tu clima favorito",
       "speakerName": "Lucas",
       "speakerLineDe": "Was ist dein Lieblingswetter?",
       "speakerLineRu": "¿Cuál es tu clima favorito?",
@@ -1870,16 +1870,16 @@
         "Am Bodensee sinken die Temperaturen auf 10 Grad."
       ],
       "correctIndex": 0,
-      "explanationRu": "La pregunta sobre el tiempo favorito responde a través de `Ich mag …` o `Ich finde … gut`: **Ich mag Wind. Dann gehe ich spazieren.**"
+      "explanationRu": "A la pregunta sobre el clima favorito se responde con `Ich mag …` o `Ich finde … gut`: **Ich mag Wind. Dann gehe ich spazieren.**"
     },
     {
       "id": "l06-p-10",
       "stepId": "step-1",
       "practiceTopicId": "pt-06-a",
-      "topic": "A · Recolección de pronósticos",
+      "topic": "A · Orden de palabras en el pronóstico",
       "type": "builder",
-      "promptRu": "Recoge una frase del pronóstico meteorológico de Suiza oriental:",
-      "translationRu": "En primer lugar, está lloviendo en el Este de Suiza.",
+      "promptRu": "Forma una frase del pronóstico meteorológico para la Suiza oriental:",
+      "translationRu": "Sobre todo en la Suiza oriental cae lluvia.",
       "correctTokens": [
         "Vor",
         "allem",
@@ -1893,7 +1893,7 @@
         "fallen",
         "im"
       ],
-      "explanationRu": "`Vor allem in der Ostschweiz` ocupa el primer lugar, verbo **fällt** en segundo lugar, detrás de él `Regen`."
+      "explanationRu": "`Vor allem in der Ostschweiz` ocupa la 1.ª posición, el verbo **fällt** va 2.º y detrás sigue `Regen`."
     },
     {
       "id": "l06-p-11",
@@ -1901,7 +1901,7 @@
       "practiceTopicId": "pt-06-b",
       "topic": "B · Nominativ vs Akkusativ",
       "type": "choice",
-      "promptRu": "¿Cuál es la palabra \"Kuchen\" en Akkusativ?",
+      "promptRu": "¿En qué frase está la palabra «Kuchen» en Akkusativ?",
       "options": [
         "Der Schokoladekuchen ist sehr gut.",
         "Wo ist der Kuchen?",
@@ -1909,15 +1909,15 @@
         "Ist das ein Kuchen?"
       ],
       "correctIndex": 2,
-      "explanationRu": "En la frase **Meine Mutter macht den Kuchen** mamá es un regalo (Nominativ) y el pastel es un complemento directo después de `machen` (Akkusativ → **den Kuchen**)."
+      "explanationRu": "En **Meine Mutter macht den Kuchen**, mamá es el sujeto (Nominativ) y el pastel es el complemento directo tras `machen` (Akkusativ → **den Kuchen**)."
     },
     {
       "id": "l06-p-12",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · picnic: ein / eine / einen",
+      "topic": "B · Pícnic: ein / eine / einen",
       "type": "cloze",
-      "promptRu": "Escoge los artículos correctos en Akkusativ para un picnic:",
+      "promptRu": "Elige los artículos correctos en Akkusativ para un pícnic:",
       "parts": [
         "Ich habe ",
         " Käsesandwich, ",
@@ -1935,8 +1935,8 @@
         "einen",
         "eine"
       ],
-      "translationRu": "Tengo un sándwich de queso, pastel y peras de picnic.",
-      "explanationRu": "`das Käsesandwich` → **ein**, `der Kuchen` (m. en Akkusativ) → **einen**, `die Birne` → **eine**."
+      "translationRu": "Tengo un sándwich de queso, un pastel y una pera para el pícnic.",
+      "explanationRu": "`das Käsesandwich` → **ein**, `der Kuchen` (masc. en Akkusativ) → **einen**, `die Birne` → **eine**."
     },
     {
       "id": "l06-p-13",
@@ -1952,15 +1952,15 @@
         "Wir brauchen Brötchen, einen Flasche Wasser und kein Früchte."
       ],
       "correctIndex": 0,
-      "explanationRu": "`Brötchen` y `Früchte` en plural sin articulo, a `die Flasche` de la mujer → **eine Flasche Wasser**."
+      "explanationRu": "`Brötchen` y `Früchte` van en plural sin artículo, y `die Flasche` es femenino → **eine Flasche Wasser**."
     },
     {
       "id": "l06-p-14",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · Negación de kein en Akkusativ",
+      "topic": "B · Negación kein en Akkusativ",
       "type": "cloze",
-      "promptRu": "Inserta los formularios correctos de kein / keine / keinen:",
+      "promptRu": "Coloca las formas correctas de kein / keine / keinen:",
       "parts": [
         "Tut mir leid, wir haben ",
         " Tomaten, ",
@@ -1978,8 +1978,8 @@
         "keinen",
         "kein"
       ],
-      "translationRu": "Desafortunadamente, ya no tenemos tomates, café y sal.",
-      "explanationRu": "Ign. `die Tomaten` → **keine**, sr. `der Kaffee` → **keinen**, cf. `das Salz` → **kein**."
+      "translationRu": "Lo siento, ya no tenemos tomates, café ni sal.",
+      "explanationRu": "Plural `die Tomaten` → **keine**, masculino `der Kaffee` → **keinen**, neutro `das Salz` → **kein**."
     },
     {
       "id": "l06-p-15",
@@ -1987,7 +1987,7 @@
       "practiceTopicId": "pt-06-b",
       "topic": "B · mein / dein en Akkusativ",
       "type": "cloze",
-      "promptRu": "Paula y un amigo están hablando de comprar muebles. mein / dein:",
+      "promptRu": "Paula y un amigo hablan de comprar muebles. Completa con mein / dein:",
       "parts": [
         "Ich verkaufe ",
         " Schrank und ",
@@ -2005,16 +2005,16 @@
         "meine",
         "deinen"
       ],
-      "translationRu": "Venderé mi armario y mi lámpara.",
-      "explanationRu": "`der Schrank` en Akkusativ consigue el final `-en` (**meinen / deinen Schrank**), y sexo femenino `die Lampe` se queda con `-e` (**meine Lampe**)."
+      "translationRu": "Vendo mi armario y mi lámpara. — ¡Genial, compro tu armario!",
+      "explanationRu": "`der Schrank` en Akkusativ lleva `-en` (**meinen / deinen Schrank**), y el femenino `die Lampe` mantiene `-e` (**meine Lampe**)."
     },
     {
       "id": "l06-p-16",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · Nueva Elena",
+      "topic": "B · La mudanza de Elena",
       "type": "choice",
-      "promptRu": "Elena escribe a una amiga sobre un nuevo apartamento y muebles:",
+      "promptRu": "Elena escribe a una amiga sobre su nuevo apartamento y sus muebles:",
       "contextDe": "Ich habe schon ___ Tisch, ___ Bett und ___ Sofa, aber noch ___ Fernseher.",
       "options": [
         "einen · ein · ein · keinen",
@@ -2023,45 +2023,45 @@
         "ein · ein · ein · keinen"
       ],
       "correctIndex": 0,
-      "explanationRu": "Varones `der Tisch` y `der Fernseher` → **einen** y **keinen**; edad media `das Bett` y `das Sofa` → **ein**."
+      "explanationRu": "Masculino `der Tisch` y `der Fernseher` → **einen** y **keinen**; neutro `das Bett` y `das Sofa` → **ein**."
     },
     {
       "id": "l06-p-17",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · Palabras complicadas (Komposita))",
+      "topic": "B · Palabras compuestas (Komposita)",
       "type": "match",
-      "promptRu": "Define el artículo de cada palabra compleja en su última parte:",
+      "promptRu": "Identifica el artículo de cada palabra compuesta según su última parte:",
       "pairs": [
         {
           "left": "der Orangensaft",
-          "right": "de der Saft (hombre))"
+          "right": "de der Saft (masc.)"
         },
         {
           "left": "das Früchtebrot",
-          "right": "de das Brot (promedio))"
+          "right": "de das Brot (neutro)"
         },
         {
           "left": "die Zimt-Glace",
-          "right": "de die Glace (femenino))"
+          "right": "de die Glace (fem.)"
         },
         {
           "left": "das Schinkensandwich",
-          "right": "de das Sandwich (promedio))"
+          "right": "de das Sandwich (neutro)"
         }
       ],
-      "explanationRu": "El nacimiento de una palabra compleja siempre coincide con la última parte (`Saft`, `Brot`, `Glace`, `Sandwich`)."
+      "explanationRu": "El género de una palabra compuesta siempre coincide con la última parte (`Saft`, `Brot`, `Glace`, `Sandwich`)."
     },
     {
       "id": "l06-p-18",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · Respuesta contraria",
+      "topic": "B · Respuesta con contraste",
       "type": "dialogue",
-      "situationRu": "La cocina de Nina pregunta si tienes azúcar, pero solo tienes sal",
+      "situationRu": "En la cocina Nina pregunta si tienes azúcar, pero solo tienes sal",
       "speakerName": "Nina",
       "speakerLineDe": "Hast du den Zucker?",
-      "speakerLineRu": "¿Tienes azúcar?",
+      "speakerLineRu": "¿Tienes el azúcar?",
       "options": [
         "Nein, den Zucker habe ich nicht, aber das Salz.",
         "Nein, der Zucker habe ich nicht, aber das Salz.",
@@ -2069,32 +2069,32 @@
         "Ja, den Zucker habe ich nicht, aber das Salz."
       ],
       "correctIndex": 0,
-      "explanationRu": "Apéndice `den Zucker` en Akkusativ está en primer lugar, verbo **habe** — en la segunda, después `ich nicht, aber das Salz`."
+      "explanationRu": "El objeto `den Zucker` en Akkusativ va en 1.ª posición, el verbo **habe** va 2.º y después `ich nicht, aber das Salz`."
     },
     {
       "id": "l06-p-19",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · ¿Quién tiene algo?",
+      "topic": "B · ¿Quién tiene el café?",
       "type": "choice",
-      "promptRu": "¿Quién tiene el café en la oferta de \"Den Kaffee hat Mira\"?",
+      "promptRu": "¿Quién tiene el café en la frase «Den Kaffee hat Mira»?",
       "options": [
-        "La paz (den Kaffee ○ Suplemento de Akkusativ, Mira)",
-        "Café (en primer lugar))",
-        "Hablante (ich))",
-        "Nadie ha perdido el café"
+        "Mira (den Kaffee es el objeto en Akkusativ, Mira es el sujeto)",
+        "El café (porque va en 1.ª posición)",
+        "Quien habla (ich)",
+        "Nadie, el café se perdió"
       ],
       "correctIndex": 0,
-      "explanationRu": "Ártico `den` definitivamente muestra Akkusativ (objeto), por lo que funciona exactamente **Mira** ((Para más detalles, véase Nominativ)."
+      "explanationRu": "El artículo `den` indica claramente Akkusativ (objeto), así que quien realiza la acción es **Mira** (sujeto en Nominativ)."
     },
     {
       "id": "l06-p-20",
       "stepId": "step-2",
       "practiceTopicId": "pt-06-b",
-      "topic": "B · Recogida de pedidos",
+      "topic": "B · Formar un pedido",
       "type": "builder",
-      "promptRu": "Reúne patatas fritas con ketchup:",
-      "translationRu": "Quiero una porción de patatas fritas con ketchup, por favor.",
+      "promptRu": "Forma el pedido de papas fritas con kétchup:",
+      "translationRu": "Quiero una ración de papas fritas con kétchup, por favor.",
       "correctTokens": [
         "Ich",
         "möchte",
@@ -2110,15 +2110,15 @@
         "einen",
         "ein"
       ],
-      "explanationRu": "`die Portion` de la mujer → **eine Portion**, después de ella `Pommes frites mit Ketchup`."
+      "explanationRu": "`die Portion` es femenino → **eine Portion**, seguido de `Pommes frites mit Ketchup`."
     },
     {
       "id": "l06-p-21",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Cuestión negativa",
+      "topic": "C · Pregunta afirmativa",
       "type": "choice",
-      "promptRu": "El invitado pregunta si el café está frío, pero el café está caliente. ¿Qué puedo decir?",
+      "promptRu": "Un invitado pregunta si el café está frío, pero el café está caliente. ¿Qué respondes?",
       "contextDe": "Ist der Kaffee schon kalt? — ___, er ist noch sehr warm.",
       "options": [
         "Nein",
@@ -2127,15 +2127,15 @@
         "Lieber"
       ],
       "correctIndex": 0,
-      "explanationRu": "Pregunta **positivo** (no está en él `nicht` o `kein`), por lo tanto, la respuesta negativa requiere lo normal **Nein** — `Doch` no está bien aquí."
+      "explanationRu": "La pregunta es **afirmativa** (no lleva `nicht` ni `kein`), así que la respuesta negativa requiere el habitual **Nein** (`Doch` no sirve aquí)."
     },
     {
       "id": "l06-p-22",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Respuesta de Doch a nicht",
+      "topic": "C · Respuesta Doch ante nicht",
       "type": "choice",
-      "promptRu": "Una amiga cree que el pastel no está delicioso, pero es genial. ¿Qué te parece?",
+      "promptRu": "Una amiga cree que el pastel no está rico, pero está buenísimo. ¿Qué respondes?",
       "contextDe": "Sag mal, ist der Kuchen nicht gut? — ___, er ist sehr gut!",
       "options": [
         "Ja",
@@ -2144,15 +2144,15 @@
         "Warum"
       ],
       "correctIndex": 1,
-      "explanationRu": "Hay una pregunta `nicht`. ¡No, es delicioso! **Doch**."
+      "explanationRu": "La pregunta lleva `nicht`. Para contradecirla y decir «¡Sí, está muy rico!» hace falta **Doch**."
     },
     {
       "id": "l06-p-23",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Confirmar negación",
+      "topic": "C · Confirmar una negación",
       "type": "choice",
-      "promptRu": "Realmente no tienes un perro. ¿Qué puedo decir con keinen?",
+      "promptRu": "De verdad no tienes perro. ¿Cómo respondes a una pregunta con keinen?",
       "contextDe": "Wie bitte? Du hast keinen Hund? — ___.",
       "options": [
         "Ja",
@@ -2161,15 +2161,15 @@
         "Gern"
       ],
       "correctIndex": 2,
-      "explanationRu": "Cuando confirmas una negación, siempre respondes en alemán **Nein**."
+      "explanationRu": "Cuando confirmas una negación, en alemán siempre respondes **Nein**."
     },
     {
       "id": "l06-p-24",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Tres respuestas al pie",
+      "topic": "C · Tres respuestas seguidas",
       "type": "cloze",
-      "promptRu": "Llena tres minidiálogos con las palabras Ja, Nein y Doch:",
+      "promptRu": "Completa tres minidiálogos con Ja, Nein y Doch:",
       "parts": [
         "Hast du Zucker? — ",
         ", hier bitte. · Kommt Elisabeth nicht? — ",
@@ -2187,16 +2187,16 @@
         "Nein",
         "Doch"
       ],
-      "translationRu": "¿Tienes azúcar? · No, no tiene tiempo. · ¡Quiero agua!",
-      "explanationRu": "Cuestión positiva + consentimiento → **Ja**; cuestión negativa + aceptación de la negación → **Nein**; cuestión negativa + objeción → **Doch**."
+      "translationRu": "¿Tienes azúcar? — Sí, aquí tienes. · ¿No viene Elisabeth? — No, no tiene tiempo. · ¿No tienes sed? — ¡Sí, quiero un agua!",
+      "explanationRu": "Pregunta afirmativa + acuerdo → **Ja**; pregunta negativa + confirmación → **Nein**; pregunta negativa + contradicción → **Doch**."
     },
     {
       "id": "l06-p-25",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Unas cuantas preguntas, una respuesta",
+      "topic": "C · Parejas pregunta-respuesta",
       "type": "match",
-      "promptRu": "Conecta cada pregunta con una respuesta lógica:",
+      "promptRu": "Une cada pregunta con su respuesta lógica:",
       "pairs": [
         {
           "left": "Möchtest du Apfelsaft?",
@@ -2215,15 +2215,15 @@
           "right": "Nein, ich glaube, ich esse eine Pizza."
         }
       ],
-      "explanationRu": "Preguntas c) `keinen` aceptan la objeción mediante **Doch**, a Cuestiones positivas `Ja` o `Nein`."
+      "explanationRu": "Las preguntas con `keinen` admiten contradicción con **Doch**, y las preguntas afirmativas se responden con `Ja` o `Nein`."
     },
     {
       "id": "l06-p-26",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Glagol nehmen (ihr))",
+      "topic": "C · Verbo nehmen (ihr)",
       "type": "choice",
-      "promptRu": "El camarero se dirige a la compañía de amigos. «ihr». Elige el formulario correcto. nehmen:",
+      "promptRu": "El mesero se dirige a un grupo de amigos («ihr»). Elige la forma correcta de nehmen:",
       "contextDe": "Ihr ___ doch noch Apfelkuchen, oder?",
       "options": [
         "nimmt",
@@ -2232,15 +2232,15 @@
         "nehmen"
       ],
       "correctIndex": 2,
-      "explanationRu": "U `ihr` la voz raíz nunca cambia: **ihr nehmt** (no `nimmt`)."
+      "explanationRu": "Con `ihr` la vocal de la raíz nunca cambia: **ihr nehmt** (no `nimmt`)."
     },
     {
       "id": "l06-p-27",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Glagole nehmen en el café",
+      "topic": "C · Verbo nehmen en el café",
       "type": "cloze",
-      "promptRu": "Introdúzcase la forma correcta del verbo nehmen para \"Sie ,\" \"wir\" y \"ich\":",
+      "promptRu": "Completa con la forma correcta del verbo nehmen para «Sie», «wir» e «ich»:",
       "parts": [
         "",
         " Sie Milch in den Kaffee? · Was ",
@@ -2258,16 +2258,16 @@
         "nehmen",
         "nehme"
       ],
-      "translationRu": "¿Llevas leche al café? · ¿Qué vamos a tomar, pan blanco o grano? · Tomaré una Coca-Cola.",
-      "explanationRu": "C `Sie` y `wir` formulario `nehmen`, c `ich` — `nehme` (sin cambio de voz)."
+      "translationRu": "¿Toma leche en el café? · ¿Qué pedimos: pan blanco o pan integral? · Yo tomo una cola.",
+      "explanationRu": "Con `Sie` y `wir` se usa `nehmen`, y con `ich` → `nehme` (sin cambio de vocal)."
     },
     {
       "id": "l06-p-28",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Diálogo sobre Philippe",
+      "topic": "C · Diálogo sobre Philipp",
       "type": "dialogue",
-      "situationRu": "La entrevistadora está segura de que Phillip no trabaja en esta ciudad, pero en realidad trabaja aquí con horario",
+      "situationRu": "Tu interlocutora cree que Philipp no trabaja en esta ciudad, pero en realidad sí trabaja aquí",
       "speakerName": "Lena",
       "speakerLineDe": "Arbeitet er nicht hier?",
       "speakerLineRu": "¿No trabaja aquí?",
@@ -2278,7 +2278,7 @@
         "Doch, er arbeitet nicht hier."
       ],
       "correctIndex": 0,
-      "explanationRu": "Pregunta c) `nicht`, a El hecho es positivo → sólo **Doch, er arbeitet hier.**"
+      "explanationRu": "La pregunta lleva `nicht`, pero el hecho es positivo → solo **Doch, er arbeitet hier.**"
     },
     {
       "id": "l06-p-29",
@@ -2286,8 +2286,8 @@
       "practiceTopicId": "pt-06-c",
       "topic": "C · Pregunta con keinen",
       "type": "builder",
-      "promptRu": "Reúne la pregunta negativa de un amigo sobre el salchicha:",
-      "translationRu": "¿No te llevas la salchicha?",
+      "promptRu": "Forma la pregunta negativa para un amigo sobre la salchicha:",
+      "translationRu": "¿No llevas salchicha?",
       "correctTokens": [
         "Nimmst",
         "du",
@@ -2298,15 +2298,15 @@
         "Nehmst",
         "keinen"
       ],
-      "explanationRu": "En Ja-/Nein-, el verbo **Nimmst** está en primer lugar `die Wurst` de la mujer → **keine Wurst**."
+      "explanationRu": "En una pregunta cerrada, el verbo **Nimmst** va 1.º, y `die Wurst` es femenino → **keine Wurst**."
     },
     {
       "id": "l06-p-30",
       "stepId": "step-3",
       "practiceTopicId": "pt-06-c",
-      "topic": "C · Pregunta negativa con nicht",
+      "topic": "C · Qué pregunta lleva nicht",
       "type": "choice",
-      "promptRu": "La entrevistada responde: ÇDoch, das ist Philipp Gross.",
+      "promptRu": "Tu interlocutora responde: «Doch, das ist Philipp Gross.» ¿Qué pregunta le hiciste?",
       "options": [
         "Ist das nicht Philipp Gross?",
         "Ist das Philipp Gross?",
@@ -2314,15 +2314,15 @@
         "Wo wohnt Philipp Gross?"
       ],
       "correctIndex": 0,
-      "explanationRu": "Respuesta `Doch` solo es posible para una pregunta negativa de Ja-/Nein-, así que la pregunta es segura `nicht`: **Ist das nicht Philipp Gross?**"
+      "explanationRu": "La respuesta `Doch` solo es posible ante una pregunta cerrada negativa, así que la pregunta debe llevar `nicht`: **Ist das nicht Philipp Gross?**"
     },
     {
       "id": "l06-p-31",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "D · Combinaciones de hobby",
+      "topic": "D · Combinaciones de aficiones",
       "type": "match",
-      "promptRu": "Conecta el verbo con la adición correcta del tema del ocio:",
+      "promptRu": "Une cada complemento con el verbo adecuado sobre el tiempo libre:",
       "pairs": [
         {
           "left": "im Internet",
@@ -2341,15 +2341,15 @@
           "right": "fahren"
         }
       ],
-      "explanationRu": "Palabras sostenibles: `im Internet surfen`, `Freunde treffen`, `ins Kino gehen`, `Velo fahren`."
+      "explanationRu": "Expresiones fijas: `im Internet surfen`, `Freunde treffen`, `ins Kino gehen`, `Velo fahren`."
     },
     {
       "id": "l06-p-32",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "D · Glagol lesen (er vs ihr))",
+      "topic": "D · Verbo lesen (er vs ihr)",
       "type": "cloze",
-      "promptRu": "Introdúzcase los formularios correctos de lesen para \"er\" y \"ihr.\":",
+      "promptRu": "Completa con las formas correctas de lesen para «er» e «ihr»:",
       "parts": [
         "Mein Vater ",
         " jeden Morgen Zeitung. Und ",
@@ -2365,8 +2365,8 @@
         "liest",
         "lest"
       ],
-      "translationRu": "Mi padre lee el periódico todas las mañanas. ¿También le gusta leer detectives?",
-      "explanationRu": "U `er` (`Mein Vater`) el cambio de voz `e → ie` (**liest**), ah `ihr` no hay cambios de voz (**lest**)."
+      "translationRu": "Mi padre lee el periódico todas las mañanas. ¿Y a ustedes también les gusta leer novelas policíacas?",
+      "explanationRu": "Con `er` (`Mein Vater`) cambia la vocal `e → ie` (**liest**), mientras que con `ihr` no cambia (**lest**)."
     },
     {
       "id": "l06-p-33",
@@ -2374,7 +2374,7 @@
       "practiceTopicId": "pt-06-d",
       "topic": "D · Vokalwechsel: schlafen y fahren",
       "type": "choice",
-      "promptRu": "Kiara no responde en el chat. ¿Cómo te preguntas si duermes?",
+      "promptRu": "Chiara no responde en el chat. ¿Cómo preguntas si está durmiendo?",
       "contextDe": "Chiara? Bist du noch da? ___ du?",
       "options": [
         "Schlafst",
@@ -2383,15 +2383,15 @@
         "Schlaft"
       ],
       "correctIndex": 1,
-      "explanationRu": "El verbo `schlafen` en `du` cambia `a → ä`: **Schläfst du?**"
+      "explanationRu": "El verbo `schlafen` con `du` cambia `a → ä`: **Schläfst du?**"
     },
     {
       "id": "l06-p-34",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "D · Un cuestionario sobre ti",
+      "topic": "D · Frase sobre ti mismo",
       "type": "choice",
-      "promptRu": "Elige la continuación correcta de la frase \"In meiner Freizeit....\":",
+      "promptRu": "Elige la continuación correcta de la frase «In meiner Freizeit …»:",
       "options": [
         "schwimme und wandere ich gern.",
         "sind Schwimmen und Wandern gut.",
@@ -2399,15 +2399,15 @@
         "schwimmt und wandert ich gern."
       ],
       "correctIndex": 0,
-      "explanationRu": "Después `In meiner Freizeit` (Primer lugar) en segundo lugar, el verbo en forma `ich`: **schwimme und wandere ich gern**."
+      "explanationRu": "Después de `In meiner Freizeit` (1.ª posición), en 2.ª posición va el verbo conjugado para `ich`: **schwimme und wandere ich gern**."
     },
     {
       "id": "l06-p-35",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "E · Glogol gefallen (ed. ej.)",
+      "topic": "E · Verbo gefallen (sg. y pl.)",
       "type": "cloze",
-      "promptRu": "Inserta el formulario correcto de gefallen (gefällt o gefallen)):",
+      "promptRu": "Coloca la forma correcta de gefallen (gefällt o gefallen):",
       "parts": [
         "Das Foto ",
         " mir sehr! — Und ",
@@ -2423,43 +2423,43 @@
         "gefällt",
         "gefallen"
       ],
-      "translationRu": "¿No te gustan las nubes?",
-      "explanationRu": "`Das Foto` (ec.) → **gefällt** (`a → ä`), `Wolken` (cc.) → **gefallen**."
+      "translationRu": "¡La foto me gusta mucho! — ¿Y no te gustan las nubes?",
+      "explanationRu": "`Das Foto` (sg.) → **gefällt** (`a → ä`), `Wolken` (pl.) → **gefallen**."
     },
     {
       "id": "l06-p-36",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "E · Buscar evaluación de vs (finden))",
+      "topic": "E · Opinión vs búsqueda (finden)",
       "type": "match",
-      "promptRu": "Dividir las frases en dos significados del verbo finden:",
+      "promptRu": "Clasifica las frases según los dos significados del verbo finden:",
       "pairs": [
         {
           "left": "Wie findest du das Wetter heute?",
-          "right": "la evaluación (como tú...)"
+          "right": "opinión (qué te parece)"
         },
         {
           "left": "Ich finde Freunde wichtig.",
-          "right": "evaluación (estimo importante))"
+          "right": "opinión (considero importante)"
         },
         {
           "left": "Said findet das Deutschbuch nicht.",
-          "right": "buscar (no puede encontrar))"
+          "right": "búsqueda (no encuentra)"
         },
         {
           "left": "Wo finde ich Milch?",
-          "right": "búsqueda (encontrar))"
+          "right": "búsqueda (dónde encontrar)"
         }
       ],
-      "explanationRu": "`finden` con adjetivo o `wie?` expresa su opinión, y c `wo?` o por un objeto desaparecido."
+      "explanationRu": "`finden` con un adjetivo o con `wie?` expresa opinión; con `wo?` o un objeto perdido significa «encontrar»."
     },
     {
       "id": "l06-p-37",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "E · Un golpe en las palabras de -en",
+      "topic": "E · Acento en palabras con -en",
       "type": "choice",
-      "promptRu": "¿Cuál es la palabra en -en para que el golpe caiga sobre la sílaba de \"fie\" y no sobre la primera sílabas?",
+      "promptRu": "¿En cuál de estas palabras en -en recae el acento en la sílaba «fie» y no en la primera sílaba?",
       "options": [
         "Wolken",
         "fotografieren",
@@ -2467,7 +2467,7 @@
         "spielen"
       ],
       "correctIndex": 1,
-      "explanationRu": "Todos los verbos `-ieren` que golpeen a `-ie-`: fotogra**fie**ren **Wol**ken, **an**fangen y **spie**len golpea la primera sílaba."
+      "explanationRu": "Todos los verbos en `-ieren` llevan el acento en `-ie-`: fotogra**fie**ren. En **Wol**ken, **an**fangen y **spie**len se acentúa la primera sílaba."
     },
     {
       "id": "l06-p-38",
@@ -2475,10 +2475,10 @@
       "practiceTopicId": "pt-06-d",
       "topic": "E · Diálogo sobre el juego",
       "type": "dialogue",
-      "situationRu": "Karim ofrece jugar a las nardas ahora mismo, pero no conoces las reglas",
+      "situationRu": "Karim propone jugar al backgammon ahora mismo, pero tú no sabes las reglas",
       "speakerName": "Karim",
       "speakerLineDe": "Spielst du Backgammon?",
-      "speakerLineRu": "¿Estás jugando a las nardas?",
+      "speakerLineRu": "¿Juegas al backgammon?",
       "options": [
         "Ich? Nein, leider nicht.",
         "Schau mal! Es regnet stark.",
@@ -2486,7 +2486,7 @@
         "Ja klar, ich habe keinen Durst."
       ],
       "correctIndex": 0,
-      "explanationRu": "Rechazo natural educado: **Nein, leider nicht.** (No, desafortunadamente.)"
+      "explanationRu": "Negativa cortés y natural: **Nein, leider nicht.** (Lamentablemente no.)"
     },
     {
       "id": "l06-p-39",
@@ -2494,7 +2494,7 @@
       "practiceTopicId": "pt-06-d",
       "topic": "E · Boleto de SBB",
       "type": "choice",
-      "promptRu": "Monir va de Lausana a Basilea el viernes y vuelve el domingo. ¿Qué opción va a elegir en SBB?",
+      "promptRu": "Monir va de Lausana a Basilea el viernes y vuelve el domingo. ¿Qué opción elige en SBB?",
       "options": [
         "Hin- und Rückfahrt",
         "Einfache Fahrt",
@@ -2502,16 +2502,16 @@
         "Keine Ermässigung"
       ],
       "correctIndex": 0,
-      "explanationRu": "El viaje de ida y vuelta se llama **Hin- und Rückfahrt** (`Einfache Fahrt` — sólo por un lado."
+      "explanationRu": "El viaje de ida y vuelta se llama **Hin- und Rückfahrt** (`Einfache Fahrt` es solo de ida)."
     },
     {
       "id": "l06-p-40",
       "stepId": "step-4",
       "practiceTopicId": "pt-06-d",
-      "topic": "E · Recolección de la frase sobre Backgammon",
+      "topic": "E · Frase sobre el backgammon",
       "type": "builder",
-      "promptRu": "Reúne la frase de Karim de que siempre tiene el juego contigo (empeza con Das Spiel)):",
-      "translationRu": "Siempre llevo este juego conmigo.",
+      "promptRu": "Forma la frase de Karim diciendo que siempre lleva el juego consigo (empieza con Das Spiel):",
+      "translationRu": "Siempre llevo el juego conmigo.",
       "correctTokens": [
         "Das",
         "Spiel",
@@ -2524,7 +2524,7 @@
         "bin",
         "oft"
       ],
-      "explanationRu": "`Das Spiel` en primer lugar, verbo **habe** — en la segunda, después `ich` y expresión sostenible `immer dabei` (siempre conmigo."
+      "explanationRu": "`Das Spiel` va en 1.ª posición, el verbo **habe** en 2.ª, luego `ich` y la expresión fija `immer dabei` (siempre conmigo)."
     },
     {
       "id": "l06-p-41",
@@ -2546,9 +2546,9 @@
       "id": "l06-p-42",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Proyección para fines de semana",
+      "topic": "Resumen · Pronóstico para el fin de semana",
       "type": "cloze",
-      "promptRu": "Llena el pronóstico del tiempo para mañana y sábado:",
+      "promptRu": "Completa el pronóstico del tiempo para mañana y el sábado:",
       "parts": [
         "Am Vormittag gibt es viele ",
         " im Süden. Nur im Norden scheint die ",
@@ -2566,16 +2566,16 @@
         "Sonne",
         "Sommer"
       ],
-      "translationRu": "Hay muchas nubes en el sur hasta la hora de comer, pero el sol brilla en el norte, y el sábado, 25 grados, viene el verano.",
-      "explanationRu": "Después `viele` es plural `Wolken`, fluye `die Sonne`, y 25 grados de carga `der Sommer`."
+      "translationRu": "A media mañana hay muchas nubes en el sur. Solo en el norte brilla el sol. El sábado hay 25 grados: ¡llega el verano!",
+      "explanationRu": "Después de `viele` va el plural `Wolken`, brilla `die Sonne`, y con 25 grados llega `der Sommer`."
     },
     {
       "id": "l06-p-43",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · El fin de semana activo de Paulina",
+      "topic": "Resumen · El fin de semana activo de Pauline",
       "type": "cloze",
-      "promptRu": "Insértese los verbos correctos para Ösie (Paulina)):",
+      "promptRu": "Coloca los verbos correctos para «sie» (Pauline):",
       "parts": [
         "Pauline ",
         " gern. Sie ",
@@ -2593,8 +2593,8 @@
         "fährt",
         "tanzt"
       ],
-      "translationRu": "A Paulina también le gusta montar en bicicleta y bailar flamenco.",
-      "explanationRu": "U `wandern` formulario `wandert`, y `fahren` en `er/es/sie` cambio de voz `a → ä` (**fährt**), y `tanzen` base para la adopción de decisiones `-z`, por lo tanto, **tanzt**."
+      "translationRu": "A Pauline le gusta hacer senderismo. También le gusta andar en bicicleta y baila flamenco.",
+      "explanationRu": "`wandern` forma `wandert`, en `fahren` con `er/es/sie` cambia `a → ä` (**fährt**), y en `tanzen` la raíz termina en `-z`, así que es **tanzt**."
     },
     {
       "id": "l06-p-44",
@@ -2627,9 +2627,9 @@
       "id": "l06-p-45",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Armonización der / den / im",
+      "topic": "Resumen · Concordancia der / den / im",
       "type": "choice",
-      "promptRu": "Elige el par de palabras correctos para el otoño:",
+      "promptRu": "Elige el par de palabras correcto para el otoño:",
       "contextDe": "___ Herbst gefällt mir. ___ Herbst gibt es viele Farben.",
       "options": [
         "Der · Im",
@@ -2638,15 +2638,15 @@
         "Der · Am"
       ],
       "correctIndex": 0,
-      "explanationRu": "C `gefallen` que se encuentra en Nominativ (**Der Herbst**), y la pregunta es, ¿cuándo? **Im Herbst**."
+      "explanationRu": "Con `gefallen` el objeto va en Nominativ (**Der Herbst**), y a la pregunta «¿cuándo?» se responde **Im Herbst**."
     },
     {
       "id": "l06-p-46",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · La cuestión negativa del café",
+      "topic": "Resumen · Pregunta negativa sobre el café",
       "type": "dialogue",
-      "situationRu": "El colega se pregunta si no te gusta el café, y realmente no lo bebes",
+      "situationRu": "Tu colega pregunta si no te gusta el café, y realmente no tomas café",
       "speakerName": "Justine",
       "speakerLineDe": "Trinkst du nicht auch gern Kaffee?",
       "speakerLineRu": "¿No te gusta tomar café?",
@@ -2657,15 +2657,15 @@
         "Doch, Kaffee mag ich gar nicht."
       ],
       "correctIndex": 0,
-      "explanationRu": "Para confirmar la negación (no, no bebo café) la única respuesta a la pregunta negativa es **Nein**."
+      "explanationRu": "Para confirmar la negación («no, no tomo café»), la única respuesta a una pregunta negativa es **Nein**."
     },
     {
       "id": "l06-p-47",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Dos valores de finden",
+      "topic": "Resumen · Dos significados de finden",
       "type": "choice",
-      "promptRu": "¿En qué frase el verbo finden significa \"encontrar\" (después de buscar)?",
+      "promptRu": "¿En qué frase significa finden «encontrar» (tras buscar)?",
       "options": [
         "Herr Bilaniuk findet Lesen toll.",
         "Ich finde Krimis interessant.",
@@ -2673,17 +2673,17 @@
         "Wie findest du das Wetter?"
       ],
       "correctIndex": 2,
-      "explanationRu": "**Sofia findet den Käse nicht** — Sofia no puede encontrar queso (complemento directo sin un adjetivo de evaluación)."
+      "explanationRu": "**Sofia findet den Käse nicht** — Sofia no encuentra el queso (objeto directo sin adjetivo de valoración)."
     },
     {
       "id": "l06-p-48",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Plan de trabajo Spitex",
+      "topic": "Resumen · Plan de trabajo Spitex",
       "type": "choice",
-      "promptRu": "En el gráfico de Spitex frente a la cliente hay una barra en la columna de &lt;vorlesen / zusammen spielen &gt; . ¿Qué hace la empleada?",
+      "promptRu": "En el plan de Spitex, frente al nombre del cliente hay una marca en la columna «vorlesen / zusammen spielen». ¿Qué hace la empleada?",
       "options": [
-        "Lee a la cliente en voz alta o juega con ella",
+        "Lee al cliente en voz alta o juega con él",
         "Prepara el desayuno y el almuerzo",
         "Ayuda a levantarse de la cama",
         "Compra boletos de tren"
@@ -2695,9 +2695,9 @@
       "id": "l06-p-49",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Pregunta para ti con Lieblings-",
+      "topic": "Resumen · Pregunta con Lieblings-",
       "type": "builder",
-      "promptRu": "Reúne una pregunta sobre el juego favorito:",
+      "promptRu": "Forma una pregunta sobre el juego favorito:",
       "translationRu": "¿Cuál es tu juego favorito?",
       "correctTokens": [
         "Was",
@@ -2709,16 +2709,16 @@
         "deine",
         "sind"
       ],
-      "explanationRu": "`das Spiel` nivel medio → `das Lieblingsspiel`, por lo tanto, el formulario **dein** (sin `-e`) y verbo **ist**."
+      "explanationRu": "`das Spiel` es neutro → `das Lieblingsspiel`, por eso lleva **dein** (sin `-e`) y el verbo **ist**."
     },
     {
       "id": "l06-p-50",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Resultado · Orden en un quiosco sin errores",
+      "topic": "Resumen · Pedido en quiosco sin errores",
       "type": "builder",
-      "promptRu": "Recoge la frase, pero tiene ensalada y pan:",
-      "translationRu": "Pero tiene ensalada y pan.",
+      "promptRu": "Forma la frase «Pero ella tiene una ensalada y un panecillo»:",
+      "translationRu": "Pero ella tiene una ensalada y un panecillo.",
       "correctTokens": [
         "Aber",
         "sie",
@@ -2745,7 +2745,7 @@
           "Salat"
         ]
       ],
-      "explanationRu": "Después `haben` vale, Akkusativ: `der Salat` (sr.) → **einen Salat**, `das Brötchen` (cf.) → **ein Brötchen**."
+      "explanationRu": "Después de `haben` va Akkusativ: `der Salat` (masc.) → **einen Salat**, `das Brötchen` (neutro) → **ein Brötchen**."
     }
   ],
   "cards": [
@@ -2767,9 +2767,9 @@
       "word": "Auto",
       "wordNote": "-s",
       "partOfSpeech": "noun",
-      "translationRu": "coche",
+      "translationRu": "automóvil",
       "exampleDe": "Sofia fährt gern Auto.",
-      "exampleRu": "A Sophia le gusta conducir."
+      "exampleRu": "A Sofia le gusta manejar."
     },
     {
       "id": "l06-wandern",
@@ -2791,7 +2791,7 @@
       "partOfSpeech": "noun",
       "translationRu": "pícnic",
       "exampleDe": "Lili hat Hunger und sie machen ein Picknick.",
-      "exampleRu": "Lily tiene hambre y están haciendo un picnic."
+      "exampleRu": "Lili tiene hambre y hacen un pícnic."
     },
     {
       "id": "l06-gitarre",
@@ -2858,7 +2858,7 @@
       "partOfSpeech": "verb",
       "translationRu": "llover",
       "exampleDe": "Es regnet.",
-      "exampleRu": "Está lloviendo."
+      "exampleRu": "Llueve."
     },
     {
       "id": "l06-viel",
@@ -2869,7 +2869,7 @@
       "partOfSpeech": "adv",
       "translationRu": "mucho",
       "exampleDe": "Es gibt viele Wolken.",
-      "exampleRu": "Muchas nubes."
+      "exampleRu": "Hay muchas nubes."
     },
     {
       "id": "l06-wolke",
@@ -2902,7 +2902,7 @@
       "partOfSpeech": "verb",
       "translationRu": "ponerse en marcha",
       "exampleDe": "Sie gehen los.",
-      "exampleRu": "Se están moviendo."
+      "exampleRu": "Se ponen en marcha."
     },
     {
       "id": "l06-vergessen",
@@ -2913,7 +2913,7 @@
       "partOfSpeech": "verb",
       "translationRu": "olvidar",
       "exampleDe": "Sofia vergisst den Käse.",
-      "exampleRu": "Sophia olvida el queso."
+      "exampleRu": "Sofia olvida el queso."
     },
     {
       "id": "l06-durst",
@@ -2924,7 +2924,7 @@
       "partOfSpeech": "noun",
       "translationRu": "sed",
       "exampleDe": "Lili hat Durst.",
-      "exampleRu": "Lily tiene sed."
+      "exampleRu": "Lili tiene sed."
     },
     {
       "id": "l06-wienerli",
@@ -2936,7 +2936,7 @@
       "isSwiss": true,
       "translationRu": "salchicha de Viena",
       "exampleDe": "Lili möchte keine Wienerli essen.",
-      "exampleRu": "Lily no quiere comer salchichas de Viena."
+      "exampleRu": "Lili no quiere comer salchichas de Viena."
     },
     {
       "id": "l06-nachricht",
@@ -2947,7 +2947,7 @@
       "partOfSpeech": "noun",
       "translationRu": "mensaje",
       "exampleDe": "Lara schreibt eine Nachricht an Tim.",
-      "exampleRu": "Lara está escribiendo a Tim."
+      "exampleRu": "Lara le escribe un mensaje a Tim."
     },
     {
       "id": "l06-grad",
@@ -2968,7 +2968,7 @@
       "partOfSpeech": "adj",
       "translationRu": "cálido",
       "exampleDe": "Es ist warm.",
-      "exampleRu": "Caliente."
+      "exampleRu": "Hace calor."
     },
     {
       "id": "l06-windig",
@@ -2978,7 +2978,7 @@
       "partOfSpeech": "adj",
       "translationRu": "ventoso",
       "exampleDe": "Es ist windig.",
-      "exampleRu": "Viento."
+      "exampleRu": "Hace viento."
     },
     {
       "id": "l06-kalt",
@@ -3009,7 +3009,7 @@
       "partOfSpeech": "adj",
       "translationRu": "nublado",
       "exampleDe": "Am Bodensee ist es bewölkt.",
-      "exampleRu": "El lago Boden está nublado."
+      "exampleRu": "En el lago de Constanza está nublado."
     },
     {
       "id": "l06-wetterbericht",
@@ -3030,7 +3030,7 @@
       "partOfSpeech": "phrase",
       "translationRu": "sobre todo",
       "exampleDe": "Vor allem in der Ostschweiz fällt Regen.",
-      "exampleRu": "En primer lugar, está lloviendo en el Este de Suiza."
+      "exampleRu": "Sobre todo en la Suiza oriental cae lluvia."
     },
     {
       "id": "l06-ostschweiz",
@@ -3042,7 +3042,7 @@
       "isSwiss": true,
       "translationRu": "Suiza oriental",
       "exampleDe": "In der Ostschweiz regnet es am Vormittag.",
-      "exampleRu": "Está lloviendo en el Este de Suiza antes del almuerzo."
+      "exampleRu": "En la Suiza oriental llueve a media mañana."
     },
     {
       "id": "l06-fallen",
@@ -3053,7 +3053,7 @@
       "partOfSpeech": "verb",
       "translationRu": "caer, bajar",
       "exampleDe": "Am Vormittag fällt immer wieder Regen.",
-      "exampleRu": "Llueve hasta la hora de comer."
+      "exampleRu": "A media mañana cae lluvia una y otra vez."
     },
     {
       "id": "l06-regen",
@@ -3064,7 +3064,7 @@
       "partOfSpeech": "noun",
       "translationRu": "lluvia",
       "exampleDe": "Am Vormittag fällt Regen.",
-      "exampleRu": "Llueve hasta la hora del almuerzo."
+      "exampleRu": "A media mañana cae lluvia."
     },
     {
       "id": "l06-bleiben",
@@ -3075,7 +3075,7 @@
       "partOfSpeech": "verb",
       "translationRu": "quedarse",
       "exampleDe": "Es bleibt warm und sonnig.",
-      "exampleRu": "Se mantiene caliente y soleado."
+      "exampleRu": "Sigue cálido y soleado."
     },
     {
       "id": "l06-osten",
@@ -3086,7 +3086,7 @@
       "partOfSpeech": "noun",
       "translationRu": "este",
       "exampleDe": "Im Osten maximal 19 Grad.",
-      "exampleRu": "El este tiene un máximo de 19 grados."
+      "exampleRu": "En el este, máximo 19 grados."
     },
     {
       "id": "l06-norden",
@@ -3119,7 +3119,7 @@
       "partOfSpeech": "noun",
       "translationRu": "oeste",
       "exampleDe": "Im Westen bleibt es trocken.",
-      "exampleRu": "Se secará en el oeste."
+      "exampleRu": "En el oeste sigue seco."
     },
     {
       "id": "l06-stark",
@@ -3129,7 +3129,7 @@
       "partOfSpeech": "adj",
       "translationRu": "fuerte",
       "exampleDe": "Im Süden ist es stark bewölkt.",
-      "exampleRu": "Hay una nube fuerte en el sur."
+      "exampleRu": "En el sur está muy nublado."
     },
     {
       "id": "l06-sonnig",
@@ -3192,7 +3192,7 @@
       "partOfSpeech": "adv",
       "translationRu": "menos",
       "exampleDe": "Es ist minus ein Grad.",
-      "exampleRu": "Menos 1 grados."
+      "exampleRu": "Hace menos un grado."
     },
     {
       "id": "l06-schnee",
@@ -3236,7 +3236,7 @@
       "partOfSpeech": "noun",
       "translationRu": "verano",
       "exampleDe": "Im Sommer ist das Wetter sehr gut.",
-      "exampleRu": "El verano es un buen tiempo."
+      "exampleRu": "En verano el clima es muy bueno."
     },
     {
       "id": "l06-heiss",
@@ -3278,7 +3278,7 @@
       "partOfSpeech": "adj",
       "translationRu": "malo",
       "exampleDe": "Am Nachmittag ist das Wetter schlecht.",
-      "exampleRu": "El tiempo es malo después de la cena."
+      "exampleRu": "Por la tarde el clima es malo."
     },
     {
       "id": "l06-winter",
@@ -3373,9 +3373,9 @@
       "article": "die (Pl.)",
       "word": "Pommes frites",
       "partOfSpeech": "noun",
-      "translationRu": "patatas fritas",
+      "translationRu": "papas fritas",
       "exampleDe": "Ich möchte bitte Pommes frites mit Ketchup.",
-      "exampleRu": "Quiero patatas fritas con ketchup, por favor."
+      "exampleRu": "Quiero papas fritas con kétchup, por favor."
     },
     {
       "id": "l06-portion",
@@ -3386,7 +3386,7 @@
       "partOfSpeech": "noun",
       "translationRu": "ración",
       "exampleDe": "Ich möchte eine Portion Pommes frites.",
-      "exampleRu": "Quiero patatas fritas."
+      "exampleRu": "Quiero una ración de papas fritas."
     },
     {
       "id": "l06-ketchup",
@@ -3397,7 +3397,7 @@
       "partOfSpeech": "noun",
       "translationRu": "kétchup",
       "exampleDe": "Pommes frites schmecken gut mit Ketchup.",
-      "exampleRu": "Las patatas fritas son deliciosas con ketchup."
+      "exampleRu": "Las papas fritas saben bien con kétchup."
     },
     {
       "id": "l06-sandwich",
@@ -3497,7 +3497,7 @@
       "partOfSpeech": "adv",
       "translationRu": "sí (para contradecir una negación)",
       "exampleDe": "Haben wir den Käse nicht dabei? — Doch.",
-      "exampleRu": "¿No tenemos queso?"
+      "exampleRu": "¿No tenemos el queso? — Sí."
     },
     {
       "id": "l06-lieber",
@@ -3528,7 +3528,7 @@
       "partOfSpeech": "adv",
       "translationRu": "por qué",
       "exampleDe": "Warum nicht? Spielst du nicht gern Fussball?",
-      "exampleRu": "¿No te gusta jugar al fútbol?"
+      "exampleRu": "¿Por qué no? ¿No te gusta jugar fútbol?"
     },
     {
       "id": "l06-hund",
@@ -3618,7 +3618,7 @@
       "isSwiss": true,
       "translationRu": "hacer una barbacoa",
       "exampleDe": "Im Sommer grilliere ich gern.",
-      "exampleRu": "Me gusta freír en la parrilla durante el verano."
+      "exampleRu": "En verano me gusta hacer parrillada."
     },
     {
       "id": "l06-stricken",
@@ -3629,7 +3629,7 @@
       "partOfSpeech": "verb",
       "translationRu": "tejer",
       "exampleDe": "Abends stricke ich gern auf dem Sofa.",
-      "exampleRu": "Me gusta atarme en el sofá por la noche."
+      "exampleRu": "Por la noche me gusta tejer en el sofá."
     },
     {
       "id": "l06-spazieren-gehen",
@@ -3640,7 +3640,7 @@
       "partOfSpeech": "phrase",
       "translationRu": "dar un paseo",
       "exampleDe": "José geht gern mit seinem Hund Blacky spazieren.",
-      "exampleRu": "A José le gusta salir con su perro Blackie."
+      "exampleRu": "A José le gusta pasear con su perro Blacky."
     },
     {
       "id": "l06-fussball-spielen",
@@ -3749,7 +3749,7 @@
       "partOfSpeech": "noun",
       "translationRu": "profesión",
       "exampleDe": "Was ist dein Beruf?",
-      "exampleRu": "¿Quién es tu profesión?"
+      "exampleRu": "¿Cuál es tu profesión?"
     },
     {
       "id": "l06-foto",
@@ -3804,7 +3804,7 @@
       "partOfSpeech": "noun",
       "translationRu": "teléfono inteligente",
       "exampleDe": "Ich brauche nur mein Smartphone.",
-      "exampleRu": "Sólo necesito mi teléfono móvil."
+      "exampleRu": "Solo necesito mi celular."
     },
     {
       "id": "l06-dumm",
@@ -3835,7 +3835,7 @@
       "partOfSpeech": "verb",
       "translationRu": "opinar, querer decir",
       "exampleDe": "Du meinst das Würfelspiel?",
-      "exampleRu": "¿Te refieres al juego de los cubos?"
+      "exampleRu": "¿Te refieres al juego de dados?"
     },
     {
       "id": "l06-wuerfel",
@@ -3846,7 +3846,7 @@
       "partOfSpeech": "noun",
       "translationRu": "dado",
       "exampleDe": "Für Backgammon braucht man zwei Würfel.",
-      "exampleRu": "Los nard necesitan dos cubos de juego."
+      "exampleRu": "Para el backgammon se necesitan dos dados."
     },
     {
       "id": "l06-spiel",
@@ -3857,7 +3857,7 @@
       "partOfSpeech": "noun",
       "translationRu": "juego",
       "exampleDe": "Hast du kein Backgammon-Spiel?",
-      "exampleRu": "¿No tienes nard?"
+      "exampleRu": "¿No tienes juego de backgammon?"
     },
     {
       "id": "l06-leider",
@@ -3888,7 +3888,7 @@
       "partOfSpeech": "adv",
       "translationRu": "siempre",
       "exampleDe": "Das Backgammon-Spiel habe ich immer dabei.",
-      "exampleRu": "Las nardas siempre están conmigo."
+      "exampleRu": "El juego de backgammon siempre lo llevo conmigo."
     },
     {
       "id": "l06-dabei",
@@ -3898,7 +3898,7 @@
       "partOfSpeech": "adv",
       "translationRu": "presente, consigo",
       "exampleDe": "Haben wir den Käse nicht dabei?",
-      "exampleRu": "¿No tenemos queso?"
+      "exampleRu": "¿No tenemos el queso con nosotros?"
     },
     {
       "id": "l06-vielleicht",
@@ -3908,7 +3908,7 @@
       "partOfSpeech": "adv",
       "translationRu": "quizá",
       "exampleDe": "Oder vielleicht doch?",
-      "exampleRu": "¿O sí?"
+      "exampleRu": "¿O tal vez sí?"
     },
     {
       "id": "l06-einfach",
@@ -3940,7 +3940,7 @@
       "isSwiss": true,
       "translationRu": "billete",
       "exampleDe": "Ich kaufe Zug-Billette im Internet.",
-      "exampleRu": "Estoy comprando boletos de trenes en internet."
+      "exampleRu": "Compro boletos de tren por internet."
     },
     {
       "id": "l06-halbtax",
@@ -3952,7 +3952,7 @@
       "isSwiss": true,
       "translationRu": "abono suizo de media tarifa",
       "exampleDe": "Monir hat ein Halbtax-Abo.",
-      "exampleRu": "Monir tiene el número de teléfono de Halbtax."
+      "exampleRu": "Monir tiene un abono Halbtax."
     },
     {
       "id": "l06-velobillett",
@@ -3964,7 +3964,7 @@
       "isSwiss": true,
       "translationRu": "billete para transportar la bicicleta",
       "exampleDe": "Mit einem Velobillett können Sie das Velo im Zug mitnehmen.",
-      "exampleRu": "Con un boleto de bicicleta, puedes tomar la bicicleta en el tren."
+      "exampleRu": "Con un boleto de bicicleta, puede llevar la bicicleta en el tren."
     },
     {
       "id": "l06-zug",

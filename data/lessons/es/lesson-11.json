@@ -4,23 +4,23 @@
     {
       "id": "ins-11-1a",
       "variant": "rule",
-      "badge": "Carretera · Cómo preguntar",
+      "badge": "Direcciones · Cómo preguntar",
       "title": "Cómo preguntar por una dirección con cortesía",
-      "body": "La conversación con el transeúnte empieza con `Entschuldigung` (Lo siento, y le dicen el lugar correcto `Tut mir leid, ich bin nicht von hier.` (Lo siento, no soy de aquí.\n\n## Tres maneras de preguntar a los trabajadores\n• **Con el verbo suchen)** — exige **Akkusativ** (una caída cultiva para un objeto directo: `der` cambia a `den`, a `das` y `die` no se han modificado)\n  *Entschuldigung, ich suche **den** Bahnhof / **das** Museum / **die** Post.* (Lo siento, estoy buscando una estación de tren, un museo, un correo.)\n• **Con la pregunta de wo (donde)** — el lugar está en el lugar normal **Nominativ** (una caída de nombre, como en el diccionario)\n  *Entschuldigung, wo ist hier **der** Bahnhof / **die** Post?* (Disculpe, ¿dónde está la estación de trenes y el correo?)\n• **Sobre la cuestión del lugar más cercano (in der Nähe))** — en un lugar desconocido se coloca un artículo indeterminado `ein / eine`\n  *Entschuldigung, ist hier **ein** Hotel / **ein** Supermarkt in der Nähe?* (Disculpe, ¿hay un hotel y un supermercado por aquí?)",
+      "body": "La conversación con un transeúnte empieza con `Entschuldigung` (Disculpe). Si no sabe la respuesta, responderá `Tut mir leid, ich bin nicht von hier.` (Lo siento, no soy de aquí.)\n\n## Tres formas de preguntar por un lugar\n• **Con el verbo suchen** — rige **Akkusativ** (caso acusativo para el objeto directo: `der` cambia a `den`, mientras que `das` y `die` no cambian):\n  *Entschuldigung, ich suche **den** Bahnhof / **das** Museum / **die** Post.* (Disculpe, estoy buscando la estación / el museo / el correo.)\n• **Con la pregunta wo (dónde)** — el lugar va en **Nominativ** (caso nominativo, como en el diccionario):\n  *Entschuldigung, wo ist hier **der** Bahnhof / **die** Post?* (Disculpe, ¿dónde está aquí la estación / el correo?)\n• **Preguntar si hay algo cerca (in der Nähe)** — con un lugar desconocido se usa el artículo indeterminado `ein / eine`:\n  *Entschuldigung, ist hier **ein** Hotel / **ein** Supermarkt in der Nähe?* (Disculpe, ¿hay un hotel / un supermercado por aquí cerca?)",
       "table": {
-        "caption": "Preguntas a los transeúntes y rechazo cortés",
+        "caption": "Preguntas a transeúntes y respuesta cortés",
         "headers": [
-          "Texto",
-          "Traducido por:"
+          "Frase",
+          "Traducción"
         ],
         "rows": [
           [
             "**Entschuldigung, ich suche den Bahnhof.**",
-            "Lo siento, estoy buscando la estación `suchen` + `Akkusativ`)."
+            "Disculpe, estoy buscando la estación (`suchen` + `Akkusativ`)."
           ],
           [
             "**Entschuldigung, wo ist hier die Post?**",
-            "Disculpe, ¿dónde está el correo? `sein` + `Nominativ`)."
+            "Disculpe, ¿dónde está aquí el correo? (`sein` + `Nominativ`)."
           ],
           [
             "**Ist hier ein Hotel in der Nähe?**",
@@ -33,66 +33,66 @@
         ]
       },
       "tip": {
-        "title": "¿Por qué ich suche den Bahnhof, pero wo ist der Bahnhof",
-        "text": "Después `suchen` («¿Para encontrar a quién? **Akkusativ**, por lo tanto, el género masculino `der` se convierte en `den` (`den Bahnhof`, `den Parkplatz`). Y después `ist` («¿Dónde está quién? **Nominativ**, donde el arte no cambia (`der Bahnhof`)."
+        "title": "¿Por qué ich suche den Bahnhof, pero wo ist der Bahnhof?",
+        "text": "Después de `suchen` («¿buscar qué?») va **Akkusativ**, por eso el masculino `der` cambia a `den` (`den Bahnhof`, `den Parkplatz`). En cambio, después de `ist` («¿dónde está qué?») va **Nominativ**, donde el artículo no cambia (`der Bahnhof`)."
       },
       "examples": [
         {
           "de": "Entschuldigung, ich suche den Bahnhof.",
-          "ru": "Lo siento, estoy buscando la estación."
+          "ru": "Disculpe, estoy buscando la estación."
         },
         {
           "de": "Entschuldigung, wo ist hier die Tankstelle?",
-          "ru": "Disculpe, ¿dónde está la gasolinera?"
+          "ru": "Disculpe, ¿dónde está aquí la gasolinera?"
         },
         {
           "de": "Ist hier ein Supermarkt in der Nähe? — Tut mir leid, ich bin auch nicht von hier.",
-          "ru": "¿Hay algún supermercado por aquí?"
+          "ru": "¿Hay algún supermercado cerca? — Lo siento, yo tampoco soy de aquí."
         }
       ]
     },
     {
       "id": "ins-11-1b",
       "variant": "rule",
-      "badge": "Carretera · Direcciones y rutas",
+      "badge": "Direcciones · Rutas y giros",
       "title": "Cómo entender y explicar un itinerario",
-      "body": "En la descripción de las carreteras se combinan tres elementos: dirección de movimiento, número de giro en la cuenta y punto de referencia como semáforo o distancia.\n\n## De ahí se construye la ruta\n• **Líneas de base** — `immer geradeaus` (todo el tiempo derecho), `nach links` (a la izquierda), `nach rechts` (derecha)\n• **Giro en la cuenta** — `die erste Strasse` (primera calle), `die zweite Strasse` (segunda calle), `die dritte Strasse` (tercera calle) + `links` o `rechts`\n• **Distancia y orientación** — `nach 300 Metern links` (300 metros a la izquierda), `am Lichtsignal rechts` (en el semáforo a la derecha), `Dann sind Sie nach 100 Metern da.` (A unos 100 metros estás en posición.)",
+      "body": "Al explicar una ruta se combinan tres elementos: dirección del movimiento, número de calle al girar y un punto de referencia como un semáforo o la distancia.\n\n## Cómo se construye la ruta\n• **Direcciones básicas** — `immer geradeaus` (todo recto), `nach links` (a la izquierda), `nach rechts` (a la derecha).\n• **Número de calle al girar** — `die erste Strasse` (primera calle), `die zweite Strasse` (segunda calle), `die dritte Strasse` (tercera calle) + `links` o `rechts`.\n• **Distancia y puntos de referencia** — `nach 300 Metern links` (después de 300 metros a la izquierda), `am Lichtsignal rechts` (en el semáforo a la derecha), `Dann sind Sie nach 100 Metern da.` (Después de 100 metros ya está allí.)",
       "table": {
         "caption": "Puntos de referencia para explicar el camino",
         "headers": [
-          "Texto",
+          "Frase",
           "Traducción y contexto"
         ],
         "rows": [
           [
             "**Gehen Sie immer geradeaus.**",
-            "Vayan siempre derecho."
+            "Siga siempre recto."
           ],
           [
             "**Fahren Sie nach links / nach rechts.**",
-            "Gira a la izquierda/ a la derecha."
+            "Gire a la izquierda / a la derecha."
           ],
           [
             "**Fahren Sie die zweite Strasse links.**",
-            "Gira a la segunda calle a la izquierda."
+            "Tome la segunda calle a la izquierda."
           ],
           [
             "**Nehmen Sie die dritte Strasse rechts.**",
-            "Gire a la tercera calle a la derecha."
+            "Tome la tercera calle a la derecha."
           ],
           [
             "**Gehen Sie zuerst geradeaus und dann am Lichtsignal links.**",
-            "Vayan derecho primero, y luego en el semáforo a la izquierda."
+            "Siga primero recto y luego en el semáforo a la izquierda."
           ],
           [
             "**Fahren Sie 300 Meter geradeaus.**",
-            "A 300 metros de distancia."
+            "Conduzca 300 metros recto."
           ]
         ]
       },
       "tip": {
-        "title": "A un extraño en Imperativ y a un amigo)",
-        "text": "Para dar instrucciones a un extraño, se utiliza la incisión (**Imperativ** — el verbo está en el primer lugar, justo después `Sie`): *Gehen Sie geradeaus.* (Vayan derecho.) · *Fahren Sie links.* (Gira a la izquierda.)\nY a un amigo se le suele explicar el camino en el tiempo normal de hoy: *Du gehst rechts, dann geradeaus, dann die zweite Strasse links. Dann bist du nach 100 Metern da.* (Camina a la derecha, luego derecho, luego la segunda calle a la izquierda.)"
+        "title": "A un desconocido en Imperativ y a un amigo en presente",
+        "text": "Para dar indicaciones a alguien desconocido se usa el imperativo (**Imperativ** — el verbo va en 1.ª posición seguido de `Sie`): *Gehen Sie geradeaus.* (Siga recto.) · *Fahren Sie links.* (Gire a la izquierda.)\nA un amigo se le suele explicar el camino en presente normal (**Präsens**): *Du gehst rechts, dann geradeaus, dann die zweite Strasse links. Dann bist du nach 100 Metern da.* (Vas a la derecha, luego recto y luego la segunda calle a la izquierda. Después de 100 metros ya llegaste.)"
       },
       "swissNote": {
         "title": "Vocabulario vial en Suiza",
@@ -101,62 +101,62 @@
       "examples": [
         {
           "de": "Gehen Sie zuerst geradeaus und dann am Lichtsignal links.",
-          "ru": "Vayan derecho primero, y luego en el semáforo a la izquierda."
+          "ru": "Siga primero recto y luego en el semáforo a la izquierda."
         },
         {
           "de": "Fahren Sie die dritte Strasse rechts. Dann sind Sie nach 100 Metern da.",
-          "ru": "Gira a la tercera calle a la derecha."
+          "ru": "Tome la tercera calle a la derecha. Después de 100 metros ya está allí."
         },
         {
           "de": "Gehen Sie geradeaus und nach 300 Metern links.",
-          "ru": "Vayan directo y a 300 metros a la izquierda."
+          "ru": "Siga recto y después de 300 metros a la izquierda."
         }
       ]
     },
     {
       "id": "ins-11-1c",
       "variant": "rule",
-      "badge": "Ciudad · Lugares y casos",
+      "badge": "Ciudad · Lugares y recados",
       "title": "Los lugares del plano y lo que se hace en ellos",
-      "body": "Plano urbano (`der Stadtplan`) hay docenas de carteles, es más fácil recordarlos directamente con el artículo y la acción por la que van allí.\n\n## Hipótesis de arte\n• **El final de -ei siempre le da a die** — `die Bäckerei` (la panadería), `die Metzgerei` (tienda de carne)\n• **Los finales de -ung, -thek y -e a menudo son dados por die** — `die Buchhandlung` (librería), `die Bibliothek` (biblioteca), `die Apotheke` (farmacia), `die Brücke` (puente)\n• **Las palabras complicadas toman el nacimiento de la última raíz** — `der Fussballplatz` (`der Platz`), `die Fussgängerzone` (`die Zone`), `die Tankstelle` (`die Stelle`), `der Autoschlüssel` (`der Schlüssel`)",
+      "body": "En el plano de la ciudad (`der Stadtplan`) hay decenas de letreros; conviene aprenderlos directamente con su artículo y la acción que se hace allí.\n\n## Pistas para el artículo\n• **La terminación -ei siempre lleva die** — `die Bäckerei` (panadería), `die Metzgerei` (carnicería).\n• **Las terminaciones -ung, -thek y -e suelen llevar die** — `die Buchhandlung` (librería), `die Bibliothek` (biblioteca), `die Apotheke` (farmacia), `die Brücke` (puente).\n• **Las palabras compuestas toman el género del último sustantivo** — `der Fussballplatz` (`der Platz`), `die Fussgängerzone` (`die Zone`), `die Tankstelle` (`die Stelle`), `der Autoschlüssel` (`der Schlüssel`).",
       "table": {
-        "caption": "Donde y por qué van a la ciudad",
+        "caption": "Adónde y para qué ir en la ciudad",
         "headers": [
           "Lugar",
-          "¿Qué están haciendo?"
+          "Qué se hace allí"
         ],
         "rows": [
           [
             "**die Metzgerei** (`-en`)",
-            "la carnicería para comprar carne y salchichas (*Fleisch kaufen*)"
+            "carnicería: comprar carne y salchichas (*Fleisch kaufen*)"
           ],
           [
             "**die Bäckerei** (`-en`)",
-            "la panadería, el pan y los panes (*Brötchen kaufen*)"
+            "panadería: comprar pan y panecillos (*Brötchen kaufen*)"
           ],
           [
             "**die Buchhandlung** (`-en`)",
-            "librería para comprar libros y periódicos (*Bücher kaufen*)"
+            "librería: comprar libros y periódicos (*Bücher kaufen*)"
           ],
           [
             "**die Bibliothek** (`-en`)",
-            "biblioteca de libros por hora (*Bücher ausleihen*)"
+            "biblioteca: sacar libros prestados (*Bücher ausleihen*)"
           ],
           [
             "**der Copy Shop** (`-s`)",
-            "copy centre ○ copiar (*kopieren*)"
+            "copistería: hacer fotocopias (*kopieren*)"
           ],
           [
             "**die Tankstelle** (`-n`)",
-            "recargar el vehículo"
+            "gasolinera: cargar combustible"
           ],
           [
             "**die Autogarage** (`-n`)",
-            "autoservicio para reparaciones"
+            "taller mecánico: reparar el auto"
           ],
           [
             "**der Kiosk** (`-e`)",
-            "quiosco ○ Comprar un periódico, agua o boleto (*eine Zeitung kaufen*)"
+            "quiosco: comprar un periódico, agua o un billete (*eine Zeitung kaufen*)"
           ],
           [
             "**das Spital** (`¨-er`)",
@@ -165,8 +165,8 @@
         ]
       },
       "tip": {
-        "title": "Conversación: Alles im grünen Bereich",
-        "text": "Texto **Alles im grünen Bereich** en un discurso en vivo, todo está bien, todo está bien (*Alles ist okay*)."
+        "title": "Expresión coloquial: Alles im grünen Bereich",
+        "text": "La expresión **Alles im grünen Bereich** en el habla cotidiana significa «todo está bien / sin problemas» (*Alles ist okay*)."
       },
       "swissNote": {
         "title": "Lugares en Suiza y el verbo parkieren",
@@ -175,15 +175,15 @@
       "examples": [
         {
           "de": "In der Metzgerei kann man Fleisch und gute Würste kaufen.",
-          "ru": "En la carnicería se puede comprar carne y buenos salchichas."
+          "ru": "En la carnicería se puede comprar carne y buenas salchichas."
         },
         {
           "de": "Wo kann ich Bücher ausleihen? — In der Bibliothek.",
-          "ru": "¿Dónde puedo conseguir los libros?"
+          "ru": "¿Dónde puedo sacar libros prestados? — En la biblioteca."
         },
         {
           "de": "Sie bringen das Auto in die Autogarage.",
-          "ru": "Llevan el coche al servicio de automóviles."
+          "ru": "Llevan el auto al taller mecánico."
         }
       ]
     },
@@ -192,12 +192,12 @@
       "variant": "rule",
       "badge": "Transporte · mit + Dativ",
       "title": "Medios de transporte: mit y el Dativ",
-      "body": "Cuando se llama modo de transporte (pregunta) `Wie?` / `Womit?` — «¿Qué?, ¿en qué? `mit` y cambian el artillero a **Dativ** (la caída de los dientes siempre requiere excusas `mit`, `zu`, `bei`, y los pretextos para la pregunta \"¿Dónde? .\"\n\n## Cómo cambian los artículos en Dativ\n• **Varón (der) y promedio (das) → dem** — los dos tipos de Dativ dan un artículo `dem`\n• **Partida femenina (die)) → der** — `die S-Bahn` se convierte en `mit der S-Bahn`\n• **Número múltiple (die)) → den + Fin de -n en la palabra** — `mit den Kindern` (con niños)\n• **Exclusión a pie sin mit** — siempre `zu Fuss` (hablar *mit Fuss* no puedes)",
+      "body": "Para decir en qué medio de transporte viajas (pregunta `Wie?` / `Womit?` — «¿cómo? / ¿en qué?»), en alemán se usa `mit` y se cambia el artículo a **Dativ** (el caso que siempre exigen las preposiciones `mit`, `zu`, `bei` y las preposiciones de lugar para la pregunta «¿dónde?»).\n\n## Cómo cambian los artículos en Dativ\n• **Masculino (der) y neutro (das) → dem** — ambos géneros dan `dem` en Dativ.\n• **Femenino (die) → der** — `die S-Bahn` pasa a `mit der S-Bahn`.\n• **Plural (die) → den + terminación -n en el sustantivo** — `mit den Kindern` (con los niños).\n• **Excepción: a pie sin mit** — siempre `zu Fuss` (no se dice *mit Fuss*).",
       "table": {
-        "caption": "Transporte con el pretexto de mit (+ Dativ))",
+        "caption": "Transporte con la preposición mit (+ Dativ)",
         "headers": [
-          "Nacimiento y forma",
-          "Modo de transporte"
+          "Género y forma",
+          "Medio de transporte"
         ],
         "rows": [
           [
@@ -206,21 +206,21 @@
           ],
           [
             "**das → dem**",
-            "**mit dem Auto** (en automóvil)\n**mit dem Taxi** (en taxi)\n**mit dem Flugzeug** (en el avión)\n**mit dem Velo** (en bicicleta)\n**mit dem Tram** (en el tranvía)\n**mit dem Postauto** (en un autobús postal)"
+            "**mit dem Auto** (en auto)\n**mit dem Taxi** (en taxi)\n**mit dem Flugzeug** (en avión)\n**mit dem Velo** (en bicicleta)\n**mit dem Tram** (en tranvía)\n**mit dem Postauto** (en autobús postal)"
           ],
           [
             "**die → der**",
-            "**mit der S-Bahn** (electricidad urbana)"
+            "**mit der S-Bahn** (en tren de cercanías S-Bahn)"
           ],
           [
-            "**Exclusión**",
-            "**zu Fuss gehen** (caminar)"
+            "**Excepción**",
+            "**zu Fuss gehen** (ir a pie)"
           ]
         ]
       },
       "tip": {
-        "title": "Botones de movimiento: fahren, fliegen, gehen",
-        "text": "• Con transporte terrestre **fahren** (`fährt, ist gefahren`): *Wir fahren mit dem Zug.* (Vamos en tren.)\n• Con un avión — **fliegen** (`ist geflogen`): *Sie fliegen mit dem Flugzeug.* (Vienen en avión.)\n• A pie — **gehen** (`ist gegangen`): *Kann ich zu Fuss gehen?* (¿Puedo caminar?)\nLos tres verbos del pasado (**Perfekt**) se construyen con `sein`."
+        "title": "Verbos de movimiento: fahren, fliegen, gehen",
+        "text": "• En transporte terrestre — **fahren** (`fährt, ist gefahren`): *Wir fahren mit dem Zug.* (Vamos en tren.)\n• En avión — **fliegen** (`ist geflogen`): *Sie fliegen mit dem Flugzeug.* (Viajan en avión.)\n• A pie — **gehen** (`ist gegangen`): *Kann ich zu Fuss gehen?* (¿Puedo ir a pie?)\nLos tres verbos forman el pasado (**Perfekt**) con `sein`."
       },
       "swissNote": {
         "title": "Transporte en Suiza: das Tram, das Velo y das Postauto",
@@ -233,11 +233,11 @@
         },
         {
           "de": "Fahren Sie doch mit der S-Bahn. Gleich an der nächsten Station ist die Hauptpost.",
-          "ru": "Vaya a la central eléctrica de S-Bahn, en la próxima estación de correos."
+          "ru": "Tome la S-Bahn. Justo en la próxima estación está el correo central."
         },
         {
           "de": "Lara fährt mit dem Tram zur Praxis.",
-          "ru": "Lara va de tranvía a la clínica."
+          "ru": "Lara va en tranvía al consultorio."
         }
       ]
     },
@@ -246,45 +246,45 @@
       "variant": "rule",
       "badge": "Dirección · zum y zur",
       "title": "Cómo indicar el destino con zu, zum y zur",
-      "body": "Cuando la finalidad del viaje es un lugar en la ciudad, una parada o una persona determinada (pregunta `Wohin?` — «¿ Adónde? `zu`. Siempre pide **Dativ** y ante los sustantivos, casi siempre se mezcla con él en una sola palabra.\n\n## Cómo funciona el pretexto zu\n• **zu + dem = zum** (varones y medianos `der / das`)\n  *zum Bahnhof* (a la estación) · *zum Fussballplatz* (al campo de fútbol) · *zum Museum* (en el museo) · *zum Schwimmbad* (en la piscina)\n• **zu + der = zur** (femenino `die`)\n  *zur Post* (en el correo) · *zur Tankstelle* (a la gasolinera) · *zur Arbeit* (a trabajar) · *zur Station* (hasta la estación)\n• **Los nombres de la gente no son necesarios** — no, no lo es `zu`\n  *zu Walter* (a Walter) · *zu Katja* (a Kata) · *zu Freunden* (a sus amigos)",
+      "body": "Cuando el destino es un lugar de la ciudad, una parada o una persona concreta (pregunta `Wohin?` — «¿adónde?»), se usa `zu`. Siempre exige **Dativ** y delante de los sustantivos suele contraerse con el artículo.\n\n## Cómo funciona la preposición zu\n• **zu + dem = zum** (masculino y neutro `der / das`):\n  *zum Bahnhof* (a la estación) · *zum Fussballplatz* (al campo de fútbol) · *zum Museum* (al museo) · *zum Schwimmbad* (a la piscina)\n• **zu + der = zur** (femenino `die`):\n  *zur Post* (al correo) · *zur Tankstelle* (a la gasolinera) · *zur Arbeit* (al trabajo) · *zur Station* (a la parada/estación)\n• **Con nombres de personas no lleva artículo** — solo `zu`:\n  *zu Walter* (a casa de Walter) · *zu Katja* (a casa de Katja) · *zu Freunden* (a casa de amigos)",
       "cards": [
         {
-          "title": "Al hombre o al promedio",
+          "title": "Masculino o neutro",
           "badge": "zum",
           "subtitle": "der / das → zu + dem = zum",
           "lines": [
-            "**zum Bahnhof / zum Spital**\na la estación de trenes / al hospital",
-            "**zum Fitnessstudio / zum Strassenverkehrsamt**\na la sala de fitness/a la oficina de tránsito",
+            "**zum Bahnhof / zum Spital**\na la estación / al hospital",
+            "**zum Fitnessstudio / zum Strassenverkehrsamt**\nal gimnasio / a la oficina de tráfico",
             "**zum Zahnarzt**\nal dentista"
           ]
         },
         {
-          "title": "Lugar de nacimiento de la mujer",
+          "title": "Lugares femeninos",
           "badge": "zur",
           "subtitle": "die → zu + der = zur",
           "lines": [
-            "**zur Tankstelle / zur Hauptpost**\na la gasolinera / al jefe de correo",
-            "**zur Schule / zur Universität / zur Arbeit**\na la escuela/a la universidad/al trabajo",
-            "**zur Autogarage / zur Praxis**\nen un servicio de autocar/en una clínica (oficina médica))"
+            "**zur Tankstelle / zur Hauptpost**\na la gasolinera / al correo central",
+            "**zur Schule / zur Universität / zur Arbeit**\na la escuela / a la universidad / al trabajo",
+            "**zur Autogarage / zur Praxis**\nal taller mecánico / al consultorio médico"
           ]
         }
       ],
       "tip": {
-        "title": "Cuando se pone zum / zur",
-        "text": "Es un pretexto `zu` indica el objetivo mismo de la ruta de acceso al edificio, parada, médico o trabajo (`zum Bahnhof`, `zur Arbeit`, `zum Zahnarzt`). Y si quieres poner de relieve la entrada del edificio (`ins Kino`, `in den Supermarkt`), utilizables `in + Akkusativ` — en la lección 4 se explica con más detalle esta cuestión."
+        "title": "Cuándo usar zum / zur",
+        "text": "La preposición `zu` indica la meta del trayecto: hacia un edificio, parada, médico o trabajo (`zum Bahnhof`, `zur Arbeit`, `zum Zahnarzt`). Si quieres destacar que entras al edificio (`ins Kino`, `in den Supermarkt`), se usa `in + Akkusativ` — en el paso 4 se explica con más detalle."
       },
       "examples": [
         {
           "de": "Zuerst bringt Herr Roth Briefe zur Post. Dann fährt er zum Strassenverkehrsamt.",
-          "ru": "Primero, el Sr. Roth lleva las cartas a la oficina de correos y luego se dirige al Departamento de Carreteras."
+          "ru": "Primero el Sr. Roth lleva cartas al correo. Luego va en auto a la oficina de tráfico."
         },
         {
           "de": "Ich fahre mit dem Auto zur Arbeit. Zum Fitnessstudio fahre ich mit dem Bus.",
-          "ru": "Voy en coche al trabajo, a un club de fitnesses."
+          "ru": "Voy en auto al trabajo. Al gimnasio voy en autobús."
         },
         {
           "de": "Am Nachmittag gehen wir zu Katja.",
-          "ru": "Después de cenar, iremos a casa de Kata."
+          "ru": "Por la tarde vamos a casa de Katja."
         }
       ]
     },
@@ -293,7 +293,7 @@
       "variant": "rule",
       "badge": "Ruta · Transporte público",
       "title": "Cómo preguntar y explicar un trayecto en transporte público",
-      "body": "En una conversación real en la estación de trenes o en una parada `mit + Dativ` y `zu + Dativ` trabajan en pareja, la pregunta se construye a través `Wie komme ich zum / zur …?` (¿Cómo llego a...? y la respuesta dice que el transporte y la parada correcta son: `bis zum / bis zur` (hasta...).\n\n## Esto incluye un breve diálogo sobre el transporte\n• **Cuestión de la ruta** — `Entschuldigung, wie komme ich zum Schwimmbad / zur Autogarage?` (Disculpe, ¿cómo llego a la piscina y al servicio de coches?)\n• **Aclaración del camino a pie** — `Kann ich zu Fuss gehen?` (¿Puedo caminar?) → `Ja, es ist nicht weit.` (Sí, no está lejos `Nein, das ist viel zu weit.` (No, es demasiado lejos.)\n• **Consejo con línea y parada** — `Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».` (Coge el autobús 31 antes de la parada Bassein.)",
+      "body": "En una conversación real en la estación o en una parada, `mit + Dativ` y `zu + Dativ` trabajan juntos: la pregunta se hace con `Wie komme ich zum / zur …?` («¿Cómo llego a…?»), y en la respuesta se indica el transporte y la parada con `bis zum / bis zur` («hasta…»).\n\n## Cómo se arma un diálogo corto sobre el transporte\n• **Pregunta por la ruta** — `Entschuldigung, wie komme ich zum Schwimmbad / zur Autogarage?` (Disculpe, ¿cómo llego a la piscina / al taller mecánico?)\n• **Aclarar si se puede ir a pie** — `Kann ich zu Fuss gehen?` (¿Puedo ir a pie?) → `Ja, es ist nicht weit.` (Sí, no está lejos.) / `Nein, das ist viel zu weit.` (No, está demasiado lejos.)\n• **Indicación con línea y parada** — `Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».` (Tome el autobús 31 hasta la parada «Schwimmbad».)",
       "cards": [
         {
           "title": "Pregunta del pasajero",
@@ -301,47 +301,47 @@
           "subtitle": "Para cualquier lugar de la ciudad",
           "lines": [
             "**Entschuldigung, wie komme ich zum Schwimmbad?**\nDisculpe, ¿cómo llego a la piscina?",
-            "**Kann ich zu Fuss gehen?**\n¿Puedo caminar?"
+            "**Kann ich zu Fuss gehen?**\n¿Puedo ir a pie?"
           ]
         },
         {
-          "title": "Respuesta al transporte",
+          "title": "Respuesta sobre el transporte",
           "badge": "mit … bis zum / zur",
           "subtitle": "Número de línea + parada final",
           "lines": [
-            "**Zu Fuss? Nein, das ist viel zu weit.**\nNo, es demasiado lejos.",
-            "**Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».**\nCoge el autobús 31 antes de la parada Bassein.",
-            "**Fahren Sie doch mit der S-Bahn. Gleich an der nächsten Station ist die Hauptpost.**\nVaya a la central eléctrica de S-Bahn, en la próxima estación de correos."
+            "**Zu Fuss? Nein, das ist viel zu weit.**\n¿A pie? No, está demasiado lejos.",
+            "**Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».**\nTome el autobús 31 hasta la parada «Schwimmbad».",
+            "**Fahren Sie doch mit der S-Bahn. Gleich an der nächsten Station ist die Hauptpost.**\nTome la S-Bahn. Justo en la próxima estación está el correo central."
           ]
         }
       ],
       "swissNote": {
-        "title": "Transporte en Suiza (der Netzplan))",
-        "text": "En los planes de transporte urbano (`der Netzplan`) las líneas indican el tipo y el número: por ejemplo, en Rappersville hay electricidad **S5, S7** y autobuses **991, 992**. Hablan antes de la oficina o servicio en la ruta **zum Strassenverkehrsamt** y **zur Autogarage**."
+        "title": "Transporte en Suiza (der Netzplan)",
+        "text": "En los planos de transporte urbano (`der Netzplan`), las líneas muestran el tipo y el número: por ejemplo, en Rapperswil circulan las líneas de cercanías **S5, S7** y los autobuses **991, 992**. Hacia una oficina o taller en la ruta se dice **zum Strassenverkehrsamt** y **zur Autogarage**."
       },
       "examples": [
         {
           "de": "Entschuldigung, wie komme ich zum Schwimmbad? Kann ich zu Fuss gehen?",
-          "ru": "Disculpe, ¿cómo llego a la piscina?"
+          "ru": "Disculpe, ¿cómo llego a la piscina? ¿Puedo ir a pie?"
         },
         {
           "de": "Zu Fuss? Nein, das ist viel zu weit. Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
-          "ru": "No, es demasiado lejos."
+          "ru": "¿A pie? No, está demasiado lejos. Tome el autobús 31 hasta la parada «Schwimmbad»."
         },
         {
           "de": "Das Paar will zum Filmmuseum, aber zu Fuss ist das zu weit.",
-          "ru": "Una pareja quiere ir al museo de cine, pero a pie está demasiado lejos."
+          "ru": "La pareja quiere ir al museo del cine, pero a pie está demasiado lejos."
         }
       ]
     },
     {
       "id": "ins-11-3a",
       "variant": "rule",
-      "badge": "¿Dónde? · 9 pretextos de Dativ",
+      "badge": "¿Dónde? · 9 preposiciones con Dativ",
       "title": "Nueve preposiciones de lugar para responder a Wo?",
-      "body": "Para describir dónde se encuentra el edificio, la máquina o el objeto (pregunta) `Wo?` — «en alemán se utilizan nueve pretextos espaciales (*lokale Präpositionen mit Dativ*). ¿Dónde está la pregunta? **Dativ** (`der / das → dem`, `die → der`, Plural `die → den`).\n\n## Dos fusiones que siempre dicen\n• **an + dem = am** — `am Kiosk` (en el quiosco), `am Lichtsignal` (en el semáforo), `am Kühlschrank` (en la nevera)\n• **in + dem = im** — `im Büro` (en la oficina), `im Park` (en el parque), `im Bett` (en la cama)",
+      "body": "Para describir dónde está un edificio, un auto o un objeto (pregunta `Wo?` — «¿dónde?»), en alemán se usan nueve preposiciones espaciales (*lokale Präpositionen mit Dativ*). Con la pregunta `Wo?` todas rigen **Dativ** (`der / das → dem`, `die → der`, Plural `die → den`).\n\n## Dos contracciones habituales\n• **an + dem = am** — `am Kiosk` (en el quiosco), `am Lichtsignal` (en el semáforo), `am Kühlschrank` (en el refrigerador).\n• **in + dem = im** — `im Büro` (en la oficina), `im Park` (en el parque), `im Bett` (en la cama).",
       "table": {
-        "caption": "Nueve pretextos de lugar (+ Dativ))",
+        "caption": "Nueve preposiciones de lugar (+ Dativ)",
         "headers": [
           "Preposición",
           "Significado y ejemplo"
@@ -349,67 +349,67 @@
         "rows": [
           [
             "**in** (`im`)",
-            "dentro: *Ein Paar sitzt im Café.* (Hay una pareja en el café.)"
+            "dentro: *Ein Paar sitzt im Café.* (Una pareja está sentada en el café.)"
           ],
           [
             "**an** (`am`)",
-            "a la vuelta de la esquina, vertical: *Eva wartet an der Bushaltestelle.* (Eva está esperando en la parada.)"
+            "junto a, contacto lateral o vertical: *Eva wartet an der Bushaltestelle.* (Eva espera en la parada.)"
           ],
           [
             "**auf**",
-            "de arriba en el horizonte, en el área abierta: *Zwei Lastwagen stehen auf dem Parkplatz.* (Dos camiones están en el estacionamiento.)"
+            "encima (superficie horizontal o espacio abierto): *Zwei Lastwagen stehen auf dem Parkplatz.* (Dos camiones están en el estacionamiento.)"
           ],
           [
             "**vor**",
-            "antes de: *Vor der Brücke links.* (Enfrente del puente a la izquierda.)"
+            "delante de: *Vor der Brücke links.* (Delante del puente a la izquierda.)"
           ],
           [
             "**hinter**",
-            "por atrás: *Hinter dem Haus ist ein Park.* (Hay un parque detrás de la casa.)"
+            "detrás de: *Hinter dem Haus ist ein Park.* (Detrás de la casa hay un parque.)"
           ],
           [
             "**neben**",
-            "al lado de: *Der Parkplatz ist neben der Fussgängerzone.* (Aparcamiento cerca de la zona peatonal.)"
+            "al lado de: *Der Parkplatz ist neben der Fussgängerzone.* (El estacionamiento está al lado de la zona peatonal.)"
           ],
           [
             "**über**",
-            "(más arriba o en el aire)): *Die Bibliothek ist über der Bäckerei.* (La biblioteca sobre la panadería.)"
+            "encima de (sin contacto): *Die Bibliothek ist über der Bäckerei.* (La biblioteca está encima de la panadería.)"
           ],
           [
             "**unter**",
-            "sub (disminución)): *Der Zettel ist unter dem Tisch.* (Una nota debajo de la mesa.)"
+            "debajo de: *Der Zettel ist unter dem Tisch.* (La nota está debajo de la mesa.)"
           ],
           [
             "**zwischen**",
-            "entre: *Ein Baum steht zwischen der Post und der Bank.* (El árbol está entre el correo y el banco.)"
+            "entre: *Ein Baum steht zwischen der Post und der Bank.* (Un árbol está entre el correo y el banco.)"
           ]
         ]
       },
       "tip": {
         "title": "Cómo no confundir an y auf",
-        "text": "• **auf** — sobre la superficie plana o en una carretera y un terreno abiertos: *auf dem Tisch* (sobre la mesa), *auf der Strasse* (en la calle), *auf dem Parkplatz* (en el estacionamiento), *auf der Autobahn* (en el autobanco).\n• **an** — contacto lateral, vertical o en el punto de parada: *am Kühlschrank* (en la puerta del refrigerador), *an der Bushaltestelle* (en la parada), *am Kiosk* (en el quiosco), *an der Tankstelle* (en la gasolinera)."
+        "text": "• **auf** — sobre una superficie plana o en una calle/terreno abierto: *auf dem Tisch* (sobre la mesa), *auf der Strasse* (en la calle), *auf dem Parkplatz* (en el estacionamiento), *auf der Autobahn* (en la autopista).\n• **an** — contacto lateral, vertical o punto de parada: *am Kühlschrank* (en la puerta del refrigerador), *an der Bushaltestelle* (en la parada), *am Kiosk* (en el quiosco), *an der Tankstelle* (en la gasolinera)."
       },
       "examples": [
         {
           "de": "Ein Mann kauft am Kiosk eine Zeitung.",
-          "ru": "Un hombre compra un periódico en un quiosco."
+          "ru": "Un hombre compra un periódico en el quiosco."
         },
         {
           "de": "Die Praxis ist über der Bäckerei und unter den Wohnungen.",
-          "ru": "El consultorio está sobre la panadería y debajo de los apartamentos."
+          "ru": "El consultorio está encima de la panadería y debajo de los apartamentos."
         },
         {
           "de": "Wo ist der Parkplatz? — Neben der Fussgängerzone.",
-          "ru": "¿Dónde está el aparcamiento?"
+          "ru": "¿Dónde está el estacionamiento? — Al lado de la zona peatonal."
         }
       ]
     },
     {
       "id": "ins-11-3b",
       "variant": "rule",
-      "badge": "¿Dónde? · Dativ Plural y verbos de la disposición",
+      "badge": "¿Dónde? · Dativ Plural y verbos de posición",
       "title": "El plural en Dativ y los verbos stehen, liegen y sitzen",
-      "body": "En plural en **Dativ** (*Dativ Plural*) no solo cambia el arte (`die → den`), pero también es esencial: casi siempre se le agrega el final `-n`. Esta regla funciona después de todos los pretextos `Dativ` (`mit`, `bei`, `in`, `hinter`, `unter`, `zwischen`).\n\n## Cuando añada -n a Dativ Plural\n• **El final de -n necesita** — si la forma del plural termina no en `-n` y no a `-s`: `die Häuser → hinter den Häusern` (fuera de casa), `die Bücher → unter den Büchern` (bajo los libros), `die Kinder → mit den Kindern` (con niños)\n• **El final de -n no añade** — si `-n` ya está en la palabra (`die Flaschen → zwischen den Flaschen`, `die Wohnungen → unter den Wohnungen`) o si el plural es `-s` (`die Autos → neben den Autos`)",
+      "body": "En plural en **Dativ** (*Dativ Plural*) no solo cambia el artículo (`die → den`), sino también el sustantivo: casi siempre se le añade la terminación `-n`. Esta regla aplica tras todas las preposiciones de `Dativ` (`mit`, `bei`, `in`, `hinter`, `unter`, `zwischen`).\n\n## Cuándo se añade -n en Dativ Plural\n• **Se añade -n** — si la forma del plural no termina en `-n` ni en `-s`: `die Häuser → hinter den Häusern` (detrás de las casas), `die Bücher → unter den Büchern` (debajo de los libros), `die Kinder → mit den Kindern` (con los niños).\n• **No se añade -n** — si la palabra ya termina en `-n` (`die Flaschen → zwischen den Flaschen`, `die Wohnungen → unter den Wohnungen`) o si el plural termina en `-s` (`die Autos → neben den Autos`).",
       "table": {
         "caption": "Cómo cambia el plural en Dativ",
         "headers": [
@@ -421,7 +421,7 @@
           [
             "die Häuser",
             "**den Häusern**",
-            "*Ein Baum steht hinter den Häusern.* (El árbol está detrás de las casas.)"
+            "*Ein Baum steht hinter den Häusern.* (Un árbol está detrás de las casas.)"
           ],
           [
             "die Bücher",
@@ -436,18 +436,18 @@
           [
             "die Wohnungen",
             "**den Wohnungen**",
-            "*Die Praxis ist unter den Wohnungen.* (La oficina está debajo de los apartamentos.)"
+            "*Die Praxis ist unter den Wohnungen.* (El consultorio está debajo de los apartamentos.)"
           ],
           [
             "die Autos",
             "**den Autos**",
-            "*Er parkiert neben den Autos.* (Está estacionado junto a los coches.)"
+            "*Er parkiert neben den Autos.* (Él estaciona al lado de los autos.)"
           ]
         ]
       },
       "tip": {
-        "title": "Los capítulos de la posición stehen, liegen, sitzen",
-        "text": "Los tres verbos describen el estado sobre el terreno (pregunta `Wo?`) y exigen un pretexto después de sí + **Dativ**:\n• **stehen** (de pie): *Zwei Lastwagen stehen auf dem Parkplatz.* (Dos camiones están en el estacionamiento.)\n• **liegen** (al suelo): *Thomas liegt im Bett.* (Thomas está en la cama.)\n• **sitzen** (sentarse): *Ein Paar sitzt im Café.* (Hay una pareja en el café.)"
+        "title": "Los verbos de posición stehen, liegen, sitzen",
+        "text": "Estos tres verbos describen dónde está algo o alguien (pregunta `Wo?`) y llevan una preposición + **Dativ**:\n• **stehen** (estar de pie / parado): *Zwei Lastwagen stehen auf dem Parkplatz.* (Dos camiones están en el estacionamiento.)\n• **liegen** (estar acostado / tendido): *Thomas liegt im Bett.* (Thomas está en la cama.)\n• **sitzen** (estar sentado): *Ein Paar sitzt im Café.* (Una pareja está sentada en el café.)"
       },
       "swissNote": {
         "title": "Perfekt de sitzen y el verbo schauen",
@@ -456,7 +456,7 @@
       "examples": [
         {
           "de": "Ein Baum steht hinter den Häusern.",
-          "ru": "El árbol está detrás de las casas."
+          "ru": "Un árbol está detrás de las casas."
         },
         {
           "de": "Der Einkaufszettel liegt unter den Büchern.",
@@ -471,113 +471,113 @@
     {
       "id": "ins-11-3c",
       "variant": "rule",
-      "badge": "Ciudad · Orientación y servicios al lado",
+      "badge": "Ciudad · Orientación y servicios cercanos",
       "title": "Cómo decir «allí» y encontrar servicios en el barrio",
-      "body": "Cuando el lugar correcto está en dos pasos, los alemanes no dictan una ruta larga, sino que muestran con la mano y agregan un punto de referencia corto con la palabra `da` (por allí) y el amplificador `gleich` ((véase el texto en español).\n\n## Cómo preguntar dónde encontrar el servicio\n• **¿Dónde hay...?** — `Wo gibt es hier einen Kiosk / eine Bäckerei?` (¿Dónde está el quiosco y la panadería?)\n• **¿Dónde puedo encontrar...?** — `Wo finde ich einen Copy Shop?` (¿Dónde puedo encontrar el copy Center?)\n• **¿Dónde está el...?** — `Wo kann ich hier kopieren / eine Zeitung kaufen?` (¿Dónde se puede hacer una copia del periódico?)",
+      "body": "Cuando el lugar buscado está a dos pasos, no se dicta una ruta larga, sino que se señala con la mano y se añade una referencia breve con `da` (allí) y el refuerzo `gleich` (justo / ahí mismo).\n\n## Cómo preguntar dónde hay un servicio\n• **¿Dónde hay…?** — `Wo gibt es hier einen Kiosk / eine Bäckerei?` (¿Dónde hay por aquí un quiosco / una panadería?)\n• **¿Dónde encuentro…?** — `Wo finde ich einen Copy Shop?` (¿Dónde encuentro una copistería?)\n• **¿Dónde puedo…?** — `Wo kann ich hier kopieren / eine Zeitung kaufen?` (¿Dónde puedo sacar copias / comprar un periódico aquí?)",
       "cards": [
         {
-          "title": "Identificaciones rápidas de Won",
+          "title": "Indicaciones rápidas con da",
           "badge": "da …",
-          "subtitle": "¿Respuestas vivas a la pregunta de Wo finde ich...?",
+          "subtitle": "Respuestas naturales a Wo finde ich…?",
           "lines": [
             "**gleich da vorne**\njusto ahí delante",
-            "**gleich da drüben**\njusto al otro lado del camino)",
-            "**da hinten**\nahí atrás)",
+            "**gleich da drüben**\njusto ahí enfrente (al otro lado)",
+            "**da hinten**\nahí atrás",
             "**da an der Ecke**\nahí en la esquina",
-            "**gleich hier in der Nähe / gar nicht weit weg**\njusto aquí cerca / muy cerca"
+            "**gleich hier in der Nähe / gar nicht weit weg**\njusto aquí cerca / nada lejos"
           ]
         },
         {
-          "title": "Diálogo breve sobre el servicio",
+          "title": "Diálogo breve sobre un servicio",
           "badge": "Diálogo",
-          "subtitle": "Cuando necesitas un copy Center o un quiosco",
+          "subtitle": "Cuando necesitas una copistería o un quiosco",
           "lines": [
-            "**Wo kann ich hier kopieren?**\n¿Dónde podemos hacer copias aquí?",
-            "**Da gehen Sie in den Copy Shop. Er ist gleich da vorne, an der Ecke.**\nEntonces vayan a la cabaña, en la esquina."
+            "**Wo kann ich hier kopieren?**\n¿Dónde puedo hacer copias aquí?",
+            "**Da gehen Sie in den Copy Shop. Er ist gleich da vorne, an der Ecke.**\nEntonces vaya a la copistería. Está justo ahí delante, en la esquina."
           ]
         }
       ],
       "tip": {
-        "title": "¿Después de Wo gibt es y Wo finde ich?",
-        "text": "Ambas cuestiones requieren **Akkusativ** («por eso, el hombre es un hombre `ein` cambia a `einen`: *Wo finde ich **einen** Copy Shop?* · *Wo gibt es hier **einen** Kiosk?* Las mujeres (`eine Bäckerei`) y media (`ein Hotel`) el arte no cambia."
+        "title": "Qué caso va después de Wo gibt es y Wo finde ich",
+        "text": "Ambas preguntas exigen **Akkusativ** («¿encontrar qué?»), por eso en masculino `ein` cambia a `einen`: *Wo finde ich **einen** Copy Shop?* · *Wo gibt es hier **einen** Kiosk?* En femenino (`eine Bäckerei`) y neutro (`ein Hotel`) el artículo no cambia."
       },
       "examples": [
         {
           "de": "Der Copy Shop ist gleich da vorne, neben der Buchhandlung an der Ecke.",
-          "ru": "El copy Center está justo al lado de la librería de la esquina."
+          "ru": "La copistería está justo ahí delante, al lado de la librería en la esquina."
         },
         {
           "de": "Wo gibt es hier einen Kiosk? — Gleich da drüben, neben der Post.",
-          "ru": "¿Dónde está el quiosco?"
+          "ru": "¿Dónde hay un quiosco por aquí? — Justo ahí enfrente, al lado del correo."
         },
         {
           "de": "Ist die Adlerstrasse da hinten? — Nein, sie ist gleich da vorne.",
-          "ru": "¿Adlerstrasse está atrás?"
+          "ru": "¿La Adlerstrasse está ahí atrás? — No, está justo ahí delante."
         }
       ]
     },
     {
       "id": "ins-11-4a",
       "variant": "rule",
-      "badge": "¿Wo? ¿Wohin? · Personas, edificios y casas",
+      "badge": "Wo? vs. Wohin? · Personas, edificios y hogar",
       "title": "Dónde (Wo?) y adónde (Wohin?): personas, edificios y el hogar",
-      "body": "La elección del pretexto y la caída depende de la pregunta: Describemos el punto en el lugar (`Wo?` — ¿Dónde? o hacia el objetivo (`Wohin?` — para la gente, los edificios y las casas hay tres parejas claras.\n\n## Tres parejas principales\n• **Personas y médicos** — donde: `bei + Dativ` (`bei + dem = beim`), ¿A dónde?: `zu + Dativ` (`zum / zur`); no se colocan los articules frente al nombre (`bei Walter` / `zu Walter`)\n• **Edificios y espacios cerrados** — donde está dentro: `in + Dativ` (`in + dem = im`, `in der`), ¿Adónde vas?: `in + Akkusativ` (`in + das = ins`, `der → den`, `in die`)\n• **Hogar** — pareja estable con pretextos fijos: `zu Hause` (¿Dónde?) y `nach Hause` (¿A dónde?)",
+      "body": "La elección de la preposición y del caso depende de la pregunta: si indicamos dónde está algo (`Wo?` — «¿dónde?») o hacia dónde vamos (`Wohin?` — «¿adónde?»). Para personas, edificios y el hogar hay tres pares claros.\n\n## Tres pares principales\n• **Personas y médicos** — ¿dónde?: `bei + Dativ` (`bei + dem = beim`), ¿adónde?: `zu + Dativ` (`zum / zur`); delante de nombres propios no se usa artículo (`bei Walter` / `zu Walter`).\n• **Edificios y espacios cerrados** — ¿dónde (dentro)?: `in + Dativ` (`in + dem = im`, `in der`), ¿adónde (entrar)?: `in + Akkusativ` (`in + das = ins`, `der → den`, `in die`).\n• **Hogar** — par fijo con preposiciones fijas: `zu Hause` (en casa, ¿dónde?) y `nach Hause` (a casa, ¿adónde?).",
       "table": {
-        "caption": "Comparación Wo? (donde) y Wohin? (¿A dónde?)",
+        "caption": "Comparación entre Wo? (dónde) y Wohin? (adónde)",
         "headers": [
           "Categoría",
-          "Donde? (Wo?)",
-          "¿Adónde?? (Wohin?)"
+          "¿Dónde? (Wo?)",
+          "¿Adónde? (Wohin?)"
         ],
         "rows": [
           [
-            "Hombre/médico",
+            "Persona / médico",
             "**beim** Arzt\n**bei der** Freundin\n**bei** Walter",
             "**zum** Zahnarzt\n**zur** Freundin\n**zu** Walter"
           ],
           [
-            "Edificio/lugar",
+            "Edificio / lugar",
             "**im** Kindergarten\n**im** Kino\n**in der** Apotheke",
             "**in den** Kindergarten\n**ins** Kino\n**in die** Apotheke"
           ],
           [
-            "Casa",
-            "**zu Hause**\n*casas*",
+            "Hogar",
+            "**zu Hause**\n*en casa*",
             "**nach Hause**\n*a casa*"
           ]
         ]
       },
       "tip": {
-        "title": "¿Por qué in está cambiando de sitio y bei y zu no?",
-        "text": "Razones `bei` y `zu` siempre lo piden **Dativ** — el pretexto en sí mismo ya muestra dónde está (`beim Arzt`) o a dónde (`zum Arzt`). Es una excusa `in` funciona a ambos lados, así que el significado diferencia la caída: **Dativ** = ya está dentro (`im Kino`), **Akkusativ** = vamos adentro (`ins Kino`, `in den Supermarkt`)."
+        "title": "¿Por qué in cambia de caso y bei / zu no?",
+        "text": "Las preposiciones `bei` y `zu` siempre rigen **Dativ**: la propia preposición ya indica si estás allí (`beim Arzt`) o vas hacia allí (`zum Arzt`). En cambio, `in` sirve para ambos sentidos, así que el caso marca la diferencia: **Dativ** = ya está dentro (`im Kino`), **Akkusativ** = va hacia dentro (`ins Kino`, `in den Supermarkt`)."
       },
       "examples": [
         {
           "de": "Ist der Chef nicht da? — Nein, tut mir leid. Er ist beim Zahnarzt.",
-          "ru": "- ¿El jefe no está aquí?"
+          "ru": "¿No está el jefe? — No, lo siento. Está en el dentista."
         },
         {
           "de": "Am Donnerstag geht Paulo ins Kino, am Freitag geht er in den Supermarkt.",
-          "ru": "El jueves Paulo va al cine, y el viernes a la tienda."
+          "ru": "El jueves Paulo va al cine y el viernes va al supermercado."
         },
         {
           "de": "Heute Abend sind wir zu Hause. Ich bin müde, ich gehe nach Hause.",
-          "ru": "Esta noche estamos en casa, estoy cansado, voy a casa."
+          "ru": "Esta noche estamos en casa. Estoy cansado, me voy a casa."
         }
       ]
     },
     {
       "id": "ins-11-4b",
       "variant": "rule",
-      "badge": "¿Wo? ¿Wohin? · Ciudades y países",
+      "badge": "Wo? vs. Wohin? · Ciudades y países",
       "title": "Ciudades y países: cuándo usar nach y cuándo in",
-      "body": "La mayoría de las ciudades y países de Alemania se usan sin el artíclico para trabajar con una pareja simple `in` (¿Dónde?) y `nach` (pero algunos países tienen un artículo obligatorio (`die Schweiz`, `die Türkei`, `der Jemen`, `die USA`), y con ellos `nach` no lo hacen.\n\n## Cómo elegir un pretexto para la geografía\n• **Ciudades y países sin arte** — donde: `in` (`in Italien`, `in Rom`, `in Wien`), ¿A dónde?: `nach` (`nach Italien`, `nach München`, `nach Luzern`)\n• **Países con articulo** — siempre es una excusa `in`: donde s **Dativ** (`in der Schweiz`, `im Jemen`, `in den USA`), a dónde **Akkusativ** (`in die Schweiz`, `in den Jemen`, `in die USA`)",
+      "body": "La mayoría de las ciudades y países en alemán se usan sin artículo y forman un par simple: `in` (¿dónde?) y `nach` (¿adónde?). Pero algunos países llevan artículo obligatorio (`die Schweiz`, `die Türkei`, `der Jemen`, `die USA`), y con ellos no se usa `nach`.\n\n## Cómo elegir la preposición en geografía\n• **Ciudades y países sin artículo** — ¿dónde?: `in` (`in Italien`, `in Rom`, `in Wien`), ¿adónde?: `nach` (`nach Italien`, `nach München`, `nach Luzern`).\n• **Países con artículo** — siempre se usa `in`: ¿dónde? con **Dativ** (`in der Schweiz`, `im Jemen`, `in den USA`), ¿adónde? con **Akkusativ** (`in die Schweiz`, `in den Jemen`, `in die USA`).",
       "table": {
-        "caption": "¿La geografía de Wo y Wohin?",
+        "caption": "Geografía con Wo? y Wohin?",
         "headers": [
-          "País/ciudad",
-          "Donde? (Wo?)",
-          "¿Adónde?? (Wohin?)"
+          "País / ciudad",
+          "¿Dónde? (Wo?)",
+          "¿Adónde? (Wohin?)"
         ],
         "rows": [
           [
@@ -586,104 +586,104 @@
             "**nach** Italien\n**nach** München / Luzern"
           ],
           [
-            "Partida femenina (`die`)",
+            "Femenino (`die`)",
             "**in der** Schweiz\n**in der** Türkei",
             "**in die** Schweiz\n**in die** Türkei"
           ],
           [
-            "Varones (`der`)",
+            "Masculino (`der`)",
             "**im** Jemen",
             "**in den** Jemen"
           ],
           [
-            "Multiplicador (`die`)",
+            "Plural (`die`)",
             "**in den** USA",
             "**in die** USA"
           ]
         ]
       },
       "tip": {
-        "title": "La principal trampa con Suiza",
-        "text": "Palabra `die Schweiz` siempre va con el articlo femenino `die`, por lo tanto, la frase *nach Schweiz* — es un error grave **in der Schweiz** (`Wo?`, `Dativ`), ir **in die Schweiz** (`Wohin?`, `Akkusativ`)."
+        "title": "La trampa principal con Suiza",
+        "text": "`die Schweiz` lleva siempre el artículo femenino `die`, por eso *nach Schweiz* es un error grave. Estar o trabajar en Suiza es **in der Schweiz** (`Wo?`, `Dativ`), e ir a Suiza es **in die Schweiz** (`Wohin?`, `Akkusativ`)."
       },
       "swissNote": {
-        "title": "die Westschweiz Ö siempre con el articlo",
-        "text": "Suiza de habla francesa (Romandia) **die Westschweiz**. Actúa de la misma manera que ella *die Schweiz*:\n• ¿Dónde? — *Sie wohnen **in der** Westschweiz.* (Viven en Suiza occidental.)\n• ¿Adónde? — *Am Wochenende fährt sie **in die** Westschweiz.* (Se va a Suiza Occidental el fin de semana.)"
+        "title": "die Westschweiz: siempre con artículo",
+        "text": "La Suiza francófona (Romandía) se llama **die Westschweiz**. Funciona igual que *die Schweiz*:\n• ¿Dónde? — *Sie wohnen **in der** Westschweiz.* (Viven en Suiza occidental.)\n• ¿Adónde? — *Am Wochenende fährt sie **in die** Westschweiz.* (El fin de semana viaja a Suiza occidental.)"
       },
       "examples": [
         {
           "de": "Am Montag fährt Paulo nach Deutschland, nach München.",
-          "ru": "El lunes, Paulo se dirige a Alemania, Munich."
+          "ru": "El lunes Paulo viaja a Alemania, a Múnich."
         },
         {
           "de": "Im Herbst reisen wir in die USA. Lars arbeitet in der Schweiz.",
-          "ru": "Lars trabaja en Suiza."
+          "ru": "En otoño viajamos a EE. UU. Lars trabaja en Suiza."
         },
         {
           "de": "Wohin reist du im Sommer? — In die Türkei, nach Izmir.",
-          "ru": "¿Adónde vas en verano?"
+          "ru": "¿Adónde viajas en verano? — A Turquía, a Esmirna."
         }
       ]
     },
     {
       "id": "ins-11-4c",
       "variant": "swiss",
-      "badge": "En Suiza · Jardine de infancia",
+      "badge": "En Suiza · Guarderías",
       "title": "Buscar una guardería en el barrio (Kinderbetreuung)",
-      "body": "Cuando los padres se mudan o se van a trabajar en Suiza, buscan cuidado de sus hijos (`die Kinderbetreuung`) a través de sitios web comunitarios y catálogos de jardines. Los filtros de búsqueda siempre repiten los mismos campos.\n\n## Palabras del cuestionario de búsqueda\n• **Lugar y distancia** — `Postleitzahl und Ort` (índice y ciudad), `Entfernung zum Suchort` (distancia a la dirección, por ejemplo `ca. 890 Meter`)\n• **Edad y lugar** — `Betreuungsalter` (edad de admisión, por ejemplo `1 Jahr bis 5 Jahre`), `freie Plätze` (de puestos vacantes)\n• **Calendario** — `Betreuungszeiten` (horas de observación): `halbtags` (media jornada), `ganztags` (todo el día), `auch am Wochenende` (también los fines de semana)",
+      "body": "Cuando las familias se mudan o empiezan a trabajar en Suiza, buscan cuidado infantil (`die Kinderbetreuung`) en portales municipales y directorios de guarderías. Los filtros de búsqueda repiten siempre los mismos campos.\n\n## Palabras del formulario de búsqueda\n• **Lugar y distancia** — `Postleitzahl und Ort` (código postal y localidad), `Entfernung zum Suchort` (distancia desde la dirección, por ejemplo `ca. 890 Meter`).\n• **Edad y plazas** — `Betreuungsalter` (edad de admisión, por ejemplo `1 Jahr bis 5 Jahre`), `freie Plätze` (plazas disponibles).\n• **Horario** — `Betreuungszeiten` (horarios de cuidado): `halbtags` (media jornada), `ganztags` (jornada completa), `auch am Wochenende` (también fines de semana).",
       "cards": [
         {
-          "title": "Campos de filtro en la página de búsqueda",
+          "title": "Filtros en el portal de búsqueda",
           "badge": "Kinderbetreuung",
-          "subtitle": "Lo que los padres celebran en la solicitud",
+          "subtitle": "Lo que los padres marcan en la solicitud",
           "lines": [
-            "**die Kindertagesstätte (Kita) / die Krippe**\njardín de niños de día completo / guardería",
-            "**die Entfernung zum Suchort** (`max. 1000 Meter`)\ndistancia de la dirección correcta",
-            "**Betreuungsalter / freie Plätze**\nedad de admisión / espacio disponible",
-            "**Termin vereinbaren**\nacordar una reunión (visita en el jardín))"
+            "**die Kindertagesstätte (Kita) / die Krippe**\nguardería de jornada completa / jardín infantil",
+            "**die Entfernung zum Suchort** (`max. 1000 Meter`)\ndistancia desde la dirección buscada",
+            "**Betreuungsalter / freie Plätze**\nedad de admisión / plazas disponibles",
+            "**Termin vereinbaren**\npedir una cita (visita a la guardería)"
           ]
         }
       ],
       "swissNote": {
         "title": "Cuatro tipos de cuidado infantil en Suiza",
-        "text": "En los sitios web de las comunidades suizas (por ejemplo, en Hama del cantón de Zugdidi) se distinguen cuatro formatos:\n• **Tagesmutter** — la niñera está en casa.\n• **Krippe / Kita** — una guardería para niños de unos tres meses a la escuela.\n• **Kindergarten** — la guardería obligatoria antes de la escuela.\n• **Hort** — una prórroga para los estudiantes."
+        "text": "En los portales municipales suizos (por ejemplo, en Cham, cantón de Zug) se distinguen cuatro formatos:\n• **Tagesmutter** — cuidadora en hogar familiar.\n• **Krippe / Kita** — guardería para niños desde los 3 meses hasta la edad escolar.\n• **Kindergarten** — jardín infantil obligatorio antes de la escuela.\n• **Hort** — cuidado extraescolar después de clases para escolares."
       },
       "examples": [
         {
           "de": "Ich suche eine Kinderbetreuung für meine Tochter. Der Weg darf maximal 1000 Meter sein.",
-          "ru": "Estoy buscando a un niño para mi hija."
+          "ru": "Busco cuidado infantil para mi hija. El trayecto puede ser de máximo 1000 metros."
         },
         {
           "de": "Die Kindertagesstätte ist 890 Meter entfernt, neben dem Schwimmbad.",
-          "ru": "El jardín de infancia está a 890 metros de la piscina."
+          "ru": "La guardería está a 890 metros, al lado de la piscina."
         },
         {
           "de": "Ich arbeite von acht bis zwölf Uhr und brauche die Betreuung halbtags.",
-          "ru": "Trabajo de 8 a 12 y necesito una vigilancia de medio día."
+          "ru": "Trabajo de ocho a doce y necesito cuidado de media jornada."
         }
       ]
     },
     {
       "id": "ins-11-4d",
       "variant": "tip",
-      "badge": "Fonética · El sonido de z [z]",
+      "badge": "Fonética · El sonido z [ts]",
       "title": "La pronunciación de z y su diferencia con s",
-      "body": "En fonética alemana (**Phonetik**), la letra `z` representa la secuencia **t + s** `[ts]` en cualquier posición. Pronuncia ambos sonidos juntos, sin añadir una vocal entre ellos.\n\n## Cómo distinguir z y s al oído\n• **La letra z siempre representa [ts]** — Escúchala en `Zug` (tren o ciudad de Zug), `zwischen` (entre), `Zahnarzt` (dentista), `zum / zur`, `zuerst` (primero), `Zeitung` (periódico) y `Fussgängerzone` (zona peatonal).\n• **La s delante de vocal** — No lleva esa t inicial: `suchen` (buscar), `Supermarkt` (supermercado), `Samstag` (sábado), `Sofa` (sofá).",
+      "body": "En fonética alemana (**Phonetik**), la letra `z` representa siempre la secuencia **t + s** `[ts]` en cualquier posición. Pronuncia ambos sonidos juntos, sin añadir ninguna vocal entre ellos.\n\n## Cómo distinguir z y s al oído\n• **La letra z siempre suena [ts]** — escúchala en `Zug` (tren o ciudad de Zug), `zwischen` (entre), `Zahnarzt` (dentista), `zum / zur`, `zuerst` (primero), `Zeitung` (periódico) y `Fussgängerzone` (zona peatonal).\n• **La s delante de vocal** — no lleva esa `t` inicial: `suchen` (buscar), `Supermarkt` (supermercado), `Samstag` (sábado), `Sofa` (sofá).",
       "cards": [
         {
-          "title": "Cadenas para practicar el sonido de z [T]",
+          "title": "Cadenas para practicar el sonido z [ts]",
           "badge": "Phonetik",
-          "subtitle": "Habla en voz alta, de una palabra corta a una frase completa",
+          "subtitle": "Di en voz alta, de una palabra corta a una oración completa",
           "lines": [
             "**Zug** – mit dem **Zug** – mit dem **Zug** nach **Zug** – Wir fahren mit dem **Zug** nach **Zug**.\nVamos en tren a Zug.",
-            "**zwischen** – **zwischen** der Post und der Metzgerei – **Zwischen** der Post und der Metzgerei gibt es einen Kiosk.\nHay un puesto entre el correo y la carnicería.",
+            "**zwischen** – **zwischen** der Post und der Metzgerei – **Zwischen** der Post und der Metzgerei gibt es einen Kiosk.\nEntre el correo y la carnicería hay un quiosco.",
             "**Zahnarzt** – **zum Zahnarzt** – mit dem Bus **zum Zahnarzt** – Isa fährt mit dem Bus **zum Zahnarzt**.\nIsa va en autobús al dentista."
           ]
         }
       ],
       "tip": {
-        "title": "Cómo atrapar el sonido correcto en la palabra Zug",
-        "text": "En la frase *Wir fahren mit dem Zug nach Zug* ambas palabras `Zug` suenan igual con el fuerte al principio. Si la mano dice \"z\" , pon la punta de la lengua en los dientes superiores y pronuncia el tallado `t+c`."
+        "title": "Cómo lograr el sonido correcto en Zug",
+        "text": "En la frase *Wir fahren mit dem Zug nach Zug*, ambas palabras `Zug` suenan igual, con una «ts» nítida al principio. Si te cuesta, apoya la punta de la lengua detrás de los dientes superiores y pronuncia `t+s` de golpe."
       },
       "examples": [
         {
@@ -692,7 +692,7 @@
         },
         {
           "de": "Zwischen der Post und der Metzgerei gibt es einen Kiosk.",
-          "ru": "Hay un puesto entre el correo y la carnicería."
+          "ru": "Entre el correo y la carnicería hay un quiosco."
         },
         {
           "de": "Isa fährt mit dem Bus zum Zahnarzt.",
@@ -703,65 +703,65 @@
     {
       "id": "ins-11-5a",
       "variant": "rule",
-      "badge": "Estación · Glosarios de viaje",
+      "badge": "Estación · Verbos de viaje",
       "title": "Cinco verbos para orientarse en la estación",
-      "body": "Los cinco verbos básicos para el tren y el autobús son los siguientes: (**trennbare Verben**). En la actualidad (**Präsens**) el dispositivo sale al final de la oración y en el pasado (**Perfekt**) los cinco se construyen con `sein`, porque significa movimiento.\n\n## Cómo cambia el orden de las palabras\n• **Propuesta normal (Präsens))** — base del verbo en segundo lugar, la aplicación al final: *Der Zug **fährt** auf Gleis 5 **ab**.* (El tren sale de la ruta 5.)\n• **Con verbo de moda (müssen, können, sollen))** — el verbo de la moda está en el segundo lugar, y el verbo de la vaca se va al final, sin la separación de la aplicación: *Muss ich **umsteigen**?* (¿Necesito volver a sentarme?)",
+      "body": "Los cinco verbos básicos para viajar en tren o autobús son separables (**trennbare Verben**). En presente (**Präsens**) el prefijo separable va al final de la oración, y en pasado (**Perfekt**) los cinco se construyen con `sein`, porque expresan movimiento.\n\n## Cómo cambia el orden de palabras\n• **Oración normal (Präsens)** — raíz del verbo en 2.ª posición, prefijo separable al final: *Der Zug **fährt** auf Gleis 5 **ab**.* (El tren sale de la vía 5.)\n• **Con verbo modal (müssen, können, sollen)** — el verbo modal va en 2.ª posición y el verbo principal va al final en infinitivo sin separar el prefijo: *Muss ich **umsteigen**?* (¿Tengo que hacer transbordo?)",
       "table": {
-        "caption": "Cinco verbos de viaje y subtítulos conexos",
+        "caption": "Cinco verbos de viaje y sustantivos relacionados",
         "headers": [
-          "Glogo y formularios",
+          "Verbo y formas",
           "Significado y ejemplo"
         ],
         "rows": [
           [
             "**abfahren**\n*fährt ab, ist abgefahren*\n**die Abfahrt** (`-en`)",
-            "enviar/ enviar:\n*Der Zug fährt auf Gleis 33 ab.*"
+            "salir, partir / salida:\n*Der Zug fährt auf Gleis 33 ab.*"
           ],
           [
             "**ankommen**\n*kommt an, ist angekommen*\n**die Ankunft** (`¨-e`)",
-            "llegar / Llegar:\n*Der Zug kommt 10 Minuten später an.*"
+            "llegar / llegada:\n*Der Zug kommt 10 Minuten später an.*"
           ],
           [
             "**einsteigen**\n*ist eingestiegen*",
-            "entrar en el transporte:\n*Die Fahrgäste sollen einsteigen.*"
+            "subir al transporte:\n*Die Fahrgäste sollen einsteigen.*"
           ],
           [
             "**aussteigen**\n*ist ausgestiegen*",
-            "salir del transporte:\n*Die Fahrgäste sollen aussteigen.*"
+            "bajar del transporte:\n*Die Fahrgäste sollen aussteigen.*"
           ],
           [
             "**umsteigen**\n*ist umgestiegen*",
-            "reiniciar:\n*Die Fahrgäste können in einen Zug nach Zürich umsteigen.*"
+            "hacer transbordo:\n*Die Fahrgäste können in einen Zug nach Zürich umsteigen.*"
           ]
         ]
       },
       "tip": {
-        "title": "Lógica de las etiquetas de ein-, aus-, um-",
-        "text": "Raíz `-steigen` (subir por las escaleras) es fácil de recordar en los dispositivos: `ein-` — entrar en el vagón (`einsteigen`), `aus-` — fuera del vagón (`aussteigen`), `um-` — cambio de transporte (`umsteigen`)."
+        "title": "Lógica de los prefijos ein-, aus-, um-",
+        "text": "Con la raíz `-steigen` (subir/bajar) es muy fácil recordar los prefijos: `ein-` = entrar al vagón (`einsteigen`), `aus-` = salir del vagón (`aussteigen`), `um-` = cambiar de transporte (`umsteigen`)."
       },
       "examples": [
         {
           "de": "Der InterCity 782 fährt heute auf Gleis 33 ab.",
-          "ru": "El tren InterCity 782 sale hoy de la ruta 33."
+          "ru": "El InterCity 782 sale hoy de la vía 33."
         },
         {
           "de": "Wann kommt der Zug in Arth-Goldau an?",
-          "ru": "¿Cuándo llega el tren a Art Holdaw?"
+          "ru": "¿Cuándo llega el tren a Arth-Goldau?"
         },
         {
           "de": "Muss ich umsteigen? — Ja, in Arth-Goldau.",
-          "ru": "Sí, en Art Holdaw."
+          "ru": "¿Tengo que hacer transbordo? — Sí, en Arth-Goldau."
         }
       ]
     },
     {
       "id": "ins-11-5b",
       "variant": "rule",
-      "badge": "Estación · Calendario y anuncios",
-      "title": "El panel, el horario (Fahrplan) y los anuncios en el andén",
-      "body": "En el tablón de la estación y en la aplicación SBB Calendario (`der Fahrplan`) muestra etiquetas cortas de tiempo, rutas y transplantes. Cuando se retrasa o cambia la ruta, es importante entender las palabras clave en el anuncio por altavoces (`die Durchsage`).\n\n## Cómo leer el calendario\n• **ab / an** — fecha de envío (`ab 14:16`) y llegadas (`an 15:17`)\n• **Gleis y Dauer** — número de ruta (`Gleis 5`) y tiempo total de viaje (`Dauer: 1:17`)\n• **direkt y Anschluss** — tren directo sin transplantes (`direkt`) o vuelo de conexión (`Sie haben Anschluss nach Sargans.` — Tiene un trasplante de tren a Zargans.)",
+      "badge": "Estación · Horarios y avisos",
+      "title": "El panel, el horario (Fahrplan) y los avisos en el andén",
+      "body": "En el panel de la estación y en la aplicación de SBB, el horario (`der Fahrplan`) muestra abreviaturas de horas, vías y transbordos. Si hay retraso o cambio de vía, conviene reconocer las palabras clave en los avisos por altavoz (`die Durchsage`).\n\n## Cómo leer el horario\n• **ab / an** — hora de salida (`ab 14:16`) y hora de llegada (`an 15:17`).\n• **Gleis y Dauer** — número de vía (`Gleis 5`) y duración total del viaje (`Dauer: 1:17`).\n• **direkt y Anschluss** — tren directo sin transbordos (`direkt`) o conexión (`Sie haben Anschluss nach Sargans.` — Tiene conexión hacia Sargans.)",
       "table": {
-        "caption": "Palabras en tabla y anuncios",
+        "caption": "Palabras en paneles y avisos",
         "headers": [
           "Palabra",
           "Traducción y ejemplo"
@@ -769,33 +769,33 @@
         "rows": [
           [
             "**das Gleis** (`-e`)",
-            "ruta: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.*"
+            "vía: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.*"
           ],
           [
             "**die Verspätung** (`-en`)",
-            "llegar tarde: *Der Zug hat circa 10 Minuten Verspätung.*"
+            "retraso: *Der Zug hat circa 10 Minuten Verspätung.*"
           ],
           [
             "**die Durchsage** (`-n`)",
-            "anuncio por altavoces: *Bitte achten Sie auf die Durchsagen.*"
+            "aviso por altavoz: *Bitte achten Sie auf die Durchsagen.*"
           ],
           [
             "**der Anschluss** (`¨-e`)",
-            "acoplamiento, transplante: *Sie haben Anschluss nach Sargans.*"
+            "conexión, enlace: *Sie haben Anschluss nach Sargans.*"
           ],
           [
             "**direkt**",
-            "(sin transplantes)): *Der Zug fährt aber nicht direkt.*"
+            "directo (sin transbordos): *Der Zug fährt aber nicht direkt.*"
           ],
           [
             "**der Fahrplan** (`¨-e`)",
-            "calendario: *Schauen Sie den Fahrplan an.*"
+            "horario: *Schauen Sie den Fahrplan an.*"
           ]
         ]
       },
       "tip": {
-        "title": "Una excusa para el número de ruta de \" siempre auf \"",
-        "text": "El número de ruta se llama con el pretexto **auf** y sin arte antes del número: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.* (¿De dónde viene el tren?: *auf einem anderen Gleis*."
+        "title": "La preposición para el número de vía siempre es auf",
+        "text": "El número de vía se dice siempre con la preposición **auf** y sin artículo antes del número: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.* (¿De qué vía sale el tren? — De la vía 5.) Pero con un adjetivo sí lleva artículo: *auf einem anderen Gleis*."
       },
       "swissNote": {
         "title": "das Perron, das Gleis y los trenes SBB",
@@ -804,51 +804,51 @@
       "examples": [
         {
           "de": "Der Zug nach Arth-Goldau hat leider circa 10 Minuten Verspätung.",
-          "ru": "Desafortunadamente, el tren a Art Holdaw llega unos 10 minutos tarde."
+          "ru": "Lamentablemente el tren a Arth-Goldau tiene unos 10 minutos de retraso."
         },
         {
           "de": "Bitte achten Sie auf die Durchsagen. Vielleicht fährt der Zug auf einem anderen Gleis ab.",
-          "ru": "Por favor, escuchen los anuncios."
+          "ru": "Por favor, preste atención a los avisos. Quizá el tren salga de otra vía."
         },
         {
           "de": "In Arth-Goldau haben Sie um 10.50 Uhr Anschluss nach Bellinzona.",
-          "ru": "A las 10:50 en Art Holdaw tienes un trasplante de tren a Bellinzona."
+          "ru": "En Arth-Goldau tiene conexión a Bellinzona a las 10:50."
         }
       ]
     },
     {
       "id": "ins-11-5c",
       "variant": "swiss",
-      "badge": "En Suiza · Caja y viajes",
+      "badge": "En Suiza · Taquilla y abonos",
       "title": "Comprar un billete am Schalter y elegir un abono de SBB",
-      "body": "Puedes comprar un billete de tren en una máquina expendedora (`am Billettautomaten`) o en caja (`am Schalter`). En la caja, es conveniente aclarar el momento de partida, la ruta y el transplante de la conversación.\n\n## Pasos de diálogo en la caja\n• **Solicitud de información** — `Ich brauche eine Auskunft: Wann fährt der nächste Zug nach …?` (Necesito un certificado. ¿Cuándo va el próximo tren a...?)\n• **Ruta y transplante** — `Auf welchem Gleis fährt der Zug ab?` (¿De dónde viene el tren?) · `Muss ich umsteigen?` (¿Necesito volver a sentarme?)\n• **Compra de boletos** — el cajero preguntará `Einfach oder retour?` (¿A un lado o al otro? El pasajero responde `Bitte ein Billett einfach.` o `Retour, bitte.`",
+      "body": "Puedes comprar un billete de tren en la máquina expendedora (`am Billettautomaten`) o en la taquilla (`am Schalter`). En la taquilla conviene preguntar por la hora de salida, la vía y el transbordo.\n\n## Pasos del diálogo en la taquilla\n• **Pedir información** — `Ich brauche eine Auskunft: Wann fährt der nächste Zug nach …?` (Necesito información: ¿cuándo sale el próximo tren a…?)\n• **Vía y transbordo** — `Auf welchem Gleis fährt der Zug ab?` (¿De qué vía sale el tren?) · `Muss ich umsteigen?` (¿Tengo que hacer transbordo?)\n• **Comprar el billete** — quien atiende preguntará `Einfach oder retour?` (¿Solo ida o ida y vuelta?). El pasajero responde `Bitte ein Billett einfach.` o `Retour, bitte.`",
       "cards": [
         {
-          "title": "Diálogo de caja (Am Schalter))",
+          "title": "Diálogo en la taquilla (Am Schalter)",
           "badge": "SBB",
-          "subtitle": "Replicaciones genéricas del pasajero y del funcionario",
+          "subtitle": "Frases habituales del pasajero y del empleado",
           "lines": [
-            "**Wann fährt der nächste Zug nach Bad Ragaz?** — Um 9 Uhr 07.\n¿Cuándo va el próximo tren a Bad Ragatz?",
-            "**Muss ich umsteigen?** — Ja, in Sargans. Gleich am Perron gegenüber.\nSí, en Zargans, en la plataforma de frente.",
-            "**Einfach oder retour?** — Bitte ein Billett einfach.\n¿A un lado o al otro, por favor?",
-            "**30.50 Fr., bitte. Und hier Ihr Billett.**\n30.50 francos, por favor."
+            "**Wann fährt der nächste Zug nach Bad Ragaz?** — Um 9 Uhr 07.\n¿Cuándo sale el próximo tren a Bad Ragaz? — A las 9:07.",
+            "**Muss ich umsteigen?** — Ja, in Sargans. Gleich am Perron gegenüber.\n¿Tengo que hacer transbordo? — Sí, en Sargans, justo en el andén de enfrente.",
+            "**Einfach oder retour?** — Bitte ein Billett einfach.\n¿Solo ida o ida y vuelta? — Un billete solo ida, por favor.",
+            "**30.50 Fr., bitte. Und hier Ihr Billett.**\n30.50 francos, por favor. Y aquí tiene su billete."
           ]
         },
         {
-          "title": "Pasajes y suscripciones en Suiza",
-          "badge": "Aranceles",
-          "subtitle": "Cómo elegir para los viajes de una sola vez y los viajes diarios",
+          "title": "Billetes y abonos en Suiza",
+          "badge": "Tarifas",
+          "subtitle": "Qué elegir para viajes puntuales y trayectos diarios",
           "lines": [
-            "**das Halbtax**\ntarjeta de descuento de SBB: 50 por ciento de descuento por trenes, autobuses y tranvías",
-            "**die Tageskarte**\nviaje diario: 24 horas, incluido el tranvía y el autobús",
-            "**das Monatsabo** (`Monatsabonnement`)\nmensual de viaje",
-            "**das Jahresabo** (`Jahresabonnement`)\nviajes anuales (costo inferior al de 12 meses individuales))"
+            "**das Halbtax**\ntarjeta de descuento de SBB: 50 % de descuento en trenes, autobuses y tranvías",
+            "**die Tageskarte**\nabono de un día: 24 horas de viaje, incluidos tranvía y autobús",
+            "**das Monatsabo** (`Monatsabonnement`)\nabono mensual",
+            "**das Jahresabo** (`Jahresabonnement`)\nabono anual (más económico que 12 abonos mensuales)"
           ]
         }
       ],
       "tip": {
-        "title": "Control de billetes (Fahrausweiskontrolle))",
-        "text": "En el tren, el controlador habla a menudo **der Fahrausweis** (`-e`) — es un sinónimo oficial de palabra `das Billett` (si estás en el transporte casi todos los días, `Monatsabo` o `Jahresabo` es mucho más rentable que los boletos de una vez."
+        "title": "Control de billetes (Fahrausweiskontrolle)",
+        "text": "En el tren, el revisor suele decir **der Fahrausweis** (`-e`), que es sinónimo oficial de `das Billett`. Si usas transporte casi todos los días, un `Monatsabo` o `Jahresabo` sale mucho más económico que comprar billetes sueltos."
       },
       "swissNote": {
         "title": "Vocabulario suizo para billetes",
@@ -857,22 +857,22 @@
       "examples": [
         {
           "de": "Ich brauche eine Auskunft: Wann fährt der nächste Zug nach Bellinzona?",
-          "ru": "Necesito una nota de antecedentes. ¿Cuándo va el próximo tren a Bellinzona?"
+          "ru": "Necesito información: ¿cuándo sale el próximo tren a Bellinzona?"
         },
         {
           "de": "Kann ich das Billett bei Ihnen oder am Billettautomaten kaufen?",
-          "ru": "¿Puedo comprarle un boleto a usted o en una máquina expendedora?"
+          "ru": "¿Puedo comprarle el billete a usted o en la máquina expendedora?"
         },
         {
           "de": "Mit der Tageskarte kann man 24 Stunden durch die Schweiz fahren und auch Tram und Bus benutzen.",
-          "ru": "El billete diario puede viajar 24 horas por Suiza, así como el tranvía y el autobús."
+          "ru": "Con el abono de un día se puede viajar 24 horas por Suiza y usar también tranvía y autobús."
         }
       ]
     },
     {
       "id": "ins-11-6a",
       "variant": "tip",
-      "badge": "Resultado · Principales trampas",
+      "badge": "Resumen · Errores frecuentes",
       "title": "Cinco errores fáciles de evitar",
       "body": "Cinco errores frecuentes de la unidad: revísalos en esta tabla antes de la prueba final.",
       "table": {
@@ -906,35 +906,35 @@
       },
       "swissNote": {
         "title": "Notas suizas",
-        "text": "• **Promedio (das) → dem)**: `mit dem Tram`, `mit dem Velo`, `mit dem Postauto`, `am Lichtsignal`, `am Perron`, `das Billett`, `das Spital`.\n• **El linaje y los verbos femeninos**: `die Autogarage`, `die Glace`, `die Westschweiz`, `parkieren`, `schauen`.\n• **En la estación**: `einfach oder retour?`, `das Halbtax`, `die Tageskarte`, `das Monatsabo / Jahresabo`."
+        "text": "• **Neutro (das → dem)**: `mit dem Tram`, `mit dem Velo`, `mit dem Postauto`, `am Lichtsignal`, `am Perron`, `das Billett`, `das Spital`.\n• **Sustantivos femeninos y verbos**: `die Autogarage`, `die Glace`, `die Westschweiz`, `parkieren`, `schauen`.\n• **En la estación**: `einfach oder retour?`, `das Halbtax`, `die Tageskarte`, `das Monatsabo / Jahresabo`."
       },
       "examples": [
         {
           "de": "Linda fährt mit dem Bus zur Arbeit. Sie arbeitet bei einem Arzt.",
-          "ru": "Linda va en autobús al trabajo, trabaja para un médico."
+          "ru": "Linda va en autobús al trabajo. Trabaja con un médico."
         },
         {
           "de": "Am Abend fährt sie nach Hause. Zu Hause wartet ihr Hund Max.",
-          "ru": "Se va a casa esta noche."
+          "ru": "Por la tarde vuelve a casa. En casa la espera su perro Max."
         },
         {
           "de": "Am Wochenende fährt sie mit dem Zug in die Westschweiz.",
-          "ru": "Va en tren a Suiza occidental el fin de semana."
+          "ru": "El fin de semana va en tren a Suiza occidental."
         }
       ]
     }
   ],
   "cheatsheet": {
     "title": "10 frases clave de la lección",
-    "intro": "Las expresiones de apoyo para la ciudad, el transporte y la estación.",
+    "intro": "Expresiones clave para orientarse en la ciudad, el transporte y la estación.",
     "items": [
       {
         "de": "Entschuldigung, ich suche den Bahnhof. Ist er in der Nähe?",
-        "ru": "Lo siento, estoy buscando la estación. ¿Está por aquí?"
+        "ru": "Disculpe, estoy buscando la estación. ¿Está cerca?"
       },
       {
         "de": "Gehen Sie zuerst geradeaus und dann die zweite Strasse rechts.",
-        "ru": "Vayan derecho primero, y luego a la segunda calle a la derecha."
+        "ru": "Siga primero recto y luego tome la segunda calle a la derecha."
       },
       {
         "de": "Tut mir leid, ich bin nicht von hier.",
@@ -942,31 +942,31 @@
       },
       {
         "de": "Wie komme ich zum Schwimmbad? — Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
-        "ru": "¿Cómo llego a la piscina?"
+        "ru": "¿Cómo llego a la piscina? — Tome el autobús 31 hasta la parada «Schwimmbad»."
       },
       {
         "de": "Kann ich zu Fuss gehen? — Nein, das ist viel zu weit. Nehmen Sie das Tram.",
-        "ru": "¿Puedo caminar? No, es demasiado lejos."
+        "ru": "¿Puedo ir a pie? — No, está demasiado lejos. Tome el tranvía."
       },
       {
         "de": "Die Praxis ist zwischen dem Hotel Ritz und der Post, über der Bäckerei.",
-        "ru": "Una sala de médicos entre el hotel Ritz y el correo, sobre la panadería."
+        "ru": "El consultorio está entre el hotel Ritz y el correo, encima de la panadería."
       },
       {
         "de": "Wo finde ich einen Copy Shop? — Gleich da vorne, an der Ecke.",
-        "ru": "¿Dónde puedo encontrar el copy Center?"
+        "ru": "¿Dónde encuentro una copistería? — Justo ahí delante, en la esquina."
       },
       {
         "de": "Am Montag fährt er nach München, am Mittwoch muss er zum Zahnarzt.",
-        "ru": "El lunes va a Munich, y el miércoles necesita un dentista."
+        "ru": "El lunes viaja a Múnich y el miércoles tiene que ir al dentista."
       },
       {
         "de": "Heute Abend bin ich zu Hause. Später gehe ich ins Kino.",
-        "ru": "Esta noche estoy en casa."
+        "ru": "Esta noche estoy en casa. Más tarde voy al cine."
       },
       {
         "de": "Wann fährt der nächste Zug nach Bellinzona? — Um 10.31 Uhr auf Gleis 5. Einfach oder retour?",
-        "ru": "¿Cuándo va el próximo tren a Bellinzona?"
+        "ru": "¿Cuándo sale el próximo tren a Bellinzona? — A las 10:31 de la vía 5. ¿Solo ida o ida y vuelta?"
       }
     ]
   },
@@ -975,8 +975,8 @@
       "id": "step-1",
       "order": 1,
       "badge": "Paso 1",
-      "title": "Carreteras y puntos de referencia en la ciudad",
-      "subtitle": "¿ Cómo podemos preguntar por el camino, las curvas, 1 / 2 / 3 Calle y los lugares en el plan de la ciudad?",
+      "title": "Direcciones y puntos de referencia en la ciudad",
+      "subtitle": "Cómo preguntar el camino, giros, 1.ª / 2.ª / 3.ª calle y lugares en el plano",
       "minutes": 6,
       "items": [
         {
@@ -1013,8 +1013,8 @@
       "id": "step-2",
       "order": 2,
       "badge": "Paso 2",
-      "title": "Transporte con mit y objetivo con zu",
-      "subtitle": "Dativ después de mit y zu, reducción de zum / zur, zu Fuss y rutas de transporte",
+      "title": "Transporte con mit y destino con zu",
+      "subtitle": "Dativ después de mit y zu, contracciones zum / zur, zu Fuss y rutas de transporte",
       "minutes": 7,
       "items": [
         {
@@ -1051,8 +1051,8 @@
       "id": "step-3",
       "order": 3,
       "badge": "Paso 3",
-      "title": "¿Pruebas de lugar para la pregunta de Wo?",
-      "subtitle": "Nueve pretextos con Dativ, Dativ Plural, verbos de posición e índices de da vorne / drüben",
+      "title": "Preposiciones de lugar para la pregunta Wo?",
+      "subtitle": "Nueve preposiciones con Dativ, Dativ Plural, verbos de posición e indicaciones da vorne / drüben",
       "minutes": 7,
       "items": [
         {
@@ -1089,8 +1089,8 @@
       "id": "step-4",
       "order": 4,
       "badge": "Paso 4",
-      "title": "Wo? contra Wohin?, Jardines de infancia y sonido z",
-      "subtitle": "Personas (bei / zu), lugares (im / ins), países (in / nach), hogar, Kinderbetreuung y la fontanería de z",
+      "title": "Wo? y Wohin?, guarderías y sonido z",
+      "subtitle": "Personas (bei / zu), lugares (im / ins), países (in / nach), hogar, Kinderbetreuung y fonética de z",
       "minutes": 8,
       "items": [
         {
@@ -1131,8 +1131,8 @@
       "id": "step-5",
       "order": 5,
       "badge": "Paso 5",
-      "title": "Estación de trenes, horarios y entradas de SBB",
-      "subtitle": "Viajes, tablas y anuncios en perrón, caja registradora y de viaje suiza",
+      "title": "Estación de trenes, horarios y billetes de SBB",
+      "subtitle": "Verbos de viaje, paneles y avisos en el andén, taquilla y abonos suizos",
       "minutes": 7,
       "items": [
         {
@@ -1169,8 +1169,8 @@
       "id": "step-6",
       "order": 6,
       "badge": "Resumen",
-      "title": "Cinco de las principales trampas del tema",
-      "subtitle": "Verificación de las normas, los pretextos y los formularios suizos fundamentales",
+      "title": "Cinco errores frecuentes",
+      "subtitle": "Repaso de preposiciones y formas suizas antes de la práctica",
       "minutes": 5,
       "isTest": true,
       "items": [
@@ -1201,9 +1201,9 @@
     {
       "id": "l11-s1-01",
       "stepId": "step-1",
-      "topic": "Lección 1 · Orientación",
+      "topic": "Paso 1 · Semáforo en Suiza",
       "type": "choice",
-      "promptRu": "¿Cómo se dice alemán a la semáfora a la izquierda en Suiza?",
+      "promptRu": "¿Cómo se dice «en el semáforo a la izquierda» en Suiza?",
       "contextDe": "Gehen Sie zuerst geradeaus und dann ___.",
       "options": [
         "am Lichtsignal links",
@@ -1212,17 +1212,17 @@
         "am Stadtplan links"
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza, un semáforo — `das Lichtsignal`. «En un semáforo — `an + dem = am`: **am Lichtsignal links**."
+      "explanationRu": "En Suiza el semáforo se llama **das Lichtsignal**, por eso se dice `am Lichtsignal links`."
     },
     {
       "id": "l11-s1-02",
       "stepId": "step-1",
-      "topic": "Lección 1 · Diálogo en la calle",
+      "topic": "Paso 1 · Preguntar por un lugar",
       "type": "dialogue",
-      "situationRu": "Los transeúntes preguntan por el camino al supermercado, pero tú eres el que viene y no conoces este barrio",
+      "situationRu": "Eres nuevo en la ciudad y buscas la estación",
       "speakerName": "Viajero",
       "speakerLineDe": "Entschuldigung, ist hier ein Supermarkt in der Nähe?",
-      "speakerLineRu": "Disculpe, ¿hay un supermercado por aquí?",
+      "speakerLineRu": "¿Puedo ayudarle?",
       "options": [
         "Tut mir leid, ich bin auch nicht von hier.",
         "Gehen Sie nach Hause, das ist weit.",
@@ -1230,41 +1230,41 @@
         "Fahren Sie mit dem Flugzeug geradeaus."
       ],
       "correctIndex": 0,
-      "explanationRu": "Una manera amable de decir que no eres de aquí: **Tut mir leid, ich bin auch nicht von hier.**"
+      "explanationRu": "Después de `suchen` va Akkusativ (`der Bahnhof → den Bahnhof`). Con `wo ist` va Nominativ (`der Bahnhof`)."
     },
     {
       "id": "l11-s1-03",
       "stepId": "step-1",
-      "topic": "Lección 1 · Lugares en la ciudad",
+      "topic": "Paso 1 · Lugares de la ciudad",
       "type": "match",
-      "promptRu": "Conecta el lugar de la ciudad con lo que hacen:",
+      "promptRu": "Relaciona cada lugar con la acción que se hace allí:",
       "pairs": [
         {
           "left": "die Metzgerei",
-          "right": "Fleisch kaufen (comprar carne))"
+          "right": "comprar carne y salchichas"
         },
         {
           "left": "die Bibliothek",
-          "right": "Bücher ausleihen (recoger libros))"
+          "right": "sacar libros prestados"
         },
         {
           "left": "der Copy Shop",
-          "right": "kopieren (hacer copias))"
+          "right": "hacer fotocopias"
         },
         {
           "left": "die Autogarage",
-          "right": "das Auto reparieren lassen (envío del vehículo al servicio))"
+          "right": "llevar el auto al taller mecánico"
         }
       ],
-      "explanationRu": "`die Metzgerei` — tienda de carne, `die Bibliothek` — biblioteca (selección de libros por hora)), `der Copy Shop` — copycent, `die Autogarage` — nombre suizo del servicio de coches."
+      "explanationRu": "En Suiza el taller mecánico se llama `die Autogarage`, la copistería `der Copy Shop`, y en la biblioteca se sacan libros prestados (`Bücher ausleihen`)."
     },
     {
       "id": "l11-s1-04",
       "stepId": "step-1",
-      "topic": "Lección 1 · Explicar el camino",
+      "topic": "Paso 1 · Explicar una ruta",
       "type": "builder",
-      "promptRu": "Reúne la instrucción para el conductor:",
-      "translationRu": "Gira a la segunda calle a la izquierda.",
+      "promptRu": "Arma la indicación: «Tome la segunda calle a la derecha»:",
+      "translationRu": "Tome la segunda calle a la derecha.",
       "correctTokens": [
         "Fahren",
         "Sie",
@@ -1277,14 +1277,14 @@
         "zwei",
         "fährt"
       ],
-      "explanationRu": "En cortesía `Imperativ` verbo `Fahren` en primer lugar, después `Sie`, y la calle 2 de orden — **die zweite Strasse** (mediante `ss`)."
+      "explanationRu": "Con `Nehmen Sie` va el objeto directo (Akkusativ, en femenino no cambia: `die zweite Strasse`)."
     },
     {
       "id": "l11-s2-01",
       "stepId": "step-2",
-      "topic": "Lección 2 · Transporte en Suiza",
+      "topic": "Paso 2 · mit + Dativ",
       "type": "choice",
-      "promptRu": "¿Qué tipo de artículo es necesario después de \"mit\" con la palabra \"Tram\" en Suiza?",
+      "promptRu": "Elige la forma correcta con «mit» para el tranvía en Suiza:",
       "contextDe": "Lara fährt ___ zur Praxis.",
       "options": [
         "mit der Tram",
@@ -1293,14 +1293,14 @@
         "mit den Tram"
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza, el tranvía de tipo intermedio (`das Tram`). Después `mit` lo necesito `Dativ`: `das → dem`, así que **mit dem Tram**."
+      "explanationRu": "`das Tram` es de género neutro, por eso en Dativ tras `mit` da **mit dem Tram**."
     },
     {
       "id": "l11-s2-02",
       "stepId": "step-2",
-      "topic": "Lección 2 · mit + Dativ y a pie",
+      "topic": "Paso 2 · Medios de transporte",
       "type": "cloze",
-      "promptRu": "Inserta los pretextos y los articules necesarios para el transporte y caminar a pie:",
+      "promptRu": "Completa las preposiciones y los artículos:",
       "parts": [
         "Wir fahren ",
         " ",
@@ -1322,15 +1322,15 @@
         "zu",
         "der"
       ],
-      "translationRu": "Vamos en bicicleta al lago. ¿O vamos a caminar? S-Bahn Más rápido..",
-      "explanationRu": "`das Velo → mit dem Velo`, siempre a pie sin `mit` — **zu Fuss**, `die S-Bahn → mit der S-Bahn`."
+      "translationRu": "¿Puedo ir a pie? — No, en S-Bahn es lo más rápido.",
+      "explanationRu": "«A pie» siempre es **zu Fuss** (sin `mit`). `die S-Bahn` es femenino → en Dativ **mit der S-Bahn**."
     },
     {
       "id": "l11-s2-03",
       "stepId": "step-2",
-      "topic": "Lección 2 · zum o zur",
+      "topic": "Paso 2 · Destino con zum / zur",
       "type": "cloze",
-      "promptRu": "Escoge el \"zum\" o \"zur\" para la ruta del Sr. Roth:",
+      "promptRu": "Completa las frases del Sr. Roth con «zum» o «zur»:",
       "parts": [
         "Zuerst bringt Herr Roth Briefe ",
         " Post. Dann fährt er ",
@@ -1349,18 +1349,18 @@
         "zum",
         "zum"
       ],
-      "translationRu": "Primero, el Sr. Roth lleva las cartas a la oficina de tráfico, luego se dirige a la estación de trenes.",
+      "translationRu": "Primero el Sr. Roth lleva cartas al correo. Luego va en auto a la oficina de tráfico. Al final va a la estación.",
       "explanationRu": "`die Post → zur Post`, `das Strassenverkehrsamt → zum Strassenverkehrsamt`, `der Bahnhof → zum Bahnhof`."
     },
     {
       "id": "l11-s2-04",
       "stepId": "step-2",
-      "topic": "Lección 2 · Cómo llegar",
+      "topic": "Paso 2 · Diálogo sobre el transporte",
       "type": "dialogue",
-      "situationRu": "En la estación te preguntan si puedes ir a pie a la piscina, pero esto es muy lejos",
+      "situationRu": "Preguntas en la parada cómo llegar a la piscina",
       "speakerName": "Pasajera",
       "speakerLineDe": "Entschuldigung, wie komme ich zum Schwimmbad? Kann ich zu Fuss gehen?",
-      "speakerLineRu": "Disculpe, ¿cómo llego a la piscina?",
+      "speakerLineRu": "Disculpe, ¿cómo llego a la piscina? ¿Puedo ir a pie?",
       "options": [
         "Zu Fuss? Nein, das ist viel zu weit. Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
         "Ja, fahren Sie mit der Bus 31 zum Station «Schwimmbad».",
@@ -1368,14 +1368,14 @@
         "Fahren Sie mit das Bus 31 bei der Station."
       ],
       "correctIndex": 0,
-      "explanationRu": "Formas correctas en `Dativ`: `mit dem Bus` (`der Bus`) y `bis zur Station` (`die Station`)."
+      "explanationRu": "La línea y la parada se indican con `mit + Dativ` y `bis zur Station …`."
     },
     {
       "id": "l11-s3-01",
       "stepId": "step-3",
-      "topic": "Lección 3 · 9 pretextos del lugar",
+      "topic": "Paso 3 · Preposiciones de lugar",
       "type": "match",
-      "promptRu": "Conecta el pretexto alemán del lugar con su significado exacto:",
+      "promptRu": "Relaciona cada preposición con su significado:",
       "pairs": [
         {
           "left": "über der Bäckerei",
@@ -1394,14 +1394,14 @@
           "right": "entre el correo y el banco"
         }
       ],
-      "explanationRu": "Todos estos pretextos para la pregunta `Wo?` requieren `Dativ`: `über` (sobre), `hinter` (por), `neben` (cerca), `zwischen` (entre)."
+      "explanationRu": "`vor` = delante de, `hinter` = detrás de, `über` = encima de, `zwischen` = entre."
     },
     {
       "id": "l11-s3-02",
       "stepId": "step-3",
-      "topic": "Lección 3 · an o auf",
+      "topic": "Paso 3 · Wo? + Dativ",
       "type": "choice",
-      "promptRu": "Escoge la excusa correcta y el arte para la parada de autobús:",
+      "promptRu": "Elige la preposición y el artículo correctos:",
       "contextDe": "Die Kinder warten ___ Bushaltestelle.",
       "options": [
         "auf der",
@@ -1410,14 +1410,14 @@
         "am"
       ],
       "correctIndex": 1,
-      "explanationRu": "La parada es excusa `an` («uh, en la parada. `die Bushaltestelle` — de la mujer, en `Dativ` esto **an der Bushaltestelle**."
+      "explanationRu": "Con `Wo?` va Dativ. `die Bäckerei` es femenino → **über der Bäckerei**."
     },
     {
       "id": "l11-s3-03",
       "stepId": "step-3",
-      "topic": "Lección 3 · Dativ Plural",
+      "topic": "Paso 3 · Dativ Plural",
       "type": "cloze",
-      "promptRu": "Rellena los pases en Dativ Plural (recorda el final de -n)):",
+      "promptRu": "Completa los espacios en Dativ Plural (recuerda la terminación -n):",
       "parts": [
         "Ein Baum steht hinter ",
         " ",
@@ -1439,16 +1439,16 @@
         "den",
         "Büchern"
       ],
-      "translationRu": "El árbol está detrás de las casas, la nota está debajo de los libros.",
-      "explanationRu": "B `Dativ Plural` articulo `die` cambia a `den`, y a los sustantivos sin `-n` agregado `-n`: **den Häusern**, **den Büchern**."
+      "translationRu": "El árbol está detrás de las casas. La lista de compras está entre las botellas.",
+      "explanationRu": "En `Dativ Plural` el artículo cambia a `den`. A `Häuser` se le añade `-n` (**den Häusern**), mientras que `Flaschen` ya termina en `-n` (**den Flaschen**)."
     },
     {
       "id": "l11-s3-04",
       "stepId": "step-3",
-      "topic": "Lección 3 · Ahí en la esquina",
+      "topic": "Paso 3 · Orientación rápida",
       "type": "builder",
-      "promptRu": "Reúne una breve respuesta sobre dónde está el copy Center:",
-      "translationRu": "El copy Center está justo al frente, en la esquina.",
+      "promptRu": "Arma la indicación: «La copistería está justo ahí delante, en la esquina»:",
+      "translationRu": "La copistería está justo ahí delante, en la esquina.",
       "correctTokens": [
         "Der",
         "Copy",
@@ -1465,14 +1465,14 @@
         "hinten",
         "im"
       ],
-      "explanationRu": "Orientación sostenible: **gleich da vorne** (¡Ahí delante! **an der Ecke** (en la esquina, `die Ecke` en `Dativ`)."
+      "explanationRu": "Expresión fija: **gleich da vorne** (justo ahí delante) y **an der Ecke** (en la esquina, `die Ecke` en `Dativ`)."
     },
     {
       "id": "l11-s4-01",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · ¿Wo? contra Wohin.",
+      "topic": "Paso 4 · Países con y sin artículo",
       "type": "choice",
-      "promptRu": "Paulo va a Suiza el fin de semana. ¿Cuál es la opción correcta?",
+      "promptRu": "Elige la forma correcta para Suiza:",
       "contextDe": "Am Wochenende fährt Paulo ___.",
       "options": [
         "nach Schweiz",
@@ -1481,14 +1481,14 @@
         "zur Schweiz"
       ],
       "correctIndex": 2,
-      "explanationRu": "País `die Schweiz` hay un arte, así que `nach` no encaja `Wohin?` (¿Dónde?) `in + Akkusativ`: **in die Schweiz**."
+      "explanationRu": "`die Schweiz` lleva siempre artículo femenino. Para `Wohin?` («¿adónde?») se usa `in + Akkusativ` → **in die Schweiz**."
     },
     {
       "id": "l11-s4-02",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · ¿Las parejas de Wo y Wohin?",
+      "topic": "Paso 4 · zu Hause vs. nach Hause",
       "type": "match",
-      "promptRu": "Conecta la expresión con la pregunta a la que responde (donde o dónde)):",
+      "promptRu": "Completa las frases eligiendo «zu Hause» o «nach Hause» (¿dónde? o ¿adónde?):",
       "pairs": [
         {
           "left": "beim Zahnarzt",
@@ -1507,29 +1507,29 @@
           "right": "¿Adónde? (A casa.)"
         }
       ],
-      "explanationRu": "Para la gente: `bei` = donde (`beim Arzt`), `zu` = ¿A dónde? (`zum Arzt`). Para casa: `zu Hause` = casas, `nach Hause` = a casa."
+      "explanationRu": "**zu Hause** = en casa (`Wo?`); **nach Hause** = a casa (`Wohin?`)."
     },
     {
       "id": "l11-s4-03",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Fonética z",
+      "topic": "Paso 4 · Fonética de z",
       "type": "choice",
-      "promptRu": "¿Cómo se pronuncia la letra \"z\" en las palabras \"Zug, zwischen y Zahnarzt\"?",
+      "promptRu": "¿Cómo se pronuncia la letra alemana «z» en palabras como «Zug», «zwischen», «Zahnarzt»?",
       "options": [
-        "Siempre muy claro como el \"ts.\"",
-        "Como una s sonora, sin la t inicial",
-        "Como un oso antes de un acuerdo",
-        "Al principio de la palabra, como en el medio, como en el fondo"
+        "Siempre como «ts» [ts]",
+        "Siempre como una «s» sonora",
+        "Como «sh» delante de consonante",
+        "Al principio como «ts», en medio como «s»"
       ],
       "correctIndex": 0,
-      "explanationRu": "En alemán `z` en cualquier posición se lee estrictamente como **«- ¿Qué?** `[ts]`: `Zug` [¡Chuck!, `zwischen` [- ¿Qué?, `Zahnarzt` [¡Chanartst!"
+      "explanationRu": "En alemán `z` se pronuncia siempre como **«ts»** `[ts]`: `Zug` [tsuk], `zwischen` [tsvishen], `Zahnarzt` [tsánartst]."
     },
     {
       "id": "l11-s4-04",
       "stepId": "step-4",
-      "topic": "Enseñanza 4 · Calendario semanal",
+      "topic": "Paso 4 · Personas y médicos",
       "type": "cloze",
-      "promptRu": "Pon los pretextos necesarios para los planes de Paulo durante la semana:",
+      "promptRu": "Completa el diálogo con «beim» o «zum»:",
       "parts": [
         "Am Montag fährt er ",
         " München. Am Donnerstag geht er ",
@@ -1548,41 +1548,41 @@
         "ins",
         "in"
       ],
-      "translationRu": "El lunes va a Munich, el jueves va al cine, el viernes va al supermercado.",
-      "explanationRu": "A la ciudad sin arte — **nach München**; dentro del edificio (`Wohin?`, `Akkusativ`) — **ins Kino** (`in + das`) y **in den Supermarkt** (`der → den`)."
+      "translationRu": "¿Dónde está el jefe? — Está en el dentista. Y mañana voy al médico.",
+      "explanationRu": "Con una persona o médico: estar allí (`Wo?`) = `bei + Dativ` (**beim**), ir hacia allí (`Wohin?`) = `zu + Dativ` (**zum**)."
     },
     {
       "id": "l11-s5-01",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Glagos en la estación",
+      "topic": "Paso 5 · Verbos en la estación",
       "type": "match",
-      "promptRu": "Conecta el verbo de viaje con su significado:",
+      "promptRu": "Relaciona cada verbo con su significado:",
       "pairs": [
         {
           "left": "einsteigen",
-          "right": "entrar en un tren o un autobús"
+          "right": "subir al transporte"
         },
         {
           "left": "aussteigen",
-          "right": "salir del transporte"
+          "right": "bajar del transporte"
         },
         {
           "left": "umsteigen",
-          "right": "cruzar otro tren"
+          "right": "hacer transbordo a otro tren"
         },
         {
           "left": "abfahren",
-          "right": "(sobre trenes, autobuses))"
+          "right": "salir, partir (un tren, autobús)"
         }
       ],
-      "explanationRu": "Los cuatro verbos se separan (`trennbare Verben`) y en `Perfekt` van con `sein`: `ist eingestiegen / ausgestiegen / umgestiegen / abgefahren`."
+      "explanationRu": "Todos estos verbos son separables y en `Perfekt` se construyen con `sein`."
     },
     {
       "id": "l11-s5-02",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Anuncio en la barra",
+      "topic": "Paso 5 · Avisos en el andén",
       "type": "cloze",
-      "promptRu": "Complementa el mensaje del funcionario en la estación:",
+      "promptRu": "Completa el aviso por altavoz en la estación:",
       "parts": [
         "Der Zug nach Bellinzona fährt auf ",
         " 5 ",
@@ -1604,18 +1604,18 @@
         "Verspätung",
         "Anschluss"
       ],
-      "translationRu": "El tren a Bellinzona sale de la ruta 5 y, por desgracia, tiene unos 10 minutos de retraso.",
-      "explanationRu": "`fährt … ab` (sale, se separa el apéndice al final), `auf Gleis 5`, `Verspätung` (llegar tarde), `Anschluss` (acoplamiento/ transplante)."
+      "translationRu": "El tren tiene 10 minutos de retraso y sale hoy de la vía 5. En Arth-Goldau tiene conexión.",
+      "explanationRu": "`die Verspätung` = retraso, el prefijo `ab` va al final (`fährt … ab`), `der Anschluss` = conexión / transbordo."
     },
     {
       "id": "l11-s5-03",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Compra del billete SBB",
+      "topic": "Paso 5 · En la taquilla de SBB",
       "type": "dialogue",
-      "situationRu": "Estás comprando un billete de vuelta a Bud Ragatz en la caja de SBB",
+      "situationRu": "Compras un billete a Bad Ragaz en la taquilla de la estación",
       "speakerName": "Oficial de Caja",
       "speakerLineDe": "Gern. Ein Billett nach Bad Ragaz. Einfach oder retour?",
-      "speakerLineRu": "Por favor, boleto a Bud Ragatz. ¿A un lado o al otro?",
+      "speakerLineRu": "El tren sale a las 9:07 de la vía 5. ¿Solo ida o ida y vuelta?",
       "options": [
         "Retour, bitte. Und auf welchem Gleis fährt der Zug ab?",
         "Einfach, bitte. Ich möchte hin und zurück fahren.",
@@ -1623,15 +1623,15 @@
         "Ich nehme ein Halbtax nach Hause."
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza, ida y vuelta — **retour** (`einfach` — el número de ruta se pregunta a través de: `Auf welchem Gleis fährt der Zug ab?`"
+      "explanationRu": "En Suiza «ida y vuelta» se dice **retour**, y «solo ida» se dice **einfach**. Con el número de vía siempre se usa `auf`."
     },
     {
       "id": "l11-s5-04",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Pregunta de la caja",
+      "topic": "Paso 5 · Vía y horario",
       "type": "builder",
-      "promptRu": "Reúne una pregunta amable sobre el próximo tren a Bad Ragatz:",
-      "translationRu": "¿Cuándo va el próximo tren a Bad Ragatz?",
+      "promptRu": "Arma la pregunta: «¿De qué vía sale el tren a Bad Ragaz?»:",
+      "translationRu": "¿De qué vía sale el tren a Bad Ragaz?",
       "correctTokens": [
         "Wann",
         "fährt",
@@ -1646,14 +1646,14 @@
         "fahren",
         "zu"
       ],
-      "explanationRu": "Con una ciudad sin cartílago **nach** (`nach Bad Ragaz`), a para `der nächste Zug` (el único número) verbo — **fährt** en segundo lugar."
+      "explanationRu": "El número de vía lleva `auf` sin artículo (`Auf welchem Gleis …`), y en una pregunta el prefijo separable `ab` va al final."
     },
     {
       "id": "l11-s6-01",
       "stepId": "step-6",
-      "topic": "Resultado · Día de Linda",
+      "topic": "Resumen · Wo? vs. Wohin?",
       "type": "cloze",
-      "promptRu": "Llena los pretextos y los artíclicos de la historia del día de Linda:",
+      "promptRu": "Completa las frases con las preposiciones y los artículos correctos:",
       "parts": [
         "Linda fährt mit ",
         " Bus ",
@@ -1675,15 +1675,15 @@
         "nach",
         "ins"
       ],
-      "translationRu": "Linda va en autobús al trabajo, se va a casa esta noche y luego va con Anna al cine.",
-      "explanationRu": "`mit dem Bus` (`Dativ`), `zur Arbeit` (`zu + der`), `nach Hause` (¿A dónde?), `ins Kino` (`in + das`, entrar a donde)."
+      "translationRu": "El jueves Paulo va al cine. El sábado trabaja en la oficina.",
+      "explanationRu": "Ir hacia dentro (`Wohin?`) → `in + Akkusativ` (**ins Kino**); estar dentro (`Wo?`) → `in + Dativ` (**im Büro**)."
     },
     {
       "id": "l11-s6-02",
       "stepId": "step-6",
-      "topic": "Resumen · Preposiciones y transporte",
+      "topic": "Resumen · Dativ Plural",
       "type": "choice",
-      "promptRu": "Elige la frase sin errores en preposiciones ni transporte:",
+      "promptRu": "Arma la frase: «La nota está debajo de los libros»:",
       "options": [
         "Ich fahre mit dem Tram zum Bahnhof und am Abend fahre ich nach Hause.",
         "Ich fahre mit der Tram zum Bahnhof und am Abend fahre ich zu Hause.",
@@ -1691,17 +1691,17 @@
         "Ich fahre mit Fuss zum Bahnhof und am Abend fahre ich nach Hause."
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza `das Tram` es neutro (`mit dem Tram`), hacia la estación se dice `zum Bahnhof` y «a casa» (dirección) es siempre `nach Hause`."
+      "explanationRu": "Con `unter` (`Wo?`) va `Dativ Plural`: `die Bücher → den Büchern` (se añade `-n`)."
     },
     {
       "id": "l11-s6-03",
       "stepId": "step-6",
-      "topic": "Resultado · Cómo llegar al hospital",
+      "topic": "Resumen · Orientación y transporte",
       "type": "dialogue",
-      "situationRu": "Un transeúnte pregunta por el camino al hospital (das Spital) y es mejor llegar en autobús a la plaza de Barbaraplac",
+      "situationRu": "Un turista pregunta en Barbaraplatz cómo llegar a la estación",
       "speakerName": "Viajero",
       "speakerLineDe": "Entschuldigung, wie komme ich zum Spital?",
-      "speakerLineRu": "Disculpe, ¿cómo llego al hospital?",
+      "speakerLineRu": "Disculpe, ¿cómo llego a la estación? ¿Puedo ir a pie?",
       "options": [
         "Fahren Sie mit dem Bus bis zum Barbaraplatz.",
         "Das ist zu Hause, neben dem Bett.",
@@ -1709,15 +1709,15 @@
         "Fahren Sie mit der Bus nach Barbaraplatz."
       ],
       "correctIndex": 0,
-      "explanationRu": "Respuesta correcta y natural: **Fahren Sie mit dem Bus bis zum Barbaraplatz.** (`der Bus → mit dem Bus`, `der Platz → bis zum Barbaraplatz`)."
+      "explanationRu": "Para indicar el trayecto a pie se usa `immer geradeaus` y `am Lichtsignal rechts`."
     },
     {
       "id": "l11-s6-04",
       "stepId": "step-6",
-      "topic": "Resultado · Lugar de la oficina",
+      "topic": "Resumen · Trayecto en ciudad",
       "type": "builder",
-      "promptRu": "Reúne una frase sobre la ubicación de la sala de médicos:",
-      "translationRu": "La oficina está entre el hotel y el correo.",
+      "promptRu": "Completa el diálogo sobre cómo ir al consultorio médico:",
+      "translationRu": "¿Cómo llego al consultorio médico? — Tome el tranvía.",
       "correctTokens": [
         "Die",
         "Praxis",
@@ -1746,43 +1746,43 @@
           "Hotel"
         ]
       ],
-      "explanationRu": "Es un pretexto `zwischen` a la pregunta `Wo?` exige `Dativ` para ambas palabras: `das Hotel → dem Hotel`, `die Post → der Post`."
+      "explanationRu": "`die Praxis` es femenino → **zur Praxis**; `das Tram` es neutro → **mit dem Tram**. Para el número de parada o línea se usa la preposición adecuada."
     }
   ],
   "practiceTopics": [
     {
       "id": "pt-11-a",
-      "badge": "Apartado A",
-      "title": "Orientación y carreteras",
-      "subtitle": "Cómo preguntar por el camino, las curvas, la calle 14,33 y los lugares de la ciudad",
+      "badge": "Sección A",
+      "title": "Direcciones y lugares en el plano",
+      "subtitle": "Preguntas, giros, 1.ª/2.ª/3.ª calle y lugares de la ciudad",
       "stepId": "step-1"
     },
     {
       "id": "pt-11-b",
-      "badge": "Apartado B",
-      "title": "Transporte con mit y objetivo con zu",
-      "subtitle": "Dativ después de mit, zum / zur, zu Fuss y el transporte de Suiza",
+      "badge": "Sección B",
+      "title": "Transporte con mit y destino con zu",
+      "subtitle": "mit + Dativ, zu Fuss, zum / zur y rutas de transporte",
       "stepId": "step-2"
     },
     {
       "id": "pt-11-c",
       "badge": "Sección C",
-      "title": "¿Pruebas de lugar para la pregunta de Wo?",
-      "subtitle": "9 pretextos de Dativ, am / im, Dativ Plural y da vorne / drüben",
+      "title": "Preposiciones de lugar (Wo?)",
+      "subtitle": "Nueve preposiciones con Dativ, Dativ Plural, verbos de posición y da vorne",
       "stepId": "step-3"
     },
     {
       "id": "pt-11-d",
       "badge": "Sección D",
-      "title": "¿Wo? v. Wohin? y el sonido de z",
-      "subtitle": "bei / zu, im / ins, países, zu / nach Hause, la cúspide de z y Kita",
+      "title": "Wo? vs. Wohin?, guarderías y sonido z",
+      "subtitle": "bei/zu, im/ins, in/nach, zu/nach Hause, Kinderbetreuung y fonética de z",
       "stepId": "step-4"
     },
     {
       "id": "pt-11-e",
-      "badge": "Apartado E y repaso",
-      "title": "Estación, calendario y resumen",
-      "subtitle": "Aterrizaje, transplante, billetes de SBB, Halbtax y prueba mixta",
+      "badge": "Sección E y repaso",
+      "title": "Estación, horarios y billetes de SBB",
+      "subtitle": "Subir/bajar, transbordo, paneles, taquilla y abonos suizos",
       "stepId": "step-5"
     }
   ],
@@ -1791,9 +1791,9 @@
       "id": "l11-p-01",
       "stepId": "step-1",
       "practiceTopicId": "pt-11-a",
-      "topic": "A · Glagol suchen",
+      "topic": "A · Verbo suchen",
       "type": "choice",
-      "promptRu": "Elige el artículo correcto después del verbo \"suchen\"):",
+      "promptRu": "Elige la forma correcta después de «suchen» (el parque es masculino: der Park):",
       "contextDe": "Entschuldigung, ich suche ___ Bahnhof.",
       "options": [
         "der",
@@ -1802,7 +1802,7 @@
         "das"
       ],
       "correctIndex": 1,
-      "explanationRu": "Glogol `suchen` exige `Akkusativ`. Varones `der Bahnhof` cambia a **den Bahnhof**."
+      "explanationRu": "El verbo `suchen` rige **Akkusativ**. El masculino `der` cambia a **den**: `den Park`."
     },
     {
       "id": "l11-p-02",
@@ -1819,7 +1819,7 @@
         "dritten"
       ],
       "correctIndex": 2,
-      "explanationRu": "Ordenes de ruta: `die erste` (primera), `die zweite` (segundo), **die dritte** (3) ○ una base especial sin el proyecto."
+      "explanationRu": "Ordinales: `die erste` (primera), `die zweite` (segunda), **die dritte** (tercera — raíz irregular)."
     },
     {
       "id": "l11-p-03",
@@ -1827,7 +1827,7 @@
       "practiceTopicId": "pt-11-a",
       "topic": "A · Descripción del camino",
       "type": "cloze",
-      "promptRu": "Rellena la explicación del camino al cine y a la estación:",
+      "promptRu": "Completa las indicaciones para llegar a la estación:",
       "parts": [
         "Entschuldigung, wo ist hier das Kino? — Fahren Sie immer ",
         ". Und der Bahnhof? — Gehen Sie zuerst ",
@@ -1846,8 +1846,8 @@
         "rechts",
         "links"
       ],
-      "translationRu": "Perdone, ¿dónde está la película?",
-      "explanationRu": "`immer geradeaus` — todo el tiempo derecho; luego dos direcciones de giro `rechts` y `links`."
+      "translationRu": "Disculpe, ¿dónde está el cine? — Siga siempre recto. ¿Y la estación? — Vaya primero a la derecha y después de 300 metros a la izquierda.",
+      "explanationRu": "`immer geradeaus` = siempre recto, `zuerst` = primero, `nach 300 Metern` = después de 300 metros."
     },
     {
       "id": "l11-p-04",
@@ -1903,13 +1903,13 @@
       "type": "choice",
       "promptRu": "¿Qué significa la palabra suiza \"die Autogarage\"?",
       "options": [
-        "Taller de coches",
-        "Aparcamiento subterráneo en la estación",
-        "Autoservicio de combustible",
-        "Parada del autobús postal"
+        "En el taller mecánico (in der Autogarage)",
+        "En la panadería (in der Bäckerei)",
+        "En la copistería (im Copy Shop)",
+        "En el correo (auf der Post)"
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza **die Autogarage** — es un taller de coches/servicio de coches (adonde llevan Lara y Lily el coche de Walter)."
+      "explanationRu": "En Suiza el taller mecánico se llama `die Autogarage`. Por eso Lili lleva el auto a la **Autogarage**."
     },
     {
       "id": "l11-p-07",
@@ -1933,7 +1933,7 @@
         "sind",
         "eine"
       ],
-      "explanationRu": "En una pregunta sin duda alguna, verbo `ist` primer puesto (después de la introducción) `Entschuldigung`), `das Hotel → ein Hotel`, «cerca de la zona de la ciudad de Al-Abiya — **in der Nähe**."
+      "explanationRu": "En una pregunta cerrada (sí/no) el verbo `Ist` va primero, y «cerca» se dice **in der Nähe**."
     },
     {
       "id": "l11-p-08",
@@ -1949,15 +1949,15 @@
         "Der Park ist sehr gross."
       ],
       "correctIndex": 1,
-      "explanationRu": "**Alles im grünen Bereich** — vuelta viva con valor de ~Todo está bien / Todo está bien (`Alles ist okay`)."
+      "explanationRu": "Es una expresión coloquial que significa «todo está bien / sin problemas» (*Alles ist okay*)."
     },
     {
       "id": "l11-p-09",
       "stepId": "step-1",
       "practiceTopicId": "pt-11-a",
-      "topic": "A · Ártico de los lugares",
+      "topic": "A · Artículos de los lugares",
       "type": "cloze",
-      "promptRu": "Introdúzcase los artículos correctos para los lugares de la ciudad:",
+      "promptRu": "Completa con los artículos correctos:",
       "parts": [
         "Auf dem Stadtplan sehe ich ",
         " Museum, ",
@@ -1980,16 +1980,16 @@
         "den"
       ],
       "translationRu": "En el plan de la ciudad veo un museo, una carnicería, un hotel y una estación.",
-      "explanationRu": "Después `sehen` lo necesito `Akkusativ`: `das Museum`, `die Metzgerei`, `das Hotel`, a `der Bahnhof` cambia a **den Bahnhof**."
+      "explanationRu": "`die Bäckerei` (termina en `-ei` → femenino), `das Kino` (neutro) y `der Bahnhof` (masculino)."
     },
     {
       "id": "l11-p-10",
       "stepId": "step-1",
       "practiceTopicId": "pt-11-a",
-      "topic": "A · Ruta a las 04:00",
+      "topic": "A · Ruta en «tú»",
       "type": "builder",
       "promptRu": "Reúne una frase para explicarle el camino a un amigo:",
-      "translationRu": "En 100 metros estás en posición.",
+      "translationRu": "Vas a la derecha, luego recto y luego la segunda calle a la izquierda. Después de 100 metros ya llegaste.",
       "correctTokens": [
         "Dann",
         "bist",
@@ -2003,7 +2003,7 @@
         "sind",
         "Meter"
       ],
-      "explanationRu": "En primer lugar `Dann`, en el segundo verbo `bist`, más tarde `du`. Después `nach` vale `Dativ Plural`: **nach 100 Metern**."
+      "explanationRu": "A un amigo se le suele explicar el camino en presente con `du`: `du gehst …`, `dann bist du da`."
     },
     {
       "id": "l11-p-11",
@@ -2020,7 +2020,7 @@
         "zu Postauto"
       ],
       "correctIndex": 1,
-      "explanationRu": "`das Postauto` secundaria, en `Dativ` después `mit` lo tengo **mit dem Postauto**."
+      "explanationRu": "`das Flugzeug` es de género neutro, por eso en Dativ tras `mit` da **mit dem Flugzeug**."
     },
     {
       "id": "l11-p-12",
@@ -2036,7 +2036,7 @@
         "Ich fahre zum Fuss in die Schule."
       ],
       "correctIndex": 2,
-      "explanationRu": "«A pie - expresión sostenible **zu Fuss** (siempre sin `mit` y mediante `ss`)."
+      "explanationRu": "«A pie» es una expresión fija sin `mit`: **zu Fuss gehen**."
     },
     {
       "id": "l11-p-13",
@@ -2048,22 +2048,22 @@
       "pairs": [
         {
           "left": "mit dem Flugzeug fliegen",
-          "right": "vuelo en avión"
+          "right": "viajar en avión"
         },
         {
           "left": "mit der S-Bahn fahren",
-          "right": "conducir en la electricidad"
+          "right": "ir en tren de cercanías (S-Bahn)"
         },
         {
           "left": "mit dem Velo fahren",
-          "right": "en bicicleta"
+          "right": "ir en bicicleta"
         },
         {
           "left": "mit dem Taxi fahren",
-          "right": "a tomar un taxi"
+          "right": "ir en taxi"
         }
       ],
-      "explanationRu": "Avión (`das Flugzeug`) se mueve con el verbo `fliegen`, `die S-Bahn → mit der S-Bahn`, `das Velo / das Taxi → mit dem`."
+      "explanationRu": "En Suiza `das Velo` y `das Postauto` son neutros (`dem`), mientras que `die S-Bahn` es femenino (`der`)."
     },
     {
       "id": "l11-p-14",
@@ -2071,7 +2071,7 @@
       "practiceTopicId": "pt-11-b",
       "topic": "B · zum o zur",
       "type": "cloze",
-      "promptRu": "Póngalo. «zum» o «zur» para fines diversos en la ciudad:",
+      "promptRu": "Completa con «zum» o «zur»:",
       "parts": [
         "Lara soll ",
         " Tankstelle fahren. Der Mann will ",
@@ -2092,7 +2092,7 @@
         "zur",
         "zum"
       ],
-      "translationRu": "Lara tiene que ir a la gasolinera, el hombre quiere ir al campo de fútbol y luego iremos al jefe de correos y al museo del cine.",
+      "translationRu": "Voy al correo central y luego al hospital.",
       "explanationRu": "`die Tankstelle / die Hauptpost → zur`; `der Fussballplatz / das Filmmuseum → zum`."
     },
     {
@@ -2101,7 +2101,7 @@
       "practiceTopicId": "pt-11-b",
       "topic": "B · Viaje de ida y vuelta en autobús",
       "type": "cloze",
-      "promptRu": "Rellena el diálogo con los formularios mit dem / mit der / zum / zur:",
+      "promptRu": "Completa el diálogo con las formas correctas:",
       "parts": [
         "Entschuldigen Sie, wie komme ich ",
         " Autogarage «Autofix»? — Fahren Sie immer geradeaus. Mit ",
@@ -2120,7 +2120,7 @@
         "dem",
         "der"
       ],
-      "translationRu": "Disculpe, ¿cómo llego al servicio de autobuses? S-Bahn.",
+      "translationRu": "Disculpe, ¿cómo llego al taller «Autofix»? — Siga siempre recto. En auto llega en dos minutos. O tome la S-Bahn.",
       "explanationRu": "`die Autogarage → zur`, `das Auto → mit dem Auto`, `die S-Bahn → mit der S-Bahn`."
     },
     {
@@ -2148,8 +2148,8 @@
       "practiceTopicId": "pt-11-b",
       "topic": "B · Recolección con mit y zum",
       "type": "builder",
-      "promptRu": "Reúne una oferta para el viaje de la Sra. Zinger:",
-      "translationRu": "La Sra. Zinger va en bicicleta a la estación.",
+      "promptRu": "Arma la oración: «El sábado fuimos en bicicleta a casa de la Sra. Singer»:",
+      "translationRu": "El sábado fuimos en bicicleta a casa de la Sra. Singer.",
       "correctTokens": [
         "Frau",
         "Singer",
@@ -2181,15 +2181,15 @@
         "mit dem Kindern"
       ],
       "correctIndex": 2,
-      "explanationRu": "B `Dativ Plural` articulo `die → den`, y por cierto, `Kinder` agregado `-n`: **mit den Kindern**."
+      "explanationRu": "En `Dativ Plural` el artículo cambia a `den` y a la palabra `Kinder` se le añade `-n`: **mit den Kindern**."
     },
     {
       "id": "l11-p-19",
       "stepId": "step-2",
       "practiceTopicId": "pt-11-b",
-      "topic": "B · A la gente sin arte",
+      "topic": "B · Personas sin artículo",
       "type": "choice",
-      "promptRu": "¿Cuál es la opción correcta para ir a ver a Kata?",
+      "promptRu": "Elige la forma correcta para ir a casa de Katja:",
       "contextDe": "Am Nachmittag fahre ich ___ Katja.",
       "options": [
         "zum",
@@ -2198,7 +2198,7 @@
         "bei"
       ],
       "correctIndex": 2,
-      "explanationRu": "Los articles no se ponen delante de los nombres personales, por lo que la pregunta es: `Wohin?` solo **zu Katja**."
+      "explanationRu": "Delante de nombres propios de personas no se usan artículos: simplemente **zu Katja**."
     },
     {
       "id": "l11-p-20",
@@ -2206,8 +2206,8 @@
       "practiceTopicId": "pt-11-b",
       "topic": "B · Antes de la parada",
       "type": "builder",
-      "promptRu": "Reúne un consejo para ir al tranvía a la universidad:",
-      "translationRu": "Vaya al tranvía a la universidad.",
+      "promptRu": "Arma la indicación: «Vaya en tranvía hasta la universidad»:",
+      "translationRu": "Vaya en tranvía hasta la universidad.",
       "correctTokens": [
         "Fahren",
         "Sie",
@@ -2222,7 +2222,7 @@
         "der",
         "zum"
       ],
-      "explanationRu": "En Suiza `das Tram → mit dem Tram`, a `die Universität → bis zur Universität`."
+      "explanationRu": "`das Tram` → **mit dem Tram**; `die Universität` (femenino) → **bis zur Universität**."
     },
     {
       "id": "l11-p-21",
@@ -2230,7 +2230,7 @@
       "practiceTopicId": "pt-11-c",
       "topic": "C · vor + Dativ",
       "type": "choice",
-      "promptRu": "Lara pregunta dónde puedes girar el auto-banco:",
+      "promptRu": "¿Cuál es el orden correcto para «gire hacia la autopista»?",
       "contextDe": "Wo geht es zur Autobahn? — ___ Brücke links.",
       "options": [
         "Vor die",
@@ -2239,7 +2239,7 @@
         "Vor den"
       ],
       "correctIndex": 1,
-      "explanationRu": "A la pregunta `Wo?` después `vor` lo necesito `Dativ`. `die Brücke` de la mujer → **Vor der Brücke links.**"
+      "explanationRu": "`die Autobahn` es femenino, por eso tras `zu` da **zur Autobahn**."
     },
     {
       "id": "l11-p-22",
@@ -2247,7 +2247,7 @@
       "practiceTopicId": "pt-11-c",
       "topic": "C · am y im",
       "type": "cloze",
-      "promptRu": "Introdúzcase los formularios de lixiviado (am) o (im):",
+      "promptRu": "Completa con las contracciones «am» o «im»:",
       "parts": [
         "Ein Mann kauft ",
         " Kiosk eine Zeitung. Ein Paar sitzt ",
@@ -2268,16 +2268,16 @@
         "im",
         "am"
       ],
-      "translationRu": "Un hombre compra un periódico en un quiosco, un par en un café, Thomas en una cama, una nota en la nevera.",
-      "explanationRu": "`am Kiosk` y `am Kühlschrank` (`an + dem`, en punto / vertical); `im Café` y `im Bett` (`in + dem`, en el interior)."
+      "translationRu": "Un hombre compra un periódico en el quiosco. Una pareja está sentada en el café.",
+      "explanationRu": "`an + dem = am` (junto al quiosco: **am Kiosk**); `in + dem = im` (dentro del café: **im Café**)."
     },
     {
       "id": "l11-p-23",
       "stepId": "step-3",
       "practiceTopicId": "pt-11-c",
-      "topic": "C · ¿Dónde está el coche?",
+      "topic": "C · ¿Dónde está el auto?",
       "type": "match",
-      "promptRu": "Conecta la posición de la máquina con la frase alemana correcta:",
+      "promptRu": "Relaciona el lugar donde está el auto con la traducción:",
       "pairs": [
         {
           "left": "en el estacionamiento",
@@ -2288,15 +2288,15 @@
           "right": "an der Tankstelle"
         },
         {
-          "left": "antes de la estación",
+          "left": "delante de la estación",
           "right": "vor dem Bahnhof"
         },
         {
-          "left": "(en el estacionamiento))",
+          "left": "debajo del hotel (en el garaje)",
           "right": "unter dem Hotel"
         }
       ],
-      "explanationRu": "Espacio abierto — `auf dem Parkplatz`, punto de parada — `an der Tankstelle`, frente al edificio — `vor dem Bahnhof`, bajo — `unter dem Hotel`."
+      "explanationRu": "Con `Wo?` todas estas preposiciones rigen **Dativ**."
     },
     {
       "id": "l11-p-24",
@@ -2326,8 +2326,8 @@
         "Hinter",
         "Im"
       ],
-      "translationRu": "Hay una panadería cerca de la librería, detrás de la panadería, la oficina del Dr. Tzanstein, detrás de la casa del parque, hay un café en el parque.",
-      "explanationRu": "Cerca — `Neben der Buchhandlung`, piso superior — `Über der Bäckerei`, detrás — `Hinter dem Haus`, dentro del parque — `Im Park`."
+      "translationRu": "La biblioteca está encima de la panadería. El consultorio del Dr. Zahnstein está debajo de los apartamentos. Detrás de la casa hay un parque.",
+      "explanationRu": "`über` = encima de, `unter` = debajo de, `hinter` = detrás de."
     },
     {
       "id": "l11-p-25",
@@ -2335,7 +2335,7 @@
       "practiceTopicId": "pt-11-c",
       "topic": "C · auf der Autobahn",
       "type": "choice",
-      "promptRu": "¿Cuál es el pretexto para que las palabras \"Strasse\" y \"Autobahn\" se pregunten dónde?",
+      "promptRu": "Elige la preposición correcta para «en la autopista»:",
       "contextDe": "Ich fahre gern ___ Autobahn. Das geht schnell.",
       "options": [
         "in der",
@@ -2344,7 +2344,7 @@
         "bei der"
       ],
       "correctIndex": 1,
-      "explanationRu": "Con el camino y el precio, `auf + Dativ`: **auf der Autobahn**, **auf der Strasse**."
+      "explanationRu": "Con calles y autopistas se usa `auf + Dativ`: **auf der Autobahn**."
     },
     {
       "id": "l11-p-26",
@@ -2361,7 +2361,7 @@
         "dem Flaschen"
       ],
       "correctIndex": 1,
-      "explanationRu": "B `Dativ Plural` el arte cambia a `den`. U `Flaschen` ya lo tengo `-n` al final, así que solo **zwischen den Flaschen**."
+      "explanationRu": "En `Dativ Plural` el artículo cambia a `den`. `Flaschen` ya termina en `-n`, así que queda **zwischen den Flaschen**."
     },
     {
       "id": "l11-p-27",
@@ -2373,11 +2373,11 @@
       "pairs": [
         {
           "left": "da vorne",
-          "right": "ahí es donde vamos"
+          "right": "ahí delante"
         },
         {
           "left": "da drüben",
-          "right": "enfrente / en el otro lado"
+          "right": "ahí enfrente / al otro lado"
         },
         {
           "left": "da hinten",
@@ -2385,10 +2385,10 @@
         },
         {
           "left": "gar nicht weit weg",
-          "right": "no muy lejos"
+          "right": "nada lejos"
         }
       ],
-      "explanationRu": "Cuatro puntos de conversación para una breve respuesta en la calle: `da vorne`, `da drüben`, `da hinten`, `gar nicht weit weg`."
+      "explanationRu": "Estas indicaciones breves con `da` se usan mucho al señalar algo cercano."
     },
     {
       "id": "l11-p-28",
@@ -2410,7 +2410,7 @@
         "die",
         "dem"
       ],
-      "explanationRu": "`die Fussgängerzone` de la mujer, después de `neben` (cuestión `Wo?`) vamos `Dativ`: **neben der Fussgängerzone**."
+      "explanationRu": "`die Fussgängerzone` es femenino; después de `neben` (pregunta `Wo?`) va `Dativ` → **neben der Fussgängerzone**."
     },
     {
       "id": "l11-p-29",
@@ -2421,7 +2421,7 @@
       "situationRu": "El nuevo residente del distrito pregunta dónde comprar el periódico",
       "speakerName": "Vecino",
       "speakerLineDe": "Wo kann ich hier eine Zeitung kaufen? Gibt es hier einen Kiosk?",
-      "speakerLineRu": "¿Dónde puedo comprar un periódico aquí?",
+      "speakerLineRu": "¿Dónde hay un quiosco por aquí?",
       "options": [
         "Ja, gleich da drüben an der Ecke, neben der Post.",
         "Nein, der Kiosk fährt um 10 Uhr ab.",
@@ -2429,7 +2429,7 @@
         "Der Kiosk ist unter die Post."
       ],
       "correctIndex": 0,
-      "explanationRu": "Respuesta alfabetizada y natural `Dativ`: **an der Ecke, neben der Post**."
+      "explanationRu": "Respuesta correcta y natural: **Gleich da drüben, neben der Post.**"
     },
     {
       "id": "l11-p-30",
@@ -2446,13 +2446,13 @@
         "waren … sitzen"
       ],
       "correctIndex": 0,
-      "explanationRu": "Un verbo fuerte `sitzen` comunión — `gesessen`. En Suiza `Perfekt` se utilizan ampliamente `sein`: **sind … gesessen** (cerca de los estándares estándar `haben … gesessen`)."
+      "explanationRu": "En Suiza, el participio (**Perfekt**) de `sitzen` suele formarse con `sein`: **Ich bin im Café gesessen** (junto a la forma estándar con `haben`)."
     },
     {
       "id": "l11-p-31",
       "stepId": "step-4",
       "practiceTopicId": "pt-11-d",
-      "topic": "D · País con artillero (Wo?)",
+      "topic": "D · Países con artículo",
       "type": "choice",
       "promptRu": "Lars trabaja en Suiza:",
       "contextDe": "Lars arbeitet ___ Schweiz.",
@@ -2471,7 +2471,7 @@
       "practiceTopicId": "pt-11-d",
       "topic": "D · País sin articulo",
       "type": "choice",
-      "promptRu": "El camión va a Alemania. ¿Cuál es el pretexto?",
+      "promptRu": "Elige la preposición correcta para viajar a Alemania:",
       "contextDe": "Fährt der Lastwagen ___ Deutschland?",
       "options": [
         "bei",
@@ -2480,7 +2480,7 @@
         "zu"
       ],
       "correctIndex": 2,
-      "explanationRu": "La palabra `Deutschland` no hay arte, así que la dirección (¿dónde?) transmite el pretexto **nach Deutschland**."
+      "explanationRu": "`Deutschland` no lleva artículo, por eso para `Wohin?` se usa la preposición `nach`: **nach Deutschland**."
     },
     {
       "id": "l11-p-33",
@@ -2507,32 +2507,32 @@
         "zum",
         "in"
       ],
-      "translationRu": "¿Ya has ido al médico?",
-      "explanationRu": "¿Dónde estaba? — **beim Arzt** (`bei + dem`), voy a ver a quién — **zum Zahnarzt** (`zu + dem`), entrando a la farmacia — **in die Apotheke** (`Akkusativ`)."
+      "translationRu": "¿Vas a casa? — No, primero voy al dentista y luego a la farmacia.",
+      "explanationRu": "`nach Hause` = a casa; `der Zahnarzt` → **zum Zahnarzt**; `die Apotheke` (`Wohin?`) → **in die Apotheke**."
     },
     {
       "id": "l11-p-34",
       "stepId": "step-4",
       "practiceTopicId": "pt-11-d",
-      "topic": "D · ¿Wo? vs Wohin?)",
+      "topic": "D · Wo? vs. Wohin?",
       "type": "match",
       "promptRu": "Conecta la frase alemana con la traducción correcta:",
       "pairs": [
         {
           "left": "in den USA leben",
-          "right": "vivir en los Estados Unidos.)"
+          "right": "vivir en EE. UU. (¿dónde?)"
         },
         {
           "left": "in die USA reisen",
-          "right": "ir a los Estados Unidos.)"
+          "right": "viajar a EE. UU. (¿adónde?)"
         },
         {
           "left": "im Garten lesen",
-          "right": "leer en el jardín (donde?)"
+          "right": "leer en el jardín (¿dónde?)"
         },
         {
           "left": "in den Park gehen",
-          "right": "¡Vamos al parque!)"
+          "right": "ir al parque (¿adónde?)"
         }
       ],
       "explanationRu": "`Wo?` → `Dativ` (`in den USA`, `im Garten`); `Wohin?` → `Akkusativ` (`in die USA`, `in den Park`)."
@@ -2543,7 +2543,7 @@
       "practiceTopicId": "pt-11-d",
       "topic": "D · Planes para el fin de semana",
       "type": "cloze",
-      "promptRu": "Rellena los pretextos de las líneas cortas sobre viajes y casa:",
+      "promptRu": "Completa las preposiciones en el diálogo:",
       "parts": [
         "Wo warst du am Wochenende? — Ich war ",
         " meinen Grosseltern. Fährst du bald wieder ",
@@ -2562,8 +2562,8 @@
         "nach",
         "zu"
       ],
-      "translationRu": "¿Dónde estuviste el fin de semana?",
-      "explanationRu": "La gente — **bei meinen Grosseltern**, a la ciudad — **nach Luzern**, casas (donde) — **zu Hause**."
+      "translationRu": "¿Estás en casa hoy? — Sí, estoy en casa todo el día. ¿Y tú adónde vas por la tarde? — A casa, y luego al gimnasio.",
+      "explanationRu": "Estar en casa = **zu Hause**; ir a casa = **nach Hause**; ir al gimnasio (`das Fitnessstudio`) = **zum Fitnessstudio**."
     },
     {
       "id": "l11-p-36",
@@ -2588,7 +2588,7 @@
       "id": "l11-p-37",
       "stepId": "step-4",
       "practiceTopicId": "pt-11-d",
-      "topic": "D · Historia de Laura (CH))",
+      "topic": "D · Historia de Laura",
       "type": "choice",
       "promptRu": "Laura no encuentra lugar en la clínica y se estaciona en la estación. ¿Qué verbo se usa en Suiza?",
       "contextDe": "Sie findet keinen Parkplatz und muss am Bahnhof ___.",
@@ -2599,7 +2599,7 @@
         "umsteigen"
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza el verbo «aparcar» es **parkieren** (`hat parkiert`)."
+      "explanationRu": "Con personas (`die Mutter`, `die Tochter`) para `Wohin?` se usa `zu`: **zu ihrer Mutter**. Con ciudades (`München`) se usa **nach**."
     },
     {
       "id": "l11-p-38",
@@ -2622,7 +2622,7 @@
         "zu",
         "der"
       ],
-      "explanationRu": "`mit dem Zug` ((en tren) + `nach Zug` (a la ciudad de Zug `Zug` empieza con un cepillo claro `[ts]`."
+      "explanationRu": "La letra `z` se pronuncia siempre `[ts]`, por ejemplo en `Zug` (tren) o `zwischen` (entre), con un sonido nítido `[ts]`."
     },
     {
       "id": "l11-p-39",
@@ -2630,7 +2630,7 @@
       "practiceTopicId": "pt-11-d",
       "topic": "D · Buscar Kita",
       "type": "choice",
-      "promptRu": "Edith está buscando a su hija de 8 a 12 horas (de martes a sábado). ¿Qué tipo de tiempo necesita?",
+      "promptRu": "Una madre busca guardería para su hija cerca de su casa:",
       "options": [
         "halbtags und auch am Wochenende",
         "nur am Sonntag",
@@ -2638,7 +2638,7 @@
         "nur für Kinder ab 6 Jahren"
       ],
       "correctIndex": 0,
-      "explanationRu": "De las 8:00 a las 12:00 es medio día (**halbtags**), y el sábado se refiere a los fines de semana (**auch am Wochenende**)."
+      "explanationRu": "`max. 1000 Meter` significa que el trayecto máximo es de 1000 metros."
     },
     {
       "id": "l11-p-40",
@@ -2646,7 +2646,7 @@
       "practiceTopicId": "pt-11-d",
       "topic": "D · Ensamblado sobre Westschweiz",
       "type": "builder",
-      "promptRu": "Reúne una oferta de amigos en Suiza occidental:",
+      "promptRu": "Arma la oración: «El domingo viajamos a Suiza occidental»:",
       "translationRu": "Viven en Suiza occidental.",
       "correctTokens": [
         "Sie",
@@ -2659,7 +2659,7 @@
         "die",
         "nach"
       ],
-      "explanationRu": "`die Westschweiz` de género femenino; con verbo `wohnen` (¿Dónde? `Dativ`: **in der Westschweiz**."
+      "explanationRu": "`die Westschweiz` lleva artículo femenino `die`; para `Wohin?` se usa `in + Akkusativ` (**in die Westschweiz**)."
     },
     {
       "id": "l11-p-41",
@@ -2667,7 +2667,7 @@
       "practiceTopicId": "pt-11-e",
       "topic": "E · Ruta y plataforma",
       "type": "choice",
-      "promptRu": "¿Cuál es la excusa para preguntar el número de ruta de la estación?",
+      "promptRu": "Elige la preposición correcta para el número de vía:",
       "contextDe": "___ welchem Gleis fährt der Zug ab?",
       "options": [
         "In",
@@ -2676,7 +2676,7 @@
         "Zu"
       ],
       "correctIndex": 1,
-      "explanationRu": "Con número de ruta (`das Gleis`) siempre usando un pretexto `auf`: **Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.**"
+      "explanationRu": "Con el número de vía se usa siempre la preposición **auf** sin artículo: `auf Gleis 5`."
     },
     {
       "id": "l11-p-42",
@@ -2719,15 +2719,15 @@
           "right": "taquilla"
         }
       ],
-      "explanationRu": "Principales puntos de referencia en la estación: `die Abfahrt` (envío), `die Ankunft` (llegada), `die Durchsage` (anuncio), `der Schalter` (la caja registradora)."
+      "explanationRu": "`die Abfahrt` = salida; `am Schalter` = en la taquilla."
     },
     {
       "id": "l11-p-44",
       "stepId": "step-5",
       "practiceTopicId": "pt-11-e",
-      "topic": "E · Transplante en Olten",
+      "topic": "E · Transbordo e información",
       "type": "cloze",
-      "promptRu": "Rellena el diálogo sobre el tren a Ginebra (Genf):",
+      "promptRu": "Completa el diálogo en la taquilla de SBB:",
       "parts": [
         "Ich brauche eine ",
         ": Wann fährt der nächste Zug nach Genf? — Um 14.56 Uhr. Auf ",
@@ -2749,8 +2749,8 @@
         "umsteigen",
         "Anschluss"
       ],
-      "translationRu": "Necesito un certificado: ¿Cuándo va el próximo tren a Ginebra? A las 14:56.",
-      "explanationRu": "`eine Auskunft` (ayuda), `auf Gleis 23`, `umsteigen` (reiniciar), `Anschluss haben` (- tener un vuelo de acoplamiento."
+      "translationRu": "Necesito información: ¿Cuándo sale el próximo tren a Ginebra? — A las 14:56, de la vía 23. — ¿Tengo que hacer transbordo? — Sí, en Olten. Tiene conexión a las 15:40.",
+      "explanationRu": "`die Auskunft` = información; `umsteigen` = hacer transbordo; `auf Gleis 23` = en la vía 23; `der Anschluss` = conexión."
     },
     {
       "id": "l11-p-45",
@@ -2762,30 +2762,30 @@
       "pairs": [
         {
           "left": "das Halbtax",
-          "right": "tarjeta del 50% de descuento en transporte"
+          "right": "tarjeta de descuento (50 %)"
         },
         {
           "left": "die Tageskarte",
-          "right": "24 horas de viaje en toda Suiza"
+          "right": "abono de 24 horas"
         },
         {
           "left": "der Fahrausweis",
-          "right": "nombre oficial de la entrada de control"
+          "right": "billete (término en el control)"
         },
         {
           "left": "das Jahresabo",
-          "right": "anual (menos de 12 meses))"
+          "right": "abono anual (más barato que 12 mensuales)"
         }
       ],
-      "explanationRu": "Estos cuatro términos se encuentran en SBB, en las máquinas expendedoras y en el control de entradas (`Fahrausweiskontrolle`)."
+      "explanationRu": "Términos clave de tarifas y billetes de SBB en Suiza."
     },
     {
       "id": "l11-p-46",
       "stepId": "step-5",
       "practiceTopicId": "pt-11-e",
-      "topic": "E · Hablar con la caja registradora",
+      "topic": "E · En la taquilla",
       "type": "dialogue",
-      "situationRu": "Te preguntas en la caja, si puedes comprar un boleto aquí o si tienes que ir a la máquina expendedora",
+      "situationRu": "Preguntas en la taquilla si el billete es solo ida o ida y vuelta",
       "speakerName": "Pasajero",
       "speakerLineDe": "Kann ich das Billett bei Ihnen oder am Billettautomaten kaufen?",
       "speakerLineRu": "¿Puedo comprarle un boleto a usted o en una máquina expendedora?",
@@ -2796,7 +2796,7 @@
         "Bitte fahren Sie die dritte Strasse links."
       ],
       "correctIndex": 0,
-      "explanationRu": "El cajero confirma que el ticket se vende tanto en la máquina expendedora como en la caja (`am Schalter`), y especifica el tipo de pasaje: **Einfach oder retour?**"
+      "explanationRu": "En Suiza: **einfach** = solo ida, **retour** = ida y vuelta."
     },
     {
       "id": "l11-p-47",
@@ -2819,7 +2819,7 @@
         "ab",
         "ankommt"
       ],
-      "explanationRu": "`ankommen` — verbo separado: `kommt` está en el segundo lugar, y el arnés `an` se dirige al final de la cuestión."
+      "explanationRu": "En presente el prefijo `an` va al final (`kommt … an`)."
     },
     {
       "id": "l11-p-48",
@@ -2827,7 +2827,7 @@
       "practiceTopicId": "pt-11-e",
       "topic": "E · Demoras en el autobús",
       "type": "cloze",
-      "promptRu": "Rellena el breve diálogo de la prueba final:",
+      "promptRu": "Completa las formas correctas en la frase:",
       "parts": [
         "Gestern hatte der Bus ",
         ". Ich habe 40 Minuten an der ",
@@ -2846,17 +2846,17 @@
         "Haltestelle",
         "Lichtsignal"
       ],
-      "translationRu": "Ayer el autobús llegó tarde, esperé 40 minutos en la parada, pero tienes que esperar en el semáforo.",
-      "explanationRu": "`Verspätung haben` (llegar tarde), `an der Haltestelle warten` (esperar en la parada), `am Lichtsignal` (en el semáforo)."
+      "translationRu": "En bicicleta llegas en cinco minutos, pero en auto tienes que esperar en el semáforo.",
+      "explanationRu": "`das Velo` → **mit dem Velo**; `das Auto` → **mit dem Auto**; `das Lichtsignal` → **am Lichtsignal**."
     },
     {
       "id": "l11-p-49",
       "stepId": "step-5",
       "practiceTopicId": "pt-11-e",
-      "topic": "E · Conjunto de transplantes",
+      "topic": "E · Transbordo",
       "type": "builder",
-      "promptRu": "Reúne una frase sobre el trasplante de tren a Zurich:",
-      "translationRu": "Los pasajeros pueden tomar el tren a Zurich.",
+      "promptRu": "Arma la pregunta: «¿Tengo que hacer transbordo en Sargans?»:",
+      "translationRu": "¿Tengo que hacer transbordo en Sargans?",
       "correctTokens": [
         "Die",
         "Fahrgäste",
@@ -2872,7 +2872,7 @@
         "ein",
         "aussteigen"
       ],
-      "explanationRu": "Con un verbo de moda `können` infinitiva `umsteigen` está al final y no se separa; `in einen Zug` (`Akkusativ`)."
+      "explanationRu": "Con el verbo modal `Muss`, el verbo principal `umsteigen` va al final en infinitivo sin separarse."
     },
     {
       "id": "l11-p-50",
@@ -2900,9 +2900,9 @@
       "wordNote": "-n",
       "partOfSpeech": "noun",
       "isSwiss": true,
-      "translationRu": "taller de coches",
+      "translationRu": "taller mecánico",
       "exampleDe": "Sie bringen das Auto in die Autogarage.",
-      "exampleRu": "Llevan el coche al servicio de automóviles."
+      "exampleRu": "Llevan el auto al taller mecánico."
     },
     {
       "id": "l11-schluessel",
@@ -2913,7 +2913,7 @@
       "partOfSpeech": "noun",
       "translationRu": "llave",
       "exampleDe": "Lili hat den Autoschlüssel.",
-      "exampleRu": "Lily tiene la llave del coche."
+      "exampleRu": "Lili tiene la llave del auto."
     },
     {
       "id": "l11-autobahn",
@@ -2924,7 +2924,7 @@
       "partOfSpeech": "noun",
       "translationRu": "autopista",
       "exampleDe": "Entschuldigung, wo ist die Autobahn?",
-      "exampleRu": "Disculpe, ¿dónde está el coche?"
+      "exampleRu": "Disculpe, ¿dónde está la autopista?"
     },
     {
       "id": "l11-bruecke",
@@ -2935,7 +2935,7 @@
       "partOfSpeech": "noun",
       "translationRu": "puente",
       "exampleDe": "Die Autobahn ist vor der Brücke links.",
-      "exampleRu": "Vuelve a la camioneta delante del puente a la izquierda."
+      "exampleRu": "La autopista está delante del puente a la izquierda."
     },
     {
       "id": "l11-rechts",
@@ -2945,7 +2945,7 @@
       "partOfSpeech": "adv",
       "translationRu": "a la derecha",
       "exampleDe": "Fahren Sie nach rechts.",
-      "exampleRu": "Gira a la derecha."
+      "exampleRu": "Gire a la derecha en el semáforo."
     },
     {
       "id": "l11-geradeaus",
@@ -2955,7 +2955,7 @@
       "partOfSpeech": "adv",
       "translationRu": "todo recto",
       "exampleDe": "Fahren Sie immer geradeaus.",
-      "exampleRu": "Sigue derecho todo el tiempo."
+      "exampleRu": "Siga siempre recto."
     },
     {
       "id": "l11-links",
@@ -2965,7 +2965,7 @@
       "partOfSpeech": "adv",
       "translationRu": "a la izquierda",
       "exampleDe": "Fahren Sie nach links.",
-      "exampleRu": "Gira a la izquierda."
+      "exampleRu": "Tome la segunda calle a la izquierda."
     },
     {
       "id": "l11-weg",
@@ -2988,7 +2988,7 @@
       "isSwiss": true,
       "translationRu": "helado",
       "exampleDe": "Nach dem Zahnarzt isst Laura eine Glace.",
-      "exampleRu": "Después del dentista, Laur come helado."
+      "exampleRu": "Laura come un helado en la plaza."
     },
     {
       "id": "l11-bahnhof",
@@ -3055,7 +3055,7 @@
       "isSwiss": true,
       "translationRu": "semáforo",
       "exampleDe": "Gehen Sie zuerst geradeaus und dann am Lichtsignal links.",
-      "exampleRu": "Vayan derecho primero, y luego en el semáforo a la izquierda."
+      "exampleRu": "En el semáforo gire a la izquierda."
     },
     {
       "id": "l11-tankstelle",
@@ -3077,7 +3077,7 @@
       "partOfSpeech": "noun",
       "translationRu": "plano de la ciudad",
       "exampleDe": "Schauen Sie den Stadtplan an.",
-      "exampleRu": "Mira el plan de la ciudad."
+      "exampleRu": "Mire el plano de la ciudad."
     },
     {
       "id": "l11-naehe",
@@ -3099,7 +3099,7 @@
       "partOfSpeech": "verb",
       "translationRu": "volar",
       "exampleDe": "Sie fliegen mit dem Flugzeug.",
-      "exampleRu": "Vienen en avión."
+      "exampleRu": "Viajan en avión."
     },
     {
       "id": "l11-flugzeug",
@@ -3133,7 +3133,7 @@
       "isSwiss": true,
       "translationRu": "tranvía",
       "exampleDe": "Sie fahren mit dem Tram zur Praxis.",
-      "exampleRu": "Van de tranvía a la clínica."
+      "exampleRu": "Van en tranvía al museo."
     },
     {
       "id": "l11-zug",
@@ -3156,7 +3156,7 @@
       "isSwiss": true,
       "translationRu": "autobús postal suizo",
       "exampleDe": "Sie fahren mit dem Postauto ins Dorf.",
-      "exampleRu": "Van en autobús a la aldea."
+      "exampleRu": "Vamos en autobús postal hasta la estación."
     },
     {
       "id": "l11-bus",
@@ -3178,7 +3178,7 @@
       "partOfSpeech": "noun",
       "translationRu": "tren de cercanías",
       "exampleDe": "Sie fahren mit der S-Bahn nach Zürich.",
-      "exampleRu": "Van en la luz de S-Bahn a Zurich."
+      "exampleRu": "Vamos en la S-Bahn al centro."
     },
     {
       "id": "l11-wohin",
@@ -3188,7 +3188,7 @@
       "partOfSpeech": "adv",
       "translationRu": "adónde",
       "exampleDe": "Wohin möchten die Personen fahren?",
-      "exampleRu": "¿Adónde quieren ir los hombres?"
+      "exampleRu": "¿Adónde van las personas en la foto?"
     },
     {
       "id": "l11-paar",
@@ -3199,7 +3199,7 @@
       "partOfSpeech": "noun",
       "translationRu": "pareja, par",
       "exampleDe": "Das Paar will zum Filmmuseum, aber zu Fuss ist es zu weit.",
-      "exampleRu": "Una pareja quiere ir al museo de cine, pero está demasiado lejos."
+      "exampleRu": "La pareja quiere ir al museo del cine, pero a pie está demasiado lejos."
     },
     {
       "id": "l11-station",
@@ -3210,7 +3210,7 @@
       "partOfSpeech": "noun",
       "translationRu": "estación",
       "exampleDe": "Fahren Sie mit dem Bus bis zur Station «Schwimmbad».",
-      "exampleRu": "Conduce en autobús hasta la parada de Bassein."
+      "exampleRu": "Vaya en autobús hasta la parada «Schwimmbad»."
     },
     {
       "id": "l11-velo",
@@ -3243,7 +3243,7 @@
       "partOfSpeech": "prep",
       "translationRu": "con, en (medio de transporte)",
       "exampleDe": "Ich fahre mit dem Auto zur Arbeit.",
-      "exampleRu": "Voy a trabajar en coche."
+      "exampleRu": "¿Vas en auto o en autobús?"
     },
     {
       "id": "l11-zu",
@@ -3254,7 +3254,7 @@
       "partOfSpeech": "prep",
       "translationRu": "a, hacia",
       "exampleDe": "Wir gehen zu Walter und holen das Auto.",
-      "exampleRu": "Vamos a ver a Walter y nos llevamos el coche."
+      "exampleRu": "Primero vamos a casa de Katja y luego al correo."
     },
     {
       "id": "l11-spital",
@@ -3442,7 +3442,7 @@
       "partOfSpeech": "prep",
       "translationRu": "delante de",
       "exampleDe": "Das Auto steht vor dem Bahnhof.",
-      "exampleRu": "El coche está enfrente de la estación."
+      "exampleRu": "El auto está estacionado delante de la casa."
     },
     {
       "id": "l11-in",
@@ -3464,7 +3464,7 @@
       "partOfSpeech": "noun",
       "translationRu": "aparcamiento",
       "exampleDe": "Auf dem Parkplatz sind oft Autos.",
-      "exampleRu": "En el aparcamiento a menudo hay coches."
+      "exampleRu": "En el estacionamiento hay varios autos."
     },
     {
       "id": "l11-bibliothek",
@@ -3475,7 +3475,7 @@
       "partOfSpeech": "noun",
       "translationRu": "biblioteca",
       "exampleDe": "In der Bibliothek kann man Bücher ausleihen.",
-      "exampleRu": "En la biblioteca se pueden llevar libros."
+      "exampleRu": "En la biblioteca se pueden sacar libros prestados."
     },
     {
       "id": "l11-baeckerei",
@@ -3508,7 +3508,7 @@
       "partOfSpeech": "verb",
       "translationRu": "tomar prestado",
       "exampleDe": "Wo kann ich Bücher ausleihen?",
-      "exampleRu": "¿Dónde puedo conseguir los libros?"
+      "exampleRu": "¿Dónde puedo sacar libros prestados?"
     },
     {
       "id": "l11-kopieren",
@@ -3530,7 +3530,7 @@
       "partOfSpeech": "adv",
       "translationRu": "delante",
       "exampleDe": "Der Copy Shop ist gleich da vorne.",
-      "exampleRu": "El copy Center está justo al frente."
+      "exampleRu": "La copistería está justo ahí delante."
     },
     {
       "id": "l11-drueben",
@@ -3619,7 +3619,7 @@
       "partOfSpeech": "noun",
       "translationRu": "copistería",
       "exampleDe": "Wo finde ich einen Copy Shop?",
-      "exampleRu": "¿Dónde puedo encontrar el copy Center?"
+      "exampleRu": "En la copistería se pueden hacer fotocopias."
     },
     {
       "id": "l11-parkieren",
@@ -3653,7 +3653,7 @@
       "partOfSpeech": "noun",
       "translationRu": "vía de tren",
       "exampleDe": "Der Zug fährt auf Gleis 33 ab.",
-      "exampleRu": "El tren sale de la ruta 33."
+      "exampleRu": "El tren sale hoy de la vía 33."
     },
     {
       "id": "l11-einsteigen",
@@ -3697,7 +3697,7 @@
       "partOfSpeech": "verb",
       "translationRu": "hacer transbordo",
       "exampleDe": "Die Fahrgäste können in einen Zug nach Zürich umsteigen.",
-      "exampleRu": "Los pasajeros pueden tomar el tren a Zurich."
+      "exampleRu": "¿Tengo que hacer transbordo a otro tren?"
     },
     {
       "id": "l11-aussteigen",
@@ -3719,7 +3719,7 @@
       "partOfSpeech": "noun",
       "translationRu": "salida",
       "exampleDe": "Abfahrt: 9.50 Uhr auf Gleis 5.",
-      "exampleRu": "Salida a las 9:50 de la ruta 5."
+      "exampleRu": "La salida es a las 10:31 de la vía 5."
     },
     {
       "id": "l11-ankunft",
@@ -3741,7 +3741,7 @@
       "partOfSpeech": "noun",
       "translationRu": "conexión, enlace",
       "exampleDe": "Sie haben Anschluss nach Sargans.",
-      "exampleRu": "Tiene un trasplante de tren a Zargans."
+      "exampleRu": "En Arth-Goldau tiene conexión hacia Sargans."
     },
     {
       "id": "l11-perron",
@@ -3785,7 +3785,7 @@
       "partOfSpeech": "noun",
       "translationRu": "taquilla",
       "exampleDe": "Sie können das Billett am Automaten oder hier am Schalter kaufen.",
-      "exampleRu": "Puede comprar un billete en una máquina expendedora o aquí en la caja."
+      "exampleRu": "Compre el billete en la taquilla."
     },
     {
       "id": "l11-einfach",
@@ -3806,7 +3806,7 @@
       "isSwiss": true,
       "translationRu": "ida y vuelta",
       "exampleDe": "Möchten Sie das Billett einfach oder retour?",
-      "exampleRu": "¿Tienes un billete de ida o vuelta?"
+      "exampleRu": "¿Quiere el billete solo ida o ida y vuelta?"
     },
     {
       "id": "l11-fahrplan",
@@ -3817,7 +3817,7 @@
       "partOfSpeech": "noun",
       "translationRu": "horario de transporte",
       "exampleDe": "Wann fährt der nächste Zug? Schauen wir in den Fahrplan.",
-      "exampleRu": "¿Cuándo viene el próximo tren?"
+      "exampleRu": "¿Cuándo sale el próximo tren? Miremos el horario."
     },
     {
       "id": "l11-abfahren",
@@ -3828,7 +3828,7 @@
       "partOfSpeech": "verb",
       "translationRu": "salir (un vehículo)",
       "exampleDe": "Auf welchem Gleis fährt der Zug ab?",
-      "exampleRu": "¿De dónde viene el tren?"
+      "exampleRu": "¿De qué vía sale el tren?"
     },
     {
       "id": "l11-fahrgast",
@@ -3850,7 +3850,7 @@
       "partOfSpeech": "noun",
       "translationRu": "información",
       "exampleDe": "Ich möchte eine Auskunft: Wann fährt der nächste Zug nach Bad Ragaz?",
-      "exampleRu": "Necesito un certificado. ¿Cuándo va el próximo tren a Bad Ragatz?"
+      "exampleRu": "Necesito información sobre el próximo tren a Bad Ragaz."
     },
     {
       "id": "l11-billett",
@@ -3862,7 +3862,7 @@
       "isSwiss": true,
       "translationRu": "billete",
       "exampleDe": "30.50 Fr., bitte. Und hier Ihr Billett.",
-      "exampleRu": "30.50 francos, por favor."
+      "exampleRu": "30.50 francos, por favor. Y aquí tiene su billete."
     },
     {
       "id": "l11-billettautomat",
@@ -3886,7 +3886,7 @@
       "isSwiss": true,
       "translationRu": "abono suizo de media tarifa",
       "exampleDe": "Mit Halbtax kostet das Billett nur 109 Franken.",
-      "exampleRu": "Con el mapa de Halbtax, el billete cuesta 109 francos."
+      "exampleRu": "Con la tarjeta Halbtax el billete cuesta solo 109 francos."
     },
     {
       "id": "l11-tageskarte",
@@ -3897,7 +3897,7 @@
       "partOfSpeech": "noun",
       "translationRu": "abono de un día",
       "exampleDe": "Mit der Tageskarte kann man 24 Stunden durch die Schweiz fahren.",
-      "exampleRu": "El billete diario puede viajar 24 horas por Suiza."
+      "exampleRu": "Con el abono de un día se puede viajar 24 horas por Suiza."
     },
     {
       "id": "l11-fahrausweis",
@@ -3908,7 +3908,7 @@
       "partOfSpeech": "noun",
       "translationRu": "título de transporte",
       "exampleDe": "Fahrausweis ist ein anderes Wort für Billett.",
-      "exampleRu": "Fahrausweis ○ otra palabra para el billete."
+      "exampleRu": "Fahrausweis es otra palabra para billete."
     },
     {
       "id": "l11-monatsabo",
@@ -3919,7 +3919,7 @@
       "partOfSpeech": "noun",
       "translationRu": "abono mensual",
       "exampleDe": "Ich fahre fast täglich mit dem Bus und habe ein Monatsabo.",
-      "exampleRu": "Cojo el autobús casi todos los días y uso mi mes de viaje."
+      "exampleRu": "Tomo el autobús casi todos los días y tengo un abono mensual."
     },
     {
       "id": "l11-jahresabo",
@@ -3930,7 +3930,7 @@
       "partOfSpeech": "noun",
       "translationRu": "abono anual",
       "exampleDe": "Ein Jahresabo ist günstiger als zwölf Monatsabos.",
-      "exampleRu": "Un viaje anual es más lucrativo que los doce meses."
+      "exampleRu": "Un abono anual es más económico que doce abonos mensuales."
     },
     {
       "id": "l11-kinderbetreuung",

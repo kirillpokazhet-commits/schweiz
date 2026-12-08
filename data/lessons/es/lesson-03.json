@@ -255,7 +255,7 @@
         "rows": [
           [
             "**-(e)n**",
-            "eine Banane → **Bananen** *(plátanos)*\neine Tomate → **Tomaten** *(tomates)*\neine Birne → **Birnen** *(peras)*\neine Kartoffel → **Kartoffeln** *(patatas)*"
+            "eine Banane → **Bananen** *(plátanos)*\neine Tomate → **Tomaten** *(tomates)*\neine Birne → **Birnen** *(peras)*\neine Kartoffel → **Kartoffeln** *(papas)*"
           ],
           [
             "**- / ¨-**\n*(sin terminación)*",
@@ -322,7 +322,7 @@
       ],
       "tip": {
         "title": "Alterna Ist das y Sind das",
-        "text": "Para preguntar por una sola unidad usa el singular: *Ist das eine Kartoffel?* — *Nein, das ist keine Kartoffel.* (¿Es una patata? — No, no es una patata.) Para varias unidades usa el plural: *Sind das Kartoffeln?* — *Nein, das sind keine Kartoffeln.* (¿Son patatas? — No, no son patatas.)"
+        "text": "Para preguntar por una sola unidad usa el singular: *Ist das eine Kartoffel?* — *Nein, das ist keine Kartoffel.* (¿Es una papa? — No, no es una papa.) Para varias unidades usa el plural: *Sind das Kartoffeln?* — *Nein, das sind keine Kartoffeln.* (¿Son papas? — No, no son papas.)"
       },
       "examples": [
         {
@@ -331,7 +331,7 @@
         },
         {
           "de": "Sind das Zwiebeln? — Nein, das sind keine Zwiebeln, das sind Kartoffeln.",
-          "ru": "¿Esto son cebollas? — No, no son cebollas, son patatas."
+          "ru": "¿Esto son cebollas? — No, no son cebollas, son papas."
         },
         {
           "de": "Frau Brügger braucht drei Bananen und sechs Eier. Sie braucht keine Äpfel und kein Brot.",
@@ -609,7 +609,7 @@
           "title": "Frases del cliente (Kunde / Kundin)",
           "badge": "Respuestas",
           "lines": [
-            "Pedir o buscar: **Ich hätte gern Kartoffeln.** · **Wo finde ich Spinat?**\nQuerría patatas. · ¿Dónde encuentro las espinacas?",
+            "Pedir o buscar: **Ich hätte gern Kartoffeln.** · **Wo finde ich Spinat?**\nQuerría papas. · ¿Dónde encuentro las espinacas?",
             "Cantidad: **Ein Kilo, bitte.** / **100 Gramm, bitte.**\nUn kilo, por favor. / 100 gramos, por favor.",
             "Cerrar el pedido: **Nein, danke. Das ist alles.**\nNo, gracias. Eso es todo."
           ]
@@ -744,7 +744,7 @@
       },
       {
         "de": "Ist das ein Ei? — Nein, das ist kein Ei, das ist eine Kartoffel.",
-        "ru": "¿Esto es un huevo? — No, no es un huevo, es una patata."
+        "ru": "¿Esto es un huevo? — No, no es un huevo, es una papa."
       },
       {
         "de": "Sind das Zwiebeln? — Nein, das sind keine Zwiebeln.",
@@ -1183,7 +1183,7 @@
       "stepId": "step-3",
       "topic": "Paso 3 · Frutas y verduras en plural",
       "type": "cloze",
-      "promptRu": "Escribe el plural de patata y cebolla:",
+      "promptRu": "Escribe el plural de papa y cebolla:",
       "parts": [
         "Ich kaufe zwei ",
         " und vier ",
@@ -1199,7 +1199,7 @@
         "Kartoffeln",
         "Zwiebeln"
       ],
-      "translationRu": "Compro dos patatas y cuatro cebollas.",
+      "translationRu": "Compro dos papas y cuatro cebollas.",
       "explanationRu": "`die Kartoffel` y `die Zwiebel` acaban en `-el` y forman el plural añadiendo `-n`: **Kartoffeln**, **Zwiebeln**."
     },
     {
@@ -1434,7 +1434,7 @@
         "kein",
         "eine"
       ],
-      "translationRu": "¿Tienen manzanas? — No, no tengo manzanas. — ¿Esto es un huevo? — No, no es un huevo, es una patata.",
+      "translationRu": "¿Tienen manzanas? — No, no tengo manzanas. — ¿Esto es un huevo? — No, no es un huevo, es una papa.",
       "explanationRu": "`Äpfel` (pl.) → **keine**, `das Ei` (neutro) → **ein / kein**, `die Kartoffel` (fem.) → **eine**."
     },
     {
@@ -1840,8 +1840,8 @@
       "practiceTopicId": "pt-03-b",
       "topic": "C · Pregunta en plural",
       "type": "builder",
-      "promptRu": "Ordena la pregunta «¿Esto son patatas?» en plural:",
-      "translationRu": "¿Esto son patatas?",
+      "promptRu": "Ordena la pregunta «¿Esto son papas?» en plural:",
+      "translationRu": "¿Esto son papas?",
       "correctTokens": [
         "Sind",
         "das",
@@ -3076,9 +3076,9 @@
       "word": "Kartoffel",
       "wordNote": "-n",
       "partOfSpeech": "noun",
-      "translationRu": "patata",
+      "translationRu": "papa",
       "exampleDe": "Nein, das sind keine Kartoffeln.",
-      "exampleRu": "No, no son patatas."
+      "exampleRu": "No, no son papas."
     },
     {
       "id": "l03-joghurt",
