@@ -1,17 +1,14 @@
 import { useMemo, useState } from 'react';
 import type { CardSection, LessonData } from '../types/lesson';
 import { useUi } from '../utils/i18n';
-import { formatCardSpeechText } from '../utils/speech';
+import { DictWordRow } from './DictWordRow';
 import {
   IconArrowLeft,
-  IconCheck,
   IconClose,
   IconPlay,
   IconReset,
   IconSearch,
-  SwissFlagBadge,
 } from './Icons';
-import { SpeakButton } from './SpeakButton';
 
 interface LessonWordsViewProps {
   lesson: LessonData;
@@ -198,69 +195,16 @@ export function LessonWordsView({
               <p className="empty-inline">{t.emptyFilterLesson}</p>
             ) : (
               <div className="dict-list">
-                {filteredCards.map((card) => {
-                  const isKnown = knownSet.has(card.id);
-                  const speakText = formatCardSpeechText(card.article, card.word);
-                  const isExpanded = expandedId === card.id;
-
-                  return (
-                    <div key={card.id} className={`dict-row-wrap ${isExpanded ? 'expanded' : ''}`}>
-                      <div className="dict-row">
-                        <button
-                          type="button"
-                          className="dict-main dict-main-btn"
-                          aria-expanded={isExpanded}
-                          onClick={() => setExpandedId((cur) => (cur === card.id ? null : card.id))}
-                        >
-                          <div className="dict-de-line">
-                            {card.article && (
-                              <span
-                                className={`dict-art ${
-                                  !colorizeArticles
-                                    ? 'neutral'
-                                    : card.article === 'der'
-                                      ? 'der'
-                                      : card.article === 'das'
-                                        ? 'das'
-                                        : 'die'
-                                }`}
-                              >
-                                {card.article}
-                              </span>
-                            )}
-                            <span className="dict-word" lang="de">
-                              {card.word}
-                            </span>
-                            {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
-                            {card.isSwiss && <SwissFlagBadge size={13} />}
-                            {isKnown && (
-                              <span className="dict-known-mark" title={t.knownInLessonTitle}>
-                                <IconCheck size={12} />
-                              </span>
-                            )}
-                          </div>
-                          <div className="dict-ru">{card.translationRu}</div>
-                        </button>
-                        <SpeakButton text={speakText} size={19} ariaLabel={t.speakLabel(speakText)} />
-                      </div>
-                      {isExpanded && (
-                        <div className="dict-example-box">
-                          <div className="dict-example-texts">
-                            <div className="dict-example-de" lang="de">
-                              {card.exampleDe}
-                            </div>
-                            <div className="dict-example-ru">{card.exampleRu}</div>
-                          </div>
-                          <SpeakButton
-                            text={card.exampleDe}
-                            size={18}
-                            ariaLabel={t.speakExampleAria(card.exampleDe)}
-                          />
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
+                {filteredCards.map((card) => (
+                  <DictWordRow
+                    key={card.id}
+                    card={card}
+                    colorizeArticles={colorizeArticles}
+                    isKnown={knownSet.has(card.id)}
+                    isExpanded={expandedId === card.id}
+                    onToggleExpand={() => setExpandedId((cur) => (cur === card.id ? null : card.id))}
+                  />
+                ))}
               </div>
             )}
           </section>

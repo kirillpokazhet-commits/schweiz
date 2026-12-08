@@ -1,10 +1,11 @@
 import React from 'react';
 
-const CYRILLIC_RE = /[а-яА-ЯёЁ]/;
+const CYRILLIC_RE = /[а-яА-ЯёЁіїєґІЇЄҐ]/;
+const SPANISH_RE = /[ñÑ¡¿áéíóúÁÉÍÓÚ]/;
 const LATIN_RE = /[a-zA-ZäöüÄÖÜß]/;
 
 export function isLikelyGerman(text: string): boolean {
-  return !CYRILLIC_RE.test(text) && LATIN_RE.test(text);
+  return !CYRILLIC_RE.test(text) && !SPANISH_RE.test(text) && LATIN_RE.test(text);
 }
 
 /**

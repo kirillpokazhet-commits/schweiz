@@ -7,6 +7,9 @@ export interface UiStrings {
   loadErrorTitle: string;
   loadErrorFallback: string;
   loadErrorNoLessons: string;
+  errorBoundaryTitle: string;
+  errorBoundarySub: string;
+  errorBoundaryReload: string;
   retry: string;
   cancel: string;
   reset: string;
@@ -82,15 +85,9 @@ export interface UiStrings {
   lessonWordsTitle: string;
   lessonWordsSub: string;
 
-  // LessonTheoryView
+  // LessonTheoryView (used in "?" cheatsheet)
   backToLesson: string;
-  conspectusHeader: (lessonId: number) => string;
-  conspectusSectionsAria: string;
-  allTopics: string;
   tenPhrases: string;
-  lessonGoalsAria: string;
-  cheatsheetBadge: string;
-  mainConstructions: (lessonId: number) => string;
 
   // LessonWordsView
   lessonWordsHeader: (lessonId: number) => string;
@@ -122,7 +119,6 @@ export interface UiStrings {
   perDay: (limit: number) => string;
   reviewWordsCount: (count: number) => string;
   openReview: string;
-  ankiFootnote: string;
   courseDictAria: string;
   searchCoursePlaceholder: string;
   searchCourseAria: string;
@@ -325,6 +321,9 @@ const RU: UiStrings = {
   loadErrorTitle: 'Ошибка загрузки:',
   loadErrorFallback: 'Ошибка загрузки данных',
   loadErrorNoLessons: 'Не удалось загрузить ни одной лекции. Проверь сеть и попробуй снова.',
+  errorBoundaryTitle: 'Что-то пошло не так',
+  errorBoundarySub: 'Возможно, вышла новая версия приложения или не загрузился экран.',
+  errorBoundaryReload: 'Перезагрузить',
   retry: 'Повторить',
   cancel: 'Отмена',
   reset: 'Сбросить',
@@ -401,13 +400,7 @@ const RU: UiStrings = {
   lessonWordsSub: 'Список и карточки',
 
   backToLesson: 'Назад к лекции',
-  conspectusHeader: (id) => `Лекция ${id} · Конспект`,
-  conspectusSectionsAria: 'Разделы конспекта',
-  allTopics: 'Все темы',
   tenPhrases: '10 фраз',
-  lessonGoalsAria: 'Цели лекции',
-  cheatsheetBadge: 'Шпаргалка',
-  mainConstructions: (id) => `Главные конструкции Лекции ${id}`,
 
   lessonWordsHeader: (id) => `Лекция ${id} · Слова лекции`,
   lessonCardsAria: 'Карточки лекции',
@@ -440,7 +433,6 @@ const RU: UiStrings = {
   perDay: (limit) => `${limit}/день`,
   reviewWordsCount: (count) => `Повторить слова (${count})`,
   openReview: 'Открыть повторение',
-  ankiFootnote: 'Независимое расписание · не связано со словами внутри лекций',
   courseDictAria: 'Словарь курса',
   searchCoursePlaceholder: 'Найти слово (DE или RU)…',
   searchCourseAria: 'Поиск по словарю',
@@ -671,6 +663,9 @@ const UK: UiStrings = {
   loadErrorTitle: 'Помилка завантаження:',
   loadErrorFallback: 'Помилка завантаження даних',
   loadErrorNoLessons: 'Не вдалося завантажити жодної лекції. Перевір мережу та спробуй ще раз.',
+  errorBoundaryTitle: 'Щось пішло не так',
+  errorBoundarySub: 'Можливо, вийшла нова версія застосунку або не завантажився екран.',
+  errorBoundaryReload: 'Перезавантажити',
   retry: 'Повторити',
   cancel: 'Скасувати',
   reset: 'Скинути',
@@ -747,13 +742,7 @@ const UK: UiStrings = {
   lessonWordsSub: 'Список і картки',
 
   backToLesson: 'Назад до лекції',
-  conspectusHeader: (id) => `Лекція ${id} · Конспект`,
-  conspectusSectionsAria: 'Розділи конспекту',
-  allTopics: 'Усі теми',
   tenPhrases: '10 фраз',
-  lessonGoalsAria: 'Цілі лекції',
-  cheatsheetBadge: 'Шпаргалка',
-  mainConstructions: (id) => `Головні конструкції Лекції ${id}`,
 
   lessonWordsHeader: (id) => `Лекція ${id} · Слова лекції`,
   lessonCardsAria: 'Картки лекції',
@@ -766,7 +755,7 @@ const UK: UiStrings = {
   lessonWordsFootnote:
     'Прогрес слів усередині лекції відокремлений від інтервального повторення у вкладці «Слова».',
   lessonDictAria: 'Список слів лекції',
-  searchLessonPlaceholder: 'Знайти слово в лекції (DE або RU)…',
+  searchLessonPlaceholder: 'Знайти слово в лекції (DE або UK)…',
   searchLessonAria: 'Пошук за словами лекції',
   filterLearn: 'Вчити',
   emptyFilterLesson: 'За цим фільтром слів не знайдено.',
@@ -786,9 +775,8 @@ const UK: UiStrings = {
   perDay: (limit) => `${limit}/день`,
   reviewWordsCount: (count) => `Повторити слова (${count})`,
   openReview: 'Відкрити повторення',
-  ankiFootnote: 'Незалежний графік · не пов’язаний зі словами всередині лекцій',
   courseDictAria: 'Словник курсу',
-  searchCoursePlaceholder: 'Знайти слово (DE або RU)…',
+  searchCoursePlaceholder: 'Знайти слово (DE або UK)…',
   searchCourseAria: 'Пошук у словнику',
   clearSearchAria: 'Очистити пошук',
   filterWeak: 'Складні',
@@ -1017,6 +1005,9 @@ const ES: UiStrings = {
   loadErrorTitle: 'Error de carga:',
   loadErrorFallback: 'Error al cargar los datos',
   loadErrorNoLessons: 'No se pudo cargar ninguna lección. Comprueba la conexión e inténtalo de nuevo.',
+  errorBoundaryTitle: 'Algo salió mal',
+  errorBoundarySub: 'Puede que haya una nueva versión disponible o que no se haya cargado la pantalla.',
+  errorBoundaryReload: 'Recargar',
   retry: 'Reintentar',
   cancel: 'Cancelar',
   reset: 'Restablecer',
@@ -1093,13 +1084,7 @@ const ES: UiStrings = {
   lessonWordsSub: 'Lista y tarjetas',
 
   backToLesson: 'Volver a la lección',
-  conspectusHeader: (id) => `Lección ${id} · Resumen`,
-  conspectusSectionsAria: 'Secciones del resumen',
-  allTopics: 'Todos los temas',
   tenPhrases: '10 frases',
-  lessonGoalsAria: 'Objetivos de la lección',
-  cheatsheetBadge: 'Chuleta',
-  mainConstructions: (id) => `Construcciones clave de la Lección ${id}`,
 
   lessonWordsHeader: (id) => `Lección ${id} · Palabras`,
   lessonCardsAria: 'Tarjetas de la lección',
@@ -1132,7 +1117,6 @@ const ES: UiStrings = {
   perDay: (limit) => `${limit}/día`,
   reviewWordsCount: (count) => `Repasar palabras (${count})`,
   openReview: 'Abrir repaso',
-  ankiFootnote: 'Calendario independiente · no afecta a las palabras dentro de cada lección',
   courseDictAria: 'Diccionario del curso',
   searchCoursePlaceholder: 'Buscar palabra (DE o ES)…',
   searchCourseAria: 'Buscar en el diccionario',

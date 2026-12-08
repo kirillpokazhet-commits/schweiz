@@ -3,10 +3,9 @@ import type { AppSettings, SrsState } from '../types/lesson';
 import { useUi } from '../utils/i18n';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
 import type { WordsScope } from '../utils/router';
-import { formatCardSpeechText } from '../utils/speech';
 import { computeDeckStats } from '../utils/srs';
-import { IconClose, IconPlay, IconSearch, SwissFlagBadge } from './Icons';
-import { SpeakButton } from './SpeakButton';
+import { DictWordRow } from './DictWordRow';
+import { IconClose, IconPlay, IconSearch } from './Icons';
 
 interface WordsHubViewProps {
   globalCards: GlobalFlashcard[];
@@ -84,9 +83,9 @@ export function WordsHubView({
   const scopedCards = useMemo(() => {
     if (effectiveScope === 'all') return globalCards;
     if (effectiveScope === 'A1.1' || effectiveScope === 'A1.2') {
-      return globalCards.filter((c) => c.lessonLevel === effectiveScope);
+      return globalCards.filter((c) => c.lessonLevels.includes(effectiveScope));
     }
-    return globalCards.filter((c) => c.lessonId === effectiveScope);
+    return globalCards.filter((c) => c.lessonIds.includes(effectiveScope));
   }, [globalCards, effectiveScope]);
 
   const selectedLessonMeta =
@@ -311,67 +310,18 @@ export function WordsHubView({
         ) : (
           <>
             <div className="dict-list">
-              {visibleDict.map((card) => {
-                const speakText = formatCardSpeechText(card.article, card.word);
-
-                const isExpanded = expandedId === card.id;
-
-                return (
-                  <div key={card.id} className={`dict-row-wrap ${isExpanded ? 'expanded' : ''}`}>
-                    <div className="dict-row">
-                      <button
-                        type="button"
-                        className="dict-main dict-main-btn"
-                        aria-expanded={isExpanded}
-                        onClick={() => setExpandedId((cur) => (cur === card.id ? null : card.id))}
-                      >
-                        <div className="dict-de-line">
-                          {card.article && (
-                            <span
-                              className={`dict-art ${
-                                !settings.colorizeArticles
-                                  ? 'neutral'
-                                  : card.article === 'der'
-                                    ? 'der'
-                                    : card.article === 'das'
-                                      ? 'das'
-                                      : 'die'
-                              }`}
-                            >
-                              {card.article}
-                            </span>
-                          )}
-                          <span className="dict-word" lang="de">
-                            {card.word}
-                          </span>
-                          {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
-                          {card.isSwiss && <SwissFlagBadge size={13} />}
-                          {showLessonTag && (
-                            <span className="dict-lesson-tag">L{card.lessonId}</span>
-                          )}
-                        </div>
-                        <div className="dict-ru">{card.translationRu}</div>
-                      </button>
-                      <SpeakButton text={speakText} size={19} ariaLabel={t.speakLabel(speakText)} />
-                    </div>
-                    {isExpanded && (
-                      <div className="dict-example-box">
-                        <div className="dict-example-texts">
-                          <div className="dict-example-de" lang="de">
-                            {card.exampleDe}
-                          </div>
-                          <div className="dict-example-ru">{card.exampleRu}</div>
-                        </div>
-                        <SpeakButton
-                          text={card.exampleDe}
-                          size={18}
-                          ariaLabel={t.speakExampleAria(card.exampleDe)}
-                        />
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
+              {visibleDict.map((card) => (
+                <DictWordRow
+                  key={card.id}
+                  card={card}
+                  colorizeArticles={settings.colorizeArticles}
+                  lessonTag={
+                    showLessonTag ? card.lessonIds.map((id) => `L${id}`).join(' · ') : undefined
+                  }
+                  isExpanded={expandedId === card.id}
+                  onToggleExpand={() => setExpandedId((cur) => (cur === card.id ? null : card.id))}
+                />
+              ))}
             </div>
             {visibleDict.length < filteredDict.length && (
               <button

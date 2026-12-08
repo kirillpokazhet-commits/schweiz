@@ -1,4 +1,5 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { GlobalShell } from './components/GlobalShell';
 import { HomeView } from './components/HomeView';
 import { LessonView } from './components/LessonView';
@@ -111,9 +112,7 @@ export function App() {
       setFailedLessonIds(failedIds);
     } catch (err) {
       if (sequence !== loadSequence.current) return;
-      const text = lang === 'es'
-        ? UI_STRINGS.es.loadErrorNoLessons
-        : err instanceof Error ? err.message : UI_STRINGS[lang].loadErrorFallback;
+      const text = err instanceof Error ? err.message : UI_STRINGS[lang].loadErrorFallback;
       setError({ lang, text });
     }
   }, [storage.settings.uiLang]);
@@ -188,12 +187,12 @@ export function App() {
     };
   }, [storage.settings.dayCutoffHour]);
 
+  useEffect(() => {
+    setStorageError(hasStorageWriteError());
+  }, [storage]);
+
   const updateStorage = useCallback((updater: (prev: AppStorageState) => AppStorageState) => {
-    setStorage((prev) => {
-      const next = updater(prev);
-      setStorageError(hasStorageWriteError());
-      return next;
-    });
+    setStorage((prev) => updater(prev));
   }, []);
 
   const sortedAvailableLessons = useMemo(
@@ -261,9 +260,9 @@ export function App() {
   const wordsSessionCards = useMemo(() => {
     if (wordsSessionScope === 'all') return globalCards;
     if (wordsSessionScope === 'A1.1' || wordsSessionScope === 'A1.2') {
-      return globalCards.filter((c) => c.lessonLevel === wordsSessionScope);
+      return globalCards.filter((c) => c.lessonLevels.includes(wordsSessionScope));
     }
-    return globalCards.filter((c) => c.lessonId === wordsSessionScope);
+    return globalCards.filter((c) => c.lessonIds.includes(wordsSessionScope));
   }, [globalCards, wordsSessionScope]);
 
   const go = useCallback((next: AppRoute, replace = false) => {
@@ -343,7 +342,7 @@ export function App() {
     );
   }
 
-  if (!index || !activeLesson || (uiLang === 'es' && dataLang !== 'es')) {
+  if (!index || !activeLesson || dataLang !== uiLang) {
     return (
       <UiLangContext.Provider value={uiLang}>
         <div className="app-shell">
@@ -385,25 +384,27 @@ export function App() {
     const step = lesson.steps.find((s) => s.id === route.stepId) ?? lesson.steps[0];
     return (
       <UiLangContext.Provider value={uiLang}>
-        <div className="app-shell">
-          <Suspense fallback={lazyFallback}>
-            <StepRunnerView
-              key={`step-${lesson.id}-${step.id}`}
-              lesson={lesson}
-              mode="step"
-              step={step}
-              onClose={() => go({ view: 'lesson', lessonId: lesson.id })}
-              onCompleteExercise={(exId) =>
-                updateStorage((prev) => markExerciseCompleted(prev, lesson.id, exId))
-              }
-              onMistakeExercise={() => {}}
-              onCompleteStep={(stepId) =>
-                updateStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
-              }
-              onStartNextStep={(nextId) => go({ view: 'step', lessonId: lesson.id, stepId: nextId })}
-            />
-          </Suspense>
-        </div>
+        <ErrorBoundary>
+          <div className="app-shell">
+            <Suspense fallback={lazyFallback}>
+              <StepRunnerView
+                key={`step-${lesson.id}-${step?.id ?? 'empty'}`}
+                lesson={lesson}
+                mode="step"
+                step={step}
+                onClose={() => go({ view: 'lesson', lessonId: lesson.id })}
+                onCompleteExercise={(exId) =>
+                  updateStorage((prev) => markExerciseCompleted(prev, lesson.id, exId))
+                }
+                onMistakeExercise={() => {}}
+                onCompleteStep={(stepId) =>
+                  updateStorage((prev) => markStepCompleted(prev, lesson.id, stepId))
+                }
+                onStartNextStep={(nextId) => go({ view: 'step', lessonId: lesson.id, stepId: nextId })}
+              />
+            </Suspense>
+          </div>
+        </ErrorBoundary>
       </UiLangContext.Provider>
     );
   }
@@ -419,38 +420,40 @@ export function App() {
     const runnerMode = route.mode === 'mistakes' ? 'practice-mistakes' : 'practice';
     return (
       <UiLangContext.Provider value={uiLang}>
-        <div className="app-shell">
-          <Suspense fallback={lazyFallback}>
-            <StepRunnerView
-              key={`practice-${isGlobal ? (route.level ?? 'all') : lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
-              lesson={lesson}
-              allLessons={isGlobal ? globalScopeLessons : undefined}
-              lessonProgress={isGlobal ? storage.lessonProgress : undefined}
-              mode={runnerMode}
-              practiceTopicId={route.topicId}
-              practiceCompletedIds={prog?.practiceCompletedIds ?? []}
-              practiceMistakenIds={prog?.practiceMistakenIds ?? []}
-              onClose={() =>
-                go({
-                  view: 'tab',
-                  tab: 'practice',
-                  lessonId: isGlobal ? undefined : lesson.id,
-                })
-              }
-              onCompleteExercise={(exId, opts) =>
-                updateStorage((prev) =>
-                  markPracticeCompleted(prev, opts?.lessonId ?? lesson.id, exId, opts)
-                )
-              }
-              onMistakeExercise={(exId, targetLessonId) =>
-                updateStorage((prev) =>
-                  markPracticeMistake(prev, targetLessonId ?? lesson.id, exId)
-                )
-              }
-              onCompleteStep={() => {}}
-            />
-          </Suspense>
-        </div>
+        <ErrorBoundary>
+          <div className="app-shell">
+            <Suspense fallback={lazyFallback}>
+              <StepRunnerView
+                key={`practice-${isGlobal ? (route.level ?? 'all') : lesson.id}-${runnerMode}-${route.topicId ?? 'all'}`}
+                lesson={lesson}
+                allLessons={isGlobal ? globalScopeLessons : undefined}
+                lessonProgress={isGlobal ? storage.lessonProgress : undefined}
+                mode={runnerMode}
+                practiceTopicId={route.topicId}
+                practiceCompletedIds={prog?.practiceCompletedIds ?? []}
+                practiceMistakenIds={prog?.practiceMistakenIds ?? []}
+                onClose={() =>
+                  go({
+                    view: 'tab',
+                    tab: 'practice',
+                    lessonId: isGlobal ? undefined : lesson.id,
+                  })
+                }
+                onCompleteExercise={(exId, opts) =>
+                  updateStorage((prev) =>
+                    markPracticeCompleted(prev, opts?.lessonId ?? lesson.id, exId, opts)
+                  )
+                }
+                onMistakeExercise={(exId, targetLessonId) =>
+                  updateStorage((prev) =>
+                    markPracticeMistake(prev, targetLessonId ?? lesson.id, exId)
+                  )
+                }
+                onCompleteStep={() => {}}
+              />
+            </Suspense>
+          </div>
+        </ErrorBoundary>
       </UiLangContext.Provider>
     );
   }
@@ -460,26 +463,28 @@ export function App() {
     const knownWordIds = storage.lessonProgress[lesson.id]?.knownWordIds ?? [];
     return (
       <UiLangContext.Provider value={uiLang}>
-        <div className="app-shell">
-          <Suspense fallback={lazyFallback}>
-            <LessonWordsSessionView
-              key={`lwords-${lesson.id}-${route.mode}`}
-              lesson={lesson}
-              initialMode={route.mode}
-              knownWordIds={knownWordIds}
-              settings={storage.settings}
-              onClose={() => go({ view: 'lesson-words', lessonId: lesson.id })}
-              onMarkWord={(cardId, known) =>
-                updateStorage((prev) => markLessonWordStatus(prev, lesson.id, cardId, known))
-              }
-              onUndoMarkWord={(cardId, wasKnown) =>
-                updateStorage((prev) => restoreLessonWordStatus(prev, lesson.id, cardId, wasKnown))
-              }
-              onResetLessonWords={() => updateStorage((prev) => resetLessonWords(prev, lesson.id))}
-              onUpdateSettings={handleUpdateSettings}
-            />
-          </Suspense>
-        </div>
+        <ErrorBoundary>
+          <div className="app-shell">
+            <Suspense fallback={lazyFallback}>
+              <LessonWordsSessionView
+                key={`lwords-${lesson.id}-${route.mode}`}
+                lesson={lesson}
+                initialMode={route.mode}
+                knownWordIds={knownWordIds}
+                settings={storage.settings}
+                onClose={() => go({ view: 'lesson-words', lessonId: lesson.id })}
+                onMarkWord={(cardId, known) =>
+                  updateStorage((prev) => markLessonWordStatus(prev, lesson.id, cardId, known))
+                }
+                onUndoMarkWord={(cardId, wasKnown) =>
+                  updateStorage((prev) => restoreLessonWordStatus(prev, lesson.id, cardId, wasKnown))
+                }
+                onResetLessonWords={() => updateStorage((prev) => resetLessonWords(prev, lesson.id))}
+                onUpdateSettings={handleUpdateSettings}
+              />
+            </Suspense>
+          </div>
+        </ErrorBoundary>
       </UiLangContext.Provider>
     );
   }
@@ -487,24 +492,26 @@ export function App() {
   if (route.view === 'words-session') {
     return (
       <UiLangContext.Provider value={uiLang}>
-        <div className="app-shell">
-          <Suspense fallback={lazyFallback}>
-            <FlashcardSessionView
-              key={`words-${route.mode}-${String(route.scope)}`}
-              cards={wordsSessionCards}
-              initialMode={route.mode}
-              srsCards={storage.srsCards}
-              introducedTodayIds={introducedTodayIds}
-              settings={storage.settings}
-              dayTick={dayTick}
-              onClose={() => go({ view: 'tab', tab: 'words' })}
-              onReviewCard={handleReviewCard}
-              onUndoReviewCard={handleUndoReviewCard}
-              onResetCards={handleResetCards}
-              onUpdateSettings={handleUpdateSettings}
-            />
-          </Suspense>
-        </div>
+        <ErrorBoundary>
+          <div className="app-shell">
+            <Suspense fallback={lazyFallback}>
+              <FlashcardSessionView
+                key={`words-${route.mode}-${String(route.scope)}`}
+                cards={wordsSessionCards}
+                initialMode={route.mode}
+                srsCards={storage.srsCards}
+                introducedTodayIds={introducedTodayIds}
+                settings={storage.settings}
+                dayTick={dayTick}
+                onClose={() => go({ view: 'tab', tab: 'words' })}
+                onReviewCard={handleReviewCard}
+                onUndoReviewCard={handleUndoReviewCard}
+                onResetCards={handleResetCards}
+                onUpdateSettings={handleUpdateSettings}
+              />
+            </Suspense>
+          </div>
+        </ErrorBoundary>
       </UiLangContext.Provider>
     );
   }
@@ -564,6 +571,7 @@ export function App() {
 
   return (
     <UiLangContext.Provider value={uiLang}>
+      <ErrorBoundary>
       <div className="app-shell">
       <GlobalShell
         activeTab={activeTab}
@@ -593,6 +601,7 @@ export function App() {
             activeLesson={activeLesson}
             failedLessonIds={failedLessonIds}
             storage={storage}
+            streakInfo={streakInfo}
             dayTick={dayTick}
             streakOpen={streakOpen}
             onOpenLesson={handleOpenLesson}
@@ -657,6 +666,7 @@ export function App() {
             availableLessons={sortedAvailableLessons}
             streakDays={streakInfo.streakDays}
             totalActiveDays={streakInfo.totalActiveDays}
+            shouldRemindBackup={shouldRemindBackup}
             ankiLearnedCount={globalDeckStats.learnedCount}
             ankiTotalCount={globalDeckStats.total}
             onClose={() => setSettingsOpen(false)}
@@ -672,6 +682,7 @@ export function App() {
         </Suspense>
       )}
       </div>
+      </ErrorBoundary>
     </UiLangContext.Provider>
   );
 }

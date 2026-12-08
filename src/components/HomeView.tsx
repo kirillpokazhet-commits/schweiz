@@ -3,10 +3,10 @@ import type { AppStorageState, LessonData, LessonsIndex } from '../types/lesson'
 import { useUi } from '../utils/i18n';
 import type { GlobalFlashcard } from '../utils/lessonLoader';
 import { computeLessonMetrics } from '../utils/lessonMetrics';
-import { formatCardSpeechText } from '../utils/speech';
 import { getStudyDayKey } from '../utils/srs';
-import { computeStreak } from '../utils/storage';
+import type { computeStreak } from '../utils/storage';
 import { ProgressRing } from './BannerArtwork';
+import { DictWordRow } from './DictWordRow';
 import {
   IconArrowUpRight,
   IconCheck,
@@ -17,9 +17,7 @@ import {
   IconPractice,
   IconSearch,
   LessonTopicIcon,
-  SwissFlagBadge,
 } from './Icons';
-import { SpeakButton } from './SpeakButton';
 
 function getSwissGreeting(): string {
   const hour = new Date().getHours();
@@ -36,6 +34,7 @@ interface HomeViewProps {
   activeLesson: LessonData;
   failedLessonIds: number[];
   storage: AppStorageState;
+  streakInfo: ReturnType<typeof computeStreak>;
   dayTick: number;
   streakOpen: boolean;
   onOpenLesson: (lessonId: number) => void;
@@ -52,6 +51,7 @@ export function HomeView({
   activeLesson,
   failedLessonIds,
   storage,
+  streakInfo,
   dayTick,
   streakOpen,
   onOpenLesson,
@@ -60,7 +60,7 @@ export function HomeView({
   onOpenPractice,
   onRetryLoad,
 }: HomeViewProps) {
-  const { lang, t } = useUi();
+  const { t } = useUi();
   const [selectedLevel, setSelectedLevel] = useState<'A1.1' | 'A1.2'>(activeLesson.level);
   const [searchQuery, setSearchQuery] = useState('');
   const deferredQuery = useDeferredValue(searchQuery);
@@ -86,11 +86,6 @@ export function HomeView({
       window.clearInterval(timer);
     };
   }, [dayTick]);
-
-  const streakInfo = useMemo(
-    () => computeStreak(storage.activityLog, Date.now(), storage.settings.dayCutoffHour, lang),
-    [storage.activityLog, storage.settings.dayCutoffHour, lang, dayTick]
-  );
 
   const todayActivity = useMemo(() => {
     const key = getStudyDayKey(Date.now(), storage.settings.dayCutoffHour);
@@ -340,46 +335,14 @@ export function HomeView({
             <div className="card-block">
               <span className="quiet-kicker">{t.searchWordsSection}</span>
               <div className="dict-list">
-                {searchResults.words.map((card) => {
-                  const speakText = formatCardSpeechText(card.article, card.word);
-                  return (
-                    <div key={card.id} className="dict-row-wrap">
-                      <div className="dict-row">
-                        <div className="dict-main">
-                          <div className="dict-de-line">
-                            {card.article && (
-                              <span
-                                className={`dict-art ${
-                                  !storage.settings.colorizeArticles
-                                    ? 'neutral'
-                                    : card.article === 'der'
-                                      ? 'der'
-                                      : card.article === 'das'
-                                        ? 'das'
-                                        : 'die'
-                                }`}
-                              >
-                                {card.article}
-                              </span>
-                            )}
-                            <span className="dict-word" lang="de">
-                              {card.word}
-                            </span>
-                            {card.wordNote && <span className="dict-note">{card.wordNote}</span>}
-                            {card.isSwiss && <SwissFlagBadge size={13} />}
-                            <span className="dict-lesson-tag">L{card.lessonId}</span>
-                          </div>
-                          <div className="dict-ru">{card.translationRu}</div>
-                        </div>
-                        <SpeakButton
-                          text={speakText}
-                          size={19}
-                          ariaLabel={t.speakLabel(speakText)}
-                        />
-                      </div>
-                    </div>
-                  );
-                })}
+                {searchResults.words.map((card) => (
+                  <DictWordRow
+                    key={card.id}
+                    card={card}
+                    colorizeArticles={storage.settings.colorizeArticles}
+                    lessonTag={card.lessonIds.map((id) => `L${id}`).join(' · ')}
+                  />
+                ))}
               </div>
             </div>
           )}

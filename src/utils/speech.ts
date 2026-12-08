@@ -27,9 +27,29 @@ let knownSwissHashes: Set<string> | null = null;
 let manifestLoadStarted = false;
 
 let activeAudio: HTMLAudioElement | null = null;
+let audioCtx: AudioContext | null = null;
+let activeSource: AudioBufferSourceNode | null = null;
+let activeUtterance: SpeechSynthesisUtterance | null = null;
+const decodedBufferCache = new Map<string, AudioBuffer>();
+const MAX_BUFFER_CACHE = 40;
 let playbackToken = 0;
 let activeSpeakingKey: string | null = null;
 const speakingListeners = new Set<() => void>();
+
+function getAudioContext(): AudioContext | null {
+  if (typeof window === 'undefined') return null;
+  if (audioCtx) return audioCtx;
+  const Ctor =
+    window.AudioContext ||
+    (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctor) return null;
+  try {
+    audioCtx = new Ctor();
+    return audioCtx;
+  } catch {
+    return null;
+  }
+}
 
 function setActiveSpeakingKey(next: string | null): void {
   if (activeSpeakingKey === next) return;
@@ -66,9 +86,12 @@ function ensureAudioManifestLoaded(): void {
         knownSwissHashes = new Set(
           data.hashes.filter((h): h is string => typeof h === 'string')
         );
+      } else {
+        manifestLoadStarted = false;
       }
     })
     .catch(() => {
+      manifestLoadStarted = false;
       // Offline or missing manifest: speech engine still tries MP3 and falls back on error
     });
 }
@@ -223,15 +246,27 @@ export interface SpeakOptions {
 }
 
 function stopActiveAudio(): void {
-  if (!activeAudio) return;
-  try {
-    activeAudio.onended = null;
-    activeAudio.onerror = null;
-    activeAudio.onloadedmetadata = null;
-    activeAudio.pause();
-    activeAudio.currentTime = 0;
-  } catch {
-    // Ignore audio stop errors
+  if (activeSource) {
+    try {
+      activeSource.onended = null;
+      activeSource.stop();
+      activeSource.disconnect();
+    } catch {
+      // Ignore Web Audio stop errors
+    }
+    activeSource = null;
+  }
+  if (activeAudio) {
+    try {
+      activeAudio.onended = null;
+      activeAudio.onerror = null;
+      activeAudio.onloadedmetadata = null;
+      activeAudio.pause();
+      activeAudio.removeAttribute('src');
+      activeAudio.load();
+    } catch {
+      // Ignore audio stop errors
+    }
   }
 }
 
@@ -251,21 +286,22 @@ function speakViaSystem(
   try {
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(cleanText);
+    activeUtterance = utterance;
     const { voice, lang } = resolveVoice(prefLang, prefVoiceURI);
     if (voice) {
       utterance.voice = voice;
     }
     utterance.lang = lang;
     utterance.rate = rate;
-    if (onEnd) {
-      const done = () => {
-        if (token === playbackToken) onEnd();
-      };
-      utterance.onend = done;
-      utterance.onerror = done;
-    }
+    const done = () => {
+      if (activeUtterance === utterance) activeUtterance = null;
+      if (token === playbackToken) onEnd?.();
+    };
+    utterance.onend = done;
+    utterance.onerror = done;
     window.speechSynthesis.speak(utterance);
   } catch {
+    activeUtterance = null;
     if (token === playbackToken) onEnd?.();
   }
 }
@@ -311,7 +347,7 @@ export function speakGerman(
 
   setActiveSpeakingKey(cleanText);
 
-  if (engine === 'swiss' && typeof Audio !== 'undefined') {
+  if (engine === 'swiss' && (typeof Audio !== 'undefined' || getAudioContext() !== null)) {
     ensureAudioManifestLoaded();
     const hash = hashSpeechText(cleanText);
 
@@ -321,9 +357,6 @@ export function speakGerman(
       return;
     }
 
-    const audio = activeAudio ?? new Audio();
-    activeAudio = audio;
-
     let settled = false;
     const fallbackToSystem = () => {
       if (settled || token !== playbackToken) return;
@@ -331,9 +364,73 @@ export function speakGerman(
       speakViaSystem(cleanText, prefLang, prefVoiceURI, rate, token, finish);
     };
 
+    const mp3Url = `${AUDIO_BASE_PATH}${hash}.mp3`;
+    const ctx = getAudioContext();
+
+    // Prefer Web Audio API so iOS Safari never spawns a persistent Lock Screen Now Playing widget
+    if (ctx) {
+      if (ctx.state === 'suspended') {
+        void ctx.resume().catch(() => {});
+      }
+
+      const playBuffer = (buffer: AudioBuffer) => {
+        if (settled || token !== playbackToken) return;
+        if (ctx.state === 'suspended') {
+          settled = true;
+          finish();
+          return;
+        }
+        try {
+          const source = ctx.createBufferSource();
+          source.buffer = buffer;
+          source.playbackRate.value = rate;
+          source.connect(ctx.destination);
+          activeSource = source;
+          source.onended = () => {
+            if (activeSource === source) activeSource = null;
+            if (settled || token !== playbackToken) return;
+            settled = true;
+            finish();
+          };
+          source.start(0);
+        } catch {
+          fallbackToSystem();
+        }
+      };
+
+      const cached = decodedBufferCache.get(hash);
+      if (cached) {
+        playBuffer(cached);
+        return;
+      }
+
+      fetch(mp3Url)
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.arrayBuffer();
+        })
+        .then((arr) => ctx.decodeAudioData(arr))
+        .then((buffer) => {
+          if (decodedBufferCache.size >= MAX_BUFFER_CACHE) {
+            const oldestKey = decodedBufferCache.keys().next().value;
+            if (oldestKey !== undefined) decodedBufferCache.delete(oldestKey);
+          }
+          decodedBufferCache.set(hash, buffer);
+          playBuffer(buffer);
+        })
+        .catch(() => {
+          fallbackToSystem();
+        });
+      return;
+    }
+
+    const audio = activeAudio ?? new Audio();
+    activeAudio = audio;
+
     audio.onended = () => {
       if (settled || token !== playbackToken) return;
       settled = true;
+      stopActiveAudio();
       finish();
     };
     audio.onerror = fallbackToSystem;
@@ -344,7 +441,7 @@ export function speakGerman(
     };
 
     audio.defaultPlaybackRate = rate;
-    audio.src = `${AUDIO_BASE_PATH}${hash}.mp3`;
+    audio.src = mp3Url;
     audio.playbackRate = rate;
     if ('preservesPitch' in audio) {
       audio.preservesPitch = true;
@@ -355,8 +452,8 @@ export function speakGerman(
       playPromise.catch((err: unknown) => {
         if (settled || token !== playbackToken) return;
         const name = err && typeof err === 'object' && 'name' in err ? String(err.name) : '';
-        // Autoplay blocked by browser policy (e.g. iOS Safari): do not fall back to robotic system TTS
-        if (name === 'NotAllowedError') {
+        // Autoplay blocked or aborted by rapid re-tap: do not fall back to robotic system TTS
+        if (name === 'NotAllowedError' || name === 'AbortError') {
           settled = true;
           finish();
           return;
@@ -374,6 +471,7 @@ export function stopSpeaking(): void {
   playbackToken++;
   setActiveSpeakingKey(null);
   stopActiveAudio();
+  activeUtterance = null;
   if (isSystemSpeechSupported()) {
     try {
       window.speechSynthesis.cancel();

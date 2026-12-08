@@ -292,7 +292,7 @@ button:disabled {
 }
 
 .main-scroll.with-global-tabbar {
-  padding-bottom: calc(var(--tabbar-height) + var(--s6) + env(safe-area-inset-bottom));
+  padding-bottom: var(--s4);
 }
 
 .page-stack {
@@ -305,12 +305,9 @@ button:disabled {
    FLOATING DARK CAPSULE TABBAR (3 Tabs)
    ========================================================================== */
 .global-tabbar-dock {
-  position: fixed;
+  position: sticky;
   bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
   width: 100%;
-  max-width: 480px;
   z-index: 40;
   padding: var(--s3) var(--s4) calc(var(--s3) + env(safe-area-inset-bottom));
   background: linear-gradient(
@@ -320,6 +317,10 @@ button:disabled {
     rgba(255, 255, 255, 0) 100%
   );
   pointer-events: none;
+}
+
+.global-tabbar-dock.is-hidden-kb {
+  display: none;
 }
 
 .global-tabbar-capsule {

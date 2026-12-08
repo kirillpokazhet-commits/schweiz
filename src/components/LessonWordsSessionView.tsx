@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { AppSettings, CardDirection, Flashcard, LessonData } from '../types/lesson';
+import type { AppSettings, Flashcard, LessonData } from '../types/lesson';
+import { getArticleColorClass, getPosBadgeCls, nextCardDirection } from '../utils/cardHelpers';
 import { getDirectionLabel, useUi } from '../utils/i18n';
 import { formatCardSpeechText, isSpeechSupported, speakGerman, stopSpeaking } from '../utils/speech';
 import { shuffleItems } from '../utils/srs';
@@ -34,28 +35,6 @@ interface LessonWordUndo {
   prevQueue: string[];
 }
 
-function getArticleColorClass(article: Flashcard['article'], colorize: boolean): string {
-  if (!colorize || !article) return '';
-  if (article === 'der') return 'der';
-  if (article === 'das') return 'das';
-  return 'die';
-}
-
-function nextCardDirection(cur: CardDirection): CardDirection {
-  if (cur === 'de-ru') return 'ru-de';
-  if (cur === 'ru-de') return 'mixed';
-  return 'de-ru';
-}
-
-function getPosBadgeCls(card: Flashcard, colorize: boolean): string {
-  if (card.partOfSpeech === 'noun' && colorize) {
-    if (card.article === 'der') return 'der';
-    if (card.article === 'das') return 'das';
-    if (card.article === 'die' || card.article === 'die (Pl.)') return 'die';
-  }
-  return 'neutral';
-}
-
 /**
  * Independent per-lesson flashcard study session (`#/lesson/N/words/study` or `browse`).
  * Never touches Global Anki SRS state.
@@ -73,6 +52,7 @@ export function LessonWordsSessionView({
 }: LessonWordsSessionViewProps) {
   const { lang, t } = useUi();
   const [mode, setMode] = useState<'study' | 'browse'>(initialMode);
+  const [resetNonce, setResetNonce] = useState(0);
   const [queueIds, setQueueIds] = useState<string[]>([]);
   const [sessionInitialLen, setSessionInitialLen] = useState(0);
   const [browseIds, setBrowseIds] = useState<string[]>([]);
@@ -102,7 +82,7 @@ export function LessonWordsSessionView({
     setTurnId((t) => t + 1);
 
     if (mode === 'study') {
-      const knownSet = new Set(knownWordIds);
+      const knownSet = resetNonce > 0 ? new Set<string>() : new Set(knownWordIds);
       const unlearned = lesson.cards.filter((c) => !knownSet.has(c.id));
       const pool = unlearned.length > 0 ? unlearned : lesson.cards;
       const shuffled = shuffleItems(pool).map((c) => c.id);
@@ -112,9 +92,9 @@ export function LessonWordsSessionView({
       setBrowseIds(shuffleItems(lesson.cards).map((c) => c.id));
       setBrowseIdx(0);
     }
-    // Intentionally rebuild only when switching mode or lesson, not mid-round on mark
+    // Intentionally rebuild only when switching mode, lesson, or explicit reset
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode, lesson.id]);
+  }, [mode, lesson.id, resetNonce]);
 
   const currentCard =
     mode === 'study'
@@ -238,12 +218,8 @@ export function LessonWordsSessionView({
   const handleConfirmReset = () => {
     onResetLessonWords();
     setConfirmReset(false);
-    setRevealed(false);
     setMode('study');
-    const shuffled = shuffleItems(lesson.cards).map((c) => c.id);
-    setQueueIds(shuffled);
-    setSessionInitialLen(shuffled.length);
-    setTurnId((t) => t + 1);
+    setResetNonce((n) => n + 1);
   };
 
   const progressPct =
@@ -285,7 +261,9 @@ export function LessonWordsSessionView({
                 ? queueIds.length > 0
                   ? t.remainingCount(queueIds.length)
                   : t.done
-                : `${browseIdx + 1} / ${lesson.cards.length}`}
+                : lesson.cards.length > 0
+                  ? `${browseIdx + 1} / ${lesson.cards.length}`
+                  : '0 / 0'}
             </span>
           </div>
           <div className="progress-track focus-track">
@@ -370,7 +348,15 @@ export function LessonWordsSessionView({
           )}
         </div>
 
-        {!currentCard ? (
+        {lesson.cards.length === 0 ? (
+          <div className="empty-state-card">
+            <h1 className="victory-title">{t.noWordsInSectionTitle}</h1>
+            <p className="victory-sub">{t.noWordsInSectionSub}</p>
+            <button type="button" className="btn-primary" onClick={onClose}>
+              {t.backToWordsList}
+            </button>
+          </div>
+        ) : !currentCard ? (
           <div className="victory-card victory-card-photo">
             <SwissVictoryBanner badge={t.lessonWordsDoneBadge(lesson.id)} />
             <div className="victory-card-body">

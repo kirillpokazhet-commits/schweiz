@@ -74,10 +74,18 @@ export function computeLessonMetrics(
       : 0;
 
   // Transparent 50/50 weighting: theory steps (50%) + full practice mastery (50%)
-  const theoryRatio = lesson.steps.length > 0 ? doneSteps / lesson.steps.length : 0;
-  const practiceRatio =
-    lesson.practiceExercises.length > 0 ? practiceDone / lesson.practiceExercises.length : 0;
-  const combinedPct = Math.round(((theoryRatio + practiceRatio) / 2) * 100);
+  const hasSteps = lesson.steps.length > 0;
+  const hasPractice = lesson.practiceExercises.length > 0;
+  const theoryRatio = hasSteps ? doneSteps / lesson.steps.length : 0;
+  const practiceRatio = hasPractice ? practiceDone / lesson.practiceExercises.length : 0;
+  const combinedPct =
+    hasSteps && hasPractice
+      ? Math.round(((theoryRatio + practiceRatio) / 2) * 100)
+      : hasSteps
+        ? Math.round(theoryRatio * 100)
+        : hasPractice
+          ? Math.round(practiceRatio * 100)
+          : 0;
 
   const knownWordsCount = lesson.cards.filter((c) => knownWords.has(c.id)).length;
 

@@ -120,6 +120,7 @@ export default defineConfig({
             handler: 'CacheFirst',
             options: {
               cacheName: 'audio-katja-v1',
+              rangeRequests: true,
               expiration: {
                 maxEntries: 4000,
                 maxAgeSeconds: 60 * 60 * 24 * 365,

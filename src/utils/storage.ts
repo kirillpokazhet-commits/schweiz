@@ -515,11 +515,29 @@ export function markLessonWordStatus(
   return next;
 }
 
+function decrementTodayCardsActivity(
+  log: Record<string, DayActivity>,
+  now = Date.now(),
+  cutoffHour = 0
+): Record<string, DayActivity> {
+  const key = getStudyDayKey(now, cutoffHour);
+  const cur = log[key];
+  if (!cur || cur.cards <= 0) return log;
+  return {
+    ...log,
+    [key]: {
+      ...cur,
+      cards: cur.cards - 1,
+    },
+  };
+}
+
 export function restoreLessonWordStatus(
   state: AppStorageState,
   lessonId: number,
   cardId: string,
-  wasKnown: boolean
+  wasKnown: boolean,
+  now = Date.now()
 ): AppStorageState {
   const prog = getLessonProg(state, lessonId);
   const hasKnown = prog.knownWordIds.includes(cardId);
@@ -540,6 +558,11 @@ export function restoreLessonWordStatus(
         knownWordIds: nextKnown,
       },
     },
+    activityLog: decrementTodayCardsActivity(
+      state.activityLog,
+      now,
+      state.settings.dayCutoffHour
+    ),
   };
   saveStorageState(next);
   return next;
@@ -626,6 +649,7 @@ export function restoreCardSrs(
     ...state,
     srsCards: nextSrs,
     dailyNewLog: nextDailyLog,
+    activityLog: decrementTodayCardsActivity(state.activityLog, now, cutoff),
   };
   saveStorageState(next);
   return next;

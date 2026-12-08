@@ -63,16 +63,9 @@ export function ArticleTable({ table }: { table: InsightTable }) {
   );
 }
 
-export function ArticleCompareCards({
-  caption,
-  items,
-}: {
-  caption?: string;
-  items: InsightCompareCard[];
-}) {
+export function ArticleCompareCards({ items }: { items: InsightCompareCard[] }) {
   return (
     <div className="guide-cards-wrap">
-      {caption && <h3 className="article-subcaption">{caption}</h3>}
       <div className="guide-cards-stack">
         {items.map((item, cIdx) => (
           <section key={cIdx} className="compare-card">

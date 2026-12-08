@@ -1,4 +1,5 @@
 import type React from 'react';
+import { useEffect, useState } from 'react';
 import { useUi } from '../utils/i18n';
 import type { PrimaryTab } from '../utils/router';
 import {
@@ -36,6 +37,39 @@ export function GlobalShell({
   children,
 }: GlobalShellProps) {
   const { t } = useUi();
+  const [keyboardOpen, setKeyboardOpen] = useState(false);
+
+  useEffect(() => {
+    const isTextInput = (el: Element | null): boolean => {
+      if (!el) return false;
+      const tag = el.tagName;
+      return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+    };
+
+    let blurTimer: number | undefined;
+    const onFocusIn = (e: FocusEvent) => {
+      window.clearTimeout(blurTimer);
+      if (isTextInput(e.target as Element | null)) {
+        setKeyboardOpen(true);
+      }
+    };
+    const onFocusOut = () => {
+      window.clearTimeout(blurTimer);
+      blurTimer = window.setTimeout(() => {
+        if (!isTextInput(document.activeElement)) {
+          setKeyboardOpen(false);
+        }
+      }, 60);
+    };
+
+    document.addEventListener('focusin', onFocusIn);
+    document.addEventListener('focusout', onFocusOut);
+    return () => {
+      window.clearTimeout(blurTimer);
+      document.removeEventListener('focusin', onFocusIn);
+      document.removeEventListener('focusout', onFocusOut);
+    };
+  }, []);
 
   return (
     <>
@@ -78,7 +112,10 @@ export function GlobalShell({
 
       <main className="main-scroll with-global-tabbar">{children}</main>
 
-      <nav className="global-tabbar-dock" aria-label={t.mainNavAria}>
+      <nav
+        className={`global-tabbar-dock ${keyboardOpen ? 'is-hidden-kb' : ''}`}
+        aria-label={t.mainNavAria}
+      >
         <div className="global-tabbar-capsule">
           <button
             type="button"

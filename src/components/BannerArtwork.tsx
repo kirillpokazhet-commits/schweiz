@@ -5,13 +5,11 @@ export function ProgressRing({
   percent,
   size = 54,
   strokeWidth = 4.5,
-  darkBg = false,
   glass = false,
 }: {
   percent: number;
   size?: number;
   strokeWidth?: number;
-  darkBg?: boolean;
   glass?: boolean;
 }) {
   const { t } = useUi();
@@ -19,7 +17,7 @@ export function ProgressRing({
   const r = (size - strokeWidth) / 2;
   const circ = 2 * Math.PI * r;
   const offset = circ - (clamped / 100) * circ;
-  const isLightText = darkBg || glass;
+  const isLightText = glass;
 
   return (
     <div

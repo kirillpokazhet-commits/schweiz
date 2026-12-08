@@ -154,15 +154,6 @@ export function formatIntervalShortRu(days: number, lang: UiLang = 'ru'): string
   return `${days} дн.`;
 }
 
-export function isCardDue(state: SrsState | undefined, now = Date.now()): boolean {
-  if (!state) return true;
-  return state.dueAt <= now;
-}
-
-export function isCardLearned(state: SrsState | undefined): boolean {
-  return Boolean(state && state.reps > 0);
-}
-
 export interface DeckStats {
   total: number;
   unseenCount: number;

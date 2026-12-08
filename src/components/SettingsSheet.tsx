@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type {
   AppSettings,
   AppStorageState,
@@ -29,6 +29,7 @@ interface SettingsSheetProps {
   availableLessons: LessonData[];
   streakDays: number;
   totalActiveDays: number;
+  shouldRemindBackup: boolean;
   ankiLearnedCount: number;
   ankiTotalCount: number;
   onClose: () => void;
@@ -83,6 +84,7 @@ export function SettingsSheet({
   availableLessons,
   streakDays,
   totalActiveDays,
+  shouldRemindBackup,
   ankiLearnedCount,
   ankiTotalCount,
   onClose,
@@ -147,23 +149,6 @@ export function SettingsSheet({
       setVoices(getGermanVoices());
     });
   }, [canSystemSpeak]);
-
-  const hasAnyProgress = useMemo(() => {
-    if (Object.keys(storage.srsCards).length > 0) return true;
-    if (Object.keys(storage.activityLog).length > 0) return true;
-    return Object.values(storage.lessonProgress).some(
-      (p) =>
-        p.completedStepIds.length > 0 ||
-        p.practiceCompletedIds.length > 0 ||
-        p.knownWordIds.length > 0
-    );
-  }, [storage.srsCards, storage.activityLog, storage.lessonProgress]);
-
-  const backupAgeDays = storage.lastBackupAt
-    ? Math.floor((Date.now() - storage.lastBackupAt) / (24 * 60 * 60 * 1000))
-    : null;
-  const shouldRemindBackup =
-    hasAnyProgress && (backupAgeDays === null || backupAgeDays >= 14);
 
   const sampleText =
     settings.speechEngine === 'swiss'
@@ -246,11 +231,11 @@ export function SettingsSheet({
       onImportState(restored);
       setPendingImportText(null);
       setBackupMsg({ kind: 'ok', text: t.msgRestoreOk });
-    } catch (err) {
+    } catch {
       setPendingImportText(null);
       setBackupMsg({
         kind: 'err',
-        text: settings.uiLang !== 'es' && err instanceof Error ? err.message : t.msgRestoreErr,
+        text: t.msgRestoreErr,
       });
     }
   };

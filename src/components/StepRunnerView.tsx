@@ -218,9 +218,12 @@ export function StepRunnerView({
   const [nonce] = useState(() => Date.now());
 
   const { initialQueue, isReplayPractice } = useMemo(() => {
-    if (mode === 'step' && step) {
+    if (mode === 'step') {
+      const validItems = (step?.items ?? []).filter((it) =>
+        it.kind === 'insight' ? insightMap.has(it.insightId) : exerciseMap.has(it.exerciseId)
+      );
       return {
-        initialQueue: step.items.map((it) => ({ ...it, isRetry: false })),
+        initialQueue: validItems.map((it) => ({ ...it, isRetry: false })),
         isReplayPractice: false,
       };
     }
@@ -541,9 +544,11 @@ export function StepRunnerView({
       });
     } else if (currentEx.type === 'match') {
       const ex = currentEx as MatchExercise;
-      const isCorrect = ex.pairs.every((_, leftIdx) => {
+      const isCorrect = ex.pairs.every((pair, leftIdx) => {
         const r = matchPairs[leftIdx];
-        return r !== undefined && matchRightOptions[r]?.origIdx === leftIdx;
+        if (r === undefined) return false;
+        const chosen = matchRightOptions[r];
+        return Boolean(chosen && (chosen.origIdx === leftIdx || chosen.text === pair.right));
       });
       recordOutcome({ isCorrect, matchPairs: { ...matchPairs } });
     }
@@ -1038,9 +1043,10 @@ export function StepRunnerView({
                         matchSelected.idx === leftIdx;
                       let cls = 'match-item';
                       if (currentOutcome) {
-                        const ok =
-                          pairedRight !== undefined &&
-                          matchRightOptions[pairedRight]?.origIdx === leftIdx;
+                        const chosen = pairedRight !== undefined ? matchRightOptions[pairedRight] : undefined;
+                        const ok = Boolean(
+                          chosen && (chosen.origIdx === leftIdx || chosen.text === pair.right)
+                        );
                         cls += ok ? ' correct' : ' wrong';
                       } else if (isActive) {
                         cls += ' active';
@@ -1080,7 +1086,10 @@ export function StepRunnerView({
 
                       let cls = 'match-item';
                       if (currentOutcome) {
-                        const ok = ownerLeft !== null && item.origIdx === ownerLeft;
+                        const ok =
+                          ownerLeft !== null &&
+                          (item.origIdx === ownerLeft ||
+                            currentEx.pairs[ownerLeft]?.right === item.text);
                         cls += ok ? ' correct' : ' wrong';
                       } else if (isActive) {
                         cls += ' active';
