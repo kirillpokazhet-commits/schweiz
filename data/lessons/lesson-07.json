@@ -142,8 +142,8 @@
         }
       ],
       "swissNote": {
-        "title": "Досуг по-швейцарски: Velo fahren, grillieren и Fussball",
-        "text": "• **Velo fahren** — кататься на велосипеде *(в Германии чаще Fahrrad fahren)*: *Ich kann gut Velo fahren.*\n• **grillieren** — жарить на гриле *(в Германии grillen)*: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — играть в футбол: в Швейцарии всегда пишут `ss` вместо `ß`."
+        "title": "Досуг по-швейцарски: Velo fahren и grillieren",
+        "text": "• **Velo fahren** — кататься на велосипеде: *Ich kann gut Velo fahren.*\n• **grillieren** — жарить на гриле: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — играть в футбол: *Am Samstag spielen wir Fussball.*"
       },
       "examples": [
         {
@@ -195,10 +195,6 @@
             "*bist* (ты есть), *kannst* (ты можешь), *kosten* (стоить)"
           ]
         ]
-      },
-      "swissNote": {
-        "title": "Правописание ss в словах с «ш»",
-        "text": "В словах **die Strasse** (улица), **der Fussball** (футбол) и **weiss** (знаю) в Швейцарии всегда пишут `ss` вместо `ß`. Произношение при этом не меняется."
       },
       "examples": [
         {
@@ -319,56 +315,7 @@
       "variant": "rule",
       "badge": "Курс и предложения",
       "title": "Занятия на курсе и предложения с Wollen wir …?",
-      "body": "Конструкция `Wollen wir …?` («Давай / Давайте …?») помогает легко предложить совместное занятие. Глагол `wollen` стоит на 1-м месте, `wir` на 2-м, а действие в `Infinitiv` закрывает вопрос.\n\n## Как ответить на предложение\n• **Согласие** — *Ja, super! Das machen wir!* (Да, супер! Так и сделаем!)\n• **Вежливый отказ** — *Nein, nicht so gern …* (Нет, не очень хочется …)\n• **Сожаление** — *Schade!* (Жаль!)",
-      "table": {
-        "caption": "Учёба на курсе немецкого и досуг",
-        "headers": [
-          "Выражение",
-          "Перевод"
-        ],
-        "rows": [
-          [
-            "**viel sprechen**",
-            "много говорить"
-          ],
-          [
-            "**Grammatik üben**",
-            "отрабатывать грамматику"
-          ],
-          [
-            "**Übungen machen**",
-            "делать упражнения"
-          ],
-          [
-            "**einen Text / Brief schreiben**",
-            "писать текст / письмо"
-          ],
-          [
-            "**ein Diktat schreiben**",
-            "писать диктант"
-          ],
-          [
-            "**Texte lesen**",
-            "читать тексты"
-          ],
-          [
-            "**Lieder hören / singen**",
-            "слушать / петь песни"
-          ],
-          [
-            "**Filme schauen / sehen**",
-            "смотреть фильмы"
-          ],
-          [
-            "**Spiele machen**",
-            "играть в игры на уроке"
-          ],
-          [
-            "**einen Ausflug machen**",
-            "съездить на прогулку / экскурсию"
-          ]
-        ]
-      },
+      "body": "Конструкция `Wollen wir …?` («Давай / Давайте …?») помогает предложить совместное занятие. Глагол `wollen` стоит на 1-м месте, `wir` на 2-м, а действие в `Infinitiv` закрывает вопрос.",
       "tip": {
         "title": "Интонация в предложениях и ответах",
         "text": "В вопросе-предложении без вопросительного слова (*Wollen wir Velo fahren?*, *Wollen wir in die Stadt gehen?*) голос плавно поднимается к концу фразы. В ответе и короткой реакции (*Ja, super!*, *Schade!*) голос спокойно идёт вниз."
@@ -385,6 +332,27 @@
         {
           "de": "Wollen wir dann vielleicht in die Stadt gehen? — Ja, super! Das machen wir!",
           "ru": "Тогда, может быть, пойдём в город? — Да, супер! Договорились!"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Занятия на курсе немецкого",
+          "badge": "Что мы делаем на уроке",
+          "lines": [
+            "**viel sprechen** · **Grammatik üben** · **Übungen machen**\nмного говорить · тренировать грамматику · делать упражнения",
+            "**einen Text / Brief / ein Diktat schreiben**\nписать текст / письмо / диктант",
+            "**Texte lesen** · **Lieder hören / singen** · **Filme schauen**\nчитать тексты · слушать / петь песни · смотреть фильмы",
+            "**Spiele machen** · **einen Ausflug machen**\nиграть в игры · съездить на прогулку / экскурсию"
+          ]
+        },
+        {
+          "title": "Как ответить на Wollen wir …?",
+          "badge": "Реакции",
+          "lines": [
+            "**Согласие** — *Ja, super! Das machen wir!* (Да, супер! Так и сделаем!)",
+            "**Вежливый отказ** — *Nein, nicht so gern …* (Нет, не очень хочется …)",
+            "**Сожаление** — *Schade!* (Жаль!)"
+          ]
         }
       ]
     },
@@ -410,20 +378,12 @@
             "делать"
           ],
           [
-            "hören → **hat gehört**",
-            "слушать"
-          ],
-          [
             "spielen → **hat gespielt**",
             "играть"
           ],
           [
             "kaufen → **hat gekauft**",
             "покупать"
-          ],
-          [
-            "kochen → **hat gekocht**",
-            "готовить"
           ],
           [
             "üben → **hat geübt**",
@@ -434,20 +394,8 @@
             "завтракать"
           ],
           [
-            "sagen / suchen → **hat gesagt / gesucht**",
-            "сказать / искать"
-          ],
-          [
-            "wohnen / leben → **hat gewohnt / gelebt**",
-            "жить, проживать"
-          ],
-          [
             "arbeiten → **hat gearbeitet**",
             "работать *(основа на -t → -et)*"
-          ],
-          [
-            "kosten → **hat gekostet**",
-            "стоить *(основа на -t → -et)*"
           ]
         ]
       },
@@ -512,20 +460,8 @@
             "читать *(без смены гласной)*"
           ],
           [
-            "sehen → **hat gesehen**",
-            "видеть *(без смены гласной)*"
-          ],
-          [
             "schlafen → **hat geschlafen**",
             "спать *(без смены гласной)*"
-          ],
-          [
-            "backen → **hat gebacken**",
-            "печь *(без смены гласной)*"
-          ],
-          [
-            "haben → **hat gehabt**",
-            "иметь *(смешанная форма)*"
           ]
         ]
       },
@@ -793,7 +729,7 @@
       },
       "swissNote": {
         "title": "Швейцарское оформление письма и школьные термины",
-        "text": "• **Пунктуация**: после обращения (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) в Швейцарии запятую не ставят и начинают следующий абзац с заглавной; после `Freundliche Grüsse` (через `ss`) нет ни запятой, ни `!`.\n• **Школьные слова**: `die Primarschule` (начальная школа), `die Sekundarschule` (средняя ступень после начальной), `die Schulreise` (школьная экскурсия), `das Zugbillett` (билет на поезд), цены с точкой (`Fr. 8.60`)."
+        "text": "• **Пунктуация**: после обращения (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) в Швейцарии запятую не ставят и начинают следующий абзац с заглавной; после `Freundliche Grüsse` нет ни запятой, ни `!`.\n• **Школьные слова**: `die Primarschule` (начальная школа), `die Sekundarschule` (средняя ступень после начальной), `die Schulreise` (школьная экскурсия), `das Zugbillett` (билет на поезд), цены с точкой (`Fr. 8.60`)."
       },
       "examples": [
         {
@@ -877,10 +813,10 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Пять частых ошибок перед проверкой",
-      "body": "Короткая проверка пяти мест, где чаще всего теряют точность.\n\n## На что смотреть\n• **Окончания können и wollen в ich и er/es/sie**\n  у `ich` и `er/es/sie` нет окончания и меняется гласная: *ich / er kann*, *ich / er will* (а у `wir / sie`: *können, wollen*)\n• **Глагольная рамка (Satzklammer)**\n  модальный или вспомогательный глагол стоит на 2-м месте, а `Infinitiv` или `Partizip II` строго в конце (*Wir wollen Velo fahren*, *Ich habe viel gelernt*)\n• **Выбор haben или sein в Perfekt**\n  движение из точки А в точку Б берёт `sein` (*bin gegangen, ist gefahren, seid gekommen, sind gewandert*), остальные действия берут `haben` (*habe gegessen, hat geschrieben*)\n• **Особые формы Partizip II**\n  `essen → gegessen`, `schreiben → geschrieben`, `sprechen → gesprochen`, `trinken → getrunken`, `treffen → getroffen`, `arbeiten → gearbeitet`, `fotografieren → fotografiert` (без `ge-`), `mitnehmen → mitgenommen` (`ge-` внутри)\n• **Отказ, звонок о болезни и швейцарское письмо**\n  мягко `möchte`, твёрдо `wollen`; прощание по телефону — `Auf Wiederhören`; после обращения и `Freundliche Grüsse` в Швейцарии запятую не ставят",
+      "body": "Пять частых ошибок в темах урока — сверься с таблицей перед финальной проверкой.",
       "swissNote": {
         "title": "Швейцарские маркеры урока",
-        "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff` · всегда `ss` вместо `ß` (`Fussball`, `Strasse`, `Freundliche Grüsse`)."
+        "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel`, `Finkli` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff`."
       },
       "examples": [
         {
@@ -891,11 +827,40 @@
           "de": "Am Sonntag habe ich lange geschlafen und am Nachmittag bin ich zu Fred gefahren.",
           "ru": "В воскресенье я долго спал, а после обеда поехал к Фреду."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Частые ошибки и правильные формы",
+        "headers": [
+          "Как не надо",
+          "Как правильно"
+        ],
+        "rows": [
+          [
+            "*Ich **könne** / Er **willt***",
+            "**Ich kann** / **Er will** *(без окончания в `ich` и `er/es/sie`)*"
+          ],
+          [
+            "*Wir wollen **fahren** Velo*",
+            "Wir wollen Velo **fahren** *(`Infinitiv` в конце рамки)*"
+          ],
+          [
+            "*Ich **habe** nach Bern gefahren*",
+            "Ich **bin** nach Bern **gefahren** *(движение → `sein`)*"
+          ],
+          [
+            "*geessen / gefotografiert / gemitgenommen*",
+            "**gegessen** / **fotografiert** / **mitgenommen**"
+          ],
+          [
+            "*Liebe Frau Koch, … Freundliche Grüsse!*",
+            "**Liebe Frau Koch** … **Freundliche Grüsse** *(без запятых и `!`)*"
+          ]
+        ]
+      }
     }
   ],
   "cheatsheet": {
-    "title": "10 главных конструкций Лекции 7",
+    "title": "10 главных фраз урока",
     "intro": "Опорные фразы по всем темам урока.",
     "items": [
       {
@@ -1492,16 +1457,15 @@
       "stepId": "step-5",
       "topic": "Урок 5 · Швейцарское школьное письмо",
       "type": "choice",
-      "promptRu": "Как оформляется обращение и подпись в письме швейцарской школы?",
+      "promptRu": "Как оформляют обращение и подпись в письме швейцарской школы?",
       "options": [
         "Liebe Eltern der Klasse 4a (без запятой) … Freundliche Grüsse (без запятой и «!»)",
-        "Liebe Eltern der Klasse 4a, … Freundliche Grüße!",
+        "Liebe Eltern der Klasse 4a, … Freundliche Grüsse!",
         "Lieber Eltern der Klasse 4a, … Freundliche Grüsse,",
-        "Liebe Eltern der Klasse 4a! … Freundliche Grüße,"
+        "Liebe Eltern der Klasse 4a! … Freundliche Grüsse."
       ],
       "correctIndex": 0,
-      "explanationRu": "По швейцарской норме после обращения запятую не ставят, `Grüsse` пишут через `ss`, а после подписи знаков препинания нет.",
-      "allowEszettInDistractors": true
+      "explanationRu": "По швейцарской норме после обращения запятую не ставят, следующий абзац начинают с заглавной, а после `Freundliche Grüsse` знаков препинания нет."
     },
     {
       "id": "l07-s5-02",
@@ -1605,18 +1569,17 @@
     {
       "id": "l07-s6-02",
       "stepId": "step-6",
-      "topic": "Итог · Орфография CH",
+      "topic": "Итог · Perfekt (haben / sein)",
       "type": "choice",
-      "promptRu": "Какая запись полностью соответствует швейцарскому стандарту?",
+      "promptRu": "Выбери фразу без ошибок в Perfekt и порядке слов:",
       "options": [
-        "Wir spielen Fussball auf der Strasse. Freundliche Grüsse",
-        "Wir spielen Fußball auf der Straße. Freundliche Grüße",
-        "Wir spielen Fussball auf der Straße. Freundliche Grüsse",
-        "Wir spielen Fußball auf der Strasse. Freundliche Grüße"
+        "Am Sonntag sind wir im Wallis gewandert und haben gut gegessen.",
+        "Am Sonntag haben wir im Wallis gewandert und sind gut gegessen.",
+        "Am Sonntag sind wir im Wallis gewandert und haben gut geessen.",
+        "Am Sonntag wir sind im Wallis gewandert und haben gut gegessen."
       ],
       "correctIndex": 0,
-      "explanationRu": "В Швейцарии буква `ß` не используется: всегда пишут `ss` (**Fussball**, **Strasse**, **Grüsse**).",
-      "allowEszettInDistractors": true
+      "explanationRu": "Движение `wandern` берёт `sein` (`sind … gewandert`), `essen` берёт `haben` и форму `gegessen`, а после времени `Am Sonntag` глагол стоит на 2-м месте."
     },
     {
       "id": "l07-s6-03",
@@ -3795,6 +3758,104 @@
       "translationRu": "сообщить о болезни, взять больничный",
       "exampleDe": "Brigitte muss sich heute im Büro krankmelden.",
       "exampleRu": "Бригитте нужно сегодня сообщить в офисе о болезни."
+    },
+    {
+      "id": "l07-schon-einmal",
+      "section": "D",
+      "article": null,
+      "word": "schon einmal",
+      "partOfSpeech": "phrase",
+      "translationRu": "когда-нибудь уже",
+      "exampleDe": "Bist du schon einmal 100 Kilometer Velo gefahren?",
+      "exampleRu": "Ты когда-нибудь проезжал 100 километров на велосипеде?"
+    },
+    {
+      "id": "l07-auf-keinen-fall",
+      "section": "Foto",
+      "article": null,
+      "word": "auf keinen Fall",
+      "wordNote": "антоним: auf jeden Fall",
+      "partOfSpeech": "phrase",
+      "translationRu": "ни в коем случае",
+      "exampleDe": "Ich will auf keinen Fall zu spät kommen.",
+      "exampleRu": "Я ни в коем случае не хочу опоздать."
+    },
+    {
+      "id": "l07-zmorge",
+      "section": "E",
+      "article": "das",
+      "word": "Zmorge",
+      "wordNote": "диалект · Frühstück",
+      "partOfSpeech": "noun",
+      "translationRu": "завтрак",
+      "exampleDe": "Zum Zmorge esse ich gern ein Gipfeli.",
+      "exampleRu": "На завтрак я люблю съесть круассан."
+    },
+    {
+      "id": "l07-zmittag",
+      "section": "E",
+      "article": "das",
+      "word": "Zmittag",
+      "wordNote": "диалект · Mittagessen",
+      "partOfSpeech": "noun",
+      "translationRu": "обед",
+      "exampleDe": "Was gibt es heute zum Zmittag?",
+      "exampleRu": "Что сегодня на обед?"
+    },
+    {
+      "id": "l07-znacht",
+      "section": "E",
+      "article": "das",
+      "word": "Znacht",
+      "wordNote": "диалект · Abendessen",
+      "partOfSpeech": "noun",
+      "translationRu": "ужин",
+      "exampleDe": "Um sieben Uhr essen wir zusammen Znacht.",
+      "exampleRu": "В семь часов мы вместе ужинаем."
+    },
+    {
+      "id": "l07-oepfel",
+      "section": "E",
+      "article": "der",
+      "word": "Öpfel",
+      "wordNote": "- · диалект · Apfel",
+      "partOfSpeech": "noun",
+      "translationRu": "яблоко",
+      "exampleDe": "Lili nimmt einen Öpfel als Znüni mit.",
+      "exampleRu": "Лили берёт с собой яблоко на утренний перекус."
+    },
+    {
+      "id": "l07-finkli",
+      "section": "E",
+      "article": "die",
+      "word": "Finkli",
+      "wordNote": "Pl. · диалект · Hausschuhe",
+      "partOfSpeech": "noun",
+      "translationRu": "тапочки, сменная обувь",
+      "exampleDe": "Im Chindsgi ziehen die Kinder ihre Finkli an.",
+      "exampleRu": "В детском саду дети надевают сменные тапочки."
+    },
+    {
+      "id": "l07-meitli",
+      "section": "E",
+      "article": "das",
+      "word": "Meitli",
+      "wordNote": "- · диалект · Mädchen",
+      "partOfSpeech": "noun",
+      "translationRu": "девочка",
+      "exampleDe": "Das Meitli spielt sehr gut Fussball.",
+      "exampleRu": "Эта девочка очень хорошо играет в футбол."
+    },
+    {
+      "id": "l07-bueb",
+      "section": "E",
+      "article": "der",
+      "word": "Bueb",
+      "wordNote": "Pl. die Buebe · диалект · Junge",
+      "partOfSpeech": "noun",
+      "translationRu": "мальчик",
+      "exampleDe": "Die Buebe gehen heute auf eine Schulreise.",
+      "exampleRu": "Мальчики сегодня едут на школьную экскурсию."
     }
   ]
 }

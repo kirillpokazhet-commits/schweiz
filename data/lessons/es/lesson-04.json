@@ -4,73 +4,36 @@
     {
       "id": "ins-04-1a",
       "variant": "rule",
-      "badge": "Habitaciones y apartamento",
-      "title": "Las habitaciones de la casa y los sustantivos compuestos (Komposita)",
-      "body": "En alemán, muchos nombres de habitaciones se forman uniendo dos palabras. Son sustantivos compuestos (*Komposita*). La **última parte** determina el género y el plural de la palabra completa.\n\n## Por qué los nombres de habitaciones terminados en -zimmer son neutros\nLa palabra `das Zimmer` (habitación) es neutra. Por eso, los compuestos que terminan en ella llevan el artículo `das`:\n• `wohnen` (vivir) + `das Zimmer` → **das Wohnzimmer** (salón)\n• `schlafen` (dormir) + `das Zimmer` → **das Schlafzimmer** (dormitorio)\n• `die Kinder` (niños) + `das Zimmer` → **das Kinderzimmer** (habitación infantil)\n• `die Arbeit` (trabajo) + `das Zimmer` → **das Arbeitszimmer** (despacho)",
-      "table": {
-        "caption": "Habitaciones y apartamentos",
-        "headers": [
-          "Palabra y plural",
-          "Traducción"
-        ],
-        "rows": [
-          [
-            "**die Wohnung, -en**",
-            "piso"
-          ],
-          [
-            "**das Haus, ¨-er**",
-            "casa"
-          ],
-          [
-            "**das Zimmer, -**",
-            "habitación"
-          ],
-          [
-            "**das Wohnzimmer, -**",
-            "salón"
-          ],
-          [
-            "**das Schlafzimmer, -**",
-            "dormitorio"
-          ],
-          [
-            "**das Kinderzimmer, -**",
-            "habitación infantil"
-          ],
-          [
-            "**das Arbeitszimmer, -**",
-            "despacho"
-          ],
-          [
-            "**das Bad, ¨-er**\n*das Badezimmer, -*",
-            "cuarto de baño"
-          ],
-          [
-            "**die Küche, -n**",
-            "cocina"
-          ],
-          [
-            "**die Toilette, -n**",
-            "aseo"
-          ],
-          [
-            "**der Balkon, -e**",
-            "balcón"
-          ],
-          [
-            "**der Gang, ¨-e**",
-            "pasillo"
+      "badge": "Habitaciones y vivienda",
+      "title": "Habitaciones del piso y palabras compuestas (Komposita)",
+      "body": "Los nombres de las habitaciones en alemán suelen formarse uniendo dos palabras (*Komposita*). El género y el plural los marca siempre la **última parte**: como `das Zimmer` es neutro, todas las habitaciones acabadas en `-zimmer` llevan `das`.",
+      "cards": [
+        {
+          "title": "Habitaciones en -zimmer (siempre das)",
+          "badge": "Komposita",
+          "lines": [
+            "**das Zimmer, -** (habitación) · **das Wohnzimmer, -** (salón)",
+            "**das Schlafzimmer, -** (dormitorio) · **das Kinderzimmer, -** (cuarto infantil)",
+            "**das Arbeitszimmer, -** (despacho) · **das Badezimmer, -** / **das Bad, ¨-er** (baño)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Piso, casa y otras estancias",
+          "badge": "der · das · die",
+          "lines": [
+            "**die Wohnung, -en** (piso) · **das Haus, ¨-er** (casa)",
+            "**die Küche, -n** (cocina) · **die Toilette, -n** (aseo)",
+            "**der Balkon, -e** (balcón) · **der Gang, ¨-e** (pasillo, recibidor)"
+          ]
+        }
+      ],
       "tip": {
         "title": "Golpe en palabras difíciles (Wortakzent))",
         "text": "La parte final del articlo, y el golpe principal (*Wortakzent*) siempre cae **primera parte** palabra compleja:\n• *das **Wohn**zimmer* (sala de estar) · *das **Schlaf**zimmer* (dormitorio) · *das **Kin**derzimmer* (niños)\n• *der **Kü**chenschrank* (alacena de cocina) · *der **Kühl**schrank* (refrigerador)\n• *der O**ran**gensaft* (jugo de naranja) · *die **Wein**flasche* (una botella de vino) · *das **But**terbrot* (sándwich)"
       },
       "swissNote": {
-        "title": "Corredor en Suiza — der Gang",
-        "text": "En Suiza, el corredor o la entrada en el apartamento se denomina **der Gang** (plural `die Gänge`), mientras que en Alemania se habla con más frecuencia *der Flur*."
+        "title": "El pasillo en Suiza — der Gang",
+        "text": "En Suiza el pasillo o recibidor del piso se llama **der Gang** (plural `die Gänge`)."
       },
       "examples": [
         {
@@ -137,27 +100,33 @@
       "id": "ins-04-1c",
       "variant": "rule",
       "badge": "Ubicación · hier, dort",
-      "title": "Dónde está cada habitación: Wo ist …?, hier, dort e ist / sind",
-      "body": "Para enseñar el piso a una visita o preguntar dónde está una habitación, bastan `Wo ist …?` / `Wo sind …?` y dos palabras de lugar: `hier` (aquí, cerca) y `dort` (allí, un poco más lejos).\n\n## El singular y el plural con hier / dort\nEl verbo concuerda en número con aquello de lo que hablamos:\n• **Una sola cosa (Singular)** — `Hier ist …` / `Wo ist …?`: *Hier ist der Gang.* (Aquí está el pasillo.) · *Das Bad ist dort.* (El baño está allí.)\n• **Varias cosas (Plural)** — `Hier sind …` / `Wo sind …?`: *Hier sind die Kinderzimmer.* (Aquí están las habitaciones de los niños.)",
-      "cards": [
-        {
-          "title": "Cómo preguntar por la habitación",
-          "badge": "Wo? · Ist …?",
-          "lines": [
-            "*Wo ist denn die Küche?* — ¿Y dónde está la cocina?\nLa partícula `denn` suaviza la pregunta y le da un tono cercano. En español, una «y» inicial puede tener un efecto parecido.",
-            "*Ist hier auch ein Arbeitszimmer?* — ¿Hay una oficina aquí?\nRespuesta: *Ja, natürlich! Das Arbeitszimmer ist dort.* (Sí, claro, la oficina está allí.)",
-            "*Ist das hier der Balkon?* — ¿Es aquí el balcón?\nRespuesta: *Ja, das hier ist der Balkon.* (Sí, es un balcón.)"
+      "title": "Dónde está una habitación: Wo ist …?, hier, dort e ist / sind",
+      "body": "Para enseñar un piso o preguntar dónde está algo bastan `Wo ist …?` / `Wo sind …?` y dos adverbios de lugar: `hier` (aquí, cerca) y `dort` (allí, más lejos).",
+      "table": {
+        "caption": "Preguntas y respuestas con hier y dort",
+        "headers": [
+          "Pregunta",
+          "Respuesta"
+        ],
+        "rows": [
+          [
+            "*Wo **ist** denn die Küche?*\n¿Y dónde está la cocina? *(denn suaviza)*",
+            "*Die Küche ist **dort**.*\nLa cocina está allí."
+          ],
+          [
+            "*Wo **sind** denn die Kinderzimmer?*\n¿Y dónde están los cuartos infantiles? *(pl.)*",
+            "***Hier** sind die Kinderzimmer.*\nAquí están los cuartos infantiles."
+          ],
+          [
+            "*Ist hier auch ein Arbeitszimmer?*\n¿Aquí también hay despacho?",
+            "*Ja, natürlich! Das Arbeitszimmer ist **dort**.*\n¡Sí, claro! El despacho está allí."
+          ],
+          [
+            "*Ist das **hier** der Balkon?*\n¿Esto de aquí es el balcón?",
+            "*Ja, das **hier** ist der Balkon.*\nSí, esto de aquí es el balcón."
           ]
-        },
-        {
-          "title": "Más cerca y más allá",
-          "badge": "hier ↔ dort",
-          "lines": [
-            "**hier** (aquí, junto al parlante): *Das Joghurt ist hier.* (Yogurt está aquí.)",
-            "**dort** (ahí, a la distancia): *Das Brot finden Sie dort.* (Encontrarás pan allí.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Orden de las palabras con Wo",
         "text": "Palabra de pregunta `Wo` siempre en primer lugar, verbo `ist` o `sind` — exactamente en la segunda: *Wo **ist** denn die Küche?* (¿Dónde está la cocina?) · *Wo **sind** denn die Betten?* (¿Dónde están las camas?)"
@@ -221,8 +190,8 @@
         "text": "Las descripciones de los apartamentos y las habitaciones suelen contener otras dos palabras cómodas: **ruhig** (tranquilo, tranquilo — *Das Schlafzimmer ist sehr ruhig*) y **modern** (modernos — *Die Lampe ist sehr modern*)."
       },
       "swissNote": {
-        "title": "Siempre ss en gross y hässlich, alquiler en francos",
-        "text": "• En Suiza, letras `ß` no, así que **gross** (gran) y **hässlich** (siempre escriben con `ss`.\n• El alquiler se llama en francos mensuales (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+        "title": "Alquiler en francos al mes",
+        "text": "En Suiza el alquiler se indica en francos al mes (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
       },
       "examples": [
         {
@@ -298,28 +267,38 @@
       "id": "ins-04-2c",
       "variant": "rule",
       "badge": "Negación · nicht vs kein",
-      "title": "La negación (Negation): cuándo usar nicht y cuándo kein / keine",
-      "body": "En alemán, la negación (*Negation*) puede expresarse con `nicht` o con `kein / keine`. La elección depende de **qué parte de la frase quieras negar**.\n\n## Para qué sirve kein\n`kein / keine` se forma añadiendo `k-` al artículo indefinido `ein / eine` y equivale a «ningún» o «ninguna». Delante de un sustantivo sustituye a `ein / eine` o aparece donde la frase afirmativa no llevaría artículo. En los demás casos se usa `nicht`.",
-      "cards": [
-        {
-          "title": "Pon a kein / keine (antes del sustantivo))",
-          "badge": "en lugar de ein / eine / œ",
-          "lines": [
-            "**kein** + de fondo `der / das`: *Das ist **kein** Apfel.* (No es una manzana.) · *Ich habe **kein** Arbeitszimmer.* (No tengo oficina.)",
-            "**keine** + de fondo `die` (femenino): *Ich habe **keine** Wohnung.* (No tengo un apartamento.) · *Ich habe **keine** Tochter.* (No tengo una hija.)",
-            "**keine** + plural sin articulo: *Sie haben **keine** Möbel.* (No tienen muebles.) · *Sie hat **keine** Kinder.* (No tiene hijos.)"
+      "title": "Negación (Negation): cuándo usar nicht y cuándo kein / keine",
+      "body": "En alemán la negación (*Negation*) se forma con `kein / keine` (delante de un sustantivo sin artículo definido) y `nicht` (para todo lo demás).",
+      "table": {
+        "caption": "Qué negamos: kein / keine o nicht",
+        "headers": [
+          "Qué negamos",
+          "Palabra",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "Sustantivo con `ein` (`der / das`)",
+            "**kein**",
+            "*Ich habe **kein** Haus / **kein** Arbeitszimmer.*"
+          ],
+          [
+            "Sustantivo con `eine` (`die`) o plural",
+            "**keine**",
+            "*Ich habe **keine** Wohnung / **keine** Möbel.*"
+          ],
+          [
+            "Adjetivo (cualidad)",
+            "**nicht**",
+            "*Das Zimmer ist **nicht** teuer / **nicht** schön.*"
+          ],
+          [
+            "Lugar, país, estado civil, edad, idioma",
+            "**nicht**",
+            "*Walter wohnt **nicht** hier. · Sie ist **nicht** verheiratet.*"
           ]
-        },
-        {
-          "title": "Pon a nicht (todo lo demás))",
-          "badge": "signo · lugar · nombre · verbo",
-          "lines": [
-            "Antes **adjetivo**: *Der Stuhl ist **nicht** schön.* (La silla no es bonita.) · *Das Zimmer ist **nicht** teuer.* (La habitación es barata.)",
-            "Antes **lugar, país o condición**: *Walter wohnt **nicht** hier.* (Walter no vive aquí.) · *Sie kommt **nicht** aus der Schweiz.* (No es suiza.) · *Sie ist **nicht** verheiratet.* (No está casada.)",
-            "Antes **por nombre, edad o idioma**: *Ich bin **nicht** 35.* (No tengo 35 años.) · *Ich spreche **nicht** Englisch.* (No hablo inglés.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Comprobación rápida en un paso",
         "text": "Mira la palabra después de la negación `ein / eine` o nada (en plural) **kein / keine**. Antes del adjetivo, verbo, nombre, ciudad o país, siempre toma **nicht**."
@@ -447,8 +426,8 @@
     {
       "id": "ins-04-3c",
       "variant": "rule",
-      "badge": "Evaluación · gefallen",
-      "title": "Cómo preguntar si algo gusta: gefallen y las expresiones de valoración",
+      "badge": "Valoración · gefallen",
+      "title": "Cómo preguntar si gusta algo: gefallen y escala de valoración",
       "body": "Para preguntar «¿Qué te parece …?» o «¿Qué le parece …?», se usa `gefallen`. Al igual que con «gustar», el sujeto es la cosa que gusta. Si es una sola, usamos `gefällt` (la vocal cambia de `a → ä`). Si son varias, usamos `gefallen`.\n\n## A quién le gusta: dir o Ihnen\n• **De tú** — `dir` (a ti): *Wie gefällt **dir** der Tisch?* (¿Qué te parece la mesa?)\n• **De usted** — `Ihnen` (a usted, siempre con mayúscula): *Wie gefallen **Ihnen** die Stühle?* (¿Qué le parecen las sillas?)\n• **Llamar la atención y expresar acuerdo** — *Schau mal!* (¡Mira!) · *Schauen Sie mal!* (¡Mire!) · *Das finde ich auch.* (Yo también lo creo.)",
       "cards": [
         {
@@ -459,17 +438,37 @@
             "Varios artículos: *Wie **gefallen** dir / Ihnen die Stühle?*\n¿Te gustan las sillas? (`die Stühle` — muchos → `gefallen`)",
             "En un tema: *Wie **gefällt** Ihnen das Bett hier?*\n¿Qué tal esta cama? (`das Bett` — uno → `gefällt`, incluso con `Ihnen`)"
           ]
-        },
-        {
-          "title": "Escala de calificaciones del mejor al peor",
-          "badge": "5 niveles",
-          "lines": [
-            "**Sehr gut.** — Muy bien. · **Gut.** — Bien.",
-            "**Nicht schlecht.** — No está mal.",
-            "**Es geht.** — No está bien. · **Nicht so gut.** — No muy bien. · **Schlecht.** — No está bien."
-          ]
         }
       ],
+      "table": {
+        "caption": "Escala de valoración — de mejor a peor",
+        "headers": [
+          "Valoración",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "**Sehr gut.**",
+            "Muy bien (me gusta mucho)."
+          ],
+          [
+            "**Gut.**",
+            "Bien."
+          ],
+          [
+            "**Nicht schlecht.**",
+            "No está mal."
+          ],
+          [
+            "**Es geht.**",
+            "Regular (pasable)."
+          ],
+          [
+            "**Nicht so gut.** / **Schlecht.**",
+            "No muy bien. / Mal."
+          ]
+        ]
+      },
       "tip": {
         "title": "No confundas a Ihnen con lo que debes",
         "text": "Palabra `Ihnen` (No afecta al final del verbo: *Wie **gefällt** Ihnen das Sofa?* (un sofá → `gefällt`), pero *Wie **gefallen** dir die Sessel?* (silla de ruedas → `gefallen`)."
@@ -544,10 +543,6 @@
             "*Der Teppich ist gelb.* (La alfombra es amarilla.)"
           ]
         ]
-      },
-      "swissNote": {
-        "title": "Blanco en Suiza (weiss)",
-        "text": "Palabra `weiss` (en Suiza, siempre se escribe con `ss`: *Mein Kühlschrank ist **weiss**.* · *Das Sofa ist **weiss**.*"
       },
       "examples": [
         {
@@ -639,7 +634,7 @@
       "variant": "swiss",
       "badge": "En Suiza · Anuncios",
       "title": "Cómo leer los anuncios de vivienda (Wohnungsinserate)",
-      "body": "En los anuncios de vivienda se usan abreviaturas para que la información quepa en unas pocas líneas. Fíjate primero en el verbo: `suchen` (buscar piso) o `vermieten` (dar en alquiler). Después comprueba si el precio incluye los gastos (`NK`).\n\n## Expresiones habituales en los anuncios\n• **ab sofort** — disponible de inmediato (*suche ab sofort eine 2-Zi.-Whg.*: busco un piso de dos habitaciones para entrar ya)\n• **von privat** — de particular, sin agencia\n• **3. Stock** — tercera planta · **Einbauküche** — cocina equipada · **Tiefgarage** — garaje subterráneo\n• **2–3 Monatsmieten Kaution** — fianza equivalente a dos o tres meses de alquiler\n• **Ich freue mich auf Ihren Anruf.** — Espero su llamada. Es una forma cortés de cerrar el anuncio.",
+      "body": "En los anuncios de vivienda casi la mitad de las palabras van abreviadas. Fíjate primero en el verbo — `suchen` (busco) o `vermieten` (alquilo) — y luego en los gastos comunes (`NK`).\n\n## Expresiones frecuentes\n• **ab sofort** (de inmediato) · **von privat** (de particular)\n• **3. Stock** (3.ª planta) · **Einbauküche** (cocina equipada) · **Tiefgarage** (garaje subterráneo)\n• **Kaution** (fianza, normalmente 2–3 meses) · **Ich freue mich auf Ihren Anruf.** (Espero su llamada.)",
       "table": {
         "caption": "Reducción de los anuncios de vivienda",
         "headers": [
@@ -741,8 +736,8 @@
         }
       ],
       "swissNote": {
-        "title": "Calle con el pretexto de \"an,\" An der Brunnaustrasse 76",
-        "text": "En Suiza, en respuesta a la pregunta *Wo wohnen Sie?* antes del nombre de las calles dicen: **an der**: *An der Brunnaustrasse 76.* (en Alemania es más frecuente *In der …-strasse*). Palabra `Strasse` siempre se escribe con `ss`."
+        "title": "La calle con «an»: An der Brunnaustrasse 76",
+        "text": "En Suiza, al responder a *Wo wohnen Sie?*, delante del nombre de la calle se usa **an der**: *An der Brunnaustrasse 76.*"
       },
       "examples": [
         {
@@ -911,12 +906,41 @@
     {
       "id": "ins-04-6a",
       "variant": "tip",
-      "badge": "Resumen · Lista de control",
-      "title": "Cinco errores frecuentes antes de practicar",
-      "body": "Repasa cinco puntos que suelen plantear dudas al hablar de la vivienda.\n\n## En qué fijarse\n• **El pronombre depende del artículo alemán**\n  `der Balkon / der Schrank → er` · `das Zimmer / das Bad / das Sofa → es` · `die Wohnung / die Küche → sie` · plural (`die Stühle`, las sillas) → `sie`\n• **Cuándo usar nicht o kein / keine**\n  Para negar una cualidad, un lugar o un origen, se usa `nicht` (*nicht teuer*, no es caro; *nicht verheiratet*, no está casado; *nicht aus der Schweiz*, no es de Suiza). Ante un sustantivo sin artículo definido se usa `kein / keine` (*kein Haus*, ninguna casa; *keine Wohnung*, ningún piso; *keine Kinder*, ningún hijo).\n• **gefällt (una cosa) o gefallen (varias)**\n  *Wie gefällt dir das Bett?* (¿Qué te parece la cama?) · *Wie gefallen Ihnen die Stühle?* (¿Qué le parecen las sillas?)\n• **El plural y la palabra die Möbel**\n  `die Möbel` siempre es plural (*Die Möbel sind neu*: los muebles son nuevos). En los compuestos, la última palabra determina el género y el plural (`das Wohnzimmer → die Wohnzimmer`, `der Kühlschrank → die Kühlschränke`).\n• **Medidas, abreviaturas y llamadas**\n  `H / B / T` (`hoch`, alto; `breit`, ancho; `tief`, profundo), `1,40 mal 2,00 Meter`, `inkl. NK` (gastos incluidos), `ca.` (aproximadamente), `möbl.` (amueblado), *Ich möchte das Bett gern anschauen.* (Me gustaría ver la cama.)",
+      "badge": "Resumen · Revisión",
+      "title": "Cinco errores frecuentes antes del test",
+      "body": "Repaso rápido de las cinco reglas donde más se falla en el tema de vivienda.",
+      "table": {
+        "caption": "Error frecuente y forma correcta",
+        "headers": [
+          "Evitar",
+          "Correcto"
+        ],
+        "rows": [
+          [
+            "Das Zimmer ist klein. Sie ist hell.",
+            "**Das Zimmer ist klein. Es ist hell.**\n*`der → er`, `das → es`, `die (sg. / pl.) → sie`*"
+          ],
+          [
+            "Das Zimmer ist kein teuer / nicht Kinder",
+            "**nicht teuer** (adjetivo) · **keine Kinder** (sustantivo sin artículo)"
+          ],
+          [
+            "Wie gefallen Ihnen das Bett?",
+            "**Wie gefällt Ihnen das Bett?**\n*Un objeto → `gefällt`, varios (`die Stühle`) → `gefallen`*"
+          ],
+          [
+            "Die Möbel ist neu",
+            "**Die Möbel sind neu.**\n*`die Möbel` es siempre plural; el género compuesto sigue a la última palabra*"
+          ],
+          [
+            "In der Brunnaustrasse 76",
+            "**An der Brunnaustrasse 76**\n*Además: `H / B / T`, `inkl. NK`, `ca.`, `möbl.`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Marcadores suizos de la lección",
-        "text": "`der Gang` (corredor) · `das Inserat` (anuncio) · `An der …-strasse` (dirección de la calle) · `Fr. 1'200.– inkl. NK` (francos, apóstrofes en miles, comunales) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!` · siempre `ss` (`gross`, `hässlich`, `weiss`, `Strasse`)"
+        "text": "`der Gang` (pasillo) · `das Inserat` (anuncio) · `An der …strasse` · `Fr. 1'200.– inkl. NK` (apóstrofo en miles) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!`."
       },
       "examples": [
         {
@@ -931,7 +955,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 estructuras clave de la lección 4",
+    "title": "10 frases clave de la lección",
     "intro": "Frases modelo de todos los temas de la lección.",
     "items": [
       {
@@ -1659,19 +1683,18 @@
     {
       "id": "l04-s6-02",
       "stepId": "step-6",
-      "topic": "Resultado · Ortografía suiza",
+      "topic": "Resumen · Pronombres er / es / sie",
       "type": "choice",
-      "promptRu": "Elige una versión escrita con arreglo a la norma suiza (sin «ß»):",
-      "contextDe": "Das Wohnzimmer ist sehr ___ und der Kühlschrank ist ___.",
+      "promptRu": "Elige los pronombres correctos para habitación (das Zimmer) y muebles (die Möbel):",
+      "contextDe": "Das Zimmer ist gross, ___ ist sehr hell. Und die Möbel? ___ sind neu.",
       "options": [
-        "groß / weiß",
-        "gross / weiss",
-        "gross / weiß",
-        "groß / weiss"
+        "sie / Es",
+        "es / Sie",
+        "er / Sie",
+        "es / Er"
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza, letras `ß` no, no. Siempre escriben `ss`: **gross** y **weiss**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "`das Zimmer` es neutro → **es**; `die Möbel` es siempre plural → **sie**."
     },
     {
       "id": "l04-s6-03",
@@ -2148,19 +2171,18 @@
       "id": "l04-p-20",
       "stepId": "step-2",
       "practiceTopicId": "pt-04-b",
-      "topic": "B · Ortografía suiza",
+      "topic": "B · Antónimos de vivienda",
       "type": "choice",
-      "promptRu": "Escoge la correcta escritura suiza sin Åß:",
-      "contextDe": "Das Zimmer von Tim ist ___ und nicht ___.",
+      "promptRu": "Elige el antónimo exacto de «ni luminosa ni ancha»:",
+      "contextDe": "Das Zimmer ist nicht hell und nicht breit — es ist ___ und ___.",
       "options": [
-        "häßlich / groß",
-        "hässlich / gross",
-        "hässlich / groß",
-        "häßlich / gross"
+        "dunkel / schmal",
+        "billig / alt",
+        "klein / neu",
+        "teuer / ruhig"
       ],
-      "correctIndex": 1,
-      "explanationRu": "Siempre escriben en la norma suiza `ss`: **hässlich** y **gross**.",
-      "allowEszettInDistractors": true
+      "correctIndex": 0,
+      "explanationRu": "El antónimo de `hell` (luminoso) es **dunkel** (oscuro) y el de `breit` (ancho) es **schmal** (estrecho)."
     },
     {
       "id": "l04-p-21",
@@ -4046,6 +4068,100 @@
       "translationRu": "prohibido",
       "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
       "exampleRu": "Está prohibido comer y fumar en el escritorio."
+    },
+    {
+      "id": "l04-tausend",
+      "section": "D",
+      "article": null,
+      "word": "tausend",
+      "partOfSpeech": "phrase",
+      "translationRu": "mil (1'000)",
+      "exampleDe": "Die Wohnung kostet tausend Franken.",
+      "exampleRu": "El piso cuesta mil francos."
+    },
+    {
+      "id": "l04-million",
+      "section": "D",
+      "article": "die",
+      "word": "Million",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "millón (1'000'000)",
+      "exampleDe": "Das Haus kostet eine Million Franken.",
+      "exampleRu": "La casa cuesta un millón de francos."
+    },
+    {
+      "id": "l04-leise",
+      "section": "E",
+      "article": null,
+      "word": "leise",
+      "partOfSpeech": "adj",
+      "translationRu": "bajo, en voz baja",
+      "exampleDe": "Sprechen Sie bitte leise im Büro.",
+      "exampleRu": "Hable en voz baja en la oficina, por favor."
+    },
+    {
+      "id": "l04-rauchen",
+      "section": "E",
+      "article": null,
+      "word": "rauchen",
+      "partOfSpeech": "verb",
+      "translationRu": "fumar",
+      "exampleDe": "Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "Está prohibido fumar en el escritorio."
+    },
+    {
+      "id": "l04-hund",
+      "section": "E",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "perro",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "No se permiten perros en la oficina."
+    },
+    {
+      "id": "l04-telefonieren",
+      "section": "E",
+      "article": null,
+      "word": "telefonieren",
+      "partOfSpeech": "verb",
+      "translationRu": "hablar por teléfono",
+      "exampleDe": "Bitte telefonieren Sie nicht privat.",
+      "exampleRu": "Por favor, no haga llamadas privadas."
+    },
+    {
+      "id": "l04-einbaukueche",
+      "section": "D",
+      "article": "die",
+      "word": "Einbauküche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "cocina equipada",
+      "exampleDe": "Die Wohnung hat eine Einbauküche.",
+      "exampleRu": "El piso tiene cocina equipada."
+    },
+    {
+      "id": "l04-tiefgarage",
+      "section": "D",
+      "article": "die",
+      "word": "Tiefgarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "garaje subterráneo",
+      "exampleDe": "3-Zi.-Wohnung mit Balkon und Tiefgarage.",
+      "exampleRu": "Piso de 3 habitaciones con balcón y garaje subterráneo."
+    },
+    {
+      "id": "l04-zu-hause",
+      "section": "E",
+      "article": null,
+      "word": "zu Hause",
+      "partOfSpeech": "phrase",
+      "translationRu": "en casa",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "¿Está hoy en casa?"
     }
   ]
 }

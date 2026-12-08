@@ -142,8 +142,8 @@
         }
       ],
       "swissNote": {
-        "title": "Дозвілля по-швейцарськи: Velo fahren, grillieren і Fussball",
-        "text": "• **Velo fahren** — кататися на велосипеді *(у Німеччині частіше Fahrrad fahren)*: *Ich kann gut Velo fahren.*\n• **grillieren** — смажити на грилі *(у Німеччині grillen)*: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — грати у футбол: у Швейцарії завжди пишуть `ss` замість `ß`."
+        "title": "Дозвілля по-швейцарськи: Velo fahren і grillieren",
+        "text": "• **Velo fahren** — кататися на велосипеді: *Ich kann gut Velo fahren.*\n• **grillieren** — смажити на грилі: *Können wir am Wochenende grillieren?*\n• **Fussball spielen** — грати у футбол: *Am Samstag spielen wir Fussball.*"
       },
       "examples": [
         {
@@ -195,10 +195,6 @@
             "*bist* (ти є), *kannst* (ти можеш), *kosten* (коштувати)"
           ]
         ]
-      },
-      "swissNote": {
-        "title": "Правопис ss у словах зі звуком «ш»",
-        "text": "У словах **die Strasse** (вулиця), **der Fussball** (футбол) і **weiss** (знаю) у Швейцарії завжди пишуть `ss` замість `ß`. Вимова при цьому не змінюється."
       },
       "examples": [
         {
@@ -319,56 +315,7 @@
       "variant": "rule",
       "badge": "Курс і пропозиції",
       "title": "Заняття на курсі та пропозиції з Wollen wir …?",
-      "body": "Конструкція `Wollen wir …?` («Давай / Давайте …?») допомагає легко запропонувати спільне заняття. Дієслово `wollen` стоїть на 1-му місці, `wir` на 2-му, а дія в `Infinitiv` закриває питання.\n\n## Як відповісти на пропозицію\n• **Згода** — *Ja, super! Das machen wir!* (Так, супер! Так і зробимо!)\n• **Ввічлива відмова** — *Nein, nicht so gern …* (Ні, не дуже хочеться …)\n• **Жаль** — *Schade!* (Шкода!)",
-      "table": {
-        "caption": "Навчання на курсі німецької та дозвілля",
-        "headers": [
-          "Вираз",
-          "Переклад"
-        ],
-        "rows": [
-          [
-            "**viel sprechen**",
-            "багато говорити"
-          ],
-          [
-            "**Grammatik üben**",
-            "відпрацьовувати граматику"
-          ],
-          [
-            "**Übungen machen**",
-            "робити вправи"
-          ],
-          [
-            "**einen Text / Brief schreiben**",
-            "писати текст / лист"
-          ],
-          [
-            "**ein Diktat schreiben**",
-            "писати диктант"
-          ],
-          [
-            "**Texte lesen**",
-            "читати тексти"
-          ],
-          [
-            "**Lieder hören / singen**",
-            "слухати / співати пісні"
-          ],
-          [
-            "**Filme schauen / sehen**",
-            "дивитися фільми"
-          ],
-          [
-            "**Spiele machen**",
-            "грати в ігри на уроці"
-          ],
-          [
-            "**einen Ausflug machen**",
-            "з'їздити на прогулянку / екскурсію"
-          ]
-        ]
-      },
+      "body": "Конструкція `Wollen wir …?` («Давай / Давайте …?») допомагає запропонувати спільне заняття. Дієслово `wollen` стоїть на 1-му місці, `wir` на 2-му, а дія в `Infinitiv` закриває запитання.",
       "tip": {
         "title": "Інтонація в пропозиціях і відповідях",
         "text": "У питанні-пропозиції без питального слова (*Wollen wir Velo fahren?*, *Wollen wir in die Stadt gehen?*) голос плавно піднімається до кінця фрази. У відповіді та короткій реакції (*Ja, super!*, *Schade!*) голос спокійно йде вниз."
@@ -385,6 +332,27 @@
         {
           "de": "Wollen wir dann vielleicht in die Stadt gehen? — Ja, super! Das machen wir!",
           "ru": "Тоді, можливо, підемо в місто? — Так, супер! Домовилися!"
+        }
+      ],
+      "cards": [
+        {
+          "title": "Заняття на курсі німецької",
+          "badge": "Що ми робимо на уроці",
+          "lines": [
+            "**viel sprechen** · **Grammatik üben** · **Übungen machen**\nбагато говорити · тренувати граматику · робити вправи",
+            "**einen Text / Brief / ein Diktat schreiben**\nписати текст / лист / диктант",
+            "**Texte lesen** · **Lieder hören / singen** · **Filme schauen**\nчитати тексти · слухати / співати пісні · дивитися фільми",
+            "**Spiele machen** · **einen Ausflug machen**\nграти в ігри · поїхати на прогулянку / екскурсію"
+          ]
+        },
+        {
+          "title": "Як відповісти на Wollen wir …?",
+          "badge": "Реакції",
+          "lines": [
+            "**Згода** — *Ja, super! Das machen wir!* (Так, супер! Так і зробимо!)",
+            "**Ввічлива відмова** — *Nein, nicht so gern …* (Ні, не дуже хочеться …)",
+            "**Жаль** — *Schade!* (Шкода!)"
+          ]
         }
       ]
     },
@@ -410,10 +378,6 @@
             "робити"
           ],
           [
-            "hören → **hat gehört**",
-            "слухати"
-          ],
-          [
             "spielen → **hat gespielt**",
             "грати"
           ],
@@ -422,32 +386,16 @@
             "купувати"
           ],
           [
-            "kochen → **hat gekocht**",
-            "готувати"
-          ],
-          [
             "üben → **hat geübt**",
-            "тренувати, відпрацьовувати"
+            "тренувати, вправлятися"
           ],
           [
             "frühstücken → **hat gefrühstückt**",
             "снідати"
           ],
           [
-            "sagen / suchen → **hat gesagt / gesucht**",
-            "сказати / шукати"
-          ],
-          [
-            "wohnen / leben → **hat gewohnt / gelebt**",
-            "жити, проживати"
-          ],
-          [
             "arbeiten → **hat gearbeitet**",
             "працювати *(основа на -t → -et)*"
-          ],
-          [
-            "kosten → **hat gekostet**",
-            "коштувати *(основа на -t → -et)*"
           ]
         ]
       },
@@ -509,23 +457,11 @@
           ],
           [
             "lesen → **hat gelesen**",
-            "читати *(без зміни голосного)*"
-          ],
-          [
-            "sehen → **hat gesehen**",
-            "бачити *(без зміни голосного)*"
+            "читати *(без зміни голосної)*"
           ],
           [
             "schlafen → **hat geschlafen**",
-            "спати *(без зміни голосного)*"
-          ],
-          [
-            "backen → **hat gebacken**",
-            "пекти *(без зміни голосного)*"
-          ],
-          [
-            "haben → **hat gehabt**",
-            "мати *(змішана форма)*"
+            "спати *(без зміни голосної)*"
           ]
         ]
       },
@@ -793,7 +729,7 @@
       },
       "swissNote": {
         "title": "Швейцарське оформлення листа і шкільні терміни",
-        "text": "• **Пунктуація**: після звертання (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) у Швейцарії кому не ставлять і починають наступний абзац із великої літери; після `Freundliche Grüsse` (через `ss`) немає ні коми, ні `!`.\n• **Шкільні слова**: `die Primarschule` (початкова школа), `die Sekundarschule` (середній ступінь після початкової), `die Schulreise` (шкільна екскурсія), `das Zugbillett` (квиток на поїзд), ціни з крапкою (`Fr. 8.60`)."
+        "text": "• **Пунктуація**: після звертання (*Liebe Eltern der Klasse 4a*, *Liebe Frau Koch*) у Швейцарії кому не ставлять і починають наступний абзац із великої літери; після `Freundliche Grüsse` немає ні коми, ні `!`.\n• **Шкільні слова**: `die Primarschule` (початкова школа), `die Sekundarschule` (середній ступінь після початкової), `die Schulreise` (шкільна екскурсія), `das Zugbillett` (квиток на поїзд), ціни з крапкою (`Fr. 8.60`)."
       },
       "examples": [
         {
@@ -877,10 +813,10 @@
       "variant": "tip",
       "badge": "Підсумок · Чек-лист",
       "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка перевірка п'яти місць, де найчастіше втрачають точність.\n\n## На що дивитися\n• **Закінчення können і wollen в ich та er/es/sie**\n  у `ich` і `er/es/sie` немає закінчення і змінюється голосний: *ich / er kann*, *ich / er will* (а у `wir / sie`: *können, wollen*)\n• **Дієслівна рамка (Satzklammer)**\n  модальне або допоміжне дієслово стоїть на 2-му місці, а `Infinitiv` або `Partizip II` строго в кінці (*Wir wollen Velo fahren*, *Ich habe viel gelernt*)\n• **Вибір haben чи sein у Perfekt**\n  рух із точки А в точку Б бере `sein` (*bin gegangen, ist gefahren, seid gekommen, sind gewandert*), інші дії беруть `haben` (*habe gegessen, hat geschrieben*)\n• **Особливі форми Partizip II**\n  `essen → gegessen`, `schreiben → geschrieben`, `sprechen → gesprochen`, `trinken → getrunken`, `treffen → getroffen`, `arbeiten → gearbeitet`, `fotografieren → fotografiert` (без `ge-`), `mitnehmen → mitgenommen` (`ge-` всередині)\n• **Відмова, дзвінок про хворобу і швейцарський лист**\n  м'яко `möchte`, твердо `wollen`; прощання по телефону — `Auf Wiederhören`; після звертання та `Freundliche Grüsse` у Швейцарії кому не ставлять",
+      "body": "П’ять частих помилок у темах уроку — звірся з таблицею перед фінальною перевіркою.",
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff` · завжди `ss` замість `ß` (`Fussball`, `Strasse`, `Freundliche Grüsse`)."
+        "text": "`Velo fahren`, `grillieren` · `die Primarschule`, `die Sekundarschule`, `die Schulreise`, `das Zugbillett` · `das Znüni / Zvieri`, `Chindsgi`, `Rüebli`, `Öpfel`, `Finkli` · `das E-Mail`, `tiptop`, `das Inserat`, `die Lektion`, `der Quartiertreff`."
       },
       "examples": [
         {
@@ -891,11 +827,40 @@
           "de": "Am Sonntag habe ich lange geschlafen und am Nachmittag bin ich zu Fred gefahren.",
           "ru": "У неділю я довго спав, а після обіду поїхав до Фреда."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Часті помилки та правильні форми",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "*Ich **könne** / Er **willt***",
+            "**Ich kann** / **Er will** *(без закінчення в `ich` і `er/es/sie`)*"
+          ],
+          [
+            "*Wir wollen **fahren** Velo*",
+            "Wir wollen Velo **fahren** *(`Infinitiv` у кінці рамки)*"
+          ],
+          [
+            "*Ich **habe** nach Bern gefahren*",
+            "Ich **bin** nach Bern **gefahren** *(рух → `sein`)*"
+          ],
+          [
+            "*geessen / gefotografiert / gemitgenommen*",
+            "**gegessen** / **fotografiert** / **mitgenommen**"
+          ],
+          [
+            "*Liebe Frau Koch, … Freundliche Grüsse!*",
+            "**Liebe Frau Koch** … **Freundliche Grüsse** *(без ком і `!`)*"
+          ]
+        ]
+      }
     }
   ],
   "cheatsheet": {
-    "title": "10 головних конструкцій Лекції 7",
+    "title": "10 головних фраз уроку",
     "intro": "Опорні фрази з усіх тем уроку.",
     "items": [
       {
@@ -1492,16 +1457,15 @@
       "stepId": "step-5",
       "topic": "Урок 5 · Швейцарський шкільний лист",
       "type": "choice",
-      "promptRu": "Як оформлюється звертання і підпис у листі швейцарської школи?",
+      "promptRu": "Як оформлюють звертання та підпис у листі швейцарської школи?",
       "options": [
         "Liebe Eltern der Klasse 4a (без коми) … Freundliche Grüsse (без коми й «!»)",
-        "Liebe Eltern der Klasse 4a, … Freundliche Grüße!",
+        "Liebe Eltern der Klasse 4a, … Freundliche Grüsse!",
         "Lieber Eltern der Klasse 4a, … Freundliche Grüsse,",
-        "Liebe Eltern der Klasse 4a! … Freundliche Grüße,"
+        "Liebe Eltern der Klasse 4a! … Freundliche Grüsse."
       ],
       "correctIndex": 0,
-      "explanationRu": "За швейцарською нормою після звертання кому не ставлять, `Grüsse` пишуть через `ss`, а після підпису розділових знаків немає.",
-      "allowEszettInDistractors": true
+      "explanationRu": "За швейцарською нормою після звертання кому не ставлять, наступний абзац починають із великої літери, а після `Freundliche Grüsse` розділових знаків немає."
     },
     {
       "id": "l07-s5-02",
@@ -1605,18 +1569,17 @@
     {
       "id": "l07-s6-02",
       "stepId": "step-6",
-      "topic": "Підсумок · Орфографія CH",
+      "topic": "Підсумок · Perfekt (haben / sein)",
       "type": "choice",
-      "promptRu": "Який запис повністю відповідає швейцарському стандарту?",
+      "promptRu": "Обери фразу без помилок у Perfekt і порядку слів:",
       "options": [
-        "Wir spielen Fussball auf der Strasse. Freundliche Grüsse",
-        "Wir spielen Fußball auf der Straße. Freundliche Grüße",
-        "Wir spielen Fussball auf der Straße. Freundliche Grüsse",
-        "Wir spielen Fußball auf der Strasse. Freundliche Grüße"
+        "Am Sonntag sind wir im Wallis gewandert und haben gut gegessen.",
+        "Am Sonntag haben wir im Wallis gewandert und sind gut gegessen.",
+        "Am Sonntag sind wir im Wallis gewandert und haben gut geessen.",
+        "Am Sonntag wir sind im Wallis gewandert und haben gut gegessen."
       ],
       "correctIndex": 0,
-      "explanationRu": "У Швейцарії літеру `ß` не вживають: завжди пишуть `ss` (**Fussball**, **Strasse**, **Grüsse**).",
-      "allowEszettInDistractors": true
+      "explanationRu": "Рух `wandern` бере `sein` (`sind … gewandert`), `essen` бере `haben` і форму `gegessen`, а після часу `Am Sonntag` дієслово стоїть на 2-му місці."
     },
     {
       "id": "l07-s6-03",
@@ -3795,6 +3758,104 @@
       "translationRu": "повідомити про хворобу, взяти лікарняний",
       "exampleDe": "Brigitte muss sich heute im Büro krankmelden.",
       "exampleRu": "Брігітті потрібно сьогодні повідомити в офісі про хворобу."
+    },
+    {
+      "id": "l07-schon-einmal",
+      "section": "D",
+      "article": null,
+      "word": "schon einmal",
+      "partOfSpeech": "phrase",
+      "translationRu": "коли-небудь уже",
+      "exampleDe": "Bist du schon einmal 100 Kilometer Velo gefahren?",
+      "exampleRu": "Ти коли-небудь проїжджав 100 кілометрів на велосипеді?"
+    },
+    {
+      "id": "l07-auf-keinen-fall",
+      "section": "Foto",
+      "article": null,
+      "word": "auf keinen Fall",
+      "wordNote": "антонім: auf jeden Fall",
+      "partOfSpeech": "phrase",
+      "translationRu": "у жодному разі",
+      "exampleDe": "Ich will auf keinen Fall zu spät kommen.",
+      "exampleRu": "Я в жодному разі не хочу запізнитися."
+    },
+    {
+      "id": "l07-zmorge",
+      "section": "E",
+      "article": "das",
+      "word": "Zmorge",
+      "wordNote": "діалект · Frühstück",
+      "partOfSpeech": "noun",
+      "translationRu": "сніданок",
+      "exampleDe": "Zum Zmorge esse ich gern ein Gipfeli.",
+      "exampleRu": "На сніданок я люблю з’їсти круасан."
+    },
+    {
+      "id": "l07-zmittag",
+      "section": "E",
+      "article": "das",
+      "word": "Zmittag",
+      "wordNote": "діалект · Mittagessen",
+      "partOfSpeech": "noun",
+      "translationRu": "обід",
+      "exampleDe": "Was gibt es heute zum Zmittag?",
+      "exampleRu": "Що сьогодні на обід?"
+    },
+    {
+      "id": "l07-znacht",
+      "section": "E",
+      "article": "das",
+      "word": "Znacht",
+      "wordNote": "діалект · Abendessen",
+      "partOfSpeech": "noun",
+      "translationRu": "вечеря",
+      "exampleDe": "Um sieben Uhr essen wir zusammen Znacht.",
+      "exampleRu": "О сьомій годині ми разом вечеряємо."
+    },
+    {
+      "id": "l07-oepfel",
+      "section": "E",
+      "article": "der",
+      "word": "Öpfel",
+      "wordNote": "- · діалект · Apfel",
+      "partOfSpeech": "noun",
+      "translationRu": "яблуко",
+      "exampleDe": "Lili nimmt einen Öpfel als Znüni mit.",
+      "exampleRu": "Лілі бере із собою яблуко на ранковий перекус."
+    },
+    {
+      "id": "l07-finkli",
+      "section": "E",
+      "article": "die",
+      "word": "Finkli",
+      "wordNote": "Pl. · діалект · Hausschuhe",
+      "partOfSpeech": "noun",
+      "translationRu": "капці, змінне взуття",
+      "exampleDe": "Im Chindsgi ziehen die Kinder ihre Finkli an.",
+      "exampleRu": "У дитсадку діти взувають змінні капці."
+    },
+    {
+      "id": "l07-meitli",
+      "section": "E",
+      "article": "das",
+      "word": "Meitli",
+      "wordNote": "- · діалект · Mädchen",
+      "partOfSpeech": "noun",
+      "translationRu": "дівчинка",
+      "exampleDe": "Das Meitli spielt sehr gut Fussball.",
+      "exampleRu": "Ця дівчинка дуже добре грає у футбол."
+    },
+    {
+      "id": "l07-bueb",
+      "section": "E",
+      "article": "der",
+      "word": "Bueb",
+      "wordNote": "Pl. die Buebe · діалект · Junge",
+      "partOfSpeech": "noun",
+      "translationRu": "хлопчик",
+      "exampleDe": "Die Buebe gehen heute auf eine Schulreise.",
+      "exampleRu": "Хлопчики сьогодні їдуть на шкільну екскурсію."
     }
   ]
 }

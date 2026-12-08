@@ -4,45 +4,35 @@
     {
       "id": "ins-03-1a",
       "variant": "rule",
-      "badge": "Alimentos y lista de la compra",
-      "title": "Alimentos básicos y verbos para ir de compras",
-      "body": "En la tienda y en la cocina aparecen continuamente cuatro verbos: `haben` (tener), `brauchen` (necesitar), `kaufen` (comprar) y `helfen` (ayudar). Las sustancias y bebidas como `Milch`, `Zucker`, `Salz` y `Mehl` no se cuentan por unidades, así que en la lista de la compra y en preguntas van **sin artículo** (artículo cero).\n\n## Frases esenciales antes de hacer la compra\n• **Lo que ya hay en casa** — *Wir haben Milch, Butter, Zucker und Mehl.* (Tenemos leche, mantequilla, azúcar y harina.)\n• **Lo que falta comprar** — *Sie brauchen Eier. · Kaufst du bitte Brot?* (Necesitan huevos. · ¿Compras pan, por favor?)\n• **Hambre y sed** — *Ich habe Hunger.* (Tengo hambre.) · *Ich habe Durst.* (Tengo sed.)\n• **Ofrecer ayuda** — *Kann ich dir helfen?* (¿Te puedo ayudar?) · *Kann ich Ihnen helfen?* (¿Le puedo ayudar?)",
-      "table": {
-        "caption": "Alimentos y bebidas básicos",
-        "headers": [
-          "Alemán",
-          "Traducción y número"
-        ],
-        "rows": [
-          [
-            "**die Milch · die Butter**\n**das Mehl · der Zucker**",
-            "leche · mantequilla\nharina · azúcar (solo sing.)"
-          ],
-          [
-            "**das Salz · der Reis**\n**der Käse · das Fleisch**",
-            "sal · arroz\nqueso · carne (solo sing.)"
-          ],
-          [
-            "**die Schokolade · das Bier**\n**das Mineralwasser**",
-            "chocolate · cerveza\nagua mineral (solo sing.)"
-          ],
-          [
-            "**das Brot, -e · der Fisch, -e**\n**der Wein, -e · der Tee, -s**",
-            "pan · pescado\nvino · té (tienen plural)"
-          ],
-          [
-            "**das Ei, -er · die Banane, -n**\n**die Crêpe, -s**",
-            "huevo · plátano\ncrepe (se cuentan por unidades)"
+      "badge": "Alimentos y lista de compra",
+      "title": "Alimentos básicos y verbos para comprar",
+      "body": "En la tienda y en la cocina se usan constantemente cuatro verbos: `haben` (tener), `brauchen` (necesitar), `kaufen` (comprar) y `helfen` (ayudar).\n\n## Frases clave antes de ir a comprar\n• **Qué hay y qué comprar** — *Wir haben Milch und Butter. Sie brauchen Eier. Kaufst du bitte Brot?*\n• **Hambre y sed** — *Ich habe Hunger.* (Tengo hambre.) · *Ich habe Durst.* (Tengo sed.)\n• **Ofrecer ayuda** — *Kann ich dir helfen?* (tú) · *Kann ich Ihnen helfen?* (usted)",
+      "cards": [
+        {
+          "title": "No se cuentan por unidades (sin artículo en listas)",
+          "badge": "solo singular (Sg.)",
+          "lines": [
+            "**die Milch** (leche) · **die Butter** (mantequilla) · **das Mehl** (harina) · **der Zucker** (azúcar)",
+            "**das Salz** (sal) · **der Reis** (arroz) · **der Käse** (queso) · **das Fleisch** (carne)",
+            "**die Schokolade** (chocolate) · **das Bier** (cerveza) · **das Mineralwasser** (agua mineral)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Se cuentan por unidades o piezas",
+          "badge": "tienen plural",
+          "lines": [
+            "**das Ei** (huevo) · **die Banane** (plátano) · **die Crêpe** (crep)",
+            "**das Brot** (pan) · **der Fisch** (pescado) · **der Wein** (vino) · **der Tee** (té)"
+          ]
+        }
+      ],
       "tip": {
-        "title": "Alimentos con la marca Sg.",
-        "text": "Las palabras marcadas con `Sg.` (`Singular`) designan productos que no se cuentan por unidades: `Milch`, `Butter`, `Mehl`, `Zucker`, `Salz`, `Reis`, `Käse`, `Fleisch`, `Schokolade`. En la lista de la compra (`der Einkaufszettel`) y en preguntas van sin artículo: *Haben wir Zucker? · Brauchst du Reis?*"
+        "title": "Alimentos con marca Sg.",
+        "text": "Las palabras marcadas `Sg.` (`Singular`) no se cuentan por piezas. En la lista de la compra (`der Einkaufszettel`) y en preguntas van sin artículo: *Haben wir Zucker? · Brauchst du Reis?*"
       },
       "swissNote": {
         "title": "Dulces y notas en Suiza",
-        "text": "• **das Schokolade-Ei** y **Schokolade-Crêpes** — en Suiza, en las palabras compuestas con `Schokolade` no se suele añadir `-n-` de enlace *(en Alemania es más habitual Schokoladenei)*.\n• En una nota casera con la lista de la compra en Suiza es muy natural escribir **Hoi** en lugar de *Hallo*: *Hoi Daniel, kauf bitte Milch, Reis und Zucker.*"
+        "text": "• **das Schokolade-Ei** y **Schokolade-Crêpes** — en Suiza los compuestos con `Schokolade` suelen formarse sin `-n-` de enlace.\n• En una nota de compra en casa es natural saludar con **Hoi**: *Hoi Daniel, kauf bitte Milch, Reis und Zucker.*"
       },
       "examples": [
         {
@@ -63,25 +53,37 @@
       "id": "ins-03-1b",
       "variant": "rule",
       "badge": "Preguntas · Ja-/Nein-Frage",
-      "title": "Preguntas de sí / no en la tienda y respuestas corteses",
-      "body": "En una afirmación (*Aussage*) y en una pregunta con partícula interrogativa (*W-Frage*, como `Was?` o `Wo?`) el verbo ocupa la 2.ª posición. Si no hay palabra interrogativa y se espera un «sí» o un «no», es una *Ja-/Nein-Frage*: el verbo pasa a la **1.ª posición** y el sujeto va justo detrás.",
+      "title": "Preguntas de «sí / no» en la tienda y respuestas corteses",
+      "body": "En afirmaciones (*Aussage*) y preguntas con palabra W (*W-Frage*) el verbo va en 2.ª posición. Sin palabra interrogativa (*Ja-/Nein-Frage*) el verbo pasa al **1.er lugar**.",
+      "table": {
+        "caption": "Posición del verbo en tres tipos de frases",
+        "headers": [
+          "Tipo de frase",
+          "Ejemplo y traducción"
+        ],
+        "rows": [
+          [
+            "Afirmación *(verbo 2.º)*",
+            "Wir **haben** Zucker. *(Tenemos azúcar.)*"
+          ],
+          [
+            "Pregunta «sí / no» *(verbo 1.º)*",
+            "**Haben** wir Zucker? *(¿Tenemos azúcar?)*\n**Brauchen** Sie Salz? *(¿Necesita sal?)*"
+          ],
+          [
+            "W-Frage *(W + verbo 2.º)*",
+            "Was **brauchen** Sie? — Eier. *(¿Qué necesita? — Huevos.)*"
+          ]
+        ]
+      },
       "cards": [
         {
-          "title": "Dos tipos de preguntas",
-          "badge": "Posición del verbo",
-          "lines": [
-            "**W-Frage** (verbo en 2.ª posición): *Was **brauchen** Sie?* — Eier.\n¿Qué necesita usted? — Huevos.",
-            "**Ja-/Nein-Frage** (verbo en 1.ª posición): ***Brauchen** Sie Salz?* — Ja. / Nein.\n¿Necesita usted sal? — Sí. / No.",
-            "Cambio desde la afirmación: *Wir **haben** Zucker.* → ***Haben** wir Zucker?*\nTenemos azúcar. → ¿Tenemos azúcar?"
-          ]
-        },
-        {
-          "title": "Respuestas amables en la tienda",
+          "title": "Respuestas corteses en la tienda",
           "badge": "Reacciones",
           "lines": [
-            "**Ja, natürlich. Hier, bitte.**\nSí, por supuesto. Aquí tiene.",
+            "**Ja, natürlich. Hier, bitte.**\nSí, claro. Aquí tiene, por favor.",
             "**Nein, tut mir leid.**\nNo, lo siento.",
-            "**Ja, gern.** / **Nein, danke.**\nSí, encantado/a. / No, gracias."
+            "**Ja, gern.** / **Nein, danke.**\nSí, con gusto. / No, gracias."
           ]
         }
       ],
@@ -136,8 +138,8 @@
         ]
       },
       "swissNote": {
-        "title": "Bollería y yogur en Suiza",
-        "text": "• En Suiza el panecillo normal se llama **das Brötli** y el cruasán **das Gipfeli** *(en Alemania — Brötchen y Hörnchen; en Austria — Semmel y Kipferl)*.\n• La palabra **das Joghurt** en Suiza es neutra: *ein Joghurt*, *kein Joghurt* *(en Alemania suele ser der Joghurt)*."
+        "title": "Panadería y yogur en Suiza",
+        "text": "• El panecillo común en Suiza se llama **das Brötli**, y el cruasán — **das Gipfeli**.\n• En Suiza **das Joghurt** es neutro: *ein Joghurt*, *kein Joghurt*."
       },
       "examples": [
         {
@@ -154,26 +156,33 @@
       "id": "ins-03-2b",
       "variant": "rule",
       "badge": "Negación · kein vs nicht",
-      "title": "Cuándo usar kein y cuándo nicht (y qué pasa con Milch / Brot)",
-      "body": "Duda típica al empezar: ¿por qué unas frases llevan `kein` y otras `nicht`? La regla es directa: depende de **qué palabra** estás negando.",
-      "cards": [
-        {
-          "title": "kein / keine — niega un sustantivo",
-          "badge": "ein o sin artículo",
-          "lines": [
-            "Objetos contables con `ein / eine`: *Das ist **kein** Apfel. · Das ist **keine** Birne.*\nEsto no es una manzana. · Esto no es una pera.",
-            "Productos incontables (`Milch`, `Brot`, `Zucker`, `Schokolade`): al afirmar van sin artículo (*Das ist Schokolade*), pero al negar llevan obligatoriamente `kein / keine` según su género:\n*Das ist **keine** Schokolade* (`die`) · *Das ist **kein** Brot* (`das`) · *Das ist **kein** Zucker* (`der`)."
+      "title": "Cuándo usar kein y cuándo nicht (y cómo negar Milch / Brot)",
+      "body": "La elección entre `kein` y `nicht` depende solo de **qué** estás negando en la oración.",
+      "table": {
+        "caption": "kein / keine frente a nicht",
+        "headers": [
+          "Qué negamos",
+          "Con qué se niega",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "Objeto con `ein / eine`",
+            "**kein / keine**",
+            "*Das ist **kein** Apfel.* (No es una manzana.)\n*Das ist **keine** Birne.* (No es una pera.)"
+          ],
+          [
+            "Alimento sin artículo (`Milch`, `Brot`, `Zucker`)",
+            "**kein / keine** *(según género)*",
+            "*Das ist **keine** Schokolade* (`die`)\n*Das ist **kein** Brot* (`das`) · ***kein** Zucker* (`der`)"
+          ],
+          [
+            "Verbo, lugar, nombre o palabra con `der / mein`",
+            "**nicht**",
+            "*Ich wohne **nicht** in Bern.*\n*Das ist **nicht** mein Bruder.*"
           ]
-        },
-        {
-          "title": "nicht — niega todo lo demás",
-          "badge": "verbo, nombre, der / mein",
-          "lines": [
-            "Verbos, lugares, adjetivos: *Ich wohne **nicht** in Bern.* (No vivo en Berna.) · *Nicht so gut.* (No muy bien.)",
-            "Sustantivos con artículo determinado o posesivo (`der / die / das`, `mein`): *Tim ist **nicht** der Deutschlehrer.* (Tim no es el profesor de alemán.) · *Das ist **nicht** mein Bruder.* (Ese no es mi hermano.)"
-          ]
-        }
-      ],
+        ]
+      },
       "examples": [
         {
           "de": "Das ist doch kein Ei! Das ist Schokolade. — Nein, das ist keine Schokolade. Das ist ein Schokolade-Ei.",
@@ -246,7 +255,7 @@
         "rows": [
           [
             "**-(e)n**",
-            "eine Banane → **Bananen** *(plátanos)*\neine Orange → **Orangen** *(naranjas)*\neine Tomate → **Tomaten** *(tomates)*\neine Birne → **Birnen** *(peras)*\neine Kartoffel → **Kartoffeln** *(patatas)*\neine Zwiebel → **Zwiebeln** *(cebollas)*"
+            "eine Banane → **Bananen** *(plátanos)*\neine Tomate → **Tomaten** *(tomates)*\neine Birne → **Birnen** *(peras)*\neine Kartoffel → **Kartoffeln** *(patatas)*"
           ],
           [
             "**- / ¨-**\n*(sin terminación)*",
@@ -367,15 +376,10 @@
           "badge": "unidades + und + decenas",
           "lines": [
             "`21` = **ein**undzwanzig *(el 1 pierde la `-s`: no einsundzwanzig)*",
-            "`35` = **fünfunddreissig** · `48` = **achtundvierzig** · `79` = **neunundsiebzig**",
-            "Distingue bien de oído: `16` = **sechzehn** (acaba en `-zehn`) vs `60` = **sechzig** (acaba en `-zig`); `17` = **siebzehn** vs `70` = **siebzig**."
+            "`35` = **fünfunddreissig** · `48` = **achtundvierzig** · `79` = **neunundsiebzig**"
           ]
         }
       ],
-      "swissNote": {
-        "title": "Ortografía de dreissig en Suiza",
-        "text": "El número **dreissig** (30) y todos sus compuestos (`einunddreissig`, `fünfunddreissig`) se escriben en Suiza siempre con `ss` (no se usa `ß`)."
-      },
       "examples": [
         {
           "de": "Einundzwanzig, fünfunddreissig, achtundvierzig, siebenundneunzig.",
@@ -385,7 +389,11 @@
           "de": "Sechzehn und sechzig, siebzehn und siebzig.",
           "ru": "Dieciséis y sesenta, diecisiete y setenta."
         }
-      ]
+      ],
+      "tip": {
+        "title": "No confundir al oído 16 / 60 y 17 / 70",
+        "text": "Fíjate en las terminaciones `-zehn` (13–19) y `-zig` (20–90): `16` = **sechzehn** vs `60` = **sechzig**; `17` = **siebzehn** vs `70` = **siebzig**."
+      }
     },
     {
       "id": "ins-03-4b",
@@ -497,8 +505,8 @@
         "text": "• **ein Pfund** en los países germanohablantes equivale exactamente a **500 g** (medio kilo).\n• Las medidas masculinas y neutras (`Gramm`, `Kilo`, `Pfund`, `Liter`, `Becher`) no cambian detrás de un número: *200 Gramm Käse*, *zwei Kilo Kartoffeln*, *zwei Liter Milch*, *zwei Becher Joghurt*.\n• Los envases femeninos (`Flasche`, `Dose`, `Packung`) sí pasan a plural: *zwei Flaschen Mineralwasser*, *zwei Dosen Tomaten*, *drei Packungen Tee*."
       },
       "swissNote": {
-        "title": "La nata en Suiza",
-        "text": "En Suiza la nata líquida se llama siempre **der Rahm** (*ein Becher Rahm*), y la nata agria **der Sauerrahm**. En Alemania se dice *die Sahne* y en Austria *der Schlagobers*."
+        "title": "Nata y crema agria en Suiza",
+        "text": "En Suiza la nata se llama **der Rahm** (*ein Becher Rahm*) y la crema agria — **der Sauerrahm**."
       },
       "examples": [
         {
@@ -567,7 +575,7 @@
       ],
       "tip": {
         "title": "Ojo: er / sie möchte va sin -t",
-        "text": "A diferencia de los verbos regulares (`er kauft`, `sie braucht`), `möchte` **no** lleva `-t` en 3.ª persona: *Mein Sohn **möchte** Bananen-Crêpes*, *Meine Tochter **möchte** Crêpes mit Zucker*. La `-t` solo aparece con `ihr` (vosotros): ***Möchtet** ihr Crêpes?*"
+        "text": "A diferencia de los verbos regulares (`er kauft`, `sie braucht`), `möchte` en 3.ª persona **no** lleva `-t`: *Mein Sohn **möchte** Bananen-Crêpes*, *Meine Tochter **möchte** Crêpes mit Zucker*. La `-t` solo aparece con `ihr`: **Möchtet** *ihr Crêpes?*"
       },
       "examples": [
         {
@@ -608,8 +616,8 @@
         }
       ],
       "swissNote": {
-        "title": "Secciones y repostería en Suiza",
-        "text": "• **im Offenverkauf** — mostrador de venta al peso en el supermercado (carne, queso o embutido frescos; también en la carnicería, *in der Metzgerei*).\n• **im Früchte- und Gemüseladen** — frutería y verdulería: en Suiza se dice habitualmente **Früchte** *(en Alemania — Obst)*.\n• En una panadería suiza (*in der Bäckerei*), junto a los **Brötli** y **Gipfeli**, se vende **die Apfelwähe** (tarta fina abierta de manzana), y en el quiosco **die Glace** (helado)."
+        "title": "Secciones y panadería en Suiza",
+        "text": "• **im Offenverkauf** — mostrador de venta al peso en el supermercado *(también en la carnicería — in der Metzgerei)*.\n• **im Früchte- und Gemüseladen** — frutería y verdulería (*die Früchte* — frutas).\n• En la panadería suiza (*in der Bäckerei*), junto a **Brötli** y **Gipfeli**, se vende **die Apfelwähe** (tarta fina de manzana), y en el quiosco — **die Glace** (helado)."
       },
       "examples": [
         {
@@ -670,12 +678,41 @@
     {
       "id": "ins-03-6a",
       "variant": "tip",
-      "badge": "Resumen · Lista de control",
-      "title": "Cinco errores frecuentes antes de practicar",
-      "body": "Repaso rápido de las cinco reglas donde más se suele fallar al hablar de compras.\n\n## En qué fijarse\n• **Ja-/Nein-Frage frente a W-Frage**\n  sin palabra interrogativa el verbo va en 1.ª posición (*Brauchen wir Orangen? · Kaufst du bitte Brot?*); con palabra W, en 2.ª (*Was brauchen wir? · Was möchten Sie?*)\n• **ein / kein en singular y en plural**\n  en singular `ein / kein` para `der / das` y `eine / keine` para `die` (*ein Brötchen*, *keine Birne*, *keine Schokolade*); en plural no se pone `ein` y la negación es siempre `keine` (*Das sind Äpfel. / Ich habe keine Äpfel.*)\n• **Formas del verbo möchte**\n  `ich möchte` y `er / sie möchte` son iguales (sin `-t`), `du möchtest`, `ihr möchtet`, `wir / Sie möchten`\n• **kostet frente a kosten**\n  una unidad o medida en singular → `kostet` (*ein Pfund Brot*, *eine Flasche Saft*); varias unidades o `100 Gramm` → `kosten` (*100 Gramm Speck*, *sechs Eier*)\n• **Números 30, 60, 70 y peso**\n  `dreissig` (con `ss`), `sechzig`, `siebzig`; dos cifras empezando por las unidades (`25` = `fünfundzwanzig`); `ein Pfund` = `500 g`",
+      "badge": "Resumen · Revisión",
+      "title": "Cinco errores frecuentes antes del test",
+      "body": "Repaso rápido de las cinco reglas donde más se suele dudar al comprar.",
+      "table": {
+        "caption": "Error frecuente y forma correcta",
+        "headers": [
+          "Evitar",
+          "Correcto"
+        ],
+        "rows": [
+          [
+            "Wir brauchen Orangen?",
+            "**Brauchen wir Orangen?**\n*En preguntas «sí / no» el verbo va 1.º; en W-Fragen, 2.º*"
+          ],
+          [
+            "Das sind ein Äpfel / kein Äpfel",
+            "**Das sind Äpfel / keine Äpfel.**\n*En plural `ein` desaparece y la negación es siempre `keine`*"
+          ],
+          [
+            "Mein Sohn möchtet Crêpes",
+            "**Mein Sohn möchte Crêpes.**\n*`ich möchte` y `er / sie möchte` coinciden (sin `-t`)*"
+          ],
+          [
+            "Was kostet 100 Gramm Käse?",
+            "**Was kosten 100 Gramm Käse?**\n*Una unidad (`ein Pfund`, `eine Flasche`) → `kostet`; varias (`100 Gramm`, `sechs Eier`) → `kosten`*"
+          ],
+          [
+            "sechszig / siebenzig / zwanzigundfünf",
+            "**sechzig**, **siebzig**, **fünfundzwanzig** *(de atrás hacia delante; `ein Pfund` = 500 g)*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Marcadores suizos de la lección",
-        "text": "`Fr. 2.50` (`Franken` y `Rappen`) · `dreissig` y `heisst` (siempre `ss`) · `der Rahm` · `das Brötli` · `das Gipfeli` · `das Joghurt` · `die Glace` · `die Apfelwähe` · `das Schokolade-Ei` · `im Offenverkauf` · `Früchteladen` · `die Aktion`"
+        "text": "`Fr. 2.50` (`Franken` y `Rappen`) · `der Rahm` · `das Brötli` · `das Gipfeli` · `das Joghurt` · `die Glace` · `die Apfelwähe` · `das Schokolade-Ei` · `im Offenverkauf` · `Früchteladen` · `die Aktion`."
       },
       "examples": [
         {
@@ -1403,18 +1440,17 @@
     {
       "id": "l03-s6-02",
       "stepId": "step-6",
-      "topic": "Resumen · Ortografía CH",
+      "topic": "Resumen · Verbo möchte",
       "type": "choice",
-      "promptRu": "¿Qué opción sigue correctamente el estándar suizo?",
+      "promptRu": "¿Qué frase de pedido está construida correctamente?",
       "options": [
-        "Wie heißt das auf Deutsch? — Es kostet dreißig Rappen.",
-        "Wie heisst das auf Deutsch? — Es kostet dreissig Rappen.",
-        "Wie heisst das auf Deutsch? — Es kostet dreißig Rappen.",
-        "Wie heißt das auf Deutsch? — Es kostet dreissig Rappen."
+        "Mein Sohn möchtet Bananen-Crêpes.",
+        "Mein Sohn möchte Bananen-Crêpes.",
+        "Mein Sohn möchten Bananen-Crêpes.",
+        "Mein Sohn möchtest Bananen-Crêpes."
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza siempre se escribe `ss` en lugar de `ß`: **heisst** y **dreissig**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "Con `möchte`, las formas de `ich` y `er / sie` son idénticas (sin `-t`): **Mein Sohn möchte Bananen-Crêpes.**"
     },
     {
       "id": "l03-s6-03",
@@ -2137,7 +2173,7 @@
         "Tarta de manzana"
       ],
       "correctIndex": 0,
-      "explanationRu": "**der Rahm** es la palabra suiza para la nata (en Alemania se dice `die Sahne` y en Austria `der Schlagobers`)."
+      "explanationRu": "**der Rahm** es la palabra suiza para nata (*ein Becher Rahm* — un vasito de nata)."
     },
     {
       "id": "l03-p-31",
@@ -2259,11 +2295,11 @@
       "pairs": [
         {
           "left": "das Brötli",
-          "right": "panecillo (en Alemania — Brötchen)"
+          "right": "panecillo"
         },
         {
           "left": "das Gipfeli",
-          "right": "cruasán (en Alemania — Hörnchen)"
+          "right": "cruasán"
         },
         {
           "left": "die Glace",
@@ -2271,7 +2307,7 @@
         },
         {
           "left": "die Apfelwähe",
-          "right": "tarta abierta de manzana"
+          "right": "tarta fina de manzana"
         }
       ],
       "explanationRu": "Cuatro palabras suizas muy frecuentes en panaderías y quioscos: `Brötli`, `Gipfeli`, `Glace`, `Apfelwähe`."
@@ -3561,6 +3597,169 @@
       "translationRu": "consumir preferentemente antes del",
       "exampleDe": "Bio-Joghurt: mindestens haltbar bis 31.12.",
       "exampleRu": "Yogur ecológico: consumir preferentemente antes del 31.12."
+    },
+    {
+      "id": "l03-dreissig",
+      "section": "D",
+      "article": null,
+      "word": "dreissig",
+      "partOfSpeech": "phrase",
+      "translationRu": "treinta (30)",
+      "exampleDe": "Das kostet dreissig Rappen.",
+      "exampleRu": "Cuesta treinta céntimos."
+    },
+    {
+      "id": "l03-vierzig",
+      "section": "D",
+      "article": null,
+      "word": "vierzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "cuarenta (40)",
+      "exampleDe": "Ein Pfund Brot kostet drei Franken vierzig.",
+      "exampleRu": "Medio kilo de pan cuesta tres francos cuarenta."
+    },
+    {
+      "id": "l03-fuenfzig",
+      "section": "D",
+      "article": null,
+      "word": "fünfzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "cincuenta (50)",
+      "exampleDe": "Fünfzig Rappen, bitte.",
+      "exampleRu": "Cincuenta céntimos, por favor."
+    },
+    {
+      "id": "l03-sechzig",
+      "section": "D",
+      "article": null,
+      "word": "sechzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "sesenta (60)",
+      "exampleDe": "Apfelschorle hat sechzig Prozent Apfelsaft.",
+      "exampleRu": "La Apfelschorle tiene sesenta por ciento de zumo de manzana."
+    },
+    {
+      "id": "l03-siebzig",
+      "section": "D",
+      "article": null,
+      "word": "siebzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "setenta (70)",
+      "exampleDe": "Ein Brötli kostet siebzig Rappen.",
+      "exampleRu": "Un panecillo cuesta setenta céntimos."
+    },
+    {
+      "id": "l03-achtzig",
+      "section": "D",
+      "article": null,
+      "word": "achtzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "ochenta (80)",
+      "exampleDe": "Achtzig Rappen, bitte.",
+      "exampleRu": "Ochenta céntimos, por favor."
+    },
+    {
+      "id": "l03-neunzig",
+      "section": "D",
+      "article": null,
+      "word": "neunzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "noventa (90)",
+      "exampleDe": "Das kostet acht Franken neunzig.",
+      "exampleRu": "Cuesta ocho francos noventa."
+    },
+    {
+      "id": "l03-hundert",
+      "section": "D",
+      "article": null,
+      "word": "hundert",
+      "partOfSpeech": "phrase",
+      "translationRu": "cien (100)",
+      "exampleDe": "Hundert Rappen sind ein Franken.",
+      "exampleRu": "Cien céntimos son un franco."
+    },
+    {
+      "id": "l03-haette-gern",
+      "section": "E",
+      "article": null,
+      "word": "Ich hätte gern",
+      "partOfSpeech": "phrase",
+      "translationRu": "quisiera, me gustaría (cortés)",
+      "exampleDe": "Ich hätte gern 200 Gramm Speck.",
+      "exampleRu": "Quisiera 200 gramos de beicon."
+    },
+    {
+      "id": "l03-sonst",
+      "section": "E",
+      "article": null,
+      "word": "sonst",
+      "partOfSpeech": "adv",
+      "translationRu": "más, por lo demás",
+      "exampleDe": "Möchten Sie sonst noch etwas?",
+      "exampleRu": "¿Desea algo más?"
+    },
+    {
+      "id": "l03-metzgerei",
+      "section": "E",
+      "article": "die",
+      "word": "Metzgerei",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "carnicería",
+      "exampleDe": "In der Metzgerei kaufe ich Hackfleisch.",
+      "exampleRu": "En la carnicería compro carne picada."
+    },
+    {
+      "id": "l03-salami",
+      "section": "D",
+      "article": "die",
+      "word": "Salami",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "salami",
+      "exampleDe": "100 Gramm Salami kosten Fr. 2.45.",
+      "exampleRu": "100 gramos de salami cuestan Fr. 2.45."
+    },
+    {
+      "id": "l03-fett",
+      "section": "E",
+      "article": "das",
+      "word": "Fett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "grasa (materia grasa)",
+      "exampleDe": "Das Joghurt hat 3,8 % Fett.",
+      "exampleRu": "El yogur tiene un 3,8 % de grasa."
+    },
+    {
+      "id": "l03-kuehl",
+      "section": "E",
+      "article": null,
+      "word": "kühl",
+      "partOfSpeech": "adj",
+      "translationRu": "fresco (en lugar fresco)",
+      "exampleDe": "Schokolade kühl und trocken lagern.",
+      "exampleRu": "Conservar el chocolate en un lugar fresco y seco."
+    },
+    {
+      "id": "l03-trocken",
+      "section": "E",
+      "article": null,
+      "word": "trocken",
+      "partOfSpeech": "adj",
+      "translationRu": "seco (en lugar seco)",
+      "exampleDe": "Bitte kühl und trocken lagern.",
+      "exampleRu": "Conservar en un lugar fresco y seco."
+    },
+    {
+      "id": "l03-dunkel",
+      "section": "E",
+      "article": null,
+      "word": "dunkel",
+      "partOfSpeech": "adj",
+      "translationRu": "oscuro (en lugar oscuro)",
+      "exampleDe": "Apfelsaft kühl und dunkel lagern.",
+      "exampleRu": "Conservar el zumo de manzana en un lugar fresco y oscuro."
     }
   ]
 }

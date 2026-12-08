@@ -6,71 +6,34 @@
       "variant": "rule",
       "badge": "Комнаты и квартира",
       "title": "Комнаты в квартире и сложные слова (Komposita)",
-      "body": "Названия комнат в немецком почти всегда складываются из двух слов — это сложные существительные (*Komposita*). Главное правило простое: род и множественное число всего слова всегда задаёт **последняя часть**.\n\n## Почему все комнаты на -zimmer среднего рода\nСлово `das Zimmer` (комната) — среднего рода, поэтому любое слово с ним в конце автоматически получает артикль `das`:\n• `wohnen` (жить) + `das Zimmer` → **das Wohnzimmer** (гостиная)\n• `schlafen` (спать) + `das Zimmer` → **das Schlafzimmer** (спальня)\n• `die Kinder` (дети) + `das Zimmer` → **das Kinderzimmer** (детская)\n• `die Arbeit` (работа) + `das Zimmer` → **das Arbeitszimmer** (рабочий кабинет)",
-      "table": {
-        "caption": "Комнаты и помещения квартиры",
-        "headers": [
-          "Слово и множественное",
-          "Перевод"
-        ],
-        "rows": [
-          [
-            "**die Wohnung, -en**",
-            "квартира"
-          ],
-          [
-            "**das Haus, ¨-er**",
-            "дом"
-          ],
-          [
-            "**das Zimmer, -**",
-            "комната"
-          ],
-          [
-            "**das Wohnzimmer, -**",
-            "гостиная"
-          ],
-          [
-            "**das Schlafzimmer, -**",
-            "спальня"
-          ],
-          [
-            "**das Kinderzimmer, -**",
-            "детская комната"
-          ],
-          [
-            "**das Arbeitszimmer, -**",
-            "рабочий кабинет"
-          ],
-          [
-            "**das Bad, ¨-er**\n*das Badezimmer, -*",
-            "ванная комната"
-          ],
-          [
-            "**die Küche, -n**",
-            "кухня"
-          ],
-          [
-            "**die Toilette, -n**",
-            "туалет"
-          ],
-          [
-            "**der Balkon, -e**",
-            "балкон"
-          ],
-          [
-            "**der Gang, ¨-e**",
-            "коридор, прихожая"
+      "body": "Названия комнат в немецком почти всегда складываются из двух слов — это сложные существительные (*Komposita*). Род и множественное число всего слова всегда задаёт **последняя часть**: раз `das Zimmer` среднего рода, то все комнаты на `-zimmer` тоже с `das`.",
+      "cards": [
+        {
+          "title": "Комнаты на -zimmer (всегда das)",
+          "badge": "Komposita",
+          "lines": [
+            "**das Zimmer, -** (комната) · **das Wohnzimmer, -** (гостиная)",
+            "**das Schlafzimmer, -** (спальня) · **das Kinderzimmer, -** (детская)",
+            "**das Arbeitszimmer, -** (кабинет) · **das Badezimmer, -** / **das Bad, ¨-er** (ванная)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Квартира, дом и другие помещения",
+          "badge": "der · das · die",
+          "lines": [
+            "**die Wohnung, -en** (квартира) · **das Haus, ¨-er** (дом)",
+            "**die Küche, -n** (кухня) · **die Toilette, -n** (туалет)",
+            "**der Balkon, -e** (балкон) · **der Gang, ¨-e** (коридор, прихожая)"
+          ]
+        }
+      ],
       "tip": {
         "title": "Ударение в сложных словах (Wortakzent)",
         "text": "Артикль берётся по последней части, а главное ударение (*Wortakzent*) всегда падает на **первую часть** сложного слова:\n• *das **Wohn**zimmer* (гостиная) · *das **Schlaf**zimmer* (спальня) · *das **Kin**derzimmer* (детская)\n• *der **Kü**chenschrank* (кухонный шкаф) · *der **Kühl**schrank* (холодильник)\n• *der O**ran**gensaft* (апельсиновый сок) · *die **Wein**flasche* (бутылка вина) · *das **But**terbrot* (бутерброд)"
       },
       "swissNote": {
         "title": "Коридор в Швейцарии — der Gang",
-        "text": "В Швейцарии коридор или прихожую в квартире называют **der Gang** (множественное `die Gänge`), тогда как в Германии чаще говорят *der Flur*."
+        "text": "В Швейцарии коридор или прихожую в квартире называют **der Gang** (множественное `die Gänge`)."
       },
       "examples": [
         {
@@ -138,26 +101,32 @@
       "variant": "rule",
       "badge": "Расположение · hier, dort",
       "title": "Где находится комната: Wo ist …?, hier, dort и ist / sind",
-      "body": "Чтобы показать квартиру гостю или спросить дорогу по дому, достаточно связки `Wo ist …?` / `Wo sind …?` и двух слов места: `hier` (здесь, рядом) и `dort` (там, чуть дальше).\n\n## Единственное и множественное число с hier / dort\nГлагол подстраивается под количество предметов:\n• **Один предмет (Singular)** — `Hier ist …` / `Wo ist …?`: *Hier ist der Gang.* (Здесь коридор.) · *Das Bad ist dort.* (Ванная там.)\n• **Несколько предметов (Plural)** — `Hier sind …` / `Wo sind …?`: *Hier sind die Kinderzimmer.* (Здесь детские комнаты.)",
-      "cards": [
-        {
-          "title": "Как спросить о комнате",
-          "badge": "Wo? · Ist …?",
-          "lines": [
-            "*Wo ist denn die Küche?* — А где кухня?\nЧастица `denn` смягчает вопрос и делает его дружелюбным, как русское «а …?».",
-            "*Ist hier auch ein Arbeitszimmer?* — А здесь есть рабочий кабинет?\nОтвет: *Ja, natürlich! Das Arbeitszimmer ist dort.* (Да, конечно! Кабинет там.)",
-            "*Ist das hier der Balkon?* — Это здесь балкон?\nОтвет: *Ja, das hier ist der Balkon.* (Да, вот это балкон.)"
+      "body": "Чтобы показать квартиру или спросить дорогу по дому, достаточно связки `Wo ist …?` / `Wo sind …?` и двух слов места: `hier` (здесь, рядом) и `dort` (там, дальше).",
+      "table": {
+        "caption": "Вопросы и ответы с hier и dort",
+        "headers": [
+          "Вопрос",
+          "Ответ"
+        ],
+        "rows": [
+          [
+            "*Wo **ist** denn die Küche?*\nА где кухня? *(denn смягчает вопрос)*",
+            "*Die Küche ist **dort**.*\nКухня там."
+          ],
+          [
+            "*Wo **sind** denn die Kinderzimmer?*\nА где детские комнаты? *(мн. ч.)*",
+            "***Hier** sind die Kinderzimmer.*\nЗдесь детские комнаты."
+          ],
+          [
+            "*Ist hier auch ein Arbeitszimmer?*\nА здесь есть рабочий кабинет?",
+            "*Ja, natürlich! Das Arbeitszimmer ist **dort**.*\nДа, конечно! Кабинет там."
+          ],
+          [
+            "*Ist das **hier** der Balkon?*\nЭто здесь балкон?",
+            "*Ja, das **hier** ist der Balkon.*\nДа, вот это балкон."
           ]
-        },
-        {
-          "title": "Близко и дальше",
-          "badge": "hier ↔ dort",
-          "lines": [
-            "**hier** (здесь, рядом с говорящим): *Das Joghurt ist hier.* (Йогурт здесь.)",
-            "**dort** (там, на расстоянии): *Das Brot finden Sie dort.* (Хлеб Вы найдёте там.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Порядок слов в вопросе с Wo",
         "text": "Вопросительное слово `Wo` всегда стоит на 1-м месте, глагол `ist` или `sind` — строго на 2-м: *Wo **ist** denn die Küche?* (А где кухня?) · *Wo **sind** denn die Betten?* (А где кровати?)"
@@ -221,8 +190,8 @@
         "text": "В описаниях квартир и комнат часто встречаются ещё два удобных слова: **ruhig** (тихий, спокойный — *Das Schlafzimmer ist sehr ruhig*) и **modern** (современный — *Die Lampe ist sehr modern*)."
       },
       "swissNote": {
-        "title": "Всегда ss в gross и hässlich, аренда во франках",
-        "text": "• В Швейцарии буквы `ß` нет, поэтому **gross** (большой) и **hässlich** (некрасивый) всегда пишутся с `ss`.\n• Арендную плату называют во франках в месяц (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+        "title": "Аренда во франках в месяц",
+        "text": "Арендную плату в Швейцарии называют во франках в месяц (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
       },
       "examples": [
         {
@@ -299,27 +268,37 @@
       "variant": "rule",
       "badge": "Отрицание · nicht vs kein",
       "title": "Отрицание (Negation): когда ставить nicht, а когда kein / keine",
-      "body": "В немецком отрицание (*Negation*) выражают двумя словами: `nicht` и `kein / keine`. Выбор зависит от того, **какую часть речи ты отрицаешь**.\n\n## Почему вообще нужно слово kein\nСлово `kein / keine` устроено как `k-` + неопределённый артикль `ein / eine` и буквально означает «ни один, никакой». Оно заменяет `ein / eine` или нулевой артикль перед существительным. Во всех остальных случаях работает `nicht`.",
-      "cards": [
-        {
-          "title": "Ставь kein / keine (перед существительным)",
-          "badge": "вместо ein / eine / Ø",
-          "lines": [
-            "**kein** + существительное `der / das`: *Das ist **kein** Apfel.* (Это не яблоко.) · *Ich habe **kein** Arbeitszimmer.* (У меня нет кабинета.)",
-            "**keine** + существительное `die` (женский род): *Ich habe **keine** Wohnung.* (У меня нет квартиры.) · *Ich habe **keine** Tochter.* (У меня нет дочери.)",
-            "**keine** + множественное число без артикля: *Sie haben **keine** Möbel.* (У них нет мебели.) · *Sie hat **keine** Kinder.* (У неё нет детей.)"
+      "body": "В немецком отрицание (*Negation*) выражают двумя словами: `kein / keine` (перед существительным без определённого артикля) и `nicht` (для всего остального).",
+      "table": {
+        "caption": "Что отрицаем: kein / keine или nicht",
+        "headers": [
+          "Что отрицаем",
+          "Слово",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "Существительное с `ein` (`der / das`)",
+            "**kein**",
+            "*Ich habe **kein** Haus / **kein** Arbeitszimmer.*"
+          ],
+          [
+            "Существительное с `eine` (`die`) или мн. ч.",
+            "**keine**",
+            "*Ich habe **keine** Wohnung / **keine** Möbel.*"
+          ],
+          [
+            "Прилагательное (признак)",
+            "**nicht**",
+            "*Das Zimmer ist **nicht** teuer / **nicht** schön.*"
+          ],
+          [
+            "Место, страну, статус, возраст, язык",
+            "**nicht**",
+            "*Walter wohnt **nicht** hier. · Sie ist **nicht** verheiratet.*"
           ]
-        },
-        {
-          "title": "Ставь nicht (всё остальное)",
-          "badge": "признак · место · имя · глагол",
-          "lines": [
-            "Перед **прилагательным**: *Der Stuhl ist **nicht** schön.* (Стул некрасивый.) · *Das Zimmer ist **nicht** teuer.* (Комната недорогая.)",
-            "Перед **местом, страной или статусом**: *Walter wohnt **nicht** hier.* (Вальтер здесь не живёт.) · *Sie kommt **nicht** aus der Schweiz.* (Она не из Швейцарии.) · *Sie ist **nicht** verheiratet.* (Она не замужем.)",
-            "Перед **именем, возрастом или языком**: *Ich bin **nicht** 35.* (Мне не 35.) · *Ich spreche **nicht** Englisch.* (Я не говорю по-английски.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Быстрая проверка в один шаг",
         "text": "Посмотри на слово после отрицания. Если это существительное, перед которым в утверждении стояло бы `ein / eine` или ничего (во множественном числе) — бери **kein / keine**. Перед прилагательным, глаголом, именем, городом или страной всегда бери **nicht**."
@@ -459,17 +438,37 @@
             "Несколько предметов: *Wie **gefallen** dir / Ihnen die Stühle?*\nКак тебе / Вам нравятся стулья? (`die Stühle` — много → `gefallen`)",
             "На «Вы» об одном предмете: *Wie **gefällt** Ihnen das Bett hier?*\nКак Вам эта кровать? (`das Bett` — одно → `gefällt`, даже с `Ihnen`)"
           ]
-        },
-        {
-          "title": "Шкала оценок от лучшей к худшей",
-          "badge": "5 ступеней",
-          "lines": [
-            "**Sehr gut.** — Очень хорошо. · **Gut.** — Хорошо.",
-            "**Nicht schlecht.** — Неплохо.",
-            "**Es geht.** — Так себе (нормально). · **Nicht so gut.** — Не очень. · **Schlecht.** — Плохо."
-          ]
         }
       ],
+      "table": {
+        "caption": "Шкала оценок — от лучшей к худшей",
+        "headers": [
+          "Оценка",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "**Sehr gut.**",
+            "Очень хорошо (очень нравится)."
+          ],
+          [
+            "**Gut.**",
+            "Хорошо."
+          ],
+          [
+            "**Nicht schlecht.**",
+            "Неплохо."
+          ],
+          [
+            "**Es geht.**",
+            "Так себе (нормально)."
+          ],
+          [
+            "**Nicht so gut.** / **Schlecht.**",
+            "Не очень. / Плохо."
+          ]
+        ]
+      },
       "tip": {
         "title": "Не путай Ihnen с подлежащим",
         "text": "Слово `Ihnen` (Вам) не влияет на окончание глагола. Смотри только на вещь в вопросе: *Wie **gefällt** Ihnen das Sofa?* (диван один → `gefällt`), но *Wie **gefallen** dir die Sessel?* (кресел много → `gefallen`)."
@@ -544,10 +543,6 @@
             "*Der Teppich ist gelb.* (Ковёр жёлтый.)"
           ]
         ]
-      },
-      "swissNote": {
-        "title": "Белый цвет в Швейцарии — weiss",
-        "text": "Слово `weiss` (белый) в Швейцарии всегда пишется с `ss`: *Mein Kühlschrank ist **weiss**.* · *Das Sofa ist **weiss**.*"
       },
       "examples": [
         {
@@ -639,7 +634,7 @@
       "variant": "swiss",
       "badge": "В Швейцарии · Объявления",
       "title": "Как читать объявления о жилье (Wohnungsinserate)",
-      "body": "В объявлениях об аренде почти каждое второе слово сокращено, чтобы текст поместился в пару строк. Сначала смотри на глагол — `suchen` (ищу жильё) или `vermieten` (сдаю жильё), а потом проверяй, входят ли в цену коммунальные расходы (`NK`).\n\n## Частые фразы из объявлений\n• **ab sofort** — сразу, с этого момента (*suche ab sofort eine 2-Zi.-Whg.* — ищу 2-комнатную квартиру с этого момента)\n• **von privat** — от частного лица, без агентства\n• **3. Stock** — 3-й этаж · **Einbauküche** — встроенная кухня · **Tiefgarage** — подземный гараж\n• **2–3 Monatsmieten Kaution** — залог в размере 2–3 месячных арендных плат\n• **Ich freue mich auf Ihren Anruf.** — Жду Вашего звонка (вежливая концовка объявления, буквально «радуюсь Вашему звонку»)",
+      "body": "В объявлениях об аренде почти каждое второе слово сокращено. Сначала смотри на глагол — `suchen` (ищу жильё) или `vermieten` (сдаю), а затем проверяй коммунальные (`NK`).\n\n## Частые выражения\n• **ab sofort** (с этого момента) · **von privat** (от частного лица)\n• **3. Stock** (3-й этаж) · **Einbauküche** (встроенная кухня) · **Tiefgarage** (подземный гараж)\n• **Kaution** (залог, обычно 2–3 аренды) · **Ich freue mich auf Ihren Anruf.** (Жду Вашего звонка.)",
       "table": {
         "caption": "Сокращения в объявлениях о жилье",
         "headers": [
@@ -742,7 +737,7 @@
       ],
       "swissNote": {
         "title": "Улица с предлогом «an»: An der Brunnaustrasse 76",
-        "text": "В Швейцарии в ответе на вопрос *Wo wohnen Sie?* перед названием улицы говорят **an der**: *An der Brunnaustrasse 76.* (в Германии чаще *In der …-strasse*). Слово `Strasse` всегда пишется с `ss`."
+        "text": "В Швейцарии в ответе на вопрос *Wo wohnen Sie?* перед названием улицы ставят **an der**: *An der Brunnaustrasse 76.*"
       },
       "examples": [
         {
@@ -913,10 +908,39 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Пять частых ошибок перед проверкой",
-      "body": "Короткая сверка пяти правил, где чаще всего ошибаются в теме жилья.\n\n## На что смотреть\n• **Местоимение зависит от немецкого артикля**\n  `der Balkon / der Schrank → er` · `das Zimmer / das Bad / das Sofa → es` · `die Wohnung / die Küche → sie` · множественное число (`die Stühle` — стулья) → `sie`\n• **Выбор nicht или kein / keine**\n  с прилагательным, местом или страной ставят `nicht` (*nicht teuer* — недорого, *nicht verheiratet* — не в браке, *nicht aus der Schweiz* — не из Швейцарии), а с существительным без определённого артикля — `kein / keine` (*kein Haus* — нет дома, *keine Wohnung* — нет квартиры, *keine Kinder* — нет детей)\n• **gefällt (один предмет) vs gefallen (несколько)**\n  *Wie gefällt dir das Bett?* (Как тебе кровать?) · *Wie gefallen Ihnen die Stühle?* (Как Вам стулья?)\n• **Множественное число и слово die Möbel**\n  `die Möbel` всегда во множественном числе (*Die Möbel sind neu* — Мебель новая); у сложных слов род и Plural берут по последнему слову (`das Wohnzimmer → die Wohnzimmer`, `der Kühlschrank → die Kühlschränke`)\n• **Размеры, сокращения и звонок**\n  `H / B / T` (`hoch` — высота, `breit` — ширина, `tief` — глубина), `1,40 mal 2,00 Meter`, `inkl. NK` (вкл. коммунальные), `ca.` (около), `möbl.` (меблированная), *Ich möchte das Bett gern anschauen.* (Я хочу посмотреть кровать.)",
+      "body": "Короткая сверка пяти правил, где чаще всего ошибаются в теме жилья.",
+      "table": {
+        "caption": "Частая ошибка и правильный вариант",
+        "headers": [
+          "Как не надо",
+          "Как правильно"
+        ],
+        "rows": [
+          [
+            "Das Zimmer ist klein. Sie ist hell.",
+            "**Das Zimmer ist klein. Es ist hell.**\n*`der → er`, `das → es`, `die (ед. ч. / мн. ч.) → sie`*"
+          ],
+          [
+            "Das Zimmer ist kein teuer / nicht Kinder",
+            "**nicht teuer** (прилагательное) · **keine Kinder** (существительное без артикля)"
+          ],
+          [
+            "Wie gefallen Ihnen das Bett?",
+            "**Wie gefällt Ihnen das Bett?**\n*Один предмет → `gefällt`, несколько (`die Stühle`) → `gefallen`*"
+          ],
+          [
+            "Die Möbel ist neu",
+            "**Die Möbel sind neu.**\n*`die Möbel` всегда во мн. ч.; род сложного слова — по последней части*"
+          ],
+          [
+            "In der Brunnaustrasse 76",
+            "**An der Brunnaustrasse 76**\n*Плюс сокращения: `H / B / T`, `inkl. NK`, `ca.`, `möbl.`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарские маркеры урока",
-        "text": "`der Gang` (коридор) · `das Inserat` (объявление) · `An der …-strasse` (адрес улицы) · `Fr. 1'200.– inkl. NK` (франки, апостроф в тысячах, коммунальные) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!` · всегда `ss` (`gross`, `hässlich`, `weiss`, `Strasse`)"
+        "text": "`der Gang` (коридор) · `das Inserat` (объявление) · `An der …strasse` · `Fr. 1'200.– inkl. NK` (апостроф в тысячах) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!`."
       },
       "examples": [
         {
@@ -931,7 +955,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 главных конструкций Лекции 4",
+    "title": "10 главных фраз урока",
     "intro": "Опорные фразы по всем темам урока.",
     "items": [
       {
@@ -1659,19 +1683,18 @@
     {
       "id": "l04-s6-02",
       "stepId": "step-6",
-      "topic": "Итог · Швейцарская орфография",
+      "topic": "Итог · Местоимения er / es / sie",
       "type": "choice",
-      "promptRu": "Выбери вариант, написанный по швейцарскому стандарту (без «ß»):",
-      "contextDe": "Das Wohnzimmer ist sehr ___ und der Kühlschrank ist ___.",
+      "promptRu": "Выбери правильные местоимения для комнаты (das Zimmer) и мебели (die Möbel):",
+      "contextDe": "Das Zimmer ist gross, ___ ist sehr hell. Und die Möbel? ___ sind neu.",
       "options": [
-        "groß / weiß",
-        "gross / weiss",
-        "gross / weiß",
-        "groß / weiss"
+        "sie / Es",
+        "es / Sie",
+        "er / Sie",
+        "es / Er"
       ],
       "correctIndex": 1,
-      "explanationRu": "В Швейцарии буквы `ß` нет — всегда пишут `ss`: **gross** и **weiss**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "`das Zimmer` среднего рода → **es**; `die Möbel` всегда во множественном числе → **sie**."
     },
     {
       "id": "l04-s6-03",
@@ -2148,19 +2171,18 @@
       "id": "l04-p-20",
       "stepId": "step-2",
       "practiceTopicId": "pt-04-b",
-      "topic": "B · Швейцарская орфография",
+      "topic": "B · Антонимы жилья",
       "type": "choice",
-      "promptRu": "Выбери верное швейцарское написание без «ß»:",
-      "contextDe": "Das Zimmer von Tim ist ___ und nicht ___.",
+      "promptRu": "Подбери точный антоним к описанию комнаты: «не светлая и не широкая»:",
+      "contextDe": "Das Zimmer ist nicht hell und nicht breit — es ist ___ und ___.",
       "options": [
-        "häßlich / groß",
-        "hässlich / gross",
-        "hässlich / groß",
-        "häßlich / gross"
+        "dunkel / schmal",
+        "billig / alt",
+        "klein / neu",
+        "teuer / ruhig"
       ],
-      "correctIndex": 1,
-      "explanationRu": "В швейцарском стандарте всегда пишут `ss`: **hässlich** и **gross**.",
-      "allowEszettInDistractors": true
+      "correctIndex": 0,
+      "explanationRu": "Антоним к `hell` (светлый) — **dunkel** (тёмный), а к `breit` (широкий) — **schmal** (узкий)."
     },
     {
       "id": "l04-p-21",
@@ -4046,6 +4068,100 @@
       "translationRu": "запрещённый, запрещено",
       "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
       "exampleRu": "Есть и курить за рабочим столом запрещено."
+    },
+    {
+      "id": "l04-tausend",
+      "section": "D",
+      "article": null,
+      "word": "tausend",
+      "partOfSpeech": "phrase",
+      "translationRu": "тысяча (1'000)",
+      "exampleDe": "Die Wohnung kostet tausend Franken.",
+      "exampleRu": "Квартира стоит тысячу франков."
+    },
+    {
+      "id": "l04-million",
+      "section": "D",
+      "article": "die",
+      "word": "Million",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "миллион (1'000'000)",
+      "exampleDe": "Das Haus kostet eine Million Franken.",
+      "exampleRu": "Дом стоит один миллион франков."
+    },
+    {
+      "id": "l04-leise",
+      "section": "E",
+      "article": null,
+      "word": "leise",
+      "partOfSpeech": "adj",
+      "translationRu": "тихий, тихо",
+      "exampleDe": "Sprechen Sie bitte leise im Büro.",
+      "exampleRu": "Говорите, пожалуйста, тихо в офисе."
+    },
+    {
+      "id": "l04-rauchen",
+      "section": "E",
+      "article": null,
+      "word": "rauchen",
+      "partOfSpeech": "verb",
+      "translationRu": "курить",
+      "exampleDe": "Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "Курить за рабочим столом запрещено."
+    },
+    {
+      "id": "l04-hund",
+      "section": "E",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "собака",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офисе не разрешены."
+    },
+    {
+      "id": "l04-telefonieren",
+      "section": "E",
+      "article": null,
+      "word": "telefonieren",
+      "partOfSpeech": "verb",
+      "translationRu": "звонить по телефону",
+      "exampleDe": "Bitte telefonieren Sie nicht privat.",
+      "exampleRu": "Пожалуйста, не звоните по личным делам."
+    },
+    {
+      "id": "l04-einbaukueche",
+      "section": "D",
+      "article": "die",
+      "word": "Einbauküche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "встроенная кухня",
+      "exampleDe": "Die Wohnung hat eine Einbauküche.",
+      "exampleRu": "В квартире есть встроенная кухня."
+    },
+    {
+      "id": "l04-tiefgarage",
+      "section": "D",
+      "article": "die",
+      "word": "Tiefgarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "подземный гараж",
+      "exampleDe": "3-Zi.-Wohnung mit Balkon und Tiefgarage.",
+      "exampleRu": "3-комнатная квартира с балконом и подземным гаражом."
+    },
+    {
+      "id": "l04-zu-hause",
+      "section": "E",
+      "article": null,
+      "word": "zu Hause",
+      "partOfSpeech": "phrase",
+      "translationRu": "дома",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "Вы сегодня дома?"
     }
   ]
 }

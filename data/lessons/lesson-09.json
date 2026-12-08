@@ -52,8 +52,8 @@
         "text": "Эти связки удобно учить целиком — они звучат в каждом учреждении:\n• **ein Gesuch ausfüllen** — заполнить заявление\n• **ein Formular unterschreiben / abgeben** — подписать / сдать бланк\n• **den Pass mitbringen** — принести с собой паспорт\n• **35 Franken bar bezahlen** — оплатить 35 франков наличными\n• **einen Sehtest machen** — пройти проверку зрения\n• **einen Führerausweis beantragen** — подать на водительские права"
       },
       "swissNote": {
-        "title": "В Швейцарии: предлог auf и местные слова",
-        "text": "• С ведомствами в Швейцарии ставят предлог **auf**: `auf dem Amt` (в ведомстве), `auf dem Strassenverkehrsamt` (в дорожном ведомстве), `auf dem Personenmeldeamt` *(в Германии чаще beim / im Amt)*.\n• **das Gesuch** — заявление *(в Германии чаще der Antrag)* · **der Führerausweis** — водительские права *(в Германии Führerschein)*"
+        "title": "В Швейцарии: предлог auf и слова для ведомств",
+        "text": "• С ведомствами в Швейцарии ставят предлог **auf**: `auf dem Amt` (в ведомстве), `auf dem Strassenverkehrsamt` (в дорожном ведомстве), `auf dem Personenmeldeamt` (в бюро регистрации).\n• **das Gesuch** — заявление · **der Führerausweis** — водительские права"
       },
       "examples": [
         {
@@ -158,7 +158,7 @@
       ],
       "swissNote": {
         "title": "Швейцарские слова для транспорта",
-        "text": "• **das Billett** (`-e`) / **der Billettautomat** — билет / билетный автомат *(в Германии Fahrkarte / Fahrkartenautomat)*\n• **das Halbtax** — скидочная карта SBB на полцены\n• **das Retourgeld** — сдача *(в Германии Wechselgeld)*"
+        "text": "• **das Billett** (`-e`) / **der Billettautomat** — билет / билетный автомат\n• **das Halbtax** — скидочная карта SBB на полцены\n• **das Retourgeld** — сдача"
       },
       "examples": [
         {
@@ -515,7 +515,7 @@
       ],
       "swissNote": {
         "title": "Швейцарские слова на знаках и в транспорте",
-        "text": "• **parkieren** (*hat parkiert*) — парковаться *(в Германии parken)*: *Hier darf man nicht parkieren.*\n• **das Velo** (`-s`) / **der Veloweg** — велосипед / велодорожка *(в Германии Fahrrad)*\n• **die Glace** (`-n / -s`) — мороженое *(в Германии Eis)*: *Man darf im Bus keine Glace essen.*"
+        "text": "• **parkieren** (*hat parkiert*) — парковаться: *Hier darf man nicht parkieren.*\n• **das Velo** (`-s`) / **der Veloweg** — велосипед / велодорожка\n• **die Glace** (`-n / -s`) — мороженое: *Man darf im Bus keine Glace essen.*"
       },
       "examples": [
         {
@@ -585,7 +585,7 @@
       },
       "swissNote": {
         "title": "Регистрация переезда в Швейцарии",
-        "text": "• Бланк подают на `Personenmeldeamt` или `Einwohneramt` (бюро регистрации жителей), а во многих кантонах — онлайн через `eUmzug`.\n• С улицами в Швейцарии часто ставят предлог **an**: *Sie wohnt an der Ritterhausstrasse 25* *(в Германии чаще in der …strasse)*."
+        "text": "• Бланк подают на `Personenmeldeamt` или `Einwohneramt` (бюро регистрации жителей), а во многих кантонах — онлайн через `eUmzug`.\n• С улицами в Швейцарии часто ставят предлог **an**: *Sie wohnt an der Ritterhausstrasse 25.*"
       },
       "examples": [
         {
@@ -725,7 +725,7 @@
       ],
       "swissNote": {
         "title": "Швейцарские слова и предлог auf",
-        "text": "• С посольством в Швейцарии ставят предлог **auf**: `auf die Botschaft gehen` (пойти в посольство) и `auf der Botschaft abgeben` (сдать в посольстве).\n• **die Identitätskarte** — ID-карта *(в Германии Personalausweis)*\n• **die Reservation** — бронь *(в Германии Reservierung)* · **das Gesuch** — заявление *(в Германии Antrag)*"
+        "text": "• С посольством в Швейцарии ставят предлог **auf**: `auf die Botschaft gehen` (пойти в посольство) и `auf der Botschaft abgeben` (сдать в посольстве).\n• **die Identitätskarte** — ID-карта · **die Reservation** — бронь · **das Gesuch** — заявление"
       },
       "examples": [
         {
@@ -834,13 +834,9 @@
     {
       "id": "ins-09-5d",
       "variant": "tip",
-      "badge": "Фонетика и орфография",
-      "title": "Ударение с модальными глаголами и правило ss",
+      "badge": "Фонетика · Ударение и интонация",
+      "title": "Фразовое ударение и мелодия просьбы",
       "body": "В немецком смысл фразы с модальным глаголом сильно зависит от того, на какое слово падает фразовое ударение (**Satzakzent**).\n\n## Как работает Satzakzent\n• **Обычное спокойное сообщение** — голос выделяет действие в конце фразы\n  *Ich muss jetzt **gehen**.* (Мне пора идти.) · *Ich kann **stricken**.* (Я умею вязать.)\n• **Спор, возражение или контраст** — ударение переходит на сам модальный глагол\n  *Doch, ich **muss** gehen.* (Нет, мне правда нужно идти.) · *Du **kannst** kommen, aber du **willst** nicht.* (Ты можешь прийти, но не хочешь.)",
-      "swissNote": {
-        "title": "Швейцарское написание: ss вместо ß",
-        "text": "Буквы `ß` в Швейцарии нет — везде пишут `ss`: `Strassenverkehrsamt`, `müssen`, `heisst`, `Fussball`, `Grossmama`, `schliesst`."
-      },
       "examples": [
         {
           "de": "Ich muss jetzt gehen.",
@@ -850,17 +846,21 @@
           "de": "Du kannst kommen, aber du willst nicht.",
           "ru": "Ты можешь прийти, но не хочешь."
         }
-      ]
+      ],
+      "tip": {
+        "title": "Мелодия фразы (Satzmelodie): вопрос или просьба на Sie",
+        "text": "Вопрос и вежливая просьба на `Sie` часто выглядят одинаково — их отличает интонация. В вопросе (*Warten Sie einen Moment?* — Вы подождёте минутку?) голос плавно поднимается к концу фразы. В просьбе в `Imperativ` (*Warten Sie einen Moment!* — Подождите минутку!) голос спокойно идёт вниз."
+      }
     },
     {
       "id": "ins-09-6a",
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Семь частых ошибок перед проверкой",
-      "body": "Короткая проверка семи мест, где чаще всего спотыкаются в этой теме.\n\n## На что смотреть\n• **Отрицания: nicht dürfen ≠ nicht müssen ≠ nicht können**\n  запрет = `dürfen nicht`, не обязательно = `müssen kein / nicht`, нет возможности = `können nicht`\n• **Формы dürfen и müssen**\n  `du darfst / ihr dürft`, `du musst / ihr müsst`; после модального отделяемый глагол в конце пишется слитно (*ausfüllen*, *mitbringen*)\n• **Инверсия после Zuerst / Danach / Am Schluss**\n  глагол остаётся на 2-м месте: *Zuerst **muss man** …*\n• **Исключения Imperativ для du**\n  умлаут `ä` исчезает (*Fahr!*, *Schlaf!*), смена `e → i / ie` остаётся (*Lies!*, *Nimm!*, *Iss!*, *Gib!*, *Hilf!*), после `-t / -d` остаётся `-e` (*Warte!*), а `sein` даёт *Sei! / Seid! / Seien Sie!*\n• **Приставки и отрицание в Imperativ**\n  приставка всегда в самом конце (*Hör Frau Müller **zu**!* · *Steht **nicht** auf!*)\n• **Безличное man**\n  с маленькой буквы и одной `n`, глагол как для `er / sie / es`, притяжательное слово — `sein`\n• **Глагол helfen + Dativ**\n  `du hilfst`, `sie hilft`, и всегда Dativ: *Hilfst du **mir**?*, *Können Sie **mir** helfen?*",
+      "body": "Семь частых ошибок в темах урока — сверься с таблицей перед финальной проверкой.",
       "swissNote": {
         "title": "Швейцарские маркеры урока",
-        "text": "`auf dem Strassenverkehrsamt` · `auf der Botschaft` · `der Führerausweis` · `die Identitätskarte` · `das Gesuch` · `das Billett` · `das Retourgeld` · `die Reservation` · `parkieren` · `das Velo` · `die Glace` · всегда `ss` вместо `ß`"
+        "text": "`auf dem Strassenverkehrsamt` · `auf der Botschaft` · `der Führerausweis` · `die Identitätskarte` · `das Gesuch` · `das Billett` · `das Retourgeld` · `die Reservation` · `parkieren` · `das Velo` · `die Glace`."
       },
       "examples": [
         {
@@ -871,11 +871,48 @@
           "de": "Hier dürfen Sie nicht parkieren, aber Sie müssen hier unterschreiben.",
           "ru": "Здесь Вам нельзя парковаться, но нужно здесь расписаться."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Частые ошибки и правильные формы",
+        "headers": [
+          "Как не надо",
+          "Как правильно"
+        ],
+        "rows": [
+          [
+            "*Du **musst nicht** rauchen* *(запрет)*",
+            "Du **darfst nicht** rauchen *(запрет = `nicht dürfen`)*"
+          ],
+          [
+            "*Sie müssen das Formular **füllen aus***",
+            "Sie müssen das Formular **ausfüllen** *(слитно в конце)*"
+          ],
+          [
+            "*Zuerst **man muss** wählen*",
+            "Zuerst **muss man** wählen *(глагол на 2-м месте)*"
+          ],
+          [
+            "***Fähr** langsam! / **Bist** leise!*",
+            "**Fahr** langsam! / **Sei** leise! *(без умлаута, `sein → Sei!`)*"
+          ],
+          [
+            "***Zuhör** bitte!*",
+            "**Hör** bitte **zu**! *(отделяемая приставка в конце)*"
+          ],
+          [
+            "*Kann **Mann** hier parkieren?*",
+            "Kann **man** hier parkieren? *(с маленькой буквы и одной `n`)*"
+          ],
+          [
+            "*Können Sie **mich** helfen?*",
+            "Können Sie **mir** helfen? *(`helfen` + Dativ)*"
+          ]
+        ]
+      }
     }
   ],
   "cheatsheet": {
-    "title": "10 главных конструкций Лекции 9",
+    "title": "10 главных фраз урока",
     "intro": "Опорные фразы по всем темам урока.",
     "items": [
       {
@@ -1387,7 +1424,7 @@
           "right": "сдать багаж"
         }
       ],
-      "explanationRu": "В Швейцарии вместо *parken, Fahrrad, Eis* говорят `parkieren`, `das Velo` и `die Glace`."
+      "explanationRu": "В Швейцарии используют `parkieren` (парковаться), `das Velo` (велосипед) и `die Glace` (мороженое)."
     },
     {
       "id": "l09-s3-04",
@@ -1500,7 +1537,7 @@
         "die Auskunft"
       ],
       "correctIndex": 0,
-      "explanationRu": "В Швейцарии это `die Identitätskarte` (в Германии чаще *Personalausweis*)."
+      "explanationRu": "Пластиковое удостоверение личности (ID-карта) в Швейцарии называется `die Identitätskarte`."
     },
     {
       "id": "l09-s5-02",
@@ -1879,7 +1916,7 @@
         "die Gebühr"
       ],
       "correctIndex": 0,
-      "explanationRu": "Сдача в Швейцарии — `das Retourgeld` (в Германии *Wechselgeld*)."
+      "explanationRu": "Сдача в Швейцарии называется `das Retourgeld`."
     },
     {
       "id": "l09-p-10",
@@ -2570,18 +2607,17 @@
       "id": "l09-p-43",
       "stepId": "step-5",
       "practiceTopicId": "pt-09-e",
-      "topic": "E · Орфография Швейцарии",
+      "topic": "E · Посольство и документы (CH)",
       "type": "choice",
-      "promptRu": "Какая фраза написана правильно по швейцарским правилам орфографии (ss вместо ß)?",
+      "promptRu": "Выбери фразу без ошибок в предлогах и документах для визы:",
       "options": [
-        "Was heißt «Strassenverkehrsamt»? Ich muss ein Gesuch ausfüllen.",
-        "Was heisst «Straßenverkehrsamt»? Ich muss ein Gesuch ausfüllen.",
-        "Was heisst «Strassenverkehrsamt»? Ich muss ein Gesuch ausfüllen.",
-        "Was heißt «Straßenverkehrsamt»? Ich muß ein Gesuch ausfüllen."
+        "Sie muss auf die Botschaft gehen und ohne Reservation bekommt sie kein Visum.",
+        "Sie muss im Botschaft gehen und ohne eine Reservation bekommt sie kein Visum.",
+        "Sie muss auf die Botschaft gehen und ohne Reservation sie bekommt kein Visum.",
+        "Sie muss in Botschaft gehen und ohne Reservation bekommt sie kein Visum."
       ],
-      "correctIndex": 2,
-      "explanationRu": "В Швейцарии буква `ß` не используется — всегда пишут `ss`: `heisst`, `Strassenverkehrsamt`, `muss`.",
-      "allowEszettInDistractors": true
+      "correctIndex": 0,
+      "explanationRu": "С посольством в Швейцарии используют предлог `auf` (`auf die Botschaft gehen`), после `ohne` артикль обычно опускают (`ohne Reservation`), а глагол стоит на 2-м месте (`bekommt sie`)."
     },
     {
       "id": "l09-p-44",
@@ -2678,7 +2714,7 @@
         "muss"
       ],
       "translationRu": "Соня, ты должна купить яблоки и бананы. — Я должна покупать фрукты?! Я же вообще не ем фрукты.",
-      "explanationRu": "`du` → **musst**, `ich` → **muss**. В Швейцарии фрукты часто называют `die Früchte` (в Германии чаще *das Obst*)."
+      "explanationRu": "`du` → **musst**, `ich` → **muss**. Фрукты в Швейцарии называют `die Früchte`."
     },
     {
       "id": "l09-p-48",
@@ -3805,6 +3841,48 @@
       "translationRu": "конец рабочего дня, свободный вечер",
       "exampleDe": "Nach der Arbeit entspanne ich am Feierabend.",
       "exampleRu": "После работы я отдыхаю в конце рабочего дня."
+    },
+    {
+      "id": "l09-herunterladen",
+      "section": "E",
+      "article": null,
+      "word": "herunterladen",
+      "wordNote": "lädt herunter, hat heruntergeladen",
+      "partOfSpeech": "verb",
+      "translationRu": "скачивать (бланк, файл)",
+      "exampleDe": "Man kann das Formular im Internet herunterladen.",
+      "exampleRu": "Бланк можно скачать в интернете."
+    },
+    {
+      "id": "l09-ausdrucken",
+      "section": "E",
+      "article": null,
+      "word": "ausdrucken",
+      "wordNote": "hat ausgedruckt",
+      "partOfSpeech": "verb",
+      "translationRu": "распечатывать",
+      "exampleDe": "Zuerst muss man das Gesuch ausdrucken und unterschreiben.",
+      "exampleRu": "Сначала нужно распечатать заявление и подписать."
+    },
+    {
+      "id": "l09-stimmt-das",
+      "section": "D",
+      "article": null,
+      "word": "Stimmt das?",
+      "partOfSpeech": "phrase",
+      "translationRu": "Это верно?",
+      "exampleDe": "Der Termin ist um 18 Uhr. Stimmt das?",
+      "exampleRu": "Встреча в 18 часов. Это верно?"
+    },
+    {
+      "id": "l09-alles-klar",
+      "section": "D",
+      "article": null,
+      "word": "Alles klar.",
+      "partOfSpeech": "phrase",
+      "translationRu": "Всё понятно.",
+      "exampleDe": "Gut, alles klar. Bis morgen!",
+      "exampleRu": "Хорошо, всё понятно. До завтра!"
     }
   ]
 }

@@ -7,58 +7,34 @@
       "badge": "Приветствие и обращение",
       "title": "Как поздороваться, попрощаться и выбрать «ты» или «Вы»",
       "body": "Выбор приветствия зависит от времени суток и от того, говоришь ты на «ты» (*informell*) или на «Вы» (*formell*).\n\n## Главное правило обращения\n• **На «Вы» (с незнакомыми, на работе, в ведомствах)** — `Herr / Frau` + **фамилия**\n  *Guten Tag, Frau Müller!* (Добрый день, госпожа Мюллер!) · *Grüezi, Herr Blatter!* (Здравствуйте, господин Блаттер!)\n• **На «ты» (с друзьями, детьми, сокурсниками)** — только **имя** без `Herr / Frau`\n  *Hallo, Lara!* (Привет, Лара!) · *Tschüss, Klara!* (Пока, Клара!)\n• **Не смешивай** — *Guten Tag, Frau Lara* и *Hallo, Herr Meier* звучат неестественно",
-      "table": {
-        "caption": "Приветствия и прощания по ситуации",
-        "headers": [
-          "Немецкий",
-          "Когда говорить"
-        ],
-        "rows": [
-          [
-            "**Grüezi!**",
-            "вежливо в любое время дня"
-          ],
-          [
-            "**Guten Morgen!**",
-            "утром (примерно до 11–12 часов)"
-          ],
-          [
-            "**Guten Tag!**",
-            "днём, официально и нейтрально"
-          ],
-          [
-            "**Guten Abend!**",
-            "вечером (с 18 часов)"
-          ],
-          [
-            "**Hallo!**\n**Hoi! · Salü!**",
-            "на «ты» с друзьями"
-          ],
-          [
-            "**Auf Wiedersehen!**\n**Adieu!**",
-            "до свидания на «Вы»"
-          ],
-          [
-            "**Auf Wiederhören!**",
-            "до свидания по телефону"
-          ],
-          [
-            "**Tschüss! · Ciao!**",
-            "пока на «ты»"
-          ],
-          [
-            "**Gute Nacht!**",
-            "спокойной ночи (только прощание)"
+      "cards": [
+        {
+          "title": "Поздороваться (Begrüssen)",
+          "badge": "Приветствия",
+          "lines": [
+            "**Grüezi!**\nЗдравствуйте (вежливо, в любое время дня, 0–24 ч).",
+            "**Guten Morgen!** / **Guten Tag!** / **Guten Abend!**\nДоброе утро (до 11–12 ч) / Добрый день / Добрый вечер (с 18 ч).",
+            "**Hoi!** · **Hallo!** · **Salü!** · **Ciao!**\nПривет на «ты» (с друзьями и знакомыми)."
           ]
-        ]
-      },
+        },
+        {
+          "title": "Попрощаться (Verabschieden)",
+          "badge": "Прощания",
+          "lines": [
+            "**Auf Wiedersehen!** · **Adieu!**\nДо свидания (вежливо на «Вы»).",
+            "**Auf Wiederhören!**\nДо свидания по телефону.",
+            "**Tschüss!** · **Ciao!**\nПока на «ты» (`Ciao` работает и как приветствие, и как прощание).",
+            "**Gute Nacht!**\nСпокойной ночи (только прощание перед сном)."
+          ]
+        }
+      ],
       "tip": {
         "title": "Интонация (Satzmelodie)",
         "text": "В немецких приветствиях и прощаниях голос к концу фразы спокойно опускается вниз:\n• *Guten Morgen, Herr Blatter!*\n• *Guten Tag, Frau Müller!*\n• *Auf Wiedersehen, Herr Moser!*"
       },
       "swissNote": {
         "title": "Как здороваются и прощаются в Швейцарии",
-        "text": "• **Grüezi!** — главное вежливое приветствие в Швейцарии, подходит в любое время суток (0–24 ч). Группе говорят **Grüezi mitenand!**\n• **Hoi!** и **Salü!** — живые швейцарские приветствия на «ты».\n• **Adieu!** — вежливое «До свидания» в Швейцарии (в разговорной речи также *Uf Wiederluege!*).\n• Для сравнения: на севере Германии говорят *Moin!*, а на юге и в Австрии — *Servus!*"
+        "text": "• **Grüezi!** — главное вежливое приветствие в Швейцарии в любое время суток. Группе говорят **Grüezi mitenand!**\n• **Hoi!**, **Salü!** и **Sali!** — живые швейцарские приветствия на «ты».\n• **Adieu!** и **Adie!** — вежливое «До свидания» (в разговорной речи также **Uf Wiederluege!**)."
       },
       "examples": [
         {
@@ -80,47 +56,43 @@
       "variant": "rule",
       "badge": "Знакомство и имя",
       "title": "Как представиться и спросить имя",
-      "body": "Назвать своё имя можно тремя способами — все три звучат естественно. Говоря о себе, `Herr` и `Frau` не ставят.\n\n## На что обратить внимание\n• **О себе — без Herr / Frau** — *Ich heisse Sofia Baumann.* (не *Ich heisse Frau Baumann*)\n• **Почему Mein Name ist, а не bin** — в фразе `Mein Name ist …` подлежащее — слово «имя» (*оно есть*), поэтому ставится `ist`, как для `er / es / sie`\n• **Вежливое Ihr Name** — «Ваше имя» всегда с заглавной `Ihr` (*Wie ist Ihr Name?*)",
+      "body": "Назвать своё имя можно тремя способами: `Ich heisse …`, `Ich bin …` и `Mein Name ist …`. Говоря о себе, `Herr` и `Frau` не ставят.\n\n## На что обратить внимание\n• **О себе — без Herr / Frau** — *Ich heisse Sofia Baumann.* (не *Ich heisse Frau Baumann*)\n• **Почему Mein Name ist, а не bin** — в фразе `Mein Name ist …` подлежащее — слово «имя» (*оно есть*), поэтому ставится `ist`\n• **Вежливое Ihr Name** — «Ваше имя» всегда с заглавной `Ihr` (*Wie ist Ihr Name?*)",
       "cards": [
         {
-          "title": "Представить себя и других",
-          "badge": "Ответ",
+          "title": "Знакомство на «Вы»",
+          "badge": "Официально",
           "lines": [
-            "**Ich heisse** Lara Nowak. / **Ich bin** Lili.\nМеня зовут Лара Новак. / Я Лили.",
-            "**Mein Name ist** Walter Baumann.\nМеня зовут Вальтер Бауманн (чуть официальнее).",
-            "**Das ist** Frau Lüthi. — **Freut mich.**\nЭто госпожа Люти. — Приятно познакомиться."
+            "— Guten Tag. **Mein Name ist** Richard Yulu.\nДобрый день. Меня зовут Рихард Юлу.",
+            "— Entschuldigung, **wie heissen Sie?** / **Wie ist Ihr Name?**\nИзвините, как Вас зовут?",
+            "— **Das ist** Frau Lüthi. — **Freut mich.**\nЭто госпожа Люти. — Приятно познакомиться."
           ]
         },
         {
-          "title": "Спросить имя: на «Вы» и на «ты»",
-          "badge": "Вопросы",
+          "title": "Знакомство на «ты» и вопрос «Кто это?»",
+          "badge": "Неформально",
           "lines": [
-            "**Wie heissen Sie?** / **Wie ist Ihr Name?** / **Wer sind Sie?**\nКак Вас зовут? / Кто Вы? (вежливо на «Вы»)",
-            "**Wie heisst du?** / **Wer bist du?**\nКак тебя зовут? / Кто ты? (на «ты»)",
-            "**Wer ist das?** — Das ist Sofia. / **Ich weiss es nicht.**\nКто это? — Это София. / Я не знаю."
+            "— Hallo, **ich bin** Lili. **Wie heisst du?** / **Wer bist du?**\nПривет, я Лили. Как тебя зовут? / Кто ты?",
+            "— **Ich heisse** Lara.\nМеня зовут Лара.",
+            "— **Wer ist das?** — Das ist Sofia. / **Ich weiss es nicht.**\nКто это? — Это София. / Я не знаю."
           ]
         }
       ],
       "tip": {
         "title": "Мелодия вопроса и ударение (Phonetik)",
-        "text": "• **Голос вниз в утверждении** — *Ich heisse Eva Baumann.*\n• **Голос вверх в вежливом переспросе** — *Entschuldigung, wie heissen Sie?* · *Und wie heissen Sie?*\n• **Ударение** — в слове *Ent**schul**digung* (Извините) ударение падает на слог **schul**."
-      },
-      "swissNote": {
-        "title": "Всегда ss вместо ß",
-        "text": "В Швейцарии буквы `ß` нет, поэтому `heissen` (зваться) и `weiss` (знаю) всегда пишутся через `ss`: *Ich heisse Lara*, *Wie heissen Sie?*, *Ich weiss es nicht.*"
+        "text": "• **Голос вниз** — в утверждении (*Ich heisse Eva Baumann.*) и в обычном первом вопросе (*Wie heissen Sie?*).\n• **Голос вверх** — в вежливом переспросе (*Entschuldigung, wie heissen Sie?*) и во встречном вопросе (*Und wie heissen Sie?*).\n• **Ударение во фразе (Satzakzent)** — выделяй главное слово: *Guten **Tag**.* · *Ent**schul**digung, wie **hei**ssen Sie?* · ***Herz**lich will**kom**men.*"
       },
       "examples": [
         {
-          "de": "Guten Tag. Mein Name ist Richard Yulu. — Freut mich, ich bin Maja Weber.",
-          "ru": "Добрый день. Меня зовут Рихард Юлу. — Приятно познакомиться, я Майя Вебер."
+          "de": "Guten Tag. Ich bin Maja Weber. Und wie heissen Sie?",
+          "ru": "Добрый день. Я Майя Вебер. А как Вас зовут?"
         },
         {
-          "de": "Entschuldigung, wie heissen Sie? — Ich heisse Barbara Lüthi.",
-          "ru": "Извините, как Вас зовут? — Меня зовут Барбара Люти."
+          "de": "Entschuldigung, wie heissen Sie? — Ich heisse Walter Baumann.",
+          "ru": "Извините, как Вас зовут? — Меня зовут Вальтер Бауманн."
         },
         {
-          "de": "Wer ist das? — Ich weiss es nicht.",
-          "ru": "Кто это? — Я не знаю."
+          "de": "Wer ist das? — Das ist Herr Yulu.",
+          "ru": "Кто это? — Это господин Юлу."
         }
       ]
     },
@@ -128,81 +100,65 @@
       "id": "ins-01-1c",
       "variant": "tip",
       "badge": "Фонетика · Правила чтения",
-      "title": "Как читать немецкие слова с первого дня",
-      "body": "В немецком слова читаются почти так же, как пишутся — достаточно запомнить несколько устойчивых буквосочетаний.",
+      "title": "Как читать немецкие слова и дифтонги с первого дня",
+      "body": "В немецком слова читаются почти так же, как пишутся — достаточно запомнить семь главных сочетаний букв и три дифтонга урока (`ei`, `eu`, `au`).",
       "table": {
         "caption": "Главные сочетания букв",
         "headers": [
           "Буквы",
           "Как звучит",
-          "Примеры из урока"
+          "Примеры с переводом"
         ],
         "rows": [
           [
             "**ei**",
             "«ай»",
-            "*heissen* (хайсен), *Schweiz* (швайц), *mein* (майн)"
+            "*heissen* (зваться), *Schweiz* (Швейцария)"
           ],
           [
             "**ie**",
             "долгое «и»",
-            "*Wie* (ви), *Sie* (зи), *Wiedersehen* (видерзеен)"
+            "*wie* (как), *Sie* (Вы), *Wiedersehen* (свидание)"
           ],
           [
-            "**eu / äu**",
-            "«ой»",
-            "*Deutsch* (дойч), *freut mich* (фройт михь)"
-          ],
-          [
-            "**au**",
-            "«ау»",
-            "*Frau* (фрау), *aus* (аус), *auch* (аух)"
+            "**eu / au**",
+            "«ой» / «ау»",
+            "*Deutsch* (немецкий), *Frau* (госпожа), *aus* (из)"
           ],
           [
             "**sch**",
             "«ш»",
-            "*Schweiz* (швайц), *Tschüss* (чюс), *Russisch* (русиш)"
+            "*Tschüss* (пока), *Russisch* (русский)"
           ],
           [
             "**ch**",
-            "«х» (после a, o, u) или мягкое «хь»",
-            "*auch* (аух), *Nacht* (нахт) · *ich* (ихь), *sprechen* (шпрехьен)"
-          ],
-          [
-            "**s** перед гласной",
-            "звонкое «з»",
-            "*Sie* (зи), *sind* (зинд), *Sofia* (зофиа)"
+            "«х» (после `a, o, u, au`) или мягкое «хь»",
+            "*auch* (тоже), *Nacht* (ночь) · *ich* (я), *sprechen* (говорить)"
           ],
           [
             "**sp / st** в начале слова",
             "«шп / шт»",
-            "*sprechen* (шпрехьен), *Stadt* (штат), *Strasse* (штрасе)"
+            "*sprechen* (говорить), *Stadt* (город), *Strasse* (улица)"
           ],
           [
-            "**z**",
-            "всегда «ц»",
-            "*Zürich* (цюрихь), *Postleitzahl* (постлайтцаль)"
-          ],
-          [
-            "**v / w**",
-            "`v` = «ф», `w` = «в»",
-            "*Vorname* (форнаме), *wer / woher* (вер / вохер)"
-          ],
-          [
-            "**ä / ö / ü**",
-            "умлауты: «э / ё / ю»",
-            "*Bär*, *Österreich*, *Grüezi*, *Zürich*"
+            "**z / v / w**",
+            "`z` = «ц», `v` = «ф», `w` = «в»",
+            "*Zürich* (Цюрих), *Vorname* (имя), *woher* (откуда)"
           ]
         ]
       },
+      "tip": {
+        "title": "Дифтонги (ei, eu, au) и умлауты (ä, ö, ü)",
+        "text": "• **Потренируй дифтонги вслух**: *Türkei — Ich heisse Einstein* (`ei` = ай) · *Deutschland — Du sprichst gut Deutsch* (`eu` = ой) · *Ich heisse Laura und bin aus Aarau* (`au` = ау).\n• **Умлауты ä, ö, ü**: `ä` звучит как открытое «э» (*Bär* — медведь); для `ö` (*Österreich* — Австрия) и `ü` (*Zürich*, *Grüezi*) сложи губы трубочкой, как для «о / у», но произнеси «э / и» — без звука «й»."
+      },
       "examples": [
         {
-          "de": "Ich heisse Lara und spreche Deutsch.",
-          "ru": "Меня зовут Лара, и я говорю по-немецки."
+          "de": "Ich heisse Laura und bin aus Aarau.",
+          "ru": "Меня зовут Лаура, и я из Аарау."
         },
         {
-          "de": "Auf Wiedersehen in Zürich!",
-          "ru": "До свидания в Цюрихе!"
+          "de": "Guten Tag, freut mich! Du sprichst gut Deutsch.",
+          "ru": "Добрый день, приятно познакомиться! Ты хорошо говоришь по-немецки."
         }
       ]
     },
@@ -211,33 +167,33 @@
       "variant": "rule",
       "badge": "Глаголы · ich, du, Sie",
       "title": "Местоимения и спряжение: kommen, heissen, sprechen, sein",
-      "body": "В немецком окончание глагола зависит от того, кто действует — это называется спряжением (*Verbkonjugation*). В отличие от русского, **местоимение нельзя опускать**: всегда говорим `ich komme`, а не просто `komme`.\n\n## Базовая схема окончаний\n• **ich** (я) → `-e` (*ich komme*)\n• **du** (ты) → `-st` (*du kommst*)\n• **Sie** (Вы, всегда с заглавной) → `-en` (*Sie kommen*)",
+      "body": "В немецком окончание глагола зависит от того, кто действует — это называется спряжением (*Verbkonjugation*). В отличие от русского, **местоимение нельзя опускать**: всегда говорим `ich komme`, а не просто `komme`.\n\n## Базовые окончания\n• **ich** (я) → `-e` · **du** (ты) → `-st` · **Sie** (Вы, всегда с заглавной) → `-en`\n• **Четыре глагола урока**: `kommen` (быть родом), `heissen` (зваться), `sprechen` (говорить), `sein` (быть)",
       "table": {
-        "caption": "Четыре главных глагола урока",
+        "caption": "Формы четырёх главных глаголов",
         "headers": [
           "Кто",
-          "kommen\n*быть родом*",
-          "heissen\n*зваться*",
-          "sprechen\n*говорить*",
-          "sein\n*быть*"
+          "kommen",
+          "heissen",
+          "sprechen",
+          "sein"
         ],
         "rows": [
           [
-            "ich\n*я*",
+            "ich",
             "komm**e**",
             "heiss**e**",
             "sprech**e**",
             "**bin**"
           ],
           [
-            "du\n*ты*",
+            "du",
             "komm**st**",
             "heiss**t**",
             "spr**i**ch**st**",
             "**bist**"
           ],
           [
-            "Sie\n*Вы*",
+            "Sie",
             "komm**en**",
             "heiss**en**",
             "sprech**en**",
@@ -268,29 +224,57 @@
       "id": "ins-01-2b",
       "variant": "rule",
       "badge": "Порядок слов · W-Frage",
-      "title": "Глагол на 2-м месте, инверсия и W-вопросы",
-      "body": "Главный закон немецкого предложения: **глагол с окончанием всегда стоит на 2-м месте** — и в обычной фразе (*Aussage*), и в вопросе с вопросительным словом (*W-Frage*).\n\n## Инверсия (если фраза начинается не с ich)\n• **Если на 1-е место встаёт слово времени или места** (например, `Jetzt` — сейчас), глагол всё равно остаётся вторым, а `ich` уходит **после** него\n  *Jetzt **bin ich** in der Schweiz.* (Сейчас я в Швейцарии — не *Jetzt ich bin …*)\n• **Союз und места не занимает** — после `und` счёт начинается заново\n  *Und woher **kommen** Sie?* (А откуда Вы?)",
-      "cards": [
-        {
-          "title": "Обычная фраза (Aussage)",
-          "badge": "Глагол — 2-е место",
-          "lines": [
-            "Mein Name **ist** Walter Baumann.\nМеня зовут Вальтер Бауманн (`Mein Name` — 1-е место, `ist` — 2-е).",
-            "Ich **komme** aus der Schweiz.\nЯ из Швейцарии (`Ich` — 1-е место, `komme` — 2-е).",
-            "Jetzt **bin** ich in Freiburg.\nСейчас я во Фрибурге (`Jetzt` — 1-е место, `bin` — 2-е)."
+      "title": "Глагол на 2-м месте и вопросы с W-словом",
+      "body": "Главный закон немецкого предложения: **глагол с окончанием всегда стоит на 2-м месте** — и в обычном утверждении (*Aussage*), и в вопросе с вопросительным словом (*W-Frage*).",
+      "table": {
+        "caption": "Глагол всегда на 2-й позиции",
+        "headers": [
+          "1-е место",
+          "2-е место (Глагол)",
+          "Остальное"
+        ],
+        "rows": [
+          [
+            "Mein Name",
+            "**ist**",
+            "Walter Baumann. *(Меня зовут Вальтер Бауманн.)*"
+          ],
+          [
+            "Ich",
+            "**komme**",
+            "aus der Schweiz. *(Я из Швейцарии.)*"
+          ],
+          [
+            "Jetzt",
+            "**bin**",
+            "ich in Freiburg. *(Сейчас я во Фрибурге.)*"
+          ],
+          [
+            "**Wer** *(Кто)*",
+            "**ist**",
+            "das? *(Кто это?)*"
+          ],
+          [
+            "**Wie** *(Как)*",
+            "**heissen**",
+            "Sie? *(Как Вас зовут?)*"
+          ],
+          [
+            "**Woher** *(Откуда)*",
+            "**kommst**",
+            "du? *(Откуда ты?)*"
+          ],
+          [
+            "**Was** *(Что / на каких языках)*",
+            "**sprechen**",
+            "Sie? *(На каких языках Вы говорите?)*"
           ]
-        },
-        {
-          "title": "Вопрос с W-словом (W-Frage)",
-          "badge": "W-слово + Глагол",
-          "lines": [
-            "**Wer** ist das? / **Wer** sind Sie? / **Wer** bist du?\nКто это? / Кто Вы? / Кто ты?",
-            "**Wie** heissen Sie? / **Wie** heisst du?\nКак Вас зовут? / Как тебя зовут?",
-            "**Woher** kommen Sie? / **Woher** kommst du?\nОткуда Вы? / Откуда ты?",
-            "**Was** sprechen Sie? / **Was** sprichst du?\nНа каких языках Вы говорите / ты говоришь?"
-          ]
-        }
-      ],
+        ]
+      },
+      "tip": {
+        "title": "Если фраза начинается с Jetzt или Und",
+        "text": "• **Слово времени в начале**: если на 1-е место встаёт `Jetzt` (сейчас), глагол всё равно остаётся 2-м, а `ich` уходит после него: *Jetzt **bin** ich in der Schweiz.* (не *Jetzt ich bin …*).\n• **Союз und места не занимает**: счёт позиций начинается после него — *Und woher **kommen** Sie?* (А откуда Вы?)."
+      },
       "examples": [
         {
           "de": "Guten Tag, ich bin Hans Meier. Wie heissen Sie?",
@@ -309,74 +293,79 @@
     {
       "id": "ins-01-2c",
       "variant": "rule",
-      "badge": "Вопросы «да / нет»",
-      "title": "Вопросы без W-слова (Ja-/Nein-Frage)",
-      "body": "Если в вопросе нет вопросительного слова (`wer / wie / woher / was`) и на него можно ответить «да» или «нет», **глагол встаёт на самое 1-е место**, а голос к концу вопроса поднимается вверх.",
-      "cards": [
-        {
-          "title": "Глагол на 1-м месте",
-          "badge": "Ja-/Nein-Frage",
-          "lines": [
-            "**Ist** Frau Bär da, bitte? — Ja, einen Moment. / Tut mir leid, sie ist nicht da.\nГоспожа Бер на месте? — Да, минутку. / К сожалению, её нет.",
-            "**Sprechen** Sie Deutsch? — Ja, ein bisschen.\nВы говорите по-немецки? — Да, немного.",
-            "**Kommst** du aus Polen? — Nein, ich komme aus der Ukraine.\nТы из Польши? — Нет, я из Украины."
+      "badge": "Короткие вопросы",
+      "title": "Вопросы «да / нет»: глагол на 1-м месте",
+      "body": "Если в вопросе нет вопросительного слова (`wer / wie / woher / was`) и ответить можно «да» или «нет», **глагол выходит на 1-е место**, а голос к концу фразы поднимается вверх. Подробно такие вопросы (*Ja-/Nein-Frage*) разбираются дальше по курсу, а сейчас достаточно запомнить три живые фразы для звонка и знакомства.",
+      "table": {
+        "caption": "Утверждение → Вопрос «да / нет»",
+        "headers": [
+          "Утверждение (глагол 2-й)",
+          "Вопрос (глагол 1-й)"
+        ],
+        "rows": [
+          [
+            "Frau Bär **ist** da.\n*Госпожа Бер на месте.*",
+            "**Ist** Frau Bär da, bitte?\n*Госпожа Бер на месте, пожалуйста?*"
+          ],
+          [
+            "Sie **sprechen** Deutsch.\n*Вы говорите по-немецки.*",
+            "**Sprechen** Sie Deutsch?\n*Вы говорите по-немецки?*"
+          ],
+          [
+            "Du **kommst** aus Polen.\n*Ты из Польши.*",
+            "**Kommst** du aus Polen?\n*Ты из Польши?*"
           ]
-        }
-      ],
+        ]
+      },
       "tip": {
-        "title": "Сравни порядок слов",
-        "text": "• **Утверждение** — глагол 2-й: *Sie **sprechen** Deutsch.* (Вы говорите по-немецки.)\n• **Вопрос «да/нет»** — глагол 1-й: ***Sprechen** Sie Deutsch?* (Вы говорите по-немецки?)"
+        "title": "Как коротко ответить",
+        "text": "• **По телефону**: *Ja, einen Moment, bitte.* (Да, минутку, пожалуйста.) / *Tut mir leid, sie ist nicht da.* (К сожалению, её нет.)\n• **О языках**: *Ja, ein bisschen.* (Да, немного.) / *Nein, tut mir leid.* (Нет, к сожалению.)"
       },
       "examples": [
         {
-          "de": "Sprechen Sie Deutsch? — Ja, ein bisschen.",
-          "ru": "Вы говорите по-немецки? — Да, немного."
+          "de": "Sprechen Sie Russisch? — Nein, tut mir leid.",
+          "ru": "Вы говорите по-русски? — Нет, к сожалению."
         },
         {
-          "de": "Kommst du aus Polen? — Nein, ich komme aus der Ukraine.",
-          "ru": "Ты из Польши? — Нет, я из Украины."
+          "de": "Ist Laura da? — Ja, einen Moment, bitte.",
+          "ru": "Лаура на месте? — Да, минутку, пожалуйста."
         }
       ]
     },
     {
       "id": "ins-01-3a",
       "variant": "swiss",
-      "badge": "Страны · aus и in",
-      "title": "Откуда ты (aus) и где сейчас (in): страны с артиклем",
-      "body": "Предлог `aus` отвечает на вопрос «откуда?» (*Woher?*), а `in` — «где сейчас?» (*Wo?*). Большинство стран и все города идут **без артикля**, но у нескольких стран артикль обязателен — после `aus` и `in` он меняется.",
+      "badge": "Страны · aus",
+      "title": "Откуда ты (aus): страны без артикля и с артиклем",
+      "body": "На вопрос *Woher kommen Sie?* (Откуда Вы?) отвечают с предлогом `aus`. Большинство стран и все города идут **без артикля**, но у нескольких стран артикль обязателен — на старте их удобнее запомнить готовой связкой.",
       "table": {
-        "caption": "aus и in с разными странами",
+        "caption": "Предлог aus со странами и городами",
         "headers": [
-          "Группа стран",
-          "Откуда? (aus) · Где? (in)",
-          "Примеры стран"
+          "Связка",
+          "Примеры стран и городов"
         ],
         "rows": [
           [
-            "Без артикля\n*большинство стран и все города*",
-            "**aus** / **in**\n*aus Polen · in Bern*",
-            "Deutschland, Österreich, Polen, Italien, Frankreich, Spanien, Syrien, Indien, Ghana"
+            "**aus** *(без артикля)*\nбольшинство стран и все города",
+            "Deutschland, Österreich, Polen, Italien, Frankreich, Spanien, Syrien, Eritrea, Indien, Ghana · Bern, Zürich, Rom"
           ],
           [
-            "Женский род (`die`)\n*die → der*",
-            "**aus der** / **in der**",
+            "**aus der**\nстраны женского рода (`die`)",
             "**die Schweiz**, **die Türkei**, **die Ukraine**, die Slowakei"
           ],
           [
-            "Мужской род (`der`)\n*der → dem / im*",
-            "**aus dem** / **im** (`in dem`)",
+            "**aus dem**\nстраны мужского рода (`der`)",
             "**der Iran**, **der Irak**, **der Jemen**, **der Sudan**"
           ],
           [
-            "Множественное число (`die`)\n*die → den*",
-            "**aus den** / **in den**",
+            "**aus den**\nмножественное число (`die`)",
             "**die USA**"
           ]
         ]
       },
       "swissNote": {
-        "title": "Швейцария — всегда женского рода (die Schweiz)",
-        "text": "Слово `die Schweiz` всегда требует артикль:\n• Откуда? — **aus der Schweiz** (*Ich komme aus der Schweiz.* — Я из Швейцарии.)\n• Где? — **in der Schweiz** (*Jetzt bin ich in der Schweiz.* — Сейчас я в Швейцарии.)\n• Города всегда без артикля: *aus Bern*, *aus Rom*, *in Zürich*."
+        "title": "Швейцария — всегда с артиклем (die Schweiz)",
+        "text": "• Откуда? — **aus der Schweiz** (*Ich komme aus der Schweiz.* — Я из Швейцарии.)\n• Где сейчас? — **in der Schweiz** (*Jetzt bin ich in der Schweiz.* — Сейчас я в Швейцарии.)\n• Города всегда без артикля: *aus Bern*, *aus Basel*, *in Zürich*, *in Freiburg*."
       },
       "examples": [
         {
@@ -398,35 +387,32 @@
       "variant": "rule",
       "badge": "Языки и уровень",
       "title": "Как называть языки и уровень владения",
-      "body": "Названия языков в немецком всегда пишутся **с заглавной буквы** и почти все заканчиваются на `-isch` (главное исключение — `Deutsch`).\n\n## Как оценить уровень\n• `sehr gut` (очень хорошо) · `gut` (хорошо)\n• `ein bisschen` (немного) · `nur ein bisschen` (совсем немного)\n• `auch` (также / тоже): *Ich spreche auch Englisch.*",
-      "table": {
-        "caption": "Страна и язык",
-        "headers": [
-          "Страна",
-          "Язык"
-        ],
-        "rows": [
-          [
-            "die Schweiz / Deutschland / Österreich",
-            "**Deutsch** (немецкий)"
-          ],
-          [
-            "Polen / die Ukraine / Russland",
-            "**Polnisch / Ukrainisch / Russisch**"
-          ],
-          [
-            "Frankreich / Italien / Spanien",
-            "**Französisch / Italienisch / Spanisch**"
-          ],
-          [
-            "die Türkei / Griechenland / Ungarn",
-            "**Türkisch / Griechisch / Ungarisch**"
-          ],
-          [
-            "Syrien / der Iran / Portugal / Rumänien",
-            "**Arabisch / Persisch / Portugiesisch / Rumänisch**"
+      "body": "Названия языков в немецком всегда пишутся **с заглавной буквы** и почти все заканчиваются на `-isch` (главное исключение — `Deutsch`).",
+      "cards": [
+        {
+          "title": "Соседи Швейцарии и Европа",
+          "badge": "Страна → Язык",
+          "lines": [
+            "die Schweiz / Deutschland / Österreich → **Deutsch** (немецкий)",
+            "Frankreich → **Französisch** · Italien → **Italienisch** · Spanien → **Spanisch**",
+            "Polen → **Polnisch** · die Ukraine → **Ukrainisch** · Russland → **Russisch**",
+            "Portugal → **Portugiesisch** · Rumänien → **Rumänisch** · Bulgarien → **Bulgarisch**",
+            "Griechenland → **Griechisch** · Ungarn → **Ungarisch**"
           ]
-        ]
+        },
+        {
+          "title": "Другие языки урока",
+          "badge": "Страна → Язык",
+          "lines": [
+            "die Türkei → **Türkisch** (турецкий)",
+            "Syrien → **Arabisch** (арабский) · der Iran → **Persisch** (персидский)",
+            "Международный язык → **Englisch** (английский)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Без артикля и с оценкой уровня",
+        "text": "• **После sprechen артикль не нужен**: *Ich spreche Deutsch* (не *das Deutsch*).\n• **Уровень владения**: `sehr gut` (очень хорошо) · `gut` (хорошо) · `ein bisschen` (немного) · `nur ein bisschen` (совсем немного).\n• **Добавить ещё язык**: слово `auch` (также / тоже) — *Ich spreche auch Englisch.*"
       },
       "examples": [
         {
@@ -443,35 +429,45 @@
       "id": "ins-01-3c",
       "variant": "tip",
       "badge": "Живой разговор",
-      "title": "Короткие реакции и вежливый ответ на комплимент",
-      "body": "Чтобы разговор не выглядел как сухой допрос, немцы и швейцарцы постоянно вставляют короткие реакции — они показывают, что собеседник тебя слушает.",
-      "cards": [
-        {
-          "title": "Скромный ответ на комплимент",
-          "badge": "ein bisschen",
-          "lines": [
-            "Du sprichst gut Deutsch! — **Nein, nein. Nur ein bisschen.**\nТы хорошо говоришь по-немецки! — Да нет, совсем немного.",
-            "Ich spreche Russisch, Ukrainisch und **ein bisschen** Deutsch.\nЯ говорю по-русски, по-украински и немного по-немецки."
+      "title": "Короткие реакции, комплимент и приветствие в компании",
+      "body": "Чтобы разговор не выглядел как сухой допрос, собеседники постоянно вставляют короткие реакции — они показывают живой интерес.",
+      "table": {
+        "caption": "Ситуация и естественная реакция",
+        "headers": [
+          "Ситуация",
+          "Фраза по-немецки"
+        ],
+        "rows": [
+          [
+            "Приятно познакомиться",
+            "**Freut mich!** *(Приятно познакомиться!)*"
+          ],
+          [
+            "Поприветствовать в компании или клинике",
+            "**Herzlich willkommen bei** EasyComputer / **in der** Park-Klinik!\n*Добро пожаловать в …!*"
+          ],
+          [
+            "Показать интерес",
+            "**Aha!** *(Ага)* · **Ah, schön.** *(О, здорово)* · **Ah, toll!** *(Отлично!)* · **Interessant.** *(Интересно.)*"
+          ],
+          [
+            "Подтвердить или вспомнить",
+            "**Ah, ja!** *(А, да!)* · **Ja, stimmt.** *(Да, верно.)*"
+          ],
+          [
+            "Скромно ответить на комплимент",
+            "— Du sprichst gut Deutsch!\n— **Nein, nein. Nur ein bisschen.** *(Да нет, совсем немного.)*"
           ]
-        },
-        {
-          "title": "Живые реакции в диалоге",
-          "badge": "Small talk",
-          "lines": [
-            "**Freut mich!** / **Sehr angenehm!** — Приятно познакомиться!",
-            "**Aha!** (Ага, понятно) · **Ah, ja!** (А, да!) · **Ja, stimmt.** (Да, верно.)",
-            "**Ah, toll!** (О, здорово!) · **Interessant.** (Интересно.)"
-          ]
-        }
-      ],
+        ]
+      },
       "examples": [
         {
-          "de": "Du sprichst gut Deutsch! — Nein, nein. Nur ein bisschen.",
-          "ru": "Ты хорошо говоришь по-немецки! — Да нет, совсем немного."
+          "de": "Ah, schön. Was sprechen Sie, Frau Yusufi? — Deutsch und Persisch.",
+          "ru": "О, здорово. На каких языках Вы говорите, госпожа Юсуфи? — По-немецки и по-персидски."
         },
         {
-          "de": "Ah, toll! Sie sprechen auch Französisch?",
-          "ru": "О, здорово! Вы говорите и по-французски?"
+          "de": "Guten Tag, Frau Lüthi, freut mich. — Herzlich willkommen in der Park-Klinik!",
+          "ru": "Добрый день, госпожа Люти, приятно познакомиться. — Добро пожаловать в Парк-Клиник!"
         }
       ]
     },
@@ -481,46 +477,56 @@
       "badge": "Алфавит · buchstabieren",
       "title": "Полный немецкий алфавит и диктовка по буквам",
       "body": "По телефону и на регистрации фамилию почти всегда просят продиктовать по буквам (`buchstabieren`). В немецком алфавите 26 базовых букв и три умлаута: `Ä`, `Ö`, `Ü`.",
+      "cards": [
+        {
+          "title": "Все 26 букв и умлауты",
+          "badge": "Das Alphabet",
+          "lines": [
+            "**A** (а) · **B** (бе) · **C** (це) · **D** (де) · **E** (э) · **F** (эф) · **G** (ге)",
+            "**H** (ха) · **I** (и) · **J** (йот) · **K** (ка) · **L** (эль) · **M** (эм) · **N** (эн)",
+            "**O** (о) · **P** (пе) · **Q** (ку) · **R** (эр) · **S** (эс) · **T** (те) · **U** (у)",
+            "**V** (фау) · **W** (ве) · **X** (икс) · **Y** (юпсилон) · **Z** (цет)",
+            "**Ä** (а-умлаут) · **Ö** (о-умлаут) · **Ü** (у-умлаут)"
+          ]
+        }
+      ],
       "table": {
-        "caption": "Все 26 букв + умлауты",
+        "caption": "Буквы, которые чаще всего путают с английским",
         "headers": [
-          "Буквы",
-          "Произношение при диктовке"
+          "Буква",
+          "По-немецки",
+          "Подсказка"
         ],
         "rows": [
           [
-            "**A · B · C · D · E**",
-            "а · бе · це · де · э"
+            "**E** / **I**",
+            "э / и",
+            "не путай: `E` — это «э», а `I` — «и»"
           ],
           [
-            "**F · G · H · I · J**",
-            "эф · ге · ха · и · йот"
+            "**G** / **J**",
+            "ге / йот",
+            "`G` читается твёрдо «ге», `J` — «йот»"
           ],
           [
-            "**K · L · M · N · O**",
-            "ка · эль · эм · эн · о"
+            "**V** / **W**",
+            "фау / ве",
+            "`V` — «фау», `W` — «ве»"
           ],
           [
-            "**P · Q · R · S · T**",
-            "пе · ку · эр · эс · те"
-          ],
-          [
-            "**U · V · W · X · Y · Z**",
-            "у · фау · ве · икс · юпсилон · цет"
-          ],
-          [
-            "**Ä · Ö · Ü**",
-            "а-умлаут (э) · о-умлаут (ё) · у-умлаут (ю)"
+            "**Z**",
+            "цет",
+            "всегда «цет»"
           ]
         ]
       },
       "tip": {
-        "title": "Ловушки при диктовке",
-        "text": "• Не путай с английским: `E` = э, `I` = и, `J` = йот, `G` = ге, `V` = фау, `W` = ве, `Z` = цет.\n• Двойную букву называют словом **doppel**: *Müller → M–Ü–doppel-L–E–R*."
+        "title": "Как назвать двойную букву",
+        "text": "Двойную букву при диктовке называют словом **doppel**: *Müller → M–Ü–doppel-L–E–R*, *heissen → H–E–I–doppel-S–E–N*."
       },
       "swissNote": {
-        "title": "Алфавит в Швейцарии",
-        "text": "Буквы `ß` в швейцарском стандарте нет — при диктовке всегда называют двойное `s` (*doppel-S*). На почтовых ящиках и дверях часто встречаются швейцарские фамилии с умлаутами (*Bär, Lüthi, Bürgi*)."
+        "title": "Швейцарские фамилии при диктовке",
+        "text": "На почтовых ящиках и дверях в Швейцарии часто встречаются фамилии с умлаутами и двойными согласными (*Bär*, *Lüthi*, *Bürgi*, *Müller*, *Stutz*) — полезно сразу привыкнуть диктовать их по буквам."
       },
       "examples": [
         {
@@ -555,19 +561,23 @@
           "title": "Entschuldigung vs Tut mir leid",
           "badge": "Не путай",
           "lines": [
-            "**Entschuldigung** — привлечь внимание, переспросить, извиниться за помеху\n*Entschuldigung, wie ist Ihr Name?* (Извините, как Ваша фамилия?)",
-            "**Tut mir leid** — искренне сожалеть, что не можешь помочь\n*Tut mir leid, ich weiss es nicht.* (К сожалению, я не знаю.)"
+            "**Entschuldigung** — привлечь внимание, переспросить, извиниться за неловкость (например, случайно задели человека)\n*Entschuldigung, wie ist Ihr Name?* (Извините, как Ваша фамилия?)",
+            "**Tut mir leid** — сожалеть, когда не можешь помочь или отвечаешь «нет»\n*Tut mir leid, ich weiss es nicht.* (К сожалению, я не знаю.) · *Nein, tut mir leid.* (Нет, к сожалению.)"
           ]
         }
       ],
+      "tip": {
+        "title": "Auf Wiederhören — только по телефону",
+        "text": "Вживую прощаются словами **Auf Wiedersehen!** (буквально «до нового видения»), а по телефону — **Auf Wiederhören!** («до нового слышания»)."
+      },
       "examples": [
         {
-          "de": "Guten Tag. Ist Frau Bär da, bitte? — Einen Moment, bitte.",
-          "ru": "Добрый день. Госпожа Бер на месте? — Одну минутку, пожалуйста."
+          "de": "Guten Morgen. Ist Herr Stutz da? — Einen Moment, bitte.",
+          "ru": "Доброе утро. Господин Штутц на месте? — Одну минутку, пожалуйста."
         },
         {
-          "de": "Tut mir leid, Herr Stutz ist nicht da. — Ja, gut. Auf Wiederhören!",
-          "ru": "К сожалению, господина Штутца нет на месте. — Хорошо. До свидания!"
+          "de": "Tut mir leid, Herr Moser ist nicht da. — Ja, gut. Vielen Dank. Auf Wiederhören!",
+          "ru": "К сожалению, господина Мозера нет на месте. — Хорошо, большое спасибо. До свидания!"
         }
       ]
     },
@@ -576,11 +586,39 @@
       "variant": "tip",
       "badge": "Правописание",
       "title": "Что писать с заглавной буквы, а что с маленькой",
-      "body": "Немецкий — единственный крупный язык, где с заглавной буквы пишутся **все существительные** (не только имена), а слово `ich` (я) в середине фразы пишется с маленькой.\n\n## Пять простых правил\n• **Все существительные (Nomen)** — всегда с заглавной: `der Name`, `der Tag`, `die Firma`, `das Land`, `die Sprache`, `Deutsch`\n• **Начало предложения** — всегда с заглавной\n• **Имена, фамилии, города, страны** — с заглавной: *Lukas Bürgi*, *Zürich*, *Österreich*, *Schweiz*\n• **Вежливое Sie и Ihr** — с заглавной в любом месте фразы: *Woher kommen **Sie**? Wie ist **Ihr** Name?*\n• **ich и du** — в середине предложения всегда с маленькой (не путай с английским `I`): *Hallo, **ich** bin Lara. Wer bist **du**?*",
+      "body": "В немецком с заглавной буквы пишутся **все существительные** (не только имена), а слово `ich` (я) в середине фразы пишется с маленькой.",
+      "cards": [
+        {
+          "title": "С заглавной буквы",
+          "badge": "Gross",
+          "lines": [
+            "**Начало предложения** — ***W**oher kommen Sie?*",
+            "**Все существительные (Nomen)** — `der Name`, `der Tag`, `die Firma`, `das Land`, `die Sprache`, `Deutsch`",
+            "**Имена, фамилии, города, страны** — *Lukas Bürgi*, *Zürich*, *Österreich*, *Schweiz*",
+            "**Вежливые Sie и Ihr** в любом месте фразы — *Wie ist **Ihr** Name? Woher kommen **Sie**?*"
+          ]
+        },
+        {
+          "title": "С маленькой буквы",
+          "badge": "klein",
+          "lines": [
+            "**ich и du в середине фразы** — *Hallo, **ich** bin Anita. Und wie heisst **du**?*",
+            "**Глаголы, предлоги и короткие слова** — *komme*, *spreche*, *aus*, *gut*, *nicht*"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не путай с английским",
+        "text": "После английского многие пишут немецкое `ich` с большой буквы, как `I`. В немецком `ich` пишется с заглавной только в самом начале предложения."
+      },
       "examples": [
         {
           "de": "Guten Tag, ich bin Lukas Bürgi. Wie ist Ihr Name?",
           "ru": "Добрый день, я Лукас Бюрги. Как Ваша фамилия?"
+        },
+        {
+          "de": "Hallo, ich heisse Anita. Und wie heisst du?",
+          "ru": "Привет, меня зовут Анита. А как тебя зовут?"
         }
       ]
     },
@@ -589,7 +627,7 @@
       "variant": "swiss",
       "badge": "В Швейцарии · Адрес и визитка",
       "title": "Визитка, конверт, коды CH / FL / D / A и e-mail",
-      "body": "Чтобы заполнить анкету на курсы или прочитать визитку (`die Visitenkarte`), нужно знать девять базовых слов адреса и правила записи на конверте.",
+      "body": "Чтобы заполнить анкету на курсы или прочитать визитку (`die Visitenkarte`), нужно знать девять базовых слов адреса и порядок строк на конверте.",
       "table": {
         "caption": "Поля визитки и адреса",
         "headers": [
@@ -598,65 +636,61 @@
         ],
         "rows": [
           [
-            "**der Vorname, -n**",
+            "**der Vorname**",
             "имя (*Alina, Lorenzo*)"
           ],
           [
-            "**der Familienname, -n**\n*= der Nachname*",
+            "**der Familienname**\n*= der Nachname*",
             "фамилия (*Egger, Menardi*)"
           ],
           [
-            "**die Strasse, -n**",
+            "**die Strasse**",
             "улица (*Bahnhofstrasse*)"
           ],
           [
-            "**die Hausnummer, -n**",
+            "**die Hausnummer**",
             "номер дома (*72, 215*)"
           ],
           [
-            "**die Postleitzahl, -en**",
+            "**die Postleitzahl**",
             "почтовый индекс (*4057, 8002*)"
           ],
           [
-            "**der Ort, -e** / **die Stadt, ¨-e**",
+            "**der Ort** / **die Stadt**",
             "населённый пункт / город (*Basel, Zürich*)"
           ],
           [
-            "**das Land, ¨-er**",
+            "**das Land**",
             "страна (*Schweiz, Österreich*)"
           ],
           [
-            "**das Telefon, -e**",
+            "**das Telefon**",
             "телефон (*+41 61 822 94 33*)"
           ],
           [
-            "**das E-Mail, -s**",
+            "**das E-Mail**",
             "электронная почта (*alina@egger.ch*)"
           ]
         ]
       },
       "cards": [
         {
-          "title": "Порядок строк на конверте",
-          "badge": "Ein Brief",
+          "title": "Порядок строк на конверте (Ein Brief)",
+          "badge": "Адрес",
           "lines": [
             "1. **Frau / Herr** → 2. **Vorname Familienname** (*Elisabeth Huber*)",
             "3. **Strasse Hausnummer** (*Kurfürstenstrasse 22*) — номер дома всегда **после** улицы",
-            "4. **Postleitzahl Ort** (*8002 Zürich*) — индекс всегда **перед** городом"
-          ]
-        },
-        {
-          "title": "Как продиктовать e-mail вслух",
-          "badge": "Почта",
-          "lines": [
-            "`@` = **at** (эт) · `.` = **Punkt** (точка)\n`-` = **Bindestrich** (дефис) · `_` = **Unterstrich** (нижнее подчёркивание)",
-            "*alina.egger@bluewin.ch* → «alina Punkt egger at bluewin Punkt ch»"
+            "4. **Postleitzahl Ort** (*8002 Zürich* или на визитках *CH-8002 Zürich*) — индекс всегда **перед** городом"
           ]
         }
       ],
+      "tip": {
+        "title": "Как продиктовать e-mail вслух",
+        "text": "• `@` = **at** (эт) · `.` = **Punkt** (точка) · `-` = **Bindestrich** (дефис) · `_` = **Unterstrich** (нижнее подчёркивание).\n• *alina.egger@bluewin.ch* → «alina Punkt egger at bluewin Punkt ch»."
+      },
       "swissNote": {
         "title": "Коды стран региона и швейцарский адрес",
-        "text": "• **CH** — `die Schweiz` (Швейцария, 4-значный индекс: *8002 Zürich*, *6003 Luzern*, код телефона `+41`)\n• **FL** — `Liechtenstein` (Лихтенштейн, например *9494 Schaan*)\n• **D** — `Deutschland` (Германия, 5-значный индекс) · **A** — `Österreich` (Австрия)\n• В Швейцарии `das E-Mail` среднего рода, а `die Strasse` пишется через `ss`."
+        "text": "• **CH** — `die Schweiz` (Швейцария, 4-значный индекс: *CH-6003 Luzern*, код телефона `+41`)\n• **FL** — `Liechtenstein` (Лихтенштейн, *FL-9494 Schaan*)\n• **D** — `Deutschland` (Германия, 5-значный индекс) · **A** — `Österreich` (Австрия)\n• В Швейцарии слово `das E-Mail` среднего рода."
       },
       "examples": [
         {
@@ -687,11 +721,12 @@
           ]
         },
         {
-          "title": "Что значит в анкете (Formular)",
-          "badge": "Anmeldung",
+          "title": "Мини-бланк анкеты (Anmeldung)",
+          "badge": "Formular",
           "lines": [
-            "**Anmeldung** — регистрация, запись · **der Kurs** — курс (*Kurs A1/1 Deutsch*)",
-            "**Name / Familienname** — фамилия · **Vorname** — имя · **Ort** — город"
+            "**Herr / Frau** — обращение · **Name / Familienname** — фамилия · **Vorname** — имя",
+            "**Strasse / Hausnummer** — улица и дом · **Postleitzahl / Ort** — индекс и город",
+            "**Land** — страна · **E-Mail** — почта · **Telefon** — телефон · **Kurs** — курс (*Kurs A1/1 Deutsch*)"
           ]
         }
       ],
@@ -705,8 +740,8 @@
           "ru": "Меня зовут Карина. Я из Украины и сейчас в Швейцарии."
         },
         {
-          "de": "Ergänzen Sie bitte das Formular für den Deutschkurs.",
-          "ru": "Заполните, пожалуйста, бланк для курса немецкого."
+          "de": "Mein Familienname ist Alvarez, mein Vorname ist Lucia. Ich bin in Basel.",
+          "ru": "Моя фамилия Альварес, моё имя Лусия. Я в Базеле."
         }
       ]
     },
@@ -715,10 +750,43 @@
       "variant": "tip",
       "badge": "Итог · Чек-лист",
       "title": "Шесть частых ошибок перед проверкой",
-      "body": "Короткая проверка шести мест, где чаще всего путаются в этой теме.\n\n## На что смотреть\n• **Обращение и своё имя**\n  о себе без `Herr / Frau` (*Ich heisse Sofia Baumann*), на «Вы» — `Herr / Frau` + фамилия, на «ты» — имя\n• **Страны с артиклем после aus и in**\n  `aus / in der Schweiz`, `der Türkei`, `der Ukraine`, `aus dem / im Iran`, `aus / in den USA` — а города и `Polen / Deutschland` без артикля\n• **Окончания глаголов и смена у sprechen**\n  `du heisst` (две `s`), `du sprichst` (`e → i`), `ich bin / du bist / Sie sind`, подлежащее `ich / du / Sie` не опускается\n• **Порядок слов в вопросах**\n  W-вопрос — глагол 2-й (*Woher **kommen** Sie?*), вопрос «да/нет» — глагол 1-й (***Sprechen** Sie Deutsch?*)\n• **Заглавные буквы**\n  все существительные и вежливое `Sie / Ihr` с большой, `ich` в середине фразы с маленькой\n• **Entschuldigung vs Tut mir leid и телефон**\n  переспросить — `Entschuldigung`, сожалеть — `Tut mir leid`; прощание по телефону — `Auf Wiederhören`",
+      "body": "Короткая проверка шести мест, где чаще всего путаются в этой теме.",
+      "table": {
+        "caption": "Частая ошибка и правильный вариант",
+        "headers": [
+          "Как не надо",
+          "Как правильно"
+        ],
+        "rows": [
+          [
+            "Ich heisse Frau Baumann",
+            "**Ich heisse Sofia Baumann.**\n*О себе — без Herr / Frau*"
+          ],
+          [
+            "Ich komme aus Schweiz",
+            "**Ich komme aus der Schweiz.**\n*`die Schweiz / Türkei / Ukraine` → `aus der`; `der Iran` → `aus dem`; `die USA` → `aus den`*"
+          ],
+          [
+            "du sprechst / du heissst",
+            "**du sprichst / du heisst**\n*У `sprechen` меняется `e → i`, у `heissen` только две `s`*"
+          ],
+          [
+            "Jetzt ich bin in Bern",
+            "**Jetzt bin ich in Bern.**\n*Глагол всегда 2-й (в вопросах «да/нет» — 1-й: `Sprechen Sie Deutsch?`)*"
+          ],
+          [
+            "Hallo, Ich bin Lara. Wie ist ihr Name?",
+            "**Hallo, ich bin Lara. Wie ist Ihr Name?**\n*`ich` в середине с маленькой, вежливое `Sie / Ihr` и все существительные — с большой*"
+          ],
+          [
+            "Entschuldigung, Frau Bär ist nicht da",
+            "**Tut mir leid, Frau Bär ist nicht da.**\n*Переспросить — `Entschuldigung`, сожалеть — `Tut mir leid`; по телефону — `Auf Wiederhören`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарские маркеры урока",
-        "text": "`Grüezi`, `Hoi`, `Salü`, `Adieu` · `aus der Schweiz` / `in der Schweiz` · `das E-Mail` (средний род) · `CH` и 4-значный индекс · всегда `ss` вместо `ß` (`heissen`, `weiss`, `Strasse`, `Tschüss`)"
+        "text": "`Grüezi`, `Hoi`, `Salü`, `Adieu` · `aus der Schweiz` / `in der Schweiz` · `das E-Mail` (средний род) · `CH` и 4-значный индекс · `Freiburg / Fribourg`, `Biel / Bienne`."
       },
       "examples": [
         {
@@ -733,7 +801,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 главных конструкций Лекции 1",
+    "title": "10 главных фраз урока",
     "intro": "Опорные фразы по всем темам урока.",
     "items": [
       {
@@ -821,8 +889,8 @@
       "id": "step-2",
       "order": 2,
       "badge": "Урок 2",
-      "title": "Глаголы, порядок слов и два типа вопросов",
-      "subtitle": "Спряжение, глагол на 2-м месте, инверсия, W-вопросы и Ja-/Nein-Frage",
+      "title": "Глаголы, порядок слов и вопросы",
+      "subtitle": "Спряжение, глагол на 2-м месте, W-вопросы и короткие вопросы «да / нет»",
       "minutes": 7,
       "items": [
         {
@@ -859,8 +927,8 @@
       "id": "step-3",
       "order": 3,
       "badge": "Урок 3",
-      "title": "Страны (aus и in), языки и живые реакции",
-      "subtitle": "aus / in der Schweiz, страны с артиклем, языки и small talk",
+      "title": "Страны (aus), языки и живые реакции",
+      "subtitle": "aus der Schweiz, страны с артиклем, языки и короткие реакции",
       "minutes": 7,
       "items": [
         {
@@ -1465,18 +1533,17 @@
     {
       "id": "l01-s6-02",
       "stepId": "step-6",
-      "topic": "Итог · Орфография CH",
+      "topic": "Итог · Представление",
       "type": "choice",
-      "promptRu": "Какая фраза написана правильно по швейцарскому стандарту?",
+      "promptRu": "Как правильно представиться на «Вы» при знакомстве?",
       "options": [
-        "Ich heiße Lara. Ich weiß es nicht.",
-        "Ich heisse Lara. Ich weiss es nicht.",
-        "Ich heisse Lara. Ich weiß es nicht.",
-        "Ich heiße Lara. Ich weiss es nicht."
+        "Guten Tag, ich heisse Frau Baumann.",
+        "Guten Tag, mein Name ist Sofia Baumann.",
+        "Guten Tag, mein Name bin Sofia Baumann.",
+        "Guten Tag, Frau Sofia."
       ],
       "correctIndex": 1,
-      "explanationRu": "В Швейцарии буквы `ß` нет — всегда пишут `ss`: **heisse**, **weiss**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "Говоря о себе, `Herr / Frau` не ставят, а с `Mein Name` всегда идёт глагол **ist**: **Mein Name ist Sofia Baumann.**"
     },
     {
       "id": "l01-s6-03",
@@ -1716,28 +1783,28 @@
       "id": "l01-p-09",
       "stepId": "step-1",
       "practiceTopicId": "pt-01-a",
-      "topic": "A · Региональные приветствия",
+      "topic": "A · Приветствия в Швейцарии",
       "type": "match",
-      "promptRu": "Соедини приветствие или прощание с регионом:",
+      "promptRu": "Соедини приветствие или прощание с ситуацией:",
       "pairs": [
         {
           "left": "Grüezi!",
-          "right": "Швейцария (вежливо)"
+          "right": "вежливо в любое время дня"
+        },
+        {
+          "left": "Hoi! / Salü!",
+          "right": "привет на «ты» с друзьями"
         },
         {
           "left": "Adieu!",
-          "right": "Швейцария (до свидания)"
+          "right": "вежливое «до свидания»"
         },
         {
-          "left": "Moin!",
-          "right": "север Германии"
-        },
-        {
-          "left": "Servus!",
-          "right": "юг Германии и Австрия"
+          "left": "Auf Wiederhören!",
+          "right": "прощание по телефону"
         }
       ],
-      "explanationRu": "В Швейцарии говорят `Grüezi` и `Adieu`, на севере Германии — `Moin`, на юге и в Австрии — `Servus`."
+      "explanationRu": "В Швейцарии вежливо здороваются `Grüezi!`, на «ты» — `Hoi!` или `Salü!`, вежливо прощаются `Adieu!`, а по телефону говорят `Auf Wiederhören!`."
     },
     {
       "id": "l01-p-10",
@@ -2321,7 +2388,7 @@
         "dem E-Mail"
       ],
       "correctIndex": 0,
-      "explanationRu": "В Швейцарии `das E-Mail` среднего рода (в Германии чаще `die E-Mail`)."
+      "explanationRu": "В Швейцарии слово `E-Mail` среднего рода: **das E-Mail**."
     },
     {
       "id": "l01-p-38",
@@ -2560,18 +2627,17 @@
       "id": "l01-p-48",
       "stepId": "step-6",
       "practiceTopicId": "pt-01-test",
-      "topic": "Итог · Орфография CH",
+      "topic": "Итог · Адрес в Швейцарии",
       "type": "choice",
-      "promptRu": "Какой адрес написан по нормам Швейцарии?",
+      "promptRu": "Какой адрес записан в правильном порядке для Швейцарии?",
       "options": [
-        "Bahnhofstraße 72, 6003 Luzern",
+        "72 Bahnhofstrasse, 6003 Luzern",
         "Bahnhofstrasse 72, 6003 Luzern",
-        "Bahnhofstraße 72, Luzern 6003",
-        "72 Bahnhofstrasse, 6003 Luzern"
+        "Bahnhofstrasse 72, Luzern 6003",
+        "6003 Luzern, Bahnhofstrasse 72"
       ],
       "correctIndex": 1,
-      "explanationRu": "В Швейцарии всегда пишут `Strasse` через `ss`, номер дома после улицы, а 4-значный индекс перед городом.",
-      "allowEszettInDistractors": true
+      "explanationRu": "В швейцарском адресе номер дома всегда стоит после улицы, а 4-значный индекс — перед городом: **Bahnhofstrasse 72, 6003 Luzern**."
     },
     {
       "id": "l01-p-49",
@@ -3668,6 +3734,195 @@
       "translationRu": "почтовый индекс",
       "exampleDe": "Die Postleitzahl ist 8713.",
       "exampleRu": "Почтовый индекс — 8713."
+    },
+    {
+      "id": "l01-arabisch",
+      "section": "C",
+      "article": null,
+      "word": "Arabisch",
+      "partOfSpeech": "noun",
+      "translationRu": "арабский язык",
+      "exampleDe": "Samira spricht Arabisch und Französisch.",
+      "exampleRu": "Самира говорит по-арабски и по-французски."
+    },
+    {
+      "id": "l01-griechisch",
+      "section": "C",
+      "article": null,
+      "word": "Griechisch",
+      "partOfSpeech": "noun",
+      "translationRu": "греческий язык",
+      "exampleDe": "Ich spreche Griechisch und Englisch.",
+      "exampleRu": "Я говорю по-гречески и по-английски."
+    },
+    {
+      "id": "l01-rumaenisch",
+      "section": "C",
+      "article": null,
+      "word": "Rumänisch",
+      "partOfSpeech": "noun",
+      "translationRu": "румынский язык",
+      "exampleDe": "Ich spreche Rumänisch und ein bisschen Deutsch.",
+      "exampleRu": "Я говорю по-румынски и немного по-немецки."
+    },
+    {
+      "id": "l01-spanisch",
+      "section": "C",
+      "article": null,
+      "word": "Spanisch",
+      "partOfSpeech": "noun",
+      "translationRu": "испанский язык",
+      "exampleDe": "Ich spreche Deutsch und ein bisschen Spanisch.",
+      "exampleRu": "Я говорю по-немецки и немного по-испански."
+    },
+    {
+      "id": "l01-tuerkisch",
+      "section": "C",
+      "article": null,
+      "word": "Türkisch",
+      "partOfSpeech": "noun",
+      "translationRu": "турецкий язык",
+      "exampleDe": "Ali spricht Türkisch und Deutsch.",
+      "exampleRu": "Али говорит по-турецки и по-немецки."
+    },
+    {
+      "id": "l01-ungarisch",
+      "section": "C",
+      "article": null,
+      "word": "Ungarisch",
+      "partOfSpeech": "noun",
+      "translationRu": "венгерский язык",
+      "exampleDe": "Ich spreche Ungarisch und Deutsch.",
+      "exampleRu": "Я говорю по-венгерски и по-немецки."
+    },
+    {
+      "id": "l01-persisch",
+      "section": "C",
+      "article": null,
+      "word": "Persisch",
+      "partOfSpeech": "noun",
+      "translationRu": "персидский язык",
+      "exampleDe": "Aha, Sie sprechen auch Persisch?",
+      "exampleRu": "Ага, Вы говорите и по-персидски?"
+    },
+    {
+      "id": "l01-portugiesisch",
+      "section": "C",
+      "article": null,
+      "word": "Portugiesisch",
+      "partOfSpeech": "noun",
+      "translationRu": "португальский язык",
+      "exampleDe": "Hugo spricht Portugiesisch und ein bisschen Deutsch.",
+      "exampleRu": "Хуго говорит по-португальски и немного по-немецки."
+    },
+    {
+      "id": "l01-bulgarisch",
+      "section": "C",
+      "article": null,
+      "word": "Bulgarisch",
+      "partOfSpeech": "noun",
+      "translationRu": "болгарский язык",
+      "exampleDe": "Ich spreche Bulgarisch und Deutsch.",
+      "exampleRu": "Я говорю по-болгарски и по-немецки."
+    },
+    {
+      "id": "l01-liechtenstein",
+      "section": "E",
+      "article": null,
+      "word": "Liechtenstein",
+      "wordNote": "aus Liechtenstein",
+      "partOfSpeech": "noun",
+      "translationRu": "Лихтенштейн",
+      "exampleDe": "FL steht für Liechtenstein.",
+      "exampleRu": "FL обозначает Лихтенштейн."
+    },
+    {
+      "id": "l01-indien",
+      "section": "C",
+      "article": null,
+      "word": "Indien",
+      "wordNote": "aus Indien",
+      "partOfSpeech": "noun",
+      "translationRu": "Индия",
+      "exampleDe": "Ich bin Rajani. Ich komme aus Indien.",
+      "exampleRu": "Я Раджани. Я из Индии."
+    },
+    {
+      "id": "l01-irak",
+      "section": "C",
+      "article": "der",
+      "word": "Irak",
+      "wordNote": "aus dem Irak",
+      "partOfSpeech": "noun",
+      "translationRu": "Ирак",
+      "exampleDe": "Er kommt aus dem Irak.",
+      "exampleRu": "Он из Ирака."
+    },
+    {
+      "id": "l01-jemen",
+      "section": "C",
+      "article": "der",
+      "word": "Jemen",
+      "wordNote": "aus dem Jemen",
+      "partOfSpeech": "noun",
+      "translationRu": "Йемен",
+      "exampleDe": "Woher kommst du, Amir? — Aus dem Jemen.",
+      "exampleRu": "Откуда ты, Амир? — Из Йемена."
+    },
+    {
+      "id": "l01-sudan",
+      "section": "C",
+      "article": "der",
+      "word": "Sudan",
+      "wordNote": "aus dem Sudan",
+      "partOfSpeech": "noun",
+      "translationRu": "Судан",
+      "exampleDe": "Woher kommst du? — Aus dem Sudan.",
+      "exampleRu": "Откуда ты? — Из Судана."
+    },
+    {
+      "id": "l01-eritrea",
+      "section": "C",
+      "article": null,
+      "word": "Eritrea",
+      "wordNote": "aus Eritrea",
+      "partOfSpeech": "noun",
+      "translationRu": "Эритрея",
+      "exampleDe": "Ich komme aus Eritrea.",
+      "exampleRu": "Я из Эритреи."
+    },
+    {
+      "id": "l01-thailand",
+      "section": "C",
+      "article": null,
+      "word": "Thailand",
+      "wordNote": "aus Thailand",
+      "partOfSpeech": "noun",
+      "translationRu": "Таиланд",
+      "exampleDe": "Ich komme aus Thailand.",
+      "exampleRu": "Я из Таиланда."
+    },
+    {
+      "id": "l01-portugal",
+      "section": "C",
+      "article": null,
+      "word": "Portugal",
+      "wordNote": "aus Portugal",
+      "partOfSpeech": "noun",
+      "translationRu": "Португалия",
+      "exampleDe": "Ich heisse Hugo und komme aus Portugal.",
+      "exampleRu": "Меня зовут Хуго, и я из Португалии."
+    },
+    {
+      "id": "l01-ghana",
+      "section": "C",
+      "article": null,
+      "word": "Ghana",
+      "wordNote": "aus Ghana",
+      "partOfSpeech": "noun",
+      "translationRu": "Гана",
+      "exampleDe": "Ich heisse Ebo und komme aus Ghana.",
+      "exampleRu": "Меня зовут Эбо, и я из Ганы."
     }
   ]
 }

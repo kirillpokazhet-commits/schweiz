@@ -4,13 +4,13 @@
     {
       "id": "ins-06-1a",
       "variant": "rule",
-      "badge": "Погода й температура",
-      "title": "Як описувати погоду й називати температуру",
-      "body": "У німецькому реченні завжди потрібен підмет. Тому погоду описують через безособовий займенник `es` (*unpersönliches Pronomen* — формальний підмет без перекладу: *Es regnet* — іде дощ, *Es ist warm* — тепло) або називають явище напряму (*Die Sonne scheint* — світить сонце).\n\n## Основні фрази прогнозу\n• **Опади й небо** — *Es regnet* (іде дощ) · *Es schneit* (іде сніг) · *Die Sonne scheint* (світить сонце) · *Es gibt viele Wolken* (багато хмар)\n• **Відчуття** — *Es ist warm / heiss / kalt / windig / bewölkt / sonnig / angenehm* (тепло / спекотно / холодно / вітряно / хмарно / сонячно / приємно)\n• **Заперечення погоди** — *Es regnet nicht* (дощ не йде) · *Es ist nicht windig* (не вітряно) · *Das Wetter ist nicht so gut* (погода не дуже)\n• **Зміни в прогнозі** — *Es fällt Regen* (випадає дощ) · *Es bleibt trocken* (залишається сухо) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad* (температура піднімається до 16 / опускається до 10 градусів)",
+      "badge": "Погода і температура",
+      "title": "Як описувати погоду та називати температуру",
+      "body": "У німецькому реченні завжди потрібен підмет. Тому погоду описують через безособове `es` (*Es regnet* — іде дощ, *Es ist warm* — тепло) або називають явище напряму (*Die Sonne scheint* — світить сонце).\n\n## Зміни та заперечення у прогнозі\n• **Заперечення** — *Es regnet nicht* (дощ не йде) · *Es ist nicht windig* (не вітряно)\n• **Прогноз** — *Es fällt Regen* (випадає дощ) · *Es bleibt trocken* (залишається сухо) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad*",
       "table": {
-        "caption": "Погода й температура в мовленні",
+        "caption": "Погода і температура в мовленні",
         "headers": [
-          "Німецька",
+          "Німецькою",
           "Переклад"
         ],
         "rows": [
@@ -19,36 +19,24 @@
             "Яка погода?"
           ],
           [
-            "**Die Sonne scheint.**",
-            "Світить сонце."
+            "**Die Sonne scheint.** / **Es ist sonnig.**",
+            "Світить сонце. / Сонячно."
           ],
           [
-            "**Es regnet. / Es schneit.**",
+            "**Es regnet.** / **Es schneit.**",
             "Іде дощ. / Іде сніг."
           ],
           [
-            "**Es ist bewölkt / stark bewölkt.**",
-            "Хмарно / сильно хмарно."
+            "**Es ist bewölkt / windig.**",
+            "Хмарно / вітряно."
           ],
           [
-            "**Es ist windig / sonnig.**",
-            "Вітряно / сонячно."
+            "**Es ist warm / heiss / kalt / angenehm.**",
+            "Тепло / спекотно / холодно / приємно."
           ],
           [
-            "**Es sind 25 Grad. Es ist warm.**",
-            "25 градусів. Тепло."
-          ],
-          [
-            "**Es sind nur 7 Grad. Es ist kalt.**",
-            "Лише 7 градусів. Холодно."
-          ],
-          [
-            "**Es ist minus ein Grad.**",
-            "Мінус один градус."
-          ],
-          [
-            "**Es sind minus zwei Grad.**\n*zwei Grad unter Null*",
-            "Мінус два градуси / два градуси нижче нуля."
+            "**Es sind 25 Grad.** / **Es ist minus ein Grad.**",
+            "25 градусів. / Мінус один градус (*zwei Grad unter Null*)."
           ]
         ]
       },
@@ -57,8 +45,8 @@
         "text": "У німецькій температура узгоджується в числі з кількістю градусів: з одиницею потрібне дієслово в однині — `Es ist ein Grad` / `Es ist minus ein Grad`, а з усіма іншими числами (разом із нулем) — у множині `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. Саме слово `Grad` після цифр закінчення не змінює."
       },
       "swissNote": {
-        "title": "Правопис heiss і регіони в прогнозі",
-        "text": "• У Швейцарії `heiss` (спекотний) і підпис на листівці `Liebe Grüsse` завжди пишуться через `ss`, без `ß`.\n• У швейцарських прогнозах погоди часто звучать регіони `Deutschschweiz` (німецькомовна Швейцарія), `Ostschweiz` (східна), `Westschweiz` (західна), `Südschweiz` (південна), `Wallis` (Вале) і `Engadin` (Енгадін)."
+        "title": "Регіони прогнозу погоди у Швейцарії",
+        "text": "У швейцарських зведеннях погоди часто звучать регіони `Deutschschweiz` (німецькомовна Швейцарія), `Ostschweiz` (східна), `Westschweiz` (західна), `Südschweiz` (південна), `Wallis` (Вале) та `Engadin` (Енгадін)."
       },
       "examples": [
         {
@@ -301,8 +289,8 @@
         }
       ],
       "swissNote": {
-        "title": "Швейцарське меню кіоску й пікніка",
-        "text": "• **das Wienerli, -** — віденська сосиска (*1 Paar Wienerli mit Kartoffelsalat*, у Німеччині *Wiener Würstchen*).\n• **die Glace, -** — морозиво (*Zimt-Glace* — морозиво з корицею; у Німеччині *das Eis*).\n• **das Cola, -s** — у Швейцарії середнього роду (*Ich möchte ein Cola*, у Німеччині *eine Cola*).\n• **Rivella** — класичний швейцарський газований напій на молочній сироватці.\n• **die Früchte** (Pl.) — стандартне слово для фруктів у Швейцарії (у Німеччині частіше *das Obst*).\n• **das Muulörgeli, -** — швейцарська назва губної гармоніки (у Німеччині *die Mundharmonika*)."
+        "title": "Швейцарське меню кіоску і пікніка",
+        "text": "• **das Wienerli, -** — віденська сосиска (*1 Paar Wienerli mit Kartoffelsalat*).\n• **die Glace, -** — морозиво (*Zimt-Glace* — морозиво з корицею).\n• **das Cola, -s** — у Швейцарії середнього роду (*Ich möchte ein Cola*).\n• **Rivella** — класичний швейцарський газований напій на молочній сироватці.\n• **die Früchte** (Pl.) — стандартне слово для фруктів у Швейцарії.\n• **das Muulörgeli, -** — швейцарська назва губної гармошки."
       },
       "examples": [
         {
@@ -454,7 +442,7 @@
       ],
       "swissNote": {
         "title": "Velo fahren, grillieren і дозвілля у Швейцарії",
-        "text": "• У Швейцарії велосипед майже завжди називають **das Velo, -s** (*Ich fahre gern Velo*, поряд із німецьким *das Fahrrad*).\n• Смажити на грилі по-швейцарськи — **grillieren** (*Im Sommer grilliere ich gern*, у Німеччині *grillen*).\n• Слова `Fussball` і `Spass` завжди пишуться через `ss`.\n• За швейцарською культурною статистикою у вільний час найчастіше співають (`Singen`, 18 %), малюють (`Zeichnen, Malen`, 16 %), фотографують і грають на інструментах (по 15 %)."
+        "text": "• У Швейцарії велосипед називають **das Velo, -s** (*Ich fahre gern Velo*).\n• Смажити на грилі по-швейцарськи — **grillieren** (*Im Sommer grilliere ich gern*).\n• За швейцарською культурною статистикою у вільний час найчастіше співають (`Singen`, 18 %), малюють (`Zeichnen, Malen`, 16 %), фотографують і грають на інструментах (по 15 %)."
       },
       "examples": [
         {
@@ -548,7 +536,7 @@
       "variant": "rule",
       "badge": "Граматика · Vokalwechsel",
       "title": "Зміна a → ä (fahren, schlafen) і порядок слів про хобі",
-      "body": "Друга велика група сильних дієслів змінює у формах `du` і `er/es/sie` голосний `a` на `ä`: `fahren` (їхати), `schlafen` (спати), `anfangen` (починати: `du fängst an, er fängt an`), `fallen` (падати: `es fällt Regen`) і `gefallen` (подобатися: `es gefällt mir`).\n\n## Порядок слів з In meiner Freizeit\n• **Звичайний порядок** — `Ich treffe in meiner Freizeit gern Freunde.` (Я у вільний час люблю зустрічатися з друзями.)\n• **Початок із часу** — `In meiner Freizeit treffe ich gern Freunde.` — уся фраза `In meiner Freizeit` займає 1-ше місце, дієслово `treffe` має стояти на 2-му, а `ich` переходить на 3-тє",
+      "body": "Друга велика група сильних дієслів змінює у формах `du` і `er/es/sie` голосну `a` на `ä`: `fahren` (їхати), `schlafen` (спати), `anfangen` (`fängt an`), `fallen` (`es fällt Regen`) і `gefallen` (`es gefällt mir`).",
       "table": {
         "caption": "Дієвідмінювання дієслів із переходом a → ä",
         "headers": [
@@ -589,6 +577,16 @@
           ]
         ]
       },
+      "cards": [
+        {
+          "title": "Порядок слів з In meiner Freizeit",
+          "badge": "Дієслово 2-ге",
+          "lines": [
+            "Звичайний порядок: *Ich **treffe** in meiner Freizeit gern Freunde.*\nЯ у вільний час люблю зустрічатися з друзями.",
+            "Початок із часу: *In meiner Freizeit **treffe** ich gern Freunde.*\nУся фраза `In meiner Freizeit` займає 1-ше місце, дієслово залишається 2-м, а `ich` переходить на 3-тє."
+          ]
+        }
+      ],
       "tip": {
         "title": "Форма ihr ніколи не змінює голосний",
         "text": "Коли звертаєшся до компанії друзів на `ihr`, кореневий голосний завжди залишається звичайним: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
@@ -769,7 +767,7 @@
       },
       "swissNote": {
         "title": "SBB, Halbtax і правило для велосипеда",
-        "text": "• **SBB CFF FFS** — Швейцарські федеральні залізниці (трьома мовами країни).\n• **das Billett, -e** — квиток (у Німеччині *die Fahrkarte*); **das Halbtax** — абонемент зі знижкою 50 % на громадський транспорт.\n• **das Velobillett** — квиток для звичайного велосипеда в поїзді. Складаний велосипед у чохлі (*zusammengeklappt und in einer Tasche*) можна везти безкоштовно як ручну поклажу (*kostenlos als Handgepäck*)."
+        "text": "• **SBB CFF FFS** — Швейцарські федеральні залізниці (трьома мовами країни).\n• **das Billett, -e** — квиток; **das Halbtax** — абонемент зі знижкою 50 % на громадський транспорт.\n• **das Velobillett** — квиток для звичайного велосипеда в поїзді. Складаний велосипед у чохлі (*zusammengeklappt und in einer Tasche*) можна везти безкоштовно як ручну поклажу (*kostenlos als Handgepäck*)."
       },
       "examples": [
         {
@@ -791,48 +789,26 @@
       "variant": "swiss",
       "badge": "У Швейцарії · Робота",
       "title": "Робочий графік змін: як читати Arbeitsplan у Spitex",
-      "body": "У службах догляду та на змінній роботі завдання на день розписані в таблиці **Arbeitsplan** (робочий план): час, прізвище клієнта та позначки потрібних дій.",
-      "table": {
-        "caption": "Слова з робочого графіка Spitex",
-        "headers": [
-          "Термін або завдання",
-          "Переклад"
-        ],
-        "rows": [
-          [
-            "**Frühdienst**",
-            "ранкова робоча зміна"
-          ],
-          [
-            "**Klient / Klientin**",
-            "клієнт / клієнтка"
-          ],
-          [
-            "**Pause / Unterschrift**",
-            "перерва / підпис"
-          ],
-          [
-            "**beim Aufstehen helfen**",
-            "допомогти встати"
-          ],
-          [
-            "**duschen und Zähne putzen**",
-            "прийняти душ і почистити зуби"
-          ],
-          [
-            "**Frühstück / Mittagessen machen**",
-            "приготувати сніданок / обід"
-          ],
-          [
-            "**beim Essen helfen**",
-            "допомогти з їжею"
-          ],
-          [
-            "**vorlesen / zusammen spielen**",
-            "почитати вголос / пограти разом"
+      "body": "У службах догляду та на змінній роботі завдання на день розписані в таблиці **Arbeitsplan** (робочий план): час, прізвище клієнта і позначки потрібних дій.",
+      "cards": [
+        {
+          "title": "Зміна та оформлення графіка",
+          "badge": "Arbeitsplan",
+          "lines": [
+            "**Frühdienst** — ранкова робоча зміна · **Pause** — перерва",
+            "**Klient / Klientin** — клієнт / клієнтка · **Unterschrift** — підпис"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Завдання з догляду",
+          "badge": "Aufgaben",
+          "lines": [
+            "**beim Aufstehen helfen** (допомогти встати) · **duschen und Zähne putzen** (прийняти душ і почистити зуби)",
+            "**Frühstück / Mittagessen machen** (приготувати сніданок / обід) · **beim Essen helfen** (допомогти з їжею)",
+            "**vorlesen / zusammen spielen** (почитати вголос / погратися разом)"
+          ]
+        }
+      ],
       "swissNote": {
         "title": "Що таке Spitex і як пишуть час у графіку",
         "text": "• **Spitex** — швейцарська служба медичного й побутового догляду вдома (скорочення від *spitalexterne Hilfe und Pflege*).\n• У швейцарських розкладах і графіках години та хвилини часто розділяють крапкою: `06.15–11.15 Uhr`."
@@ -852,11 +828,40 @@
       "id": "ins-06-6a",
       "variant": "tip",
       "badge": "Підсумок · Чек-лист",
-      "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка перевірка п'яти місць, де найчастіше втрачають точність.\n\n## На що дивитися\n• **Akkusativ лише в чоловічому роді**\n  `den Sommer`, `einen Salat`, `keinen Kuchen`, `meinen Schrank` — а в середньому, жіночому й у множині форми не змінюються (`ein Brötchen`, `eine Bratwurst`, `keine Glace`, `keine Pommes frites`)\n• **der / den проти im із порами року й сторонами світу**\n  *Ich finde den Sommer schön* / *Mir gefällt der Norden*, але на питання «коли / де?» завжди `im`: *Im Sommer ist es warm*, *Im Norden ist es windig*\n• **Doch замість Ja на заперечне питання**\n  *Gefällt dir das Wetter nicht?* — ствердна відповідь лише `Doch`, заперечна — `Nein`\n• **Vokalwechsel лише в du та er/es/sie**\n  `du liest`, `sie fährt Velo`, `er nimmt`, `du triffst` — а в `ihr` голосний не змінюється (`ihr lest`, `ihr fahrt`, `ihr nehmt`)\n• **Градуси й два значення finden**\n  `Es sind 25 Grad` (але `Es ist minus ein Grad`); `finden` означає і «вважати» (*Ich finde Sport super*), і «знаходити» (*Ich finde den Käse nicht*)",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка перевірка п’яти місць, де найчастіше втрачають точність.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "Ich möchte ein Salat / eine Cola",
+            "**einen Salat** (`der → den / einen`), **ein Cola** (`das` у CH)\n*В Akkusativ змінюється лише чоловічий рід*"
+          ],
+          [
+            "In Sommer / Ich finde im Sommer schön",
+            "**Im Sommer** (коли?) · **Ich finde den Sommer schön** (Akkusativ) · **Mir gefällt der Norden** (Nominativ)"
+          ],
+          [
+            "Gefällt dir das Wetter nicht? — Ja!",
+            "**Doch!** (заперечую негативне запитання) / **Nein.** (підтверджую заперечення)"
+          ],
+          [
+            "ihr liest / ihr fahrt → *fährt*?",
+            "**du liest / sie fährt**, але **ihr lest / ihr fahrt / ihr nehmt**\n*Зміна голосної лише в `du` і `er/es/sie`*"
+          ],
+          [
+            "Es ist 25 Grad",
+            "**Es sind 25 Grad** (але **Es ist minus ein Grad**)\n*`finden` = «вважати» і «знаходити»*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "`das Velo` (`Velo fahren`) · `grillieren` · `die Glace` · `das Wienerli` · `das Cola` · `die Früchte` · `das Muulörgeli` · `das Billett / Velobillett / Halbtax` · `Spitex` · завжди `ss` замість `ß` (`heiss`, `Fussball`, `Spass`, `Ermässigung`, `Liebe Grüsse`)."
+        "text": "`das Velo` (`Velo fahren`) · `grillieren` · `die Glace` · `das Wienerli` · `das Cola` · `die Früchte` · `das Muulörgeli` · `das Billett / Velobillett / Halbtax` · `Spitex`."
       },
       "examples": [
         {
@@ -871,7 +876,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 головних конструкцій Лекції 6",
+    "title": "10 головних фраз уроку",
     "intro": "Опорні фрази за всіма темами уроку.",
     "items": [
       {
@@ -1811,16 +1816,15 @@
       "practiceTopicId": "pt-06-a",
       "topic": "A · Листівка з відпустки",
       "type": "choice",
-      "promptRu": "Як правильно написати в листівці «Дуже спекотно й близько 35 градусів. Із любов'ю, Доротея» за швейцарським стандартом?",
+      "promptRu": "Як правильно написати в листівці «Дуже спекотно і 35 градусів. З любов’ю, Доротея»?",
       "options": [
-        "Es ist sehr heiss und es sind 35 Grad. Liebe Grüsse Dorothea",
-        "Es ist sehr heiß und es sind 35 Grad. Liebe Grüße, Dorothea",
-        "Es ist sehr heiss und es ist 35 Grad. Liebe Grüße! Dorothea",
-        "Es sind sehr heiß und es sind 35 Grad. Liebe Grüsse Dorothea"
+        "Es ist sehr heiss und es sind 35 Grad. Liebe Grüsse Dorothea",
+        "Es ist sehr heiss und es ist 35 Grad. Liebe Grüsse, Dorothea",
+        "Es sind sehr heiss und es sind 35 Grad. Liebe Grüsse! Dorothea",
+        "Es ist sehr heiss und es sind 35 Grads. Liebe Grüsse Dorothea"
       ],
       "correctIndex": 0,
-      "allowEszettInDistractors": true,
-      "explanationRu": "У Швейцарії завжди `ss` (`heiss`, `Grüsse`), із числом 35 стоїть `Es sind`, а після підпису `Liebe Grüsse` розділові знаки не ставлять."
+      "explanationRu": "Із числом 35 стоїть `Es sind`, слово `Grad` не отримує `-s`, а після підпису `Liebe Grüsse` у Швейцарії розділові знаки не ставлять."
     },
     {
       "id": "l06-p-08",
@@ -2526,18 +2530,17 @@
       "id": "l06-p-41",
       "stepId": "step-6",
       "practiceTopicId": "pt-06-test",
-      "topic": "Підсумок · Швейцарська орфографія",
+      "topic": "Підсумок · Зміна голосної в дієсловах",
       "type": "choice",
-      "promptRu": "Яка фраза повністю відповідає швейцарському правопису (без ß)?",
+      "promptRu": "У якому реченні всі форми дієслів правильні?",
       "options": [
-        "Im Sommer spiele ich Fussball. Das macht Spass, auch wenn es heiss ist.",
-        "Im Sommer spiele ich Fußball. Das macht Spass, auch wenn es heiss ist.",
-        "Im Sommer spiele ich Fussball. Das macht Spaß, auch wenn es heiß ist.",
-        "Im Sommer spiele ich Fußball. Das macht Spaß, auch wenn es heiß ist."
+        "Du liest gern Krimis, und ihr fahrt am Wochenende Velo.",
+        "Du lest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du liest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du lisst gern Krimis, und ihr fahrt am Wochenende Velo."
       ],
       "correctIndex": 0,
-      "allowEszettInDistractors": true,
-      "explanationRu": "У Швейцарії літера `ß` не вживається: **Fussball**, **Spass**, **heiss** завжди пишуться через `ss`."
+      "explanationRu": "Зміна голосної відбувається лише в `du` і `er/es/sie` (**du liest**), а у формі `ihr` голосна не змінюється (**ihr fahrt**)."
     },
     {
       "id": "l06-p-42",
@@ -2599,23 +2602,23 @@
       "practiceTopicId": "pt-06-test",
       "topic": "Підсумок · Швейцарські слова уроку",
       "type": "match",
-      "promptRu": "З'єднай швейцарське слово з його німецьким відповідником або значенням:",
+      "promptRu": "Поєднай швейцарське слово з його значенням:",
       "pairs": [
         {
           "left": "das Velo",
-          "right": "велосипед (das Fahrrad)"
+          "right": "велосипед"
         },
         {
           "left": "grillieren",
-          "right": "смажити на грилі (grillen)"
+          "right": "смажити на грилі"
         },
         {
           "left": "das Billett",
-          "right": "квиток (die Fahrkarte)"
+          "right": "квиток"
         },
         {
           "left": "die Früchte",
-          "right": "фрукти (das Obst)"
+          "right": "фрукти"
         }
       ],
       "explanationRu": "`das Velo`, `grillieren`, `das Billett` і `die Früchte` — живий швейцарський стандарт."
@@ -3962,6 +3965,114 @@
       "translationRu": "квиток для провезення велосипеда",
       "exampleDe": "Mit einem Velobillett können Sie das Velo im Zug mitnehmen.",
       "exampleRu": "Із квитком для велосипеда Ви можете взяти велосипед у поїзд."
+    },
+    {
+      "id": "l06-zug",
+      "section": "E",
+      "article": "der",
+      "word": "Zug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "поїзд",
+      "exampleDe": "Er fährt am Wochenende mit dem Zug nach Basel.",
+      "exampleRu": "На вихідних він їде поїздом до Базеля."
+    },
+    {
+      "id": "l06-bahnhof",
+      "section": "E",
+      "article": "der",
+      "word": "Bahnhof",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "вокзал",
+      "exampleDe": "Ich kaufe das Billett am Bahnhof.",
+      "exampleRu": "Я купую квиток на вокзалі."
+    },
+    {
+      "id": "l06-hinfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Hinfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "поїздка туди",
+      "exampleDe": "Die Hinfahrt ist am Freitag.",
+      "exampleRu": "Поїздка туди — у п’ятницю."
+    },
+    {
+      "id": "l06-rueckfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Rückfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "поїздка назад",
+      "exampleDe": "Hin- und Rückfahrt, 2. Klasse.",
+      "exampleRu": "Туди і назад, 2-й клас."
+    },
+    {
+      "id": "l06-ermaessigung",
+      "section": "E",
+      "article": "die",
+      "word": "Ermässigung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "знижка, пільга",
+      "exampleDe": "Ermässigung: Halbtax.",
+      "exampleRu": "Знижка: Halbtax."
+    },
+    {
+      "id": "l06-kostenlos",
+      "section": "E",
+      "article": null,
+      "word": "kostenlos",
+      "partOfSpeech": "adj",
+      "translationRu": "безкоштовний, безкоштовно",
+      "exampleDe": "In einer Tasche ist das Velo kostenlos.",
+      "exampleRu": "У чохлі провезення велосипеда безкоштовне."
+    },
+    {
+      "id": "l06-arbeitsplan",
+      "section": "E",
+      "article": "der",
+      "word": "Arbeitsplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "робочий графік, план змін",
+      "exampleDe": "Das ist der Arbeitsplan für den Frühdienst.",
+      "exampleRu": "Це робочий графік на ранкову зміну."
+    },
+    {
+      "id": "l06-fruehdienst",
+      "section": "E",
+      "article": "der",
+      "word": "Frühdienst",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "ранкова зміна",
+      "exampleDe": "Justyna hat Frühdienst von 06.15 bis 11.15 Uhr.",
+      "exampleRu": "У Юстини ранкова зміна з 06:15 до 11:15."
+    },
+    {
+      "id": "l06-duschen",
+      "section": "E",
+      "article": null,
+      "word": "duschen",
+      "partOfSpeech": "verb",
+      "translationRu": "приймати душ",
+      "exampleDe": "Am Morgen hilft sie beim Duschen.",
+      "exampleRu": "Вранці вона допомагає прийняти душ."
+    },
+    {
+      "id": "l06-vorlesen",
+      "section": "E",
+      "article": null,
+      "word": "vorlesen",
+      "wordNote": "liest … vor",
+      "partOfSpeech": "verb",
+      "translationRu": "читати вголос",
+      "exampleDe": "Am Vormittag liest sie vor.",
+      "exampleRu": "До обіду вона читає вголос."
     }
   ]
 }

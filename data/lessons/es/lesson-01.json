@@ -4,205 +4,161 @@
     {
       "id": "ins-01-1a",
       "variant": "rule",
-      "badge": "Saludos y tratamiento",
+      "badge": "Saludos y trato",
       "title": "Cómo saludar, despedirse y elegir entre «tú» y «usted»",
-      "body": "El saludo depende de la hora del día y de si hablas de «tú» (*informell*) o de «usted» (*formell*).\n\n## Regla principal de tratamiento\n• **De «usted» (con desconocidos, en el trabajo, en oficinas públicas)** — `Herr / Frau` + **apellido**\n  *Guten Tag, Frau Müller!* (¡Buenas tardes, señora Müller!) · *Grüezi, Herr Blatter!* (¡Hola / Buenos días, señor Blatter!)\n• **De «tú» (con amigos, niños, compañeros del curso)** — solo el **nombre** sin `Herr / Frau`\n  *Hallo, Lara!* (¡Hola, Lara!) · *Tschüss, Klara!* (¡Hasta luego, Klara!)\n• **No los mezcles** — *Guten Tag, Frau Lara* y *Hallo, Herr Meier* suenan poco naturales",
-      "table": {
-        "caption": "Saludos y despedidas según la situación",
-        "headers": [
-          "Alemán",
-          "Cuándo usarlo"
-        ],
-        "rows": [
-          [
-            "**Grüezi!**",
-            "formal a cualquier hora del día"
-          ],
-          [
-            "**Guten Morgen!**",
-            "por la mañana (aprox. hasta las 11–12 h)"
-          ],
-          [
-            "**Guten Tag!**",
-            "durante el día, formal y neutro"
-          ],
-          [
-            "**Guten Abend!**",
-            "por la tarde-noche (a partir de las 18 h)"
-          ],
-          [
-            "**Hallo!**\n**Hoi! · Salü!**",
-            "de «tú» con amigos"
-          ],
-          [
-            "**Auf Wiedersehen!**\n**Adieu!**",
-            "adiós / hasta la vista de «usted»"
-          ],
-          [
-            "**Auf Wiederhören!**",
-            "adiós por teléfono"
-          ],
-          [
-            "**Tschüss! · Ciao!**",
-            "hasta luego / chao de «tú»"
-          ],
-          [
-            "**Gute Nacht!**",
-            "buenas noches (solo al irse a dormir)"
+      "body": "El saludo depende de la hora del día y de si hablas de «tú» (*informell*) o de «usted» (*formell*).\n\n## Regla principal de trato\n• **De «usted» (con desconocidos, en el trabajo, en oficinas)** — `Herr / Frau` + **apellido**\n  *Guten Tag, Frau Müller!* (¡Buenos días, señora Müller!) · *Grüezi, Herr Blatter!* (¡Buenos días, señor Blatter!)\n• **De «tú» (con amigos, niños, compañeros de clase)** — solo el **nombre** sin `Herr / Frau`\n  *Hallo, Lara!* (¡Hola, Lara!) · *Tschüss, Klara!* (¡Chao, Klara!)\n• **No mezcles** — *Guten Tag, Frau Lara* y *Hallo, Herr Meier* suenan poco naturales",
+      "cards": [
+        {
+          "title": "Saludar (Begrüssen)",
+          "badge": "Saludos",
+          "lines": [
+            "**Grüezi!**\nBuenos días / Buenas tardes (formal, a cualquier hora, 0–24 h).",
+            "**Guten Morgen!** / **Guten Tag!** / **Guten Abend!**\nBuenos días (hasta las 11–12 h) / Buenas tardes / Buenas noches al llegar (desde las 18 h).",
+            "**Hoi!** · **Hallo!** · **Salü!** · **Ciao!**\nHola de «tú» (con amigos y conocidos)."
           ]
-        ]
-      },
+        },
+        {
+          "title": "Despedirse (Verabschieden)",
+          "badge": "Despedidas",
+          "lines": [
+            "**Auf Wiedersehen!** · **Adieu!**\nAdiós (formal, de «usted»).",
+            "**Auf Wiederhören!**\nHasta pronto por teléfono.",
+            "**Tschüss!** · **Ciao!**\nChao de «tú» (`Ciao` sirve tanto para saludar como para despedirse).",
+            "**Gute Nacht!**\nBuenas noches (solo al despedirse para dormir)."
+          ]
+        }
+      ],
       "tip": {
         "title": "Entonación (Satzmelodie)",
         "text": "En los saludos y despedidas en alemán la voz baja suavemente al final de la frase:\n• *Guten Morgen, Herr Blatter!*\n• *Guten Tag, Frau Müller!*\n• *Auf Wiedersehen, Herr Moser!*"
       },
       "swissNote": {
         "title": "Cómo se saluda y se despide en Suiza",
-        "text": "• **Grüezi!** — el saludo formal por excelencia en Suiza, válido a cualquier hora (0–24 h). A un grupo se le dice **Grüezi mitenand!**\n• **Hoi!** y **Salü!** — saludos suizos cotidianos de «tú».\n• **Adieu!** — «Adiós / Hasta luego» formal en Suiza (en registro coloquial también *Uf Wiederluege!*).\n• En comparación: en el norte de Alemania dicen *Moin!* y en el sur y Austria, *Servus!*"
+        "text": "• **Grüezi!** — el saludo formal principal en Suiza a cualquier hora del día. A un grupo se le dice **Grüezi mitenand!**\n• **Hoi!**, **Salü!** y **Sali!** — saludos cotidianos de «tú» en Suiza.\n• **Adieu!** y **Adie!** — «Adiós» formal en Suiza (en el habla cotidiana también **Uf Wiederluege!**)."
       },
       "examples": [
         {
           "de": "Guten Tag, Herr Meier! — Grüezi, Frau Stammbach!",
-          "ru": "¡Buenas tardes, señor Meier! — ¡Hola (Grüezi), señora Stammbach!"
+          "ru": "¡Buenos días, señor Meier! — ¡Buenos días, señora Stammbach!"
         },
         {
           "de": "Guten Abend, meine Damen und Herren. Herzlich willkommen!",
-          "ru": "Buenas tardes, señoras y señores. ¡Bienvenidos!"
+          "ru": "Buenas noches, señoras y señores. ¡Bienvenidos!"
         },
         {
           "de": "Tschüss, Klara! — Ciao, Andi!",
-          "ru": "¡Hasta luego, Klara! — ¡Chao, Andi!"
+          "ru": "¡Chao, Klara! — ¡Chao, Andi!"
         }
       ]
     },
     {
       "id": "ins-01-1b",
       "variant": "rule",
-      "badge": "Presentarse y el nombre",
-      "title": "Cómo presentarte y preguntar el nombre",
-      "body": "Hay tres formas naturales de decir tu nombre. Cuando hablas de ti mismo, nunca uses `Herr` ni `Frau`.\n\n## Puntos clave\n• **Al hablar de ti — sin Herr / Frau** — *Ich heisse Sofia Baumann.* (nunca *Ich heisse Frau Baumann*)\n• **Por qué Mein Name ist y no bin** — en `Mein Name ist …` el sujeto es «mi nombre», que está en tercera persona del singular. Por eso se usa `ist`, igual que con `er / es / sie`\n• **El posesivo formal Ihr Name** — «su nombre (de usted)» se escribe siempre con mayúscula: `Ihr` (*Wie ist Ihr Name?*)",
+      "badge": "Presentarse y nombre",
+      "title": "Cómo presentarse y preguntar el nombre",
+      "body": "Puedes decir tu nombre de tres formas: `Ich heisse …`, `Ich bin …` y `Mein Name ist …`. Al hablar de ti, nunca pongas `Herr` ni `Frau`.\n\n## Puntos clave\n• **Sobre ti — sin Herr / Frau** — *Ich heisse Sofia Baumann.* (no *Ich heisse Frau Baumann*)\n• **Por qué Mein Name ist y no bin** — en `Mein Name ist …` el sujeto es «el nombre», por eso va `ist`\n• **Formal Ihr Name** — «su nombre» (de usted) va siempre con mayúscula `Ihr` (*Wie ist Ihr Name?*)",
       "cards": [
         {
-          "title": "Presentarte a ti y a otras personas",
-          "badge": "Respuesta",
+          "title": "Presentación de «usted»",
+          "badge": "Formal",
           "lines": [
-            "**Ich heisse** Lara Nowak. / **Ich bin** Lili.\nMe llamo Lara Nowak. / Soy Lili.",
-            "**Mein Name ist** Walter Baumann.\nMi nombre es Walter Baumann (un poco más formal).",
-            "**Das ist** Frau Lüthi. — **Freut mich.**\nEsta es la señora Lüthi. — Mucho gusto / Encantado."
+            "— Guten Tag. **Mein Name ist** Richard Yulu.\nBuenos días. Mi nombre es Richard Yulu.",
+            "— Entschuldigung, **wie heissen Sie?** / **Wie ist Ihr Name?**\nDisculpe, ¿cómo se llama usted?",
+            "— **Das ist** Frau Lüthi. — **Freut mich.**\nElla es la señora Lüthi. — Mucho gusto."
           ]
         },
         {
-          "title": "Preguntar el nombre: de «usted» y de «tú»",
-          "badge": "Preguntas",
+          "title": "Presentación de «tú» y «¿Quién es?»",
+          "badge": "Informal",
           "lines": [
-            "**Wie heissen Sie?** / **Wie ist Ihr Name?** / **Wer sind Sie?**\n¿Cómo se llama usted? / ¿Quién es usted? (formal)",
-            "**Wie heisst du?** / **Wer bist du?**\n¿Cómo te llamas? / ¿Quién eres? (de «tú»)",
-            "**Wer ist das?** — Das ist Sofia. / **Ich weiss es nicht.**\n¿Quién es? — Es Sofia. / No lo sé."
+            "— Hallo, **ich bin** Lili. **Wie heisst du?** / **Wer bist du?**\nHola, soy Lili. ¿Cómo te llamas? / ¿Quién eres?",
+            "— **Ich heisse** Lara.\nMe llamo Lara.",
+            "— **Wer ist das?** — Das ist Sofia. / **Ich weiss es nicht.**\n¿Quién es? — Es Sofia. / No lo sé."
           ]
         }
       ],
       "tip": {
         "title": "Melodía de la pregunta y acento (Phonetik)",
-        "text": "• **La voz baja en afirmaciones** — *Ich heisse Eva Baumann.*\n• **La voz sube al volver a preguntar con cortesía** — *Entschuldigung, wie heissen Sie?* · *Und wie heissen Sie?*\n• **Acento** — en *Ent**schul**digung* (Disculpe) el acento cae en la sílaba **schul**."
-      },
-      "swissNote": {
-        "title": "Siempre ss en lugar de ß",
-        "text": "En Suiza no se usa la letra `ß`, así que `heissen` (llamarse) y `weiss` (sé) se escriben siempre con `ss`: *Ich heisse Lara*, *Wie heissen Sie?*, *Ich weiss es nicht.*"
+        "text": "• **Voz hacia abajo** — en afirmaciones (*Ich heisse Eva Baumann.*) y en la primera pregunta normal (*Wie heissen Sie?*).\n• **Voz hacia arriba** — al repreguntar con cortesía (*Entschuldigung, wie heissen Sie?*) y al devolver la pregunta (*Und wie heissen Sie?*).\n• **Acento de frase (Satzakzent)** — destaca la palabra clave: *Guten **Tag**.* · *Ent**schul**digung, wie **hei**ssen Sie?* · ***Herz**lich will**kom**men.*"
       },
       "examples": [
         {
-          "de": "Guten Tag. Mein Name ist Richard Yulu. — Freut mich, ich bin Maja Weber.",
-          "ru": "Buenas tardes. Mi nombre es Richard Yulu. — Mucho gusto, soy Maja Weber."
+          "de": "Guten Tag. Ich bin Maja Weber. Und wie heissen Sie?",
+          "ru": "Buenos días. Soy Maja Weber. ¿Y cómo se llama usted?"
         },
         {
-          "de": "Entschuldigung, wie heissen Sie? — Ich heisse Barbara Lüthi.",
-          "ru": "Disculpe, ¿cómo se llama usted? — Me llamo Barbara Lüthi."
+          "de": "Entschuldigung, wie heissen Sie? — Ich heisse Walter Baumann.",
+          "ru": "Disculpe, ¿cómo se llama usted? — Me llamo Walter Baumann."
         },
         {
-          "de": "Wer ist das? — Ich weiss es nicht.",
-          "ru": "¿Quién es? — No lo sé."
+          "de": "Wer ist das? — Das ist Herr Yulu.",
+          "ru": "¿Quién es? — Es el señor Yulu."
         }
       ]
     },
     {
       "id": "ins-01-1c",
       "variant": "tip",
-      "badge": "Fonética · Reglas de lectura",
-      "title": "Cómo leer palabras en alemán desde el primer día",
-      "body": "En alemán las palabras se leen de forma muy regular: basta con aprender unas cuantas combinaciones fijas de letras.",
+      "badge": "Fonética · Lectura",
+      "title": "Cómo leer palabras alemanas y diptongos desde el primer día",
+      "body": "En alemán las palabras se leen casi igual que se escriben: basta con memorizar siete combinaciones clave y los tres diptongos de la lección (`ei`, `eu`, `au`).",
       "table": {
         "caption": "Combinaciones principales de letras",
         "headers": [
           "Letras",
           "Cómo suena",
-          "Ejemplos de la lección"
+          "Ejemplos con traducción"
         ],
         "rows": [
           [
             "**ei**",
             "«ai»",
-            "*heissen* (jaisen), *Schweiz* (shvaits), *mein* (main)"
+            "*heissen* (llamarse), *Schweiz* (Suiza)"
           ],
           [
             "**ie**",
             "«i» larga",
-            "*Wie* (vi), *Sie* (zi), *Wiedersehen* (víderzeen)"
+            "*wie* (cómo), *Sie* (usted), *Wiedersehen* (volver a ver)"
           ],
           [
-            "**eu / äu**",
-            "«oi»",
-            "*Deutsch* (doich), *freut mich* (froit mij)"
-          ],
-          [
-            "**au**",
-            "«au»",
-            "*Frau* (frau), *aus* (aus), *auch* (auj)"
+            "**eu / au**",
+            "«oi» / «au»",
+            "*Deutsch* (alemán), *Frau* (señora), *aus* (de)"
           ],
           [
             "**sch**",
-            "«sh» (como en inglés *she*)",
-            "*Schweiz* (shvaits), *Tschüss* (chüs), *Russisch* (rúsish)"
+            "«sh»",
+            "*Tschüss* (chao), *Russisch* (ruso)"
           ],
           [
             "**ch**",
-            "«j» fuerte (tras a, o, u) o suave palatal",
-            "*auch* (auj), *Nacht* (najt) · *ich* (ij suave), *sprechen* (shprejen)"
+            "«j» fuerte (tras `a, o, u, au`) o suave",
+            "*auch* (también), *Nacht* (noche) · *ich* (yo), *sprechen* (hablar)"
           ],
           [
-            "**s** ante vocal",
-            "«s» sonora (zumbido)",
-            "*Sie*, *sind*, *Sofia*"
-          ],
-          [
-            "**sp / st** a inicio de palabra",
+            "**sp / st** al inicio",
             "«shp / sht»",
-            "*sprechen* (shprejen), *Stadt* (shtat), *Strasse* (shtrase)"
+            "*sprechen* (hablar), *Stadt* (ciudad), *Strasse* (calle)"
           ],
           [
-            "**z**",
-            "siempre «ts»",
-            "*Zürich* (tsürij), *Postleitzahl* (postlaitsal)"
-          ],
-          [
-            "**v / w**",
-            "`v` = «f», `w` = «v» labiodental",
-            "*Vorname* (forname), *wer / woher* (ver / vojer)"
-          ],
-          [
-            "**ä / ö / ü**",
-            "diéresis (Umlaut): `ä` = «e abierta», `ö / ü` con labios redondeados",
-            "*Bär*, *Österreich*, *Grüezi*, *Zürich*"
+            "**z / v / w**",
+            "`z` = «ts», `v` = «f», `w` = «v»",
+            "*Zürich* (Zúrich), *Vorname* (nombre), *woher* (de dónde)"
           ]
         ]
       },
+      "tip": {
+        "title": "Diptongos (ei, eu, au) y diéresis (ä, ö, ü)",
+        "text": "• **Practica los diptongos en voz alta**: *Türkei — Ich heisse Einstein* (`ei` = ai) · *Deutschland — Du sprichst gut Deutsch* (`eu` = oi) · *Ich heisse Laura und bin aus Aarau* (`au` = au).\n• **Vocales con diéresis ä, ö, ü**: `ä` suena como «e» abierta (*Bär* — oso); para `ö` (*Österreich* — Austria) y `ü` (*Zürich*, *Grüezi*) redondea los labios como para «o / u» mientras pronuncias «e / i»."
+      },
       "examples": [
         {
-          "de": "Ich heisse Lara und spreche Deutsch.",
-          "ru": "Me llamo Lara y hablo alemán."
+          "de": "Ich heisse Laura und bin aus Aarau.",
+          "ru": "Me llamo Laura y soy de Aarau."
         },
         {
-          "de": "Auf Wiedersehen in Zürich!",
-          "ru": "¡Hasta la vista en Zúrich!"
+          "de": "Guten Tag, freut mich! Du sprichst gut Deutsch.",
+          "ru": "¡Buenos días, mucho gusto! Hablas bien alemán."
         }
       ]
     },
@@ -211,33 +167,33 @@
       "variant": "rule",
       "badge": "Verbos · ich, du, Sie",
       "title": "Pronombres y conjugación: kommen, heissen, sprechen, sein",
-      "body": "En alemán la terminación del verbo cambia según quién realiza la acción (*Verbkonjugation*). A diferencia del español, **nunca se omite el pronombre sujeto**: siempre decimos `ich komme`, nunca `komme` a secas.\n\n## Esquema básico de terminaciones\n• **ich** (yo) → `-e` (*ich komme*)\n• **du** (tú) → `-st` (*du kommst*)\n• **Sie** (usted, siempre con mayúscula) → `-en` (*Sie kommen*)",
+      "body": "En alemán la terminación del verbo depende de quién realiza la acción (*Verbkonjugation*). A diferencia del español, **no se puede omitir el pronombre**: siempre decimos `ich komme`, nunca solo `komme`.\n\n## Terminaciones básicas\n• **ich** (yo) → `-e` · **du** (tú) → `-st` · **Sie** (usted, siempre con mayúscula) → `-en`\n• **Cuatro verbos clave**: `kommen` (venir / ser de), `heissen` (llamarse), `sprechen` (hablar), `sein` (ser / estar)",
       "table": {
-        "caption": "Los cuatro verbos clave de la lección",
+        "caption": "Formas de los cuatro verbos principales",
         "headers": [
           "Quién",
-          "kommen\n*venir / ser de*",
-          "heissen\n*llamarse*",
-          "sprechen\n*hablar*",
-          "sein\n*ser / estar*"
+          "kommen",
+          "heissen",
+          "sprechen",
+          "sein"
         ],
         "rows": [
           [
-            "ich\n*yo*",
+            "ich",
             "komm**e**",
             "heiss**e**",
             "sprech**e**",
             "**bin**"
           ],
           [
-            "du\n*tú*",
+            "du",
             "komm**st**",
             "heiss**t**",
             "spr**i**ch**st**",
             "**bist**"
           ],
           [
-            "Sie\n*usted*",
+            "Sie",
             "komm**en**",
             "heiss**en**",
             "sprech**en**",
@@ -246,8 +202,8 @@
         ]
       },
       "tip": {
-        "title": "Tres particularidades de la tabla",
-        "text": "• **heissen**: la raíz ya termina en `ss`, así que con `du` solo añade `-t` (`du heisst`, sin una tercera `s`).\n• **sprechen**: con `du` la vocal `e` cambia a `i` (`du sprichst`).\n• **sein**: es irregular — `ich bin`, `du bist`, `Sie sind`, y para «esto / el nombre» usa `ist` (*Das ist Lara. / Mein Name ist Tim.*)."
+        "title": "Tres detalles en la tabla",
+        "text": "• **heissen**: la raíz ya termina en `ss`, por eso con `du` solo se añade `-t` (`du heisst`, sin tercera `s`).\n• **sprechen**: con `du` la vocal `e` cambia a `i` (`du sprichst`).\n• **sein**: cambia por completo — `ich bin`, `du bist`, `Sie sind`, y para «esto / el nombre» se usa `ist` (*Das ist Lara. / Mein Name ist Tim.*)."
       },
       "examples": [
         {
@@ -260,7 +216,7 @@
         },
         {
           "de": "Du sprichst gut Deutsch! — Nein, nein, nur ein bisschen.",
-          "ru": "¡Hablas bien alemán! — Qué va, solo un poco."
+          "ru": "¡Hablas bien alemán! — No, no, solo un poco."
         }
       ]
     },
@@ -268,37 +224,65 @@
       "id": "ins-01-2b",
       "variant": "rule",
       "badge": "Orden de palabras · W-Frage",
-      "title": "El verbo en 2.ª posición, inversión y preguntas con W-",
-      "body": "La regla de oro de la oración alemana: **el verbo conjugado ocupa siempre la 2.ª posición**, tanto en una frase afirmativa (*Aussage*) como en una pregunta con pronombre interrogativo (*W-Frage*).\n\n## Inversión (cuando la frase no empieza por ich)\n• **Si en 1.ª posición pones tiempo o lugar** (por ejemplo, `Jetzt` — ahora), el verbo sigue en 2.ª posición e `ich` pasa **detrás** de él\n  *Jetzt **bin ich** in der Schweiz.* (Ahora estoy en Suiza — nunca *Jetzt ich bin …*)\n• **La conjunción und no cuenta como posición** — tras `und` la cuenta empieza de cero\n  *Und woher **kommen** Sie?* (¿Y de dónde es usted?)",
-      "cards": [
-        {
-          "title": "Oración afirmativa (Aussage)",
-          "badge": "Verbo en 2.ª posición",
-          "lines": [
-            "Mein Name **ist** Walter Baumann.\nMi nombre es Walter Baumann (`Mein Name` — pos. 1, `ist` — pos. 2).",
-            "Ich **komme** aus der Schweiz.\nSoy de Suiza (`Ich` — pos. 1, `komme` — pos. 2).",
-            "Jetzt **bin** ich in Freiburg.\nAhora estoy en Friburgo (`Jetzt` — pos. 1, `bin` — pos. 2)."
+      "title": "Verbo en 2.ª posición y preguntas con palabra W",
+      "body": "Regla fundamental de la oración alemana: **el verbo conjugado siempre ocupa el 2.º lugar**, tanto en una afirmación (*Aussage*) como en una pregunta con palabra interrogativa (*W-Frage*).",
+      "table": {
+        "caption": "El verbo siempre en 2.ª posición",
+        "headers": [
+          "1.ª posición",
+          "2.ª posición (Verbo)",
+          "Resto de la frase"
+        ],
+        "rows": [
+          [
+            "Mein Name",
+            "**ist**",
+            "Walter Baumann. *(Me llamo Walter Baumann.)*"
+          ],
+          [
+            "Ich",
+            "**komme**",
+            "aus der Schweiz. *(Soy de Suiza.)*"
+          ],
+          [
+            "Jetzt",
+            "**bin**",
+            "ich in Freiburg. *(Ahora estoy en Friburgo.)*"
+          ],
+          [
+            "**Wer** *(Quién)*",
+            "**ist**",
+            "das? *(¿Quién es?)*"
+          ],
+          [
+            "**Wie** *(Cómo)*",
+            "**heissen**",
+            "Sie? *(¿Cómo se llama usted?)*"
+          ],
+          [
+            "**Woher** *(De dónde)*",
+            "**kommst**",
+            "du? *(¿De dónde eres?)*"
+          ],
+          [
+            "**Was** *(Qué idiomas)*",
+            "**sprechen**",
+            "Sie? *(¿Qué idiomas habla usted?)*"
           ]
-        },
-        {
-          "title": "Pregunta con W- (W-Frage)",
-          "badge": "Palabra W- + Verbo",
-          "lines": [
-            "**Wer** ist das? / **Wer** sind Sie? / **Wer** bist du?\n¿Quién es? / ¿Quién es usted? / ¿Quién eres?",
-            "**Wie** heissen Sie? / **Wie** heisst du?\n¿Cómo se llama usted? / ¿Cómo te llamas?",
-            "**Woher** kommen Sie? / **Woher** kommst du?\n¿De dónde es usted? / ¿De dónde eres?",
-            "**Was** sprechen Sie? / **Was** sprichst du?\n¿Qué idiomas habla usted / hablas tú?"
-          ]
-        }
-      ],
+        ]
+      },
+      "tip": {
+        "title": "Si la frase empieza por Jetzt o Und",
+        "text": "• **Palabra de tiempo al inicio**: si `Jetzt` (ahora) ocupa el 1.er lugar, el verbo sigue en el 2.º y `ich` pasa detrás: *Jetzt **bin** ich in der Schweiz.* (no *Jetzt ich bin …*).\n• **La conjunción und no ocupa posición**: el conteo empieza después — *Und woher **kommen** Sie?* (¿Y de dónde es usted?)."
+      },
       "examples": [
         {
           "de": "Guten Tag, ich bin Hans Meier. Wie heissen Sie?",
-          "ru": "Buenas tardes, soy Hans Meier. ¿Cómo se llama usted?"
+          "ru": "Buenos días, soy Hans Meier. ¿Cómo se llama usted?"
         },
         {
           "de": "Woher kommen Sie, Herr Tankay? — Aus der Türkei.",
-          "ru": "¿De dónde es usted, señor Tankai? — De Turquía."
+          "ru": "¿De dónde es usted, señor Tankay? — De Turquía."
         },
         {
           "de": "Und was sprechen Sie? — Ich spreche Deutsch und Persisch.",
@@ -309,74 +293,79 @@
     {
       "id": "ins-01-2c",
       "variant": "rule",
-      "badge": "Preguntas de «sí / no»",
-      "title": "Preguntas sin palabra W- (Ja-/Nein-Frage)",
-      "body": "Cuando no hay palabra interrogativa (`wer / wie / woher / was`) y la respuesta es «sí» o «no», **el verbo pasa a la 1.ª posición** y la entonación sube al final.",
-      "cards": [
-        {
-          "title": "El verbo en 1.ª posición",
-          "badge": "Ja-/Nein-Frage",
-          "lines": [
-            "**Ist** Frau Bär da, bitte? — Ja, einen Moment. / Tut mir leid, sie ist nicht da.\n¿Está la señora Bär, por favor? — Sí, un momento. / Lo siento, no está.",
-            "**Sprechen** Sie Deutsch? — Ja, ein bisschen.\n¿Habla usted alemán? — Sí, un poco.",
-            "**Kommst** du aus Polen? — Nein, ich komme aus der Ukraine.\n¿Eres de Polonia? — No, soy de Ucrania."
+      "badge": "Preguntas breves",
+      "title": "Preguntas de «sí / no»: el verbo en 1.ª posición",
+      "body": "Cuando no hay palabra interrogativa (`wer / wie / woher / was`) y se responde con «sí» o «no», **el verbo pasa al 1.er lugar** y la voz sube al final. Estas preguntas (*Ja-/Nein-Frage*) se practican a fondo más adelante; por ahora basta con tres frases útiles.",
+      "table": {
+        "caption": "Afirmación → Pregunta de «sí / no»",
+        "headers": [
+          "Afirmación (verbo 2.º)",
+          "Pregunta (verbo 1.º)"
+        ],
+        "rows": [
+          [
+            "Frau Bär **ist** da.\n*La señora Bär está aquí.*",
+            "**Ist** Frau Bär da, bitte?\n*¿Está la señora Bär, por favor?*"
+          ],
+          [
+            "Sie **sprechen** Deutsch.\n*Usted habla alemán.*",
+            "**Sprechen** Sie Deutsch?\n*¿Habla usted alemán?*"
+          ],
+          [
+            "Du **kommst** aus Polen.\n*Eres de Polonia.*",
+            "**Kommst** du aus Polen?\n*¿Eres de Polonia?*"
           ]
-        }
-      ],
+        ]
+      },
       "tip": {
-        "title": "Compara el orden",
-        "text": "• **Afirmación** — verbo en 2.º lugar: *Sie **sprechen** Deutsch.* (Usted habla alemán.)\n• **Pregunta de sí/no** — verbo en 1.er lugar: ***Sprechen** Sie Deutsch?* (¿Habla usted alemán?)"
+        "title": "Cómo responder brevemente",
+        "text": "• **Por teléfono**: *Ja, einen Moment, bitte.* (Sí, un momento, por favor.) / *Tut mir leid, sie ist nicht da.* (Lo siento, no está.)\n• **Sobre idiomas**: *Ja, ein bisschen.* (Sí, un poco.) / *Nein, tut mir leid.* (No, lo siento.)"
       },
       "examples": [
         {
-          "de": "Sprechen Sie Deutsch? — Ja, ein bisschen.",
-          "ru": "¿Habla usted alemán? — Sí, un poco."
+          "de": "Sprechen Sie Russisch? — Nein, tut mir leid.",
+          "ru": "¿Habla usted ruso? — No, lo siento."
         },
         {
-          "de": "Kommst du aus Polen? — Nein, ich komme aus der Ukraine.",
-          "ru": "¿Eres de Polonia? — No, soy de Ucrania."
+          "de": "Ist Laura da? — Ja, einen Moment, bitte.",
+          "ru": "¿Está Laura? — Sí, un momento, por favor."
         }
       ]
     },
     {
       "id": "ins-01-3a",
       "variant": "swiss",
-      "badge": "Países · aus e in",
-      "title": "De dónde eres (aus) y dónde estás (in): países con artículo",
-      "body": "La preposición `aus` responde a «¿de dónde?» (*Woher?*) e `in` responde a «¿dónde?» (*Wo?*). La mayoría de los países y todas las ciudades van **sin artículo**, pero algunos países llevan artículo obligatorio y este cambia tras `aus` e `in`.",
+      "badge": "Países · aus",
+      "title": "De dónde eres (aus): países sin artículo y con artículo",
+      "body": "A la pregunta *Woher kommen Sie?* (¿De dónde es usted?) se responde con `aus`. La mayoría de los países y todas las ciudades van **sin artículo**, pero unos pocos países siempre llevan artículo: conviene recordarlos como bloque.",
       "table": {
-        "caption": "aus e in según el grupo de países",
+        "caption": "Preposición aus con países y ciudades",
         "headers": [
-          "Grupo de países",
-          "¿De dónde? (aus) · ¿Dónde? (in)",
-          "Ejemplos"
+          "Combinación",
+          "Ejemplos de países y ciudades"
         ],
         "rows": [
           [
-            "Sin artículo\n*mayoría de países y todas las ciudades*",
-            "**aus** / **in**\n*aus Polen · in Bern*",
-            "Deutschland, Österreich, Polen, Italien, Frankreich, Spanien, Syrien, Indien, Ghana"
+            "**aus** *(sin artículo)*\nla mayoría de países y todas las ciudades",
+            "Deutschland, Österreich, Polen, Italien, Frankreich, Spanien, Syrien, Eritrea, Indien, Ghana · Bern, Zürich, Rom"
           ],
           [
-            "Femenino (`die`)\n*die → der*",
-            "**aus der** / **in der**",
+            "**aus der**\npaíses femeninos (`die`)",
             "**die Schweiz**, **die Türkei**, **die Ukraine**, die Slowakei"
           ],
           [
-            "Masculino (`der`)\n*der → dem / im*",
-            "**aus dem** / **im** (`in dem`)",
+            "**aus dem**\npaíses masculinos (`der`)",
             "**der Iran**, **der Irak**, **der Jemen**, **der Sudan**"
           ],
           [
-            "Plural (`die`)\n*die → den*",
-            "**aus den** / **in den**",
+            "**aus den**\nplural (`die`)",
             "**die USA**"
           ]
         ]
       },
       "swissNote": {
-        "title": "Suiza es siempre femenina (die Schweiz)",
-        "text": "`die Schweiz` lleva siempre artículo:\n• ¿De dónde? — **aus der Schweiz** (*Ich komme aus der Schweiz.* — Soy de Suiza.)\n• ¿Dónde? — **in der Schweiz** (*Jetzt bin ich in der Schweiz.* — Ahora estoy en Suiza.)\n• Las ciudades van siempre sin artículo: *aus Bern*, *aus Rom*, *in Zürich*."
+        "title": "Suiza lleva siempre artículo (die Schweiz)",
+        "text": "• ¿De dónde? — **aus der Schweiz** (*Ich komme aus der Schweiz.* — Soy de Suiza.)\n• ¿Dónde ahora? — **in der Schweiz** (*Jetzt bin ich in der Schweiz.* — Ahora estoy en Suiza.)\n• Las ciudades nunca llevan artículo: *aus Bern*, *aus Basel*, *in Zürich*, *in Freiburg*."
       },
       "examples": [
         {
@@ -397,36 +386,33 @@
       "id": "ins-01-3b",
       "variant": "rule",
       "badge": "Idiomas y nivel",
-      "title": "Cómo decir los idiomas y tu nivel",
-      "body": "Los nombres de idiomas en alemán se escriben siempre **con mayúscula inicial** y casi todos terminan en `-isch` (la gran excepción es `Deutsch`).\n\n## Cómo indicar tu nivel\n• `sehr gut` (muy bien) · `gut` (bien)\n• `ein bisschen` (un poco) · `nur ein bisschen` (solo un poco)\n• `auch` (también): *Ich spreche auch Englisch.*",
-      "table": {
-        "caption": "País e idioma",
-        "headers": [
-          "País",
-          "Idioma"
-        ],
-        "rows": [
-          [
-            "die Schweiz / Deutschland / Österreich",
-            "**Deutsch** (alemán)"
-          ],
-          [
-            "Polen / die Ukraine / Russland",
-            "**Polnisch / Ukrainisch / Russisch**"
-          ],
-          [
-            "Frankreich / Italien / Spanien",
-            "**Französisch / Italienisch / Spanisch**"
-          ],
-          [
-            "die Türkei / Griechenland / Ungarn",
-            "**Türkisch / Griechisch / Ungarisch**"
-          ],
-          [
-            "Syrien / der Iran / Portugal / Rumänien",
-            "**Arabisch / Persisch / Portugiesisch / Rumänisch**"
+      "title": "Cómo nombrar idiomas y expresar el nivel",
+      "body": "Los nombres de idiomas en alemán van siempre **con mayúscula inicial** y casi todos terminan en `-isch` (la excepción principal es `Deutsch`).",
+      "cards": [
+        {
+          "title": "Vecinos de Suiza y Europa",
+          "badge": "País → Idioma",
+          "lines": [
+            "die Schweiz / Deutschland / Österreich → **Deutsch** (alemán)",
+            "Frankreich → **Französisch** · Italien → **Italienisch** · Spanien → **Spanisch**",
+            "Polen → **Polnisch** · die Ukraine → **Ukrainisch** · Russland → **Russisch**",
+            "Portugal → **Portugiesisch** · Rumänien → **Rumänisch** · Bulgarien → **Bulgarisch**",
+            "Griechenland → **Griechisch** · Ungarn → **Ungarisch**"
           ]
-        ]
+        },
+        {
+          "title": "Otros idiomas de la lección",
+          "badge": "País → Idioma",
+          "lines": [
+            "die Türkei → **Türkisch** (turco)",
+            "Syrien → **Arabisch** (árabe) · der Iran → **Persisch** (persa)",
+            "Idioma internacional → **Englisch** (inglés)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Sin artículo y con nivel",
+        "text": "• **Después de sprechen no se usa artículo**: *Ich spreche Deutsch* (no *das Deutsch*).\n• **Nivel**: `sehr gut` (muy bien) · `gut` (bien) · `ein bisschen` (un poco) · `nur ein bisschen` (solo un poco).\n• **Añadir otro idioma**: `auch` (también) — *Ich spreche auch Englisch.*"
       },
       "examples": [
         {
@@ -435,7 +421,7 @@
         },
         {
           "de": "Aha, Sie sprechen auch Persisch? — Ja, Deutsch und Persisch.",
-          "ru": "¡Anda! ¿Habla usted también persa? — Sí, alemán y persa."
+          "ru": "Ah, ¿usted también habla persa? — Sí, alemán y persa."
         }
       ]
     },
@@ -443,35 +429,45 @@
       "id": "ins-01-3c",
       "variant": "tip",
       "badge": "Conversación natural",
-      "title": "Reacciones breves y cómo responder a un cumplido",
-      "body": "Para que la charla no parezca un interrogatorio, en alemán se intercalan reacciones cortas que muestran interés y escucha activa.",
-      "cards": [
-        {
-          "title": "Respuesta modesta a un cumplido",
-          "badge": "ein bisschen",
-          "lines": [
-            "Du sprichst gut Deutsch! — **Nein, nein. Nur ein bisschen.**\n¡Hablas bien alemán! — Qué va, solo un poco.",
-            "Ich spreche Russisch, Ukrainisch und **ein bisschen** Deutsch.\nHablo ruso, ucraniano y un poco de alemán."
+      "title": "Reacciones breves, cumplidos y bienvenida",
+      "body": "Para que la conversación no parezca un interrogatorio seco, se intercalan reacciones cortas que muestran interés.",
+      "table": {
+        "caption": "Situación y reacción natural",
+        "headers": [
+          "Situación",
+          "Frase en alemán"
+        ],
+        "rows": [
+          [
+            "Encantado de conocerte",
+            "**Freut mich!** *(¡Mucho gusto!)*"
+          ],
+          [
+            "Dar la bienvenida en una empresa o clínica",
+            "**Herzlich willkommen bei** EasyComputer / **in der** Park-Klinik!\n*¡Bienvenido/a a …!*"
+          ],
+          [
+            "Mostrar interés",
+            "**Aha!** *(Ajá)* · **Ah, schön.** *(¡Qué bien!)* · **Ah, toll!** *(¡Genial!)* · **Interessant.** *(Interesante.)*"
+          ],
+          [
+            "Confirmar o recordar",
+            "**Ah, ja!** *(¡Ah, sí!)* · **Ja, stimmt.** *(Sí, es cierto.)*"
+          ],
+          [
+            "Responder con modestia a un cumplido",
+            "— Du sprichst gut Deutsch!\n— **Nein, nein. Nur ein bisschen.** *(No, no, solo un poco.)*"
           ]
-        },
-        {
-          "title": "Reacciones naturales en el diálogo",
-          "badge": "Small talk",
-          "lines": [
-            "**Freut mich!** / **Sehr angenehm!** — ¡Mucho gusto! / ¡Encantado!",
-            "**Aha!** (Ajá, entiendo) · **Ah, ja!** (¡Ah, sí!) · **Ja, stimmt.** (Sí, es verdad.)",
-            "**Ah, toll!** (¡Ah, genial!) · **Interessant.** (Interesante.)"
-          ]
-        }
-      ],
+        ]
+      },
       "examples": [
         {
-          "de": "Du sprichst gut Deutsch! — Nein, nein. Nur ein bisschen.",
-          "ru": "¡Hablas bien alemán! — Qué va, solo un poco."
+          "de": "Ah, schön. Was sprechen Sie, Frau Yusufi? — Deutsch und Persisch.",
+          "ru": "Qué bien. ¿Qué idiomas habla usted, señora Yusufi? — Alemán y persa."
         },
         {
-          "de": "Ah, toll! Sie sprechen auch Französisch?",
-          "ru": "¡Ah, genial! ¿Habla usted también francés?"
+          "de": "Guten Tag, Frau Lüthi, freut mich. — Herzlich willkommen in der Park-Klinik!",
+          "ru": "Buenos días, señora Lüthi, mucho gusto. — ¡Bienvenida a la Park-Klinik!"
         }
       ]
     },
@@ -479,53 +475,63 @@
       "id": "ins-01-4a",
       "variant": "rule",
       "badge": "Alfabeto · buchstabieren",
-      "title": "El alfabeto alemán completo y cómo deletrear",
-      "body": "Por teléfono y en recepción casi siempre te pedirán deletrear tu apellido (`buchstabieren`). El alfabeto alemán tiene 26 letras básicas más tres vocales con diéresis (*Umlaute*): `Ä`, `Ö`, `Ü`.",
+      "title": "Alfabeto alemán completo y deletreo",
+      "body": "Por teléfono y al registrarse casi siempre piden deletrear el apellido (`buchstabieren`). El alfabeto alemán tiene 26 letras básicas y tres vocales con diéresis: `Ä`, `Ö`, `Ü`.",
+      "cards": [
+        {
+          "title": "Las 26 letras y las diéresis",
+          "badge": "Das Alphabet",
+          "lines": [
+            "**A** (a) · **B** (be) · **C** (tse) · **D** (de) · **E** (e) · **F** (ef) · **G** (gue)",
+            "**H** (ha) · **I** (i) · **J** (yot) · **K** (ka) · **L** (el) · **M** (em) · **N** (en)",
+            "**O** (o) · **P** (pe) · **Q** (ku) · **R** (er) · **S** (es) · **T** (te) · **U** (u)",
+            "**V** (fau) · **W** (ve) · **X** (iks) · **Y** (ipsilon) · **Z** (tset)",
+            "**Ä** (a-Umlaut) · **Ö** (o-Umlaut) · **Ü** (u-Umlaut)"
+          ]
+        }
+      ],
       "table": {
-        "caption": "Las 26 letras + Umlaute",
+        "caption": "Letras que más se confunden con el inglés",
         "headers": [
-          "Letras",
-          "Nombre al deletrear"
+          "Letra",
+          "En alemán",
+          "Pista"
         ],
         "rows": [
           [
-            "**A · B · C · D · E**",
-            "a · be · tse · de · e"
+            "**E** / **I**",
+            "e / i",
+            "no confundir: `E` es «e» y `I` es «i»"
           ],
           [
-            "**F · G · H · I · J**",
-            "ef · gue · ja · i · yot"
+            "**G** / **J**",
+            "gue / yot",
+            "`G` suena «gue», `J` suena «yot»"
           ],
           [
-            "**K · L · M · N · O**",
-            "ka · el · em · en · o"
+            "**V** / **W**",
+            "fau / ve",
+            "`V` = «fau», `W` = «ve»"
           ],
           [
-            "**P · Q · R · S · T**",
-            "pe · ku · er · es · te"
-          ],
-          [
-            "**U · V · W · X · Y · Z**",
-            "u · fau · ve · iks · ípsilon · tset"
-          ],
-          [
-            "**Ä · Ö · Ü**",
-            "a-Umlaut (ä) · o-Umlaut (ö) · u-Umlaut (ü)"
+            "**Z**",
+            "tset",
+            "siempre «tset»"
           ]
         ]
       },
       "tip": {
-        "title": "Letras que suelen confundirse",
-        "text": "• No las mezcles con el inglés ni el español: `E` = e, `I` = i, `J` = yot, `G` = gue, `V` = fau, `W` = ve, `Z` = tset.\n• Una letra doble se indica con **doppel**: *Müller → M–Ü–doppel-L–E–R*."
+        "title": "Cómo decir una letra doble",
+        "text": "Para letras repetidas se usa **doppel**: *Müller → M–Ü–doppel-L–E–R*, *heissen → H–E–I–doppel-S–E–N*."
       },
       "swissNote": {
-        "title": "El alfabeto en Suiza",
-        "text": "La letra `ß` no existe en el estándar suizo: al deletrear se dice siempre doble `s` (*doppel-S*). En buzones y timbres suizos verás a menudo apellidos con diéresis (*Bär, Lüthi, Bürgi*)."
+        "title": "Apellidos suizos al deletrear",
+        "text": "En buzones y puertas en Suiza son muy frecuentes los apellidos con diéresis y consonantes dobles (*Bär*, *Lüthi*, *Bürgi*, *Müller*, *Stutz*)."
       },
       "examples": [
         {
           "de": "Wie bitte? Buchstabieren Sie, bitte. — M-A-R-I-A.",
-          "ru": "¿Cómo dice? Deletree, por favor. — M-A-R-I-A."
+          "ru": "¿Perdón? Deletree, por favor. — M-A-R-I-A."
         },
         {
           "de": "Ich buchstabiere: K-O-S-T-A-D-I-N-O-V.",
@@ -537,37 +543,41 @@
       "id": "ins-01-4b",
       "variant": "rule",
       "badge": "Teléfono y cortesía",
-      "title": "Llamar a una empresa y diferencia entre Entschuldigung y Tut mir leid",
-      "body": "Una llamada formal en alemán sigue un guion claro: primero la empresa dice su nombre y luego quien llama pregunta por la persona que busca.",
+      "title": "Llamada a una empresa y diferencia Entschuldigung / Tut mir leid",
+      "body": "En una llamada profesional en alemán los pasos siguen un guion claro: primero se identifica la empresa y luego quien llama pregunta por la persona.",
       "cards": [
         {
-          "title": "Esquema de una llamada breve",
+          "title": "Guion de una llamada breve",
           "badge": "Teléfono",
           "lines": [
-            "1. **Firma Microlab, Judith Kuster, guten Tag.**\nEmpresa Microlab, Judith Kuster, buenas tardes.",
-            "2. **Guten Tag. Mein Name ist Kostadinov. Ist Frau Bär da, bitte?**\nBuenas tardes. Me llamo Kostadinov. ¿Está la señora Bär, por favor?",
-            "3. **Entschuldigung, wie ist Ihr Name? — Ich buchstabiere: …**\nDisculpe, ¿cuál es su apellido? — Lo deletreo: …",
+            "1. **Firma Microlab, Judith Kuster, guten Tag.**\nEmpresa Microlab, Judith Kuster, buenos días.",
+            "2. **Guten Tag. Mein Name ist Kostadinov. Ist Frau Bär da, bitte?**\nBuenos días. Me llamo Kostadinov. ¿Está la señora Bär, por favor?",
+            "3. **Entschuldigung, wie ist Ihr Name? — Ich buchstabiere: …**\nDisculpe, ¿cuál es su apellido? — Deletreo: …",
             "4. **Einen Moment, bitte. … Tut mir leid, Frau Bär ist nicht da.**\nUn momento, por favor. … Lo siento, la señora Bär no está.",
-            "5. **Ja, gut. Vielen Dank. Auf Wiederhören!**\nDe acuerdo, muchas gracias. ¡Adiós!"
+            "5. **Ja, gut. Vielen Dank. Auf Wiederhören!**\nDe acuerdo, muchas gracias. ¡Hasta pronto!"
           ]
         },
         {
           "title": "Entschuldigung vs Tut mir leid",
           "badge": "No confundir",
           "lines": [
-            "**Entschuldigung** — llamar la atención, pedir que repitan o disculparse al interrumpir\n*Entschuldigung, wie ist Ihr Name?* (Disculpe, ¿cuál es su apellido?)",
-            "**Tut mir leid** — lamentar de verdad no poder ayudar\n*Tut mir leid, ich weiss es nicht.* (Lo siento, no lo sé.)"
+            "**Entschuldigung** — llamar la atención, pedir que repitan o disculparse por una molestia\n*Entschuldigung, wie ist Ihr Name?* (Disculpe, ¿cuál es su apellido?)",
+            "**Tut mir leid** — lamentar no poder ayudar o responder «no»\n*Tut mir leid, ich weiss es nicht.* (Lo siento, no lo sé.) · *Nein, tut mir leid.* (No, lo siento.)"
           ]
         }
       ],
+      "tip": {
+        "title": "Auf Wiederhören — solo por teléfono",
+        "text": "En persona se despide con **Auf Wiedersehen!** («hasta volver a vernos») y por teléfono con **Auf Wiederhören!** («hasta volver a escucharnos»)."
+      },
       "examples": [
         {
-          "de": "Guten Tag. Ist Frau Bär da, bitte? — Einen Moment, bitte.",
-          "ru": "Buenas tardes. ¿Está la señora Bär, por favor? — Un momento, por favor."
+          "de": "Guten Morgen. Ist Herr Stutz da? — Einen Moment, bitte.",
+          "ru": "Buenos días. ¿Está el señor Stutz? — Un momento, por favor."
         },
         {
-          "de": "Tut mir leid, Herr Stutz ist nicht da. — Ja, gut. Auf Wiederhören!",
-          "ru": "Lo siento, el señor Stutz no está. — De acuerdo. ¡Adiós!"
+          "de": "Tut mir leid, Herr Moser ist nicht da. — Ja, gut. Vielen Dank. Auf Wiederhören!",
+          "ru": "Lo siento, el señor Moser no está. — De acuerdo, muchas gracias. ¡Hasta pronto!"
         }
       ]
     },
@@ -576,11 +586,39 @@
       "variant": "tip",
       "badge": "Ortografía",
       "title": "Qué se escribe con mayúscula y qué con minúscula",
-      "body": "El alemán es el único gran idioma europeo donde **todos los sustantivos** se escriben con mayúscula inicial, mientras que `ich` (yo) va en minúscula dentro de la frase.\n\n## Cinco reglas sencillas\n• **Todos los sustantivos (Nomen)** — siempre con mayúscula: `der Name`, `der Tag`, `die Firma`, `das Land`, `die Sprache`, `Deutsch`\n• **Inicio de oración** — siempre con mayúscula\n• **Nombres, apellidos, ciudades y países** — con mayúscula: *Lukas Bürgi*, *Zürich*, *Österreich*, *Schweiz*\n• **El tratamiento formal Sie e Ihr** — con mayúscula en cualquier lugar: *Woher kommen **Sie**? Wie ist **Ihr** Name?*\n• **ich y du** — en medio de la frase siempre con minúscula (no como `I` en inglés): *Hallo, **ich** bin Lara. Wer bist **du**?*",
+      "body": "En alemán **todos los sustantivos** se escriben con mayúscula inicial, mientras que `ich` (yo) en medio de la frase va con minúscula.",
+      "cards": [
+        {
+          "title": "Con mayúscula",
+          "badge": "Gross",
+          "lines": [
+            "**Inicio de frase** — ***W**oher kommen Sie?*",
+            "**Todos los sustantivos (Nomen)** — `der Name`, `der Tag`, `die Firma`, `das Land`, `die Sprache`, `Deutsch`",
+            "**Nombres, apellidos, ciudades, países** — *Lukas Bürgi*, *Zürich*, *Österreich*, *Schweiz*",
+            "**Los formales Sie e Ihr** en cualquier lugar — *Wie ist **Ihr** Name? Woher kommen **Sie**?*"
+          ]
+        },
+        {
+          "title": "Con minúscula",
+          "badge": "klein",
+          "lines": [
+            "**ich y du en medio de la frase** — *Hallo, **ich** bin Anita. Und wie heisst **du**?*",
+            "**Verbos, preposiciones y palabras cortas** — *komme*, *spreche*, *aus*, *gut*, *nicht*"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "No confundir con el inglés",
+        "text": "A diferencia del inglés `I`, en alemán `ich` solo lleva mayúscula al principio de la oración."
+      },
       "examples": [
         {
           "de": "Guten Tag, ich bin Lukas Bürgi. Wie ist Ihr Name?",
-          "ru": "Buenas tardes, soy Lukas Bürgi. ¿Cuál es su apellido?"
+          "ru": "Buenos días, soy Lukas Bürgi. ¿Cuál es su apellido?"
+        },
+        {
+          "de": "Hallo, ich heisse Anita. Und wie heisst du?",
+          "ru": "Hola, me llamo Anita. ¿Y cómo te llamas tú?"
         }
       ]
     },
@@ -588,75 +626,71 @@
       "id": "ins-01-5a",
       "variant": "swiss",
       "badge": "En Suiza · Dirección y tarjeta",
-      "title": "Tarjeta de visita, sobre, códigos CH / FL / D / A y correo electrónico",
-      "body": "Para inscribirte en un curso o leer una tarjeta de visita (`die Visitenkarte`), necesitas nueve palabras básicas de dirección y el orden correcto en un sobre.",
+      "title": "Tarjeta de visita, sobre, códigos CH / FL / D / A y correo",
+      "body": "Para rellenar un formulario de inscripción o leer una tarjeta (`die Visitenkarte`), necesitas nueve palabras básicas de dirección y el orden de las líneas en el sobre.",
       "table": {
-        "caption": "Campos de una tarjeta de visita y dirección",
+        "caption": "Campos de la tarjeta y la dirección",
         "headers": [
           "Palabra",
           "Traducción y ejemplo"
         ],
         "rows": [
           [
-            "**der Vorname, -n**",
-            "nombre de pila (*Alina, Lorenzo*)"
+            "**der Vorname**",
+            "nombre (*Alina, Lorenzo*)"
           ],
           [
-            "**der Familienname, -n**\n*= der Nachname*",
+            "**der Familienname**\n*= der Nachname*",
             "apellido (*Egger, Menardi*)"
           ],
           [
-            "**die Strasse, -n**",
+            "**die Strasse**",
             "calle (*Bahnhofstrasse*)"
           ],
           [
-            "**die Hausnummer, -n**",
-            "número de portal (*72, 215*)"
+            "**die Hausnummer**",
+            "número (*72, 215*)"
           ],
           [
-            "**die Postleitzahl, -en**",
+            "**die Postleitzahl**",
             "código postal (*4057, 8002*)"
           ],
           [
-            "**der Ort, -e** / **die Stadt, ¨-e**",
+            "**der Ort** / **die Stadt**",
             "localidad / ciudad (*Basel, Zürich*)"
           ],
           [
-            "**das Land, ¨-er**",
+            "**das Land**",
             "país (*Schweiz, Österreich*)"
           ],
           [
-            "**das Telefon, -e**",
+            "**das Telefon**",
             "teléfono (*+41 61 822 94 33*)"
           ],
           [
-            "**das E-Mail, -s**",
+            "**das E-Mail**",
             "correo electrónico (*alina@egger.ch*)"
           ]
         ]
       },
       "cards": [
         {
-          "title": "Orden de las líneas en un sobre",
-          "badge": "Ein Brief",
+          "title": "Orden de líneas en el sobre (Ein Brief)",
+          "badge": "Dirección",
           "lines": [
             "1. **Frau / Herr** → 2. **Vorname Familienname** (*Elisabeth Huber*)",
             "3. **Strasse Hausnummer** (*Kurfürstenstrasse 22*) — el número va siempre **después** de la calle",
-            "4. **Postleitzahl Ort** (*8002 Zürich*) — el código postal va siempre **antes** de la ciudad"
-          ]
-        },
-        {
-          "title": "Cómo dictar un e-mail en voz alta",
-          "badge": "Correo",
-          "lines": [
-            "`@` = **at** (arroba) · `.` = **Punkt** (punto)\n`-` = **Bindestrich** (guion) · `_` = **Unterstrich** (guion bajo)",
-            "*alina.egger@bluewin.ch* → «alina Punkt egger at bluewin Punkt ch»"
+            "4. **Postleitzahl Ort** (*8002 Zürich* o en tarjetas *CH-8002 Zürich*) — el código postal va **antes** de la ciudad"
           ]
         }
       ],
+      "tip": {
+        "title": "Cómo dictar un e-mail en voz alta",
+        "text": "• `@` = **at** · `.` = **Punkt** (punto) · `-` = **Bindestrich** (guion) · `_` = **Unterstrich** (guion bajo).\n• *alina.egger@bluewin.ch* → «alina Punkt egger at bluewin Punkt ch»."
+      },
       "swissNote": {
-        "title": "Códigos de países vecinos y dirección suiza",
-        "text": "• **CH** — `die Schweiz` (Suiza, código postal de 4 cifras: *8002 Zürich*, *6003 Luzern*, prefijo `+41`)\n• **FL** — `Liechtenstein` (por ejemplo *9494 Schaan*)\n• **D** — `Deutschland` (Alemania, código postal de 5 cifras) · **A** — `Österreich` (Austria)\n• En Suiza `das E-Mail` es neutro y `die Strasse` se escribe con `ss`."
+        "title": "Códigos de la región y dirección suiza",
+        "text": "• **CH** — `die Schweiz` (Suiza, código postal de 4 cifras: *CH-6003 Luzern*, prefijo `+41`)\n• **FL** — `Liechtenstein` (*FL-9494 Schaan*)\n• **D** — `Deutschland` (Alemania, 5 cifras) · **A** — `Österreich` (Austria)\n• En Suiza `das E-Mail` es de género neutro."
       },
       "examples": [
         {
@@ -672,9 +706,9 @@
     {
       "id": "ins-01-5b",
       "variant": "tip",
-      "badge": "Inscripción y hablar de ti",
-      "title": "Formulario de inscripción (Anmeldung) y presentación breve",
-      "body": "En la hoja de inscripción de un curso (`die Anmeldung`) se anotan solo los datos esenciales, y para presentarte en clase bastan cuatro frases cortas.",
+      "badge": "Formulario y presentación",
+      "title": "Inscripción (Anmeldung) y presentación breve",
+      "body": "En un formulario de curso (`die Anmeldung`) los datos se anotan sin palabras extra, y para presentarte bastan cuatro frases cortas.",
       "cards": [
         {
           "title": "Cuatro frases sobre ti",
@@ -687,17 +721,18 @@
           ]
         },
         {
-          "title": "Qué significa en el formulario (Formular)",
-          "badge": "Anmeldung",
+          "title": "Mini-formulario (Anmeldung)",
+          "badge": "Formular",
           "lines": [
-            "**Anmeldung** — inscripción · **der Kurs** — curso (*Kurs A1/1 Deutsch*)",
-            "**Name / Familienname** — apellido · **Vorname** — nombre · **Ort** — ciudad / localidad"
+            "**Herr / Frau** — tratamiento · **Name / Familienname** — apellido · **Vorname** — nombre",
+            "**Strasse / Hausnummer** — calle y número · **Postleitzahl / Ort** — código postal y ciudad",
+            "**Land** — país · **E-Mail** — correo · **Telefon** — teléfono · **Kurs** — curso (*Kurs A1/1 Deutsch*)"
           ]
         }
       ],
       "swissNote": {
         "title": "Ciudades bilingües en Suiza",
-        "text": "En formularios y estaciones de tren de Suiza, las ciudades situadas en la frontera lingüística alemán-francés tienen doble nombre oficial: **Freiburg / Fribourg** y **Biel / Bienne**."
+        "text": "En formularios y estaciones suizas las ciudades en la frontera lingüística llevan dos nombres: **Freiburg / Fribourg** y **Biel / Bienne**."
       },
       "examples": [
         {
@@ -705,35 +740,68 @@
           "ru": "Me llamo Karina. Soy de Ucrania y ahora estoy en Suiza."
         },
         {
-          "de": "Ergänzen Sie bitte das Formular für den Deutschkurs.",
-          "ru": "Rellene el formulario para el curso de alemán, por favor."
+          "de": "Mein Familienname ist Alvarez, mein Vorname ist Lucia. Ich bin in Basel.",
+          "ru": "Mi apellido es Alvarez, mi nombre es Lucia. Estoy en Basilea."
         }
       ]
     },
     {
       "id": "ins-01-6a",
       "variant": "tip",
-      "badge": "Resumen · Lista de control",
-      "title": "Seis errores frecuentes antes del repaso",
-      "body": "Revisión rápida de los seis puntos donde más se suele fallar en esta lección.\n\n## En qué fijarte\n• **Tratamiento y tu propio nombre**\n  de ti mismo sin `Herr / Frau` (*Ich heisse Sofia Baumann*), de «usted» — `Herr / Frau` + apellido, de «tú» — nombre\n• **Países con artículo tras aus e in**\n  `aus / in der Schweiz`, `der Türkei`, `der Ukraine`, `aus dem / im Iran`, `aus / in den USA` — mientras que ciudades y `Polen / Deutschland` van sin artículo\n• **Terminaciones verbales y cambio en sprechen**\n  `du heisst` (dos `s`), `du sprichst` (`e → i`), `ich bin / du bist / Sie sind`, sin omitir nunca `ich / du / Sie`\n• **Orden de palabras en preguntas**\n  pregunta con W- — verbo 2.º (*Woher **kommen** Sie?*), pregunta de sí/no — verbo 1.º (***Sprechen** Sie Deutsch?*)\n• **Mayúsculas**\n  todos los sustantivos y el formal `Sie / Ihr` con mayúscula; `ich` en medio de la frase con minúscula\n• **Entschuldigung vs Tut mir leid y el teléfono**\n  para pedir que repitan — `Entschuldigung`, para lamentar algo — `Tut mir leid`; despedida telefónica — `Auf Wiederhören`",
+      "badge": "Resumen · Revisión",
+      "title": "Seis errores frecuentes antes del test",
+      "body": "Comprobación rápida de los seis puntos donde más se falla en esta lección.",
+      "table": {
+        "caption": "Error frecuente y forma correcta",
+        "headers": [
+          "Evitar",
+          "Correcto"
+        ],
+        "rows": [
+          [
+            "Ich heisse Frau Baumann",
+            "**Ich heisse Sofia Baumann.**\n*Sobre ti, sin Herr / Frau*"
+          ],
+          [
+            "Ich komme aus Schweiz",
+            "**Ich komme aus der Schweiz.**\n*`die Schweiz / Türkei / Ukraine` → `aus der`; `der Iran` → `aus dem`; `die USA` → `aus den`*"
+          ],
+          [
+            "du sprechst / du heissst",
+            "**du sprichst / du heisst**\n*En `sprechen` cambia `e → i`; `heissen` solo lleva dos `s`*"
+          ],
+          [
+            "Jetzt ich bin in Bern",
+            "**Jetzt bin ich in Bern.**\n*El verbo siempre es 2.º (en preguntas de «sí/no», 1.º: `Sprechen Sie Deutsch?`)*"
+          ],
+          [
+            "Hallo, Ich bin Lara. Wie ist ihr Name?",
+            "**Hallo, ich bin Lara. Wie ist Ihr Name?**\n*`ich` en medio con minúscula; `Sie / Ihr` y todos los sustantivos con mayúscula*"
+          ],
+          [
+            "Entschuldigung, Frau Bär ist nicht da",
+            "**Tut mir leid, Frau Bär ist nicht da.**\n*Repreguntar — `Entschuldigung`, lamentar — `Tut mir leid`; por teléfono — `Auf Wiederhören`*"
+          ]
+        ]
+      },
       "swissNote": {
-        "title": "Señas suizas de la lección",
-        "text": "`Grüezi`, `Hoi`, `Salü`, `Adieu` · `aus der Schweiz` / `in der Schweiz` · `das E-Mail` (neutro) · `CH` y código postal de 4 cifras · siempre `ss` en lugar de `ß` (`heissen`, `weiss`, `Strasse`, `Tschüss`)"
+        "title": "Marcadores suizos de la lección",
+        "text": "`Grüezi`, `Hoi`, `Salü`, `Adieu` · `aus der Schweiz` / `in der Schweiz` · `das E-Mail` (neutro) · `CH` y código postal de 4 cifras · `Freiburg / Fribourg`, `Biel / Bienne`."
       },
       "examples": [
         {
           "de": "Grüezi! Mein Name ist Alina Egger. Ich komme aus der Schweiz.",
-          "ru": "¡Hola (Grüezi)! Me llamo Alina Egger. Soy de Suiza."
+          "ru": "¡Buenos días! Me llamo Alina Egger. Soy de Suiza."
         },
         {
           "de": "Tut mir leid, Frau Egger ist nicht da. — Ja, gut. Auf Wiederhören!",
-          "ru": "Lo siento, la señora Egger no está. — De acuerdo. ¡Adiós!"
+          "ru": "Lo siento, la señora Egger no está. — De acuerdo. ¡Hasta pronto!"
         }
       ]
     }
   ],
   "cheatsheet": {
-    "title": "10 construcciones clave de la Lección 1",
+    "title": "10 frases clave de la lección",
     "intro": "Frases modelo de todos los temas de la lección.",
     "items": [
       {
@@ -821,8 +889,8 @@
       "id": "step-2",
       "order": 2,
       "badge": "Paso 2",
-      "title": "Verbos, orden de palabras y dos tipos de preguntas",
-      "subtitle": "Conjugación, verbo en 2.ª posición, inversión, W-Fragen y Ja-/Nein-Frage",
+      "title": "Verbos, orden de palabras y preguntas",
+      "subtitle": "Conjugación, verbo en 2.ª posición, W-Fragen y preguntas breves de «sí / no»",
       "minutes": 7,
       "items": [
         {
@@ -859,8 +927,8 @@
       "id": "step-3",
       "order": 3,
       "badge": "Paso 3",
-      "title": "Países (aus e in), idiomas y reacciones naturales",
-      "subtitle": "aus / in der Schweiz, países con artículo, idiomas y conversación breve",
+      "title": "Países (aus), idiomas y reacciones naturales",
+      "subtitle": "aus der Schweiz, países con artículo, idiomas y reacciones breves",
       "minutes": 7,
       "items": [
         {
@@ -1465,18 +1533,17 @@
     {
       "id": "l01-s6-02",
       "stepId": "step-6",
-      "topic": "Resumen · Ortografía CH",
+      "topic": "Resumen · Presentación",
       "type": "choice",
-      "promptRu": "¿Qué frase sigue la ortografía estándar de Suiza?",
+      "promptRu": "¿Cómo te presentas correctamente de «usted»?",
       "options": [
-        "Ich heiße Lara. Ich weiß es nicht.",
-        "Ich heisse Lara. Ich weiss es nicht.",
-        "Ich heisse Lara. Ich weiß es nicht.",
-        "Ich heiße Lara. Ich weiss es nicht."
+        "Guten Tag, ich heisse Frau Baumann.",
+        "Guten Tag, mein Name ist Sofia Baumann.",
+        "Guten Tag, mein Name bin Sofia Baumann.",
+        "Guten Tag, Frau Sofia."
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza no se usa `ß`; siempre se escribe `ss`: **heisse**, **weiss**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "Al hablar de ti no se usa `Herr / Frau`, y con `Mein Name` siempre va **ist**: **Mein Name ist Sofia Baumann.**"
     },
     {
       "id": "l01-s6-03",
@@ -1716,28 +1783,28 @@
       "id": "l01-p-09",
       "stepId": "step-1",
       "practiceTopicId": "pt-01-a",
-      "topic": "A · Saludos regionales",
+      "topic": "A · Saludos en Suiza",
       "type": "match",
-      "promptRu": "Une cada saludo o despedida con su región:",
+      "promptRu": "Une cada saludo o despedida con su situación:",
       "pairs": [
         {
           "left": "Grüezi!",
-          "right": "Suiza (formal)"
+          "right": "formal a cualquier hora del día"
+        },
+        {
+          "left": "Hoi! / Salü!",
+          "right": "hola de «tú» con amigos"
         },
         {
           "left": "Adieu!",
-          "right": "Suiza (despedida)"
+          "right": "adiós formal"
         },
         {
-          "left": "Moin!",
-          "right": "norte de Alemania"
-        },
-        {
-          "left": "Servus!",
-          "right": "sur de Alemania y Austria"
+          "left": "Auf Wiederhören!",
+          "right": "despedida por teléfono"
         }
       ],
-      "explanationRu": "En Suiza se dice `Grüezi` y `Adieu`, en el norte de Alemania `Moin`, y en el sur y Austria `Servus`."
+      "explanationRu": "En Suiza se saluda formalmente con `Grüezi!`, de «tú» con `Hoi!` o `Salü!`, se despide formalmente con `Adieu!` y por teléfono con `Auf Wiederhören!`."
     },
     {
       "id": "l01-p-10",
@@ -2321,7 +2388,7 @@
         "dem E-Mail"
       ],
       "correctIndex": 0,
-      "explanationRu": "En Suiza `das E-Mail` es neutro (en Alemania suele ser `die E-Mail`)."
+      "explanationRu": "En Suiza la palabra `E-Mail` es neutra: **das E-Mail**."
     },
     {
       "id": "l01-p-38",
@@ -2560,18 +2627,17 @@
       "id": "l01-p-48",
       "stepId": "step-6",
       "practiceTopicId": "pt-01-test",
-      "topic": "Resumen · Ortografía CH",
+      "topic": "Resumen · Dirección en Suiza",
       "type": "choice",
-      "promptRu": "¿Qué dirección sigue las normas de Suiza?",
+      "promptRu": "¿Qué dirección sigue el orden correcto en Suiza?",
       "options": [
-        "Bahnhofstraße 72, 6003 Luzern",
+        "72 Bahnhofstrasse, 6003 Luzern",
         "Bahnhofstrasse 72, 6003 Luzern",
-        "Bahnhofstraße 72, Luzern 6003",
-        "72 Bahnhofstrasse, 6003 Luzern"
+        "Bahnhofstrasse 72, Luzern 6003",
+        "6003 Luzern, Bahnhofstrasse 72"
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza se escribe siempre `Strasse` con `ss`, el número va tras la calle y el código postal de 4 cifras precede a la ciudad.",
-      "allowEszettInDistractors": true
+      "explanationRu": "En Suiza el número va después de la calle y el código postal de 4 cifras va antes de la ciudad: **Bahnhofstrasse 72, 6003 Luzern**."
     },
     {
       "id": "l01-p-49",
@@ -3668,6 +3734,195 @@
       "translationRu": "código postal",
       "exampleDe": "Die Postleitzahl ist 8713.",
       "exampleRu": "El código postal es 8713."
+    },
+    {
+      "id": "l01-arabisch",
+      "section": "C",
+      "article": null,
+      "word": "Arabisch",
+      "partOfSpeech": "noun",
+      "translationRu": "árabe (idioma)",
+      "exampleDe": "Samira spricht Arabisch und Französisch.",
+      "exampleRu": "Samira habla árabe y francés."
+    },
+    {
+      "id": "l01-griechisch",
+      "section": "C",
+      "article": null,
+      "word": "Griechisch",
+      "partOfSpeech": "noun",
+      "translationRu": "griego (idioma)",
+      "exampleDe": "Ich spreche Griechisch und Englisch.",
+      "exampleRu": "Hablo griego e inglés."
+    },
+    {
+      "id": "l01-rumaenisch",
+      "section": "C",
+      "article": null,
+      "word": "Rumänisch",
+      "partOfSpeech": "noun",
+      "translationRu": "rumano (idioma)",
+      "exampleDe": "Ich spreche Rumänisch und ein bisschen Deutsch.",
+      "exampleRu": "Hablo rumano y un poco de alemán."
+    },
+    {
+      "id": "l01-spanisch",
+      "section": "C",
+      "article": null,
+      "word": "Spanisch",
+      "partOfSpeech": "noun",
+      "translationRu": "español (idioma)",
+      "exampleDe": "Ich spreche Deutsch und ein bisschen Spanisch.",
+      "exampleRu": "Hablo alemán y un poco de español."
+    },
+    {
+      "id": "l01-tuerkisch",
+      "section": "C",
+      "article": null,
+      "word": "Türkisch",
+      "partOfSpeech": "noun",
+      "translationRu": "turco (idioma)",
+      "exampleDe": "Ali spricht Türkisch und Deutsch.",
+      "exampleRu": "Ali habla turco y alemán."
+    },
+    {
+      "id": "l01-ungarisch",
+      "section": "C",
+      "article": null,
+      "word": "Ungarisch",
+      "partOfSpeech": "noun",
+      "translationRu": "húngaro (idioma)",
+      "exampleDe": "Ich spreche Ungarisch und Deutsch.",
+      "exampleRu": "Hablo húngaro y alemán."
+    },
+    {
+      "id": "l01-persisch",
+      "section": "C",
+      "article": null,
+      "word": "Persisch",
+      "partOfSpeech": "noun",
+      "translationRu": "persa (idioma)",
+      "exampleDe": "Aha, Sie sprechen auch Persisch?",
+      "exampleRu": "Ah, ¿usted también habla persa?"
+    },
+    {
+      "id": "l01-portugiesisch",
+      "section": "C",
+      "article": null,
+      "word": "Portugiesisch",
+      "partOfSpeech": "noun",
+      "translationRu": "portugués (idioma)",
+      "exampleDe": "Hugo spricht Portugiesisch und ein bisschen Deutsch.",
+      "exampleRu": "Hugo habla portugués y un poco de alemán."
+    },
+    {
+      "id": "l01-bulgarisch",
+      "section": "C",
+      "article": null,
+      "word": "Bulgarisch",
+      "partOfSpeech": "noun",
+      "translationRu": "búlgaro (idioma)",
+      "exampleDe": "Ich spreche Bulgarisch und Deutsch.",
+      "exampleRu": "Hablo búlgaro y alemán."
+    },
+    {
+      "id": "l01-liechtenstein",
+      "section": "E",
+      "article": null,
+      "word": "Liechtenstein",
+      "wordNote": "aus Liechtenstein",
+      "partOfSpeech": "noun",
+      "translationRu": "Liechtenstein",
+      "exampleDe": "FL steht für Liechtenstein.",
+      "exampleRu": "FL corresponde a Liechtenstein."
+    },
+    {
+      "id": "l01-indien",
+      "section": "C",
+      "article": null,
+      "word": "Indien",
+      "wordNote": "aus Indien",
+      "partOfSpeech": "noun",
+      "translationRu": "India",
+      "exampleDe": "Ich bin Rajani. Ich komme aus Indien.",
+      "exampleRu": "Soy Rajani. Vengo de la India."
+    },
+    {
+      "id": "l01-irak",
+      "section": "C",
+      "article": "der",
+      "word": "Irak",
+      "wordNote": "aus dem Irak",
+      "partOfSpeech": "noun",
+      "translationRu": "Irak",
+      "exampleDe": "Er kommt aus dem Irak.",
+      "exampleRu": "Él viene de Irak."
+    },
+    {
+      "id": "l01-jemen",
+      "section": "C",
+      "article": "der",
+      "word": "Jemen",
+      "wordNote": "aus dem Jemen",
+      "partOfSpeech": "noun",
+      "translationRu": "Yemen",
+      "exampleDe": "Woher kommst du, Amir? — Aus dem Jemen.",
+      "exampleRu": "¿De dónde eres, Amir? — De Yemen."
+    },
+    {
+      "id": "l01-sudan",
+      "section": "C",
+      "article": "der",
+      "word": "Sudan",
+      "wordNote": "aus dem Sudan",
+      "partOfSpeech": "noun",
+      "translationRu": "Sudán",
+      "exampleDe": "Woher kommst du? — Aus dem Sudan.",
+      "exampleRu": "¿De dónde eres? — De Sudán."
+    },
+    {
+      "id": "l01-eritrea",
+      "section": "C",
+      "article": null,
+      "word": "Eritrea",
+      "wordNote": "aus Eritrea",
+      "partOfSpeech": "noun",
+      "translationRu": "Eritrea",
+      "exampleDe": "Ich komme aus Eritrea.",
+      "exampleRu": "Vengo de Eritrea."
+    },
+    {
+      "id": "l01-thailand",
+      "section": "C",
+      "article": null,
+      "word": "Thailand",
+      "wordNote": "aus Thailand",
+      "partOfSpeech": "noun",
+      "translationRu": "Tailandia",
+      "exampleDe": "Ich komme aus Thailand.",
+      "exampleRu": "Vengo de Tailandia."
+    },
+    {
+      "id": "l01-portugal",
+      "section": "C",
+      "article": null,
+      "word": "Portugal",
+      "wordNote": "aus Portugal",
+      "partOfSpeech": "noun",
+      "translationRu": "Portugal",
+      "exampleDe": "Ich heisse Hugo und komme aus Portugal.",
+      "exampleRu": "Me llamo Hugo y vengo de Portugal."
+    },
+    {
+      "id": "l01-ghana",
+      "section": "C",
+      "article": null,
+      "word": "Ghana",
+      "wordNote": "aus Ghana",
+      "partOfSpeech": "noun",
+      "translationRu": "Ghana",
+      "exampleDe": "Ich heisse Ebo und komme aus Ghana.",
+      "exampleRu": "Me llamo Ebo y vengo de Ghana."
     }
   ]
 }

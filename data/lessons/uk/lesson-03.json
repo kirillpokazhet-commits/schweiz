@@ -4,45 +4,35 @@
     {
       "id": "ins-03-1a",
       "variant": "rule",
-      "badge": "Продукти та список покупок",
-      "title": "Базові продукти й дієслова для покупок",
-      "body": "У магазині та на кухні постійно потрібні чотири дієслова: `haben` (мати), `brauchen` (потребувати), `kaufen` (купувати) і `helfen` (допомагати). Речовини й напої на кшталт `Milch`, `Zucker`, `Salz` і `Mehl` не рахують поштучно, тому у списку покупок і питаннях вони стоять **без артикля** (нульовий артикль).\n\n## Головні фрази перед походом до магазину\n• **Що вже є вдома** — *Wir haben Milch, Butter, Zucker und Mehl.* (У нас є молоко, масло, цукор і борошно.)\n• **Що потрібно купити** — *Sie brauchen Eier. · Kaufst du bitte Brot?* (Їм потрібні яйця. · Купиш, будь ласка, хліб?)\n• **Голод і спрага** — *Ich habe Hunger.* (Я хочу їсти.) · *Ich habe Durst.* (Я хочу пити.)\n• **Запропонувати допомогу** — *Kann ich dir helfen?* (Можу я тобі допомогти?) · *Kann ich Ihnen helfen?* (Можу я Вам допомогти?)",
-      "table": {
-        "caption": "Базові продукти й напої",
-        "headers": [
-          "Німецька",
-          "Переклад і число"
-        ],
-        "rows": [
-          [
-            "**die Milch · die Butter**\n**das Mehl · der Zucker**",
-            "молоко · вершкове масло\nборошно · цукор (лише одн.)"
-          ],
-          [
-            "**das Salz · der Reis**\n**der Käse · das Fleisch**",
-            "сіль · рис\nсир · м'ясо (лише одн.)"
-          ],
-          [
-            "**die Schokolade · das Bier**\n**das Mineralwasser**",
-            "шоколад · пиво\nмінеральна вода (лише одн.)"
-          ],
-          [
-            "**das Brot, -e · der Fisch, -e**\n**der Wein, -e · der Tee, -s**",
-            "хліб · риба\nвино · чай (є мн.)"
-          ],
-          [
-            "**das Ei, -er · die Banane, -n**\n**die Crêpe, -s**",
-            "яйце · банан\nмлинець (зазвичай рахують штуками)"
+      "badge": "Продукти і список покупок",
+      "title": "Базові продукти та дієслова для покупок",
+      "body": "У магазині та на кухні постійно потрібні чотири дієслова: `haben` (мати), `brauchen` (потребувати), `kaufen` (купувати) і `helfen` (допомагати).\n\n## Головні фрази перед походом у магазин\n• **Що є і що купити** — *Wir haben Milch und Butter. Sie brauchen Eier. Kaufst du bitte Brot?*\n• **Голод і спрага** — *Ich habe Hunger.* (Я хочу їсти.) · *Ich habe Durst.* (Я хочу пити.)\n• **Запропонувати допомогу** — *Kann ich dir helfen?* (на «ти») · *Kann ich Ihnen helfen?* (на «Ви»)",
+      "cards": [
+        {
+          "title": "Не рахують поштучно (без артикля у списку)",
+          "badge": "лише однина (Sg.)",
+          "lines": [
+            "**die Milch** (молоко) · **die Butter** (масло) · **das Mehl** (борошно) · **der Zucker** (цукор)",
+            "**das Salz** (сіль) · **der Reis** (рис) · **der Käse** (сир) · **das Fleisch** (м’ясо)",
+            "**die Schokolade** (шоколад) · **das Bier** (пиво) · **das Mineralwasser** (мінеральна вода)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Рахують штуками або буханками",
+          "badge": "є множина",
+          "lines": [
+            "**das Ei** (яйце) · **die Banane** (банан) · **die Crêpe** (млинець)",
+            "**das Brot** (хліб) · **der Fisch** (риба) · **der Wein** (вино) · **der Tee** (чай)"
+          ]
+        }
+      ],
       "tip": {
         "title": "Продукти з позначкою Sg.",
-        "text": "Слова з позначкою `Sg.` (`Singular` — однина) позначають продукти, які не рахують поштучно: `Milch`, `Butter`, `Mehl`, `Zucker`, `Salz`, `Reis`, `Käse`, `Fleisch`, `Schokolade`. У списку покупок (`der Einkaufszettel`) і питаннях вони йдуть без артикля: *Haben wir Zucker? · Brauchst du Reis?*"
+        "text": "Слова з позначкою `Sg.` (`Singular` — однина) не рахують поштучно. У списку покупок (`der Einkaufszettel`) і запитаннях вони йдуть без артикля: *Haben wir Zucker? · Brauchst du Reis?*"
       },
       "swissNote": {
-        "title": "Солодке й записки у Швейцарії",
-        "text": "• **das Schokolade-Ei** і **Schokolade-Crêpes** — у Швейцарії в складних словах зі словом `Schokolade` зазвичай обходяться без сполучної `-n-` *(у Німеччині частіше кажуть Schokoladenei)*.\n• У домашній записці зі списком покупок у Швейцарії природно написати **Hoi** замість *Hallo*: *Hoi Daniel, kauf bitte Milch, Reis und Zucker.*"
+        "title": "Солодке і записки у Швейцарії",
+        "text": "• **das Schokolade-Ei** і **Schokolade-Crêpes** — у Швейцарії складні слова із `Schokolade` зазвичай утворюються без сполучної `-n-`.\n• У домашній записці зі списком покупок природно написати **Hoi**: *Hoi Daniel, kauf bitte Milch, Reis und Zucker.*"
       },
       "examples": [
         {
@@ -62,26 +52,38 @@
     {
       "id": "ins-03-1b",
       "variant": "rule",
-      "badge": "Питання · Ja-/Nein-Frage",
-      "title": "Питання «Так / Ні» в магазині та ввічливі відповіді",
-      "body": "У ствердженні (*Aussage*) і в питанні з питальним словом (*W-Frage*, наприклад із `Was?` або `Wo?`) дієслово стоїть на 2-му місці. Якщо питального слова немає і чекають відповідь «так» або «ні», це *Ja-/Nein-Frage* — у ній дієслово переходить на **1-ше місце**, а підмет стає одразу за ним.",
-      "cards": [
-        {
-          "title": "Два типи питань",
-          "badge": "Позиція дієслова",
-          "lines": [
-            "**W-Frage** (дієслово на 2-му місці): *Was **brauchen** Sie?* — Eier.\nЩо Вам потрібно? — Яйця.",
-            "**Ja-/Nein-Frage** (дієслово на 1-му місці): ***Brauchen** Sie Salz?* — Ja. / Nein.\nВам потрібна сіль? — Так. / Ні.",
-            "Перестановка зі ствердження: *Wir **haben** Zucker.* → ***Haben** wir Zucker?*\nУ нас є цукор. → У нас є цукор?"
+      "badge": "Запитання · Ja-/Nein-Frage",
+      "title": "Запитання «Так / Ні» в магазині та ввічливі відповіді",
+      "body": "У твердженні (*Aussage*) і в запитанні з W-словом (*W-Frage*) дієслово стоїть на 2-му місці. Якщо питального слова немає і чекають відповідь «так» або «ні», це *Ja-/Nein-Frage* — у ньому дієслово переходить на **1-ше місце**.",
+      "table": {
+        "caption": "Позиція дієслова в трьох типах фраз",
+        "headers": [
+          "Тип фрази",
+          "Приклад і переклад"
+        ],
+        "rows": [
+          [
+            "Твердження *(дієслово 2-ге)*",
+            "Wir **haben** Zucker. *(У нас є цукор.)*"
+          ],
+          [
+            "Запитання «так / ні» *(дієслово 1-ше)*",
+            "**Haben** wir Zucker? *(У нас є цукор?)*\n**Brauchen** Sie Salz? *(Вам потрібна сіль?)*"
+          ],
+          [
+            "W-запитання *(W-слово + дієслово 2-ге)*",
+            "Was **brauchen** Sie? — Eier. *(Що Вам потрібно? — Яйця.)*"
           ]
-        },
+        ]
+      },
+      "cards": [
         {
           "title": "Ввічливі відповіді в магазині",
           "badge": "Реакції",
           "lines": [
             "**Ja, natürlich. Hier, bitte.**\nТак, звісно. Ось, будь ласка.",
-            "**Nein, tut mir leid.**\nНі, на жаль (перепрошую).",
-            "**Ja, gern.** / **Nein, danke.**\nТак, залюбки. / Ні, дякую."
+            "**Nein, tut mir leid.**\nНі, на жаль (вибачте).",
+            "**Ja, gern.** / **Nein, danke.**\nТак, із задоволенням. / Ні, дякую."
           ]
         }
       ],
@@ -136,8 +138,8 @@
         ]
       },
       "swissNote": {
-        "title": "Випічка та йогурт у Швейцарії",
-        "text": "• Звичайну булочку у Швейцарії називають **das Brötli**, а круасан — **das Gipfeli** *(у Німеччині — Brötchen і Hörnchen, в Австрії — Semmel і Kipferl)*.\n• Слово **das Joghurt** у Швейцарії середнього роду: *ein Joghurt*, *kein Joghurt* *(у Німеччині частіше der Joghurt)*."
+        "title": "Випічка і йогурт у Швейцарії",
+        "text": "• Звичайну булочку у Швейцарії називають **das Brötli**, а круасан — **das Gipfeli**.\n• Слово **das Joghurt** у Швейцарії середнього роду: *ein Joghurt*, *kein Joghurt*."
       },
       "examples": [
         {
@@ -155,25 +157,32 @@
       "variant": "rule",
       "badge": "Пастки заперечення · kein vs nicht",
       "title": "Коли потрібен kein, а коли nicht (і як бути з Milch / Brot)",
-      "body": "Часте питання на старті: чому в одних фразах стоїть `kein`, а в інших `nicht`? Поділ простий — усе залежить від того, **що саме** ти заперечуєш.",
-      "cards": [
-        {
-          "title": "kein / keine — заперечує іменник",
-          "badge": "ein або без артикля",
-          "lines": [
-            "Злічувані предмети з `ein / eine`: *Das ist **kein** Apfel. · Das ist **keine** Birne.*\nЦе не яблуко. · Це не груша.",
-            "Незлічувані продукти (`Milch`, `Brot`, `Zucker`, `Schokolade`): у ствердженні артикля немає (*Das ist Schokolade*), але при запереченні `kein / keine` обов'язковий і залежить від роду:\n*Das ist **keine** Schokolade* (`die`) · *Das ist **kein** Brot* (`das`) · *Das ist **kein** Zucker* (`der`)."
+      "body": "Вибір між `kein` і `nicht` залежить лише від того, **що саме** ти заперечуєш у реченні.",
+      "table": {
+        "caption": "kein / keine проти nicht",
+        "headers": [
+          "Що заперечуємо",
+          "Чим заперечуємо",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "Предмет із `ein / eine`",
+            "**kein / keine**",
+            "*Das ist **kein** Apfel.* (Це не яблуко.)\n*Das ist **keine** Birne.* (Це не груша.)"
+          ],
+          [
+            "Продукт без артикля (`Milch`, `Brot`, `Zucker`)",
+            "**kein / keine** *(за родом)*",
+            "*Das ist **keine** Schokolade* (`die`)\n*Das ist **kein** Brot* (`das`) · ***kein** Zucker* (`der`)"
+          ],
+          [
+            "Дієслово, місце, ім’я або слово з `der / mein`",
+            "**nicht**",
+            "*Ich wohne **nicht** in Bern.*\n*Das ist **nicht** mein Bruder.*"
           ]
-        },
-        {
-          "title": "nicht — заперечує все інше",
-          "badge": "дієслово, ім'я, der / mein",
-          "lines": [
-            "Дієслова, місця, прикметники: *Ich wohne **nicht** in Bern.* (Я живу не в Берні.) · *Nicht so gut.* (Не дуже добре.)",
-            "Іменники з означеним або присвійним артиклем (`der / die / das`, `mein`): *Tim ist **nicht** der Deutschlehrer.* (Тім не вчитель німецької.) · *Das ist **nicht** mein Bruder.* (Це не мій брат.)"
-          ]
-        }
-      ],
+        ]
+      },
       "examples": [
         {
           "de": "Das ist doch kein Ei! Das ist Schokolade. — Nein, das ist keine Schokolade. Das ist ein Schokolade-Ei.",
@@ -246,7 +255,7 @@
         "rows": [
           [
             "**-(e)n**",
-            "eine Banane → **Bananen** *(банани)*\neine Orange → **Orangen** *(апельсини)*\neine Tomate → **Tomaten** *(помідори)*\neine Birne → **Birnen** *(груші)*\neine Kartoffel → **Kartoffeln** *(картопля)*\neine Zwiebel → **Zwiebeln** *(цибулини)*"
+            "eine Banane → **Bananen** *(банани)*\neine Tomate → **Tomaten** *(помідори)*\neine Birne → **Birnen** *(груші)*\neine Kartoffel → **Kartoffeln** *(картопля)*"
           ],
           [
             "**- / ¨-**\n*(без закінчення)*",
@@ -363,19 +372,14 @@
       },
       "cards": [
         {
-          "title": "Як складати двоцифрові числа",
+          "title": "Як складати двозначні числа",
           "badge": "одиниці + und + десятки",
           "lines": [
-            "`21` = **ein**undzwanzig *(в 1 зникає `-s`: не einsundzwanzig)*",
-            "`35` = **fünfunddreissig** · `48` = **achtundvierzig** · `79` = **neunundsiebzig**",
-            "На слух тримай контраст: `16` = **sechzehn** (кінець `-zehn`) vs `60` = **sechzig** (кінець `-zig`); `17` = **siebzehn** vs `70` = **siebzig**."
+            "`21` = **ein**undzwanzig *(у 1 зникає `-s`: не einsundzwanzig)*",
+            "`35` = **fünfunddreissig** · `48` = **achtundvierzig** · `79` = **neunundsiebzig**"
           ]
         }
       ],
-      "swissNote": {
-        "title": "Правопис dreissig у Швейцарії",
-        "text": "Число **dreissig** (30) і всі числа з ним (`einunddreissig`, `fünfunddreissig`) у Швейцарії завжди пишуться через `ss` (літери `ß` немає)."
-      },
       "examples": [
         {
           "de": "Einundzwanzig, fünfunddreissig, achtundvierzig, siebenundneunzig.",
@@ -385,7 +389,11 @@
           "de": "Sechzehn und sechzig, siebzehn und siebzig.",
           "ru": "Шістнадцять і шістдесят, сімнадцять і сімдесят."
         }
-      ]
+      ],
+      "tip": {
+        "title": "Не плутай на слух 16 / 60 і 17 / 70",
+        "text": "Тримай контраст закінчень `-zehn` (13–19) і `-zig` (20–90): `16` = **sechzehn** vs `60` = **sechzig**; `17` = **siebzehn** vs `70` = **siebzig**."
+      }
     },
     {
       "id": "ins-03-4b",
@@ -497,8 +505,8 @@
         "text": "• **ein Pfund** у німецькомовних країнах — це рівно **500 g** (півкіло).\n• Чоловічі та середні міри (`Gramm`, `Kilo`, `Pfund`, `Liter`, `Becher`) після чисел не отримують закінчення: *200 Gramm Käse*, *zwei Kilo Kartoffeln*, *zwei Liter Milch*, *zwei Becher Joghurt*.\n• Жіночі упаковки (`Flasche`, `Dose`, `Packung`) у множині змінюються: *zwei Flaschen Mineralwasser*, *zwei Dosen Tomaten*, *drei Packungen Tee*."
       },
       "swissNote": {
-        "title": "Вершки та сметана у Швейцарії",
-        "text": "У Швейцарії вершки завжди називають **der Rahm** (*ein Becher Rahm*), а сметану — **der Sauerrahm**. У Німеччині для вершків уживають *die Sahne*, а в Австрії — *der Schlagobers*."
+        "title": "Вершки і сметана у Швейцарії",
+        "text": "У Швейцарії вершки називають **der Rahm** (*ein Becher Rahm*), а сметану — **der Sauerrahm**."
       },
       "examples": [
         {
@@ -567,7 +575,7 @@
       ],
       "tip": {
         "title": "Головна пастка: er / sie möchte без -t",
-        "text": "На відміну від звичайних дієслів (`er kauft`, `sie braucht`), у `möchte` в 3-й особі **немає** `-t`: *Mein Sohn **möchte** Bananen-Crêpes*, *Meine Tochter **möchte** Crêpes mit Zucker*. Закінчення `-t` з'являється лише в `ihr` (ви, друзі): ***Möchtet** ihr Crêpes?*"
+        "text": "На відміну від звичайних дієслів (`er kauft`, `sie braucht`), у `möchte` в 3-й особі **немає** `-t`: *Mein Sohn **möchte** Bananen-Crêpes*, *Meine Tochter **möchte** Crêpes mit Zucker*. Закінчення `-t` з’являється лише в `ihr` (ви, друзі): **Möchtet** *ihr Crêpes?*"
       },
       "examples": [
         {
@@ -609,7 +617,7 @@
       ],
       "swissNote": {
         "title": "Відділи та випічка у Швейцарії",
-        "text": "• **im Offenverkauf** — свіжий прилавок у супермаркеті, де м'ясо, сир або ковбасу продають на вагу *(також у м'ясній крамниці — in der Metzgerei)*.\n• **im Früchte- und Gemüseladen** — фруктово-овочевий магазин: у Швейцарії частіше кажуть **Früchte** *(у Німеччині — Obst)*.\n• У швейцарській пекарні (*in der Bäckerei*) поруч із **Brötli** і **Gipfeli** продають **die Apfelwähe** (відкритий яблучний пиріг), а в кіоску — **die Glace** (морозиво)."
+        "text": "• **im Offenverkauf** — свіжий прилавок у супермаркеті, де м’ясо, сир чи ковбасу продають на вагу *(також у м’ясній крамниці — in der Metzgerei)*.\n• **im Früchte- und Gemüseladen** — фруктово-овочевий магазин (*die Früchte* — фрукти).\n• У швейцарській пекарні (*in der Bäckerei*) поруч із **Brötli** та **Gipfeli** продають **die Apfelwähe** (відкритий яблучний пиріг), а в кіоску — **die Glace** (морозиво)."
       },
       "examples": [
         {
@@ -671,11 +679,40 @@
       "id": "ins-03-6a",
       "variant": "tip",
       "badge": "Підсумок · Чек-лист",
-      "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка звірка п'яти правил, на яких найчастіше спотикаються в темі покупок.\n\n## На що дивитися\n• **Ja-/Nein-Frage проти W-Frage**\n  без питального слова дієслово йде на 1-ше місце (*Brauchen wir Orangen? · Kaufst du bitte Brot?*), із W-словом — на 2-ге (*Was brauchen wir? · Was möchten Sie?*)\n• **ein / kein в однині та множині**\n  в одн. `ein / kein` для `der / das` і `eine / keine` для `die` (*ein Brötchen*, *keine Birne*, *keine Schokolade*); у мн. без `ein`, а заперечення завжди `keine` (*Das sind Äpfel. / Ich habe keine Äpfel.*)\n• **Форми дієслова möchte**\n  `ich möchte` і `er / sie möchte` збігаються (без `-t`), `du möchtest`, `ihr möchtet`, `wir / Sie möchten`\n• **kostet проти kosten**\n  одна штука або одна одиниця міри → `kostet` (*ein Pfund Brot*, *eine Flasche Saft*); кілька штук або `100 Gramm` → `kosten` (*100 Gramm Speck*, *sechs Eier*)\n• **Числа 30, 60, 70 і вага**\n  `dreissig` (через `ss`), `sechzig`, `siebzig`; двоцифрові з кінця (`25` = `fünfundzwanzig`); `ein Pfund` = `500 g`",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка звірка п’яти правил, на яких найчастіше спотикаються в темі покупок.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "Wir brauchen Orangen?",
+            "**Brauchen wir Orangen?**\n*У запитанні «так / ні» дієслово на 1-му місці, у W-запитанні — на 2-му*"
+          ],
+          [
+            "Das sind ein Äpfel / kein Äpfel",
+            "**Das sind Äpfel / keine Äpfel.**\n*У множині `ein` зникає, а заперечення завжди `keine`*"
+          ],
+          [
+            "Mein Sohn möchtet Crêpes",
+            "**Mein Sohn möchte Crêpes.**\n*`ich möchte` і `er / sie möchte` збігаються (без `-t`)*"
+          ],
+          [
+            "Was kostet 100 Gramm Käse?",
+            "**Was kosten 100 Gramm Käse?**\n*Одна штука / одиниця (`ein Pfund`, `eine Flasche`) → `kostet`; кілька (`100 Gramm`, `sechs Eier`) → `kosten`*"
+          ],
+          [
+            "sechszig / siebenzig / zwanzigundfünf",
+            "**sechzig**, **siebzig**, **fünfundzwanzig** *(двозначні з кінця; `ein Pfund` = 500 g)*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "`Fr. 2.50` (`Franken` і `Rappen`) · `dreissig` і `heisst` (завжди `ss`) · `der Rahm` · `das Brötli` · `das Gipfeli` · `das Joghurt` · `die Glace` · `die Apfelwähe` · `das Schokolade-Ei` · `im Offenverkauf` · `Früchteladen` · `die Aktion`"
+        "text": "`Fr. 2.50` (`Franken` і `Rappen`) · `der Rahm` · `das Brötli` · `das Gipfeli` · `das Joghurt` · `die Glace` · `die Apfelwähe` · `das Schokolade-Ei` · `im Offenverkauf` · `Früchteladen` · `die Aktion`."
       },
       "examples": [
         {
@@ -1403,18 +1440,17 @@
     {
       "id": "l03-s6-02",
       "stepId": "step-6",
-      "topic": "Підсумок · Орфографія CH",
+      "topic": "Підсумок · Дієслово möchte",
       "type": "choice",
-      "promptRu": "Який варіант написаний правильно за швейцарським стандартом?",
+      "promptRu": "Яка фраза про замовлення побудована правильно?",
       "options": [
-        "Wie heißt das auf Deutsch? — Es kostet dreißig Rappen.",
-        "Wie heisst das auf Deutsch? — Es kostet dreissig Rappen.",
-        "Wie heisst das auf Deutsch? — Es kostet dreißig Rappen.",
-        "Wie heißt das auf Deutsch? — Es kostet dreissig Rappen."
+        "Mein Sohn möchtet Bananen-Crêpes.",
+        "Mein Sohn möchte Bananen-Crêpes.",
+        "Mein Sohn möchten Bananen-Crêpes.",
+        "Mein Sohn möchtest Bananen-Crêpes."
       ],
       "correctIndex": 1,
-      "explanationRu": "У Швейцарії замість `ß` завжди пишуть `ss`: **heisst** і **dreissig**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "У дієслова `möchte` форми для `ich` і `er / sie` збігаються (без `-t`): **Mein Sohn möchte Bananen-Crêpes.**"
     },
     {
       "id": "l03-s6-03",
@@ -2137,7 +2173,7 @@
         "Яблучний пиріг"
       ],
       "correctIndex": 0,
-      "explanationRu": "**der Rahm** — швейцарське слово для вершків (у Німеччині кажуть `die Sahne`, в Австрії — `der Schlagobers`)."
+      "explanationRu": "**der Rahm** — швейцарське слово для вершків (*ein Becher Rahm* — стаканчик вершків)."
     },
     {
       "id": "l03-p-31",
@@ -2259,11 +2295,11 @@
       "pairs": [
         {
           "left": "das Brötli",
-          "right": "булочка (у Німеччині — Brötchen)"
+          "right": "булочка"
         },
         {
           "left": "das Gipfeli",
-          "right": "круасан (у Німеччині — Hörnchen)"
+          "right": "круасан"
         },
         {
           "left": "die Glace",
@@ -3561,6 +3597,169 @@
       "translationRu": "придатний щонайменше до (термін придатності)",
       "exampleDe": "Bio-Joghurt: mindestens haltbar bis 31.12.",
       "exampleRu": "Біойогурт: придатний щонайменше до 31.12."
+    },
+    {
+      "id": "l03-dreissig",
+      "section": "D",
+      "article": null,
+      "word": "dreissig",
+      "partOfSpeech": "phrase",
+      "translationRu": "тридцять (30)",
+      "exampleDe": "Das kostet dreissig Rappen.",
+      "exampleRu": "Це коштує тридцять рапенів."
+    },
+    {
+      "id": "l03-vierzig",
+      "section": "D",
+      "article": null,
+      "word": "vierzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "сорок (40)",
+      "exampleDe": "Ein Pfund Brot kostet drei Franken vierzig.",
+      "exampleRu": "Півкіло хліба коштує три франки сорок."
+    },
+    {
+      "id": "l03-fuenfzig",
+      "section": "D",
+      "article": null,
+      "word": "fünfzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "п’ятдесят (50)",
+      "exampleDe": "Fünfzig Rappen, bitte.",
+      "exampleRu": "П’ятдесят рапенів, будь ласка."
+    },
+    {
+      "id": "l03-sechzig",
+      "section": "D",
+      "article": null,
+      "word": "sechzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "шістдесят (60)",
+      "exampleDe": "Apfelschorle hat sechzig Prozent Apfelsaft.",
+      "exampleRu": "У яблучному шорле шістдесят відсотків яблучного соку."
+    },
+    {
+      "id": "l03-siebzig",
+      "section": "D",
+      "article": null,
+      "word": "siebzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "сімдесят (70)",
+      "exampleDe": "Ein Brötli kostet siebzig Rappen.",
+      "exampleRu": "Одна булочка коштує сімдесят рапенів."
+    },
+    {
+      "id": "l03-achtzig",
+      "section": "D",
+      "article": null,
+      "word": "achtzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "вісімдесят (80)",
+      "exampleDe": "Achtzig Rappen, bitte.",
+      "exampleRu": "Вісімдесят рапенів, будь ласка."
+    },
+    {
+      "id": "l03-neunzig",
+      "section": "D",
+      "article": null,
+      "word": "neunzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "дев’яносто (90)",
+      "exampleDe": "Das kostet acht Franken neunzig.",
+      "exampleRu": "Це коштує вісім франків дев’яносто."
+    },
+    {
+      "id": "l03-hundert",
+      "section": "D",
+      "article": null,
+      "word": "hundert",
+      "partOfSpeech": "phrase",
+      "translationRu": "сто (100)",
+      "exampleDe": "Hundert Rappen sind ein Franken.",
+      "exampleRu": "Сто рапенів — це один франк."
+    },
+    {
+      "id": "l03-haette-gern",
+      "section": "E",
+      "article": null,
+      "word": "Ich hätte gern",
+      "partOfSpeech": "phrase",
+      "translationRu": "мені б, я б узяв (ввічливо)",
+      "exampleDe": "Ich hätte gern 200 Gramm Speck.",
+      "exampleRu": "Мені, будь ласка, 200 грамів бекону."
+    },
+    {
+      "id": "l03-sonst",
+      "section": "E",
+      "article": null,
+      "word": "sonst",
+      "partOfSpeech": "adv",
+      "translationRu": "ще, інакше",
+      "exampleDe": "Möchten Sie sonst noch etwas?",
+      "exampleRu": "Ви бажаєте ще щось?"
+    },
+    {
+      "id": "l03-metzgerei",
+      "section": "E",
+      "article": "die",
+      "word": "Metzgerei",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "м’ясна крамниця",
+      "exampleDe": "In der Metzgerei kaufe ich Hackfleisch.",
+      "exampleRu": "У м’ясній крамниці я купую фарш."
+    },
+    {
+      "id": "l03-salami",
+      "section": "D",
+      "article": "die",
+      "word": "Salami",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "салямі",
+      "exampleDe": "100 Gramm Salami kosten Fr. 2.45.",
+      "exampleRu": "100 грамів салямі коштують 2.45 франка."
+    },
+    {
+      "id": "l03-fett",
+      "section": "E",
+      "article": "das",
+      "word": "Fett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "жир, жирність",
+      "exampleDe": "Das Joghurt hat 3,8 % Fett.",
+      "exampleRu": "У йогурті 3,8 % жирності."
+    },
+    {
+      "id": "l03-kuehl",
+      "section": "E",
+      "article": null,
+      "word": "kühl",
+      "partOfSpeech": "adj",
+      "translationRu": "прохолодний, у прохолоді",
+      "exampleDe": "Schokolade kühl und trocken lagern.",
+      "exampleRu": "Шоколад зберігати в прохолодному та сухому місці."
+    },
+    {
+      "id": "l03-trocken",
+      "section": "E",
+      "article": null,
+      "word": "trocken",
+      "partOfSpeech": "adj",
+      "translationRu": "сухий, у сухому місці",
+      "exampleDe": "Bitte kühl und trocken lagern.",
+      "exampleRu": "Будь ласка, зберігати в прохолодному та сухому місці."
+    },
+    {
+      "id": "l03-dunkel",
+      "section": "E",
+      "article": null,
+      "word": "dunkel",
+      "partOfSpeech": "adj",
+      "translationRu": "темний, у темному місці",
+      "exampleDe": "Apfelsaft kühl und dunkel lagern.",
+      "exampleRu": "Яблучний сік зберігати в прохолодному та темному місці."
     }
   ]
 }

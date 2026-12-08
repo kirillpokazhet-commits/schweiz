@@ -290,38 +290,46 @@
     {
       "id": "ins-05-2c",
       "variant": "rule",
-      "badge": "Hora · Oficial (offiziell))",
-      "title": "El formato de 24 horas en horarios, anuncios y programas de radio",
-      "body": "En los horarios de trenes, radio, televisión y carteles se utiliza el formato oficial (*offiziell*): primero horas `0` antes `24`, luego la palabra `Uhr`, después, minutos `halb` y `Viertel` no se usa en él.\n\n## Cómo leer la hora oficial\n• **Minutos** — horas + `Uhr` + minutos: `08.30` → *acht Uhr dreissig*, `16.20` → *sechzehn Uhr zwanzig*\n• **Hora real** — sólo horas + `Uhr`: `13.00` → *dreizehn Uhr*, `19.00` → *neunzehn Uhr*\n• **Punto en la grabación** — en los carteles y en las tablas entre horas y minutos, a menudo hay un punto: `8.30 Uhr`, `16.30 Uhr`",
-      "cards": [
-        {
-          "title": "Oficial (offiziell))",
-          "badge": "24 horas",
-          "lines": [
-            "**08.30** → acht Uhr dreissig\n8.30 (cantidad, contestador))",
-            "**13.15** → dreizehn Uhr fünfzehn\n13:15",
-            "**19.00** → neunzehn Uhr\n19 0-0",
-            "**20.25** → zwanzig Uhr fünfundzwanzig\n25o"
+      "badge": "Hora · Oficial (offiziell)",
+      "title": "Formato de 24 horas en horarios, radio y carteles",
+      "body": "En horarios de tren, radio, televisión y carteles se usa el formato oficial (*offiziell*): horas de `0` a `24` + `Uhr` + minutos (sin `halb` ni `Viertel`). En los carteles suele ponerse punto entre horas y minutos (`8.30 Uhr`).",
+      "table": {
+        "caption": "Formato oficial (24 h) y cotidiano (12 h) lado a lado",
+        "headers": [
+          "Hora",
+          "Oficial (offiziell)",
+          "Cotidiano (privat)"
+        ],
+        "rows": [
+          [
+            "**08.30**",
+            "acht Uhr dreissig",
+            "halb neun"
+          ],
+          [
+            "**13.15**",
+            "dreizehn Uhr fünfzehn",
+            "Viertel nach eins"
+          ],
+          [
+            "**19.00**",
+            "neunzehn Uhr",
+            "sieben Uhr"
+          ],
+          [
+            "**20.25**",
+            "zwanzig Uhr fünfundzwanzig",
+            "fünf vor halb neun"
           ]
-        },
-        {
-          "title": "En el hogar (privat))",
-          "badge": "12 horas",
-          "lines": [
-            "**08.30** → halb neun\na las 9:30 (con familia y amigos))",
-            "**13.15** → Viertel nach eins\ncuarto cuarto de la segunda",
-            "**19.00** → sieben Uhr\n7 horas",
-            "**20.25** → fünf vor halb neun\nsin cinco ni media novena"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Pregunta: ¿A qué hora? um",
         "text": "A la pregunta `Um wie viel Uhr?` (¿A qué hora?) La respuesta siempre comienza con una excusa `um`: *Um wie viel Uhr gehst du ins Bett? — Um elf Uhr / Um halb elf.* (¿A qué hora te vas a la cama?)"
       },
       "swissNote": {
-        "title": "dreissig a través de ss y la televisión suiza",
-        "text": "• Limpieza `dreissig` (30) En Suiza siempre se escribe por `ss` en lugar de `ß`: *acht Uhr dreissig*, *sechzehn Uhr dreissig*.\n• En el programa de televisión suizo, los canales principales — `SRF1` y `SRF2`, y el pronóstico del tiempo nocturno se llama `Meteo` (*Um 19.55 Uhr kommt «Meteo» auf SRF1.* — A las 7:55 de SRF1, el pronóstico del tiempo de Meteorito.)"
+        "title": "Programación de TV en Suiza (SRF1 / SRF2)",
+        "text": "Los canales principales de la televisión suiza son `SRF1` y `SRF2`, y el parte del tiempo de la noche se llama `Meteo` (*Um 19.55 Uhr kommt «Meteo» auf SRF1.* — A las 19:55 en SRF1 dan «Meteo».)"
       },
       "examples": [
         {
@@ -341,9 +349,9 @@
     {
       "id": "ins-05-3a",
       "variant": "rule",
-      "badge": "Días de semana y pretextos",
+      "badge": "Días de la semana y preposiciones",
       "title": "Wochentage y preposiciones de tiempo: am, um, von … bis …",
-      "body": "Hipótesis del tiempo (*temporale Präpositionen*) la elección de un pretexto está estrechamente vinculada a si llamas un día, una hora exacta o un segmento.\n\n## Los tres principales pretextos del tiempo\n• **am** (`an + dem`) — días de la semana y fines de semana: *am Montag* (lunes), *am Wochenende* (el fin de semana)\n• **um** — hora exacta en el reloj: *um zehn Uhr* (a 10), *um Viertel nach acht* (cuarto de la novena)\n• **von … bis …** — día o hora (sin articulo)): *von Montag bis Freitag* (de pn pt), *von neun bis fünf Uhr* (de 9 a 17)",
+      "body": "Las preposiciones de tiempo (*temporale Präpositionen*) indican cuándo empieza algo y cuánto dura. Todos los días de la semana son masculinos (`der`).",
       "table": {
         "caption": "Días de la semana (todos los hombres) — der) y abreviaturas en los carteles",
         "headers": [
@@ -394,10 +402,17 @@
           ]
         ]
       },
-      "swissNote": {
-        "title": "Fussball por ss",
-        "text": "En Suiza `der Fussball` siempre se escribe con `ss` en lugar de `ß`: *Ich spiele am Dienstag von fünf bis sechs Fussball.* (El martes, de cinco a seis, juego al fútbol.)"
-      },
+      "cards": [
+        {
+          "title": "Tres preposiciones clave de tiempo",
+          "badge": "am · um · von … bis",
+          "lines": [
+            "**am** (`an + dem`) — días de la semana y fin de semana: *am Montag* (el lunes), *am Wochenende* (el fin de semana)",
+            "**um** — hora exacta: *um zehn Uhr* (a las diez), *um Viertel nach acht* (a las ocho y cuarto)",
+            "**von … bis …** — intervalo de días u horas: *von Montag bis Freitag* (de lunes a viernes), *von neun bis fünf Uhr* (de 9 a 17)"
+          ]
+        }
+      ],
       "examples": [
         {
           "de": "Wann ist der Deutschkurs? — Von Montag bis Freitag, von halb neun bis drei Uhr.",
@@ -576,29 +591,50 @@
     {
       "id": "ins-05-4b",
       "variant": "rule",
-      "badge": "Orden de las palabras · Position 2",
-      "title": "El verbo en segunda posición (Position 2) y la inversión del sujeto",
-      "body": "En la historia alemana del día de la oferta, rara vez empieza uno tras otro `Ich … Ich … Ich …`. Para que el discurso suene vivo, el primer lugar toma tiempo (`Am Nachmittag`, `Um neun Uhr`, `Dann`). Pero en la oferta principal (*Hauptsatz*) el verbo encadenado se mantiene en segundo lugar (*Position 2*), por consiguiente, (`Robert`, `sie`, `ich`) el tercer lugar después del verbo.\n\n## Cómo considerar los asientos de la propuesta\n• **Primer puesto ○ Un grupo de significado**, incluso si tiene dos o tres palabras: `Am Nachmittag`, `Um neun Uhr`, `Am Wochenende`\n• **El segundo lugar es un verbo oculto**: `macht`, `steht`, `ruft`\n• **Tercer puesto**: `Robert`, `Fatima`, `sie`\n• **Fin de la frase ○ Adscripción separada**, si la hay: `auf`, `an`, `ein`",
-      "cards": [
-        {
-          "title": "En primer lugar",
-          "badge": "Orden directo",
-          "lines": [
-            "Robert **macht** am Nachmittag Sport.\nRobert practica deportes esta tarde.",
-            "Fatima **steht** am Morgen früh **auf**.\nFatima se levanta temprano en la mañana.",
-            "Sie **ruft** dann ihre Eltern **an**.\nLuego llama a sus padres."
+      "badge": "Orden de palabras · Position 2",
+      "title": "Verbo en 2.ª posición (Position 2) cuando el tiempo va primero",
+      "body": "Para que contar tu día no suene repetitivo (`Ich … Ich … Ich …`), suele ponerse el tiempo en 1.ª posición (`Am Nachmittag`, `Um neun Uhr`, `Dann`). El verbo conjugado sigue firme en **2.ª posición** (*Position 2*) y el sujeto pasa justo detrás, al 3.er lugar.",
+      "table": {
+        "caption": "Posiciones en la frase (orden directo y con tiempo al principio)",
+        "headers": [
+          "1.ª posición",
+          "2.ª (Verbo)",
+          "3.ª (Sujeto / resto)",
+          "Final"
+        ],
+        "rows": [
+          [
+            "Robert",
+            "**macht**",
+            "am Nachmittag Sport.",
+            "—"
+          ],
+          [
+            "Am Nachmittag",
+            "**macht**",
+            "Robert Sport.",
+            "—"
+          ],
+          [
+            "Fatima",
+            "**steht**",
+            "am Morgen früh",
+            "**auf**."
+          ],
+          [
+            "Am Morgen",
+            "**steht**",
+            "Fatima früh",
+            "**auf**."
+          ],
+          [
+            "Dann",
+            "**ruft**",
+            "sie ihre Eltern",
+            "**an**."
           ]
-        },
-        {
-          "title": "Hora en primer lugar",
-          "badge": "Inversión",
-          "lines": [
-            "Am Nachmittag **macht** Robert Sport.\nPor la tarde, Robert practica deportes.",
-            "Am Morgen **steht** Fatima früh **auf**.\nFatima se levanta temprano esta mañana.",
-            "Dann **ruft** sie ihre Eltern **an**.\nLuego llama a sus padres."
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Los sindicatos und y aber no ocupan el lugar",
         "text": "Después `und` (y) y `aber` (pero) La cuenta de asientos comienza de nuevo: *Um neun Uhr hat Fatima Deutschkurs, **und** am Nachmittag **macht** sie Hausaufgaben.* Aquí `am Nachmittag` — 1o lugar de nuevo, y `macht` — Segunda."
@@ -709,8 +745,8 @@
         "text": "La mayoría de las veces se pregunta `Wann ist … geöffnet?` o `Von wann bis wann ist … geöffnet?` (*Wann ist das Geschäft am Samstag geöffnet? — Von 8.30 bis 13 Uhr.* — - ¿Cuándo se abre la tienda el sábado?)"
       },
       "swissNote": {
-        "title": "Letreros suizos, ss y comillas",
-        "text": "• En Suiza `schliessen` y `geschlossen` siempre escriben con `ss` en lugar de `ß`.\n• En los textos y anuncios suizos se colocan comillas entre comillas de árbol `«...»` (por ejemplo, *«Wann hast du denn mal Zeit, Vera?»*), códigos telefónicos como `044` (Zurich) y dominios `.ch`.\n• Muchas oficinas y empresas cierran el almuerzo (*Mo–Do 8.30–12.00 und 14.30–16.30 Uhr*)."
+        "title": "Carteles suizos y comillas «...»",
+        "text": "• En textos y carteles suizos se usan comillas angulares `«...»` (p. ej. *«Wann hast du denn mal Zeit, Vera?»*), prefijos como `044` (Zúrich) y dominios `.ch`.\n• Muchas consultas y oficinas cierran al mediodía (*Mo–Do 8.30–12.00 und 14.30–16.30 Uhr*)."
       },
       "examples": [
         {
@@ -764,7 +800,7 @@
       },
       "swissNote": {
         "title": "Kita, Kinderkrippe y Primarschule",
-        "text": "`Kita` — reducción de `Kindertagesstätte`, en los carteles y en los anuncios se escriben con frecuencia y `Kinderkrippe`. Se llama escuela primaria en Suiza `die Primarschule` (en Alemania — `Grundschule`)."
+        "text": "`Kita` es la abreviatura de `Kindertagesstätte`; en carteles y anuncios también suele aparecer `Kinderkrippe`. La escuela primaria en Suiza se llama `die Primarschule`."
       },
       "examples": [
         {
@@ -824,12 +860,41 @@
     {
       "id": "ins-05-6a",
       "variant": "tip",
-      "badge": "Resumen · Lista de control",
-      "title": "Cinco errores frecuentes antes de practicar",
-      "body": "Un breve examen de cinco lugares donde la mayoría de las veces se confunde con el orden del día y del tiempo.\n\n## ¿Qué hay que ver?\n• **El paquete se separa y termina**\n  *Lara steht um sieben auf* (no *Lara aufsteht*) · *Wann fängt der Kurs an?*\n• **halb llama a la próxima hora**\n  `08.30` — esto `halb neun` (o `acht Uhr dreissig` ((oficialmente), pero no `halb acht`\n• **Los pretextos del tiempo y la exclusión de in der Nacht**\n  `am Montag`, `am Abend`, `um 8 Uhr`, `von neun bis fünf`, pero siempre `in der Nacht`\n• **El glagol se mantiene en el segundo lugar de la inversión**\n  *Am Nachmittag macht Robert Sport* (no *Am Nachmittag Robert macht Sport*)\n• **Cambiar la voz y -e- en verbos**\n  `du isst / er isst`, `du siehst fern`, `es fängt an`, `sie schläft`, `er arbeitet`",
+      "badge": "Resumen · Revisión",
+      "title": "Cinco errores frecuentes antes del test",
+      "body": "Repaso rápido de los cinco puntos donde más se suele dudar en el tema de rutinas y horarios.",
+      "table": {
+        "caption": "Error frecuente y forma correcta",
+        "headers": [
+          "Evitar",
+          "Correcto"
+        ],
+        "rows": [
+          [
+            "Lara aufsteht um sieben",
+            "**Lara steht um sieben auf.**\n*El prefijo se separa y va al final de la frase*"
+          ],
+          [
+            "08.30 = halb acht",
+            "**halb neun** (cotidiano) o **acht Uhr dreissig** (oficial)\n*`halb` siempre nombra la hora siguiente*"
+          ],
+          [
+            "am Nacht / in Montag",
+            "**in der Nacht** (¡excepción!), **am Montag**, **um 8 Uhr**, **von neun bis fünf**"
+          ],
+          [
+            "Am Nachmittag Robert macht Sport",
+            "**Am Nachmittag macht Robert Sport.**\n*Si el tiempo va 1.º, el verbo sigue en 2.ª posición*"
+          ],
+          [
+            "du essst / er seht fern / sie schlaft",
+            "**du isst / er sieht fern / sie schläft / er arbeitet**\n*Cambio vocálico en `du / er / sie` y `-e-` tras `-t / -d`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Marcadores suizos de la lección",
-        "text": "`ss` en lugar de `ß` (`Fussball`, `dreissig`, `schliessen`, `geschlossen`, `Grossmutter`, `heisse`) · `das Nachtessen` (cena) · `die Kita`, `die Spielgruppe`, `der Mittagstisch`, `die Tageseltern` · `RAV`, `Sprachberatung`, `Fr. 85.–` · comillas `«...»` y canales `SRF1 / SRF2`."
+        "text": "`das Nachtessen` (cena) · `das Morgenessen` (desayuno) · `die Kita`, `die Spielgruppe`, `der Mittagstisch`, `die Tageseltern` · `RAV`, `Sprachberatung`, `Fr. 85.–` · comillas `«...»` y canales `SRF1 / SRF2`."
       },
       "examples": [
         {
@@ -844,7 +909,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 estructuras clave de la lección 5",
+    "title": "10 frases clave de la lección",
     "intro": "Las frases básicas son el tiempo, los horarios, las horas de trabajo y las reuniones.",
     "items": [
       {
@@ -1237,18 +1302,17 @@
     {
       "id": "l05-s2-03",
       "stepId": "step-2",
-      "topic": "Lección 2 · Horas oficiales de CH",
+      "topic": "Lección 2 · Hora oficial",
       "type": "choice",
-      "promptRu": "¿Cómo se puede escribir correctamente la hora oficial de las 16.30 de Uhr de acuerdo con la norma suiza?",
+      "promptRu": "¿Cómo se dice correctamente «16.30 Uhr» en formato oficial (horarios, radio)?",
       "options": [
-        "sechzehn Uhr dreißig",
+        "sechzehn Uhr halb",
         "sechzehn Uhr dreissig",
         "vier Uhr dreissig",
         "halb sechzehn"
       ],
       "correctIndex": 1,
-      "explanationRu": "En el formato oficial se llama \"hora de 24 horas\" (`sechzehn Uhr`), a `dreissig` suiza siempre se escribe con `ss` en lugar de `ß`.",
-      "allowEszettInDistractors": true
+      "explanationRu": "En formato oficial se usa la escala de 24 horas (horas + `Uhr` + minutos, sin `halb`): **sechzehn Uhr dreissig**."
     },
     {
       "id": "l05-s2-04",
@@ -1475,18 +1539,17 @@
     {
       "id": "l05-s5-02",
       "stepId": "step-5",
-      "topic": "Enseñanza 5 · Ortografia CH",
+      "topic": "Lección 5 · Carteles: acción y estado",
       "type": "choice",
-      "promptRu": "¿Qué frase está escrita por completo con arreglo a la norma suiza?",
+      "promptRu": "¿Qué frase describe correctamente un horario de apertura?",
       "options": [
-        "Am Dienstag spiele ich Fußball, und das Geschäft schließt um 18 Uhr.",
-        "Am Dienstag spiele ich Fussball, und das Geschäft schliesst um 18 Uhr.",
-        "Am Dienstag spiele ich Fussball, und das Geschäft schließt um 18 Uhr.",
-        "Am Dienstag spiele ich Fußball, und das Geschäft schliesst um 18 Uhr."
+        "Die Praxis ist um 16.30 Uhr schliesst.",
+        "Die Praxis schliesst um 16.30 Uhr, und am Sonntag ist sie geschlossen.",
+        "Die Praxis geöffnet um 8 Uhr.",
+        "Die Praxis ist um 8 Uhr öffnet."
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza, letras `ß` \"No\" es lo que escriben ambas palabras `ss`: **Fussball** y **schliesst**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "Los verbos `öffnen / schliessen` van sin `ist` (*schliesst um 16.30 Uhr*), y los adjetivos `geöffnet / geschlossen` van con `ist` (*ist geschlossen*)."
     },
     {
       "id": "l05-s5-03",
@@ -2582,18 +2645,17 @@
       "id": "l05-p-44",
       "stepId": "step-5",
       "practiceTopicId": "pt-05-e",
-      "topic": "E · Ortografia CH",
+      "topic": "E · Carteles y horario de consulta",
       "type": "choice",
-      "promptRu": "¿ Cómo se escribe correctamente en Suiza el verbo \" cerrar o cerrar \"?",
+      "promptRu": "¿Cómo se llama el horario de consulta en una clínica médica (die Praxis)?",
       "options": [
-        "schließen",
-        "schliessen",
-        "schliesen",
-        "schlißen"
+        "Bürozeiten",
+        "Sprechstunden",
+        "Hausaufgaben",
+        "Tageseltern"
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza, en lugar de `ß` siempre escriben `ss`: **schliessen** (*Die Praxis schliesst um 16.30 Uhr.*).",
-      "allowEszettInDistractors": true
+      "explanationRu": "El horario de consulta médica se llama **Sprechstunden** (en oficinas `Bürozeiten`, en tiendas `Öffnungszeiten`)."
     },
     {
       "id": "l05-p-45",
@@ -3846,6 +3908,105 @@
       "translationRu": "prueba de nivel",
       "exampleDe": "Er geht zur EB St. Gallen und macht einen Einstufungstest.",
       "exampleRu": "Va al centro de formación de St. Gallen y hace una prueba de nivel."
+    },
+    {
+      "id": "l05-fruehstueck",
+      "section": "A",
+      "article": "das",
+      "word": "Frühstück",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "desayuno",
+      "exampleDe": "Am Morgen mache ich Frühstück.",
+      "exampleRu": "Por la mañana preparo el desayuno."
+    },
+    {
+      "id": "l05-morgenessen",
+      "section": "A",
+      "article": "das",
+      "word": "Morgenessen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "desayuno",
+      "isSwiss": true,
+      "exampleDe": "Wir essen zusammen das Morgenessen.",
+      "exampleRu": "Desayunamos juntos."
+    },
+    {
+      "id": "l05-buerozeiten",
+      "section": "E",
+      "article": "die (Pl.)",
+      "word": "Bürozeiten",
+      "wordNote": "Pl.",
+      "partOfSpeech": "noun",
+      "translationRu": "horario de oficina",
+      "exampleDe": "Unsere Bürozeiten sind von 8 bis 17 Uhr.",
+      "exampleRu": "Nuestro horario de oficina es de 8 a 17 h."
+    },
+    {
+      "id": "l05-terminvereinbarung",
+      "section": "E",
+      "article": "die",
+      "word": "Terminvereinbarung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "cita previa",
+      "exampleDe": "Terminvereinbarung unter 044 303 88 44.",
+      "exampleRu": "Cita previa en el 044 303 88 44."
+    },
+    {
+      "id": "l05-feiertag",
+      "section": "E",
+      "article": "der",
+      "word": "Feiertag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "día festivo",
+      "exampleDe": "An gesetzlichen Feiertagen geschlossen.",
+      "exampleRu": "Cerrado en días festivos."
+    },
+    {
+      "id": "l05-arzt",
+      "section": "E",
+      "article": "der",
+      "word": "Arzt",
+      "wordNote": "¨-e / die Ärztin",
+      "partOfSpeech": "noun",
+      "translationRu": "médico",
+      "exampleDe": "Ich gehe heute um 11 Uhr zum Arzt.",
+      "exampleRu": "Hoy a las 11 voy al médico."
+    },
+    {
+      "id": "l05-konsulat",
+      "section": "E",
+      "article": "das",
+      "word": "Konsulat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "consulado",
+      "exampleDe": "Ich gehe morgen um 14.30 Uhr zum Konsulat.",
+      "exampleRu": "Mañana a las 14:30 voy al consulado."
+    },
+    {
+      "id": "l05-sprachschule",
+      "section": "E",
+      "article": "die",
+      "word": "Sprachschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "escuela de idiomas",
+      "exampleDe": "Am Freitag um 9 Uhr gehe ich zur Sprachschule.",
+      "exampleRu": "El viernes a las 9 voy a la escuela de idiomas."
+    },
+    {
+      "id": "l05-fertig",
+      "section": "E",
+      "article": null,
+      "word": "fertig",
+      "partOfSpeech": "adj",
+      "translationRu": "listo; agotado (total fertig)",
+      "exampleDe": "Tut mir leid, ich bin total fertig.",
+      "exampleRu": "Lo siento, estoy agotada."
     }
   ]
 }

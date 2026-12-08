@@ -4,40 +4,60 @@
     {
       "id": "ins-02-1a",
       "variant": "rule",
-      "badge": "Qué tal",
+      "badge": "¿Qué tal?",
       "title": "Cómo preguntar «¿Qué tal?» y responder",
-      "body": "En alemán se pregunta literalmente «cómo te / le va», por eso en vez de `du` y `Sie` se usan `dir` (a ti) e `Ihnen` (a usted). La forma corta `Wie geht's?` (abreviatura de `Wie geht es?`) vale en ambas situaciones, pero la pregunta de vuelta siempre cambia según el trato.",
+      "body": "En alemán se pregunta literalmente «cómo te / le va», por eso en vez de `du` y `Sie` se usan `dir` (a ti) e `Ihnen` (a usted). La forma corta `Wie geht's?` sirve en ambos casos, pero la pregunta de vuelta depende del trato.",
       "cards": [
         {
-          "title": "Preguntar «¿Qué tal?»",
-          "badge": "du vs Sie",
+          "title": "Preguntar «¿Qué tal?» (du vs Sie)",
+          "badge": "Diálogo",
           "lines": [
-            "De «tú»: **Wie geht es dir?** / **Wie geht's?** → de vuelta: **Und dir?**\n¿Qué tal estás? — ¿Y tú?",
-            "De «usted»: **Wie geht es Ihnen?** / **Wie geht's?** → de vuelta: **Und Ihnen?**\n¿Cómo está usted? — ¿Y usted?"
-          ]
-        },
-        {
-          "title": "Responder — de «genial» a «no muy bien»",
-          "badge": "5 niveles",
-          "lines": [
-            "**Super!** / **Danke, sehr gut.**\n¡Genial! / Gracias, muy bien.",
-            "**Gut, danke.** / **Auch gut, danke.**\nBien, gracias. / También bien, gracias.",
-            "**Es geht.** / **Ach, nicht so gut.**\nTirando (regular). / Ay, no muy bien."
+            "De «tú»: **Wie geht es dir?** / **Wie geht's?** → vuelta: **Und dir?**\n¿Cómo estás? — ¿Y tú?",
+            "De «usted»: **Wie geht es Ihnen?** / **Wie geht's?** → vuelta: **Und Ihnen?**\n¿Cómo está usted? — ¿Y usted?"
           ]
         }
       ],
+      "table": {
+        "caption": "Cinco niveles de respuesta",
+        "headers": [
+          "En alemán",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "**Super!**",
+            "¡Genial!"
+          ],
+          [
+            "**Danke, sehr gut.**",
+            "Gracias, muy bien."
+          ],
+          [
+            "**Gut, danke.** / **Auch gut, danke.**",
+            "Bien, gracias. / También bien, gracias."
+          ],
+          [
+            "**Es geht.**",
+            "Regular (más o menos)."
+          ],
+          [
+            "**Ach, nicht so gut.**",
+            "Ay, no muy bien."
+          ]
+        ]
+      },
       "tip": {
-        "title": "Melodía y acento de la frase (Satzmelodie und Satzakzent)",
-        "text": "• **La voz sube en las preguntas** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **La voz baja en las respuestas** — *Sehr **gut**.*, ***Auch** gut.*, *Es **geht**.*\n• **Acento** — en la primera pregunta marca el verbo `geht`, y en la de vuelta marca `dir` o `Ihnen`."
+        "title": "Melodía y acento (Satzmelodie und Satzakzent)",
+        "text": "• **Voz hacia arriba en preguntas** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **Voz hacia abajo en respuestas** — *Sehr **gut**.*, ***Auch** gut.*, ***Nicht** so gut!*, *Es **geht**.*\n• **Acento** — destaca `geht` en la primera pregunta, `dir / Ihnen` en la de vuelta y `gut / Auch / Nicht` en las respuestas."
       },
       "examples": [
         {
           "de": "Hallo, Tim. Wie geht's? — Danke, gut. Und wie geht es dir?",
-          "ru": "Hola, Tim. ¿Qué tal? — Gracias, bien. ¿Y tú?"
+          "ru": "Hola, Tim. ¿Qué tal? — Bien, gracias. ¿Y cómo estás tú?"
         },
         {
           "de": "Guten Morgen, Frau Gantner. Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
-          "ru": "Buenos días, señora Gantner. ¿Cómo está usted? — Gracias, muy bien. ¿Y usted?"
+          "ru": "Buenos días, señora Gantner. ¿Cómo está usted? — Muy bien, gracias. ¿Y usted?"
         },
         {
           "de": "Wie geht's? — Ach, nicht so gut.",
@@ -50,7 +70,7 @@
       "variant": "rule",
       "badge": "Familia",
       "title": "Miembros de la familia y palabras solo en plural",
-      "body": "Conviene aprender los nombres de familiares en parejas por género (`der` y `die`). Ten presentes además tres palabras colectivas que no tienen singular y van siempre con el artículo de plural (**Plural**) `die`: `die Eltern`, `die Grosseltern`, `die Geschwister`.",
+      "body": "Los nombres de parientes se aprenden bien por parejas (`der` y `die`). Recuerda aparte tres palabras colectivas sin singular que van siempre con `die` (**Plural**): `die Eltern`, `die Grosseltern`, `die Geschwister`.",
       "table": {
         "caption": "Vocabulario de la familia",
         "headers": [
@@ -60,49 +80,49 @@
         ],
         "rows": [
           [
-            "der Vater, ¨-\n*padre*",
-            "die Mutter, ¨-\n*madre*",
+            "der Vater\n*padre*",
+            "die Mutter\n*madre*",
             "**die Eltern**\n*padres*"
           ],
           [
-            "der Bruder, ¨-\n*hermano*",
-            "die Schwester, -n\n*hermana*",
-            "**die Geschwister**\n*hermanos (hermanos y hermanas)*"
+            "der Bruder\n*hermano*",
+            "die Schwester\n*hermana*",
+            "**die Geschwister**\n*hermanos y hermanas*"
           ],
           [
-            "der Sohn, ¨-e\n*hijo*",
-            "die Tochter, ¨-\n*hija*",
-            "**die Kinder**\n*(das Kind — niño / hijo)*"
+            "der Sohn\n*hijo*",
+            "die Tochter\n*hija*",
+            "**die Kinder**\n*(das Kind — niño/a)*"
           ],
           [
             "der Mann / Ehemann\n*marido*",
-            "die Frau / Ehefrau\n*mujer / esposa*",
-            "—"
+            "die Frau / Ehefrau\n*esposa*",
+            "**das Ehepaar**\n*matrimonio*"
           ],
           [
-            "der Grossvater, ¨-\n*abuelo*",
-            "die Grossmutter, ¨-\n*abuela*",
+            "der Grossvater\n*abuelo*",
+            "die Grossmutter\n*abuela*",
             "**die Grosseltern**\n*abuelos*"
           ],
           [
-            "der Enkel, -\n*nieto*",
-            "die Enkelin, -nen\n*nieta*",
+            "der Enkel\n*nieto*",
+            "die Enkelin\n*nieta*",
             "**die Enkel / Enkelkinder**\n*nietos*"
           ]
         ]
       },
       "swissNote": {
-        "title": "Los abuelos en Suiza",
-        "text": "• En Suiza `Grossmutter`, `Grossvater` y `Grosseltern` se escriben siempre con `ss`, sin `ß`.\n• En el estándar suizo se dice **Grossmutter** y **Grossvater**, y en el dialecto coloquial de Zúrich — **Grosi** y **Grosspapi** *(en Alemania y Austria es más frecuente Oma y Opa)*."
+        "title": "Abuela y abuelo en Suiza",
+        "text": "En el alemán estándar de Suiza se dice **Grossmutter** y **Grossvater**, y en el dialecto de Zúrich — **Grosi** y **Grosspapi**."
       },
       "examples": [
         {
           "de": "Das sind die Eltern von Tim: die Mutter und der Vater.",
-          "ru": "Estos son los padres de Tim: su madre y su padre."
+          "ru": "Estos son los padres de Tim: la madre y el padre."
         },
         {
-          "de": "Ich habe zwei Geschwister: einen Bruder und eine Schwester.",
-          "ru": "Tengo dos hermanos."
+          "de": "Das sind meine Geschwister: mein Bruder und meine Schwester.",
+          "ru": "Estos son mis hermanos: mi hermano y mi hermana."
         },
         {
           "de": "Walter ist der Grossvater von Lili.",
@@ -113,27 +133,38 @@
     {
       "id": "ins-02-1c",
       "variant": "rule",
-      "badge": "Posesión · von y -s",
+      "badge": "Pertenencia · von y -s",
       "title": "Cómo decir «el hermano de Tim» o «el profesor de Lara»",
-      "body": "En alemán hay dos formas equivalentes de indicar de quién es familiar o conocido alguien. Al hablar se usa más la preposición `von`, y con nombres cortos, la terminación `-s`.",
-      "cards": [
-        {
-          "title": "Opción 1: con la preposición von",
-          "badge": "universal",
-          "lines": [
-            "Primero dices el familiar con su artículo `der / die / das`, después `von` + nombre:\n**der Bruder von Tim** — el hermano de Tim\n**die Mutter von Lara** — la madre de Lara",
-            "Sirve con cualquier persona, no solo con la familia:\n**der Deutschlehrer von Lara** — el profesor de alemán de Lara"
+      "body": "En alemán hay dos formas equivalentes de indicar de quién es un familiar o conocido: con `von` (universal) o añadiendo `-s` directamente al nombre (más breve, sin apóstrofo).",
+      "table": {
+        "caption": "Dos formas de indicar pertenencia",
+        "headers": [
+          "Con von (con artículo)",
+          "Con -s (sin artículo)"
+        ],
+        "rows": [
+          [
+            "**der Bruder von Tim**\n*el hermano de Tim*",
+            "**Tims Bruder**\n*el hermano de Tim*"
+          ],
+          [
+            "**der Vater von Lara**\n*el padre de Lara*",
+            "**Laras Vater**\n*el padre de Lara*"
+          ],
+          [
+            "**die Enkelin von Walter**\n*la nieta de Walter*",
+            "**Walters Enkelin**\n*la nieta de Walter*"
+          ],
+          [
+            "**der Deutschlehrer von Lara**\n*el profesor de alemán de Lara*",
+            "**Laras Deutschlehrer**\n*el profesor de alemán de Lara*"
           ]
-        },
-        {
-          "title": "Opción 2: terminación -s en el nombre",
-          "badge": "más corta",
-          "lines": [
-            "Añades `-s` al nombre (sin apóstrofo) y lo pones delante del sustantivo sin artículo:\n**Tims Bruder** (el hermano de Tim) · **Laras Vater** (el padre de Lara) · **Walters Enkelin** (la nieta de Walter)",
-            "Si el nombre ya acaba en `-s`, `-z` o `-x` (por ejemplo, `Lukas`, `Tobias`), es más cómodo usar `von`: **der Bruder von Lukas** (por escrito se pone apóstrofo: *Lukas' Bruder*)."
-          ]
-        }
-      ],
+        ]
+      },
+      "tip": {
+        "title": "Si el nombre acaba en -s, -z o -x",
+        "text": "Con nombres como `Lukas` o `Tobias` resulta más fácil usar `von`: **der Bruder von Lukas** (por escrito a veces se usa apóstrofo: *Lukas' Bruder*)."
+      },
       "examples": [
         {
           "de": "Lili ist Walters Enkelin.",
@@ -154,7 +185,7 @@
       "variant": "rule",
       "badge": "mein, dein, Ihr",
       "title": "Artículos posesivos: mein / meine, dein / deine, Ihr / Ihre",
-      "body": "Los artículos posesivos (*Possessivartikel* — «mi, tu, su de usted») van delante del sustantivo en lugar de `der / die / das`. Regla clave: la terminación `-e` depende del género **de la palabra que acompaña**, no de quién habla. Tanto un hombre como una mujer dicen `mein Vater` y `meine Mutter`.\n\n## Regla sencilla de dos formas\n• **Masculino (der) y neutro (das)** → forma corta sin `-e` (`mein`, `dein`, `Ihr`)\n• **Femenino (die) y plural (Plural)** → añadimos `-e` (`meine`, `deine`, `Ihre`)",
+      "body": "Los posesivos (*Possessivartikel* — «mi, tu, su») sustituyen a `der / die / das`. La terminación `-e` depende solo del género **de la persona u objeto del que hablas**, no de quien habla: tanto un hombre como una mujer dicen `mein Vater` y `meine Mutter`.",
       "table": {
         "caption": "Formas de mein, dein, Ihr",
         "headers": [
@@ -164,25 +195,25 @@
         ],
         "rows": [
           [
-            "ich\n*mi / mis*",
+            "ich\n*mi*",
             "**mein** Bruder / **mein** Kind\n*mi hermano / mi hijo*",
             "**meine** Tochter / **meine** Kinder\n*mi hija / mis hijos*"
           ],
           [
-            "du\n*tu / tus*",
+            "du\n*tu*",
             "**dein** Bruder / **dein** Kind\n*tu hermano / tu hijo*",
             "**deine** Tochter / **deine** Kinder\n*tu hija / tus hijos*"
           ],
           [
-            "Sie\n*su / sus (de usted)*",
+            "Sie\n*su (usted)*",
             "**Ihr** Bruder / **Ihr** Kind\n*su hermano / su hijo*",
             "**Ihre** Tochter / **Ihre** Kinder\n*su hija / sus hijos*"
           ]
         ]
       },
       "tip": {
-        "title": "Por qué Ihr va con mayúscula",
-        "text": "La forma de cortesía **Ihr / Ihre** («su / sus» de usted) se escribe siempre con mayúscula incluso en mitad de la frase; así no se confunde con `ihr` («vosotros») ni con `ihr` («su» de ella)."
+        "title": "Por qué Ihr lleva mayúscula",
+        "text": "El formal **Ihr / Ihre** («su / sus» de usted) lleva siempre mayúscula inicial incluso en medio de la frase para distinguirse de `ihr` («vosotros») e `ihr` («su» de ella)."
       },
       "examples": [
         {
@@ -199,12 +230,26 @@
       "id": "ins-02-2b",
       "variant": "rule",
       "badge": "Das ist · Das sind",
-      "title": "Presentar a personas: Das ist vs Das sind y la trampa de Name",
-      "body": "Al enseñar a alguien en una foto o presentarlo en persona, el verbo solo depende del número: una persona o varias.\n\n## Qué forma elegir\n• **Una persona (de cualquier género)** — `Das ist …` (*Das ist mein Vater. · Das ist meine Frau. · Das ist mein Kind.*)\n• **Dos o más personas** — `Das sind …` (*Das sind meine Eltern. · Das sind Tim und Lara.*)",
+      "title": "Presentar personas: Das ist vs Das sind y la trampa de Name",
+      "body": "Al señalar a alguien en una foto o presentar en persona, la forma depende solo del número: una persona o varias.",
       "cards": [
         {
+          "title": "Una persona → Das ist",
+          "badge": "Singular",
+          "lines": [
+            "**Das ist** mein Vater. / **Das ist** meine Frau. / **Das ist** mein Kind.\nEste es mi padre. / Esta es mi esposa. / Este es mi hijo."
+          ]
+        },
+        {
+          "title": "Dos o más → Das sind",
+          "badge": "Plural",
+          "lines": [
+            "**Das sind** meine Eltern. / **Das sind** Tim und Lara.\nEstos son mis padres. / Estos son Tim y Lara."
+          ]
+        },
+        {
           "title": "Trampa frecuente: Name, Vorname y Familie",
-          "badge": "fíjate en el género",
+          "badge": "revisa el género",
           "lines": [
             "`der Name` y `der Vorname` son masculinos → sin `-e`: **mein Name**, **mein Vorname** *(no meine Vorname)*\n*Mein Vorname ist Ines.* (Mi nombre es Ines.)",
             "`die Familie` es femenino → con `-e`: **meine Familie**\n*Das ist meine Familie.* (Esta es mi familia.)"
@@ -213,7 +258,7 @@
       ],
       "tip": {
         "title": "Ritmo de la frase (Rhythmus)",
-        "text": "Al presentar a alguien, el acento recae en el parentesco, mientras que `mein / meine` suenan rápidos y ligeros: *Das ist meine **Toch**ter. · Das sind meine **Kin**der.*"
+        "text": "Al presentar, el acento recae en el parentesco mientras `mein / meine` suenan ligeros: *Das ist meine **Toch**ter. · Das sind meine **Kin**der.*"
       },
       "examples": [
         {
@@ -230,24 +275,24 @@
       "id": "ins-02-2c",
       "variant": "tip",
       "badge": "Diálogo sobre fotos",
-      "title": "Preguntar por la familia y alternar mein ↔ dein / Ihr",
-      "body": "Al hablar de fotos familiares el posesivo cambia constantemente: la otra persona pregunta por **tus / sus** familiares (`dein / Ihr`) y tú respondes hablando de **los tuyos** (`mein`). Tras presentar a alguien, sigue hablando de esa persona con `er` (él) o `sie` (ella).",
+      "title": "Preguntar por la familia y cambiar mein ↔ dein / Ihr",
+      "body": "Al hablar de fotos familiares, el posesivo se alterna: preguntan por **tus / sus** familiares (`dein / Ihr`) y respondes por **los tuyos** (`mein`). Después sigue hablando con `er` (él) o `sie` (ella).",
       "cards": [
         {
-          "title": "Preguntas sobre fotos y respuestas cortas",
+          "title": "Preguntas sobre fotos y reacciones",
           "badge": "oder? / genau",
           "lines": [
             "Wer ist das? **Dein** Bruder? — Nein, das ist **mein** Vater.\n¿Quién es? ¿Tu hermano? — No, es mi padre.",
-            "Maria ist **deine** Ehefrau? — **Nein, falsch.**\n¿Maria es tu mujer? — No, incorrecto.",
+            "Maria ist **deine** Ehefrau? — **Nein, falsch.**\n¿Maria es tu esposa? — No, incorrecto.",
             "Maria ist **deine** Schwester, **oder**? — **Ja, genau.**\nMaria es tu hermana, ¿verdad? — Sí, exacto."
           ]
         },
         {
-          "title": "Cómo seguir hablando de un familiar",
-          "badge": "modelo",
+          "title": "Descripción breve de familiares",
+          "badge": "Ejemplo",
           "lines": [
-            "*Das ist mein Bruder. **Er** kommt aus … · **Er** lebt jetzt in …*\nEste es mi hermano. Es de … · Ahora vive en …",
-            "*Das sind meine Grosseltern. **Sie** leben in …*\nEstos son mis abuelos. Viven en …"
+            "Das ist mein Bruder. **Er** kommt aus Polen und **er** lebt jetzt in Bern.\nEste es mi hermano. Es de Polonia y ahora vive en Berna.",
+            "Das sind meine Grosseltern. **Sie** leben in Luzern.\nEstos son mis abuelos. Viven en Lucerna."
           ]
         }
       ],
@@ -258,7 +303,7 @@
         },
         {
           "de": "Und wer ist das? Auch Ihre Schwester? — Nein, das ist meine Frau.",
-          "ru": "¿Y quién es esta? ¿También su hermana? — No, es mi mujer."
+          "ru": "¿Y quién es? ¿También su hermana? — No, es mi esposa."
         }
       ]
     },
@@ -267,36 +312,52 @@
       "variant": "rule",
       "badge": "Pronombres · las 6 personas",
       "title": "Pronombres personales: er, sie, wir, ihr, sie / Sie",
-      "body": "Para hablar no solo de ti, sino también de tu familia, amigos o compañeros, necesitas todos los pronombres personales (*Personalpronomen*). Fíjate bien en la diferencia entre `ihr` («vosotros»: amigos, compañeros de clase o niños) y `Sie` («usted» o «ustedes» de cortesía).",
-      "cards": [
-        {
-          "title": "Singular (una persona)",
-          "badge": "Singular",
-          "lines": [
-            "**ich** (yo) · **du** (tú)",
-            "**er** (él) — *Tim → **Er** kommt aus Kanada.* (Él es de Canadá.)",
-            "**sie** (ella) — *Lara → **Sie** kommt aus Polen.* (Ella es de Polonia.)"
+      "body": "Para hablar de la familia, amigos o colegas necesitas todos los pronombres personales (*Personalpronomen*). En alemán hay dos formas para plural «vosotros/ustedes»: `ihr` (amigos, niños) y `Sie` (formal, a una o varias personas).",
+      "table": {
+        "caption": "Todos los pronombres personales",
+        "headers": [
+          "Pronombre",
+          "Significado y ejemplo"
+        ],
+        "rows": [
+          [
+            "**ich** / **du**",
+            "yo / tú — *Ich bin Lara. Wer bist du?*"
+          ],
+          [
+            "**er**",
+            "él — *Tim → **Er** kommt aus Kanada.* (Él es de Canadá.)"
+          ],
+          [
+            "**sie** *(Sg.)*",
+            "ella — *Lara → **Sie** kommt aus Polen.* (Ella es de Polonia.)"
+          ],
+          [
+            "**wir**",
+            "nosotros — *Wir kommen aus Bosnien.* (Somos de Bosnia.)"
+          ],
+          [
+            "**ihr**",
+            "vosotros (amigos, niños) — *Wer seid ihr? Woher kommt ihr?*"
+          ],
+          [
+            "**sie** *(Pl.)*",
+            "ellos/ellas — *Lara und Tim → **Sie** wohnen in Zürich.*"
+          ],
+          [
+            "**Sie**",
+            "usted / ustedes (con mayúscula) — *Wo wohnen Sie?* (¿Dónde vive usted?)"
           ]
-        },
-        {
-          "title": "Plural y forma de cortesía «usted / ustedes»",
-          "badge": "Plural + Sie",
-          "lines": [
-            "**wir** (nosotros) — *Wir kommen aus Bosnien.* (Somos de Bosnia.)",
-            "**ihr** (vosotros — amigos o niños) — *Wer seid ihr? Woher kommt ihr?* (¿Quiénes sois? ¿De dónde sois?)",
-            "**sie** (ellos / ellas) — *Lara und Tim → **Sie** wohnen in Zürich.* (Ellos viven en Zúrich.)",
-            "**Sie** (usted / ustedes — siempre con mayúscula) — *Wo wohnen Sie?* (¿Dónde vive usted?)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Cómo distinguir los tres «sie»",
-        "text": "Fíjate en la terminación del verbo y en la mayúscula:\n• **sie** (ella) → verbo en `-t` o `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (ellos / ellas) → verbo en `-en` o `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (usted / ustedes) → siempre con mayúscula incluso en mitad de la frase (*Woher kommen **Sie**?*)"
+        "text": "Fíjate en la terminación del verbo y la mayúscula:\n• **sie** (ella) → verbo en `-t` o `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (ellos/as) → verbo en `-en` o `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (usted/es) → siempre con mayúscula incluso en medio de la frase (*Woher kommen **Sie**?*)"
       },
       "examples": [
         {
           "de": "Das sind Amir und Maya Navid. Sie kommen aus dem Iran.",
-          "ru": "Estos son Amir y Maja Navid. Son de Irán."
+          "ru": "Son Amir y Maya Navid. Vienen de Irán."
         },
         {
           "de": "Hallo, wer seid ihr? — Wir sind Merima und Anisa.",
@@ -313,7 +374,7 @@
       "variant": "rule",
       "badge": "Conjugación · leben, heissen, sprechen",
       "title": "Verbos regulares y dos particularidades: heissen y sprechen",
-      "body": "Los verbos regulares (`leben`, `wohnen`, `lernen`, `kommen`) siguen el mismo esquema en las seis personas: raíz sin `-en` + `-e, -st, -t, -en, -t, -en`. En `heissen` y `sprechen` hay un pequeño detalle que conviene recordar.",
+      "body": "Los verbos regulares (`leben`, `wohnen`, `lernen`, `kommen`) siguen el mismo patrón en las seis personas: raíz sin `-en` + `-e, -st, -t, -en, -t, -en`. `heissen` y `sprechen` tienen una particularidad cada uno.",
       "table": {
         "caption": "Conjugación de leben, heissen, sprechen (Präsens)",
         "headers": [
@@ -362,8 +423,8 @@
         ]
       },
       "tip": {
-        "title": "En qué fijarse con estos verbos",
-        "text": "• **heissen**: la raíz ya termina en `ss`, así que con `du` solo se añade `-t` (**du heisst**, no *heissst*).\n• **sprechen**: el cambio vocálico `e → i` ocurre **solo** en `du` y `er/sie` (`du sprichst`, `er spricht`); con `ihr` vuelve la `e`: **ihr sprecht**.\n• **leben vs wohnen**: `leben` es vivir en un país o ciudad en general (*Er lebt in der Schweiz*), mientras que `wohnen` es residir en una dirección o localidad (*Sie wohnen in Rapperswil*)."
+        "title": "Tres detalles y la preposición in",
+        "text": "• **heissen**: la raíz ya acaba en `ss`, así que con `du` solo añade `-t` (**du heisst**, no *heissst*).\n• **sprechen**: el cambio `e → i` ocurre solo en `du` y `er/sie` (`du sprichst`, `er spricht`); en `ihr` vuelve `e` — **ihr sprecht**.\n• **leben / wohnen + in**: ciudades y casi todos los países van sin artículo (*in Bern*, *in Polen*), pero Suiza siempre lleva artículo (*in der Schweiz*)."
       },
       "examples": [
         {
@@ -372,7 +433,7 @@
         },
         {
           "de": "Ihr sprecht gut Deutsch! — Danke, wir lernen zusammen.",
-          "ru": "¡Habla usted muy bien alemán! — Gracias, estudiamos juntos."
+          "ru": "¡Habláis bien alemán! — Gracias, estudiamos juntos."
         }
       ]
     },
@@ -381,12 +442,12 @@
       "variant": "rule",
       "badge": "Verbos sein y haben",
       "title": "Los dos verbos irregulares clave: sein y haben",
-      "body": "`sein` (ser / estar) y `haben` (tener) aparecen en casi cualquier conversación sobre la familia o en formularios. Hay que saberse sus formas enteras, sobre todo `ihr seid` y la pérdida de la `b` en `haben`.",
+      "body": "`sein` (ser/estar) y `haben` (tener) aparecen en casi cualquier diálogo sobre la familia y formularios. Aprende sus formas completas, en especial `ihr seid` y la pérdida de `b` en `du hast / er hat`.",
       "table": {
         "caption": "Conjugación completa de sein y haben",
         "headers": [
           "Quién",
-          "sein\n*ser / estar*",
+          "sein\n*ser/estar*",
           "haben\n*tener*"
         ],
         "rows": [
@@ -424,7 +485,7 @@
       },
       "tip": {
         "title": "«No tengo hijos» — con keine",
-        "text": "En alemán no se dice *Ich habe nicht Kinder*. Delante de un sustantivo sin artículo se usa la negación **keine**: *Ich habe **keine** Kinder.* (No tengo hijos.) Veremos `kein / keine` a fondo en la próxima lección."
+        "text": "En alemán no se dice *Ich habe nicht Kinder*. Delante de un sustantivo sin artículo se usa **keine**: *Ich habe **keine** Kinder.* (No tengo hijos.) Veremos `kein / keine` en detalle en la próxima lección."
       },
       "examples": [
         {
@@ -441,8 +502,8 @@
       "id": "ins-02-4a",
       "variant": "rule",
       "badge": "Números 0–20",
-      "title": "Números del 0 al 20, edad y número de teléfono",
-      "body": "Los números del 0 al 12 se aprenden aparte, y del 13 al 19 basta con añadir `-zehn` (diez) a la cifra. En el 16 y el 17 la raíz se acorta un poco para facilitar la pronunciación.",
+      "title": "Contar del 0 al 20, edad y número de teléfono",
+      "body": "Los números del 0 al 12 se memorizan aparte; del 13 al 19 basta con añadir `-zehn` (diez). En 16 y 17 la raíz se acorta un poco para facilitar la pronunciación.",
       "table": {
         "caption": "Números del 0 al 20",
         "headers": [
@@ -477,15 +538,15 @@
           "title": "Edad y número de teléfono",
           "badge": "Diálogo",
           "lines": [
-            "**Wie alt sind Sie / bist du?** — Ich bin zwanzig (Jahre alt).\n¿Cuántos años tiene usted / tienes? — Tengo veinte (años).",
-            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\n¿Cuántos años tienen sus hijos? — Mi hija tiene ocho y mi hijo cinco.",
-            "**Wie ist Ihre Telefonnummer?** — 061 211 01 89.\n¿Cuál es su número de teléfono? (los números se dictan cifra por cifra o en parejas: *15 11 08 — fünfzehn, elf, null, acht*)."
+            "**Wie alt sind Sie / bist du?** — Ich bin zwanzig (Jahre alt).\n¿Cuántos años tiene usted / tienes? — Tengo veinte años.",
+            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\n¿Qué edad tienen sus hijos? — Mi hija tiene ocho y mi hijo cinco.",
+            "**Wie ist Ihre Telefonnummer?** — 061 211 01 89.\n¿Cuál es su número de teléfono? (se dictan cifra a cifra o de dos en dos: *15 11 08 — fünfzehn, elf, null, acht*)."
           ]
         }
       ],
       "tip": {
         "title": "eins vs ein",
-        "text": "El número 1 solo, al contar o en un teléfono, se dice **eins** (*eins, zwei, drei*). Delante de un sustantivo pierde la `s`: *ein Kind* (un hijo), *eine Tochter* (una hija), *einen Sohn* (un hijo varón, acusativo)."
+        "text": "Al contar o dictar un número se dice **eins** (*eins, zwei, drei*). Delante de un sustantivo desaparece la `s`: *ein Kind* (un niño), *eine Tochter* (una hija), *ein Jahr* (un año)."
       },
       "examples": [
         {
@@ -493,74 +554,74 @@
           "ru": "Lara tiene veinte años."
         },
         {
-          "de": "Meine Schwester Lena ist zwanzig, mein Bruder Luca ist dreizehn.",
-          "ru": "Mi hermana Lena tiene veinte años y mi hermano Luca trece."
+          "de": "Mein Bruder Luca ist dreizehn und meine Tochter ist acht.",
+          "ru": "Mi hermano Luca tiene trece años y mi hija ocho."
         }
       ]
     },
     {
       "id": "ins-02-4b",
       "variant": "rule",
-      "badge": "Preguntas de sí / no",
-      "title": "Orden de palabras en preguntas sin palabra W (Ja/Nein-Fragen)",
-      "body": "En alemán hay dos tipos de preguntas. Si no hay partícula interrogativa (`Wer`, `Wo`, `Wie`), **el verbo pasa a la 1.ª posición** y el sujeto (`du`, `Sie`, `ihr`) va justo detrás. A estas preguntas se responde con `Ja` o `Nein`.",
+      "badge": "Preguntas de formulario",
+      "title": "Entrevista: W-Fragen y preguntas de «sí / no»",
+      "body": "En una entrevista de datos personales se alternan preguntas con palabra interrogativa (`Wo`, `Wie` — verbo en 2.º lugar) y preguntas de «sí / no» (el verbo pasa al 1.er lugar).",
       "table": {
-        "caption": "Comparación entre pregunta W y pregunta de sí / no",
+        "caption": "Orden de palabras en la entrevista",
         "headers": [
-          "Tipo de pregunta",
+          "Tipo",
           "1.ª posición",
           "2.ª posición",
           "Resto"
         ],
         "rows": [
           [
-            "Pregunta W",
+            "W-Frage",
             "**Wo**",
             "**wohnen**",
-            "Sie?"
+            "Sie? *(¿Dónde vive usted?)*"
           ],
           [
-            "Pregunta de sí / no",
+            "Sí / no",
             "**Sind**",
             "Sie",
-            "verheiratet?"
+            "verheiratet? *(¿Está casado/a?)*"
           ],
           [
-            "Pregunta de sí / no",
+            "Sí / no",
             "**Haben**",
             "Sie",
-            "Kinder?"
+            "Kinder? *(¿Tiene hijos?)*"
           ],
           [
-            "Pregunta de sí / no",
-            "**Kommst**",
-            "du",
-            "aus Polen?"
+            "Sí / no",
+            "**Wohnen**",
+            "Sie",
+            "in Basel? *(¿Vive en Basilea?)*"
           ]
         ]
       },
       "cards": [
         {
-          "title": "Cómo responder con naturalidad",
+          "title": "Respuestas naturales en la entrevista",
           "badge": "Ja / Nein",
           "lines": [
-            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\n¿Está usted casado/a? — Sí, estoy casado/a. / No, estoy soltero/a.",
-            "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\n¿Tiene usted hijos? — Sí, dos. / No, no tengo hijos."
+            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\n¿Está casado/a? — Sí, estoy casado/a. / No, soy soltero/a.",
+            "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\n¿Tiene hijos? — Sí, dos. / No, no tengo hijos."
           ]
         }
       ],
       "tip": {
-        "title": "Entonación de la pregunta de sí / no",
-        "text": "En las preguntas sin palabra W, la voz al final siempre **sube**: *Sind Sie verheiratet? · Haben Sie Kinder?*"
+        "title": "Entonación de preguntas de «sí / no»",
+        "text": "En preguntas sin palabra W la voz sube siempre al final: *Sind Sie verheiratet? · Haben Sie Kinder?*"
       },
       "examples": [
         {
           "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
-          "ru": "¿Está usted casado/a? — No, estoy divorciado/a."
+          "ru": "¿Está casado/a? — No, estoy divorciado/a."
         },
         {
           "de": "Haben Sie Kinder? — Ja, ich habe drei Kinder.",
-          "ru": "¿Tiene usted hijos? — Sí, tengo tres hijos."
+          "ru": "¿Tiene hijos? — Sí, tengo tres hijos."
         }
       ]
     },
@@ -568,8 +629,8 @@
       "id": "ins-02-4c",
       "variant": "rule",
       "badge": "Formulario · Personalien",
-      "title": "Datos personales, lugar de nacimiento y estado civil",
-      "body": "En los formularios de la escuela de idiomas, del banco o de correos se repiten siempre las mismas casillas. Quédate con la equivalencia `Familienname = Nachname` (apellido) y la frase hecha para el lugar de nacimiento: `Ich bin in … geboren.` (Nací en …).",
+      "title": "Formulario, lugar de nacimiento y estado civil",
+      "body": "En formularios de cursos, bancos y correos se repiten los mismos campos. Recuerda `Familienname = Nachname` (apellido) y la frase para el lugar de nacimiento: `Ich bin in … geboren.`",
       "table": {
         "caption": "Campos del formulario y estado civil (Familienstand)",
         "headers": [
@@ -582,15 +643,15 @@
             "apellido (*Souza*)"
           ],
           [
-            "**das Heimatland, ¨-er**",
+            "**das Heimatland**",
             "país de origen (*Spanien, Portugal*)"
           ],
           [
-            "**der Geburtsort, -e**",
+            "**der Geburtsort**",
             "lugar de nacimiento (*Wo sind Sie geboren? — In Madrid.*)"
           ],
           [
-            "**der Wohnort, -e**",
+            "**der Wohnort**",
             "lugar de residencia (*Wo wohnen Sie? — In Basel.*)"
           ],
           [
@@ -600,12 +661,16 @@
           [
             "**das Alter**",
             "edad (*Alter: 8 und 5*)"
+          ],
+          [
+            "**die Muttersprache / Fremdsprache**",
+            "lengua materna / lengua extranjera"
           ]
         ]
       },
       "swissNote": {
-        "title": "Dirección y dictado del correo electrónico en Suiza",
-        "text": "• En Suiza, con el nombre de la calle se suele usar la preposición **an**: *Ich wohne an der Kirschgartenstrasse 7* *(en Alemania es más habitual in der …strasse)*.\n• Cómo dictar un correo electrónico: `.` = **Punkt**, `@` = **at**, `_` = **Unterstrich** (*Ibrahim_19@gmail.com*)."
+        "title": "Cómo se dice la calle en Suiza",
+        "text": "En Suiza con el nombre de la calle se usa la preposición **an**: *Ich wohne **an der** Kirschgartenstrasse 7 in Basel* (código postal de 4 cifras: *4051 Basel*)."
       },
       "examples": [
         {
@@ -622,10 +687,10 @@
       "id": "ins-02-5a",
       "variant": "swiss",
       "badge": "En Suiza · Geografía e idiomas",
-      "title": "Suiza en el mapa: capital, 4 idiomas, vecinos y puntos cardinales",
-      "body": "Para situar una ciudad, un río o un lago en el mapa se usa el verbo `liegen` (estar situado) y los puntos cardinales. Y para decir «en Suiza se habla…» se usa el pronombre impersonal `man` con el verbo en la forma de `er/sie`: *In der Schweiz spricht man Deutsch.*",
+      "title": "Suiza en el mapa: 4 idiomas, preposición in y puntos cardinales",
+      "body": "Para situar una ciudad, un río o un lago en el mapa se usa `liegen` (estar situado) con `in`. Y para «en Suiza se habla…» se usa el impersonal `man` con verbo en forma `er/sie`: *In der Schweiz spricht man Deutsch.*",
       "table": {
-        "caption": "Datos esenciales de Suiza",
+        "caption": "Datos principales de Suiza",
         "headers": [
           "Qué",
           "En alemán"
@@ -659,13 +724,13 @@
       },
       "cards": [
         {
-          "title": "Puntos cardinales y preposición im",
-          "badge": "Norden / Süden",
+          "title": "Preposición in: ciudades, países y puntos cardinales",
+          "badge": "Präposition in",
           "lines": [
-            "**der Norden** → **im Norden** (en el norte) · **die Nordschweiz** (el norte de Suiza)",
-            "**der Süden** → **im Süden** (en el sur) · **die Südschweiz** (el sur de Suiza)",
-            "**der Westen** → **im Westen** (en el oeste) · **der Osten** → **im Osten** (en el este)",
-            "*Basel **liegt** in der Schweiz. · Lugano **liegt** in der Südschweiz.*\nBasilea está en Suiza. · Lugano está en el sur de Suiza."
+            "**in** (sin artículo) — ciudades y la mayoría de países: *in Bern*, *in Zürich*, *in Polen*, *in Italien*",
+            "**in der** — Suiza y sus regiones: *in der Schweiz*, *in der Nordschweiz* (en el norte de Suiza), *in der Südschweiz* (en el sur de Suiza)",
+            "**im** (`in dem`) — puntos cardinales: **im Norden** (en el norte), **im Süden** (en el sur), **im Westen** (en el oeste), **im Osten** (en el este)",
+            "*Basel **liegt** in der Schweiz. · Lugano **liegt** im Süden.*\nBasilea está en Suiza. · Lugano está en el sur."
           ]
         }
       ],
@@ -687,38 +752,39 @@
     {
       "id": "ins-02-5b",
       "variant": "tip",
-      "badge": "Vida diaria CH · Biblioteca",
+      "badge": "Vida cotidiana CH · Biblioteca",
       "title": "Nacionalidades e inscripción en la biblioteca municipal",
-      "body": "Después del verbo `sein`, la nacionalidad (igual que la profesión) va **sin artículo**: *Er ist Schweizer* (Es suizo), *Meine Mutter ist Deutsche* (Mi madre es alemana). Aquí tienes también las palabras útiles para inscribirse en una biblioteca municipal suiza.",
+      "body": "La nacionalidad después de `sein` va **sin artículo**: *Er ist Schweizer* (Es suizo), *Meine Mutter ist Deutsche* (Mi madre es alemana). Aquí tienes también las palabras clave para inscribirte en una biblioteca municipal suiza.",
       "cards": [
         {
           "title": "Nacionalidades (sin artículo)",
           "badge": "sein + nacionalidad",
           "lines": [
-            "**der Schweizer / die Schweizerin** — suizo / suiza\n*Mein Freund heisst Peter. Er ist Schweizer.* (Mi pareja se llama Peter. Es suizo.)",
+            "**der Schweizer / die Schweizerin** — suizo / suiza\n*Mein Freund heisst Peter. Er ist Schweizer.* (Mi novio se llama Peter. Es suizo.)",
             "**der Deutsche / die Deutsche** — alemán / alemana\n*Meine Mutter ist Deutsche.* (Mi madre es alemana.)",
             "*Mein Vater ist Kroate.* (Mi padre es croata.) · *Mein Mann ist Pole.* (Mi marido es polaco.)"
           ]
         },
         {
-          "title": "Formulario de la biblioteca (Gemeindebibliothek)",
+          "title": "Formulario de biblioteca (Gemeindebibliothek)",
           "badge": "Inscripción infantil",
-          "subtitle": "Con el carné escolar (Schülerausweis)",
+          "subtitle": "Con carné escolar (Schülerausweis)",
           "lines": [
-            "**das Geburtsdatum** — fecha de nacimiento · **die Nationalität** — nacionalidad",
+            "**das Geburtsdatum** — fecha de nacimiento · **die Nationalität** — nacionalidad · **das Datum** — fecha",
             "**weiblich** (femenino) / **männlich** (masculino) · **die Unterschrift** — firma",
+            "**erlauben** (autorizar): *Ich erlaube meiner Tochter / meinem Sohn …* — Autorizo a mi hija / hijo a …",
             "**ausleihen** (tomar prestado): *Bücher* (libros), *Zeitschriften* (revistas), *Hörbücher* (audiolibros), *Spiele* (juegos)"
           ]
         }
       ],
       "swissNote": {
         "title": "Biblioteca y escuela en Suiza",
-        "text": "• **die Gemeindebibliothek** — biblioteca municipal, presente en casi cada municipio suizo (*Gemeinde*).\n• **die Primarschule** — escuela primaria en Suiza (en el carné escolar `Schülerausweis` suelen figurar el curso y el colegio)."
+        "text": "• **die Gemeindebibliothek** — biblioteca municipal, presente en casi todos los municipios suizos (*Gemeinde*).\n• **die Primarschule** — escuela primaria en Suiza (en el carné escolar `Schülerausweis` figuran la clase y la escuela)."
       },
       "examples": [
         {
           "de": "Mein Freund heisst Peter. Er ist Schweizer. Wir wohnen schon lange zusammen.",
-          "ru": "Mi pareja se llama Peter. Es suizo. Vivimos juntos desde hace mucho tiempo."
+          "ru": "Mi novio se llama Peter. Es suizo. Vivimos juntos desde hace mucho."
         },
         {
           "de": "Ich bin in Prag geboren. Prag ist die Hauptstadt von Tschechien.",
@@ -729,12 +795,41 @@
     {
       "id": "ins-02-6a",
       "variant": "tip",
-      "badge": "Resumen · Lista de control",
-      "title": "Cinco errores frecuentes antes de practicar",
-      "body": "Repaso rápido de los cinco puntos que más dudas suelen dar en este tema.\n\n## En qué fijarse\n• **mein / dein / Ihr frente a meine / deine / Ihre**\n  masculino y neutro van sin `-e` (`mein Bruder`, `mein Kind`, `mein Vorname`); femenino y plural llevan `-e` (`meine Mutter`, `meine Eltern`, `Ihre Kinder`)\n• **Los tres valores de sie**\n  `sie lebt` (ella — terminación `-t`), `sie leben` (ellos/ellas — terminación `-en`), `Sie leben` (usted/ustedes — con mayúscula)\n• **Formas verbales especiales**\n  `du sprichst / er spricht`, pero `ihr sprecht`; `du hast / er hat`, pero `ihr habt`; `ihr seid` (vosotros)\n• **Preguntas de sí / no y números 16–17**\n  verbo en 1.ª posición (`Sind Sie…?`, `Haben Sie…?`), `sechzehn` (sin `s`), `siebzehn` (sin `en`), `elf` (11), `zwölf` (12), `zwanzig` (20)\n• **«¿Qué tal?» de tú y de usted**\n  `Wie geht es dir? / Und dir?` (a un amigo) vs `Wie geht es Ihnen? / Und Ihnen?` (de «usted»)",
+      "badge": "Resumen · Revisión",
+      "title": "Cinco errores frecuentes antes del test",
+      "body": "Comprobación rápida de los cinco puntos donde más se falla en esta lección.",
+      "table": {
+        "caption": "Error frecuente y forma correcta",
+        "headers": [
+          "Evitar",
+          "Correcto"
+        ],
+        "rows": [
+          [
+            "meine Vorname / mein Eltern",
+            "**mein Vorname / meine Eltern**\n*`der / das` sin `-e`, `die / Plural` con `-e`*"
+          ],
+          [
+            "Sie leben (para una mujer)",
+            "**Sie lebt** (ella — `-t`) vs **Sie leben** (ellos/as — `-en`) vs **Sie leben** (usted/es — mayúscula)"
+          ],
+          [
+            "ihr spricht / ihr seind / du habst",
+            "**ihr sprecht / ihr seid / du hast**\n*`sprechen`: `e → i` solo en `du / er / sie`; `haben`: `du hast, er hat`, pero `ihr habt`*"
+          ],
+          [
+            "sechszehn / siebenzehn",
+            "**sechzehn** (sin `s`), **siebzehn** (sin `en`), **elf** (11), **zwölf** (12), **zwanzig** (20)"
+          ],
+          [
+            "Wie geht es du? / Und du?",
+            "**Wie geht es dir? / Und dir?** (tú) · **Wie geht es Ihnen? / Und Ihnen?** (usted)"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Marcadores suizos de la lección",
-        "text": "4 idiomas (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · capital `Bern` · `Grossmutter / Grossvater` (con `ss`, dialecto `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`"
+        "text": "4 idiomas (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · capital `Bern` · `Grossmutter / Grossvater` (dialecto `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`."
       },
       "examples": [
         {
@@ -743,13 +838,13 @@
         },
         {
           "de": "Seid ihr verheiratet? Habt ihr Kinder? — Nein, ich bin ledig und habe keine Kinder.",
-          "ru": "¿Estáis casados? ¿Tenéis hijos? — No, estoy soltera y no tengo hijos."
+          "ru": "¿Estáis casados? ¿Tenéis hijos? — No, soy soltera y no tengo hijos."
         }
       ]
     }
   ],
   "cheatsheet": {
-    "title": "10 estructuras clave de la Lección 2",
+    "title": "10 frases clave de la lección",
     "intro": "Frases modelo de todos los temas de la lección.",
     "items": [
       {
@@ -1085,18 +1180,17 @@
     {
       "id": "l02-s1-04",
       "stepId": "step-1",
-      "topic": "Paso 1 · Ortografía suiza",
+      "topic": "Lección 1 · Familia en plural",
       "type": "choice",
-      "promptRu": "¿Cómo se escribe correctamente «los abuelos» en Suiza?",
+      "promptRu": "¿Qué artículo lleva siempre la palabra «abuelos»?",
       "options": [
-        "die Großeltern",
-        "die Grosseltern",
         "der Grosseltern",
-        "das Grosseltern"
+        "die Grosseltern",
+        "das Grosseltern",
+        "ein Grosseltern"
       ],
       "correctIndex": 1,
-      "explanationRu": "En Suiza siempre se escribe `ss` en lugar de `ß`, y `die Grosseltern` va en plural (`die`).",
-      "allowEszettInDistractors": true
+      "explanationRu": "`die Grosseltern` (como `die Eltern` y `die Geschwister`) va siempre en plural con el artículo **die**."
     },
     {
       "id": "l02-s2-01",
@@ -2373,21 +2467,22 @@
       "practiceTopicId": "pt-02-d",
       "topic": "E · Ordenar frase",
       "type": "builder",
-      "promptRu": "Ordena la frase sobre dónde están Hamburgo y Kiel:",
-      "translationRu": "Hamburgo y Kiel están en el norte de Alemania.",
+      "promptRu": "Forma la frase sobre dónde están Basilea y Schaffhausen:",
+      "translationRu": "Basilea y Schaffhausen están en el norte de Suiza.",
       "correctTokens": [
-        "Hamburg",
+        "Basel",
         "und",
-        "Kiel",
+        "Schaffhausen",
         "liegen",
         "in",
-        "Norddeutschland"
+        "der",
+        "Nordschweiz"
       ],
       "distractors": [
         "liegt",
         "im"
       ],
-      "explanationRu": "Son dos ciudades (plural), por eso usamos **liegen** (`-en`)."
+      "explanationRu": "Son dos ciudades (plural), por eso va **liegen** (`-en`), y `die Nordschweiz` es femenino → **in der Nordschweiz**."
     },
     {
       "id": "l02-p-39",
@@ -3528,6 +3623,263 @@
       "translationRu": "firma",
       "exampleDe": "Bitte vergessen Sie die Unterschrift nicht.",
       "exampleRu": "Por favor, no olvide la firma."
+    },
+    {
+      "id": "l02-null",
+      "section": "D",
+      "article": null,
+      "word": "null",
+      "partOfSpeech": "phrase",
+      "translationRu": "cero (0)",
+      "exampleDe": "Die Nummer beginnt mit null.",
+      "exampleRu": "El número empieza por cero."
+    },
+    {
+      "id": "l02-eins",
+      "section": "D",
+      "article": null,
+      "word": "eins",
+      "partOfSpeech": "phrase",
+      "translationRu": "uno (1)",
+      "exampleDe": "Eins, zwei, drei.",
+      "exampleRu": "Uno, dos, tres."
+    },
+    {
+      "id": "l02-zwei",
+      "section": "D",
+      "article": null,
+      "word": "zwei",
+      "partOfSpeech": "phrase",
+      "translationRu": "dos (2)",
+      "exampleDe": "Ich habe zwei Kinder.",
+      "exampleRu": "Tengo dos hijos."
+    },
+    {
+      "id": "l02-drei",
+      "section": "D",
+      "article": null,
+      "word": "drei",
+      "partOfSpeech": "phrase",
+      "translationRu": "tres (3)",
+      "exampleDe": "Wir haben drei Kinder.",
+      "exampleRu": "Tenemos tres hijos."
+    },
+    {
+      "id": "l02-vier",
+      "section": "D",
+      "article": null,
+      "word": "vier",
+      "partOfSpeech": "phrase",
+      "translationRu": "cuatro (4)",
+      "exampleDe": "In der Schweiz spricht man vier Sprachen.",
+      "exampleRu": "En Suiza se hablan cuatro idiomas."
+    },
+    {
+      "id": "l02-fuenf",
+      "section": "D",
+      "article": null,
+      "word": "fünf",
+      "partOfSpeech": "phrase",
+      "translationRu": "cinco (5)",
+      "exampleDe": "Mein Sohn ist fünf Jahre alt.",
+      "exampleRu": "Mi hijo tiene cinco años."
+    },
+    {
+      "id": "l02-sechs",
+      "section": "D",
+      "article": null,
+      "word": "sechs",
+      "partOfSpeech": "phrase",
+      "translationRu": "seis (6)",
+      "exampleDe": "Null, sechs, eins.",
+      "exampleRu": "Cero, seis, uno."
+    },
+    {
+      "id": "l02-sieben",
+      "section": "D",
+      "article": null,
+      "word": "sieben",
+      "partOfSpeech": "phrase",
+      "translationRu": "siete (7)",
+      "exampleDe": "Ich wohne an der Kirschgartenstrasse sieben.",
+      "exampleRu": "Vivo en Kirschgartenstrasse 7."
+    },
+    {
+      "id": "l02-acht",
+      "section": "D",
+      "article": null,
+      "word": "acht",
+      "partOfSpeech": "phrase",
+      "translationRu": "ocho (8)",
+      "exampleDe": "Meine Tochter ist acht Jahre alt.",
+      "exampleRu": "Mi hija tiene ocho años."
+    },
+    {
+      "id": "l02-neun",
+      "section": "D",
+      "article": null,
+      "word": "neun",
+      "partOfSpeech": "phrase",
+      "translationRu": "nueve (9)",
+      "exampleDe": "Leo ist neun Jahre alt.",
+      "exampleRu": "Leo tiene nueve años."
+    },
+    {
+      "id": "l02-zehn",
+      "section": "D",
+      "article": null,
+      "word": "zehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "diez (10)",
+      "exampleDe": "Zehn, elf, zwölf.",
+      "exampleRu": "Diez, once, doce."
+    },
+    {
+      "id": "l02-dreizehn",
+      "section": "D",
+      "article": null,
+      "word": "dreizehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "trece (13)",
+      "exampleDe": "Mein Bruder Luca ist dreizehn.",
+      "exampleRu": "Mi hermano Luca tiene trece años."
+    },
+    {
+      "id": "l02-vierzehn",
+      "section": "D",
+      "article": null,
+      "word": "vierzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "catorce (14)",
+      "exampleDe": "Vierzehn, fünfzehn, sechzehn.",
+      "exampleRu": "Catorce, quince, dieciséis."
+    },
+    {
+      "id": "l02-fuenfzehn",
+      "section": "D",
+      "article": null,
+      "word": "fünfzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "quince (15)",
+      "exampleDe": "Fünfzehn, elf, null, acht.",
+      "exampleRu": "Quince, once, cero, ocho."
+    },
+    {
+      "id": "l02-achtzehn",
+      "section": "D",
+      "article": null,
+      "word": "achtzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "dieciocho (18)",
+      "exampleDe": "Für Jugendliche unter achtzehn Jahren.",
+      "exampleRu": "Para jóvenes menores de dieciocho años."
+    },
+    {
+      "id": "l02-neunzehn",
+      "section": "D",
+      "article": null,
+      "word": "neunzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "diecinueve (19)",
+      "exampleDe": "Ich bin neunzehn Jahre alt.",
+      "exampleRu": "Tengo diecinueve años."
+    },
+    {
+      "id": "l02-freund",
+      "section": "E",
+      "article": "der",
+      "word": "Freund",
+      "wordNote": "-e / die Freundin",
+      "partOfSpeech": "noun",
+      "translationRu": "amigo, novio",
+      "exampleDe": "Mein Freund heisst Peter. Er ist Schweizer.",
+      "exampleRu": "Mi novio se llama Peter. Es suizo."
+    },
+    {
+      "id": "l02-buch",
+      "section": "E",
+      "article": "das",
+      "word": "Buch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "libro",
+      "exampleDe": "In der Gemeindebibliothek leihe ich Bücher aus.",
+      "exampleRu": "En la biblioteca municipal tomo prestados libros."
+    },
+    {
+      "id": "l02-zeitschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Zeitschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "revista",
+      "exampleDe": "Ich leihe Bücher und Zeitschriften aus.",
+      "exampleRu": "Tomo prestados libros y revistas."
+    },
+    {
+      "id": "l02-hoerbuch",
+      "section": "E",
+      "article": "das",
+      "word": "Hörbuch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "audiolibro",
+      "exampleDe": "Meine Tochter hört gern Hörbücher.",
+      "exampleRu": "A mi hija le gusta escuchar audiolibros."
+    },
+    {
+      "id": "l02-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "juego",
+      "exampleDe": "In der Bibliothek gibt es auch Spiele.",
+      "exampleRu": "En la biblioteca también hay juegos."
+    },
+    {
+      "id": "l02-ausleihen",
+      "section": "E",
+      "article": null,
+      "word": "ausleihen",
+      "wordNote": "leiht aus",
+      "partOfSpeech": "verb",
+      "translationRu": "tomar prestado (biblioteca)",
+      "exampleDe": "Wir leihen Bücher in der Gemeindebibliothek aus.",
+      "exampleRu": "Tomamos prestados libros en la biblioteca municipal."
+    },
+    {
+      "id": "l02-weiblich",
+      "section": "E",
+      "article": null,
+      "word": "weiblich",
+      "partOfSpeech": "adj",
+      "translationRu": "femenino (sexo en formulario)",
+      "exampleDe": "Marta ist weiblich.",
+      "exampleRu": "Marta es de sexo femenino."
+    },
+    {
+      "id": "l02-maennlich",
+      "section": "E",
+      "article": null,
+      "word": "männlich",
+      "partOfSpeech": "adj",
+      "translationRu": "masculino (sexo en formulario)",
+      "exampleDe": "Kreuzen Sie an: weiblich oder männlich.",
+      "exampleRu": "Marque: femenino o masculino."
+    },
+    {
+      "id": "l02-nationalitaet",
+      "section": "E",
+      "article": "die",
+      "word": "Nationalität",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "nacionalidad",
+      "exampleDe": "Nationalität: Spanisch.",
+      "exampleRu": "Nacionalidad: española."
     }
   ]
 }

@@ -292,36 +292,44 @@
       "variant": "rule",
       "badge": "Час · Офіційний (offiziell)",
       "title": "24-годинний формат у розкладі, на радіо та вивісках",
-      "body": "У розкладах поїздів, на радіо, по телевізору та на вивісках використовують офіційний формат (*offiziell*): спочатку години від `0` до `24`, потім слово `Uhr`, потім хвилини. Слова `halb` і `Viertel` у ньому не вживають.\n\n## Як читати офіційний час\n• **Із хвилинами** — години + `Uhr` + хвилини: `08.30` → *acht Uhr dreissig*, `16.20` → *sechzehn Uhr zwanzig*\n• **Рівна година** — лише години + `Uhr`: `13.00` → *dreizehn Uhr*, `19.00` → *neunzehn Uhr*\n• **Крапка в записі** — на вивісках і в таблицях між годинами та хвилинами часто стоїть крапка: `8.30 Uhr`, `16.30 Uhr`",
-      "cards": [
-        {
-          "title": "Офіційно (offiziell)",
-          "badge": "24 години",
-          "lines": [
-            "**08.30** → acht Uhr dreissig\nвосьма тридцять (розклад, автовідповідач)",
-            "**13.15** → dreizehn Uhr fünfzehn\nтринадцята п'ятнадцять",
-            "**19.00** → neunzehn Uhr\nдев'ятнадцята нуль-нуль",
-            "**20.25** → zwanzig Uhr fünfundzwanzig\nдвадцята двадцять п'ять"
+      "body": "У розкладах поїздів, на радіо, по телебаченню і на вивісках використовують офіційний формат (*offiziell*): години від `0` до `24` + `Uhr` + хвилини (без `halb` і `Viertel`). На вивісках між годинами і хвилинами часто ставлять крапку (`8.30 Uhr`).",
+      "table": {
+        "caption": "Офіційний (24 год) і побутовий (12 год) формати поруч",
+        "headers": [
+          "Години",
+          "Офіційно (offiziell)",
+          "У побуті (privat)"
+        ],
+        "rows": [
+          [
+            "**08.30**",
+            "acht Uhr dreissig",
+            "halb neun"
+          ],
+          [
+            "**13.15**",
+            "dreizehn Uhr fünfzehn",
+            "Viertel nach eins"
+          ],
+          [
+            "**19.00**",
+            "neunzehn Uhr",
+            "sieben Uhr"
+          ],
+          [
+            "**20.25**",
+            "zwanzig Uhr fünfundzwanzig",
+            "fünf vor halb neun"
           ]
-        },
-        {
-          "title": "У побуті (privat)",
-          "badge": "12 годин",
-          "lines": [
-            "**08.30** → halb neun\nпів на дев'яту (із сім'єю та друзями)",
-            "**13.15** → Viertel nach eins\nчверть на другу",
-            "**19.00** → sieben Uhr\nсьома година",
-            "**20.25** → fünf vor halb neun\nза п'ять пів на дев'яту"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Питання «О котрій годині?» і прийменник um",
         "text": "На питання `Um wie viel Uhr?` (О котрій годині?) відповідь завжди починається з прийменника `um`: *Um wie viel Uhr gehst du ins Bett? — Um elf Uhr / Um halb elf.* (О котрій годині ти лягаєш спати? — Об одинадцятій / О пів на одинадцяту.)"
       },
       "swissNote": {
-        "title": "dreissig через ss і швейцарське ТБ",
-        "text": "• Числівник `dreissig` (30) у Швейцарії завжди пишеться через `ss` замість `ß`: *acht Uhr dreissig*, *sechzehn Uhr dreissig*.\n• У швейцарській телепрограмі головні канали — `SRF1` і `SRF2`, а вечірній прогноз погоди називається `Meteo` (*Um 19.55 Uhr kommt «Meteo» auf SRF1.* — О 19:55 на SRF1 іде прогноз погоди «Метео».)"
+        "title": "Телепрограма у Швейцарії (SRF1 / SRF2)",
+        "text": "У швейцарській телепрограмі головні канали — `SRF1` і `SRF2`, а вечірній прогноз погоди називається `Meteo` (*Um 19.55 Uhr kommt «Meteo» auf SRF1.* — О 19:55 по SRF1 іде прогноз погоди «Метео».)"
       },
       "examples": [
         {
@@ -342,8 +350,8 @@
       "id": "ins-05-3a",
       "variant": "rule",
       "badge": "Дні тижня і прийменники",
-      "title": "Wochentage і прийменники часу: am, um, von … bis …",
-      "body": "Прийменники часу (*temporale Präpositionen*) показують, коли починається подія і скільки вона триває. Вибір прийменника чітко залежить від того, називаєш ти день, точну годину чи проміжок.\n\n## Три головні прийменники часу\n• **am** (`an + dem`) — дні тижня та вихідні: *am Montag* (у понеділок), *am Wochenende* (на вихідних)\n• **um** — точна година на годиннику: *um zehn Uhr* (о десятій), *um Viertel nach acht* (о чверть на дев'яту)\n• **von … bis …** — проміжок за днями або годинами (без артикля): *von Montag bis Freitag* (з пн по пт), *von neun bis fünf Uhr* (з 9 до 17)",
+      "title": "Wochentage та прийменники часу: am, um, von … bis …",
+      "body": "Прийменники часу (*temporale Präpositionen*) показують, коли починається подія і скільки вона триває. Усі дні тижня — чоловічого роду (`der`).",
       "table": {
         "caption": "Дні тижня (усі чоловічого роду — der) і скорочення на вивісках",
         "headers": [
@@ -394,10 +402,17 @@
           ]
         ]
       },
-      "swissNote": {
-        "title": "Fussball через ss",
-        "text": "У Швейцарії `der Fussball` завжди пишеться через `ss` замість `ß`: *Ich spiele am Dienstag von fünf bis sechs Fussball.* (У вівторок з п'ятої до шостої я граю у футбол.)"
-      },
+      "cards": [
+        {
+          "title": "Три головні прийменники часу",
+          "badge": "am · um · von … bis",
+          "lines": [
+            "**am** (`an + dem`) — дні тижня та вихідні: *am Montag* (у понеділок), *am Wochenende* (на вихідних)",
+            "**um** — точний час на годиннику: *um zehn Uhr* (о десятій), *um Viertel nach acht* (о чверть на дев’яту)",
+            "**von … bis …** — проміжок за днями або годинами: *von Montag bis Freitag* (з пн по пт), *von neun bis fünf Uhr* (з 9 до 17)"
+          ]
+        }
+      ],
       "examples": [
         {
           "de": "Wann ist der Deutschkurs? — Von Montag bis Freitag, von halb neun bis drei Uhr.",
@@ -577,28 +592,49 @@
       "id": "ins-05-4b",
       "variant": "rule",
       "badge": "Порядок слів · Position 2",
-      "title": "Дієслово на 2-му місці (Position 2) та інверсія",
-      "body": "У німецькій розповіді про день речення рідко починають одне за одним з `Ich … Ich … Ich …`. Щоб мовлення звучало живо, на 1-ше місце виносять час (`Am Nachmittag`, `Um neun Uhr`, `Dann`). Але в головному реченні (*Hauptsatz*) дієвідмінюване дієслово жорстко закріплене на 2-му місці (*Position 2*), тому підмет (`Robert`, `sie`, `ich`) одразу переходить на 3-тє місце після дієслова.\n\n## Як рахувати місця в реченні\n• **1-ше місце — один смисловий блок**, навіть якщо в ньому два-три слова: `Am Nachmittag`, `Um neun Uhr`, `Am Wochenende`\n• **2-ге місце — дієвідмінюване дієслово**: `macht`, `steht`, `ruft`\n• **3-тє місце — підмет**: `Robert`, `Fatima`, `sie`\n• **Кінець фрази — відокремлюваний префікс**, якщо він є: `auf`, `an`, `ein`",
-      "cards": [
-        {
-          "title": "Підмет на 1-му місці",
-          "badge": "Прямий порядок",
-          "lines": [
-            "Robert **macht** am Nachmittag Sport.\nРоберт займається спортом у другій половині дня.",
-            "Fatima **steht** am Morgen früh **auf**.\nФатіма встає рано вранці.",
-            "Sie **ruft** dann ihre Eltern **an**.\nПотім вона телефонує своїм батькам."
+      "title": "Дієслово на 2-му місці (Position 2), коли на початку час",
+      "body": "Щоб розповідь про день не звучала одноманітно (`Ich … Ich … Ich …`), на 1-ше місце часто ставлять час (`Am Nachmittag`, `Um neun Uhr`, `Dann`). Дієслово все одно залишається строго на **2-му місці** (*Position 2*), а підмет іде одразу після нього на 3-тє місце.",
+      "table": {
+        "caption": "Позиції в реченні (прямий порядок і з часом на початку)",
+        "headers": [
+          "1-ше місце",
+          "2-ге (Дієслово)",
+          "3-тє (Хто / решта)",
+          "Кінець"
+        ],
+        "rows": [
+          [
+            "Robert",
+            "**macht**",
+            "am Nachmittag Sport.",
+            "—"
+          ],
+          [
+            "Am Nachmittag",
+            "**macht**",
+            "Robert Sport.",
+            "—"
+          ],
+          [
+            "Fatima",
+            "**steht**",
+            "am Morgen früh",
+            "**auf**."
+          ],
+          [
+            "Am Morgen",
+            "**steht**",
+            "Fatima früh",
+            "**auf**."
+          ],
+          [
+            "Dann",
+            "**ruft**",
+            "sie ihre Eltern",
+            "**an**."
           ]
-        },
-        {
-          "title": "Час на 1-му місці",
-          "badge": "Інверсія",
-          "lines": [
-            "Am Nachmittag **macht** Robert Sport.\nУ другій половині дня Роберт займається спортом.",
-            "Am Morgen **steht** Fatima früh **auf**.\nУранці Фатіма встає рано.",
-            "Dann **ruft** sie ihre Eltern **an**.\nПотім вона телефонує своїм батькам."
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Сполучники und і aber не займають місця",
         "text": "Після `und` (і) та `aber` (але) відлік місць починається заново: *Um neun Uhr hat Fatima Deutschkurs, **und** am Nachmittag **macht** sie Hausaufgaben.* Тут `am Nachmittag` — знову 1-ше місце, а `macht` — 2-ге."
@@ -709,8 +745,8 @@
         "text": "Найчастіше запитують `Wann ist … geöffnet?` або `Von wann bis wann ist … geöffnet?` (*Wann ist das Geschäft am Samstag geöffnet? — Von 8.30 bis 13 Uhr.* — Коли магазин відчинений у суботу? — З 8:30 до 13-ї години.)"
       },
       "swissNote": {
-        "title": "Швейцарські вивіски, ss і лапки «...»",
-        "text": "• У Швейцарії `schliessen` і `geschlossen` завжди пишуться з `ss` замість `ß`.\n• У швейцарських текстах і оголошеннях ставлять лапки-«ялинки» `«...»` (наприклад, *«Wann hast du denn mal Zeit, Vera?»*), телефонні коди на кшталт `044` (Цюрих) і домени `.ch`.\n• Багато кабінетів і фірм зачиняються на обідню перерву (*Mo–Do 8.30–12.00 und 14.30–16.30 Uhr*)."
+        "title": "Швейцарські вивіски і лапки «...»",
+        "text": "• У швейцарських текстах і оголошеннях ставлять лапки-«ялинки» `«...»` (наприклад, *«Wann hast du denn mal Zeit, Vera?»*), телефонні коди на кшталт `044` (Цюрих) і домени `.ch`.\n• Багато кабінетів і фірм зачиняються на обідню перерву (*Mo–Do 8.30–12.00 und 14.30–16.30 Uhr*)."
       },
       "examples": [
         {
@@ -763,8 +799,8 @@
         "text": "• **bringen** (відводити, звичайне дієслово): *Um 7.15 Uhr bringt Vera die Kinder in die Kita.* (О 7:15 Вера відводить дітей до ясел.)\n• **ab·holen** (забирати, відокремлюване дієслово): *Um 17 Uhr holt sie die Kinder von der Kita ab.* (О 17-й годині вона забирає дітей із ясел.)"
       },
       "swissNote": {
-        "title": "Kita, Kinderkrippe та Primarschule",
-        "text": "`Kita` — скорочення від `Kindertagesstätte`, на вивісках і в оголошеннях часто пишуть і `Kinderkrippe`. Початкову школу у Швейцарії називають `die Primarschule` (у Німеччині — `Grundschule`)."
+        "title": "Kita, Kinderkrippe і Primarschule",
+        "text": "`Kita` — скорочення від `Kindertagesstätte`, на вивісках і в оголошеннях часто пишуть і `Kinderkrippe`. Початкову школу у Швейцарії називають `die Primarschule`."
       },
       "examples": [
         {
@@ -825,11 +861,40 @@
       "id": "ins-05-6a",
       "variant": "tip",
       "badge": "Підсумок · Чек-лист",
-      "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка звірка п'яти місць, де найчастіше плутаються в темі розпорядку дня та часу.\n\n## На що звернути увагу\n• **Префікс відокремлюється й іде в кінець**\n  *Lara steht um sieben auf* (не *Lara aufsteht*) · *Wann fängt der Kurs an?*\n• **halb називає наступну годину**\n  `08.30` — це `halb neun` (у побуті) або `acht Uhr dreissig` (офіційно), але не `halb acht`\n• **Прийменники часу та виняток in der Nacht**\n  `am Montag`, `am Abend`, `um 8 Uhr`, `von neun bis fünf`, але завжди `in der Nacht`\n• **Дієслово лишається на 2-му місці при інверсії**\n  *Am Nachmittag macht Robert Sport* (не *Am Nachmittag Robert macht Sport*)\n• **Зміна голосного та -e- у дієслів**\n  `du isst / er isst`, `du siehst fern`, `es fängt an`, `sie schläft`, `er arbeitet`",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка звірка п’яти місць, де найчастіше плутаються в темі розпорядку дня і часу.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "Lara aufsteht um sieben",
+            "**Lara steht um sieben auf.**\n*Префікс відокремлюється і йде в самий кінець*"
+          ],
+          [
+            "08.30 = halb acht",
+            "**halb neun** (у побуті) або **acht Uhr dreissig** (офіційно)\n*`halb` завжди називає наступну годину*"
+          ],
+          [
+            "am Nacht / in Montag",
+            "**in der Nacht** (виняток!), **am Montag**, **um 8 Uhr**, **von neun bis fünf**"
+          ],
+          [
+            "Am Nachmittag Robert macht Sport",
+            "**Am Nachmittag macht Robert Sport.**\n*Якщо час на 1-му місці, дієслово все одно 2-ге*"
+          ],
+          [
+            "du essst / er seht fern / sie schlaft",
+            "**du isst / er sieht fern / sie schläft / er arbeitet**\n*Зміна голосної в `du / er / sie` та `-e-` після `-t / -d`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "`ss` замість `ß` (`Fussball`, `dreissig`, `schliessen`, `geschlossen`, `Grossmutter`, `heisse`) · `das Nachtessen` (вечеря) · `die Kita`, `die Spielgruppe`, `der Mittagstisch`, `die Tageseltern` · `RAV`, `Sprachberatung`, `Fr. 85.–` · лапки `«...»` і канали `SRF1 / SRF2`."
+        "text": "`das Nachtessen` (вечеря) · `das Morgenessen` (сніданок) · `die Kita`, `die Spielgruppe`, `der Mittagstisch`, `die Tageseltern` · `RAV`, `Sprachberatung`, `Fr. 85.–` · лапки `«...»` і канали `SRF1 / SRF2`."
       },
       "examples": [
         {
@@ -844,7 +909,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 головних конструкцій Лекції 5",
+    "title": "10 головних фраз уроку",
     "intro": "Опорні фрази про час, розпорядок дня, години роботи та зустрічі.",
     "items": [
       {
@@ -1237,18 +1302,17 @@
     {
       "id": "l05-s2-03",
       "stepId": "step-2",
-      "topic": "Урок 2 · Офіційний час CH",
+      "topic": "Урок 2 · Офіційний час",
       "type": "choice",
-      "promptRu": "Як правильно записати офіційний час «16.30 Uhr» за швейцарським стандартом?",
+      "promptRu": "Як правильно назвати час «16.30 Uhr» в офіційному форматі (розклад, радіо)?",
       "options": [
-        "sechzehn Uhr dreißig",
+        "sechzehn Uhr halb",
         "sechzehn Uhr dreissig",
         "vier Uhr dreissig",
         "halb sechzehn"
       ],
       "correctIndex": 1,
-      "explanationRu": "В офіційному форматі називають 24-годинний час (`sechzehn Uhr`), а `dreissig` у Швейцарії завжди пишеться з `ss` замість `ß`.",
-      "allowEszettInDistractors": true
+      "explanationRu": "В офіційному форматі використовують 24-годинну шкалу (години + `Uhr` + хвилини, без `halb`): **sechzehn Uhr dreissig**."
     },
     {
       "id": "l05-s2-04",
@@ -1475,18 +1539,17 @@
     {
       "id": "l05-s5-02",
       "stepId": "step-5",
-      "topic": "Урок 5 · Орфографія CH",
+      "topic": "Урок 5 · Вивіски: дія і стан",
       "type": "choice",
-      "promptRu": "Яке речення написане повністю за швейцарським стандартом?",
+      "promptRu": "Яке речення граматично правильно описує години роботи?",
       "options": [
-        "Am Dienstag spiele ich Fußball, und das Geschäft schließt um 18 Uhr.",
-        "Am Dienstag spiele ich Fussball, und das Geschäft schliesst um 18 Uhr.",
-        "Am Dienstag spiele ich Fussball, und das Geschäft schließt um 18 Uhr.",
-        "Am Dienstag spiele ich Fußball, und das Geschäft schliesst um 18 Uhr."
+        "Die Praxis ist um 16.30 Uhr schliesst.",
+        "Die Praxis schliesst um 16.30 Uhr, und am Sonntag ist sie geschlossen.",
+        "Die Praxis geöffnet um 8 Uhr.",
+        "Die Praxis ist um 8 Uhr öffnet."
       ],
       "correctIndex": 1,
-      "explanationRu": "У Швейцарії літери `ß` немає — обидва слова пишуться через `ss`: **Fussball** і **schliesst**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "Дієслова `öffnen / schliessen` працюють без `ist` (*schliesst um 16.30 Uhr*), а прикметники `geöffnet / geschlossen` — з дієсловом `ist` (*ist geschlossen*)."
     },
     {
       "id": "l05-s5-03",
@@ -2582,18 +2645,17 @@
       "id": "l05-p-44",
       "stepId": "step-5",
       "practiceTopicId": "pt-05-e",
-      "topic": "E · Орфографія CH",
+      "topic": "E · Вивіски і години прийому",
       "type": "choice",
-      "promptRu": "Як у Швейцарії правильно пишеться дієслово «зачиняти / зачинятися»?",
+      "promptRu": "Як на вивісці лікарського кабінету (die Praxis) називаються години прийому?",
       "options": [
-        "schließen",
-        "schliessen",
-        "schliesen",
-        "schlißen"
+        "Bürozeiten",
+        "Sprechstunden",
+        "Hausaufgaben",
+        "Tageseltern"
       ],
       "correctIndex": 1,
-      "explanationRu": "У Швейцарії замість `ß` завжди пишуть `ss`: **schliessen** (*Die Praxis schliesst um 16.30 Uhr.*).",
-      "allowEszettInDistractors": true
+      "explanationRu": "Години прийому у лікарському кабінеті називаються **Sprechstunden** (а в офісів — `Bürozeiten`, у магазинів — `Öffnungszeiten`)."
     },
     {
       "id": "l05-p-45",
@@ -3846,6 +3908,105 @@
       "translationRu": "тест на визначення рівня мови",
       "exampleDe": "Er geht zur EB St. Gallen und macht einen Einstufungstest.",
       "exampleRu": "Він іде до центру навчання Санкт-Галлена і складає тест на рівень."
+    },
+    {
+      "id": "l05-fruehstueck",
+      "section": "A",
+      "article": "das",
+      "word": "Frühstück",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "сніданок",
+      "exampleDe": "Am Morgen mache ich Frühstück.",
+      "exampleRu": "Вранці я готую сніданок."
+    },
+    {
+      "id": "l05-morgenessen",
+      "section": "A",
+      "article": "das",
+      "word": "Morgenessen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "сніданок",
+      "isSwiss": true,
+      "exampleDe": "Wir essen zusammen das Morgenessen.",
+      "exampleRu": "Ми снідаємо разом."
+    },
+    {
+      "id": "l05-buerozeiten",
+      "section": "E",
+      "article": "die (Pl.)",
+      "word": "Bürozeiten",
+      "wordNote": "Pl.",
+      "partOfSpeech": "noun",
+      "translationRu": "робочі години офісу",
+      "exampleDe": "Unsere Bürozeiten sind von 8 bis 17 Uhr.",
+      "exampleRu": "Робочі години нашого офісу — з 8 до 17."
+    },
+    {
+      "id": "l05-terminvereinbarung",
+      "section": "E",
+      "article": "die",
+      "word": "Terminvereinbarung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "запис на прийом",
+      "exampleDe": "Terminvereinbarung unter 044 303 88 44.",
+      "exampleRu": "Запис на прийом за номером 044 303 88 44."
+    },
+    {
+      "id": "l05-feiertag",
+      "section": "E",
+      "article": "der",
+      "word": "Feiertag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "святковий день",
+      "exampleDe": "An gesetzlichen Feiertagen geschlossen.",
+      "exampleRu": "У державні свята зачинено."
+    },
+    {
+      "id": "l05-arzt",
+      "section": "E",
+      "article": "der",
+      "word": "Arzt",
+      "wordNote": "¨-e / die Ärztin",
+      "partOfSpeech": "noun",
+      "translationRu": "лікар",
+      "exampleDe": "Ich gehe heute um 11 Uhr zum Arzt.",
+      "exampleRu": "Сьогодні об 11-й я йду до лікаря."
+    },
+    {
+      "id": "l05-konsulat",
+      "section": "E",
+      "article": "das",
+      "word": "Konsulat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "консульство",
+      "exampleDe": "Ich gehe morgen um 14.30 Uhr zum Konsulat.",
+      "exampleRu": "Завтра о 14:30 я йду до консульства."
+    },
+    {
+      "id": "l05-sprachschule",
+      "section": "E",
+      "article": "die",
+      "word": "Sprachschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "мовна школа",
+      "exampleDe": "Am Freitag um 9 Uhr gehe ich zur Sprachschule.",
+      "exampleRu": "У п’ятницю о 9-й я йду до мовної школи."
+    },
+    {
+      "id": "l05-fertig",
+      "section": "E",
+      "article": null,
+      "word": "fertig",
+      "partOfSpeech": "adj",
+      "translationRu": "готовий; зовсім без сил (total fertig)",
+      "exampleDe": "Tut mir leid, ich bin total fertig.",
+      "exampleRu": "Вибач, я зовсім без сил."
     }
   ]
 }

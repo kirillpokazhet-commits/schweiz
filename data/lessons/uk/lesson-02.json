@@ -6,29 +6,49 @@
       "variant": "rule",
       "badge": "Як справи",
       "title": "Як запитати «Як справи?» і відповісти",
-      "body": "У німецькій дослівно питають «як тобі / Вам ідеться», тому замість `du` і `Sie` тут стоять форми `dir` (тобі) та `Ihnen` (Вам). Коротке `Wie geht's?` (скорочення від `Wie geht es?`) підходить в обох ситуаціях, а зустрічне питання завжди залежить від звертання.",
+      "body": "У німецькій дослівно питають «як тобі / Вам ідеться», тому замість `du` і `Sie` тут стоять форми `dir` (тобі) та `Ihnen` (Вам). Коротке `Wie geht's?` (скорочення від `Wie geht es?`) підходить в обох ситуаціях, а зустрічне запитання завжди залежить від звертання.",
       "cards": [
         {
-          "title": "Запитати «Як справи?»",
-          "badge": "du vs Sie",
+          "title": "Запитати «Як справи?» (du vs Sie)",
+          "badge": "Діалог",
           "lines": [
-            "На «ти»: **Wie geht es dir?** / **Wie geht's?** → зустрічне питання: **Und dir?**\nЯк твої справи? — А в тебе?",
-            "На «Ви»: **Wie geht es Ihnen?** / **Wie geht's?** → зустрічне питання: **Und Ihnen?**\nЯк Ваші справи? — А у Вас?"
-          ]
-        },
-        {
-          "title": "Відповісти — від «супер» до «не дуже»",
-          "badge": "5 рівнів",
-          "lines": [
-            "**Super!** / **Danke, sehr gut.**\nСупер! / Дякую, дуже добре.",
-            "**Gut, danke.** / **Auch gut, danke.**\nДобре, дякую. / Теж добре, дякую.",
-            "**Es geht.** / **Ach, nicht so gut.**\nНормально (так собі). / Ох, не дуже добре."
+            "На «ти»: **Wie geht es dir?** / **Wie geht's?** → зустрічне запитання: **Und dir?**\nЯк твої справи? — А в тебе?",
+            "На «Ви»: **Wie geht es Ihnen?** / **Wie geht's?** → зустрічне запитання: **Und Ihnen?**\nЯк Ваші справи? — А у Вас?"
           ]
         }
       ],
+      "table": {
+        "caption": "П’ять рівнів відповіді — від «супер» до «не дуже»",
+        "headers": [
+          "Німецькою",
+          "Значення"
+        ],
+        "rows": [
+          [
+            "**Super!**",
+            "Супер!"
+          ],
+          [
+            "**Danke, sehr gut.**",
+            "Дякую, дуже добре."
+          ],
+          [
+            "**Gut, danke.** / **Auch gut, danke.**",
+            "Добре, дякую. / Теж добре, дякую."
+          ],
+          [
+            "**Es geht.**",
+            "Нормально (так собі)."
+          ],
+          [
+            "**Ach, nicht so gut.**",
+            "Ох, не дуже добре."
+          ]
+        ]
+      },
       "tip": {
         "title": "Мелодія і наголос (Satzmelodie und Satzakzent)",
-        "text": "• **Голос іде вгору в питаннях** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **Голос іде вниз у відповідях** — *Sehr **gut**.*, ***Auch** gut.*, *Es **geht**.*\n• **Наголос** — у першому питанні виділяй дієслово `geht`, а в зустрічному — `dir` або `Ihnen`."
+        "text": "• **Голос іде вгору в запитаннях** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **Голос іде вниз у відповідях** — *Sehr **gut**.*, ***Auch** gut.*, ***Nicht** so gut!*, *Es **geht**.*\n• **Наголос** — у першому запитанні виділяй дієслово `geht`, у зустрічному — `dir` або `Ihnen`, а у відповідях — `gut`, `Auch` або `Nicht`."
       },
       "examples": [
         {
@@ -37,7 +57,7 @@
         },
         {
           "de": "Guten Morgen, Frau Gantner. Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
-          "ru": "Доброго ранку, пані Гантнер. Як Ваші справи? — Дякую, дуже добре. А у Вас?"
+          "ru": "Добрий ранок, пані Гантнер. Як Ваші справи? — Дякую, дуже добре. А у Вас?"
         },
         {
           "de": "Wie geht's? — Ach, nicht so gut.",
@@ -48,11 +68,11 @@
     {
       "id": "ins-02-1b",
       "variant": "rule",
-      "badge": "Сім'я",
-      "title": "Члени сім'ї та слова лише у множині",
-      "body": "Назви родичів зручно вчити парами за родом (`der` і `die`). Окремо тримай у голові три збірні слова, які не мають однини — вони завжди стоять з артиклем множини (**Plural**) `die`: `die Eltern`, `die Grosseltern`, `die Geschwister`.",
+      "badge": "Сім’я",
+      "title": "Члени сім’ї та слова лише у множині",
+      "body": "Назви родичів зручно вчити парами за родом (`der` і `die`). Окремо запам’ятай три збірні слова, які не мають однини — вони завжди стоять з артиклем множини (**Plural**) `die`: `die Eltern`, `die Grosseltern`, `die Geschwister`.",
       "table": {
-        "caption": "Словник сім'ї",
+        "caption": "Словник сім’ї",
         "headers": [
           "Чоловік (der)",
           "Жінка (die)",
@@ -60,40 +80,40 @@
         ],
         "rows": [
           [
-            "der Vater, ¨-\n*батько*",
-            "die Mutter, ¨-\n*мати*",
+            "der Vater\n*батько*",
+            "die Mutter\n*мати*",
             "**die Eltern**\n*батьки*"
           ],
           [
-            "der Bruder, ¨-\n*брат*",
-            "die Schwester, -n\n*сестра*",
-            "**die Geschwister**\n*брати й сестри*"
+            "der Bruder\n*брат*",
+            "die Schwester\n*сестра*",
+            "**die Geschwister**\n*брати і сестри*"
           ],
           [
-            "der Sohn, ¨-e\n*син*",
-            "die Tochter, ¨-\n*дочка*",
+            "der Sohn\n*син*",
+            "die Tochter\n*донька*",
             "**die Kinder**\n*(das Kind — дитина)*"
           ],
           [
             "der Mann / Ehemann\n*чоловік*",
             "die Frau / Ehefrau\n*дружина*",
-            "—"
+            "**das Ehepaar**\n*подружня пара*"
           ],
           [
-            "der Grossvater, ¨-\n*дідусь*",
-            "die Grossmutter, ¨-\n*бабуся*",
-            "**die Grosseltern**\n*бабуся й дідусь*"
+            "der Grossvater\n*дідусь*",
+            "die Grossmutter\n*бабуся*",
+            "**die Grosseltern**\n*бабуся і дідусь*"
           ],
           [
-            "der Enkel, -\n*онук*",
-            "die Enkelin, -nen\n*онука*",
+            "der Enkel\n*онук*",
+            "die Enkelin\n*онука*",
             "**die Enkel / Enkelkinder**\n*онуки*"
           ]
         ]
       },
       "swissNote": {
-        "title": "Бабуся й дідусь у Швейцарії",
-        "text": "• У Швейцарії `Grossmutter`, `Grossvater`, `Grosseltern` завжди пишуться через `ss`, без `ß`.\n• У швейцарському стандарті кажуть **Grossmutter** і **Grossvater**, а в розмовному цюрихському діалекті — **Grosi** і **Grosspapi** *(у Німеччині та Австрії частіше Oma і Opa)*."
+        "title": "Бабуся і дідусь у Швейцарії",
+        "text": "У швейцарському стандарті кажуть **Grossmutter** і **Grossvater**, а в розмовному цюрихському діалекті — **Grosi** і **Grosspapi**."
       },
       "examples": [
         {
@@ -101,8 +121,8 @@
           "ru": "Це батьки Тіма: мама й тато."
         },
         {
-          "de": "Ich habe zwei Geschwister: einen Bruder und eine Schwester.",
-          "ru": "У мене є брат і сестра (двоє братів і сестер)."
+          "de": "Das sind meine Geschwister: mein Bruder und meine Schwester.",
+          "ru": "Це мої брат і сестра."
         },
         {
           "de": "Walter ist der Grossvater von Lili.",
@@ -115,25 +135,36 @@
       "variant": "rule",
       "badge": "Належність · von і -s",
       "title": "Як сказати «брат Тіма» або «вчитель Лари»",
-      "body": "У німецькій є два рівноправні способи назвати, чий це родич або знайомий. У живому мовленні частіше вживають прийменник `von`, а з короткими іменами — закінчення `-s`.",
-      "cards": [
-        {
-          "title": "Спосіб 1: через прийменник von",
-          "badge": "універсальний",
-          "lines": [
-            "Спочатку називаєш родича з артиклем `der / die / das`, потім `von` + ім'я:\n**der Bruder von Tim** — брат Тіма\n**die Mutter von Lara** — мама Лари",
-            "Працює з будь-якими людьми, не лише із сім'єю:\n**der Deutschlehrer von Lara** — вчитель німецької Лари"
+      "body": "У німецькій є два рівноправні способи назвати, чий це родич чи знайомий: через прийменник `von` (універсальний) або із закінченням `-s` прямо до імені (коротше, без апострофа).",
+      "table": {
+        "caption": "Два способи сказати «чий»",
+        "headers": [
+          "Через von (з артиклем)",
+          "Через -s (без артикля)"
+        ],
+        "rows": [
+          [
+            "**der Bruder von Tim**\n*брат Тіма*",
+            "**Tims Bruder**\n*брат Тіма*"
+          ],
+          [
+            "**der Vater von Lara**\n*батько Лари*",
+            "**Laras Vater**\n*батько Лари*"
+          ],
+          [
+            "**die Enkelin von Walter**\n*онука Вальтера*",
+            "**Walters Enkelin**\n*онука Вальтера*"
+          ],
+          [
+            "**der Deutschlehrer von Lara**\n*учитель німецької Лари*",
+            "**Laras Deutschlehrer**\n*учитель німецької Лари*"
           ]
-        },
-        {
-          "title": "Спосіб 2: закінчення -s до імені",
-          "badge": "коротший",
-          "lines": [
-            "До імені додаєш `-s` (без апострофа) і ставиш його перед словом без артикля:\n**Tims Bruder** (брат Тіма) · **Laras Vater** (батько Лари) · **Walters Enkelin** (онука Вальтера)",
-            "Якщо ім'я вже закінчується на `-s`, `-z` або `-x` (наприклад, `Lukas`, `Tobias`), простіше взяти варіант із `von`: **der Bruder von Lukas** (на письмі ставлять апостроф: *Lukas' Bruder*)."
-          ]
-        }
-      ],
+        ]
+      },
+      "tip": {
+        "title": "Якщо ім’я закінчується на -s, -z або -x",
+        "text": "З іменами на кшталт `Lukas` чи `Tobias` зручніше використовувати варіант із `von`: **der Bruder von Lukas** (на письмі інколи ставлять апостроф: *Lukas' Bruder*)."
+      },
       "examples": [
         {
           "de": "Lili ist Walters Enkelin.",
@@ -154,7 +185,7 @@
       "variant": "rule",
       "badge": "mein, dein, Ihr",
       "title": "Присвійні артиклі: mein / meine, dein / deine, Ihr / Ihre",
-      "body": "Присвійні артиклі (*Possessivartikel* — «мій, твій, Ваш») стоять перед іменником замість `der / die / das`. Головне правило: закінчення `-e` залежить від роду **того, про кого ти говориш**, а не від статі мовця. І чоловік, і жінка однаково скажуть `mein Vater` і `meine Mutter`.\n\n## Просте правило двох форм\n• **Чоловічий (der) і середній (das) рід** → коротка форма без `-e` (`mein`, `dein`, `Ihr`)\n• **Жіночий рід (die) і множина (Plural)** → додаємо `-e` (`meine`, `deine`, `Ihre`)",
+      "body": "Присвійні артиклі (*Possessivartikel* — «мій, твій, Ваш») стоять перед іменником замість `der / die / das`. Закінчення `-e` залежить лише від роду **того, про кого ти говориш**, а не від статі мовця: і чоловік, і жінка однаково скажуть `mein Vater` і `meine Mutter`.",
       "table": {
         "caption": "Форми mein, dein, Ihr",
         "headers": [
@@ -166,23 +197,23 @@
           [
             "ich\n*мій*",
             "**mein** Bruder / **mein** Kind\n*мій брат / моя дитина*",
-            "**meine** Tochter / **meine** Kinder\n*моя дочка / мої діти*"
+            "**meine** Tochter / **meine** Kinder\n*моя донька / мої діти*"
           ],
           [
             "du\n*твій*",
             "**dein** Bruder / **dein** Kind\n*твій брат / твоя дитина*",
-            "**deine** Tochter / **deine** Kinder\n*твоя дочка / твої діти*"
+            "**deine** Tochter / **deine** Kinder\n*твоя донька / твої діти*"
           ],
           [
             "Sie\n*Ваш*",
             "**Ihr** Bruder / **Ihr** Kind\n*Ваш брат / Ваша дитина*",
-            "**Ihre** Tochter / **Ihre** Kinder\n*Ваша дочка / Ваші діти*"
+            "**Ihre** Tochter / **Ihre** Kinder\n*Ваша донька / Ваші діти*"
           ]
         ]
       },
       "tip": {
-        "title": "Чому Ihr пишеться з великої літери",
-        "text": "Ввічливе **Ihr / Ihre** («Ваш / Ваша / Ваші») завжди пишеться з великої літери навіть усередині речення — так воно не плутається з `ihr` («ви», друзі) та `ihr` («її»)."
+        "title": "Чому Ihr пишеться з великої",
+        "text": "Ввічливе **Ihr / Ihre** («Ваш / Ваша / Ваші») завжди пишеться з великої літери навіть у середині речення — так воно не плутається з `ihr` («ви», друзі) та `ihr` («її»)."
       },
       "examples": [
         {
@@ -191,7 +222,7 @@
         },
         {
           "de": "Wer ist das? Ihre Tochter? — Nein, das ist meine Enkelin Lili.",
-          "ru": "Хто це? Ваша дочка? — Ні, це моя онука Лілі."
+          "ru": "Хто це? Ваша донька? — Ні, це моя онука Лілі."
         }
       ]
     },
@@ -200,14 +231,28 @@
       "variant": "rule",
       "badge": "Das ist · Das sind",
       "title": "Представляємо людей: Das ist vs Das sind і пастка Name",
-      "body": "Коли показуєш людину на фото або знайомиш когось наживо, зв'язка залежить лише від числа — одна людина чи кілька.\n\n## Вибір зв'язки\n• **Одна людина (будь-якого роду)** — `Das ist …` (*Das ist mein Vater. · Das ist meine Frau. · Das ist mein Kind.*)\n• **Двоє і більше** — `Das sind …` (*Das sind meine Eltern. · Das sind Tim und Lara.*)",
+      "body": "Коли показуєш людину на фото чи знайомиш когось наживо, зв’язка залежить лише від числа — одна людина чи кілька.",
       "cards": [
+        {
+          "title": "Одна людина → Das ist",
+          "badge": "Singular",
+          "lines": [
+            "**Das ist** mein Vater. / **Das ist** meine Frau. / **Das ist** mein Kind.\nЦе мій батько. / Це моя дружина. / Це моя дитина."
+          ]
+        },
+        {
+          "title": "Двоє і більше → Das sind",
+          "badge": "Plural",
+          "lines": [
+            "**Das sind** meine Eltern. / **Das sind** Tim und Lara.\nЦе мої батьки. / Це Тім і Лара."
+          ]
+        },
         {
           "title": "Часта пастка: Name, Vorname і Familie",
           "badge": "перевір рід",
           "lines": [
-            "`der Name` і `der Vorname` чоловічого роду → без `-e`: **mein Name**, **mein Vorname** *(не meine Vorname)*\n*Mein Vorname ist Ines.* (Моє ім'я — Інес.)",
-            "`die Familie` жіночого роду → з `-e`: **meine Familie**\n*Das ist meine Familie.* (Це моя сім'я.)"
+            "`der Name` і `der Vorname` чоловічого роду → без `-e`: **mein Name**, **mein Vorname** *(не meine Vorname)*\n*Mein Vorname ist Ines.* (Моє ім’я — Інес.)",
+            "`die Familie` жіночого роду → з `-e`: **meine Familie**\n*Das ist meine Familie.* (Це моя сім’я.)"
           ]
         }
       ],
@@ -218,11 +263,11 @@
       "examples": [
         {
           "de": "Entschuldigung, mein Name ist nicht Ammann, ich heisse Marti.",
-          "ru": "Вибачте, моє прізвище не Амманн, мене звати Марті."
+          "ru": "Перепрошую, моє прізвище не Амманн, мене звати Марті."
         },
         {
           "de": "Das ist meine Familie. Das sind meine Eltern und das ist mein Bruder.",
-          "ru": "Це моя сім'я. Це мої батьки, а це мій брат."
+          "ru": "Це моя сім’я. Це мої батьки, а це мій брат."
         }
       ]
     },
@@ -230,31 +275,31 @@
       "id": "ins-02-2c",
       "variant": "tip",
       "badge": "Діалог про фото",
-      "title": "Як розпитати про сім'ю і перемкнути mein ↔ dein / Ihr",
-      "body": "У діалозі про сімейні фото артикль увесь час міняється місцями: співрозмовник питає про **твоїх / Ваших** близьких (`dein / Ihr`), а ти відповідаєш про **своїх** (`mein`). Після представлення людини переходь до розповіді про неї через `er` (він) або `sie` (вона).",
+      "title": "Як розпитати про сім’ю і перемкнути mein ↔ dein / Ihr",
+      "body": "У діалозі про сімейні фото артикль постійно змінюється: співрозмовник питає про **твоїх / Ваших** близьких (`dein / Ihr`), а ти відповідаєш про **своїх** (`mein`). Після представлення переходь до розповіді через `er` (він) або `sie` (вона).",
       "cards": [
         {
-          "title": "Питання про фото й короткі реакції",
+          "title": "Запитання про фото і короткі реакції",
           "badge": "oder? / genau",
           "lines": [
             "Wer ist das? **Dein** Bruder? — Nein, das ist **mein** Vater.\nХто це? Твій брат? — Ні, це мій батько.",
             "Maria ist **deine** Ehefrau? — **Nein, falsch.**\nМарія — твоя дружина? — Ні, неправильно.",
-            "Maria ist **deine** Schwester, **oder**? — **Ja, genau.**\nМарія — твоя сестра, правда? — Так, точно."
+            "Maria ist **deine** Schwester, **oder**? — **Ja, genau.**\nМарія — твоя сестра, так? — Так, точно."
           ]
         },
         {
-          "title": "Як продовжити розповідь про родича",
-          "badge": "шаблон",
+          "title": "Коротка розповідь про родичів",
+          "badge": "Приклад",
           "lines": [
-            "*Das ist mein Bruder. **Er** kommt aus … · **Er** lebt jetzt in …*\nЦе мій брат. Він із … · Він зараз живе в …",
-            "*Das sind meine Grosseltern. **Sie** leben in …*\nЦе мої бабуся й дідусь. Вони живуть у …"
+            "Das ist mein Bruder. **Er** kommt aus Polen und **er** lebt jetzt in Bern.\nЦе мій брат. Він з Польщі і зараз живе в Берні.",
+            "Das sind meine Grosseltern. **Sie** leben in Luzern.\nЦе мої бабуся й дідусь. Вони живуть у Люцерні."
           ]
         }
       ],
       "examples": [
         {
           "de": "Das sind meine Geschwister: mein Bruder Emre und meine Schwester Ahu.",
-          "ru": "Це мої брат і сестра: мій брат Емре і моя сестра Аху."
+          "ru": "Це мої брат і сестра: мій брат Емре та моя сестра Аху."
         },
         {
           "de": "Und wer ist das? Auch Ihre Schwester? — Nein, das ist meine Frau.",
@@ -267,31 +312,47 @@
       "variant": "rule",
       "badge": "Займенники · усі 6 осіб",
       "title": "Особові займенники: er, sie, wir, ihr, sie / Sie",
-      "body": "Щоб розповідати не лише про себе, а й про сім'ю, друзів чи колег, потрібні всі особові займенники (*Personalpronomen*). Зверни увагу, що в німецькій два різні «ви»: `ihr` (до групи друзів, одногрупників або дітей) і `Sie` (ввічливо до однієї людини або групи незнайомих).",
-      "cards": [
-        {
-          "title": "Однина (одна людина)",
-          "badge": "Singular",
-          "lines": [
-            "**ich** (я) · **du** (ти)",
-            "**er** (він) — *Tim → **Er** kommt aus Kanada.* (Він із Канади.)",
-            "**sie** (вона) — *Lara → **Sie** kommt aus Polen.* (Вона з Польщі.)"
+      "body": "Щоб розповідати не лише про себе, а й про сім’ю, друзів чи колег, потрібні всі особові займенники (*Personalpronomen*). У німецькій два різних «ви»: `ihr` (група друзів, дітей) і `Sie` (ввічливо до однієї людини або до групи).",
+      "table": {
+        "caption": "Усі особові займенники",
+        "headers": [
+          "Займенник",
+          "Значення і приклад"
+        ],
+        "rows": [
+          [
+            "**ich** / **du**",
+            "я / ти — *Ich bin Lara. Wer bist du?*"
+          ],
+          [
+            "**er**",
+            "він — *Tim → **Er** kommt aus Kanada.* (Він із Канади.)"
+          ],
+          [
+            "**sie** *(Sg.)*",
+            "вона — *Lara → **Sie** kommt aus Polen.* (Вона з Польщі.)"
+          ],
+          [
+            "**wir**",
+            "ми — *Wir kommen aus Bosnien.* (Ми з Боснії.)"
+          ],
+          [
+            "**ihr**",
+            "ви (друзі, діти) — *Wer seid ihr? Woher kommt ihr?*"
+          ],
+          [
+            "**sie** *(Pl.)*",
+            "вони — *Lara und Tim → **Sie** wohnen in Zürich.*"
+          ],
+          [
+            "**Sie**",
+            "Ви (ввічливо, з великої) — *Wo wohnen Sie?* (Де Ви живете?)"
           ]
-        },
-        {
-          "title": "Множина і ввічливе «Ви»",
-          "badge": "Plural + Sie",
-          "lines": [
-            "**wir** (ми) — *Wir kommen aus Bosnien.* (Ми з Боснії.)",
-            "**ihr** (ви — друзі або діти) — *Wer seid ihr? Woher kommt ihr?* (Хто ви? Звідки ви?)",
-            "**sie** (вони) — *Lara und Tim → **Sie** wohnen in Zürich.* (Вони живуть у Цюриху.)",
-            "**Sie** (Ви — ввічливо, завжди з великої літери) — *Wo wohnen Sie?* (Де Ви живете?)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Як розрізняти три слова «sie»",
-        "text": "Дивися на закінчення дієслова та велику літеру:\n• **sie** (вона) → дієслово на `-t` або `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (вони) → дієслово на `-en` або `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (Ви) → завжди з великої літери навіть усередині фрази (*Woher kommen **Sie**?*)"
+        "text": "Дивись на закінчення дієслова і велику літеру:\n• **sie** (вона) → дієслово на `-t` або `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (вони) → дієслово на `-en` або `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (Ви) → завжди з великої навіть у середині фрази (*Woher kommen **Sie**?*)"
       },
       "examples": [
         {
@@ -300,11 +361,11 @@
         },
         {
           "de": "Hallo, wer seid ihr? — Wir sind Merima und Anisa.",
-          "ru": "Привіт, хто ви? — Ми Меріма й Аніса."
+          "ru": "Привіт, хто ви? — Ми Меріма та Аніса."
         },
         {
           "de": "Das ist meine Familie. Sie ist international.",
-          "ru": "Це моя сім'я. Вона інтернаціональна (die Familie жіночого роду, тому sie ist)."
+          "ru": "Це моя сім’я. Вона інтернаціональна (die Familie жіночого роду, тому sie ist)."
         }
       ]
     },
@@ -312,7 +373,7 @@
       "id": "ins-02-3b",
       "variant": "rule",
       "badge": "Відмінювання · leben, heissen, sprechen",
-      "title": "Звичайні дієслова і дві особливості: heissen та sprechen",
+      "title": "Звичайні дієслова і дві особливості: heissen і sprechen",
       "body": "Звичайні дієслова (`leben`, `wohnen`, `lernen`, `kommen`) в усіх шести особах змінюються за однією схемою: беремо основу без `-en` і додаємо `-e, -st, -t, -en, -t, -en`. У `heissen` і `sprechen` є по одній зрозумілій відмінності.",
       "table": {
         "caption": "Відмінювання leben, heissen, sprechen (Präsens)",
@@ -362,13 +423,13 @@
         ]
       },
       "tip": {
-        "title": "На що звертати увагу в цих дієсловах",
-        "text": "• **heissen**: основа вже закінчується на `ss`, тому в `du` додається лише `-t` (**du heisst**, а не *heissst*).\n• **sprechen**: зміна голосного `e → i` працює **лише** в `du` та `er/sie` (`du sprichst`, `er spricht`), а в `ihr` повертається `e` — **ihr sprecht**.\n• **leben vs wohnen**: `leben` — жити в місті або країні загалом (*Er lebt in der Schweiz*), `wohnen` — проживати за адресою або в місті (*Sie wohnen in Rapperswil*)."
+        "title": "Три деталі і прийменник in",
+        "text": "• **heissen**: основа вже закінчується на `ss`, тому для `du` додається лише `-t` (**du heisst**, а не *heissst*).\n• **sprechen**: зміна `e → i` працює лише в `du` і `er/sie` (`du sprichst`, `er spricht`), а в `ihr` повертається `e` — **ihr sprecht**.\n• **leben / wohnen + in**: міста і більшість країн без артикля (*in Bern*, *in Polen*), а Швейцарія — завжди з артиклем (*in der Schweiz*)."
       },
       "examples": [
         {
           "de": "Das ist Marie. Sie kommt aus Frankreich und wohnt in Rapperswil.",
-          "ru": "Це Марі. Вона з Франції і живе в Рапперсвілі."
+          "ru": "Це Марі. Вона з Франції й живе в Рапперсвілі."
         },
         {
           "de": "Ihr sprecht gut Deutsch! — Danke, wir lernen zusammen.",
@@ -381,7 +442,7 @@
       "variant": "rule",
       "badge": "Дієслова sein і haben",
       "title": "Два головні неправильні дієслова: sein і haben",
-      "body": "`sein` (бути) і `haben` (мати) трапляються майже в кожному діалозі про сім'ю та анкету. Їхні форми потрібно вивчити повністю — особливо форму `ihr seid` і випадіння `b` у `haben`.",
+      "body": "`sein` (бути) і `haben` (мати) трапляються майже в кожному діалозі про сім’ю й анкету. Запам’ятай їхні форми цілком — особливо `ihr seid` і випадіння `b` у `du hast / er hat`.",
       "table": {
         "caption": "Повне відмінювання sein і haben",
         "headers": [
@@ -424,7 +485,7 @@
       },
       "tip": {
         "title": "«У мене немає дітей» — через keine",
-        "text": "У німецькій не кажуть *Ich habe nicht Kinder*. Перед іменником без артикля ставлять заперечне слово **keine**: *Ich habe **keine** Kinder.* (У мене немає дітей.) Докладно розберемо `kein / keine` в наступній лекції."
+        "text": "У німецькій не кажуть *Ich habe nicht Kinder*. Перед іменником без артикля ставлять заперечне слово **keine**: *Ich habe **keine** Kinder.* (У мене немає дітей.) Детально розберемо `kein / keine` у наступній лекції."
       },
       "examples": [
         {
@@ -442,7 +503,7 @@
       "variant": "rule",
       "badge": "Числа 0–20",
       "title": "Лічба від 0 до 20, вік і номер телефону",
-      "body": "Числа від 0 до 12 потрібно запам'ятати окремо, а з 13 до 19 до цифри просто додається `-zehn` (десять). У 16 і 17 основа трохи скорочується, щоб слово було простіше вимовити.",
+      "body": "Числа від 0 до 12 потрібно запам’ятати окремо, а з 13 до 19 до цифри додається `-zehn` (десять). У 16 і 17 основа трохи скорочується, щоб слово було легше вимовити.",
       "table": {
         "caption": "Числа від 0 до 20",
         "headers": [
@@ -478,14 +539,14 @@
           "badge": "Діалог",
           "lines": [
             "**Wie alt sind Sie / bist du?** — Ich bin zwanzig (Jahre alt).\nСкільки Вам / тобі років? — Мені двадцять (років).",
-            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\nСкільки років Вашим дітям? — Моїй дочці вісім, а синові п'ять.",
+            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\nСкільки років Вашим дітям? — Моїй доньці вісім, а синові п’ять.",
             "**Wie ist Ihre Telefonnummer?** — 061 211 01 89.\nЯкий у Вас номер телефону? (номери диктують по цифрах або парами: *15 11 08 — fünfzehn, elf, null, acht*)."
           ]
         }
       ],
       "tip": {
         "title": "eins vs ein",
-        "text": "Саме число 1 під час лічби або в номері звучить **eins** (*eins, zwei, drei*). Перед іменником `s` відпадає: *ein Kind* (одна дитина), *eine Tochter* (одна дочка), *einen Sohn* (одного сина)."
+        "text": "Само число 1 при лічбі або в номері звучить **eins** (*eins, zwei, drei*). Перед іменником `s` відпадає: *ein Kind* (одна дитина), *eine Tochter* (одна донька), *ein Jahr* (один рік)."
       },
       "examples": [
         {
@@ -493,70 +554,70 @@
           "ru": "Ларі двадцять років."
         },
         {
-          "de": "Meine Schwester Lena ist zwanzig, mein Bruder Luca ist dreizehn.",
-          "ru": "Моїй сестрі Лені двадцять, моєму братові Луці тринадцять."
+          "de": "Mein Bruder Luca ist dreizehn und meine Tochter ist acht.",
+          "ru": "Моєму братові Луці тринадцять, а моїй доньці вісім."
         }
       ]
     },
     {
       "id": "ins-02-4b",
       "variant": "rule",
-      "badge": "Питання «так / ні»",
-      "title": "Порядок слів у питаннях без W-слова (Ja/Nein-Fragen)",
-      "body": "У німецькій є два типи питань. Якщо в питанні немає питального слова (`Wer`, `Wo`, `Wie`), то **дієслово виходить на 1-ше місце**, а підмет (`du`, `Sie`, `ihr`) стає одразу за ним. На такі питання відповідають `Ja` або `Nein`.",
+      "badge": "Запитання анкети",
+      "title": "Інтерв’ю: W-запитання і запитання «так / ні»",
+      "body": "В анкетному інтерв’ю чергуються два типи запитань: із питальним словом (`Wo`, `Wie` — дієслово на 2-му місці) та запитання «так / ні» (дієслово виходить на 1-ше місце).",
       "table": {
-        "caption": "Порівняння W-питання і питання «так / ні»",
+        "caption": "Порядок слів у запитаннях інтерв’ю",
         "headers": [
-          "Тип питання",
+          "Тип запитання",
           "1-ше місце",
           "2-ге місце",
           "Далі"
         ],
         "rows": [
           [
-            "W-питання",
+            "W-запитання",
             "**Wo**",
             "**wohnen**",
-            "Sie?"
+            "Sie? *(Де Ви живете?)*"
           ],
           [
-            "Питання «так / ні»",
+            "Запитання «так / ні»",
             "**Sind**",
             "Sie",
-            "verheiratet?"
+            "verheiratet? *(Ви у шлюбі?)*"
           ],
           [
-            "Питання «так / ні»",
+            "Запитання «так / ні»",
             "**Haben**",
             "Sie",
-            "Kinder?"
+            "Kinder? *(У Вас є діти?)*"
           ],
           [
-            "Питання «так / ні»",
-            "**Kommst**",
-            "du",
-            "aus Polen?"
+            "Запитання «так / ні»",
+            "**Wohnen**",
+            "Sie",
+            "in Basel? *(Ви живете в Базелі?)*"
           ]
         ]
       },
       "cards": [
         {
-          "title": "Як природно відповісти",
+          "title": "Природні відповіді на інтерв’ю",
           "badge": "Ja / Nein",
           "lines": [
-            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\nВи у шлюбі? — Так, я у шлюбі. / Ні, я не у шлюбі.",
+            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\nВи у шлюбі? — Так, я у шлюбі. / Ні, я не в шлюбі.",
             "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\nУ Вас є діти? — Так, двоє. / Ні, у мене немає дітей."
           ]
         }
       ],
       "tip": {
-        "title": "Інтонація питання «так / ні»",
-        "text": "У питаннях без W-слова голос наприкінці завжди йде **вгору**: *Sind Sie verheiratet? · Haben Sie Kinder?*"
+        "title": "Інтонація запитання «так / ні»",
+        "text": "У запитаннях без W-слова голос наприкінці завжди йде вгору: *Sind Sie verheiratet? · Haben Sie Kinder?*"
       },
       "examples": [
         {
           "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
-          "ru": "Ви у шлюбі? — Ні, я у розлученні."
+          "ru": "Ви у шлюбі? — Ні, я розлучений / розлучена."
         },
         {
           "de": "Haben Sie Kinder? — Ja, ich habe drei Kinder.",
@@ -569,9 +630,9 @@
       "variant": "rule",
       "badge": "Анкета · Personalien",
       "title": "Анкета, місце народження і сімейний стан",
-      "body": "В анкетах на мовному курсі, у банку й на пошті повторюються одні й ті самі поля. Зверни увагу на пару `Familienname = Nachname` (прізвище) і готову фразу для місця народження: `Ich bin in … geboren.` (Я народився / народилася в …).",
+      "body": "В анкетах на мовному курсі, у банку та на пошті повторюються ті самі поля. Запам’ятай пару `Familienname = Nachname` (прізвище) і готову фразу для місця народження: `Ich bin in … geboren.`",
       "table": {
-        "caption": "Поля анкети та сімейний стан (Familienstand)",
+        "caption": "Поля анкети і сімейний стан (Familienstand)",
         "headers": [
           "В анкеті",
           "Переклад і приклад відповіді"
@@ -582,30 +643,34 @@
             "прізвище (*Souza*)"
           ],
           [
-            "**das Heimatland, ¨-er**",
+            "**das Heimatland**",
             "рідна країна (*Spanien, Portugal*)"
           ],
           [
-            "**der Geburtsort, -e**",
+            "**der Geburtsort**",
             "місце народження (*Wo sind Sie geboren? — In Madrid.*)"
           ],
           [
-            "**der Wohnort, -e**",
+            "**der Wohnort**",
             "місце проживання (*Wo wohnen Sie? — In Basel.*)"
           ],
           [
             "**der Familienstand**",
-            "сімейний стан:\n**ledig** (неодружений / незаміжня)\n**verheiratet** (одружений / заміжня)\n**geschieden** (у розлученні)\n**verwitwet** (вдівець / вдова)"
+            "сімейний стан:\n**ledig** (неодружений / незаміжня)\n**verheiratet** (одружений / заміжня)\n**geschieden** (розлучений / розлучена)\n**verwitwet** (вдівець / вдова)"
           ],
           [
             "**das Alter**",
             "вік (*Alter: 8 und 5*)"
+          ],
+          [
+            "**die Muttersprache / Fremdsprache**",
+            "рідна мова / іноземна мова"
           ]
         ]
       },
       "swissNote": {
-        "title": "Адреса вулиці та диктування пошти у Швейцарії",
-        "text": "• У Швейцарії з назвою вулиці зазвичай ставлять прийменник **an**: *Ich wohne an der Kirschgartenstrasse 7* *(у Німеччині частіше in der …strasse)*.\n• Як продиктувати e-mail: `.` = **Punkt**, `@` = **at**, `_` = **Unterstrich** (*Ibrahim_19@gmail.com*)."
+        "title": "Як називають адресу вулиці у Швейцарії",
+        "text": "У Швейцарії з назвою вулиці ставлять прийменник **an**: *Ich wohne **an der** Kirschgartenstrasse 7 in Basel* (4-значний індекс: *4051 Basel*)."
       },
       "examples": [
         {
@@ -621,9 +686,9 @@
     {
       "id": "ins-02-5a",
       "variant": "swiss",
-      "badge": "У Швейцарії · Географія та мови",
-      "title": "Швейцарія на карті: столиця, 4 мови, сусіди та сторони світу",
-      "body": "Щоб сказати, де на карті розташоване місто, річка чи озеро, вживають дієслово `liegen` (лежати, розташовуватися) і сторони світу. А для фрази «у Швейцарії говорять…» вживають безособове `man` із дієсловом у формі `er/sie`: *In der Schweiz spricht man Deutsch.*",
+      "badge": "У Швейцарії · Географія і мови",
+      "title": "Швейцарія на карті: 4 мови, прийменник in і сторони світу",
+      "body": "Щоб сказати, де на карті розташовані місто, річка чи озеро, використовують дієслово `liegen` (лежати, розташовуватися) і прийменник `in`. А для фрази «у Швейцарії говорять…» вживають безособове `man` із дієсловом у формі `er/sie`: *In der Schweiz spricht man Deutsch.*",
       "table": {
         "caption": "Головні факти про Швейцарію",
         "headers": [
@@ -659,13 +724,13 @@
       },
       "cards": [
         {
-          "title": "Сторони світу і прийменник im",
-          "badge": "Norden / Süden",
+          "title": "Прийменник in: міста, країни та сторони світу",
+          "badge": "Präposition in",
           "lines": [
-            "**der Norden** → **im Norden** (на півночі) · **die Nordschweiz** (Північна Швейцарія)",
-            "**der Süden** → **im Süden** (на півдні) · **die Südschweiz** (Південна Швейцарія)",
-            "**der Westen** → **im Westen** (на заході) · **der Osten** → **im Osten** (на сході)",
-            "*Basel **liegt** in der Schweiz. · Lugano **liegt** in der Südschweiz.*\nБазель розташований у Швейцарії. · Лугано розташоване на півдні Швейцарії."
+            "**in** (без артикля) — міста і більшість країн: *in Bern*, *in Zürich*, *in Polen*, *in Italien*",
+            "**in der** — Швейцарія та її частини: *in der Schweiz*, *in der Nordschweiz* (у Північній Швейцарії), *in der Südschweiz* (у Південній Швейцарії)",
+            "**im** (`in dem`) — сторони світу: **im Norden** (на півночі), **im Süden** (на півдні), **im Westen** (на заході), **im Osten** (на сході)",
+            "*Basel **liegt** in der Schweiz. · Lugano **liegt** im Süden.*\nБазель розташований у Швейцарії. · Лугано розташоване на півдні."
           ]
         }
       ],
@@ -680,7 +745,7 @@
         },
         {
           "de": "Schaffhausen liegt in der Nordschweiz. Lugano liegt im Süden.",
-          "ru": "Шаффгаузен розташований на півночі Швейцарії. Лугано розташоване на півдні."
+          "ru": "Шаффхаузен розташований на півночі Швейцарії. Лугано розташоване на півдні."
         }
       ]
     },
@@ -703,17 +768,18 @@
         {
           "title": "Анкета в бібліотеці (Gemeindebibliothek)",
           "badge": "Запис дитини",
-          "subtitle": "За учнівським квитком (Schülerausweis)",
+          "subtitle": "За шкільним посвідченням (Schülerausweis)",
           "lines": [
-            "**das Geburtsdatum** — дата народження · **die Nationalität** — громадянство",
+            "**das Geburtsdatum** — дата народження · **die Nationalität** — громадянство · **das Datum** — дата",
             "**weiblich** (жіноча стать) / **männlich** (чоловіча стать) · **die Unterschrift** — підпис",
+            "**erlauben** (дозволяти): *Ich erlaube meiner Tochter / meinem Sohn …* — Я дозволяю доньці / синові …",
             "**ausleihen** (брати додому): *Bücher* (книжки), *Zeitschriften* (журнали), *Hörbücher* (аудіокнижки), *Spiele* (ігри)"
           ]
         }
       ],
       "swissNote": {
         "title": "Бібліотека і школа у Швейцарії",
-        "text": "• **die Gemeindebibliothek** — громадська (муніципальна) бібліотека, є майже в кожній швейцарській громаді (*Gemeinde*).\n• **die Primarschule** — початкова школа у Швейцарії (на учнівському квитку `Schülerausweis` зазвичай вказані клас і школа)."
+        "text": "• **die Gemeindebibliothek** — громадська (муніципальна) бібліотека, є майже в кожній швейцарській громаді (*Gemeinde*).\n• **die Primarschule** — початкова школа у Швейцарії (на шкільному посвідченні `Schülerausweis` зазвичай вказані клас і школа)."
       },
       "examples": [
         {
@@ -729,27 +795,56 @@
     {
       "id": "ins-02-6a",
       "variant": "tip",
-      "badge": "Підсумок · Чек-ліст",
-      "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка перевірка п'яти місць, де найчастіше плутаються в цій темі.\n\n## На що дивитися\n• **mein / dein / Ihr проти meine / deine / Ihre**\n  чоловічий і середній рід — без `-e` (`mein Bruder`, `mein Kind`, `mein Vorname`), жіночий рід і множина — з `-e` (`meine Mutter`, `meine Eltern`, `Ihre Kinder`)\n• **Три значення слова sie**\n  `sie lebt` (вона — закінчення `-t`), `sie leben` (вони — закінчення `-en`), `Sie leben` (Ви — з великої літери)\n• **Особливі форми дієслів**\n  `du sprichst / er spricht`, але `ihr sprecht`; `du hast / er hat`, але `ihr habt`; `ihr seid` (ви, друзі)\n• **Питання «так / ні» і числа 16–17**\n  дієслово на 1-му місці (`Sind Sie…?`, `Haben Sie…?`), `sechzehn` (без `s`), `siebzehn` (без `en`), `elf` (11), `zwölf` (12), `zwanzig` (20)\n• **«Як справи?» на ти і на Ви**\n  `Wie geht es dir? / Und dir?` (другові) vs `Wie geht es Ihnen? / Und Ihnen?` (на «Ви»)",
+      "badge": "Підсумок · Чек-лист",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка перевірка п’яти місць, де найчастіше плутаються в цій темі.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "meine Vorname / mein Eltern",
+            "**mein Vorname / meine Eltern**\n*`der / das` без `-e`, `die / Plural` з `-e`*"
+          ],
+          [
+            "Sie leben (про одну жінку)",
+            "**Sie lebt** (вона — `-t`) vs **Sie leben** (вони — `-en`) vs **Sie leben** (Ви — з великої)"
+          ],
+          [
+            "ihr spricht / ihr seind / du habst",
+            "**ihr sprecht / ihr seid / du hast**\n*`sprechen`: `e → i` лише в `du / er / sie`; `haben`: `du hast, er hat`, але `ihr habt`*"
+          ],
+          [
+            "sechszehn / siebenzehn",
+            "**sechzehn** (без `s`), **siebzehn** (без `en`), **elf** (11), **zwölf** (12), **zwanzig** (20)"
+          ],
+          [
+            "Wie geht es du? / Und du?",
+            "**Wie geht es dir? / Und dir?** (на «ти») · **Wie geht es Ihnen? / Und Ihnen?** (на «Ви»)"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "4 мови (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · столиця `Bern` · `Grossmutter / Grossvater` (через `ss`, діалект `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`"
+        "text": "4 мови (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · столиця `Bern` · `Grossmutter / Grossvater` (у діалекті `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`."
       },
       "examples": [
         {
           "de": "Wir sind Dascha und Mascha. Wir leben in der Schweiz und sprechen Russisch und Deutsch.",
-          "ru": "Ми Даша і Маша. Ми живемо у Швейцарії та говоримо російською і німецькою."
+          "ru": "Ми Даша і Маша. Ми живемо у Швейцарії й говоримо російською та німецькою."
         },
         {
           "de": "Seid ihr verheiratet? Habt ihr Kinder? — Nein, ich bin ledig und habe keine Kinder.",
-          "ru": "Ви одружені? У вас є діти? — Ні, я незаміжня і в мене немає дітей."
+          "ru": "Ви одружені? У вас є діти? — Ні, я незаміжня і не маю дітей."
         }
       ]
     }
   ],
   "cheatsheet": {
-    "title": "10 головних конструкцій Лекції 2",
+    "title": "10 головних фраз уроку",
     "intro": "Опорні фрази за всіма темами уроку.",
     "items": [
       {
@@ -1085,18 +1180,17 @@
     {
       "id": "l02-s1-04",
       "stepId": "step-1",
-      "topic": "Урок 1 · Швейцарський правопис",
+      "topic": "Урок 1 · Сім’я у множині",
       "type": "choice",
-      "promptRu": "Як правильно написати «бабуся й дідусь» у Швейцарії?",
+      "promptRu": "Який артикль завжди стоїть зі словом «бабуся і дідусь»?",
       "options": [
-        "die Großeltern",
-        "die Grosseltern",
         "der Grosseltern",
-        "das Grosseltern"
+        "die Grosseltern",
+        "das Grosseltern",
+        "ein Grosseltern"
       ],
       "correctIndex": 1,
-      "explanationRu": "У Швейцарії завжди пишуть `ss` замість `ß`, а `die Grosseltern` стоїть у множині (`die`).",
-      "allowEszettInDistractors": true
+      "explanationRu": "`die Grosseltern` (як `die Eltern` і `die Geschwister`) завжди стоїть у множині з артиклем **die**."
     },
     {
       "id": "l02-s2-01",
@@ -2371,23 +2465,24 @@
       "id": "l02-p-38",
       "stepId": "step-5",
       "practiceTopicId": "pt-02-d",
-      "topic": "E · Складання фрази",
+      "topic": "E · Збирання фрази",
       "type": "builder",
-      "promptRu": "Склади фразу про те, де розташовані Гамбург і Кіль:",
-      "translationRu": "Гамбург і Кіль розташовані на півночі Німеччини.",
+      "promptRu": "Збери фразу про те, де розташовані Базель і Шаффхаузен:",
+      "translationRu": "Базель і Шаффхаузен розташовані на півночі Швейцарії.",
       "correctTokens": [
-        "Hamburg",
+        "Basel",
         "und",
-        "Kiel",
+        "Schaffhausen",
         "liegen",
         "in",
-        "Norddeutschland"
+        "der",
+        "Nordschweiz"
       ],
       "distractors": [
         "liegt",
         "im"
       ],
-      "explanationRu": "Міст два (множина), тому **liegen** (`-en`)."
+      "explanationRu": "Міст два (множина), тому **liegen** (`-en`), а `die Nordschweiz` жіночого роду → **in der Nordschweiz**."
     },
     {
       "id": "l02-p-39",
@@ -3528,6 +3623,263 @@
       "translationRu": "підпис",
       "exampleDe": "Bitte vergessen Sie die Unterschrift nicht.",
       "exampleRu": "Будь ласка, не забудьте підпис."
+    },
+    {
+      "id": "l02-null",
+      "section": "D",
+      "article": null,
+      "word": "null",
+      "partOfSpeech": "phrase",
+      "translationRu": "нуль (0)",
+      "exampleDe": "Die Nummer beginnt mit null.",
+      "exampleRu": "Номер починається з нуля."
+    },
+    {
+      "id": "l02-eins",
+      "section": "D",
+      "article": null,
+      "word": "eins",
+      "partOfSpeech": "phrase",
+      "translationRu": "один (1)",
+      "exampleDe": "Eins, zwei, drei.",
+      "exampleRu": "Один, два, три."
+    },
+    {
+      "id": "l02-zwei",
+      "section": "D",
+      "article": null,
+      "word": "zwei",
+      "partOfSpeech": "phrase",
+      "translationRu": "два (2)",
+      "exampleDe": "Ich habe zwei Kinder.",
+      "exampleRu": "У мене двоє дітей."
+    },
+    {
+      "id": "l02-drei",
+      "section": "D",
+      "article": null,
+      "word": "drei",
+      "partOfSpeech": "phrase",
+      "translationRu": "три (3)",
+      "exampleDe": "Wir haben drei Kinder.",
+      "exampleRu": "У нас троє дітей."
+    },
+    {
+      "id": "l02-vier",
+      "section": "D",
+      "article": null,
+      "word": "vier",
+      "partOfSpeech": "phrase",
+      "translationRu": "чотири (4)",
+      "exampleDe": "In der Schweiz spricht man vier Sprachen.",
+      "exampleRu": "У Швейцарії говорять чотирма мовами."
+    },
+    {
+      "id": "l02-fuenf",
+      "section": "D",
+      "article": null,
+      "word": "fünf",
+      "partOfSpeech": "phrase",
+      "translationRu": "п’ять (5)",
+      "exampleDe": "Mein Sohn ist fünf Jahre alt.",
+      "exampleRu": "Моєму синові п’ять років."
+    },
+    {
+      "id": "l02-sechs",
+      "section": "D",
+      "article": null,
+      "word": "sechs",
+      "partOfSpeech": "phrase",
+      "translationRu": "шість (6)",
+      "exampleDe": "Null, sechs, eins.",
+      "exampleRu": "Нуль, шість, один."
+    },
+    {
+      "id": "l02-sieben",
+      "section": "D",
+      "article": null,
+      "word": "sieben",
+      "partOfSpeech": "phrase",
+      "translationRu": "сім (7)",
+      "exampleDe": "Ich wohne an der Kirschgartenstrasse sieben.",
+      "exampleRu": "Я живу на Кіршгартенштрассе, 7."
+    },
+    {
+      "id": "l02-acht",
+      "section": "D",
+      "article": null,
+      "word": "acht",
+      "partOfSpeech": "phrase",
+      "translationRu": "вісім (8)",
+      "exampleDe": "Meine Tochter ist acht Jahre alt.",
+      "exampleRu": "Моїй доньці вісім років."
+    },
+    {
+      "id": "l02-neun",
+      "section": "D",
+      "article": null,
+      "word": "neun",
+      "partOfSpeech": "phrase",
+      "translationRu": "дев’ять (9)",
+      "exampleDe": "Leo ist neun Jahre alt.",
+      "exampleRu": "Лео дев’ять років."
+    },
+    {
+      "id": "l02-zehn",
+      "section": "D",
+      "article": null,
+      "word": "zehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "десять (10)",
+      "exampleDe": "Zehn, elf, zwölf.",
+      "exampleRu": "Десять, одинадцять, дванадцять."
+    },
+    {
+      "id": "l02-dreizehn",
+      "section": "D",
+      "article": null,
+      "word": "dreizehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "тринадцять (13)",
+      "exampleDe": "Mein Bruder Luca ist dreizehn.",
+      "exampleRu": "Моєму братові Луці тринадцять."
+    },
+    {
+      "id": "l02-vierzehn",
+      "section": "D",
+      "article": null,
+      "word": "vierzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "чотирнадцять (14)",
+      "exampleDe": "Vierzehn, fünfzehn, sechzehn.",
+      "exampleRu": "Чотирнадцять, п’ятнадцять, шістнадцять."
+    },
+    {
+      "id": "l02-fuenfzehn",
+      "section": "D",
+      "article": null,
+      "word": "fünfzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "п’ятнадцять (15)",
+      "exampleDe": "Fünfzehn, elf, null, acht.",
+      "exampleRu": "П’ятнадцять, одинадцять, нуль, вісім."
+    },
+    {
+      "id": "l02-achtzehn",
+      "section": "D",
+      "article": null,
+      "word": "achtzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "вісімнадцять (18)",
+      "exampleDe": "Für Jugendliche unter achtzehn Jahren.",
+      "exampleRu": "Для підлітків до вісімнадцяти років."
+    },
+    {
+      "id": "l02-neunzehn",
+      "section": "D",
+      "article": null,
+      "word": "neunzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "дев’ятнадцять (19)",
+      "exampleDe": "Ich bin neunzehn Jahre alt.",
+      "exampleRu": "Мені дев’ятнадцять років."
+    },
+    {
+      "id": "l02-freund",
+      "section": "E",
+      "article": "der",
+      "word": "Freund",
+      "wordNote": "-e / die Freundin",
+      "partOfSpeech": "noun",
+      "translationRu": "друг, хлопець",
+      "exampleDe": "Mein Freund heisst Peter. Er ist Schweizer.",
+      "exampleRu": "Мого друга звати Петер. Він швейцарець."
+    },
+    {
+      "id": "l02-buch",
+      "section": "E",
+      "article": "das",
+      "word": "Buch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "книжка",
+      "exampleDe": "In der Gemeindebibliothek leihe ich Bücher aus.",
+      "exampleRu": "У громадській бібліотеці я беру книжки."
+    },
+    {
+      "id": "l02-zeitschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Zeitschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "журнал",
+      "exampleDe": "Ich leihe Bücher und Zeitschriften aus.",
+      "exampleRu": "Я беру книжки та журнали."
+    },
+    {
+      "id": "l02-hoerbuch",
+      "section": "E",
+      "article": "das",
+      "word": "Hörbuch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "аудіокнижка",
+      "exampleDe": "Meine Tochter hört gern Hörbücher.",
+      "exampleRu": "Моя донька любить слухати аудіокнижки."
+    },
+    {
+      "id": "l02-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "гра",
+      "exampleDe": "In der Bibliothek gibt es auch Spiele.",
+      "exampleRu": "У бібліотеці є й ігри."
+    },
+    {
+      "id": "l02-ausleihen",
+      "section": "E",
+      "article": null,
+      "word": "ausleihen",
+      "wordNote": "leiht aus",
+      "partOfSpeech": "verb",
+      "translationRu": "брати на час (у бібліотеці)",
+      "exampleDe": "Wir leihen Bücher in der Gemeindebibliothek aus.",
+      "exampleRu": "Ми беремо книжки в громадській бібліотеці."
+    },
+    {
+      "id": "l02-weiblich",
+      "section": "E",
+      "article": null,
+      "word": "weiblich",
+      "partOfSpeech": "adj",
+      "translationRu": "жіноча (стать в анкеті)",
+      "exampleDe": "Marta ist weiblich.",
+      "exampleRu": "Марта — жіночої статі."
+    },
+    {
+      "id": "l02-maennlich",
+      "section": "E",
+      "article": null,
+      "word": "männlich",
+      "partOfSpeech": "adj",
+      "translationRu": "чоловіча (стать в анкеті)",
+      "exampleDe": "Kreuzen Sie an: weiblich oder männlich.",
+      "exampleRu": "Позначте: жіноча або чоловіча."
+    },
+    {
+      "id": "l02-nationalitaet",
+      "section": "E",
+      "article": "die",
+      "word": "Nationalität",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "громадянство, національність",
+      "exampleDe": "Nationalität: Spanisch.",
+      "exampleRu": "Громадянство: Іспанія."
     }
   ]
 }

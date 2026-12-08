@@ -6,71 +6,34 @@
       "variant": "rule",
       "badge": "Кімнати і квартира",
       "title": "Кімнати у квартирі та складні слова (Komposita)",
-      "body": "Назви кімнат у німецькій майже завжди складаються з двох слів — це складні іменники (*Komposita*). Головне правило просте: рід і множину всього слова завжди визначає **остання частина**.\n\n## Чому всі кімнати на -zimmer середнього роду\nСлово `das Zimmer` (кімната) — середнього роду, тому будь-яке слово з ним у кінці автоматично отримує артикль `das`:\n• `wohnen` (жити) + `das Zimmer` → **das Wohnzimmer** (вітальня)\n• `schlafen` (спати) + `das Zimmer` → **das Schlafzimmer** (спальня)\n• `die Kinder` (діти) + `das Zimmer` → **das Kinderzimmer** (дитяча)\n• `die Arbeit` (робота) + `das Zimmer` → **das Arbeitszimmer** (робочий кабінет)",
-      "table": {
-        "caption": "Кімнати та приміщення квартири",
-        "headers": [
-          "Слово і множина",
-          "Переклад"
-        ],
-        "rows": [
-          [
-            "**die Wohnung, -en**",
-            "квартира"
-          ],
-          [
-            "**das Haus, ¨-er**",
-            "будинок"
-          ],
-          [
-            "**das Zimmer, -**",
-            "кімната"
-          ],
-          [
-            "**das Wohnzimmer, -**",
-            "вітальня"
-          ],
-          [
-            "**das Schlafzimmer, -**",
-            "спальня"
-          ],
-          [
-            "**das Kinderzimmer, -**",
-            "дитяча кімната"
-          ],
-          [
-            "**das Arbeitszimmer, -**",
-            "робочий кабінет"
-          ],
-          [
-            "**das Bad, ¨-er**\n*das Badezimmer, -*",
-            "ванна кімната"
-          ],
-          [
-            "**die Küche, -n**",
-            "кухня"
-          ],
-          [
-            "**die Toilette, -n**",
-            "туалет"
-          ],
-          [
-            "**der Balkon, -e**",
-            "балкон"
-          ],
-          [
-            "**der Gang, ¨-e**",
-            "коридор, передпокій"
+      "body": "Назви кімнат у німецькій майже завжди складаються з двох слів — це складні іменники (*Komposita*). Рід і множину всього слова завжди задає **остання частина**: якщо `das Zimmer` середнього роду, то всі кімнати на `-zimmer` теж із `das`.",
+      "cards": [
+        {
+          "title": "Кімнати на -zimmer (завжди das)",
+          "badge": "Komposita",
+          "lines": [
+            "**das Zimmer, -** (кімната) · **das Wohnzimmer, -** (вітальня)",
+            "**das Schlafzimmer, -** (спальня) · **das Kinderzimmer, -** (дитяча)",
+            "**das Arbeitszimmer, -** (кабінет) · **das Badezimmer, -** / **das Bad, ¨-er** (ванна)"
           ]
-        ]
-      },
+        },
+        {
+          "title": "Квартира, будинок та інші приміщення",
+          "badge": "der · das · die",
+          "lines": [
+            "**die Wohnung, -en** (квартира) · **das Haus, ¨-er** (будинок)",
+            "**die Küche, -n** (кухня) · **die Toilette, -n** (туалет)",
+            "**der Balkon, -e** (балкон) · **der Gang, ¨-e** (коридор, передпокій)"
+          ]
+        }
+      ],
       "tip": {
         "title": "Наголос у складних словах (Wortakzent)",
         "text": "Артикль береться за останньою частиною, а головний наголос (*Wortakzent*) завжди падає на **першу частину** складного слова:\n• *das **Wohn**zimmer* (вітальня) · *das **Schlaf**zimmer* (спальня) · *das **Kin**derzimmer* (дитяча)\n• *der **Kü**chenschrank* (кухонна шафа) · *der **Kühl**schrank* (холодильник)\n• *der O**ran**gensaft* (апельсиновий сік) · *die **Wein**flasche* (пляшка вина) · *das **But**terbrot* (бутерброд)"
       },
       "swissNote": {
         "title": "Коридор у Швейцарії — der Gang",
-        "text": "У Швейцарії коридор або передпокій у квартирі називають **der Gang** (множина `die Gänge`), тоді як у Німеччині частіше кажуть *der Flur*."
+        "text": "У Швейцарії коридор або передпокій у квартирі називають **der Gang** (множина `die Gänge`)."
       },
       "examples": [
         {
@@ -137,27 +100,33 @@
       "id": "ins-04-1c",
       "variant": "rule",
       "badge": "Розташування · hier, dort",
-      "title": "Де розташована кімната: Wo ist …?, hier, dort і ist / sind",
-      "body": "Щоб показати квартиру гостю або запитати дорогу по дому, достатньо зв'язки `Wo ist …?` / `Wo sind …?` і двох слів місця: `hier` (тут, поруч) і `dort` (там, трохи далі).\n\n## Однина та множина з hier / dort\nДієслово підлаштовується під кількість предметів:\n• **Один предмет (Singular)** — `Hier ist …` / `Wo ist …?`: *Hier ist der Gang.* (Тут коридор.) · *Das Bad ist dort.* (Ванна там.)\n• **Кілька предметів (Plural)** — `Hier sind …` / `Wo sind …?`: *Hier sind die Kinderzimmer.* (Тут дитячі кімнати.)",
-      "cards": [
-        {
-          "title": "Як запитати про кімнату",
-          "badge": "Wo? · Ist …?",
-          "lines": [
-            "*Wo ist denn die Küche?* — А де кухня?\nЧастка `denn` пом'якшує питання і робить його доброзичливим, як українське «а …?».",
-            "*Ist hier auch ein Arbeitszimmer?* — А тут є робочий кабінет?\nВідповідь: *Ja, natürlich! Das Arbeitszimmer ist dort.* (Так, звісно! Кабінет там.)",
-            "*Ist das hier der Balkon?* — Це тут балкон?\nВідповідь: *Ja, das hier ist der Balkon.* (Так, ось це балкон.)"
+      "title": "Де розташована кімната: Wo ist …?, hier, dort та ist / sind",
+      "body": "Щоб показати квартиру або запитати дорогу по дому, достатньо зв’язки `Wo ist …?` / `Wo sind …?` і двох слів місця: `hier` (тут, поруч) і `dort` (там, далі).",
+      "table": {
+        "caption": "Запитання та відповіді з hier і dort",
+        "headers": [
+          "Запитання",
+          "Відповідь"
+        ],
+        "rows": [
+          [
+            "*Wo **ist** denn die Küche?*\nА де кухня? *(denn пом’якшує запитання)*",
+            "*Die Küche ist **dort**.*\nКухня там."
+          ],
+          [
+            "*Wo **sind** denn die Kinderzimmer?*\nА де дитячі кімнати? *(мн.)*",
+            "***Hier** sind die Kinderzimmer.*\nТут дитячі кімнати."
+          ],
+          [
+            "*Ist hier auch ein Arbeitszimmer?*\nА тут є робочий кабінет?",
+            "*Ja, natürlich! Das Arbeitszimmer ist **dort**.*\nТак, звісно! Кабінет там."
+          ],
+          [
+            "*Ist das **hier** der Balkon?*\nЦе тут балкон?",
+            "*Ja, das **hier** ist der Balkon.*\nТак, ось це балкон."
           ]
-        },
-        {
-          "title": "Близько і далі",
-          "badge": "hier ↔ dort",
-          "lines": [
-            "**hier** (тут, поруч із мовцем): *Das Joghurt ist hier.* (Йогурт тут.)",
-            "**dort** (там, на відстані): *Das Brot finden Sie dort.* (Хліб Ви знайдете там.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Порядок слів у питанні з Wo",
         "text": "Питальне слово `Wo` завжди стоїть на 1-му місці, дієслово `ist` або `sind` — строго на 2-му: *Wo **ist** denn die Küche?* (А де кухня?) · *Wo **sind** denn die Betten?* (А де ліжка?)"
@@ -221,8 +190,8 @@
         "text": "В описах квартир і кімнат часто трапляються ще два зручні слова: **ruhig** (тихий, спокійний — *Das Schlafzimmer ist sehr ruhig*) і **modern** (сучасний — *Die Lampe ist sehr modern*)."
       },
       "swissNote": {
-        "title": "Завжди ss у gross і hässlich, оренда у франках",
-        "text": "• У Швейцарії літери `ß` немає, тому **gross** (великий) і **hässlich** (негарний) завжди пишуться з `ss`.\n• Орендну плату називають у франках на місяць (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+        "title": "Оренда у франках на місяць",
+        "text": "Орендну плату у Швейцарії називають у франках на місяць (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
       },
       "examples": [
         {
@@ -299,27 +268,37 @@
       "variant": "rule",
       "badge": "Заперечення · nicht vs kein",
       "title": "Заперечення (Negation): коли ставити nicht, а коли kein / keine",
-      "body": "У німецькій заперечення (*Negation*) передають двома словами: `nicht` і `kein / keine`. Вибір залежить від того, **яку частину мови ти заперечуєш**.\n\n## Навіщо взагалі потрібне слово kein\nСлово `kein / keine` влаштоване як `k-` + неозначений артикль `ein / eine` і буквально означає «жоден, ніякий». Воно замінює `ein / eine` або нульовий артикль перед іменником. В усіх інших випадках працює `nicht`.",
-      "cards": [
-        {
-          "title": "Став kein / keine (перед іменником)",
-          "badge": "замість ein / eine / Ø",
-          "lines": [
-            "**kein** + іменник `der / das`: *Das ist **kein** Apfel.* (Це не яблуко.) · *Ich habe **kein** Arbeitszimmer.* (У мене немає кабінету.)",
-            "**keine** + іменник `die` (жіночий рід): *Ich habe **keine** Wohnung.* (У мене немає квартири.) · *Ich habe **keine** Tochter.* (У мене немає доньки.)",
-            "**keine** + множина без артикля: *Sie haben **keine** Möbel.* (У них немає меблів.) · *Sie hat **keine** Kinder.* (У неї немає дітей.)"
+      "body": "У німецькій заперечення (*Negation*) виражають двома словами: `kein / keine` (перед іменником без означеного артикля) і `nicht` (для всього іншого).",
+      "table": {
+        "caption": "Що заперечуємо: kein / keine чи nicht",
+        "headers": [
+          "Що заперечуємо",
+          "Слово",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "Іменник із `ein` (`der / das`)",
+            "**kein**",
+            "*Ich habe **kein** Haus / **kein** Arbeitszimmer.*"
+          ],
+          [
+            "Іменник із `eine` (`die`) або мн.",
+            "**keine**",
+            "*Ich habe **keine** Wohnung / **keine** Möbel.*"
+          ],
+          [
+            "Прикметник (ознака)",
+            "**nicht**",
+            "*Das Zimmer ist **nicht** teuer / **nicht** schön.*"
+          ],
+          [
+            "Місце, країну, статус, вік, мову",
+            "**nicht**",
+            "*Walter wohnt **nicht** hier. · Sie ist **nicht** verheiratet.*"
           ]
-        },
-        {
-          "title": "Став nicht (усе інше)",
-          "badge": "ознака · місце · ім'я · дієслово",
-          "lines": [
-            "Перед **прикметником**: *Der Stuhl ist **nicht** schön.* (Стілець негарний.) · *Das Zimmer ist **nicht** teuer.* (Кімната недорога.)",
-            "Перед **місцем, країною чи статусом**: *Walter wohnt **nicht** hier.* (Вальтер тут не живе.) · *Sie kommt **nicht** aus der Schweiz.* (Вона не зі Швейцарії.) · *Sie ist **nicht** verheiratet.* (Вона незаміжня.)",
-            "Перед **ім'ям, віком чи мовою**: *Ich bin **nicht** 35.* (Мені не 35.) · *Ich spreche **nicht** Englisch.* (Я не розмовляю англійською.)"
-          ]
-        }
-      ],
+        ]
+      },
       "tip": {
         "title": "Швидка перевірка в один крок",
         "text": "Подивися на слово після заперечення. Якщо це іменник, перед яким у ствердженні стояло б `ein / eine` або нічого (у множині) — бери **kein / keine**. Перед прикметником, дієсловом, ім'ям, містом або країною завжди бери **nicht**."
@@ -459,17 +438,37 @@
             "Кілька предметів: *Wie **gefallen** dir / Ihnen die Stühle?*\nЯк тобі / Вам подобаються стільці? (`die Stühle` — багато → `gefallen`)",
             "На «Ви» про один предмет: *Wie **gefällt** Ihnen das Bett hier?*\nЯк Вам це ліжко? (`das Bett` — одне → `gefällt`, навіть із `Ihnen`)"
           ]
-        },
-        {
-          "title": "Шкала оцінок від найкращої до найгіршої",
-          "badge": "5 щаблів",
-          "lines": [
-            "**Sehr gut.** — Дуже добре. · **Gut.** — Добре.",
-            "**Nicht schlecht.** — Непогано.",
-            "**Es geht.** — Так собі (нормально). · **Nicht so gut.** — Не дуже. · **Schlecht.** — Погано."
-          ]
         }
       ],
+      "table": {
+        "caption": "Шкала оцінок — від найкращої до найгіршої",
+        "headers": [
+          "Оцінка",
+          "Значення"
+        ],
+        "rows": [
+          [
+            "**Sehr gut.**",
+            "Дуже добре (дуже подобається)."
+          ],
+          [
+            "**Gut.**",
+            "Добре."
+          ],
+          [
+            "**Nicht schlecht.**",
+            "Непогано."
+          ],
+          [
+            "**Es geht.**",
+            "Так собі (нормально)."
+          ],
+          [
+            "**Nicht so gut.** / **Schlecht.**",
+            "Не дуже. / Погано."
+          ]
+        ]
+      },
       "tip": {
         "title": "Не плутай Ihnen із підметом",
         "text": "Слово `Ihnen` (Вам) не впливає на закінчення дієслова. Дивися лише на річ у питанні: *Wie **gefällt** Ihnen das Sofa?* (диван один → `gefällt`), але *Wie **gefallen** dir die Sessel?* (крісел багато → `gefallen`)."
@@ -544,10 +543,6 @@
             "*Der Teppich ist gelb.* (Килим жовтий.)"
           ]
         ]
-      },
-      "swissNote": {
-        "title": "Білий колір у Швейцарії — weiss",
-        "text": "Слово `weiss` (білий) у Швейцарії завжди пишеться з `ss`: *Mein Kühlschrank ist **weiss**.* · *Das Sofa ist **weiss**.*"
       },
       "examples": [
         {
@@ -639,7 +634,7 @@
       "variant": "swiss",
       "badge": "У Швейцарії · Оголошення",
       "title": "Як читати оголошення про житло (Wohnungsinserate)",
-      "body": "В оголошеннях про оренду майже кожне друге слово скорочене, щоб текст помістився у кілька рядків. Спочатку дивися на дієслово — `suchen` (шукаю житло) чи `vermieten` (здаю житло), а потім перевіряй, чи входять у ціну комунальні витрати (`NK`).\n\n## Часті фрази з оголошень\n• **ab sofort** — одразу, відтепер (*suche ab sofort eine 2-Zi.-Whg.* — шукаю 2-кімнатну квартиру відтепер)\n• **von privat** — від приватної особи, без агентства\n• **3. Stock** — 3-й поверх · **Einbauküche** — вбудована кухня · **Tiefgarage** — підземний гараж\n• **2–3 Monatsmieten Kaution** — завдаток у розмірі 2–3 місячних орендних плат\n• **Ich freue mich auf Ihren Anruf.** — Чекаю на Ваш дзвінок (ввічливе завершення оголошення, буквально «радію Вашому дзвінку»)",
+      "body": "В оголошеннях про оренду майже кожне друге слово скорочене. Спершу дивись на дієслово — `suchen` (шукаю житло) або `vermieten` (здаю), а потім перевіряй комунальні (`NK`).\n\n## Часті вирази\n• **ab sofort** (відтепер) · **von privat** (від приватної особи)\n• **3. Stock** (3-й поверх) · **Einbauküche** (вбудована кухня) · **Tiefgarage** (підземний гараж)\n• **Kaution** (застава, зазвичай 2–3 оренди) · **Ich freue mich auf Ihren Anruf.** (Чекаю на Ваш дзвінок.)",
       "table": {
         "caption": "Скорочення в оголошеннях про житло",
         "headers": [
@@ -742,7 +737,7 @@
       ],
       "swissNote": {
         "title": "Вулиця з прийменником «an»: An der Brunnaustrasse 76",
-        "text": "У Швейцарії у відповіді на питання *Wo wohnen Sie?* перед назвою вулиці кажуть **an der**: *An der Brunnaustrasse 76.* (у Німеччині частіше *In der …-strasse*). Слово `Strasse` завжди пишеться з `ss`."
+        "text": "У Швейцарії у відповіді на запитання *Wo wohnen Sie?* перед назвою вулиці ставлять **an der**: *An der Brunnaustrasse 76.*"
       },
       "examples": [
         {
@@ -911,12 +906,41 @@
     {
       "id": "ins-04-6a",
       "variant": "tip",
-      "badge": "Підсумок · Чекліст",
-      "title": "П'ять частих помилок перед перевіркою",
-      "body": "Коротка звірка п'яти правил, де найчастіше помиляються в темі житла.\n\n## На що дивитися\n• **Займенник залежить від німецького артикля**\n  `der Balkon / der Schrank → er` · `das Zimmer / das Bad / das Sofa → es` · `die Wohnung / die Küche → sie` · множина (`die Stühle` — стільці) → `sie`\n• **Вибір nicht чи kein / keine**\n  із прикметником, місцем або країною ставлять `nicht` (*nicht teuer* — недорого, *nicht verheiratet* — не у шлюбі, *nicht aus der Schweiz* — не зі Швейцарії), а з іменником без означеного артикля — `kein / keine` (*kein Haus* — немає будинку, *keine Wohnung* — немає квартири, *keine Kinder* — немає дітей)\n• **gefällt (один предмет) vs gefallen (кілька)**\n  *Wie gefällt dir das Bett?* (Як тобі ліжко?) · *Wie gefallen Ihnen die Stühle?* (Як Вам стільці?)\n• **Множина і слово die Möbel**\n  `die Möbel` завжди у множині (*Die Möbel sind neu* — Меблі нові); у складних слів рід і Plural беруть за останнім словом (`das Wohnzimmer → die Wohnzimmer`, `der Kühlschrank → die Kühlschränke`)\n• **Розміри, скорочення і дзвінок**\n  `H / B / T` (`hoch` — висота, `breit` — ширина, `tief` — глибина), `1,40 mal 2,00 Meter`, `inkl. NK` (вкл. комунальні), `ca.` (близько), `möbl.` (мебльована), *Ich möchte das Bett gern anschauen.* (Я хочу подивитися ліжко.)",
+      "badge": "Підсумок · Чек-лист",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка звірка п’яти правил, де найчастіше помиляються в темі житла.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "Das Zimmer ist klein. Sie ist hell.",
+            "**Das Zimmer ist klein. Es ist hell.**\n*`der → er`, `das → es`, `die (одн. / мн.) → sie`*"
+          ],
+          [
+            "Das Zimmer ist kein teuer / nicht Kinder",
+            "**nicht teuer** (прикметник) · **keine Kinder** (іменник без артикля)"
+          ],
+          [
+            "Wie gefallen Ihnen das Bett?",
+            "**Wie gefällt Ihnen das Bett?**\n*Один предмет → `gefällt`, кілька (`die Stühle`) → `gefallen`*"
+          ],
+          [
+            "Die Möbel ist neu",
+            "**Die Möbel sind neu.**\n*`die Möbel` завжди у мн.; рід складного слова — за останньою частиною*"
+          ],
+          [
+            "In der Brunnaustrasse 76",
+            "**An der Brunnaustrasse 76**\n*Плюс скорочення: `H / B / T`, `inkl. NK`, `ca.`, `möbl.`*"
+          ]
+        ]
+      },
       "swissNote": {
         "title": "Швейцарські маркери уроку",
-        "text": "`der Gang` (коридор) · `das Inserat` (оголошення) · `An der …-strasse` (адреса вулиці) · `Fr. 1'200.– inkl. NK` (франки, апостроф у тисячах, комунальні) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!` · завжди `ss` (`gross`, `hässlich`, `weiss`, `Strasse`)"
+        "text": "`der Gang` (коридор) · `das Inserat` (оголошення) · `An der …strasse` · `Fr. 1'200.– inkl. NK` (апостроф у тисячах) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!`."
       },
       "examples": [
         {
@@ -931,7 +955,7 @@
     }
   ],
   "cheatsheet": {
-    "title": "10 головних конструкцій Лекції 4",
+    "title": "10 головних фраз уроку",
     "intro": "Опорні фрази з усіх тем уроку.",
     "items": [
       {
@@ -1659,19 +1683,18 @@
     {
       "id": "l04-s6-02",
       "stepId": "step-6",
-      "topic": "Підсумок · Швейцарська орфографія",
+      "topic": "Підсумок · Займенники er / es / sie",
       "type": "choice",
-      "promptRu": "Вибери варіант, написаний за швейцарським стандартом (без «ß»):",
-      "contextDe": "Das Wohnzimmer ist sehr ___ und der Kühlschrank ist ___.",
+      "promptRu": "Обери правильні займенники для кімнати (das Zimmer) і меблів (die Möbel):",
+      "contextDe": "Das Zimmer ist gross, ___ ist sehr hell. Und die Möbel? ___ sind neu.",
       "options": [
-        "groß / weiß",
-        "gross / weiss",
-        "gross / weiß",
-        "groß / weiss"
+        "sie / Es",
+        "es / Sie",
+        "er / Sie",
+        "es / Er"
       ],
       "correctIndex": 1,
-      "explanationRu": "У Швейцарії літери `ß` немає — завжди пишуть `ss`: **gross** і **weiss**.",
-      "allowEszettInDistractors": true
+      "explanationRu": "`das Zimmer` середнього роду → **es**; `die Möbel` завжди у множині → **sie**."
     },
     {
       "id": "l04-s6-03",
@@ -2148,19 +2171,18 @@
       "id": "l04-p-20",
       "stepId": "step-2",
       "practiceTopicId": "pt-04-b",
-      "topic": "B · Швейцарська орфографія",
+      "topic": "B · Антоніми житла",
       "type": "choice",
-      "promptRu": "Вибери правильне швейцарське написання без «ß»:",
-      "contextDe": "Das Zimmer von Tim ist ___ und nicht ___.",
+      "promptRu": "Добери точний антонім до опису кімнати: «не світла і не широка»:",
+      "contextDe": "Das Zimmer ist nicht hell und nicht breit — es ist ___ und ___.",
       "options": [
-        "häßlich / groß",
-        "hässlich / gross",
-        "hässlich / groß",
-        "häßlich / gross"
+        "dunkel / schmal",
+        "billig / alt",
+        "klein / neu",
+        "teuer / ruhig"
       ],
-      "correctIndex": 1,
-      "explanationRu": "У швейцарському стандарті завжди пишуть `ss`: **hässlich** і **gross**.",
-      "allowEszettInDistractors": true
+      "correctIndex": 0,
+      "explanationRu": "Антонім до `hell` (світлий) — **dunkel** (темний), а до `breit` (широкий) — **schmal** (вузький)."
     },
     {
       "id": "l04-p-21",
@@ -4046,6 +4068,100 @@
       "translationRu": "заборонений, заборонено",
       "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
       "exampleRu": "Їсти й курити за робочим столом заборонено."
+    },
+    {
+      "id": "l04-tausend",
+      "section": "D",
+      "article": null,
+      "word": "tausend",
+      "partOfSpeech": "phrase",
+      "translationRu": "тисяча (1'000)",
+      "exampleDe": "Die Wohnung kostet tausend Franken.",
+      "exampleRu": "Квартира коштує тисячу франків."
+    },
+    {
+      "id": "l04-million",
+      "section": "D",
+      "article": "die",
+      "word": "Million",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "мільйон (1'000'000)",
+      "exampleDe": "Das Haus kostet eine Million Franken.",
+      "exampleRu": "Будинок коштує один мільйон франків."
+    },
+    {
+      "id": "l04-leise",
+      "section": "E",
+      "article": null,
+      "word": "leise",
+      "partOfSpeech": "adj",
+      "translationRu": "тихий, тихо",
+      "exampleDe": "Sprechen Sie bitte leise im Büro.",
+      "exampleRu": "Говоріть, будь ласка, тихо в офісі."
+    },
+    {
+      "id": "l04-rauchen",
+      "section": "E",
+      "article": null,
+      "word": "rauchen",
+      "partOfSpeech": "verb",
+      "translationRu": "палити, курити",
+      "exampleDe": "Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "Палити за робочим столом заборонено."
+    },
+    {
+      "id": "l04-hund",
+      "section": "E",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "собака",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "Собаки в офісі не дозволені."
+    },
+    {
+      "id": "l04-telefonieren",
+      "section": "E",
+      "article": null,
+      "word": "telefonieren",
+      "partOfSpeech": "verb",
+      "translationRu": "телефонувати",
+      "exampleDe": "Bitte telefonieren Sie nicht privat.",
+      "exampleRu": "Будь ласка, не телефонуйте в особистих справах."
+    },
+    {
+      "id": "l04-einbaukueche",
+      "section": "D",
+      "article": "die",
+      "word": "Einbauküche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "вбудована кухня",
+      "exampleDe": "Die Wohnung hat eine Einbauküche.",
+      "exampleRu": "У квартирі є вбудована кухня."
+    },
+    {
+      "id": "l04-tiefgarage",
+      "section": "D",
+      "article": "die",
+      "word": "Tiefgarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "підземний гараж",
+      "exampleDe": "3-Zi.-Wohnung mit Balkon und Tiefgarage.",
+      "exampleRu": "3-кімнатна квартира з балконом і підземним гаражем."
+    },
+    {
+      "id": "l04-zu-hause",
+      "section": "E",
+      "article": null,
+      "word": "zu Hause",
+      "partOfSpeech": "phrase",
+      "translationRu": "вдома",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "Ви сьогодні вдома?"
     }
   ]
 }
