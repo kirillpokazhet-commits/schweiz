@@ -5,6 +5,7 @@ import {
   buildDueQueue,
   computeDeckStats,
   formatIntervalRu,
+  formatIntervalShortRu,
   getStudyDayKey,
   getStudyDayStartMs,
   previewRatingIntervalDays,
@@ -25,6 +26,7 @@ import {
   resetLessonWords,
   updateSettings,
 } from '../src/utils/storage.ts';
+import { TRANSLATED_LOCALES, allowsMissingFiles } from './locale-config.mjs';
 
 // 1. Verify calendar-accurate day key & streak (no same-day inflation)
 const earlyMorning = new Date(2026, 11, 5, 0, 5, 0).getTime(); // Dec 5, 00:05
@@ -104,6 +106,10 @@ assert.equal(formatIntervalRu(8), '8 дней');
 assert.equal(formatIntervalRu(3, 'uk'), '3 дні');
 assert.equal(formatIntervalRu(8, 'uk'), '8 днів');
 assert.equal(formatIntervalRu(0, 'uk'), 'зараз');
+assert.equal(formatIntervalRu(0, 'en'), 'now');
+assert.equal(formatIntervalRu(1, 'en'), '1 day');
+assert.equal(formatIntervalRu(8, 'en'), '8 days');
+assert.equal(formatIntervalShortRu(8, 'en'), '8 d');
 
 // 3. Verify due reviews ALWAYS come before unseen cards regardless of card order
 const cards = [{ id: 'unseen-1' }, { id: 'future-1' }, { id: 'due-1' }, { id: 'unseen-2' }];
@@ -178,6 +184,14 @@ state = updateSettings(state, {
   colorizeArticles: false,
 });
 assert.equal(state.settings.uiLang, 'uk');
+{
+  const enState = importStorageJson(exportStorageJson(updateSettings(state, { uiLang: 'en' })));
+  assert.equal(enState.settings.uiLang, 'en', 'uiLang en must survive backup round-trip');
+  assert.deepEqual(
+    computeStreak({}, Date.now(), 0, 'en').weekDays.map((d) => d.label),
+    ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']
+  );
+}
 assert.equal(state.settings.speechEngine, 'system');
 assert.equal(state.settings.speechLang, 'de-DE');
 assert.equal(state.settings.speechRate, 0.7);
@@ -306,9 +320,14 @@ for (const meta of index.lessons.filter((l) => l.status === 'available')) {
   const spanishRel = `data/lessons/es/${meta.file}`;
   assert.ok(fs.existsSync(path.join(distDir, spanishRel)), `Missing ${spanishRel} in dist/`);
   assert.ok(uniquePrecacheUrls.has(spanishRel), `Workbox sw.js must precache ${spanishRel}`);
+  const enRel = `data/lessons/en/${meta.file}`;
+  if (!allowsMissingFiles('en') || fs.existsSync(path.resolve(process.cwd(), enRel))) {
+    assert.ok(fs.existsSync(path.join(distDir, enRel)), `Missing ${enRel} in dist/`);
+    assert.ok(uniquePrecacheUrls.has(enRel), `Workbox sw.js must precache ${enRel}`);
+  }
 }
 
-for (const locale of ['uk', 'es']) {
+for (const locale of TRANSLATED_LOCALES) {
   const locIndexRel = `data/lessons/${locale}/index.json`;
   if (fs.existsSync(path.resolve(process.cwd(), locIndexRel))) {
     assert.ok(fs.existsSync(path.join(distDir, locIndexRel)), `Missing ${locIndexRel} in dist/`);

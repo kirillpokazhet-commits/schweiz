@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import path from 'node:path';
+import { TRANSLATED_LOCALES, STRICT_LOCALES, allowsMissingFiles } from './locale-config.mjs';
 
 const rootDir = process.cwd();
 const dataDir = path.resolve(rootDir, 'data', 'lessons');
@@ -552,12 +553,12 @@ for (const meta of available) {
 
 // Localization parity checks (data/lessons/uk/ and data/lessons/es/)
 const CYRILLIC_RE = /[А-Яа-яЁёІіЇїЄєҐґ]/;
-function checkSpanishFields(source, translated, field) {
+function checkStrictLocaleFields(source, translated, field) {
   if (source !== null && typeof source === 'object') {
     assert.equal(Array.isArray(translated), Array.isArray(source), field);
     assert.deepEqual(Object.keys(translated).sort(), Object.keys(source).sort(), field);
     for (const [key, value] of Object.entries(source)) {
-      checkSpanishFields(value, translated[key], `${field}.${key}`);
+      checkStrictLocaleFields(value, translated[key], `${field}.${key}`);
     }
   } else if (typeof source === 'string' && CYRILLIC_RE.test(source)) {
     assert.ok(typeof translated === 'string' && translated.trim(), `Missing translation: ${field}`);
@@ -566,17 +567,18 @@ function checkSpanishFields(source, translated, field) {
   }
 }
 
-for (const locale of ['uk', 'es']) {
+for (const locale of TRANSLATED_LOCALES) {
+  const strict = STRICT_LOCALES.includes(locale);
   const locDir = path.join(dataDir, locale);
   const locIndexPath = path.join(locDir, 'index.json');
-  if (!fs.existsSync(locIndexPath) && locale !== 'es') continue;
+  if (!fs.existsSync(locIndexPath) && !strict) continue;
 
   const locIndexRaw = fs.readFileSync(locIndexPath, 'utf8');
-  if (locale === 'es' && CYRILLIC_RE.test(locIndexRaw)) {
-    throw new Error('es/index.json contains untranslated Cyrillic characters');
+  if (strict && CYRILLIC_RE.test(locIndexRaw)) {
+    throw new Error(`${locale}/index.json contains untranslated Cyrillic characters`);
   }
   const locIndex = JSON.parse(locIndexRaw);
-  if (locale === 'es') checkSpanishFields(index, locIndex, 'es/index.json');
+  if (strict) checkStrictLocaleFields(index, locIndex, `${locale}/index.json`);
   if (!Array.isArray(locIndex.lessons) || locIndex.lessons.length !== index.lessons.length) {
     throw new Error(`${locale}/index.json lesson count must match index.json`);
   }
@@ -597,15 +599,15 @@ for (const locale of ['uk', 'es']) {
   }
   for (const meta of available) {
     const locFilePath = path.join(locDir, meta.file);
-    if (!fs.existsSync(locFilePath) && locale !== 'es') continue;
+    if (!fs.existsSync(locFilePath) && allowsMissingFiles(locale)) continue;
     const locRaw = fs.readFileSync(locFilePath, 'utf8');
-    if (locale === 'es' && CYRILLIC_RE.test(locRaw)) {
+    if (strict && CYRILLIC_RE.test(locRaw)) {
       const badLine = locRaw.split(/\r?\n/).findIndex((l) => CYRILLIC_RE.test(l)) + 1;
-      throw new Error(`es/${meta.file} contains untranslated Cyrillic at line ${badLine}`);
+      throw new Error(`${locale}/${meta.file} contains untranslated Cyrillic at line ${badLine}`);
     }
     const ruLesson = JSON.parse(fs.readFileSync(path.join(dataDir, meta.file), 'utf8'));
     const locLesson = JSON.parse(locRaw);
-    if (locale === 'es') checkSpanishFields(ruLesson, locLesson, `es/${meta.file}`);
+    if (strict) checkStrictLocaleFields(ruLesson, locLesson, `${locale}/${meta.file}`);
     const checkIds = (field) => {
       const ruIds = ruLesson[field].map((x) => x.id);
       const locIds = locLesson[field].map((x) => x.id);
@@ -619,6 +621,9 @@ for (const locale of ['uk', 'es']) {
     checkIds('practiceTopics');
     checkIds('practiceExercises');
     checkIds('cards');
+    if (locale === 'en' && /\((?:CH|Swiss|CH only|in CH|in Switzerland|Switzerland only)\)/i.test(locRaw)) {
+      throw new Error(`en/${meta.file} must not contain (CH)/(Switzerland) markers in translations`);
+    }
     for (const ins of locLesson.insights) {
       assertEditorialHygiene(ins.title, `${locale}/${meta.file} ${ins.id}.title`);
       assertEditorialHygiene(ins.body, `${locale}/${meta.file} ${ins.id}.body`);

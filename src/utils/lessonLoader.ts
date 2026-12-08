@@ -26,6 +26,7 @@ export function clearLoaderCaches(): void {
 function langBasePath(lang: UiLang): string {
   if (lang === 'uk') return './data/lessons/uk';
   if (lang === 'es') return './data/lessons/es';
+  if (lang === 'en') return './data/lessons/en';
   return './data/lessons';
 }
 
@@ -40,12 +41,14 @@ async function fetchWithUkFallback(primaryUrl: string, fallbackUrl: string, lang
 }
 
 function formatCatalogError(lang: UiLang, status: number): string {
+  if (lang === 'en') return `Could not load the lesson catalogue (${status}).`;
   if (lang === 'es') return `No se pudo cargar el catálogo de lecciones (${status}).`;
   if (lang === 'uk') return `Не вдалося завантажити каталог лекцій (${status}).`;
   return `Не удалось загрузить каталог лекций (${status})`;
 }
 
 function formatLessonError(lang: UiLang, lessonId: number, status: number): string {
+  if (lang === 'en') return `Could not load Lesson ${lessonId} (${status}).`;
   if (lang === 'es') return `No se pudo cargar la lección ${lessonId} (${status}).`;
   if (lang === 'uk') return `Не вдалося завантажити лекцію ${lessonId} (${status}).`;
   return `Не удалось загрузить лекцию ${lessonId} (${status})`;

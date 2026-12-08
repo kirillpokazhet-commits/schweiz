@@ -44,6 +44,7 @@ interface SettingsSheetProps {
 const DAILY_LIMIT_OPTIONS = [10, 15, 20, 30];
 
 const UI_LANG_OPTIONS: { value: UiLang; label: string; spanishLabel: string }[] = [
+  { value: 'en', label: 'English', spanishLabel: 'Inglés' },
   { value: 'ru', label: 'Русский', spanishLabel: 'Ruso' },
   { value: 'uk', label: 'Українська', spanishLabel: 'Ucraniano' },
   { value: 'es', label: 'Español', spanishLabel: 'Español' },
@@ -124,7 +125,7 @@ export function SettingsSheet({
     { value: 1.1, label: t.rateFast },
   ];
 
-  const langCode = settings.uiLang === 'es' ? 'ES' : settings.uiLang === 'uk' ? 'UK' : 'RU';
+  const langCode = settings.uiLang.toUpperCase();
   const directionOptions: { value: CardDirection; label: string }[] = [
     { value: 'de-ru', label: `DE → ${langCode}` },
     { value: 'ru-de', label: `${langCode} → DE` },

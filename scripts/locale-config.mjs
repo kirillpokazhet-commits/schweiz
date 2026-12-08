@@ -1,0 +1,16 @@
+// Shared locale settings for validate-data and verify-app.
+// 'ru' is the source of truth; every other locale must mirror its structure.
+export const TRANSLATED_LOCALES = ['uk', 'es', 'en'];
+
+// Locales checked strictly: no Cyrillic leftovers, every non-Cyrillic field
+// must stay identical to the ru source, every lesson file must exist.
+export const STRICT_LOCALES = ['es', 'en'];
+
+// TEMPORARY: while en lessons are being generated, missing en/lesson-XX.json
+// files are tolerated. Set to false after Lesson 14 is done (strict mode for all 14).
+export const EN_ALLOW_PARTIAL = true;
+
+export function allowsMissingFiles(locale) {
+  if (locale === 'en') return EN_ALLOW_PARTIAL;
+  return !STRICT_LOCALES.includes(locale);
+}

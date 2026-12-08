@@ -129,6 +129,10 @@ export function reviewCard(
 }
 
 export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
+  if (lang === 'en') {
+    if (days <= 0) return 'now';
+    return days === 1 ? '1 day' : `${days} days`;
+  }
   if (days <= 0) {
     if (lang === 'es') return 'ahora';
     return lang === 'uk' ? 'зараз' : 'сейчас';
@@ -146,6 +150,7 @@ export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
 }
 
 export function formatIntervalShortRu(days: number, lang: UiLang = 'ru'): string {
+  if (lang === 'en') return days <= 0 ? 'now' : `${days} d`;
   if (days <= 0) {
     if (lang === 'es') return 'ahora';
     return lang === 'uk' ? 'зараз' : 'сейчас';

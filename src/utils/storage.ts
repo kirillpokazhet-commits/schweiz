@@ -100,7 +100,7 @@ function sanitizeLessonProgress(raw: unknown): LessonProgress {
 function sanitizeSettings(raw: unknown): AppSettings {
   if (!raw || typeof raw !== 'object') return { ...DEFAULT_SETTINGS };
   const r = raw as Record<string, unknown>;
-  const uiLang: UiLang = r.uiLang === 'uk' || r.uiLang === 'es' ? r.uiLang : 'ru';
+  const uiLang: UiLang = r.uiLang === 'uk' || r.uiLang === 'es' || r.uiLang === 'en' ? r.uiLang : 'ru';
   const dailyNewLimit =
     typeof r.dailyNewLimit === 'number' && r.dailyNewLimit >= 5 && r.dailyNewLimit <= 100
       ? Math.round(r.dailyNewLimit)
@@ -314,7 +314,9 @@ export function computeStreak(
   const jsDay = todayDate.getDay();
   const mondayDelta = jsDay === 0 ? -6 : 1 - jsDay;
   const labels =
-    uiLang === 'es'
+    uiLang === 'en'
+      ? ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']
+      : uiLang === 'es'
       ? ['Lu', 'Ma', 'Mi', 'Ju', 'Vi', 'Sá', 'Do']
       : uiLang === 'uk'
         ? ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд']
