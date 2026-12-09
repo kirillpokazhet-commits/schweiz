@@ -110,6 +110,10 @@ assert.equal(formatIntervalRu(0, 'en'), 'now');
 assert.equal(formatIntervalRu(1, 'en'), '1 day');
 assert.equal(formatIntervalRu(8, 'en'), '8 days');
 assert.equal(formatIntervalShortRu(8, 'en'), '8 d');
+assert.equal(formatIntervalRu(0, 'it'), 'ora');
+assert.equal(formatIntervalRu(1, 'it'), '1 giorno');
+assert.equal(formatIntervalRu(8, 'it'), '8 giorni');
+assert.equal(formatIntervalShortRu(8, 'it'), '8 g');
 
 // 3. Verify due reviews ALWAYS come before unseen cards regardless of card order
 const cards = [{ id: 'unseen-1' }, { id: 'future-1' }, { id: 'due-1' }, { id: 'unseen-2' }];
@@ -190,6 +194,12 @@ assert.equal(state.settings.uiLang, 'uk');
   assert.deepEqual(
     computeStreak({}, Date.now(), 0, 'en').weekDays.map((d) => d.label),
     ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']
+  );
+  const itState = importStorageJson(exportStorageJson(updateSettings(state, { uiLang: 'it' })));
+  assert.equal(itState.settings.uiLang, 'it', 'uiLang it must survive backup round-trip');
+  assert.deepEqual(
+    computeStreak({}, Date.now(), 0, 'it').weekDays.map((d) => d.label),
+    ['Lu', 'Ma', 'Me', 'Gi', 'Ve', 'Sa', 'Do']
   );
 }
 assert.equal(state.settings.speechEngine, 'system');
@@ -309,6 +319,23 @@ assert.ok(
   !precacheUrls.some((u) => u.endsWith('.mp3')),
   'MP3 audio files must be runtime-cached, not bloated into Workbox precache'
 );
+assert.ok(
+  fs.existsSync(path.join(distDir, 'release-notes.json')),
+  'Missing release-notes.json in dist/'
+);
+assert.ok(
+  !uniquePrecacheUrls.has('release-notes.json'),
+  'release-notes.json must not be precached so update banners fetch fresh incoming notes'
+);
+const releaseNotes = JSON.parse(
+  fs.readFileSync(path.join(distDir, 'release-notes.json'), 'utf8')
+);
+for (const lang of ['ru', ...TRANSLATED_LOCALES]) {
+  assert.ok(
+    typeof releaseNotes?.notes?.[lang] === 'string' && releaseNotes.notes[lang].trim().length > 0,
+    `release-notes.json must contain a non-empty note for locale "${lang}"`
+  );
+}
 
 const index = JSON.parse(
   fs.readFileSync(path.join(distDir, 'data/lessons/index.json'), 'utf8')
@@ -324,6 +351,11 @@ for (const meta of index.lessons.filter((l) => l.status === 'available')) {
   if (!allowsMissingFiles('en') || fs.existsSync(path.resolve(process.cwd(), enRel))) {
     assert.ok(fs.existsSync(path.join(distDir, enRel)), `Missing ${enRel} in dist/`);
     assert.ok(uniquePrecacheUrls.has(enRel), `Workbox sw.js must precache ${enRel}`);
+  }
+  const itRel = `data/lessons/it/${meta.file}`;
+  if (!allowsMissingFiles('it') || fs.existsSync(path.resolve(process.cwd(), itRel))) {
+    assert.ok(fs.existsSync(path.join(distDir, itRel)), `Missing ${itRel} in dist/`);
+    assert.ok(uniquePrecacheUrls.has(itRel), `Workbox sw.js must precache ${itRel}`);
   }
 }
 

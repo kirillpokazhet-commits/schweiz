@@ -48,6 +48,7 @@ const UI_LANG_OPTIONS: { value: UiLang; label: string; spanishLabel: string }[] 
   { value: 'ru', label: 'Русский', spanishLabel: 'Ruso' },
   { value: 'uk', label: 'Українська', spanishLabel: 'Ucraniano' },
   { value: 'es', label: 'Español', spanishLabel: 'Español' },
+  { value: 'it', label: 'Italiano', spanishLabel: 'Italiano' },
 ];
 
 const SPEECH_LANG_SAMPLES: Record<SpeechLangPref, string> = {
@@ -181,7 +182,12 @@ export function SettingsSheet({
           try {
             await navigator.share({
               files: [shareFile],
-              title: settings.uiLang === 'es' ? 'Copia de seguridad de Schritte Plus A1' : 'Schritte Plus A1 Backup',
+              title:
+                settings.uiLang === 'es'
+                  ? 'Copia de seguridad de Schritte Plus A1'
+                  : settings.uiLang === 'it'
+                    ? 'Backup di Schritte Plus A1'
+                    : 'Schritte Plus A1 Backup',
             });
             onMarkBackupSaved();
             setBackupMsg({ kind: 'ok', text: t.msgBackupSaved });

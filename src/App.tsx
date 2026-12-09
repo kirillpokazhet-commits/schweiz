@@ -27,6 +27,7 @@ import type {
   LessonData,
   LessonsIndex,
   SrsState,
+  UiLang,
 } from './types/lesson';
 import { UI_STRINGS, UiLangContext } from './utils/i18n';
 import {
@@ -81,6 +82,9 @@ export function App() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [streakOpen, setStreakOpen] = useState(false);
   const [pwaUpdateReady, setPwaUpdateReady] = useState(() => Boolean(window.__pwaUpdateReady));
+  const [pwaReleaseNotes, setPwaReleaseNotes] = useState<Partial<Record<UiLang, string>> | null>(
+    null
+  );
   const [dayTick, setDayTick] = useState(0);
 
   const uiLang = storage.settings.uiLang;
@@ -146,6 +150,23 @@ export function App() {
       window.removeEventListener('storage', onStorageSync);
     };
   }, []);
+
+  // Fetch incoming release notes from the network (bypassing old SW cache)
+  useEffect(() => {
+    if (!pwaUpdateReady) return;
+    let cancelled = false;
+    fetch(`./release-notes.json?t=${Date.now()}`, { cache: 'no-store' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { notes?: Partial<Record<UiLang, string>> } | null) => {
+        if (!cancelled && data?.notes && typeof data.notes === 'object') {
+          setPwaReleaseNotes(data.notes);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [pwaUpdateReady]);
 
   // Sync active speech synthesis settings globally across all screens
   useEffect(() => {
@@ -354,11 +375,20 @@ export function App() {
     );
   }
 
+  const pwaUpdateNote =
+    pwaReleaseNotes?.[uiLang]?.trim() ||
+    pwaReleaseNotes?.en?.trim() ||
+    pwaReleaseNotes?.ru?.trim() ||
+    null;
+
   const topBanners = (
     <>
       {pwaUpdateReady && (
-        <div className="system-banner">
-          <span>{t.pwaUpdateAvailable}</span>
+        <div className="system-banner" role="status">
+          <div className="system-banner-copy">
+            <span className="system-banner-title">{t.pwaUpdateAvailable}</span>
+            {pwaUpdateNote && <span className="system-banner-note">{pwaUpdateNote}</span>}
+          </div>
           <button type="button" className="btn-banner-action" onClick={handleApplyPwaUpdate}>
             {t.pwaUpdateBtn}
           </button>

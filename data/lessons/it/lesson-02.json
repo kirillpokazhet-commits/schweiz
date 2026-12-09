@@ -1,0 +1,3885 @@
+{
+  "id": 2,
+  "insights": [
+    {
+      "id": "ins-02-1a",
+      "variant": "rule",
+      "badge": "Come va",
+      "title": "Come chiedere «Come va?» e rispondere",
+      "body": "In tedesco si chiede letteralmente «come ti / Le va», quindi al posto di `du` e `Sie` si usano le forme `dir` (a te) e `Ihnen` (a Lei). La forma breve `Wie geht's?` (abbreviazione di `Wie geht es?`) va bene in entrambi i casi, mentre la domanda di rimando cambia sempre in base al registro.",
+      "cards": [
+        {
+          "title": "Chiedere «Come va?» (du vs Sie)",
+          "badge": "Dialogo",
+          "lines": [
+            "Con «tu»: **Wie geht es dir?** / **Wie geht's?** → domanda di rimando: **Und dir?**\nCome stai? — E tu?",
+            "Con «Lei»: **Wie geht es Ihnen?** / **Wie geht's?** → domanda di rimando: **Und Ihnen?**\nCome sta? — E Lei?"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Cinque livelli di risposta — da «super» a «non tanto bene»",
+        "headers": [
+          "In tedesco",
+          "Significato"
+        ],
+        "rows": [
+          [
+            "**Super!**",
+            "Super!"
+          ],
+          [
+            "**Danke, sehr gut.**",
+            "Grazie, molto bene."
+          ],
+          [
+            "**Gut, danke.** / **Auch gut, danke.**",
+            "Bene, grazie. / Anche bene, grazie."
+          ],
+          [
+            "**Es geht.**",
+            "Così così (abbastanza bene)."
+          ],
+          [
+            "**Ach, nicht so gut.**",
+            "Eh, non tanto bene."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Melodia e accento (Satzmelodie und Satzakzent)",
+        "text": "• **La voce sale nelle domande** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **La voce scende nelle risposte** — *Sehr **gut**.*, ***Auch** gut.*, ***Nicht** so gut!*, *Es **geht**.*\n• **Accento** — nella prima domanda metti in risalto il verbo `geht`, in quella di rimando `dir` o `Ihnen`, e nelle risposte `gut`, `Auch` o `Nicht`."
+      },
+      "examples": [
+        {
+          "de": "Hallo, Tim. Wie geht's? — Danke, gut. Und wie geht es dir?",
+          "ru": "Ciao, Tim. Come va? — Grazie, bene. E tu come stai?"
+        },
+        {
+          "de": "Guten Morgen, Frau Gantner. Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
+          "ru": "Buongiorno, signora Gantner. Come sta? — Grazie, molto bene. E Lei?"
+        },
+        {
+          "de": "Wie geht's? — Ach, nicht so gut.",
+          "ru": "Come va? — Eh, non tanto bene."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-1b",
+      "variant": "rule",
+      "badge": "Famiglia",
+      "title": "Membri della famiglia e parole solo al plurale",
+      "body": "I nomi dei familiari si memorizzano facilmente a coppie per genere (`der` e `die`). Ricorda a parte tre parole collettive che non hanno il singolare e prendono sempre l'articolo plurale (**Plural**) `die`: `die Eltern`, `die Grosseltern`, `die Geschwister`.",
+      "table": {
+        "caption": "Lessico della famiglia",
+        "headers": [
+          "Uomo (der)",
+          "Donna (die)",
+          "Insieme (Plural)"
+        ],
+        "rows": [
+          [
+            "der Vater\n*padre*",
+            "die Mutter\n*madre*",
+            "**die Eltern**\n*genitori*"
+          ],
+          [
+            "der Bruder\n*fratello*",
+            "die Schwester\n*sorella*",
+            "**die Geschwister**\n*fratelli e sorelle*"
+          ],
+          [
+            "der Sohn\n*figlio*",
+            "die Tochter\n*figlia*",
+            "**die Kinder**\n*(das Kind — bambino/figlio)*"
+          ],
+          [
+            "der Mann / Ehemann\n*marito*",
+            "die Frau / Ehefrau\n*moglie*",
+            "**das Ehepaar**\n*coppia sposata*"
+          ],
+          [
+            "der Grossvater\n*nonno*",
+            "die Grossmutter\n*nonna*",
+            "**die Grosseltern**\n*nonni*"
+          ],
+          [
+            "der Enkel\n*nipote (m.)*",
+            "die Enkelin\n*nipote (f.)*",
+            "**die Enkel / Enkelkinder**\n*nipoti*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Nonni in Svizzera",
+        "text": "Nello standard svizzero si dice **Grossmutter** e **Grossvater**, mentre nel dialetto parlato di Zurigo si usano **Grosi** e **Grosspapi**."
+      },
+      "examples": [
+        {
+          "de": "Das sind die Eltern von Tim: die Mutter und der Vater.",
+          "ru": "Questi sono i genitori di Tim: la madre e il padre."
+        },
+        {
+          "de": "Das sind meine Geschwister: mein Bruder und meine Schwester.",
+          "ru": "Questi sono i miei fratelli: mio fratello e mia sorella."
+        },
+        {
+          "de": "Walter ist der Grossvater von Lili.",
+          "ru": "Walter è il nonno di Lili."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-1c",
+      "variant": "rule",
+      "badge": "Appartenenza · von e -s",
+      "title": "Come dire «il fratello di Tim» o «l'insegnante di Lara»",
+      "body": "In tedesco esistono due modi equivalenti per indicare di chi è un familiare o un conoscente: con la preposizione `von` (universale) oppure aggiungendo `-s` direttamente al nome proprio (più breve, senza apostrofo).",
+      "table": {
+        "caption": "Due modi per esprimere il possesso",
+        "headers": [
+          "Con von (e articolo)",
+          "Con -s (senza articolo)"
+        ],
+        "rows": [
+          [
+            "**der Bruder von Tim**\n*il fratello di Tim*",
+            "**Tims Bruder**\n*il fratello di Tim*"
+          ],
+          [
+            "**der Vater von Lara**\n*il padre di Lara*",
+            "**Laras Vater**\n*il padre di Lara*"
+          ],
+          [
+            "**die Enkelin von Walter**\n*la nipote di Walter*",
+            "**Walters Enkelin**\n*la nipote di Walter*"
+          ],
+          [
+            "**der Deutschlehrer von Lara**\n*l'insegnante di tedesco di Lara*",
+            "**Laras Deutschlehrer**\n*l'insegnante di tedesco di Lara*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Se il nome finisce in -s, -z o -x",
+        "text": "Con nomi come `Lukas` o `Tobias` è più comodo usare `von`: **der Bruder von Lukas** (nello scritto a volte si mette l'apostrofo: *Lukas' Bruder*)."
+      },
+      "examples": [
+        {
+          "de": "Lili ist Walters Enkelin.",
+          "ru": "Lili è la nipote di Walter."
+        },
+        {
+          "de": "Tim ist nicht der Deutschlehrer von Lara.",
+          "ru": "Tim non è l'insegnante di tedesco di Lara."
+        },
+        {
+          "de": "Das sind Laras Grosseltern.",
+          "ru": "Questi sono i nonni di Lara."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2a",
+      "variant": "rule",
+      "badge": "mein, dein, Ihr",
+      "title": "Articoli possessivi: mein / meine, dein / deine, Ihr / Ihre",
+      "body": "Gli articoli possessivi (*Possessivartikel* — «mio, tuo, Suo») stanno davanti al sostantivo al posto di `der / die / das`. La desinenza `-e` dipende solo dal genere **della parola che segue**, non da chi parla: sia un uomo sia una donna dicono `mein Vater` e `meine Mutter`.",
+      "table": {
+        "caption": "Forme di mein, dein, Ihr",
+        "headers": [
+          "Di chi",
+          "der / das (senza -e)",
+          "die / Plural (+ -e)"
+        ],
+        "rows": [
+          [
+            "ich\n*mio*",
+            "**mein** Bruder / **mein** Kind\n*mio fratello / mio figlio*",
+            "**meine** Tochter / **meine** Kinder\n*mia figlia / i miei figli*"
+          ],
+          [
+            "du\n*tuo*",
+            "**dein** Bruder / **dein** Kind\n*tuo fratello / tuo figlio*",
+            "**deine** Tochter / **deine** Kinder\n*tua figlia / i tuoi figli*"
+          ],
+          [
+            "Sie\n*Suo*",
+            "**Ihr** Bruder / **Ihr** Kind\n*Suo fratello / Suo figlio*",
+            "**Ihre** Tochter / **Ihre** Kinder\n*Sua figlia / i Suoi figli*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Perché Ihr si scrive con la maiuscola",
+        "text": "Il cortese **Ihr / Ihre** («Suo / Sua / Suoi») si scrive sempre con la lettera maiuscola anche in mezzo alla frase, per non confonderlo con `ihr` («voi», amici) e `ihr` («suo» di lei)."
+      },
+      "examples": [
+        {
+          "de": "Das ist mein Mann und das sind meine Kinder.",
+          "ru": "Questo è mio marito e questi sono i miei figli."
+        },
+        {
+          "de": "Wer ist das? Ihre Tochter? — Nein, das ist meine Enkelin Lili.",
+          "ru": "Chi è? Sua figlia? — No, è mia nipote Lili."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2b",
+      "variant": "rule",
+      "badge": "Das ist · Das sind",
+      "title": "Presentare le persone: Das ist vs Das sind e la trappola Name",
+      "body": "Quando mostri una persona in foto o presenti qualcuno di persona, il verbo cambia solo in base al numero: una persona oppure più persone.",
+      "cards": [
+        {
+          "title": "Una persona → Das ist",
+          "badge": "Singular",
+          "lines": [
+            "**Das ist** mein Vater. / **Das ist** meine Frau. / **Das ist** mein Kind.\nQuesto è mio padre. / Questa è mia moglie. / Questo è mio figlio."
+          ]
+        },
+        {
+          "title": "Due o più → Das sind",
+          "badge": "Plural",
+          "lines": [
+            "**Das sind** meine Eltern. / **Das sind** Tim und Lara.\nQuesti sono i miei genitori. / Questi sono Tim e Lara."
+          ]
+        },
+        {
+          "title": "Trappola frequente: Name, Vorname e Familie",
+          "badge": "controlla il genere",
+          "lines": [
+            "`der Name` e `der Vorname` sono maschili → senza `-e`: **mein Name**, **mein Vorname** *(non meine Vorname)*\n*Mein Vorname ist Ines.* (Il mio nome è Ines.)",
+            "`die Familie` è femminile → con `-e`: **meine Familie**\n*Das ist meine Familie.* (Questa è la mia famiglia.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Ritmo della frase (Rhythmus)",
+        "text": "Nelle frasi di presentazione l'accento cade sul nome del familiare, mentre `mein / meine` si pronunciano rapidi e leggeri: *Das ist meine **Toch**ter. · Das sind meine **Kin**der.*"
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, mein Name ist nicht Ammann, ich heisse Marti.",
+          "ru": "Mi scusi, il mio cognome non è Ammann, mi chiamo Marti."
+        },
+        {
+          "de": "Das ist meine Familie. Das sind meine Eltern und das ist mein Bruder.",
+          "ru": "Questa è la mia famiglia. Questi sono i miei genitori e questo è mio fratello."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2c",
+      "variant": "tip",
+      "badge": "Dialogo sulle foto",
+      "title": "Come chiedere della famiglia e alternare mein ↔ dein / Ihr",
+      "body": "Parlando di foto di famiglia l'articolo cambia continuamente: chi chiede parla dei **tuoi / Suoi** familiari (`dein / Ihr`), mentre tu rispondi parlando dei **miei** (`mein`). Dopo la presentazione, per continuare a parlare della persona si usa `er` (lui) o `sie` (lei).",
+      "cards": [
+        {
+          "title": "Domande sulle foto e reazioni brevi",
+          "badge": "oder? / genau",
+          "lines": [
+            "Wer ist das? **Dein** Bruder? — Nein, das ist **mein** Vater.\nChi è? Tuo fratello? — No, è mio padre.",
+            "Maria ist **deine** Ehefrau? — **Nein, falsch.**\nMaria è tua moglie? — No, sbagliato.",
+            "Maria ist **deine** Schwester, **oder**? — **Ja, genau.**\nMaria è tua sorella, vero? — Sì, esatto."
+          ]
+        },
+        {
+          "title": "Breve descrizione dei familiari",
+          "badge": "Esempio",
+          "lines": [
+            "Das ist mein Bruder. **Er** kommt aus Polen und **er** lebt jetzt in Bern.\nQuesto è mio fratello. Viene dalla Polonia e adesso vive a Berna.",
+            "Das sind meine Grosseltern. **Sie** leben in Luzern.\nQuesti sono i miei nonni. Vivono a Lucerna."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das sind meine Geschwister: mein Bruder Emre und meine Schwester Ahu.",
+          "ru": "Questi sono i miei fratelli: mio fratello Emre e mia sorella Ahu."
+        },
+        {
+          "de": "Und wer ist das? Auch Ihre Schwester? — Nein, das ist meine Frau.",
+          "ru": "E questa chi è? Anche Sua sorella? — No, è mia moglie."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3a",
+      "variant": "rule",
+      "badge": "Pronomi · tutte le 6 persone",
+      "title": "Pronomi personali: er, sie, wir, ihr, sie / Sie",
+      "body": "Per parlare non solo di te, ma anche della famiglia, degli amici o dei colleghi, servono tutti i pronomi personali (*Personalpronomen*). In tedesco esistono due forme diverse per «voi / Lei»: `ihr` (gruppo di amici o bambini) e `Sie` (cortese, a una persona o a un gruppo).",
+      "table": {
+        "caption": "Tutti i pronomi personali",
+        "headers": [
+          "Pronome",
+          "Significato ed esempio"
+        ],
+        "rows": [
+          [
+            "**ich** / **du**",
+            "io / tu — *Ich bin Lara. Wer bist du?*"
+          ],
+          [
+            "**er**",
+            "lui — *Tim → **Er** kommt aus Kanada.* (Viene dal Canada.)"
+          ],
+          [
+            "**sie** *(Sg.)*",
+            "lei — *Lara → **Sie** kommt aus Polen.* (Viene dalla Polonia.)"
+          ],
+          [
+            "**wir**",
+            "noi — *Wir kommen aus Bosnien.* (Veniamo dalla Bosnia.)"
+          ],
+          [
+            "**ihr**",
+            "voi (amici, bambini) — *Wer seid ihr? Woher kommt ihr?*"
+          ],
+          [
+            "**sie** *(Pl.)*",
+            "loro — *Lara und Tim → **Sie** wohnen in Zürich.*"
+          ],
+          [
+            "**Sie**",
+            "Lei (cortese, maiuscolo) — *Wo wohnen Sie?* (Dove abita Lei?)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Come distinguere le tre forme di «sie»",
+        "text": "Guarda la desinenza del verbo e la lettera maiuscola:\n• **sie** (lei) → verbo in `-t` o `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (loro) → verbo in `-en` o `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (Lei) → sempre maiuscolo anche in mezzo alla frase (*Woher kommen **Sie**?*)"
+      },
+      "examples": [
+        {
+          "de": "Das sind Amir und Maya Navid. Sie kommen aus dem Iran.",
+          "ru": "Questi sono Amir e Maya Navid. Vengono dall'Iran."
+        },
+        {
+          "de": "Hallo, wer seid ihr? — Wir sind Merima und Anisa.",
+          "ru": "Ciao, chi siete? — Siamo Merima e Anisa."
+        },
+        {
+          "de": "Das ist meine Familie. Sie ist international.",
+          "ru": "Questa è la mia famiglia. È internazionale (die Familie è femminile, quindi sie ist)."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3b",
+      "variant": "rule",
+      "badge": "Coniugazione · leben, heissen, sprechen",
+      "title": "Verbi regolari e due particolarità: heissen e sprechen",
+      "body": "I verbi regolari (`leben`, `wohnen`, `lernen`, `kommen`) seguono tutti lo stesso schema in tutte le sei persone: si prende la radice senza `-en` e si aggiungono `-e, -st, -t, -en, -t, -en`. I verbi `heissen` e `sprechen` hanno ciascuno una particolarità chiara.",
+      "table": {
+        "caption": "Coniugazione di leben, heissen, sprechen (Präsens)",
+        "headers": [
+          "Chi",
+          "leben\n*vivere*",
+          "heissen\n*chiamarsi*",
+          "sprechen\n*parlare*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "leb**e**",
+            "heiss**e**",
+            "sprech**e**"
+          ],
+          [
+            "du",
+            "leb**st**",
+            "heiss**t**",
+            "spr**i**ch**st**"
+          ],
+          [
+            "er / sie",
+            "leb**t**",
+            "heiss**t**",
+            "spr**i**ch**t**"
+          ],
+          [
+            "wir",
+            "leb**en**",
+            "heiss**en**",
+            "sprech**en**"
+          ],
+          [
+            "ihr",
+            "leb**t**",
+            "heiss**t**",
+            "sprech**t**"
+          ],
+          [
+            "sie / Sie",
+            "leb**en**",
+            "heiss**en**",
+            "sprech**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Tre dettagli e la preposizione in",
+        "text": "• **heissen**: la radice finisce già in `ss`, quindi con `du` si aggiunge solo `-t` (**du heisst**, non *heissst*).\n• **sprechen**: il cambio vocalico `e → i` avviene solo con `du` ed `er/sie` (`du sprichst`, `er spricht`), mentre con `ihr` torna la `e` — **ihr sprecht**.\n• **leben / wohnen + in**: città e quasi tutti i paesi vanno senza articolo (*in Bern*, *in Polen*), mentre la Svizzera vuole sempre l'articolo (*in der Schweiz*)."
+      },
+      "examples": [
+        {
+          "de": "Das ist Marie. Sie kommt aus Frankreich und wohnt in Rapperswil.",
+          "ru": "Questa è Marie. Viene dalla Francia e abita a Rapperswil."
+        },
+        {
+          "de": "Ihr sprecht gut Deutsch! — Danke, wir lernen zusammen.",
+          "ru": "Parlate bene tedesco! — Grazie, studiamo insieme."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3c",
+      "variant": "rule",
+      "badge": "Verbi sein e haben",
+      "title": "I due verbi irregolari principali: sein e haben",
+      "body": "`sein` (essere) e `haben` (avere) compaiono quasi in ogni dialogo sulla famiglia e nei moduli. Memorizza tutte le forme — in particolare `ihr seid` e la caduta della `b` in `du hast / er hat`.",
+      "table": {
+        "caption": "Coniugazione completa di sein e haben",
+        "headers": [
+          "Chi",
+          "sein\n*essere*",
+          "haben\n*avere*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "**bin**",
+            "hab**e**"
+          ],
+          [
+            "du",
+            "**bist**",
+            "**hast** *(senza b)*"
+          ],
+          [
+            "er / sie",
+            "**ist**",
+            "**hat** *(senza b)*"
+          ],
+          [
+            "wir",
+            "**sind**",
+            "hab**en**"
+          ],
+          [
+            "ihr",
+            "**seid**",
+            "hab**t** *(con b)*"
+          ],
+          [
+            "sie / Sie",
+            "**sind**",
+            "hab**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "«Non ho figli» — con keine",
+        "text": "In tedesco non si dice *Ich habe nicht Kinder*. Davanti a un sostantivo senza articolo si usa l'articolo negativo **keine**: *Ich habe **keine** Kinder.* (Non ho figli.) Nella prossima lezione vedremo `kein / keine` nel dettaglio."
+      },
+      "examples": [
+        {
+          "de": "Hast du Kinder? — Nein, ich habe keine Kinder. Meine Schwester hat zwei Kinder.",
+          "ru": "Hai figli? — No, non ho figli. Mia sorella ha due figli."
+        },
+        {
+          "de": "Seid ihr verheiratet? Habt ihr Kinder? — Ja, wir haben ein Kind.",
+          "ru": "Siete sposati? Avete figli? — Sì, abbiamo un figlio."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4a",
+      "variant": "rule",
+      "badge": "Numeri 0–20",
+      "title": "Contare da 0 a 20, età e numero di telefono",
+      "body": "I numeri da 0 a 12 si imparano a memoria, mentre da 13 a 19 si aggiunge `-zehn` (dieci) alla cifra. Nel 16 e nel 17 la radice si accorcia leggermente per facilitare la pronuncia.",
+      "table": {
+        "caption": "Numeri da 0 a 20",
+        "headers": [
+          "0–10",
+          "11–20"
+        ],
+        "rows": [
+          [
+            "0 — **null** · 1 — **eins**",
+            "11 — **elf** · 12 — **zwölf**"
+          ],
+          [
+            "2 — **zwei** · 3 — **drei**",
+            "13 — **dreizehn** · 14 — **vierzehn**"
+          ],
+          [
+            "4 — **vier** · 5 — **fünf**",
+            "15 — **fünfzehn** · 16 — **sechzehn** *(senza s)*"
+          ],
+          [
+            "6 — **sechs** · 7 — **sieben**",
+            "17 — **siebzehn** *(senza en)* · 18 — **achtzehn**"
+          ],
+          [
+            "8 — **acht** · 9 — **neun** · 10 — **zehn**",
+            "19 — **neunzehn** · 20 — **zwanzig**"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Età e numero di telefono",
+          "badge": "Dialogo",
+          "lines": [
+            "**Wie alt sind Sie / bist du?** — Ich bin zwanzig (Jahre alt).\nQuanti anni ha / hai? — Ho vent'anni.",
+            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\nQuanti anni hanno i Suoi figli? — Mia figlia ha otto anni e mio figlio cinque.",
+            "**Wie ist Ihre Telefonnummer?** — 061 211 01 89.\nQual è il Suo numero di telefono? (i numeri si dettano cifra per cifra o a coppie: *15 11 08 — fünfzehn, elf, null, acht*)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "eins vs ein",
+        "text": "Il numero 1 da solo, contando o in un numero di telefono, è **eins** (*eins, zwei, drei*). Davanti a un sostantivo cade la `s`: *ein Kind* (un bambino), *eine Tochter* (una figlia), *ein Jahr* (un anno)."
+      },
+      "examples": [
+        {
+          "de": "Lara ist zwanzig Jahre alt.",
+          "ru": "Lara ha vent'anni."
+        },
+        {
+          "de": "Mein Bruder Luca ist dreizehn und meine Tochter ist acht.",
+          "ru": "Mio fratello Luca ha tredici anni e mia figlia otto."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4b",
+      "variant": "rule",
+      "badge": "Domande del modulo",
+      "title": "Intervista: W-Fragen e domande sì / no",
+      "body": "In un'intervista sui dati personali si alternano due tipi di domande: con parola interrogativa (`Wo`, `Wie` — verbo in seconda posizione) e domande chiuse sì / no (il verbo passa al 1° posto).",
+      "table": {
+        "caption": "Ordine delle parole nelle domande dell'intervista",
+        "headers": [
+          "Tipo di domanda",
+          "1ª posizione",
+          "2ª posizione",
+          "Resto"
+        ],
+        "rows": [
+          [
+            "W-Frage",
+            "**Wo**",
+            "**wohnen**",
+            "Sie? *(Dove abita Lei?)*"
+          ],
+          [
+            "Domanda sì / no",
+            "**Sind**",
+            "Sie",
+            "verheiratet? *(È sposato/a?)*"
+          ],
+          [
+            "Domanda sì / no",
+            "**Haben**",
+            "Sie",
+            "Kinder? *(Ha figli?)*"
+          ],
+          [
+            "Domanda sì / no",
+            "**Wohnen**",
+            "Sie",
+            "in Basel? *(Abita a Basilea?)*"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Risposte naturali nell'intervista",
+          "badge": "Ja / Nein",
+          "lines": [
+            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\nÈ sposato/a? — Sì, sono sposato/a. / No, sono celibe / nubile.",
+            "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\nHa figli? — Sì, due. / No, non ho figli."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Intonazione delle domande sì / no",
+        "text": "Nelle domande senza parola interrogativa la voce alla fine sale sempre: *Sind Sie verheiratet? · Haben Sie Kinder?*"
+      },
+      "examples": [
+        {
+          "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
+          "ru": "È sposato/a? — No, sono divorziato/a."
+        },
+        {
+          "de": "Haben Sie Kinder? — Ja, ich habe drei Kinder.",
+          "ru": "Ha figli? — Sì, ho tre figli."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4c",
+      "variant": "rule",
+      "badge": "Modulo · Personalien",
+      "title": "Modulo, luogo di nascita e stato civile",
+      "body": "Nei moduli del corso di lingua, in banca e alla posta ricorrono sempre le stesse voci. Ricorda la coppia `Familienname = Nachname` (cognome) e la frase fissa per il luogo di nascita: `Ich bin in … geboren.`",
+      "table": {
+        "caption": "Voci del modulo e stato civile (Familienstand)",
+        "headers": [
+          "Nel modulo",
+          "Traduzione ed esempio di risposta"
+        ],
+        "rows": [
+          [
+            "**der Familienname / Nachname**",
+            "cognome (*Souza*)"
+          ],
+          [
+            "**das Heimatland**",
+            "paese d'origine (*Spanien, Portugal*)"
+          ],
+          [
+            "**der Geburtsort**",
+            "luogo di nascita (*Wo sind Sie geboren? — In Madrid.*)"
+          ],
+          [
+            "**der Wohnort**",
+            "luogo di residenza (*Wo wohnen Sie? — In Basel.*)"
+          ],
+          [
+            "**der Familienstand**",
+            "stato civile:\n**ledig** (celibe / nubile)\n**verheiratet** (sposato / sposata)\n**geschieden** (divorziato / divorziata)\n**verwitwet** (vedovo / vedova)"
+          ],
+          [
+            "**das Alter**",
+            "età (*Alter: 8 und 5*)"
+          ],
+          [
+            "**die Muttersprache / Fremdsprache**",
+            "lingua madre / lingua straniera"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Come si dice l'indirizzo della via in Svizzera",
+        "text": "In Svizzera davanti al nome della via si usa la preposizione **an**: *Ich wohne **an der** Kirschgartenstrasse 7 in Basel* (codice postale a 4 cifre: *4051 Basel*)."
+      },
+      "examples": [
+        {
+          "de": "Wo sind Sie geboren? — In Madrid. Und jetzt wohne ich in Basel.",
+          "ru": "Dove è nato/a? — A Madrid. E adesso abito a Basilea."
+        },
+        {
+          "de": "Ich wohne an der Kirschgartenstrasse 7 in Basel.",
+          "ru": "Abito in Kirschgartenstrasse 7 a Basilea."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-5a",
+      "variant": "swiss",
+      "badge": "In Svizzera · Geografia e lingue",
+      "title": "La Svizzera sulla cartina: 4 lingue, preposizione in e punti cardinali",
+      "body": "Per dire dove si trova sulla cartina una città, un fiume o un lago si usano il verbo `liegen` (trovarsi) e la preposizione `in`. Per dire «in Svizzera si parla…» si usa il pronome impersonale `man` con il verbo alla 3ª persona singolare (`er/sie`): *In der Schweiz spricht man Deutsch.*",
+      "table": {
+        "caption": "Dati principali sulla Svizzera",
+        "headers": [
+          "Che cosa",
+          "In tedesco"
+        ],
+        "rows": [
+          [
+            "Capitale (`die Hauptstadt`)",
+            "**Bern** (*Die Hauptstadt ist Bern.*)"
+          ],
+          [
+            "4 lingue ufficiali",
+            "**Deutsch**, **Französisch**, **Italienisch**, **Rätoromanisch** *(nei Grigioni)*"
+          ],
+          [
+            "Fiume a nord (`der Fluss`)",
+            "**der Rhein** (*im Norden*)"
+          ],
+          [
+            "Montagna a sud (`der Berg`)",
+            "**das Matterhorn** (*im Süden*)"
+          ],
+          [
+            "Laghi (`der See`)",
+            "**Genfersee**, **Neuenburgersee** *(im Westen)* · **Lago Maggiore** *(im Süden)* · **Bodensee**"
+          ],
+          [
+            "5 paesi confinanti",
+            "**D** (Deutschland) · **A** (Österreich) · **F** (Frankreich) · **I** (Italien) · **FL** (Liechtenstein)"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Preposizione in: città, paesi e punti cardinali",
+          "badge": "Präposition in",
+          "lines": [
+            "**in** (senza articolo) — città e quasi tutti i paesi: *in Bern*, *in Zürich*, *in Polen*, *in Italien*",
+            "**in der** — la Svizzera e le sue regioni: *in der Schweiz*, *in der Nordschweiz* (nella Svizzera settentrionale), *in der Südschweiz* (nella Svizzera meridionale)",
+            "**im** (`in dem`) — punti cardinali: **im Norden** (a nord), **im Süden** (a sud), **im Westen** (a ovest), **im Osten** (a est)",
+            "*Basel **liegt** in der Schweiz. · Lugano **liegt** im Süden.*\nBasilea si trova in Svizzera. · Lugano si trova a sud."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Bern ist die Hauptstadt der Schweiz.",
+          "ru": "Berna è la capitale della Svizzera."
+        },
+        {
+          "de": "In der Schweiz spricht man Deutsch, Französisch, Italienisch und Rätoromanisch.",
+          "ru": "In Svizzera si parla tedesco, francese, italiano e romancio."
+        },
+        {
+          "de": "Schaffhausen liegt in der Nordschweiz. Lugano liegt im Süden.",
+          "ru": "Sciaffusa si trova nella Svizzera settentrionale. Lugano si trova a sud."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-5b",
+      "variant": "tip",
+      "badge": "Vita quotidiana CH · Biblioteca",
+      "title": "Nazionalità e iscrizione alla biblioteca comunale",
+      "body": "La nazionalità dopo il verbo `sein` (come la professione) si usa **senza articolo**: *Er ist Schweizer* (È svizzero), *Meine Mutter ist Deutsche* (Mia madre è tedesca). Qui trovi anche le parole utili per iscriversi alla biblioteca comunale svizzera.",
+      "cards": [
+        {
+          "title": "Nazionalità (senza articolo)",
+          "badge": "sein + nazionalità",
+          "lines": [
+            "**der Schweizer / die Schweizerin** — svizzero / svizzera\n*Mein Freund heisst Peter. Er ist Schweizer.* (Il mio ragazzo si chiama Peter. È svizzero.)",
+            "**der Deutsche / die Deutsche** — tedesco / tedesca\n*Meine Mutter ist Deutsche.* (Mia madre è tedesca.)",
+            "*Mein Vater ist Kroate.* (Mio padre è croato.) · *Mein Mann ist Pole.* (Mio marito è polacco.)"
+          ]
+        },
+        {
+          "title": "Modulo in biblioteca (Gemeindebibliothek)",
+          "badge": "Iscrizione di un minore",
+          "subtitle": "Dalla tessera scolastica (Schülerausweis)",
+          "lines": [
+            "**das Geburtsdatum** — data di nascita · **die Nationalität** — nazionalità · **das Datum** — data",
+            "**weiblich** (femminile) / **männlich** (maschile) · **die Unterschrift** — firma",
+            "**erlauben** (permettere): *Ich erlaube meiner Tochter / meinem Sohn …* — Permetto a mia figlia / a mio figlio …",
+            "**ausleihen** (prendere in prestito): *Bücher* (libri), *Zeitschriften* (riviste), *Hörbücher* (audiolibri), *Spiele* (giochi)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Biblioteca e scuola in Svizzera",
+        "text": "• **die Gemeindebibliothek** — la biblioteca comunale, presente in quasi ogni comune svizzero (*Gemeinde*).\n• **die Primarschule** — la scuola elementare in Svizzera (sulla tessera scolastica `Schülerausweis` sono indicati classe e scuola)."
+      },
+      "examples": [
+        {
+          "de": "Mein Freund heisst Peter. Er ist Schweizer. Wir wohnen schon lange zusammen.",
+          "ru": "Il mio ragazzo si chiama Peter. È svizzero. Viviamo insieme già da molto tempo."
+        },
+        {
+          "de": "Ich bin in Prag geboren. Prag ist die Hauptstadt von Tschechien.",
+          "ru": "Sono nata a Praga. Praga è la capitale della Repubblica Ceca."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-6a",
+      "variant": "tip",
+      "badge": "Riepilogo · Check-list",
+      "title": "Cinque errori frequenti da evitare prima della verifica",
+      "body": "Controllo rapido dei cinque punti in cui si sbaglia più spesso in questa lezione.",
+      "table": {
+        "caption": "Errore frequente e forma corretta",
+        "headers": [
+          "Forma errata",
+          "Forma corretta"
+        ],
+        "rows": [
+          [
+            "meine Vorname / mein Eltern",
+            "**mein Vorname / meine Eltern**\n*`der / das` senza `-e`, `die / Plural` con `-e`*"
+          ],
+          [
+            "Sie leben (per una sola donna)",
+            "**Sie lebt** (lei — `-t`) vs **Sie leben** (loro — `-en`) vs **Sie leben** (Lei — maiuscolo)"
+          ],
+          [
+            "ihr spricht / ihr seind / du habst",
+            "**ihr sprecht / ihr seid / du hast**\n*`sprechen`: `e → i` solo in `du / er / sie`; `haben`: `du hast, er hat`, ma `ihr habt`*"
+          ],
+          [
+            "sechszehn / siebenzehn",
+            "**sechzehn** (senza `s`), **siebzehn** (senza `en`), **elf** (11), **zwölf** (12), **zwanzig** (20)"
+          ],
+          [
+            "Wie geht es du? / Und du?",
+            "**Wie geht es dir? / Und dir?** (con «tu») · **Wie geht es Ihnen? / Und Ihnen?** (con «Lei»)"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Elementi svizzeri della lezione",
+        "text": "4 lingue (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · capitale `Bern` · `Grossmutter / Grossvater` (in dialetto `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`."
+      },
+      "examples": [
+        {
+          "de": "Wir sind Dascha und Mascha. Wir leben in der Schweiz und sprechen Russisch und Deutsch.",
+          "ru": "Siamo Dascha e Mascha. Viviamo in Svizzera e parliamo russo e tedesco."
+        },
+        {
+          "de": "Seid ihr verheiratet? Habt ihr Kinder? — Nein, ich bin ledig und habe keine Kinder.",
+          "ru": "Siete sposati? Avete figli? — No, sono nubile e non ho figli."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "Le 10 frasi chiave della lezione",
+    "intro": "Frasi di riferimento per tutti gli argomenti della lezione.",
+    "items": [
+      {
+        "de": "Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
+        "ru": "Come sta? — Grazie, molto bene. E Lei?"
+      },
+      {
+        "de": "Wie geht es dir? — Gut, danke. Und dir? — Es geht.",
+        "ru": "Come stai? — Bene, grazie. E tu? — Così così."
+      },
+      {
+        "de": "Das ist mein Bruder und das ist meine Schwester.",
+        "ru": "Questo è mio fratello e questa è mia sorella."
+      },
+      {
+        "de": "Das sind meine Eltern und meine Grosseltern.",
+        "ru": "Questi sono i miei genitori e i miei nonni."
+      },
+      {
+        "de": "Wer ist das? Ihre Tochter? — Nein, das ist meine Enkelin.",
+        "ru": "Chi è? Sua figlia? — No, è mia nipote."
+      },
+      {
+        "de": "Hallo, wer seid ihr? Woher kommt ihr? — Wir kommen aus Bosnien.",
+        "ru": "Ciao, chi siete? Da dove venite? — Veniamo dalla Bosnia."
+      },
+      {
+        "de": "Wo sind Sie geboren? — In Madrid. Jetzt wohne ich in Basel.",
+        "ru": "Dove è nato/a? — A Madrid. Adesso abito a Basilea."
+      },
+      {
+        "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
+        "ru": "È sposato/a? — No, sono divorziato/a."
+      },
+      {
+        "de": "Haben Sie Kinder? — Ja, zwei. Sie sind acht und fünf Jahre alt.",
+        "ru": "Ha figli? — Sì, due. Hanno otto e cinque anni."
+      },
+      {
+        "de": "Bern ist die Hauptstadt der Schweiz. Lugano liegt im Süden.",
+        "ru": "Berna è la capitale della Svizzera. Lugano si trova a sud."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Passo 1",
+      "title": "Wie geht's? e i familiari",
+      "subtitle": "Chiedere come va con tu/Lei, lessico della famiglia e «di chi» con von / -s",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Passo 2",
+      "title": "Articoli possessivi mein / dein / Ihr",
+      "subtitle": "Quando serve -e, Das ist / Das sind e dialogo sulle foto di famiglia",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Passo 3",
+      "title": "Tutte le 6 persone e coniugazione completa",
+      "subtitle": "er, sie, wir, ihr, sie / Sie e tabelle di leben, sprechen, sein, haben",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Passo 4",
+      "title": "Numeri 0–20, domande sì / no e modulo",
+      "subtitle": "Contare fino a 20, verbo al 1° posto, stato civile e indirizzo",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Passo 5",
+      "title": "Cartina della Svizzera, 4 lingue e biblioteca",
+      "subtitle": "Capitale, punti cardinali, nazionalità e modulo Gemeindebibliothek",
+      "minutes": 5,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Riepilogo",
+      "title": "Cinque errori frequenti",
+      "subtitle": "Verifica delle regole principali prima della pratica",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l02-s1-01",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Wie geht's?",
+      "type": "dialogue",
+      "situationRu": "Incontri la mattina la collega signora Hartmann dandole del «Lei»",
+      "speakerName": "Signora Hartmann",
+      "speakerLineDe": "Guten Morgen! Wie geht es Ihnen?",
+      "speakerLineRu": "Buongiorno! Come sta?",
+      "options": [
+        "Danke, gut. Und Ihnen?",
+        "Danke, gut. Und dir?",
+        "Nein, falsch. Und dir?",
+        "Ich komme aus Bern."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Con la forma di cortesia «Lei» la domanda di rimando è **Und Ihnen?**"
+    },
+    {
+      "id": "l02-s1-02",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Risposte su come va",
+      "type": "match",
+      "promptRu": "Abbina la risposta a «Wie geht's?» al suo significato:",
+      "pairs": [
+        {
+          "left": "Danke, sehr gut.",
+          "right": "Grazie, molto bene."
+        },
+        {
+          "left": "Auch gut, danke.",
+          "right": "Anche bene, grazie."
+        },
+        {
+          "left": "Es geht.",
+          "right": "Così così."
+        },
+        {
+          "left": "Ach, nicht so gut.",
+          "right": "Eh, non tanto bene."
+        }
+      ],
+      "explanationRu": "Le quattro risposte più frequenti alla domanda `Wie geht's?`"
+    },
+    {
+      "id": "l02-s1-03",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Famiglia",
+      "type": "cloze",
+      "promptRu": "Completa le coppie di familiari con le parole della lezione:",
+      "parts": [
+        "Meine Eltern sind mein Vater und meine ",
+        ". Meine Geschwister sind mein Bruder und meine ",
+        "."
+      ],
+      "bank": [
+        "Mutter",
+        "Schwester",
+        "Tochter",
+        "Enkelin"
+      ],
+      "answers": [
+        "Mutter",
+        "Schwester"
+      ],
+      "translationRu": "I miei genitori sono mio padre e mia madre. I miei fratelli sono mio fratello e mia sorella.",
+      "explanationRu": "`die Eltern` = `Vater` + `Mutter`; `die Geschwister` = `Bruder` + `Schwester`."
+    },
+    {
+      "id": "l02-s1-04",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Famiglia al plurale",
+      "type": "choice",
+      "promptRu": "Quale articolo si usa sempre con la parola «nonni»?",
+      "options": [
+        "der Grosseltern",
+        "die Grosseltern",
+        "das Grosseltern",
+        "ein Grosseltern"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Grosseltern` (come `die Eltern` e `die Geschwister`) è sempre plurale con l'articolo **die**."
+    },
+    {
+      "id": "l02-s2-01",
+      "stepId": "step-2",
+      "topic": "Passo 2 · mein / meine",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta dell'articolo possessivo per «Kinder» (Plural):",
+      "contextDe": "Das sind ___ Kinder.",
+      "options": [
+        "mein",
+        "meine",
+        "dein",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Con il plurale (`die Kinder`) si aggiunge sempre `-e`: **meine Kinder**."
+    },
+    {
+      "id": "l02-s2-02",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Das ist vs Das sind",
+      "type": "cloze",
+      "promptRu": "Inserisci le forme corrette di sein:",
+      "parts": [
+        "Das ",
+        " mein Sohn Lukas, und das ",
+        " meine Eltern."
+      ],
+      "bank": [
+        "ist",
+        "sind",
+        "mein",
+        "meine"
+      ],
+      "answers": [
+        "ist",
+        "sind"
+      ],
+      "translationRu": "Questo è mio figlio Lukas e questi sono i miei genitori.",
+      "explanationRu": "Una persona (`mein Sohn`) → **Das ist**; più persone (`meine Eltern`) → **Das sind**."
+    },
+    {
+      "id": "l02-s2-03",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Alternanza Ihr ↔ mein",
+      "type": "dialogue",
+      "situationRu": "Mostri a un collega la foto di tua nipote Lili",
+      "speakerName": "Collega",
+      "speakerLineDe": "Wer ist das? Ihre Tochter?",
+      "speakerLineRu": "Chi è? Sua figlia?",
+      "options": [
+        "Nein, das ist meine Enkelin Lili.",
+        "Nein, das ist mein Enkelin Lili.",
+        "Nein, das sind Ihre Enkelin Lili.",
+        "Ja, das ist deine Enkelin Lili."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Enkelin` è femminile, quindi **meine Enkelin**, e per una sola persona si usa **Das ist**."
+    },
+    {
+      "id": "l02-s2-04",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Ordine delle parole",
+      "type": "builder",
+      "promptRu": "Componi la frase su una foto di famiglia:",
+      "translationRu": "Questo è mio marito e questa è mia figlia.",
+      "correctTokens": [
+        "Das",
+        "ist",
+        "mein",
+        "Mann",
+        "und",
+        "das",
+        "ist",
+        "meine",
+        "Tochter"
+      ],
+      "distractors": [
+        "sind",
+        "meine"
+      ],
+      "altAccepted": [
+        [
+          "Das",
+          "ist",
+          "meine",
+          "Tochter",
+          "und",
+          "das",
+          "ist",
+          "mein",
+          "Mann"
+        ]
+      ],
+      "explanationRu": "`der Mann` (masch.) → **mein Mann**, `die Tochter` (femm.) → **meine Tochter**."
+    },
+    {
+      "id": "l02-s3-01",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Tre significati di sie",
+      "type": "choice",
+      "promptRu": "Si parla di Amir e Maya (loro due). Quale forma del verbo devi scegliere?",
+      "contextDe": "Das sind Amir und Maya. Sie ___ in der Schweiz.",
+      "options": [
+        "lebt",
+        "leben",
+        "lebst",
+        "lebe"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`sie` nel senso di «loro» vuole sempre la desinenza `-en`: **Sie leben**."
+    },
+    {
+      "id": "l02-s3-02",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Coniugazione er / sie",
+      "type": "cloze",
+      "promptRu": "Completa la frase su Tim (fai attenzione al verbo sprechen):",
+      "parts": [
+        "Das ist Tim. Er ",
+        " aus Kanada und ",
+        " ein bisschen Deutsch."
+      ],
+      "bank": [
+        "kommt",
+        "spricht",
+        "kommen",
+        "sprecht"
+      ],
+      "answers": [
+        "kommt",
+        "spricht"
+      ],
+      "translationRu": "Questo è Tim. Viene dal Canada e parla un po' di tedesco.",
+      "explanationRu": "Per `er`: `kommen →` **kommt**, mentre `sprechen` cambia la vocale `e → i`: **er spricht**."
+    },
+    {
+      "id": "l02-s3-03",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Forme per ihr",
+      "type": "choice",
+      "promptRu": "Ti rivolgi a due nuove conoscenti dando del «voi» (ihr). Quale coppia di verbi è corretta?",
+      "contextDe": "Hallo, wer ___ ihr? Woher ___ ihr?",
+      "options": [
+        "sind / kommen",
+        "seid / kommt",
+        "bist / kommst",
+        "ist / kommt"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Con `ihr` (voi, amici): da `sein` → **seid**, da `kommen` → **kommt**."
+    },
+    {
+      "id": "l02-s3-04",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Verbo haben",
+      "type": "builder",
+      "promptRu": "Componi la frase sulla famiglia di tua sorella:",
+      "translationRu": "Mia sorella ha due figli.",
+      "correctTokens": [
+        "Meine",
+        "Schwester",
+        "hat",
+        "zwei",
+        "Kinder"
+      ],
+      "distractors": [
+        "haben",
+        "Mein"
+      ],
+      "explanationRu": "`die Schwester` (femm.) → **Meine Schwester**, e `haben` per `sie` (lei) è **hat** (senza `b`)."
+    },
+    {
+      "id": "l02-s4-01",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Numeri 16 e 17",
+      "type": "choice",
+      "promptRu": "Come si scrivono correttamente in tedesco i numeri 16 e 17?",
+      "options": [
+        "sechszehn und siebenzehn",
+        "sechzehn und siebzehn",
+        "sechzehn und siebenzehn",
+        "sechszehn und siebzehn"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "In **sechzehn** (16) cade la `s`, mentre in **siebzehn** (17) cade `en`."
+    },
+    {
+      "id": "l02-s4-02",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Contare fino a 20",
+      "type": "match",
+      "promptRu": "Abbina la cifra alla parola corretta:",
+      "pairs": [
+        {
+          "left": "11",
+          "right": "elf"
+        },
+        {
+          "left": "12",
+          "right": "zwölf"
+        },
+        {
+          "left": "16",
+          "right": "sechzehn"
+        },
+        {
+          "left": "20",
+          "right": "zwanzig"
+        }
+      ],
+      "explanationRu": "I quattro numeri fino a 20 in cui si sbaglia più spesso nello scritto."
+    },
+    {
+      "id": "l02-s4-03",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Stato civile",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo durante l'iscrizione al corso:",
+      "parts": [
+        "",
+        " Sie verheiratet? — Nein, ich bin ",
+        ". — ",
+        " Sie Kinder? — Ja, zwei."
+      ],
+      "bank": [
+        "Sind",
+        "geschieden",
+        "Haben",
+        "Ist"
+      ],
+      "answers": [
+        "Sind",
+        "geschieden",
+        "Haben"
+      ],
+      "translationRu": "È sposato/a? — No, sono divorziato/a. — Ha figli? — Sì, due.",
+      "explanationRu": "Nelle domande sì / no il verbo passa al 1° posto: **Sind Sie…?**, **Haben Sie…?**"
+    },
+    {
+      "id": "l02-s4-04",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Modulo",
+      "type": "dialogue",
+      "situationRu": "L'impiegata dei corsi verifica i tuoi dati per il modulo",
+      "speakerName": "Segretaria",
+      "speakerLineDe": "Wo sind Sie geboren und wo wohnen Sie jetzt?",
+      "speakerLineRu": "Dove è nato/a e dove abita adesso?",
+      "options": [
+        "Ich bin in Madrid geboren und wohne jetzt an der Kirschgartenstrasse in Basel.",
+        "Ich habe in Madrid geboren und wohne jetzt Basel.",
+        "Ich bin Madrid geboren und wohnen in Basel.",
+        "Ich bin ledig und habe zwei Kinder."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Con `geboren` si usa sempre il verbo `sein` (*Ich bin in … geboren*), e con il nome della via in Svizzera si usa spesso `an der …strasse`."
+    },
+    {
+      "id": "l02-s5-01",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Cartina della Svizzera",
+      "type": "match",
+      "promptRu": "Abbina l'elemento geografico svizzero alla descrizione:",
+      "pairs": [
+        {
+          "left": "Bern",
+          "right": "die Hauptstadt der Schweiz"
+        },
+        {
+          "left": "der Rhein",
+          "right": "der Fluss im Norden"
+        },
+        {
+          "left": "das Matterhorn",
+          "right": "der Berg im Süden"
+        },
+        {
+          "left": "Lago Maggiore",
+          "right": "der See im Süden"
+        }
+      ],
+      "explanationRu": "Quattro punti di riferimento base sulla cartina della Svizzera: la capitale Berna, il Reno a nord, il Cervino e il Lago Maggiore a sud."
+    },
+    {
+      "id": "l02-s5-02",
+      "stepId": "step-5",
+      "topic": "Passo 5 · 4 lingue della Svizzera",
+      "type": "choice",
+      "promptRu": "Qual è la quarta lingua ufficiale della Svizzera (oltre a tedesco, francese e italiano)?",
+      "options": [
+        "Rätoromanisch",
+        "Spanisch",
+        "Englisch",
+        "Portugiesisch"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Le quattro lingue ufficiali della Svizzera sono `Deutsch`, `Französisch`, `Italienisch` e **Rätoromanisch** (parlato nel Canton Grigioni)."
+    },
+    {
+      "id": "l02-s5-03",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Nazionalità e città",
+      "type": "cloze",
+      "promptRu": "Completa la presentazione (senza articolo davanti alla nazionalità):",
+      "parts": [
+        "Mein Freund heisst Peter. Er ist ",
+        ". Wir ",
+        " in Zürich."
+      ],
+      "bank": [
+        "Schweizer",
+        "wohnen",
+        "ein Schweizer",
+        "wohnt"
+      ],
+      "answers": [
+        "Schweizer",
+        "wohnen"
+      ],
+      "translationRu": "Il mio ragazzo si chiama Peter. È svizzero. Abitiamo a Zurigo.",
+      "explanationRu": "Dopo `sein` la nazionalità va senza articolo (**Er ist Schweizer**), e con `wir` si usa **wohnen**."
+    },
+    {
+      "id": "l02-s5-04",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Biblioteca CH",
+      "type": "builder",
+      "promptRu": "Componi la frase sulla posizione di Lugano:",
+      "translationRu": "Lugano si trova nella Svizzera meridionale.",
+      "correctTokens": [
+        "Lugano",
+        "liegt",
+        "in",
+        "der",
+        "Südschweiz"
+      ],
+      "distractors": [
+        "liegen",
+        "im"
+      ],
+      "explanationRu": "Per una sola città si usa **liegt**, e `die Südschweiz` è femminile (`in der Südschweiz`)."
+    },
+    {
+      "id": "l02-s6-01",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Forme verbali",
+      "type": "cloze",
+      "promptRu": "Scegli le forme corrette per «wir», «sie (lei)» e «ihr»:",
+      "parts": [
+        "Wir ",
+        " aus Russland. Mascha ",
+        " auch gut Englisch. Und ",
+        " ihr verheiratet?"
+      ],
+      "bank": [
+        "kommen",
+        "spricht",
+        "seid",
+        "sind"
+      ],
+      "answers": [
+        "kommen",
+        "spricht",
+        "seid"
+      ],
+      "translationRu": "Veniamo dalla Russia. Mascha parla bene anche inglese. E voi siete sposati?",
+      "explanationRu": "`wir kommen`, `Mascha (sie) spricht`, `ihr seid`."
+    },
+    {
+      "id": "l02-s6-02",
+      "stepId": "step-6",
+      "topic": "Riepilogo · mein / deine / Ihre",
+      "type": "cloze",
+      "promptRu": "Inserisci gli articoli possessivi corretti nel dialogo:",
+      "parts": [
+        "Wie alt sind ",
+        " Kinder, Frau Gruber? — ",
+        " Kinder sind 19 und 20."
+      ],
+      "bank": [
+        "Ihre",
+        "Meine",
+        "Ihr",
+        "Mein"
+      ],
+      "answers": [
+        "Ihre",
+        "Meine"
+      ],
+      "translationRu": "Quanti anni hanno i Suoi figli, signora Gruber? — I miei figli hanno 19 e 20 anni.",
+      "explanationRu": "`die Kinder` è plurale, quindi sia nella domanda con «Lei» sia nella risposta serve `-e`: **Ihre Kinder**, **Meine Kinder**."
+    },
+    {
+      "id": "l02-s6-03",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Dialogo su come va e indirizzo",
+      "type": "dialogue",
+      "situationRu": "Saluti il signor Mbuta e gli chiedi il suo indirizzo dandogli del «Lei»",
+      "speakerName": "Signor Mbuta",
+      "speakerLineDe": "Guten Tag! Mir geht es sehr gut. Ich wohne in Genf.",
+      "speakerLineRu": "Buongiorno! Sto molto bene. Abito a Ginevra.",
+      "options": [
+        "Wie ist Ihre Adresse, Herr Mbuta?",
+        "Wie ist deine Adresse, Herr Mbuta?",
+        "Woher ist Ihre Adresse?",
+        "Wie alt ist Ihre Adresse?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A `Herr Mbuta` ci si rivolge con «Lei», e `die Adresse` è femminile → **Wie ist Ihre Adresse?**"
+    },
+    {
+      "id": "l02-s6-04",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Domanda agli amici",
+      "type": "builder",
+      "promptRu": "Componi la domanda agli amici (ihr) sui figli:",
+      "translationRu": "E voi? Avete figli?",
+      "correctTokens": [
+        "Und",
+        "ihr",
+        "Habt",
+        "ihr",
+        "Kinder"
+      ],
+      "distractors": [
+        "Haben",
+        "Seid"
+      ],
+      "explanationRu": "Con `ihr` il verbo `haben` fa **habt**, e nelle domande sì / no sta al 1° posto."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-02-a",
+      "badge": "Sezioni A–B",
+      "title": "Come va, famiglia e mein / dein / Ihr",
+      "subtitle": "Wie geht's?, lessico della famiglia e articoli possessivi",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-02-b",
+      "badge": "Sezione C",
+      "title": "Pronomi e coniugazione dei verbi",
+      "subtitle": "er, sie, wir, ihr, sie / Sie, leben, sprechen, sein, haben",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-02-c",
+      "badge": "Sezione D",
+      "title": "Numeri 0–20 e dati personali",
+      "subtitle": "Contare, età, telefono, stato civile e haben",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-02-d",
+      "badge": "Sezione E + CH",
+      "title": "Svizzera, lingue e biblioteca",
+      "subtitle": "Cartina, punti cardinali, nazionalità e Gemeindebibliothek",
+      "stepId": "step-5"
+    },
+    {
+      "id": "pt-02-test",
+      "badge": "Riepilogo",
+      "title": "Allenamento finale",
+      "subtitle": "Ripasso misto di tutte le regole della lezione",
+      "stepId": "step-6"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l02-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "A · Come va (du)",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo amichevole tra Tobias e Tanja:",
+      "parts": [
+        "Hallo, Tanja. Wie geht es ",
+        "? — Super! Und ",
+        "? — ",
+        "."
+      ],
+      "bank": [
+        "dir",
+        "dir",
+        "Es geht",
+        "Ihnen"
+      ],
+      "answers": [
+        "dir",
+        "dir",
+        "Es geht"
+      ],
+      "translationRu": "Ciao, Tanja. Come va? — Super! E tu? — Così così.",
+      "explanationRu": "Con «tu» si usa sempre `Wie geht es dir?` e `Und dir?`"
+    },
+    {
+      "id": "l02-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "A · Dialogo (Sie)",
+      "type": "dialogue",
+      "situationRu": "Saluti la signora Müller sul lavoro",
+      "speakerName": "Signora Müller",
+      "speakerLineDe": "Guten Morgen, Herr Polo! Wie geht es Ihnen?",
+      "speakerLineRu": "Buongiorno, signor Polo! Come sta?",
+      "options": [
+        "Gut, danke. Und Ihnen?",
+        "Gut, danke. Und dir?",
+        "Super! Wer bist du?",
+        "Ach, ich wohne in Basel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "L'interlocutrice dà del «Lei» (`Ihnen`), quindi rispondi con cortesia: **Gut, danke. Und Ihnen?**"
+    },
+    {
+      "id": "l02-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Familiari",
+      "type": "match",
+      "promptRu": "Abbina la coppia maschile e femminile dei familiari:",
+      "pairs": [
+        {
+          "left": "der Grossvater",
+          "right": "die Grossmutter"
+        },
+        {
+          "left": "der Sohn",
+          "right": "die Tochter"
+        },
+        {
+          "left": "der Enkel",
+          "right": "die Enkelin"
+        },
+        {
+          "left": "der Ehemann",
+          "right": "die Ehefrau"
+        }
+      ],
+      "explanationRu": "Tutte le parole maschili hanno `der`, tutte quelle femminili `die`; in Svizzera `Grossvater / Grossmutter` si scrivono con `ss`."
+    },
+    {
+      "id": "l02-p-04",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · mein / meine",
+      "type": "choice",
+      "promptRu": "Scegli l'articolo possessivo corretto:",
+      "contextDe": "Aha! Und das ist ___ Mann?",
+      "options": [
+        "dein",
+        "deine",
+        "meine",
+        "Ihre"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Mann` è maschile, quindi senza `-e`: **dein Mann**."
+    },
+    {
+      "id": "l02-p-05",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · dein / deine (Plural)",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta per «Eltern» (genitori — plurale):",
+      "contextDe": "Das sind ___ Eltern?",
+      "options": [
+        "dein",
+        "deine",
+        "mein",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Eltern` è sempre plurale → serve la desinenza `-e`: **deine Eltern**."
+    },
+    {
+      "id": "l02-p-06",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Ihr / Ihre",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo con «Lei» sulla foto della nipote Sara:",
+      "parts": [
+        "Und wer ist das, Frau Steiner? — Das ist ",
+        " Enkelin Sara. — Aha! ",
+        " Enkelin!"
+      ],
+      "bank": [
+        "meine",
+        "Ihre",
+        "mein",
+        "Ihr"
+      ],
+      "answers": [
+        "meine",
+        "Ihre"
+      ],
+      "translationRu": "E chi è questa, signora Steiner? — È mia nipote Sara. — Ah! Sua nipote!",
+      "explanationRu": "`die Enkelin` è femminile → **meine Enkelin** e **Ihre Enkelin**."
+    },
+    {
+      "id": "l02-p-07",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Trappola Vorname",
+      "type": "choice",
+      "promptRu": "Quale articolo serve con «Vorname» (maschile)?",
+      "contextDe": "Ich heisse nicht Iris. ___ Vorname ist Ines.",
+      "options": [
+        "Mein",
+        "Meine",
+        "Deine",
+        "Ihre"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Vorname` è maschile, quindi senza `-e`: **Mein Vorname**."
+    },
+    {
+      "id": "l02-p-08",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Famiglia in foto",
+      "type": "cloze",
+      "promptRu": "Completa la didascalia della foto di famiglia:",
+      "parts": [
+        "Das sind ",
+        " Grosseltern: ",
+        " Grossvater und ",
+        " Grossmutter."
+      ],
+      "bank": [
+        "meine",
+        "mein",
+        "meine",
+        "mein"
+      ],
+      "answers": [
+        "meine",
+        "mein",
+        "meine"
+      ],
+      "translationRu": "Questi sono i miei nonni: mio nonno e mia nonna.",
+      "explanationRu": "`Grosseltern` (Plural) → **meine**, `der Grossvater` (masch.) → **mein**, `die Grossmutter` (femm.) → **meine**."
+    },
+    {
+      "id": "l02-p-09",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Composizione",
+      "type": "builder",
+      "promptRu": "Componi la presentazione della famiglia:",
+      "translationRu": "Questa è la mia famiglia: mio marito e i miei figli.",
+      "correctTokens": [
+        "Das",
+        "ist",
+        "meine",
+        "Familie",
+        "mein",
+        "Mann",
+        "und",
+        "meine",
+        "Kinder"
+      ],
+      "distractors": [
+        "sind",
+        "mein"
+      ],
+      "explanationRu": "`die Familie` (femm., singolare) → `Das ist meine Familie`, `der Mann` → `mein Mann`, `die Kinder` (Pl.) → `meine Kinder`."
+    },
+    {
+      "id": "l02-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Dialetto svizzero",
+      "type": "choice",
+      "promptRu": "Come vengono chiamati spesso in modo affettuoso la nonna e il nonno nel dialetto di Zurigo?",
+      "options": [
+        "Grosi und Grosspapi",
+        "Vater und Mutter",
+        "Bruder und Schwester",
+        "Enkel und Enkelin"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nello standard svizzero si dice `Grossmutter` e `Grossvater`, mentre nel dialetto di Zurigo si dice **Grosi** e **Grosspapi**."
+    },
+    {
+      "id": "l02-p-11",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · er / sie (lei)",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta del verbo:",
+      "contextDe": "Er ___ Martin.",
+      "options": [
+        "heisse",
+        "heissen",
+        "heisst",
+        "bist"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Con `er / sie` il verbo `heissen` prende `-t` senza una `s` in più: **er heisst**."
+    },
+    {
+      "id": "l02-p-12",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · ihr (voi, amici)",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta del verbo per «ihr»:",
+      "contextDe": "Ihr ___ in Vaduz.",
+      "options": [
+        "wohnst",
+        "wohnen",
+        "wohnt",
+        "wohne"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Con `ihr` (voi, amici) i verbi terminano in `-t`: **ihr wohnt**."
+    },
+    {
+      "id": "l02-p-13",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · ihr sprecht",
+      "type": "choice",
+      "promptRu": "Attenzione al verbo sprechen! Quale forma serve con «ihr»?",
+      "contextDe": "Ihr ___ gut Deutsch!",
+      "options": [
+        "spricht",
+        "sprichst",
+        "sprecht",
+        "sprechen"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Il cambio `e → i` di `sprechen` avviene solo con `du` ed `er/sie`, mentre con `ihr` la radice resta regolare: **ihr sprecht**."
+    },
+    {
+      "id": "l02-p-14",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · sie (lei) vs sie (loro)",
+      "type": "choice",
+      "promptRu": "Si parla di fratello e sorella (Geschwister — due persone). Che cosa scegli?",
+      "contextDe": "Sie ___ Geschwister.",
+      "options": [
+        "ist",
+        "sind",
+        "seid",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`Geschwister` è plurale («loro»), quindi **Sie sind Geschwister**."
+    },
+    {
+      "id": "l02-p-15",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Racconto sulla famiglia",
+      "type": "cloze",
+      "promptRu": "Inserisci i pronomi adatti al posto dei nomi:",
+      "parts": [
+        "Mein Bruder heisst Florian. ",
+        " lebt in England. Meine Eltern leben in der Schweiz. ",
+        " wohnen in Luzern."
+      ],
+      "bank": [
+        "Er",
+        "Sie",
+        "Wir",
+        "Ihr"
+      ],
+      "answers": [
+        "Er",
+        "Sie"
+      ],
+      "translationRu": "Mio fratello si chiama Florian. Vive in Inghilterra. I miei genitori vivono in Svizzera. Abitano a Lucerna.",
+      "explanationRu": "Florian (lui) → **Er**; i genitori (loro) → **Sie** (maiuscolo a inizio frase)."
+    },
+    {
+      "id": "l02-p-16",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Racconto di Stefan",
+      "type": "cloze",
+      "promptRu": "Completa il testo di Stefan su di sé e sugli amici:",
+      "parts": [
+        "Ich ",
+        " aus Frankreich und ",
+        " jetzt in der Schweiz. Max und Anja ",
+        " aus Deutschland. Wir drei ",
+        " in Basel."
+      ],
+      "bank": [
+        "komme",
+        "lebe",
+        "sind",
+        "wohnen",
+        "kommt"
+      ],
+      "answers": [
+        "komme",
+        "lebe",
+        "sind",
+        "wohnen"
+      ],
+      "translationRu": "Vengo dalla Francia e vivo adesso in Svizzera. Max e Anja sono della Germania. Noi tre abitiamo a Basilea.",
+      "explanationRu": "`ich komme`, `ich lebe`, `Max und Anja (sie) sind`, `wir wohnen`."
+    },
+    {
+      "id": "l02-p-17",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Verbo sein (tutte le persone)",
+      "type": "match",
+      "promptRu": "Abbina il pronome alla forma del verbo sein:",
+      "pairs": [
+        {
+          "left": "er / sie (lei)",
+          "right": "ist"
+        },
+        {
+          "left": "wir",
+          "right": "sind"
+        },
+        {
+          "left": "ihr",
+          "right": "seid"
+        },
+        {
+          "left": "du",
+          "right": "bist"
+        }
+      ],
+      "explanationRu": "Forme di `sein`: `du bist`, `er/sie ist`, `wir sind`, `ihr seid`."
+    },
+    {
+      "id": "l02-p-18",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Composizione",
+      "type": "builder",
+      "promptRu": "Componi la frase su dove abita Marie:",
+      "translationRu": "Abita a Rapperswil e studia tedesco.",
+      "correctTokens": [
+        "Sie",
+        "wohnt",
+        "in",
+        "Rapperswil",
+        "und",
+        "lernt",
+        "Deutsch"
+      ],
+      "distractors": [
+        "wohnen",
+        "lernen"
+      ],
+      "explanationRu": "Si parla di una sola persona (`Sie` = lei), quindi entrambi i verbi prendono `-t`: **wohnt** e **lernt**."
+    },
+    {
+      "id": "l02-p-19",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Dialogo con due amiche",
+      "type": "dialogue",
+      "situationRu": "Al primo giorno di lavoro chiedono a te e alla tua amica usando «ihr»",
+      "speakerName": "Anna",
+      "speakerLineDe": "Hallo! Wie heisst ihr und woher kommt ihr?",
+      "speakerLineRu": "Ciao! Come vi chiamate e da dove venite?",
+      "options": [
+        "Wir sind Merima und Anisa. Wir kommen aus Bosnien.",
+        "Wir seid Merima und Anisa. Wir kommt aus Bosnien.",
+        "Ich bin Merima und Anisa. Ich kommen aus Bosnien.",
+        "Sie sind Merima und Anisa. Sie kommt aus Bosnien."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Alla domanda con `ihr` si risponde con «noi» (`wir`): **Wir sind … Wir kommen …**"
+    },
+    {
+      "id": "l02-p-20",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Insegnante in Svizzera",
+      "type": "cloze",
+      "promptRu": "Completa il testo sull'insegnante signor Brauer:",
+      "parts": [
+        "Das ist Herr Brauer. Er ",
+        " aus Deutschland. Jetzt ",
+        " er in der Schweiz und ",
+        " sehr gut Deutsch."
+      ],
+      "bank": [
+        "kommt",
+        "lebt",
+        "spricht",
+        "sprechen"
+      ],
+      "answers": [
+        "kommt",
+        "lebt",
+        "spricht"
+      ],
+      "translationRu": "Questo è il signor Brauer. Viene dalla Germania. Adesso vive in Svizzera e parla molto bene tedesco.",
+      "explanationRu": "Con `er`: **kommt**, **lebt**, **spricht** (`e → i`)."
+    },
+    {
+      "id": "l02-p-21",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Numeri",
+      "type": "choice",
+      "promptRu": "Quale numero indica la parola «dreizehn»?",
+      "options": [
+        "3",
+        "13",
+        "14",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`drei` (3) + `zehn` (10) = **13** (*dreizehn*)."
+    },
+    {
+      "id": "l02-p-22",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Numero di telefono",
+      "type": "choice",
+      "promptRu": "Come si legge la sequenza di cifre «12 06 04»?",
+      "options": [
+        "zwölf, null, sechs, null, vier",
+        "elf, null, sechs, null, fünf",
+        "zwanzig, null, sieben, null, vier",
+        "zwei, null, sechzehn, null, vier"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "12 = `zwölf`, 0 = `null`, 6 = `sechs`, 4 = `vier`."
+    },
+    {
+      "id": "l02-p-23",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Verbo haben (du / ich)",
+      "type": "cloze",
+      "promptRu": "Inserisci le forme corrette di haben:",
+      "parts": [
+        "",
+        " du Kinder? — Nein, ich ",
+        " keine Kinder. Aber meine Schwester ",
+        " zwei Kinder."
+      ],
+      "bank": [
+        "Hast",
+        "habe",
+        "hat",
+        "habt"
+      ],
+      "answers": [
+        "Hast",
+        "habe",
+        "hat"
+      ],
+      "translationRu": "Hai figli? — No, non ho figli. Però mia sorella ha due figli.",
+      "explanationRu": "`du hast` (senza `b`), `ich habe`, `meine Schwester (sie) hat` (senza `b`)."
+    },
+    {
+      "id": "l02-p-24",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Verbo haben (ihr / wir)",
+      "type": "cloze",
+      "promptRu": "Completa il breve dialogo sui figli (con «voi» agli amici):",
+      "parts": [
+        "Und ihr? ",
+        " ihr Kinder? — Ja, wir ",
+        " ein Kind."
+      ],
+      "bank": [
+        "Habt",
+        "haben",
+        "Hast",
+        "hat"
+      ],
+      "answers": [
+        "Habt",
+        "haben"
+      ],
+      "translationRu": "E voi? Avete figli? — Sì, abbiamo un figlio.",
+      "explanationRu": "Con `ihr` la lettera `b` resta — **ihr habt**, con `wir` — **wir haben**."
+    },
+    {
+      "id": "l02-p-25",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Stato civile",
+      "type": "match",
+      "promptRu": "Abbina la parola della voce «Familienstand» alla traduzione:",
+      "pairs": [
+        {
+          "left": "ledig",
+          "right": "celibe / nubile"
+        },
+        {
+          "left": "verheiratet",
+          "right": "sposato / sposata"
+        },
+        {
+          "left": "geschieden",
+          "right": "divorziato / divorziata"
+        },
+        {
+          "left": "verwitwet",
+          "right": "vedovo / vedova"
+        }
+      ],
+      "explanationRu": "I quattro stati principali alla voce `Familienstand`."
+    },
+    {
+      "id": "l02-p-26",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Domande del modulo",
+      "type": "match",
+      "promptRu": "Abbina la domanda del modulo alla risposta adatta:",
+      "pairs": [
+        {
+          "left": "Wo sind Sie geboren?",
+          "right": "In Ankara."
+        },
+        {
+          "left": "Haben Sie Kinder?",
+          "right": "Ja, drei."
+        },
+        {
+          "left": "Sind Sie verheiratet?",
+          "right": "Nein, ich bin geschieden."
+        },
+        {
+          "left": "Wie ist Ihre Telefonnummer?",
+          "right": "052 181 78 13."
+        }
+      ],
+      "explanationRu": "Domande e risposte tipiche per iscriversi a un corso o compilare un modulo."
+    },
+    {
+      "id": "l02-p-27",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Domanda sull'età",
+      "type": "builder",
+      "promptRu": "Componi la domanda sull'età dei figli:",
+      "translationRu": "Quanti anni hanno i Suoi figli?",
+      "correctTokens": [
+        "Wie",
+        "alt",
+        "sind",
+        "Ihre",
+        "Kinder"
+      ],
+      "distractors": [
+        "ist",
+        "Ihr"
+      ],
+      "explanationRu": "`Wie alt` (Quanti anni) sta al 1° posto, il verbo **sind** (per il plurale `Kinder`) al 2°."
+    },
+    {
+      "id": "l02-p-28",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Dialogo con Ruth Flükiger",
+      "type": "dialogue",
+      "situationRu": "Intervisti una compagna di corso dandole del «Lei» per il modulo",
+      "speakerName": "Ruth Flükiger",
+      "speakerLineDe": "Ja, ich habe zwei Kinder.",
+      "speakerLineRu": "Sì, ho due figli.",
+      "options": [
+        "Wie alt sind sie?",
+        "Woher sind sie?",
+        "Wie heisst du?",
+        "Was haben sie geboren?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La domanda successiva più naturale sui figli è: **Wie alt sind sie?** (Quanti anni hanno?)"
+    },
+    {
+      "id": "l02-p-29",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Voci del modulo",
+      "type": "choice",
+      "promptRu": "Sul modulo c'è scritto «Geburtsort: Lissabon. Wohnort: 7000 Chur». Dove abita Manuel adesso?",
+      "options": [
+        "In Chur",
+        "In Lissabon",
+        "In Madrid",
+        "In Basel"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Geburtsort` è il luogo di nascita (Lisbona), `Wohnort` è il luogo di residenza attuale (Coira)."
+    },
+    {
+      "id": "l02-p-30",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Dettare un'e-mail",
+      "type": "choice",
+      "promptRu": "Come si chiama in tedesco il simbolo «_» nell'indirizzo «ibrahim_19@gmail.com»?",
+      "options": [
+        "Unterstrich",
+        "Punkt",
+        "at",
+        "Strasse"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Quando si detta un'e-mail `_` = **Unterstrich**, `@` = **at**, `.` = **Punkt**."
+    },
+    {
+      "id": "l02-p-31",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Punti cardinali",
+      "type": "match",
+      "promptRu": "Abbina il punto cardinale alla traduzione:",
+      "pairs": [
+        {
+          "left": "der Norden",
+          "right": "nord"
+        },
+        {
+          "left": "der Süden",
+          "right": "sud"
+        },
+        {
+          "left": "der Westen",
+          "right": "ovest"
+        },
+        {
+          "left": "der Osten",
+          "right": "est"
+        }
+      ],
+      "explanationRu": "Tutti e quattro i punti cardinali sono maschili (`der`) e con la preposizione diventano `im Norden / Süden / Westen / Osten`."
+    },
+    {
+      "id": "l02-p-32",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Vicini della Svizzera",
+      "type": "choice",
+      "promptRu": "Quale paese non confina con la Svizzera?",
+      "options": [
+        "Polen",
+        "Österreich",
+        "Italien",
+        "Liechtenstein"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "I cinque paesi confinanti con la Svizzera sono Germania (`D`), Austria (`A`), Francia (`F`), Italia (`I`) e Liechtenstein (`FL`)."
+    },
+    {
+      "id": "l02-p-33",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Geografia",
+      "type": "cloze",
+      "promptRu": "Completa le frasi su città e capitali:",
+      "parts": [
+        "Bern ist die ",
+        " der Schweiz. Prag ist die Hauptstadt von Tschechien, und Schaffhausen ",
+        " in der Nordschweiz."
+      ],
+      "bank": [
+        "Hauptstadt",
+        "liegt",
+        "Fluss",
+        "liegen"
+      ],
+      "answers": [
+        "Hauptstadt",
+        "liegt"
+      ],
+      "translationRu": "Berna è la capitale della Svizzera. Praga è la capitale della Repubblica Ceca e Sciaffusa si trova nella Svizzera settentrionale.",
+      "explanationRu": "`die Hauptstadt` significa capitale; con una sola città (`Schaffhausen`) il verbo `liegen` fa **liegt**."
+    },
+    {
+      "id": "l02-p-34",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Nazionalità",
+      "type": "choice",
+      "promptRu": "Come si dice correttamente «Mia madre è tedesca»?",
+      "contextDe": "Mein Vater ist Kroate, meine Mutter ist ___.",
+      "options": [
+        "Deutsche",
+        "eine Deutsche",
+        "Deutsch",
+        "Deutscher"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo `sein` la nazionalità va senza articolo: **meine Mutter ist Deutsche** (`Deutsch` è la lingua, non la nazionalità)."
+    },
+    {
+      "id": "l02-p-35",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Racconto di Lenka",
+      "type": "cloze",
+      "promptRu": "Completa il racconto di Lenka su suo marito Bartosz:",
+      "parts": [
+        "Mein Mann ist ",
+        ". Er heisst Bartosz und ",
+        " sehr gut Deutsch und Tschechisch. Er ",
+        " Lehrer."
+      ],
+      "bank": [
+        "Pole",
+        "spricht",
+        "ist",
+        "sprechen"
+      ],
+      "answers": [
+        "Pole",
+        "spricht",
+        "ist"
+      ],
+      "translationRu": "Mio marito è polacco. Si chiama Bartosz e parla molto bene tedesco e ceco. È insegnante.",
+      "explanationRu": "Nazionalità senza articolo (**Pole**), `er spricht` (`e → i`), professione senza articolo (**Er ist Lehrer**)."
+    },
+    {
+      "id": "l02-p-36",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Biblioteca CH",
+      "type": "match",
+      "promptRu": "Abbina le parole del modulo della Gemeindebibliothek alla traduzione:",
+      "pairs": [
+        {
+          "left": "das Geburtsdatum",
+          "right": "data di nascita"
+        },
+        {
+          "left": "die Unterschrift",
+          "right": "firma"
+        },
+        {
+          "left": "das Hörbuch",
+          "right": "audiolibro"
+        },
+        {
+          "left": "die Zeitschrift",
+          "right": "rivista"
+        }
+      ],
+      "explanationRu": "Parole di base del modulo della biblioteca comunale svizzera."
+    },
+    {
+      "id": "l02-p-37",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Scuola svizzera",
+      "type": "choice",
+      "promptRu": "Sulla tessera scolastica di Marta c'è scritto «Primarschule Buchholz». Che cos'è la «Primarschule» in Svizzera?",
+      "options": [
+        "scuola elementare",
+        "università",
+        "scuola di lingue per adulti",
+        "biblioteca comunale"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**die Primarschule** è la scuola elementare (scuola primaria) in Svizzera."
+    },
+    {
+      "id": "l02-p-38",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Composizione",
+      "type": "builder",
+      "promptRu": "Componi la frase su dove si trovano Basilea e Sciaffusa:",
+      "translationRu": "Basilea e Sciaffusa si trovano nella Svizzera settentrionale.",
+      "correctTokens": [
+        "Basel",
+        "und",
+        "Schaffhausen",
+        "liegen",
+        "in",
+        "der",
+        "Nordschweiz"
+      ],
+      "distractors": [
+        "liegt",
+        "im"
+      ],
+      "explanationRu": "Le città sono due (plurale), quindi **liegen** (`-en`), e `die Nordschweiz` è femminile → **in der Nordschweiz**."
+    },
+    {
+      "id": "l02-p-39",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Dialogo sulla città",
+      "type": "dialogue",
+      "situationRu": "Un conoscente ti chiede dandoti del «Lei» dov'è la tua città natale",
+      "speakerName": "Conoscente",
+      "speakerLineDe": "Wo sind Sie geboren? Ist das die Hauptstadt?",
+      "speakerLineRu": "Dove è nato/a? È la capitale?",
+      "options": [
+        "Ich bin in Prag geboren. Ja, Prag ist die Hauptstadt von Tschechien.",
+        "Ich habe in Prag geboren. Ja, Prag liegt Hauptstadt.",
+        "Ich bin geboren Prag. Nein, ich bin ledig.",
+        "Ich komme Prag. Meine Mutter ist Prag."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Ich bin in … geboren` + `… ist die Hauptstadt von …`."
+    },
+    {
+      "id": "l02-p-40",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Laghi a ovest",
+      "type": "choice",
+      "promptRu": "Quali grandi laghi si trovano a ovest della Svizzera?",
+      "options": [
+        "Genfersee und Neuenburgersee",
+        "Lago Maggiore und Rhein",
+        "Matterhorn und Bern",
+        "Wien und Prag"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A ovest della Svizzera si trovano il Lago di Ginevra (**Genfersee**) e il Lago di Neuchâtel (**Neuenburgersee**)."
+    },
+    {
+      "id": "l02-p-41",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Famiglia",
+      "type": "cloze",
+      "promptRu": "Completa le definizioni delle parole della famiglia:",
+      "parts": [
+        "Meine Kinder sind mein ",
+        " und meine ",
+        ". Meine Grosseltern sind mein ",
+        " und meine Grossmutter."
+      ],
+      "bank": [
+        "Sohn",
+        "Tochter",
+        "Grossvater",
+        "Bruder"
+      ],
+      "answers": [
+        "Sohn",
+        "Tochter",
+        "Grossvater"
+      ],
+      "translationRu": "I miei figli sono mio figlio e mia figlia. I miei nonni sono mio nonno e mia nonna.",
+      "explanationRu": "`Kinder` = `Sohn` + `Tochter`; `Grosseltern` = `Grossvater` + `Grossmutter`."
+    },
+    {
+      "id": "l02-p-42",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Numeri",
+      "type": "match",
+      "promptRu": "Abbina le cifre alla parola tedesca:",
+      "pairs": [
+        {
+          "left": "4",
+          "right": "vier"
+        },
+        {
+          "left": "9",
+          "right": "neun"
+        },
+        {
+          "left": "13",
+          "right": "dreizehn"
+        },
+        {
+          "left": "17",
+          "right": "siebzehn"
+        }
+      ],
+      "explanationRu": "In `siebzehn` (17) non c'è `-en` in mezzo."
+    },
+    {
+      "id": "l02-p-43",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Modulo del signor Jovanovic",
+      "type": "cloze",
+      "promptRu": "Completa l'intervista con il signor Jovanovic:",
+      "parts": [
+        "Wo ",
+        " Sie? — In Chur. — Und wo sind Sie ",
+        "? — In Belgrad, das ist die ",
+        " von Serbien. — Ich bin ",
+        " und habe zwei Kinder."
+      ],
+      "bank": [
+        "wohnen",
+        "geboren",
+        "Hauptstadt",
+        "verheiratet",
+        "wohnt"
+      ],
+      "answers": [
+        "wohnen",
+        "geboren",
+        "Hauptstadt",
+        "verheiratet"
+      ],
+      "translationRu": "Dove abita? — A Coira. — E dove è nato? — A Belgrado, è la capitale della Serbia. — Sono sposato e ho due figli.",
+      "explanationRu": "`Wo wohnen Sie?`, `wo sind Sie geboren?`, `die Hauptstadt`, `verheiratet`."
+    },
+    {
+      "id": "l02-p-44",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · mein / dein / Er",
+      "type": "cloze",
+      "promptRu": "Completa il breve dialogo sul marito:",
+      "parts": [
+        "Das ist ",
+        " Mann. — Woher kommt ",
+        " Mann? — Aus Frankreich. ",
+        " lebt schon 20 Jahre in der Schweiz."
+      ],
+      "bank": [
+        "mein",
+        "dein",
+        "Er",
+        "Sie"
+      ],
+      "answers": [
+        "mein",
+        "dein",
+        "Er"
+      ],
+      "translationRu": "Questo è mio marito. — Da dove viene tuo marito? — Dalla Francia. Vive in Svizzera già da 20 anni.",
+      "explanationRu": "`der Mann` (masch.) → `mein Mann` / `dein Mann`, poi si sostituisce con `Er`."
+    },
+    {
+      "id": "l02-p-45",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Deine / sie",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo sulla figlia a Parigi:",
+      "parts": [
+        "",
+        " Tochter lebt in Paris, oder? — Ja, ",
+        " lernt Französisch."
+      ],
+      "bank": [
+        "Deine",
+        "sie",
+        "Dein",
+        "er"
+      ],
+      "answers": [
+        "Deine",
+        "sie"
+      ],
+      "translationRu": "Tua figlia vive a Parigi, vero? — Sì, studia francese.",
+      "explanationRu": "`die Tochter` (femm.) → **Deine Tochter**, poi si sostituisce con **sie** (lei)."
+    },
+    {
+      "id": "l02-p-46",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Coniugazione (Dascha e Mascha)",
+      "type": "choice",
+      "promptRu": "Scegli la sequenza corretta di forme verbali:",
+      "contextDe": "Ich ___ ledig und ___ keine Kinder. Mascha ___ verheiratet und ___ eine Tochter.",
+      "options": [
+        "bin / habe / ist / hat",
+        "bin / hat / ist / habe",
+        "bist / hast / ist / hat",
+        "sind / haben / ist / hat"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`ich bin / habe`, mentre per `Mascha (sie)` — `ist / hat`."
+    },
+    {
+      "id": "l02-p-47",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Wie geht's? (du / Sie)",
+      "type": "cloze",
+      "promptRu": "Distingui «tu» e «Lei» nella stessa conversazione:",
+      "parts": [
+        "Hallo, Sarah. Wie geht's? — Danke, gut. Und wie geht es ",
+        "? — Guten Tag, Herr Mbuta. Und wie geht es ",
+        "?"
+      ],
+      "bank": [
+        "dir",
+        "Ihnen",
+        "du",
+        "Sie"
+      ],
+      "answers": [
+        "dir",
+        "Ihnen"
+      ],
+      "translationRu": "Ciao, Sarah. Come va? — Grazie, bene. E tu come stai? — Buongiorno, signor Mbuta. E Lei come sta?",
+      "explanationRu": "Con `Wie geht es …?` si usa sempre `dir` (con «tu») e `Ihnen` (con «Lei»), non `du / Sie`."
+    },
+    {
+      "id": "l02-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Domanda sull'indirizzo",
+      "type": "builder",
+      "promptRu": "Componi la domanda cortese su dove abita il signor Mbuta:",
+      "translationRu": "Signor Mbuta, dove abita?",
+      "correctTokens": [
+        "Herr",
+        "Mbuta",
+        "wo",
+        "wohnen",
+        "Sie"
+      ],
+      "distractors": [
+        "woher",
+        "wohnt"
+      ],
+      "explanationRu": "Dove? = `wo`, al 2° posto il verbo **wohnen** con il cortese `Sie`."
+    },
+    {
+      "id": "l02-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Preposizione svizzera per l'indirizzo",
+      "type": "choice",
+      "promptRu": "Come si dice spesso in Svizzera quando si indica la via in cui si abita?",
+      "contextDe": "Ich wohne ___ Kirschgartenstrasse 7 in Basel.",
+      "options": [
+        "an der",
+        "aus der",
+        "bei der",
+        "über der"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera davanti al nome della via si usa spesso **an der**: *Ich wohne an der Kirschgartenstrasse 7.*"
+    },
+    {
+      "id": "l02-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Riepilogo · Dialogo di presentazione",
+      "type": "dialogue",
+      "situationRu": "Al corso parli della tua famiglia a un compagno dandogli del «tu»",
+      "speakerName": "Matteo",
+      "speakerLineDe": "Ich habe zwei Geschwister. Hast du auch Geschwister?",
+      "speakerLineRu": "Ho due fratelli. Hai anche tu fratelli o sorelle?",
+      "options": [
+        "Ja, ich habe eine Schwester. Sie ist neunzehn Jahre alt und wohnt in Basel.",
+        "Ja, ich hat eine Schwester. Sie sind neunzehn Jahre alt.",
+        "Ja, ich bin eine Schwester. Er wohnt in Basel.",
+        "Nein, ich wohne keine Schwester."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`ich habe` + `eine Schwester` + `Sie ist neunzehn Jahre alt und wohnt …`"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l02-lehrer",
+      "section": "Foto",
+      "article": "der",
+      "word": "Lehrer",
+      "wordNote": "- / die Lehrerin",
+      "partOfSpeech": "noun",
+      "translationRu": "insegnante, professore",
+      "exampleDe": "Tim ist nicht der Deutschlehrer von Lara.",
+      "exampleRu": "Tim non è l'insegnante di tedesco di Lara."
+    },
+    {
+      "id": "l02-lernen",
+      "section": "Foto",
+      "article": null,
+      "word": "lernen",
+      "wordNote": "er lernt",
+      "partOfSpeech": "verb",
+      "translationRu": "imparare, studiare",
+      "exampleDe": "Tim lernt auch Deutsch.",
+      "exampleRu": "Anche Tim studia tedesco."
+    },
+    {
+      "id": "l02-pause",
+      "section": "Foto",
+      "article": "die",
+      "word": "Pause",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "pausa, intervallo",
+      "exampleDe": "Tim und Lara haben Pause.",
+      "exampleRu": "Tim e Lara fanno pausa."
+    },
+    {
+      "id": "l02-park",
+      "section": "Foto",
+      "article": "der",
+      "word": "Park",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "parco",
+      "exampleDe": "Tim und Lara lernen im Park.",
+      "exampleRu": "Tim e Lara studiano al parco."
+    },
+    {
+      "id": "l02-familie",
+      "section": "Foto",
+      "article": "die",
+      "word": "Familie",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "famiglia",
+      "exampleDe": "Das ist meine Familie.",
+      "exampleRu": "Questa è la mia famiglia."
+    },
+    {
+      "id": "l02-vater",
+      "section": "Foto",
+      "article": "der",
+      "word": "Vater",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "padre, papà",
+      "exampleDe": "Das ist Laras Vater.",
+      "exampleRu": "Questo è il padre di Lara."
+    },
+    {
+      "id": "l02-grosseltern",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Grosseltern",
+      "partOfSpeech": "noun",
+      "translationRu": "nonni",
+      "exampleDe": "Das sind Laras Grosseltern.",
+      "exampleRu": "Questi sono i nonni di Lara."
+    },
+    {
+      "id": "l02-mutter",
+      "section": "Foto",
+      "article": "die",
+      "word": "Mutter",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "madre, mamma",
+      "exampleDe": "Das ist Laras Mutter.",
+      "exampleRu": "Questa è la mamma di Lara."
+    },
+    {
+      "id": "l02-eltern",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Eltern",
+      "partOfSpeech": "noun",
+      "translationRu": "genitori",
+      "exampleDe": "Das sind Tims Eltern.",
+      "exampleRu": "Questi sono i genitori di Tim."
+    },
+    {
+      "id": "l02-bruder",
+      "section": "Foto",
+      "article": "der",
+      "word": "Bruder",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "fratello",
+      "exampleDe": "Das ist Tims Bruder.",
+      "exampleRu": "Questo è il fratello di Tim."
+    },
+    {
+      "id": "l02-jahr",
+      "section": "Foto",
+      "article": "das",
+      "word": "Jahr",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "anno",
+      "exampleDe": "Lara ist zwanzig Jahre alt.",
+      "exampleRu": "Lara ha vent'anni."
+    },
+    {
+      "id": "l02-alt",
+      "section": "Foto",
+      "article": null,
+      "word": "alt",
+      "wordNote": "Wie alt?",
+      "partOfSpeech": "adj",
+      "translationRu": "vecchio; di età",
+      "exampleDe": "Lara ist zwanzig Jahre alt.",
+      "exampleRu": "Lara ha vent'anni."
+    },
+    {
+      "id": "l02-geschwister",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Geschwister",
+      "partOfSpeech": "noun",
+      "translationRu": "fratelli e sorelle",
+      "exampleDe": "Ich habe zwei Geschwister.",
+      "exampleRu": "Ho due fratelli."
+    },
+    {
+      "id": "l02-leben",
+      "section": "Foto",
+      "article": null,
+      "word": "leben",
+      "wordNote": "er lebt",
+      "partOfSpeech": "verb",
+      "translationRu": "vivere",
+      "exampleDe": "Laras Vater lebt in Poznań.",
+      "exampleRu": "Il padre di Lara vive a Poznań."
+    },
+    {
+      "id": "l02-in",
+      "section": "Foto",
+      "article": null,
+      "word": "in",
+      "partOfSpeech": "prep",
+      "translationRu": "in, a",
+      "exampleDe": "Wir leben in der Schweiz.",
+      "exampleRu": "Viviamo in Svizzera."
+    },
+    {
+      "id": "l02-wie-gehts",
+      "section": "A",
+      "article": null,
+      "word": "Wie geht's?",
+      "wordNote": "Wie geht es dir / Ihnen?",
+      "partOfSpeech": "phrase",
+      "translationRu": "come va?",
+      "exampleDe": "Hallo, Tim. Wie geht's? — Danke, gut.",
+      "exampleRu": "Ciao, Tim. Come va? — Grazie, bene."
+    },
+    {
+      "id": "l02-es-geht",
+      "section": "A",
+      "article": null,
+      "word": "Es geht",
+      "partOfSpeech": "phrase",
+      "translationRu": "così così, abbastanza bene",
+      "exampleDe": "Wie geht es dir? — Es geht.",
+      "exampleRu": "Come stai? — Così così."
+    },
+    {
+      "id": "l02-super",
+      "section": "A",
+      "article": null,
+      "word": "super",
+      "partOfSpeech": "adj",
+      "translationRu": "super, ottimo",
+      "exampleDe": "Wie geht's? — Super!",
+      "exampleRu": "Come va? — Super!"
+    },
+    {
+      "id": "l02-sehr",
+      "section": "A",
+      "article": null,
+      "word": "sehr",
+      "partOfSpeech": "adv",
+      "translationRu": "molto",
+      "exampleDe": "Danke, sehr gut.",
+      "exampleRu": "Grazie, molto bene."
+    },
+    {
+      "id": "l02-ach",
+      "section": "A",
+      "article": null,
+      "word": "ach",
+      "partOfSpeech": "phrase",
+      "translationRu": "ah, eh",
+      "exampleDe": "Ach, nicht so gut.",
+      "exampleRu": "Eh, non tanto bene."
+    },
+    {
+      "id": "l02-so",
+      "section": "A",
+      "article": null,
+      "word": "so",
+      "partOfSpeech": "adv",
+      "translationRu": "così, tanto",
+      "exampleDe": "Nicht so gut.",
+      "exampleRu": "Non così bene."
+    },
+    {
+      "id": "l02-enkel",
+      "section": "B",
+      "article": "der",
+      "word": "Enkel",
+      "wordNote": "- / die Enkelin",
+      "partOfSpeech": "noun",
+      "translationRu": "nipote (di nonni, m.)",
+      "exampleDe": "Das ist mein Enkel.",
+      "exampleRu": "Questo è mio nipote."
+    },
+    {
+      "id": "l02-enkelin",
+      "section": "B",
+      "article": "die",
+      "word": "Enkelin",
+      "wordNote": "-nen",
+      "partOfSpeech": "noun",
+      "translationRu": "nipote (di nonni, f.)",
+      "exampleDe": "Lili ist Walters Enkelin.",
+      "exampleRu": "Lili è la nipote di Walter."
+    },
+    {
+      "id": "l02-tochter",
+      "section": "B",
+      "article": "die",
+      "word": "Tochter",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "figlia",
+      "exampleDe": "Sofia ist Walters Tochter.",
+      "exampleRu": "Sofia è la figlia di Walter."
+    },
+    {
+      "id": "l02-sohn",
+      "section": "B",
+      "article": "der",
+      "word": "Sohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "figlio",
+      "exampleDe": "Tobias ist Walters Sohn.",
+      "exampleRu": "Tobias è il figlio di Walter."
+    },
+    {
+      "id": "l02-kind",
+      "section": "B",
+      "article": "das",
+      "word": "Kind",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "bambino, figlio",
+      "exampleDe": "Das sind meine Kinder.",
+      "exampleRu": "Questi sono i miei figli."
+    },
+    {
+      "id": "l02-schwester",
+      "section": "B",
+      "article": "die",
+      "word": "Schwester",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "sorella",
+      "exampleDe": "Sofia ist Tobias' Schwester.",
+      "exampleRu": "Sofia è la sorella di Tobias."
+    },
+    {
+      "id": "l02-grossmutter",
+      "section": "B",
+      "article": "die",
+      "word": "Grossmutter",
+      "wordNote": "¨- / Grosi",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "nonna",
+      "exampleDe": "Luise ist die Grossmutter von Lili.",
+      "exampleRu": "Luise è la nonna di Lili."
+    },
+    {
+      "id": "l02-mann",
+      "section": "B",
+      "article": "der",
+      "word": "Mann",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "marito, uomo",
+      "exampleDe": "Walter ist der Mann von Luise.",
+      "exampleRu": "Walter è il marito di Luise."
+    },
+    {
+      "id": "l02-grossvater",
+      "section": "B",
+      "article": "der",
+      "word": "Grossvater",
+      "wordNote": "¨- / Grosspapi",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "nonno",
+      "exampleDe": "Walter ist der Grossvater von Lili.",
+      "exampleRu": "Walter è il nonno di Lili."
+    },
+    {
+      "id": "l02-mein",
+      "section": "B",
+      "article": null,
+      "word": "mein",
+      "wordNote": "meine",
+      "partOfSpeech": "pron",
+      "translationRu": "mio, mia, miei, mie",
+      "exampleDe": "Das ist mein Bruder und das ist meine Enkelin.",
+      "exampleRu": "Questo è mio fratello e questa è mia nipote."
+    },
+    {
+      "id": "l02-dein",
+      "section": "B",
+      "article": null,
+      "word": "dein",
+      "wordNote": "deine",
+      "partOfSpeech": "pron",
+      "translationRu": "tuo, tua, tuoi, tue",
+      "exampleDe": "Wer ist das? Dein Bruder?",
+      "exampleRu": "Chi è? Tuo fratello?"
+    },
+    {
+      "id": "l02-ihr-formal",
+      "section": "B",
+      "article": null,
+      "word": "Ihr",
+      "wordNote": "Ihre",
+      "partOfSpeech": "pron",
+      "translationRu": "Suo, Sua, Suoi, Sue",
+      "exampleDe": "Wer ist das? Ihre Tochter?",
+      "exampleRu": "Chi è? Sua figlia?"
+    },
+    {
+      "id": "l02-ehemann",
+      "section": "B",
+      "article": "der",
+      "word": "Ehemann",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "marito, coniuge",
+      "exampleDe": "Das ist mein Ehemann.",
+      "exampleRu": "Questo è mio marito."
+    },
+    {
+      "id": "l02-ehefrau",
+      "section": "B",
+      "article": "die",
+      "word": "Ehefrau",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "moglie, coniuge",
+      "exampleDe": "Maria ist deine Ehefrau?",
+      "exampleRu": "Maria è tua moglie?"
+    },
+    {
+      "id": "l02-falsch",
+      "section": "B",
+      "article": null,
+      "word": "falsch",
+      "partOfSpeech": "adj",
+      "translationRu": "sbagliato, falso",
+      "exampleDe": "Nein, falsch.",
+      "exampleRu": "No, sbagliato."
+    },
+    {
+      "id": "l02-genau",
+      "section": "B",
+      "article": null,
+      "word": "genau",
+      "partOfSpeech": "adv",
+      "translationRu": "esatto, proprio così",
+      "exampleDe": "Ja, genau.",
+      "exampleRu": "Sì, esatto."
+    },
+    {
+      "id": "l02-sie-she",
+      "section": "C",
+      "article": null,
+      "word": "sie",
+      "wordNote": "Sg. — lei",
+      "partOfSpeech": "pron",
+      "translationRu": "lei, essa",
+      "exampleDe": "Das ist Lara. Sie kommt aus Polen.",
+      "exampleRu": "Questa è Lara. Viene dalla Polonia."
+    },
+    {
+      "id": "l02-zusammen",
+      "section": "C",
+      "article": null,
+      "word": "zusammen",
+      "partOfSpeech": "adv",
+      "translationRu": "insieme",
+      "exampleDe": "Die Eltern von Lara leben nicht zusammen.",
+      "exampleRu": "I genitori di Lara non vivono insieme."
+    },
+    {
+      "id": "l02-sie-they",
+      "section": "C",
+      "article": null,
+      "word": "sie",
+      "wordNote": "Pl. — loro",
+      "partOfSpeech": "pron",
+      "translationRu": "loro, essi",
+      "exampleDe": "Das sind die Eltern von Lara. Sie sind geschieden.",
+      "exampleRu": "Questi sono i genitori di Lara. Sono divorziati."
+    },
+    {
+      "id": "l02-geschieden",
+      "section": "C",
+      "article": null,
+      "word": "geschieden",
+      "partOfSpeech": "adj",
+      "translationRu": "divorziato",
+      "exampleDe": "Nein, ich bin geschieden.",
+      "exampleRu": "No, sono divorziato."
+    },
+    {
+      "id": "l02-er",
+      "section": "C",
+      "article": null,
+      "word": "er",
+      "partOfSpeech": "pron",
+      "translationRu": "lui, egli",
+      "exampleDe": "Das ist Tim. Er kommt aus Kanada.",
+      "exampleRu": "Questo è Tim. Viene dal Canada."
+    },
+    {
+      "id": "l02-wohnen",
+      "section": "C",
+      "article": null,
+      "word": "wohnen",
+      "wordNote": "er wohnt",
+      "partOfSpeech": "verb",
+      "translationRu": "abitare, risiedere",
+      "exampleDe": "Tim und Lara wohnen jetzt in Zürich.",
+      "exampleRu": "Tim e Lara adesso abitano a Zurigo."
+    },
+    {
+      "id": "l02-jetzt",
+      "section": "C",
+      "article": null,
+      "word": "jetzt",
+      "partOfSpeech": "adv",
+      "translationRu": "adesso, ora",
+      "exampleDe": "Jetzt wohne ich in Basel.",
+      "exampleRu": "Adesso abito a Basilea."
+    },
+    {
+      "id": "l02-ihr-plural",
+      "section": "C",
+      "article": null,
+      "word": "ihr",
+      "wordNote": "ihr seid / habt",
+      "partOfSpeech": "pron",
+      "translationRu": "voi (gruppo di amici, bambini)",
+      "exampleDe": "Wer seid ihr? Woher kommt ihr?",
+      "exampleRu": "Chi siete? Da dove venite?"
+    },
+    {
+      "id": "l02-wir",
+      "section": "C",
+      "article": null,
+      "word": "wir",
+      "partOfSpeech": "pron",
+      "translationRu": "noi",
+      "exampleDe": "Wir kommen aus Bosnien.",
+      "exampleRu": "Veniamo dalla Bosnia."
+    },
+    {
+      "id": "l02-zahl",
+      "section": "D",
+      "article": "die",
+      "word": "Zahl",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "numero, cifra",
+      "exampleDe": "Wir lernen die Zahlen von null bis zwanzig.",
+      "exampleRu": "Impariamo i numeri da zero a venti."
+    },
+    {
+      "id": "l02-elf",
+      "section": "D",
+      "article": null,
+      "word": "elf",
+      "partOfSpeech": "phrase",
+      "translationRu": "undici (11)",
+      "exampleDe": "Linda ist elf Jahre alt.",
+      "exampleRu": "Linda ha undici anni."
+    },
+    {
+      "id": "l02-zwoelf",
+      "section": "D",
+      "article": null,
+      "word": "zwölf",
+      "partOfSpeech": "phrase",
+      "translationRu": "dodici (12)",
+      "exampleDe": "Die Nummer beginnt mit zwölf.",
+      "exampleRu": "Il numero inizia con dodici."
+    },
+    {
+      "id": "l02-sechzehn",
+      "section": "D",
+      "article": null,
+      "word": "sechzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "sedici (16)",
+      "exampleDe": "Esila ist sechzehn Jahre alt.",
+      "exampleRu": "Esila ha sedici anni."
+    },
+    {
+      "id": "l02-siebzehn",
+      "section": "D",
+      "article": null,
+      "word": "siebzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "diciassette (17)",
+      "exampleDe": "Matteo ist siebzehn Jahre alt.",
+      "exampleRu": "Matteo ha diciassette anni."
+    },
+    {
+      "id": "l02-zwanzig",
+      "section": "D",
+      "article": null,
+      "word": "zwanzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "venti (20)",
+      "exampleDe": "Meine Schwester Lena ist zwanzig.",
+      "exampleRu": "Mia sorella Lena ha vent'anni."
+    },
+    {
+      "id": "l02-wo",
+      "section": "D",
+      "article": null,
+      "word": "wo",
+      "partOfSpeech": "adv",
+      "translationRu": "dove",
+      "exampleDe": "Wo sind Sie geboren?",
+      "exampleRu": "Dove è nato/a?"
+    },
+    {
+      "id": "l02-geboren",
+      "section": "D",
+      "article": null,
+      "word": "geboren",
+      "wordNote": "sein + geboren",
+      "partOfSpeech": "adj",
+      "translationRu": "nato",
+      "exampleDe": "Ich bin in Madrid geboren.",
+      "exampleRu": "Sono nata a Madrid."
+    },
+    {
+      "id": "l02-nummer",
+      "section": "D",
+      "article": "die",
+      "word": "Nummer",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "numero",
+      "exampleDe": "Wie ist Ihre Telefonnummer?",
+      "exampleRu": "Qual è il Suo numero di telefono?"
+    },
+    {
+      "id": "l02-telefonnummer",
+      "section": "D",
+      "article": "die",
+      "word": "Telefonnummer",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "numero di telefono",
+      "exampleDe": "Meine Telefonnummer ist 061 211 01 89.",
+      "exampleRu": "Il mio numero di telefono è 061 211 01 89."
+    },
+    {
+      "id": "l02-verheiratet",
+      "section": "D",
+      "article": null,
+      "word": "verheiratet",
+      "partOfSpeech": "adj",
+      "translationRu": "sposato",
+      "exampleDe": "Sind Sie verheiratet?",
+      "exampleRu": "È sposato/a?"
+    },
+    {
+      "id": "l02-haben",
+      "section": "D",
+      "article": null,
+      "word": "haben",
+      "wordNote": "du hast, er hat, ihr habt",
+      "partOfSpeech": "verb",
+      "translationRu": "avere",
+      "exampleDe": "Haben Sie Kinder? — Ja, zwei.",
+      "exampleRu": "Ha figli? — Sì, due."
+    },
+    {
+      "id": "l02-heimatland",
+      "section": "D",
+      "article": "das",
+      "word": "Heimatland",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "paese d'origine, patria",
+      "exampleDe": "Heimatland: Spanien.",
+      "exampleRu": "Paese d'origine: Spagna."
+    },
+    {
+      "id": "l02-geburtsort",
+      "section": "D",
+      "article": "der",
+      "word": "Geburtsort",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "luogo di nascita",
+      "exampleDe": "Geburtsort: Madrid.",
+      "exampleRu": "Luogo di nascita: Madrid."
+    },
+    {
+      "id": "l02-wohnort",
+      "section": "D",
+      "article": "der",
+      "word": "Wohnort",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "luogo di residenza",
+      "exampleDe": "Wohnort: 4051 Basel.",
+      "exampleRu": "Luogo di residenza: 4051 Basilea."
+    },
+    {
+      "id": "l02-familienstand",
+      "section": "D",
+      "article": "der",
+      "word": "Familienstand",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "stato civile",
+      "exampleDe": "Familienstand: geschieden.",
+      "exampleRu": "Stato civile: divorziato."
+    },
+    {
+      "id": "l02-ledig",
+      "section": "D",
+      "article": null,
+      "word": "ledig",
+      "partOfSpeech": "adj",
+      "translationRu": "celibe, nubile",
+      "exampleDe": "Ich bin ledig.",
+      "exampleRu": "Sono celibe / nubile."
+    },
+    {
+      "id": "l02-verwitwet",
+      "section": "D",
+      "article": null,
+      "word": "verwitwet",
+      "partOfSpeech": "adj",
+      "translationRu": "vedovo",
+      "exampleDe": "Mein Grossvater ist verwitwet.",
+      "exampleRu": "Mio nonno è vedovo."
+    },
+    {
+      "id": "l02-alter",
+      "section": "D",
+      "article": "das",
+      "word": "Alter",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "età",
+      "exampleDe": "Kinder: 2, Alter: 8 und 5.",
+      "exampleRu": "Figli: 2, età: 8 e 5."
+    },
+    {
+      "id": "l02-hauptstadt",
+      "section": "E",
+      "article": "die",
+      "word": "Hauptstadt",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "capitale",
+      "exampleDe": "Bern ist die Hauptstadt der Schweiz.",
+      "exampleRu": "Berna è la capitale della Svizzera."
+    },
+    {
+      "id": "l02-fluss",
+      "section": "E",
+      "article": "der",
+      "word": "Fluss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "fiume",
+      "exampleDe": "Wie heisst der Fluss im Norden? — Der Rhein.",
+      "exampleRu": "Come si chiama il fiume a nord? — Il Reno."
+    },
+    {
+      "id": "l02-norden",
+      "section": "E",
+      "article": "der",
+      "word": "Norden",
+      "wordNote": "Sg., im Norden, Nord-",
+      "partOfSpeech": "noun",
+      "translationRu": "nord",
+      "exampleDe": "Basel ist im Norden.",
+      "exampleRu": "Basilea è a nord."
+    },
+    {
+      "id": "l02-berg",
+      "section": "E",
+      "article": "der",
+      "word": "Berg",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "montagna, monte",
+      "exampleDe": "Wie heisst der Berg im Süden? — Matterhorn.",
+      "exampleRu": "Come si chiama la montagna a sud? — Cervino."
+    },
+    {
+      "id": "l02-sueden",
+      "section": "E",
+      "article": "der",
+      "word": "Süden",
+      "wordNote": "Sg., im Süden, Süd-",
+      "partOfSpeech": "noun",
+      "translationRu": "sud",
+      "exampleDe": "Lugano ist im Süden.",
+      "exampleRu": "Lugano è a sud."
+    },
+    {
+      "id": "l02-see",
+      "section": "E",
+      "article": "der",
+      "word": "See",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lago",
+      "exampleDe": "Wie heisst der See im Westen?",
+      "exampleRu": "Come si chiama il lago a ovest?"
+    },
+    {
+      "id": "l02-westen",
+      "section": "E",
+      "article": "der",
+      "word": "Westen",
+      "wordNote": "Sg., im Westen",
+      "partOfSpeech": "noun",
+      "translationRu": "ovest",
+      "exampleDe": "Genf ist im Westen.",
+      "exampleRu": "Ginevra è a ovest."
+    },
+    {
+      "id": "l02-osten",
+      "section": "E",
+      "article": "der",
+      "word": "Osten",
+      "wordNote": "Sg., im Osten",
+      "partOfSpeech": "noun",
+      "translationRu": "est",
+      "exampleDe": "Graubünden liegt im Osten der Schweiz.",
+      "exampleRu": "I Grigioni si trovano a est della Svizzera."
+    },
+    {
+      "id": "l02-liegen",
+      "section": "E",
+      "article": null,
+      "word": "liegen",
+      "wordNote": "liegt",
+      "partOfSpeech": "verb",
+      "translationRu": "trovarsi, essere situato",
+      "exampleDe": "Basel liegt in der Schweiz.",
+      "exampleRu": "Basilea si trova in Svizzera."
+    },
+    {
+      "id": "l02-raetoromanisch",
+      "section": "E",
+      "article": null,
+      "word": "Rätoromanisch",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "romancio (lingua)",
+      "exampleDe": "In Graubünden spricht man auch Rätoromanisch.",
+      "exampleRu": "Nei Grigioni si parla anche il romancio."
+    },
+    {
+      "id": "l02-schweizer",
+      "section": "E",
+      "article": "der",
+      "word": "Schweizer",
+      "wordNote": "- / die Schweizerin",
+      "partOfSpeech": "noun",
+      "translationRu": "svizzero",
+      "exampleDe": "Mein Freund Peter ist Schweizer.",
+      "exampleRu": "Il mio amico Peter è svizzero."
+    },
+    {
+      "id": "l02-lange",
+      "section": "E",
+      "article": null,
+      "word": "lange",
+      "partOfSpeech": "adv",
+      "translationRu": "a lungo, da molto tempo",
+      "exampleDe": "Wir wohnen schon lange zusammen.",
+      "exampleRu": "Viviamo insieme già da molto tempo."
+    },
+    {
+      "id": "l02-deutsche",
+      "section": "E",
+      "article": "der",
+      "word": "Deutsche",
+      "wordNote": "-n / die Deutsche",
+      "partOfSpeech": "noun",
+      "translationRu": "tedesco, tedesca",
+      "exampleDe": "Mein Vater ist Kroate, meine Mutter ist Deutsche.",
+      "exampleRu": "Mio padre è croato, mia madre è tedesca."
+    },
+    {
+      "id": "l02-gemeindebibliothek",
+      "section": "E",
+      "article": "die",
+      "word": "Gemeindebibliothek",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "biblioteca comunale",
+      "exampleDe": "Luisa meldet ihre Tochter in der Gemeindebibliothek an.",
+      "exampleRu": "Luisa iscrive sua figlia alla biblioteca comunale."
+    },
+    {
+      "id": "l02-geburtsdatum",
+      "section": "E",
+      "article": "das",
+      "word": "Geburtsdatum",
+      "wordNote": "Geburtsdaten",
+      "partOfSpeech": "noun",
+      "translationRu": "data di nascita",
+      "exampleDe": "Geburtsdatum: 18.07.2007.",
+      "exampleRu": "Data di nascita: 18.07.2007."
+    },
+    {
+      "id": "l02-unterschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Unterschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "firma",
+      "exampleDe": "Bitte vergessen Sie die Unterschrift nicht.",
+      "exampleRu": "Per favore, non dimentichi la firma."
+    },
+    {
+      "id": "l02-null",
+      "section": "D",
+      "article": null,
+      "word": "null",
+      "partOfSpeech": "phrase",
+      "translationRu": "zero (0)",
+      "exampleDe": "Die Nummer beginnt mit null.",
+      "exampleRu": "Il numero inizia con zero."
+    },
+    {
+      "id": "l02-eins",
+      "section": "D",
+      "article": null,
+      "word": "eins",
+      "partOfSpeech": "phrase",
+      "translationRu": "uno (1)",
+      "exampleDe": "Eins, zwei, drei.",
+      "exampleRu": "Uno, due, tre."
+    },
+    {
+      "id": "l02-zwei",
+      "section": "D",
+      "article": null,
+      "word": "zwei",
+      "partOfSpeech": "phrase",
+      "translationRu": "due (2)",
+      "exampleDe": "Ich habe zwei Kinder.",
+      "exampleRu": "Ho due figli."
+    },
+    {
+      "id": "l02-drei",
+      "section": "D",
+      "article": null,
+      "word": "drei",
+      "partOfSpeech": "phrase",
+      "translationRu": "tre (3)",
+      "exampleDe": "Wir haben drei Kinder.",
+      "exampleRu": "Abbiamo tre figli."
+    },
+    {
+      "id": "l02-vier",
+      "section": "D",
+      "article": null,
+      "word": "vier",
+      "partOfSpeech": "phrase",
+      "translationRu": "quattro (4)",
+      "exampleDe": "In der Schweiz spricht man vier Sprachen.",
+      "exampleRu": "In Svizzera si parlano quattro lingue."
+    },
+    {
+      "id": "l02-fuenf",
+      "section": "D",
+      "article": null,
+      "word": "fünf",
+      "partOfSpeech": "phrase",
+      "translationRu": "cinque (5)",
+      "exampleDe": "Mein Sohn ist fünf Jahre alt.",
+      "exampleRu": "Mio figlio ha cinque anni."
+    },
+    {
+      "id": "l02-sechs",
+      "section": "D",
+      "article": null,
+      "word": "sechs",
+      "partOfSpeech": "phrase",
+      "translationRu": "sei (6)",
+      "exampleDe": "Null, sechs, eins.",
+      "exampleRu": "Zero, sei, uno."
+    },
+    {
+      "id": "l02-sieben",
+      "section": "D",
+      "article": null,
+      "word": "sieben",
+      "partOfSpeech": "phrase",
+      "translationRu": "sette (7)",
+      "exampleDe": "Ich wohne an der Kirschgartenstrasse sieben.",
+      "exampleRu": "Abito in Kirschgartenstrasse sette."
+    },
+    {
+      "id": "l02-acht",
+      "section": "D",
+      "article": null,
+      "word": "acht",
+      "partOfSpeech": "phrase",
+      "translationRu": "otto (8)",
+      "exampleDe": "Meine Tochter ist acht Jahre alt.",
+      "exampleRu": "Mia figlia ha otto anni."
+    },
+    {
+      "id": "l02-neun",
+      "section": "D",
+      "article": null,
+      "word": "neun",
+      "partOfSpeech": "phrase",
+      "translationRu": "nove (9)",
+      "exampleDe": "Leo ist neun Jahre alt.",
+      "exampleRu": "Leo ha nove anni."
+    },
+    {
+      "id": "l02-zehn",
+      "section": "D",
+      "article": null,
+      "word": "zehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "dieci (10)",
+      "exampleDe": "Zehn, elf, zwölf.",
+      "exampleRu": "Dieci, undici, dodici."
+    },
+    {
+      "id": "l02-dreizehn",
+      "section": "D",
+      "article": null,
+      "word": "dreizehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "tredici (13)",
+      "exampleDe": "Mein Bruder Luca ist dreizehn.",
+      "exampleRu": "Mio fratello Luca ha tredici anni."
+    },
+    {
+      "id": "l02-vierzehn",
+      "section": "D",
+      "article": null,
+      "word": "vierzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "quattordici (14)",
+      "exampleDe": "Vierzehn, fünfzehn, sechzehn.",
+      "exampleRu": "Quattordici, quindici, sedici."
+    },
+    {
+      "id": "l02-fuenfzehn",
+      "section": "D",
+      "article": null,
+      "word": "fünfzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "quindici (15)",
+      "exampleDe": "Fünfzehn, elf, null, acht.",
+      "exampleRu": "Quindici, undici, zero, otto."
+    },
+    {
+      "id": "l02-achtzehn",
+      "section": "D",
+      "article": null,
+      "word": "achtzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "diciotto (18)",
+      "exampleDe": "Für Jugendliche unter achtzehn Jahren.",
+      "exampleRu": "Per ragazzi sotto i diciotto anni."
+    },
+    {
+      "id": "l02-neunzehn",
+      "section": "D",
+      "article": null,
+      "word": "neunzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "diciannove (19)",
+      "exampleDe": "Ich bin neunzehn Jahre alt.",
+      "exampleRu": "Ho diciannove anni."
+    },
+    {
+      "id": "l02-freund",
+      "section": "E",
+      "article": "der",
+      "word": "Freund",
+      "wordNote": "-e / die Freundin",
+      "partOfSpeech": "noun",
+      "translationRu": "amico, ragazzo",
+      "exampleDe": "Mein Freund heisst Peter. Er ist Schweizer.",
+      "exampleRu": "Il mio ragazzo si chiama Peter. È svizzero."
+    },
+    {
+      "id": "l02-buch",
+      "section": "E",
+      "article": "das",
+      "word": "Buch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "libro",
+      "exampleDe": "In der Gemeindebibliothek leihe ich Bücher aus.",
+      "exampleRu": "Nella biblioteca comunale prendo in prestito libri."
+    },
+    {
+      "id": "l02-zeitschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Zeitschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "rivista",
+      "exampleDe": "Ich leihe Bücher und Zeitschriften aus.",
+      "exampleRu": "Prendo in prestito libri e riviste."
+    },
+    {
+      "id": "l02-hoerbuch",
+      "section": "E",
+      "article": "das",
+      "word": "Hörbuch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "audiolibro",
+      "exampleDe": "Meine Tochter hört gern Hörbücher.",
+      "exampleRu": "Mia figlia ascolta volentieri gli audiolibri."
+    },
+    {
+      "id": "l02-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "gioco",
+      "exampleDe": "In der Bibliothek gibt es auch Spiele.",
+      "exampleRu": "In biblioteca ci sono anche giochi."
+    },
+    {
+      "id": "l02-ausleihen",
+      "section": "E",
+      "article": null,
+      "word": "ausleihen",
+      "wordNote": "leiht aus",
+      "partOfSpeech": "verb",
+      "translationRu": "prendere in prestito (in biblioteca)",
+      "exampleDe": "Wir leihen Bücher in der Gemeindebibliothek aus.",
+      "exampleRu": "Prendiamo in prestito libri nella biblioteca comunale."
+    },
+    {
+      "id": "l02-weiblich",
+      "section": "E",
+      "article": null,
+      "word": "weiblich",
+      "partOfSpeech": "adj",
+      "translationRu": "femminile (sesso nei moduli)",
+      "exampleDe": "Marta ist weiblich.",
+      "exampleRu": "Marta è di sesso femminile."
+    },
+    {
+      "id": "l02-maennlich",
+      "section": "E",
+      "article": null,
+      "word": "männlich",
+      "partOfSpeech": "adj",
+      "translationRu": "maschile (sesso nei moduli)",
+      "exampleDe": "Kreuzen Sie an: weiblich oder männlich.",
+      "exampleRu": "Segni con una croce: femminile o maschile."
+    },
+    {
+      "id": "l02-nationalitaet",
+      "section": "E",
+      "article": "die",
+      "word": "Nationalität",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "nazionalità, cittadinanza",
+      "exampleDe": "Nationalität: Spanisch.",
+      "exampleRu": "Nazionalità: spagnola."
+    }
+  ]
+}

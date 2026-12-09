@@ -111,6 +111,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,jpg,webp,woff2,ico,json}'],
+        globIgnores: ['release-notes.json'],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         navigateFallback: 'index.html',

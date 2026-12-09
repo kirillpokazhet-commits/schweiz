@@ -133,6 +133,10 @@ export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
     if (days <= 0) return 'now';
     return days === 1 ? '1 day' : `${days} days`;
   }
+  if (lang === 'it') {
+    if (days <= 0) return 'ora';
+    return days === 1 ? '1 giorno' : `${days} giorni`;
+  }
   if (days <= 0) {
     if (lang === 'es') return 'ahora';
     return lang === 'uk' ? 'зараз' : 'сейчас';
@@ -151,6 +155,7 @@ export function formatIntervalRu(days: number, lang: UiLang = 'ru'): string {
 
 export function formatIntervalShortRu(days: number, lang: UiLang = 'ru'): string {
   if (lang === 'en') return days <= 0 ? 'now' : `${days} d`;
+  if (lang === 'it') return days <= 0 ? 'ora' : `${days} g`;
   if (days <= 0) {
     if (lang === 'es') return 'ahora';
     return lang === 'uk' ? 'зараз' : 'сейчас';

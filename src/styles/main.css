@@ -649,6 +649,25 @@ button:disabled {
   font-weight: 500;
 }
 
+.system-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.system-banner-title {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.system-banner-note {
+  font-size: var(--fs-cap);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.35;
+}
+
 .btn-banner-action {
   min-height: 36px;
   padding: 0 14px;

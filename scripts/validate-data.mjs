@@ -624,6 +624,9 @@ for (const locale of TRANSLATED_LOCALES) {
     if (locale === 'en' && /\((?:CH|Swiss|CH only|in CH|in Switzerland|Switzerland only)\)/i.test(locRaw)) {
       throw new Error(`en/${meta.file} must not contain (CH)/(Switzerland) markers in translations`);
     }
+    if (locale === 'it' && /\((?:CH|svizz\.?|in CH|in Svizzera|solo in Svizzera)\)/i.test(locRaw)) {
+      throw new Error(`it/${meta.file} must not contain (CH)/(Svizzera) markers in translations`);
+    }
     for (const ins of locLesson.insights) {
       assertEditorialHygiene(ins.title, `${locale}/${meta.file} ${ins.id}.title`);
       assertEditorialHygiene(ins.body, `${locale}/${meta.file} ${ins.id}.body`);

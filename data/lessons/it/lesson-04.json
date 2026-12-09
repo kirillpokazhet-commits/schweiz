@@ -1,0 +1,4167 @@
+{
+  "id": 4,
+  "insights": [
+    {
+      "id": "ins-04-1a",
+      "variant": "rule",
+      "badge": "Stanze e appartamento",
+      "title": "Le stanze dell'appartamento e le parole composte (Komposita)",
+      "body": "In tedesco i nomi delle stanze si formano quasi sempre unendo due parole: sono sostantivi composti (*Komposita*). Il genere e il plurale dell'intera parola dipendono sempre dall'**ultima parte**: siccome `das Zimmer` è neutro, tutte le stanze in `-zimmer` usano `das`.",
+      "cards": [
+        {
+          "title": "Stanze in -zimmer (sempre das)",
+          "badge": "Komposita",
+          "lines": [
+            "**das Zimmer, -** (stanza) · **das Wohnzimmer, -** (soggiorno)",
+            "**das Schlafzimmer, -** (camera da letto) · **das Kinderzimmer, -** (cameretta)",
+            "**das Arbeitszimmer, -** (studio) · **das Badezimmer, -** / **das Bad, ¨-er** (bagno)"
+          ]
+        },
+        {
+          "title": "Appartamento, casa e altri ambienti",
+          "badge": "der · das · die",
+          "lines": [
+            "**die Wohnung, -en** (appartamento) · **das Haus, ¨-er** (casa)",
+            "**die Küche, -n** (cucina) · **die Toilette, -n** (gabinetto / WC)",
+            "**der Balkon, -e** (balcone) · **der Gang, ¨-e** (corridoio, ingresso)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "L'accento nelle parole composte (Wortakzent)",
+        "text": "L'articolo segue l'ultima parte, mentre l'accento principale (*Wortakzent*) cade sempre sulla **prima parte** della parola composta:\n• *das **Wohn**zimmer* (soggiorno) · *das **Schlaf**zimmer* (camera da letto) · *das **Kin**derzimmer* (cameretta)\n• *der **Kü**chenschrank* (mobile da cucina) · *der **Kühl**schrank* (frigorifero)\n• *der O**ran**gensaft* (succo d'arancia) · *die **Wein**flasche* (bottiglia di vino) · *das **But**terbrot* (pane e burro)"
+      },
+      "swissNote": {
+        "title": "Il corridoio in Svizzera — der Gang",
+        "text": "In Svizzera il corridoio o l'ingresso di un appartamento si chiama **der Gang** (plurale `die Gänge`)."
+      },
+      "examples": [
+        {
+          "de": "Meine Traumwohnung hat fünf Zimmer.",
+          "ru": "Il mio appartamento dei sogni ha cinque stanze."
+        },
+        {
+          "de": "Das Schlafzimmer ist gross und das Bad ist klein.",
+          "ru": "La camera da letto è grande e il bagno è piccolo."
+        },
+        {
+          "de": "Der Gang ist gross. Die Toilette ist klein.",
+          "ru": "Il corridoio è grande. Il WC è piccolo."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-1b",
+      "variant": "rule",
+      "badge": "Articoli · ein → der",
+      "title": "Articolo indeterminativo e determinativo: ein / eine → der / das / die",
+      "body": "L'articolo segnala a chi ascolta se un oggetto è nuovo nel discorso oppure già noto. L'articolo indeterminativo (*indefiniter Artikel*: `ein / eine`) si usa alla prima menzione — quando si parla di «un / una» qualsiasi. L'articolo determinativo (*definiter Artikel*: `der / das / die`) si usa quando l'oggetto è già stato nominato, è davanti agli occhi oppure è unico nel suo genere.\n\n## Che cosa succede con le sostanze e al plurale\nCon i prodotti non numerabili (`Mineralwasser`, `Gemüse`, `Fleisch`, `Brot`) e al plurale non esiste `ein / eine`, quindi alla prima menzione l'articolo si omette e alla seconda si mette quello determinativo:\n• **Prima menzione** — *Ist noch Mineralwasser da?* (C'è ancora acqua minerale?)\n• **Seconda menzione** — *Das Mineralwasser kostet 50 Rappen.* (L'acqua minerale costa 50 centesimi.)",
+      "cards": [
+        {
+          "title": "Prima menzione → ripetizione",
+          "badge": "ein/eine → der/das/die",
+          "lines": [
+            "Ist hier auch **ein** Balkon? — Ja, **der** Balkon ist dort.\nC'è anche un balcone qui? — Sì, il balcone è lì (`der` — maschile).",
+            "Ist hier auch **ein** Bad? — Ja, **das** Bad ist hier.\nC'è anche un bagno qui? — Sì, il bagno è qui (`das` — neutro).",
+            "Haben Sie auch **eine** Küche? — Ja, **die** Küche ist dort.\nAvete anche una cucina? — Sì, la cucina è lì (`die` — femminile).",
+            "Wien ist **eine** Stadt. Wien ist **die** Hauptstadt von Österreich.\nVienna è una città. Vienna è la capitale dell'Austria (la capitale è una sola → `die`)."
+          ]
+        },
+        {
+          "title": "Come si indica il genere nel dizionario",
+          "badge": "m. · n. · f.",
+          "lines": [
+            "**m.** (*maskulin* — maschile) = `der / ein`: *der Balkon* (balcone), *der Gang* (corridoio)",
+            "**n.** (*neutral* — neutro) = `das / ein`: *das Bad* (bagno), *das Haus* (casa)",
+            "**f.** (*feminin* — femminile) = `die / eine`: *die Küche* (cucina), *die Stadt* (città)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Impara i sostantivi subito con articolo e colore",
+        "text": "Sul quaderno conviene segnare il genere con i colori: blu — `der`, verde — `das`, rosso — `die`, giallo — plurale `die`. Così più avanti non dovrai tirare a indovinare i pronomi `er / es / sie`."
+      },
+      "examples": [
+        {
+          "de": "St. Gallen ist eine Stadt in der Ostschweiz. Die Stadt ist sehr schön.",
+          "ru": "San Gallo è una città nella Svizzera orientale. La città è molto bella."
+        },
+        {
+          "de": "Ich wohne in Rapperswil. Ist das eine schöne Stadt? — Ja, die Stadt ist schön.",
+          "ru": "Abito a Rapperswil. È una bella città? — Sì, la città è bella."
+        },
+        {
+          "de": "Aber ist hier auch ein Arbeitszimmer? — Ja, natürlich! Das Arbeitszimmer ist dort.",
+          "ru": "Ma c'è anche uno studio qui? — Sì, certo! Lo studio è lì."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-1c",
+      "variant": "rule",
+      "badge": "Posizione · hier, dort",
+      "title": "Dov'è una stanza: Wo ist …?, hier, dort e ist / sind",
+      "body": "Per mostrare l'appartamento o chiedere dove si trova una stanza bastano `Wo ist …?` / `Wo sind …?` e due parole di luogo: `hier` (qui, vicino) e `dort` (lì, più lontano).",
+      "table": {
+        "caption": "Domande e risposte con hier e dort",
+        "headers": [
+          "Domanda",
+          "Risposta"
+        ],
+        "rows": [
+          [
+            "*Wo **ist** denn die Küche?*\nE dov'è la cucina? *(denn addolcisce la domanda)*",
+            "*Die Küche ist **dort**.*\nLa cucina è lì."
+          ],
+          [
+            "*Wo **sind** denn die Kinderzimmer?*\nE dove sono le camerette? *(pl.)*",
+            "***Hier** sind die Kinderzimmer.*\nQui ci sono le camerette."
+          ],
+          [
+            "*Ist hier auch ein Arbeitszimmer?*\nQui c'è anche uno studio?",
+            "*Ja, natürlich! Das Arbeitszimmer ist **dort**.*\nSì, certo! Lo studio è lì."
+          ],
+          [
+            "*Ist das **hier** der Balkon?*\nÈ questo qui il balcone?",
+            "*Ja, das **hier** ist der Balkon.*\nSì, questo qui è il balcone."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Ordine delle parole nella domanda con Wo",
+        "text": "La parola interrogativa `Wo` sta sempre al 1° posto, il verbo `ist` o `sind` rigorosamente al 2°: *Wo **ist** denn die Küche?* (E dov'è la cucina?) · *Wo **sind** denn die Betten?* (E dove sono i letti?)"
+      },
+      "examples": [
+        {
+          "de": "Das ist meine Wohnung. — Oh, schön! Wo ist denn die Küche?",
+          "ru": "Questo è il mio appartamento. — Oh, bello! E dov'è la cucina?"
+        },
+        {
+          "de": "Hier ist der Gang. Und dort ist das Badezimmer.",
+          "ru": "Qui c'è il corridoio. E lì c'è il bagno."
+        },
+        {
+          "de": "Ist das hier der Balkon? — Ja, das hier ist der Balkon.",
+          "ru": "È questo qui il balcone? — Sì, questo qui è il balcone."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2a",
+      "variant": "rule",
+      "badge": "Descrizione · Aggettivi",
+      "title": "Come descrivere casa: aggettivi, sehr e aber",
+      "body": "Gli aggettivi (*Adjektive* — le parole che indicano una qualità) dopo il verbo `ist` o `sind` **non cambiano desinenza** né al maschile, né al femminile, né al plurale: `Der Balkon ist gross`, `Die Küche ist gross`, `Die Zimmer sind gross`.\n\n## Come rafforzare, attenuare o contrapporre un giudizio\n• **Rafforzare (sehr)** — mettilo subito davanti all'aggettivo: *Das Zimmer ist sehr schön.* (La stanza è molto bella.)\n• **Negare la qualità (nicht)** — sempre davanti all'aggettivo: *Das Zimmer ist nicht teuer.* (La stanza non è cara.)\n• **Contrapporre (aber)** — unisce un lato positivo e uno negativo; davanti ad `aber` si mette sempre la virgola: *Sie ist gross, aber sehr dunkel.* (È grande, ma molto buia.)",
+      "table": {
+        "caption": "Sei coppie di contrari per la casa",
+        "headers": [
+          "Coppia di aggettivi",
+          "Traduzione"
+        ],
+        "rows": [
+          [
+            "**alt ↔ neu**",
+            "vecchio ↔ nuovo"
+          ],
+          [
+            "**gross ↔ klein**",
+            "grande ↔ piccolo"
+          ],
+          [
+            "**hell ↔ dunkel**",
+            "luminoso ↔ buio"
+          ],
+          [
+            "**teuer ↔ billig**",
+            "caro ↔ economico"
+          ],
+          [
+            "**schön ↔ hässlich**",
+            "bello ↔ brutto"
+          ],
+          [
+            "**breit ↔ schmal**",
+            "largo ↔ stretto"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Le parole ruhig e modern per gli annunci",
+        "text": "Nelle descrizioni di appartamenti e stanze compaiono spesso altre due parole utili: **ruhig** (tranquillo, silenzioso — *Das Schlafzimmer ist sehr ruhig*) e **modern** (moderno — *Die Lampe ist sehr modern*)."
+      },
+      "swissNote": {
+        "title": "Affitto in franchi al mese",
+        "text": "In Svizzera l'affitto si indica in franchi al mese (`im Monat`): *Es kostet 550 Franken.* · *Mein Zimmer kostet 1'100 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+          "ru": "La stanza è molto bella, ma è cara."
+        },
+        {
+          "de": "550 Franken? Das ist aber sehr billig. Mein Zimmer kostet 1'100 Franken im Monat.",
+          "ru": "550 franchi? È davvero molto economico. La mia stanza costa 1'100 franchi al mese."
+        },
+        {
+          "de": "Mein Haus ist sehr schmal. Es ist nicht teuer und es ist schön.",
+          "ru": "La mia casa è molto stretta. Non è cara ed è bella."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2b",
+      "variant": "rule",
+      "badge": "Pronomi · er, es, sie",
+      "title": "Pronomi er, es, sie per non ripetere la parola",
+      "body": "Per non ripetere il nome della stanza o del mobile in ogni frase, lo si sostituisce con un pronome personale (*Personalpronomen*). In tedesco il pronome dipende **solo dall'articolo tedesco**, non dal genere in italiano.\n\n## Come distinguere sie (lei/essa) da sie (loro/essi)\nIl femminile singolare e qualsiasi plurale usano lo stesso pronome `sie`. La differenza si vede subito dal verbo:\n• **Un oggetto (die, Singular)** → `sie ist / sie kostet`: *Die Küche ist klein. Sie ist dunkel.* (La cucina è piccola. È buia.)\n• **Più oggetti (die, Plural)** → `sie sind / sie kosten`: *Wo sind die Kinderzimmer? Sie sind dort.* (Dove sono le camerette? Sono lì.)",
+      "table": {
+        "caption": "Corrispondenza tra articolo e pronome",
+        "headers": [
+          "Articolo",
+          "Pronome",
+          "Esempio con traduzione"
+        ],
+        "rows": [
+          [
+            "**der** (m.)",
+            "**er**",
+            "*Wo ist der Balkon? — **Er** ist dort.*\nDov'è il balcone? — È lì."
+          ],
+          [
+            "**das** (n.)",
+            "**es**",
+            "*Wie ist das Zimmer? — **Es** ist hell.*\nCom'è la stanza? — È luminosa."
+          ],
+          [
+            "**die** (f.)",
+            "**sie** (+ ist)",
+            "*Wie ist die Wohnung? — **Sie** ist neu.*\nCom'è l'appartamento? — È nuovo."
+          ],
+          [
+            "**die** (Pl.)",
+            "**sie** (+ sind)",
+            "*Wo sind die Stühle? — **Sie** sind alt.*\nDove sono le sedie? — Sono vecchie."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Trappola del genere italiano",
+        "text": "Non tradurre il genere dall'italiano in modo diretto: `das Zimmer` è «la stanza» (femminile in italiano) e `die Wohnung` è «l'appartamento» (maschile in italiano), ma in tedesco seguono l'articolo tedesco (`das → es`, `die → sie`): *Das Zimmer in Chur ist klein, aber **es** ist sehr hell.*"
+      },
+      "examples": [
+        {
+          "de": "Und? Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+          "ru": "Allora? Com'è la tua stanza a Coira? — È piccola, ma molto luminosa."
+        },
+        {
+          "de": "Der Balkon ist schön. Er ist sehr gross. Die Küche ist klein, sie ist dunkel.",
+          "ru": "Il balcone è bello. È molto grande. La cucina è piccola, è buia."
+        },
+        {
+          "de": "Was kostet die Wohnung? — Sie kostet 1'600 Franken.",
+          "ru": "Quanto costa l'appartamento? — Costa 1'600 franchi."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-2c",
+      "variant": "rule",
+      "badge": "Negazione · nicht vs kein",
+      "title": "Negazione (Negation): quando usare nicht e quando kein / keine",
+      "body": "In tedesco la negazione (*Negation*) si esprime con due parole: `kein / keine` (davanti a un sostantivo senza articolo determinativo) e `nicht` (per tutto il resto).",
+      "table": {
+        "caption": "Che cosa si nega: kein / keine oppure nicht",
+        "headers": [
+          "Che cosa si nega",
+          "Parola",
+          "Esempio"
+        ],
+        "rows": [
+          [
+            "Sostantivo con `ein` (`der / das`)",
+            "**kein**",
+            "*Ich habe **kein** Haus / **kein** Arbeitszimmer.*"
+          ],
+          [
+            "Sostantivo con `eine` (`die`) o plurale",
+            "**keine**",
+            "*Ich habe **keine** Wohnung / **keine** Möbel.*"
+          ],
+          [
+            "Aggettivo (qualità)",
+            "**nicht**",
+            "*Das Zimmer ist **nicht** teuer / **nicht** schön.*"
+          ],
+          [
+            "Luogo, paese, stato civile, età, lingua",
+            "**nicht**",
+            "*Walter wohnt **nicht** hier. · Sie ist **nicht** verheiratet.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Verifica rapida in un solo passo",
+        "text": "Guarda la parola dopo la negazione. Se è un sostantivo che nella frase affermativa avrebbe `ein / eine` oppure niente (al plurale), scegli **kein / keine**. Davanti a un aggettivo, a un verbo, a un nome proprio, a una città o a un paese usa sempre **nicht**."
+      },
+      "examples": [
+        {
+          "de": "Das ist Alina. Sie kommt nicht aus der Schweiz. Sie kommt aus Österreich.",
+          "ru": "Questa è Alina. Non viene dalla Svizzera. Viene dall'Austria."
+        },
+        {
+          "de": "Sie ist nicht verheiratet und sie hat keine Kinder.",
+          "ru": "Non è sposata e non ha figli."
+        },
+        {
+          "de": "Ich habe kein Haus und wohne nicht in Zug.",
+          "ru": "Non ho una casa e non abito a Zugo."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3a",
+      "variant": "rule",
+      "badge": "Mobili ed elettrodomestici",
+      "title": "Mobili, elettrodomestici e bagno",
+      "body": "Gli oggetti di casa si ricordano meglio divisi per tre zone anziché in una lista lunga: mobili (`die Möbel`), elettrodomestici (`die Elektrogeräte`) e sanitari del bagno (`das Bad`).\n\n## Parole composte nell'arredamento\nVale la stessa regola: l'articolo è dato dall'ultima parte — `der Schreibtisch` (scrivania, da `der Tisch`), `der Kühlschrank` (frigorifero, da `der Schrank`), `die Waschmaschine` (lavatrice, da `die Maschine`), `das Waschbecken` (lavandino, da `das Becken`).",
+      "cards": [
+        {
+          "title": "Mobili (die Möbel)",
+          "badge": "9 parole",
+          "lines": [
+            "**der Schrank, ¨-e** (armadio) · **der Tisch, -e** (tavolo) · **der Schreibtisch, -e** (scrivania)",
+            "**der Stuhl, ¨-e** (sedia) · **der Sessel, -** (poltrona) · **der Teppich, -e** (tappeto)",
+            "**das Sofa, -s** (divano) · **das Bett, -en** (letto) · **das Regal, -e** (scaffale, libreria)"
+          ]
+        },
+        {
+          "title": "Elettrodomestici (die Elektrogeräte)",
+          "badge": "5 parole",
+          "lines": [
+            "**die Lampe, -n** (lampada) · **die Waschmaschine, -n** (lavatrice)",
+            "**der Kühlschrank, ¨-e** (frigorifero) · **der Herd, -e** (fornello / cucina) · **der Fernseher, -** (televisore)"
+          ]
+        },
+        {
+          "title": "Bagno (das Bad)",
+          "badge": "3 parole",
+          "lines": [
+            "**die Dusche, -n** (doccia) · **die Badewanne, -n** (vasca da bagno) · **das Waschbecken, -** (lavandino)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "La parola die Möbel esiste solo al plurale",
+        "text": "In tedesco `die Möbel` (i mobili / l'arredamento) non ha singolare — vuole sempre il verbo `sind` e il pronome `sie`: *Die Möbel **sind** sehr schön. **Sie** sind neu.* (I mobili sono molto belli. Sono nuovi.)"
+      },
+      "examples": [
+        {
+          "de": "Die Möbel sind sehr schön und nicht teuer.",
+          "ru": "I mobili sono molto belli e non cari."
+        },
+        {
+          "de": "In der Wohnung ist ein Bad mit Dusche und Badewanne.",
+          "ru": "Nell'appartamento c'è un bagno con doccia e vasca."
+        },
+        {
+          "de": "Im Zimmer stehen ein Bett, ein Schrank, ein Schreibtisch, ein Tisch und zwei Stühle.",
+          "ru": "Nella stanza ci sono un letto, un armadio, una scrivania, un tavolo e due sedie."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3b",
+      "variant": "rule",
+      "badge": "Grammatica · Plural",
+      "title": "Cinque modelli del plurale (Plural)",
+      "body": "Al plurale (*Plural* — forma per due o più oggetti) tutti i sostantivi hanno lo stesso articolo `die`, indipendentemente dal genere al singolare. La desinenza invece segue cinque modelli, quindi conviene imparare ogni parola insieme al suo Plural.\n\n## Come leggere le indicazioni nel dizionario\nNel dizionario dopo la parola, separata da una virgola, trovi la desinenza del Plural, mentre l'Umlaut è segnato con due puntini `¨`:\n• **der Stuhl, ¨-e** → `die Stühle` (la vocale prende l'Umlaut + desinenza `-e`)\n• **das Bett, -en** → `die Betten` (si aggiunge `-en`)\n• **der Sessel, -** → `die Sessel` (la parola non cambia, cambia solo l'articolo `der → die`)",
+      "table": {
+        "caption": "Cinque modelli del plurale (Plural)",
+        "headers": [
+          "Modello",
+          "Esempi con traduzione"
+        ],
+        "rows": [
+          [
+            "**- / ¨-**\n(senza desinenza)",
+            "das Zimmer → **die Zimmer** (stanze)\nder Sessel → **die Sessel** (poltrone)\nder Fernseher → **die Fernseher** (televisori)\ndas Waschbecken → **die Waschbecken** (lavandini)"
+          ],
+          [
+            "**-(e)n**",
+            "die Lampe → **die Lampen** (lampade)\ndas Bett → **die Betten** (letti)\ndie Dusche → **die Duschen** (docce)\ndie Wohnung → **die Wohnungen** (appartamenti)"
+          ],
+          [
+            "**-e / ¨-e**",
+            "der Tisch → **die Tische** (tavoli)\ndas Regal → **die Regale** (scaffali)\nder Stuhl → **die Stühle** (sedie)\nder Schrank → **die Schränke** (armadi)"
+          ],
+          [
+            "**-er / ¨-er**",
+            "das Bad → **die Bäder** (bagni)\ndas Haus → **die Häuser** (case)"
+          ],
+          [
+            "**-s**",
+            "das Sofa → **die Sofas** (divani)\ndas Handy → **die Handys** (cellulari)\ndas Büro → **die Büros** (uffici)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Al plurale non esiste l'articolo ein",
+        "text": "Al singolare si dice *ein Stuhl* (una sedia), ma al plurale alla prima menzione l'articolo si omette: *Hier sind Stühle und Tische.* (Qui ci sono sedie e tavoli.) Quando se ne riparla si aggiunge `die`: *Die Stühle sind modern.* (Le sedie sono moderne.)"
+      },
+      "examples": [
+        {
+          "de": "Haben Sie Schränke, Sofas und auch Waschmaschinen?",
+          "ru": "Avete armadi, divani e anche lavatrici?"
+        },
+        {
+          "de": "Die Schränke und die Sofas sind hier, die Waschmaschinen sind dort.",
+          "ru": "Gli armadi e i divani sono qui, le lavatrici sono lì."
+        },
+        {
+          "de": "Hier ist eine Waschmaschine für 70 Franken und die Waschmaschine dort kostet 250 Franken.",
+          "ru": "Qui c'è una lavatrice a 70 franchi e la lavatrice lì costa 250 franchi."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3c",
+      "variant": "rule",
+      "badge": "Giudizio · gefallen",
+      "title": "Come chiedere se qualcosa piace: gefallen e scala dei giudizi",
+      "body": "Per chiedere «Come ti / Le piace …?» si usa il verbo `gefallen`. Il soggetto della frase è l'oggetto stesso, quindi il verbo cambia in base al numero dell'oggetto: per un oggetto solo — `gefällt` (la vocale `a → ä`), per più oggetti — `gefallen`.\n\n## A chi piace: dir oppure Ihnen\n• **Con «tu»** — `dir` (a te): *Wie gefällt **dir** der Tisch?* (Come ti piace il tavolo?)\n• **Con «Lei»** — `Ihnen` (a Lei, sempre maiuscolo): *Wie gefallen **Ihnen** die Stühle?* (Come Le piacciono le sedie?)\n• **Attirare l'attenzione e concordare** — *Schau mal!* (Guarda!) · *Schauen Sie mal!* (Guardi!) · *Das finde ich auch.* (Anch'io la penso così.)",
+      "cards": [
+        {
+          "title": "gefällt (un oggetto) vs gefallen (più oggetti)",
+          "badge": "dir · Ihnen",
+          "lines": [
+            "Un oggetto: *Wie **gefällt** dir / Ihnen der Tisch?*\nCome ti / Le piace il tavolo? (`der Tisch` è uno → `gefällt`)",
+            "Più oggetti: *Wie **gefallen** dir / Ihnen die Stühle?*\nCome ti / Le piacciono le sedie? (`die Stühle` sono più d'una → `gefallen`)",
+            "Con «Lei» per un oggetto solo: *Wie **gefällt** Ihnen das Bett hier?*\nCome Le piace questo letto? (`das Bett` è uno → `gefällt`, anche con `Ihnen`)"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Scala dei giudizi — dal migliore al peggiore",
+        "headers": [
+          "Giudizio",
+          "Significato"
+        ],
+        "rows": [
+          [
+            "**Sehr gut.**",
+            "Molto bene (mi piace moltissimo)."
+          ],
+          [
+            "**Gut.**",
+            "Bene."
+          ],
+          [
+            "**Nicht schlecht.**",
+            "Niente male."
+          ],
+          [
+            "**Es geht.**",
+            "Così così (passabile)."
+          ],
+          [
+            "**Nicht so gut.** / **Schlecht.**",
+            "Non tanto. / Male."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Non confondere Ihnen con il soggetto",
+        "text": "La parola `Ihnen` (a Lei) non influenza la desinenza del verbo. Guarda solo l'oggetto nella domanda: *Wie **gefällt** Ihnen das Sofa?* (il divano è uno → `gefällt`), ma *Wie **gefallen** dir die Sessel?* (le poltrone sono più d'una → `gefallen`)."
+      },
+      "examples": [
+        {
+          "de": "Wie gefallen Ihnen denn die Stühle? — Sehr gut. Die Farbe ist sehr schön.",
+          "ru": "Come Le piacciono le sedie? — Molto. Il colore è molto bello."
+        },
+        {
+          "de": "Schau mal! Wie gefällt dir die Lampe dort? — Nicht schlecht. Sie ist sehr modern!",
+          "ru": "Guarda! Come ti piace quella lampada lì? — Niente male. È molto moderna!"
+        },
+        {
+          "de": "Wie gefällt dir der Teppich? — Nicht so gut. Er ist hässlich.",
+          "ru": "Come ti piace il tappeto? — Non tanto. È brutto."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-3d",
+      "variant": "rule",
+      "badge": "Lessico · Colori",
+      "title": "Colori e sfumature: hell- e dunkel-",
+      "body": "I nomi dei colori si comportano come normali aggettivi: dopo `ist` o `sind` non cambiano desinenza (*Mein Tisch ist grau*, *Meine Stühle sind schwarz*). Per chiedere il colore si usa la formula *Welche Farbe hat …?* (Di che colore è …?).\n\n## Come rendere una tonalità più chiara o più scura\nI prefissi `hell-` e `dunkel-` si scrivono uniti al colore in una sola parola:\n• **Più chiaro (hell-)** — `hellrot` (rosso chiaro), `hellgrün` (verde chiaro), `hellblau` (azzurro, blu chiaro)\n• **Più scuro (dunkel-)** — `dunkelrot` (rosso scuro), `dunkelbraun` (marrone scuro), `dunkelblau` (blu scuro)",
+      "table": {
+        "caption": "Otto colori di base",
+        "headers": [
+          "Colore",
+          "Traduzione",
+          "Esempio con traduzione"
+        ],
+        "rows": [
+          [
+            "**schwarz**",
+            "nero",
+            "*Meine Stühle sind schwarz.* (Le mie sedie sono nere.)"
+          ],
+          [
+            "**grau**",
+            "grigio",
+            "*Mein Tisch ist grau.* (Il mio tavolo è grigio.)"
+          ],
+          [
+            "**weiss**",
+            "bianco",
+            "*Mein Kühlschrank ist weiss.* (Il mio frigorifero è bianco.)"
+          ],
+          [
+            "**grün**",
+            "verde",
+            "*Die Lampe ist grün.* (La lampada è verde.)"
+          ],
+          [
+            "**braun**",
+            "marrone",
+            "*Meine Sessel sind braun.* (Le mie poltrone sono marroni.)"
+          ],
+          [
+            "**blau**",
+            "blu",
+            "*Mein Sofa ist blau.* (Il mio divano è blu.)"
+          ],
+          [
+            "**rot**",
+            "rosso",
+            "*Mein Schrank ist rot.* (Il mio armadio è rosso.)"
+          ],
+          [
+            "**gelb**",
+            "giallo",
+            "*Der Teppich ist gelb.* (Il tappeto è giallo.)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "de": "Mein Kühlschrank ist dunkelrot. Und dein Kühlschrank? — Mein Kühlschrank ist weiss.",
+          "ru": "Il mio frigorifero è rosso scuro. E il tuo? — Il mio frigorifero è bianco."
+        },
+        {
+          "de": "Mein Regal ist hellrot und mein Sofa ist dunkelblau.",
+          "ru": "La mia libreria è rosso chiaro e il mio divano è blu scuro."
+        },
+        {
+          "de": "Welche Farbe hat der Tisch? — Also, er ist dunkelbraun.",
+          "ru": "Di che colore è il tavolo? — Dunque, è marrone scuro."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4a",
+      "variant": "rule",
+      "badge": "Numeri · 100–1'000'000",
+      "title": "Centinaia, migliaia, milione, prezzi e misure",
+      "body": "I numeri da cento a un milione servono per affitti, prezzi dei mobili e misure delle stanze. Tutti i numeri composti fino al milione si scrivono **uniti in una sola parola**, mentre `eine Million` si scrive staccato e con la maiuscola perché è un sostantivo femminile.\n\n## Come leggere numeri lunghi e prezzi\n• **Centinaia e migliaia** — `ein` all'inizio spesso si omette: `100` = `(ein-)hundert`, `1'000` = `(ein-)tausend`, `120` = `hundertzwanzig`.\n• **Decine alla fine** — come fino a cento, prima le unità poi le decine con `und`: `299` = `zweihundertneunundneunzig`.\n• **Misure e superficie** — `1 Meter (m) = 100 Zentimeter (cm)`, il segno `×` si legge `mal` («per»): `60 × 120 cm` = *sechzig mal hundertzwanzig Zentimeter*; `1 m² / 1 qm` = *ein Quadratmeter*.",
+      "table": {
+        "caption": "Numeri grandi, prezzi e misure",
+        "headers": [
+          "Scrittura",
+          "Come si legge e traduce"
+        ],
+        "rows": [
+          [
+            "**100** / **200** / **300**",
+            "(ein-)hundert / zweihundert / dreihundert"
+          ],
+          [
+            "**400** / **500** / **600**",
+            "vierhundert / fünfhundert / sechshundert"
+          ],
+          [
+            "**700** / **800** / **900**",
+            "siebenhundert / achthundert / neunhundert"
+          ],
+          [
+            "**1'000** / **10'000**",
+            "(ein-)tausend / zehntausend"
+          ],
+          [
+            "**100'000** / **1'000'000**",
+            "hunderttausend / eine Million"
+          ],
+          [
+            "**Fr. 299.–**",
+            "zweihundertneunundneunzig Franken"
+          ],
+          [
+            "**Fr. 9.50**",
+            "neun Franken fünfzig (9 franchi e 50 centesimi)"
+          ],
+          [
+            "**60 × 120 cm**",
+            "sechzig mal hundertzwanzig Zentimeter"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Come si leggono i prezzi con i centesimi",
+        "text": "Nei prezzi con i centesimi la parola `Rappen` di solito si omette, mettendo `Franken` in mezzo: `Fr. 9.50` si legge *neun Franken fünfzig* (nove franchi e cinquanta), `Fr. 10.20` — *zehn Franken zwanzig*."
+      },
+      "swissNote": {
+        "title": "Apostrofo per le migliaia, prezzi in franchi e numeri di cellulare",
+        "text": "• Le migliaia in Svizzera si separano con l'apostrofo: `1'000`, `1'600`, `1'000'000`.\n• Il prezzo si scrive con `Fr.` davanti, e una cifra tonda senza centesimi si chiude con punto e trattino: **Fr. 299.–**, **Fr. 1'200.–** (con i centesimi si mette il punto: **Fr. 9.50**).\n• I numeri di cellulare svizzeri (`Handynummer`) iniziano con `076 / 077 / 078 / 079` e si dividono a blocchi: `077 701 10 80`."
+      },
+      "examples": [
+        {
+          "de": "Was kostet das Sofa? — Fr. 299.–.",
+          "ru": "Quanto costa il divano? — Fr. 299.–."
+        },
+        {
+          "de": "Wie gross ist das Kinderbett? — 60 mal 120 Zentimeter.",
+          "ru": "Quanto è grande il lettino? — 60 per 120 centimetri."
+        },
+        {
+          "de": "Meine Handynummer ist 076 666 77 00.",
+          "ru": "Il mio numero di cellulare è 076 666 77 00."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-4b",
+      "variant": "swiss",
+      "badge": "In Svizzera · Annunci",
+      "title": "Come leggere gli annunci immobiliari (Wohnungsinserate)",
+      "body": "Negli annunci di affitto quasi una parola su due è abbreviata. Prima guarda il verbo — `suchen` (cerco casa) o `vermieten` (affitto) — poi controlla le spese accessorie (`NK`).\n\n## Espressioni frequenti\n• **ab sofort** (da subito) · **von privat** (da privato)\n• **3. Stock** (3° piano) · **Einbauküche** (cucina componibile) · **Tiefgarage** (autorimessa sotterranea)\n• **Kaution** (cauzione, di solito 2–3 mensilità) · **Ich freue mich auf Ihren Anruf.** (Attendo la Sua chiamata.)",
+      "table": {
+        "caption": "Abbreviazioni negli annunci immobiliari",
+        "headers": [
+          "Abbreviazione",
+          "Significato e traduzione"
+        ],
+        "rows": [
+          [
+            "**Zi.**",
+            "das Zimmer (stanza: `2-Zi.-Whg.`)"
+          ],
+          [
+            "**Whg.**",
+            "die Wohnung (appartamento)"
+          ],
+          [
+            "**m² / qm**",
+            "der Quadratmeter (metro quadrato)"
+          ],
+          [
+            "**NK**",
+            "die Nebenkosten (spese accessorie)"
+          ],
+          [
+            "**inkl.**",
+            "inklusive (incluso: `inkl. NK`)"
+          ],
+          [
+            "**ca.**",
+            "circa (circa, all'incirca)"
+          ],
+          [
+            "**möbl.**",
+            "möbliert (arredato)"
+          ],
+          [
+            "**max.**",
+            "maximal (massimo, al massimo)"
+          ],
+          [
+            "**Fr.**",
+            "der Franken (franco)"
+          ],
+          [
+            "**Tel.**",
+            "das Telefon (telefono)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "suchen (cercare) vs vermieten (affittare)",
+        "text": "Dalla prima riga dell'annuncio si capisce subito chi l'ha pubblicato:\n• **Ehepaar sucht eine 3-4-Zimmer-Wohnung** — coppia sposata cerca un appartamento di 3–4 locali.\n• **Vermiete möbliertes Appartement, 36 m²** — affitto monolocale arredato, 36 m²."
+      },
+      "swissNote": {
+        "title": "Annunci sul mercato immobiliare svizzero",
+        "text": "• Un annuncio in Svizzera si chiama **das Inserat** (plurale `die Inserate`).\n• Negli annunci svizzeri si scrive quasi sempre `Fr. 1'600.– inkl. NK` (spese accessorie incluse) e si indica il deposito `Kaution`.\n• L'annuncio di una stanza in condivisione è spesso intitolato **Zimmer frei!** («Camera libera!»): *Es ist 21 Quadratmeter gross, hell, ruhig und kostet 650 Franken im Monat.*"
+      },
+      "examples": [
+        {
+          "de": "Vermiete möbliertes Appartement, 36 m², neue Küche, Fr. 1'600.– inkl. NK.",
+          "ru": "Affitto monolocale arredato, 36 m², cucina nuova, Fr. 1'600.– spese incluse."
+        },
+        {
+          "de": "Frau sucht ab sofort 2-Zi.-Whg. mit Balkon in Uster bis max. Fr. 1'300.– inkl. NK.",
+          "ru": "Signora cerca da subito appartamento di 2 locali con balcone a Uster fino a max. Fr. 1'300.– spese incluse."
+        },
+        {
+          "de": "Ich freue mich auf Ihren Anruf. Tel. 078 788 67 67.",
+          "ru": "Attendo con piacere la Sua chiamata. Tel. 078 788 67 67."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5a",
+      "variant": "rule",
+      "badge": "Telefonata per annuncio",
+      "title": "Telefonata: colore, misure H / B / T e visita",
+      "body": "Quando chiami per un annuncio di vendita di mobili (`verkaufen` — vendere), la conversazione segue uno schema chiaro: presentarsi, verificare se l'oggetto è disponibile, chiedere colore e misure e fissare una visita (`anschauen`).\n\n## Espressioni colloquiali naturali\nPer rendere fluido il dialogo, inserisci brevi reazioni:\n• **Verificare un dato** — `…, richtig?` / `…, oder?` (giusto? / vero?) → risposta `Ja, genau.` (Sì, esatto.)\n• **Tenere viva la conversazione** — `Aha, gut!` (Ah, bene!) · `Also, …` (Allora / dunque, …) · `Ah ja, danke.` (Ah sì, grazie.)",
+      "cards": [
+        {
+          "title": "Cinque passi della telefonata per un annuncio",
+          "badge": "Am Telefon",
+          "lines": [
+            "1. **Inizio**: *Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?* / *Ist das Sofa noch da?*\nBuongiorno, sono Hüsler. Lei vende una scrivania, giusto? / Il divano è ancora disponibile?",
+            "2. **Colore**: *Welche Farbe hat der Tisch?* — *Also, er ist dunkelbraun.*\nDi che colore è il tavolo? — Dunque, è marrone scuro.",
+            "3. **Misure ed età**: *Wie lang / breit / hoch / alt ist er denn?*\nQuanto è lungo / largo / alto / vecchio?",
+            "4. **Visita**: *Ich möchte den Tisch gern anschauen. Sind Sie heute / morgen zu Hause?*\nVorrei vedere il tavolo. È a casa oggi / domani?",
+            "5. **Indirizzo**: *Ja, ich bin da.* — *Und wo wohnen Sie?* — *An der Brunnaustrasse 76.*\nSì, ci sono. — E dove abita? — In Brunnaustrasse 76."
+          ]
+        },
+        {
+          "title": "Sigle delle misure e precisione",
+          "badge": "H · B · T",
+          "lines": [
+            "**H / h** = Höhe / **hoch** (altezza / alto) · **B / b** = Breite / **breit** (larghezza / largo) · **T / t** = Tiefe / **tief** (profondità / profondo)",
+            "**ungefähr** (`ca.`) — circa: *ungefähr zwei Meter lang* (lungo circa due metri, ad esempio `2,02 m`)",
+            "**(ganz) genau** — esattamente: *Ganz genau ist er zwei Meter und zwei Zentimeter lang.* (Per l'esattezza è lungo due metri e due centimetri.)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "La via con la preposizione «an»: An der Brunnaustrasse 76",
+        "text": "In Svizzera, rispondendo alla domanda *Wo wohnen Sie?*, davanti al nome della via si mette **an der**: *An der Brunnaustrasse 76.*"
+      },
+      "examples": [
+        {
+          "de": "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+          "ru": "Buongiorno, sono Hüsler. Lei vende una scrivania, giusto? — Sì, esatto."
+        },
+        {
+          "de": "Wie breit ist das Sofa ungefähr? — Es ist genau 2,50 Meter breit.",
+          "ru": "Quanto è largo all'incirca il divano? — È largo esattamente 2,50 metri."
+        },
+        {
+          "de": "Ich möchte das Sofa gern anschauen. Sind Sie heute zu Hause? — Ja, ich bin da.",
+          "ru": "Vorrei vedere il divano. È a casa oggi? — Sì, ci sono."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5b",
+      "variant": "rule",
+      "badge": "Fonetica · e ed i",
+      "title": "Vocali lunghe e brevi e ed i (Phonetik)",
+      "body": "In tedesco la lunghezza della vocale fa parte della pronuncia corretta della parola. Per fortuna l'ortografia suggerisce quasi sempre se la vocale va tenuta lunga oppure pronunciata breve.\n\n## Come riconoscere la lunghezza dalla grafia\n• **Suono lungo** — quando la vocale è raddoppiata (`ee`), seguita da `h` muta (`eh`), scritta `ie` oppure seguita da una sola consonante.\n• **Suono breve** — quando dopo la vocale ci sono due consonanti uguali (`tt`, `ss`, `mm`, `ll`) o un gruppo di consonanti (`sch`, `cht`, `xt`, `tz`).",
+      "table": {
+        "caption": "e ed i lunghe e brevi",
+        "headers": [
+          "Suono e indizio",
+          "Esempi con traduzione"
+        ],
+        "rows": [
+          [
+            "**e lunga**\n`ee`, `eh`, una consonante",
+            "**der Tee** (tè) · **das Ehepaar** (coppia sposata) · **zehn** (dieci) · **Meter** (metro) · **lesen** (leggere) · **wenig** (poco)"
+          ],
+          [
+            "**e breve**\ndoppia consonante, gruppo",
+            "**das Bett** (letto) · **die Adresse** (indirizzo) · **sechzig** (sessanta) · **jetzt** (adesso) · **der Text** (testo)"
+          ],
+          [
+            "**i lunga**\n`ie`, `ih`, una consonante",
+            "**die Miete** (affitto) · **hier** (qui) · **die Musik** (musica) · **die Familie** (famiglia) · **Liter** (litro) · **Kilo** (chilo)"
+          ],
+          [
+            "**i breve**\ndoppia consonante, gruppo",
+            "**der Tisch** (tavolo) · **das Zimmer** (stanza) · **billig** (economico) · **richtig** (giusto) · **Milch** (latte) · **Fisch** (pesce)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Ascolta il contrasto nella coppia",
+        "text": "La `ie` lunga (`die Miete` — affitto) suona morbida e prolungata, come una «i» netta e lunga, mentre la `i` breve (`billig` — economico, `richtig` — giusto) è secca, appoggiata subito sulle consonanti seguenti."
+      },
+      "examples": [
+        {
+          "de": "Ich lebe jetzt in England. Möchten Sie ein wenig Tee? Lesen Sie bitte den Text.",
+          "ru": "Ora vivo in Inghilterra. Desidera un po' di tè? Legga il testo, per favore."
+        },
+        {
+          "de": "Die Miete ist billig. — Das ist richtig. Wo ist das Kinderzimmer? — Hier.",
+          "ru": "L'affitto è economico. — È giusto. Dov'è la cameretta? — Qui."
+        },
+        {
+          "de": "Zwei Liter Milch und ein Kilo Fisch, gern.",
+          "ru": "Due litri di latte e un chilo di pesce, volentieri."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5c",
+      "variant": "rule",
+      "badge": "Lavoro · Regole in ufficio",
+      "title": "Che cosa è permesso e vietato in ufficio: erlaubt e verboten",
+      "body": "Nei regolamenti d'ufficio tedeschi (*Regeln im Büro*) di solito non servono frasi lunghe: bastano i due contrari `erlaubt` (permesso) e `verboten` (vietato), insieme a richieste cortesi con «Lei».\n\n## Tre modi per esprimere una regola\n• **Divieto diretto** — `… ist verboten`: *Essen und Rauchen am Schreibtisch ist verboten.* (È vietato mangiare e fumare alla scrivania.)\n• **Divieto cortese** — `… ist / sind nicht erlaubt`: *Hunde sind im Büro nicht erlaubt.* (I cani non sono ammessi in ufficio.)\n• **Richiesta cortese** — `Bitte … Sie (nicht) …`: *Bitte telefonieren Sie nicht privat.* (Per favore, non faccia telefonate private.)",
+      "cards": [
+        {
+          "title": "Permesso (erlaubt)",
+          "badge": "Regole d'oro",
+          "lines": [
+            "Mangiare in cucina e uscire sul balcone: *Wir haben eine Küche und einen Balkon.* (Abbiamo una cucina e un balcone.)",
+            "Parlare a bassa voce: *Sprechen Sie leise.* (Parli a bassa voce.)",
+            "Telefonare per lavoro: *Das Telefon ist nur für die Arbeit.* (Il telefono è solo per il lavoro.)"
+          ]
+        },
+        {
+          "title": "Vietato (verboten / nicht erlaubt)",
+          "badge": "Divieti",
+          "lines": [
+            "Rumore, musica e cellulari: *Bitte keine Musik und keine Handys!* (Per favore, niente musica e niente cellulari!)",
+            "Mangiare e fumare alla scrivania: *Essen und Rauchen am Schreibtisch ist verboten.* (È vietato mangiare e fumare alla scrivania.)",
+            "Animali domestici: *Hunde sind im Büro nicht erlaubt.* (I cani non sono ammessi in ufficio.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Divieto breve senza verbo con Bitte keine …",
+        "text": "Sui cartelli e negli avvisi spesso si omette il verbo mettendo `Bitte kein / keine` subito davanti al sostantivo: *Bitte keine Musik!* (Per favore, niente musica!) · *Bitte kein Rauchen!* (Per favore, vietato fumare!)"
+      },
+      "examples": [
+        {
+          "de": "Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche.",
+          "ru": "Mangiare e fumare alla scrivania è vietato. Ma abbiamo una cucina."
+        },
+        {
+          "de": "Hunde sind im Büro nicht erlaubt. Bitte telefonieren Sie nicht privat.",
+          "ru": "I cani non sono ammessi in ufficio. Per favore, non faccia telefonate private."
+        },
+        {
+          "de": "Sprechen Sie leise. Bitte keine Musik und keine Handys.",
+          "ru": "Parli a bassa voce. Per favore, niente musica e niente cellulari."
+        }
+      ]
+    },
+    {
+      "id": "ins-04-5d",
+      "variant": "swiss",
+      "badge": "In Svizzera · Contratto e conto",
+      "title": "Contratto d'affitto (Mietvertrag) ed estratto conto (Kontoauszug)",
+      "body": "Dopo il trasloco in un nuovo appartamento arrivano due documenti importanti: il contratto d'affitto (`der Mietvertrag`) e l'estratto conto bancario (`der Kontoauszug`). È utile distinguere subito le uscite regolari dagli accrediti.\n\n## Come si compone la spesa mensile\n• **Miete + Nebenkosten (NK) = Monatsmiete gesamt** — affitto netto più spese accessorie danno il totale mensile (ad esempio `Fr. 1'090.– + Fr. 110.– = Fr. 1'200.–`).\n• **Fatture separate** — elettricità (`der Strom`) e televisione (`TV`) vengono spesso addebitate a parte.",
+      "table": {
+        "caption": "Parole chiave del contratto e dell'estratto conto",
+        "headers": [
+          "Parola",
+          "Significato"
+        ],
+        "rows": [
+          [
+            "**der Mietvertrag, ¨-e**",
+            "contratto d'affitto"
+          ],
+          [
+            "**die Miete / die Nebenkosten**",
+            "affitto / spese accessorie (NK)"
+          ],
+          [
+            "**die Heizung / der Strom**",
+            "riscaldamento / elettricità"
+          ],
+          [
+            "**die Lastschrift, -en**",
+            "addebito sul conto (uscita)"
+          ],
+          [
+            "**die Gutschrift, -en**",
+            "accredito sul conto (entrata)"
+          ],
+          [
+            "**der Lohn / der Bargeldbezug**",
+            "stipendio / prelievo di contanti"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Parole degli estratti conto e dei messaggi in Svizzera",
+        "text": "• Negli estratti conto svizzeri lo stipendio si chiama **der Lohn** e il prelievo al bancomat **der Bargeldbezug**.\n• Nei messaggi brevi agli amici in Svizzera ci si saluta con **Hoi!**: *Hoi Maria, im Internet sind heute Inserate: Schreibtisch, Sofa schwarz, nicht teuer!*"
+      },
+      "examples": [
+        {
+          "de": "Die Miete beträgt Fr. 1'090.– und die Nebenkosten Fr. 110.–.",
+          "ru": "L'affitto ammonta a Fr. 1'090.– e le spese accessorie a Fr. 110.–."
+        },
+        {
+          "de": "Hoi Maria, im Internet sind heute Inserate: Schreibtisch, Sofa schwarz, nicht teuer!",
+          "ru": "Ciao Maria, oggi su internet ci sono annunci: scrivania, divano nero, economico!"
+        }
+      ]
+    },
+    {
+      "id": "ins-04-6a",
+      "variant": "tip",
+      "badge": "Riepilogo · Check-list",
+      "title": "Cinque errori frequenti da evitare prima della verifica",
+      "body": "Controllo rapido di cinque regole su cui si sbaglia più spesso nel tema della casa.",
+      "table": {
+        "caption": "Errore frequente e forma corretta",
+        "headers": [
+          "Forma errata",
+          "Forma corretta"
+        ],
+        "rows": [
+          [
+            "Das Zimmer ist klein. Sie ist hell.",
+            "**Das Zimmer ist klein. Es ist hell.**\n*`der → er`, `das → es`, `die (sg. / pl.) → sie`*"
+          ],
+          [
+            "Das Zimmer ist kein teuer / nicht Kinder",
+            "**nicht teuer** (aggettivo) · **keine Kinder** (sostantivo senza articolo)"
+          ],
+          [
+            "Wie gefallen Ihnen das Bett?",
+            "**Wie gefällt Ihnen das Bett?**\n*Un oggetto → `gefällt`, più oggetti (`die Stühle`) → `gefallen`*"
+          ],
+          [
+            "Die Möbel ist neu",
+            "**Die Möbel sind neu.**\n*`die Möbel` è sempre plurale; il genere delle parole composte segue l'ultima parte*"
+          ],
+          [
+            "In der Brunnaustrasse 76",
+            "**An der Brunnaustrasse 76**\n*Più le abbreviazioni: `H / B / T`, `inkl. NK`, `ca.`, `möbl.`*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Elementi svizzeri della lezione",
+        "text": "`der Gang` (corridoio) · `das Inserat` (annuncio) · `An der …strasse` · `Fr. 1'200.– inkl. NK` (apostrofo per le migliaia) · `der Lohn / die Lastschrift / die Gutschrift / der Bargeldbezug` · `Hoi!`."
+      },
+      "examples": [
+        {
+          "de": "Der Schrank ist sehr schön. Was kostet er? — Er kostet 500 Franken.",
+          "ru": "L'armadio è molto bello. Quanto costa? — Costa 500 franchi."
+        },
+        {
+          "de": "Sie hat keine Wohnung und sie ist nicht verheiratet.",
+          "ru": "Non ha un appartamento e non è sposata."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "Le 10 frasi chiave della lezione",
+    "intro": "Frasi di riferimento per tutti gli argomenti della lezione.",
+    "items": [
+      {
+        "de": "Das ist meine Wohnung. Hier ist der Gang und dort ist die Küche.",
+        "ru": "Questo è il mio appartamento. Qui c'è il corridoio e lì c'è la cucina."
+      },
+      {
+        "de": "Das Zimmer ist sehr schön, aber es ist teuer.",
+        "ru": "La stanza è molto bella, ma è cara."
+      },
+      {
+        "de": "Wie ist dein Zimmer in Chur? — Es ist klein, aber sehr hell.",
+        "ru": "Com'è la tua stanza a Coira? — È piccola, ma molto luminosa."
+      },
+      {
+        "de": "Der Stuhl ist nicht schön. Sie haben keine Möbel.",
+        "ru": "La sedia non è bella. Non hanno mobili."
+      },
+      {
+        "de": "Wie gefällt dir der Tisch? — Nicht so gut. Und wie gefallen Ihnen die Stühle? — Sehr gut!",
+        "ru": "Come ti piace il tavolo? — Non tanto. E come Le piacciono le sedie? — Molto!"
+      },
+      {
+        "de": "Mein Kühlschrank ist weiss und mein Sofa ist dunkelblau.",
+        "ru": "Il mio frigorifero è bianco e il mio divano è blu scuro."
+      },
+      {
+        "de": "Vermiete möbliertes Appartement, ca. 36 m², Fr. 1'600.– inkl. NK.",
+        "ru": "Affitto monolocale arredato, circa 36 m², Fr. 1'600.– spese incluse."
+      },
+      {
+        "de": "Guten Tag. Sie verkaufen doch einen Schreibtisch, richtig? — Ja, genau.",
+        "ru": "Buongiorno. Lei vende una scrivania, giusto? — Sì, esatto."
+      },
+      {
+        "de": "Wie gross ist das Bett? — 1,40 mal 2,00 Meter. Ich möchte es gern anschauen.",
+        "ru": "Quanto è grande il letto? — 1,40 per 2,00 metri. Vorrei vederlo."
+      },
+      {
+        "de": "Sind Sie heute zu Hause? Und wo wohnen Sie? — Ja, ich bin da. An der Brunnaustrasse 76.",
+        "ru": "È a casa oggi? E dove abita? — Sì, ci sono. In Brunnaustrasse 76."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Passo 1",
+      "title": "Stanze e articolo determinativo",
+      "subtitle": "Stanze della casa, der Gang, ein → der / das / die e hier / dort",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Passo 2",
+      "title": "Descrivere casa, er / es / sie e negazione",
+      "subtitle": "Aggettivi contrari, pronomi dall'articolo e nicht vs kein / keine",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Passo 3",
+      "title": "Mobili, plurale, gefallen e colori",
+      "subtitle": "Mobili e die Möbel, 5 modelli di Plural, mi piace / non mi piace e sfumature",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-3d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Passo 4",
+      "title": "Numeri fino al milione e annunci",
+      "subtitle": "Centinaia, migliaia con apostrofo, prezzi in Fr. e abbreviazioni negli Inserate",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Passo 5",
+      "title": "Telefonata, fonetica, ufficio e contratto d'affitto",
+      "subtitle": "Chiamata per un annuncio, e / i lunghe e brevi, regole d'ufficio ed estratto conto",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-04-5d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Riepilogo",
+      "title": "Cinque errori frequenti",
+      "subtitle": "Verifica delle regole principali prima della pratica",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-04-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l04-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l04-s1-01",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Lessico svizzero",
+      "type": "choice",
+      "promptRu": "Come si chiama in Svizzera il corridoio o l'ingresso di un appartamento?",
+      "options": [
+        "der Gang",
+        "das Bad",
+        "der Balkon",
+        "die Küche"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera il corridoio di un appartamento si chiama **der Gang** (plurale `die Gänge`)."
+    },
+    {
+      "id": "l04-s1-02",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Stanze",
+      "type": "match",
+      "promptRu": "Abbina il nome tedesco della stanza alla traduzione:",
+      "pairs": [
+        {
+          "left": "das Schlafzimmer",
+          "right": "camera da letto"
+        },
+        {
+          "left": "das Wohnzimmer",
+          "right": "soggiorno"
+        },
+        {
+          "left": "das Arbeitszimmer",
+          "right": "studio"
+        },
+        {
+          "left": "die Küche",
+          "right": "cucina"
+        }
+      ],
+      "explanationRu": "Tutte le parole composte in `-zimmer` sono neutre (`das`), mentre `die Küche` è femminile."
+    },
+    {
+      "id": "l04-s1-03",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Articolo determinativo",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo: alla prima menzione metti ein / eine, alla seconda der / die:",
+      "parts": [
+        "Ist hier auch ",
+        " Balkon? — Ja, ",
+        " Balkon ist dort. Und ist hier ",
+        " Küche? — Ja, ",
+        " Küche ist hier."
+      ],
+      "bank": [
+        "ein",
+        "der",
+        "eine",
+        "die",
+        "das"
+      ],
+      "answers": [
+        "ein",
+        "der",
+        "eine",
+        "die"
+      ],
+      "translationRu": "C'è anche un balcone qui? — Sì, il balcone è lì. E qui c'è una cucina? — Sì, la cucina è qui.",
+      "explanationRu": "Alla prima menzione usiamo `ein / eine` (`ein Balkon`, `eine Küche`), poi passiamo a `der / die` (`der Balkon`, `die Küche`)."
+    },
+    {
+      "id": "l04-s1-04",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Domanda sulla stanza",
+      "type": "builder",
+      "promptRu": "Componi la domanda su dove si trova la cucina:",
+      "translationRu": "E dov'è la cucina?",
+      "correctTokens": [
+        "Wo",
+        "ist",
+        "denn",
+        "die",
+        "Küche"
+      ],
+      "distractors": [
+        "der",
+        "sind"
+      ],
+      "explanationRu": "Al 1° posto sta la parola interrogativa `Wo`, al 2° il verbo **ist**, e `die Küche` è femminile."
+    },
+    {
+      "id": "l04-s2-01",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Contrari",
+      "type": "match",
+      "promptRu": "Abbina gli aggettivi di significato opposto:",
+      "pairs": [
+        {
+          "left": "alt",
+          "right": "neu"
+        },
+        {
+          "left": "hell",
+          "right": "dunkel"
+        },
+        {
+          "left": "teuer",
+          "right": "billig"
+        },
+        {
+          "left": "breit",
+          "right": "schmal"
+        }
+      ],
+      "explanationRu": "Coppie base di contrari: `alt ↔ neu` (vecchio/nuovo), `hell ↔ dunkel` (luminoso/buio), `teuer ↔ billig` (caro/economico), `breit ↔ schmal` (largo/stretto)."
+    },
+    {
+      "id": "l04-s2-02",
+      "stepId": "step-2",
+      "topic": "Passo 2 · sehr, aber, nicht",
+      "type": "cloze",
+      "promptRu": "Inserisci sehr, aber e nicht in base al senso:",
+      "parts": [
+        "Das Zimmer ist ",
+        " schön, ",
+        " es ist ",
+        " billig."
+      ],
+      "bank": [
+        "sehr",
+        "aber",
+        "nicht",
+        "kein"
+      ],
+      "answers": [
+        "sehr",
+        "aber",
+        "nicht"
+      ],
+      "translationRu": "La stanza è molto bella, ma non è economica.",
+      "explanationRu": "`sehr` rafforza la qualità (`sehr schön`), `aber` contrappone, e davanti all'aggettivo `billig` sta sempre **nicht**."
+    },
+    {
+      "id": "l04-s2-03",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Pronome er / es / sie",
+      "type": "choice",
+      "promptRu": "Quale pronome sostituisce «das Zimmer»?",
+      "contextDe": "Wie ist dein Zimmer in Chur? — ___ ist klein, aber sehr hell.",
+      "options": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`das Zimmer` è neutro (`das`), quindi viene sostituito da **Es** (non `Sie`)."
+    },
+    {
+      "id": "l04-s2-04",
+      "stepId": "step-2",
+      "topic": "Passo 2 · nicht vs kein / keine",
+      "type": "cloze",
+      "promptRu": "Scegli la negazione corretta: nicht, kein oppure keine:",
+      "parts": [
+        "Das Bad ist ",
+        " gross, und die Wohnung hat ",
+        " Arbeitszimmer und ",
+        " Möbel."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "translationRu": "Il bagno non è grande e l'appartamento non ha uno studio né mobili.",
+      "explanationRu": "Davanti all'aggettivo `gross` va **nicht**, davanti a `das Arbeitszimmer` **kein**, davanti al plurale `die Möbel` **keine**."
+    },
+    {
+      "id": "l04-s3-01",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Plurale",
+      "type": "match",
+      "promptRu": "Abbina il mobile alla sua forma plurale:",
+      "pairs": [
+        {
+          "left": "der Stuhl",
+          "right": "die Stühle"
+        },
+        {
+          "left": "das Bett",
+          "right": "die Betten"
+        },
+        {
+          "left": "der Schrank",
+          "right": "die Schränke"
+        },
+        {
+          "left": "das Sofa",
+          "right": "die Sofas"
+        }
+      ],
+      "explanationRu": "Diversi modelli di Plural: `¨-e` (`Stühle`, `Schränke`), `-en` (`Betten`) e `-s` (`Sofas`)."
+    },
+    {
+      "id": "l04-s3-02",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Parola die Möbel",
+      "type": "choice",
+      "promptRu": "Scegli il verbo corretto per «die Möbel»:",
+      "contextDe": "Die Möbel ___ sehr modern und nicht teuer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "La parola `die Möbel` si usa solo al plurale, quindi serve sempre **sind**."
+    },
+    {
+      "id": "l04-s3-03",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Dialogo con gefallen",
+      "type": "dialogue",
+      "situationRu": "In un negozio di mobili il commesso ti chiede delle sedie dandoti del «Lei», e ti piacciono molto",
+      "speakerName": "Commesso",
+      "speakerLineDe": "Hier sind Stühle und Tische. Wie gefallen Ihnen denn die Stühle?",
+      "speakerLineRu": "Qui ci sono sedie e tavoli. Come Le piacciono le sedie?",
+      "options": [
+        "Sehr gut! Sie sind sehr modern und die Farbe ist schön.",
+        "Sehr gut! Er ist sehr modern.",
+        "Es geht. Ich habe keine Möbel.",
+        "Nein, das Zimmer ist dunkel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Stühle` è plurale → pronome **Sie** e verbo **sind**. «Molto bene!» — **Sehr gut!**"
+    },
+    {
+      "id": "l04-s3-04",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Domanda con gefallen",
+      "type": "builder",
+      "promptRu": "Componi la domanda con «tu» per un solo tavolo:",
+      "translationRu": "Come ti piace il tavolo?",
+      "correctTokens": [
+        "Wie",
+        "gefällt",
+        "dir",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "gefallen",
+        "die"
+      ],
+      "explanationRu": "`der Tisch` è singolare, quindi il verbo prende la forma **gefällt**."
+    },
+    {
+      "id": "l04-s4-01",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Misure",
+      "type": "choice",
+      "promptRu": "Come si legge correttamente la misura del lettino «60 × 120 cm»?",
+      "options": [
+        "sechzig mal hundertzwanzig Zentimeter",
+        "sechzehn mal zweihundert Zentimeter",
+        "sechzig und hundertzwanzig Meter",
+        "sechshundert mal zwanzig Zentimeter"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il segno `×` nelle misure si legge **mal**, `60` = `sechzig`, `120` = `hundertzwanzig`, `cm` = `Zentimeter`."
+    },
+    {
+      "id": "l04-s4-02",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Numeri grandi",
+      "type": "match",
+      "promptRu": "Abbina il numero scritto alla svizzera alla sua lettura:",
+      "pairs": [
+        {
+          "left": "1'000",
+          "right": "tausend"
+        },
+        {
+          "left": "10'000",
+          "right": "zehntausend"
+        },
+        {
+          "left": "100'000",
+          "right": "hunderttausend"
+        },
+        {
+          "left": "1'000'000",
+          "right": "eine Million"
+        }
+      ],
+      "explanationRu": "In Svizzera le migliaia si separano con l'apostrofo; `1'000`–`100'000` si scrivono uniti, mentre `eine Million` va staccato e maiuscolo."
+    },
+    {
+      "id": "l04-s4-03",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Abbreviazioni negli annunci",
+      "type": "match",
+      "promptRu": "Abbina l'abbreviazione dell'annuncio immobiliare al suo significato:",
+      "pairs": [
+        {
+          "left": "NK",
+          "right": "spese accessorie"
+        },
+        {
+          "left": "inkl.",
+          "right": "incluso"
+        },
+        {
+          "left": "möbl.",
+          "right": "arredato"
+        },
+        {
+          "left": "ca.",
+          "right": "circa, all'incirca"
+        }
+      ],
+      "explanationRu": "`NK` = `die Nebenkosten`, `inkl.` = `inklusive`, `möbl.` = `möbliert`, `ca.` = `circa`."
+    },
+    {
+      "id": "l04-s4-04",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Annuncio di affitto",
+      "type": "choice",
+      "promptRu": "Che cosa significa l'annuncio: «Vermiete möbliertes Appartement, 36 m², Fr. 1'600.– inkl. NK»?",
+      "options": [
+        "Affittasi monolocale arredato 36 m², 1'600 franchi spese accessorie incluse",
+        "Cercasi appartamento di 36 m² non arredato e spese escluse",
+        "Vendesi mobili a 1'600 franchi",
+        "Affittasi appartamento di 3 locali con giardino a 1'600 franchi"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Vermiete` = affitto, `möbliertes Appartement` = monolocale arredato, `inkl. NK` = spese accessorie incluse."
+    },
+    {
+      "id": "l04-s5-01",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Telefonata per annuncio",
+      "type": "dialogue",
+      "situationRu": "Telefoni al signor Schmidhauser per un annuncio di vendita di una scrivania",
+      "speakerName": "Signor Schmidhauser",
+      "speakerLineDe": "Schmidhauser.",
+      "speakerLineRu": "Schmidhauser (pronto).",
+      "options": [
+        "Guten Tag, hier ist Hüsler. Sie verkaufen doch einen Schreibtisch, richtig?",
+        "Hoi! Wo ist denn die Küche?",
+        "Auf Wiederhören! Das Zimmer ist sehr klein.",
+        "Guten Tag. Ich habe keine Möbel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Inizio cortese di una telefonata per un annuncio: presentarsi (`hier ist …`) e verificare l'oggetto con **Sie verkaufen doch …, richtig?**"
+    },
+    {
+      "id": "l04-s5-02",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Domanda sul colore",
+      "type": "builder",
+      "promptRu": "Componi la domanda sul colore del tavolo:",
+      "translationRu": "Di che colore è il tavolo?",
+      "correctTokens": [
+        "Welche",
+        "Farbe",
+        "hat",
+        "der",
+        "Tisch"
+      ],
+      "distractors": [
+        "Was",
+        "sind"
+      ],
+      "explanationRu": "Domanda fissa sul colore: **Welche Farbe hat …?** (`Welche Farbe` al 1° posto, il verbo `hat` al 2°)."
+    },
+    {
+      "id": "l04-s5-03",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Indirizzo della via in Svizzera",
+      "type": "choice",
+      "promptRu": "Come si risponde in Svizzera alla domanda «Und wo wohnen Sie?» con il nome della via?",
+      "contextDe": "Und wo wohnen Sie? — ___ Brunnaustrasse 76.",
+      "options": [
+        "An der",
+        "Aus dem",
+        "Mit die",
+        "Bei das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera davanti al nome della via si usa **An der …-strasse**: *An der Brunnaustrasse 76.*"
+    },
+    {
+      "id": "l04-s5-04",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Estratto conto e affitto",
+      "type": "match",
+      "promptRu": "Abbina il termine del contratto d'affitto e dell'estratto conto alla traduzione:",
+      "pairs": [
+        {
+          "left": "die Miete",
+          "right": "affitto"
+        },
+        {
+          "left": "die Lastschrift",
+          "right": "addebito sul conto"
+        },
+        {
+          "left": "die Gutschrift",
+          "right": "accredito sul conto"
+        },
+        {
+          "left": "der Bargeldbezug",
+          "right": "prelievo di contanti"
+        }
+      ],
+      "explanationRu": "Negli estratti conto svizzeri (`Kontoauszug`) le spese figurano come `Lastschrift`, le entrate (ad esempio `Lohn`) come `Gutschrift` e i prelievi al bancomat come `Bargeldbezug`."
+    },
+    {
+      "id": "l04-s6-01",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Pronomi er / es / sie",
+      "type": "cloze",
+      "promptRu": "Inserisci i pronomi corretti Er, Es e Sie:",
+      "parts": [
+        "Der Schrank ist schön. ",
+        " kostet 500 Franken. Das Regal ist modern. ",
+        " kostet 50 Franken. Und die Stühle? ",
+        " sind sehr alt."
+      ],
+      "bank": [
+        "Er",
+        "Es",
+        "Sie",
+        "Ihr"
+      ],
+      "answers": [
+        "Er",
+        "Es",
+        "Sie"
+      ],
+      "translationRu": "L'armadio è bello. Costa 500 franchi. La libreria è moderna. Costa 50 franchi. E le sedie? Sono molto vecchie.",
+      "explanationRu": "`der Schrank → Er`, `das Regal → Es`, `die Stühle (Plural) → Sie`."
+    },
+    {
+      "id": "l04-s6-02",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Pronomi er / es / sie",
+      "type": "choice",
+      "promptRu": "Scegli i pronomi corretti per la stanza (das Zimmer) e i mobili (die Möbel):",
+      "contextDe": "Das Zimmer ist gross, ___ ist sehr hell. Und die Möbel? ___ sind neu.",
+      "options": [
+        "sie / Es",
+        "es / Sie",
+        "er / Sie",
+        "es / Er"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`das Zimmer` è neutro → **es**; `die Möbel` è sempre plurale → **sie**."
+    },
+    {
+      "id": "l04-s6-03",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Telefonata per un letto",
+      "type": "dialogue",
+      "situationRu": "Il venditore ha appena detto le misure del letto e tu vuoi andare a vederlo",
+      "speakerName": "Signor Widler",
+      "speakerLineDe": "Es ist weiss und 1,40 mal 2,00 Meter gross.",
+      "speakerLineRu": "È bianco e misura 1,40 per 2,00 metri.",
+      "options": [
+        "Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?",
+        "Aha, gut. Wie gefallen dir die Betten?",
+        "Nein, ich komme nicht aus der Schweiz.",
+        "Hoi! Das Bett ist kein gross."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Passo successivo naturale nella telefonata: **Aha, gut. Ich möchte das Bett gern anschauen. Sind Sie heute zu Hause?**"
+    },
+    {
+      "id": "l04-s6-04",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Negazione",
+      "type": "builder",
+      "promptRu": "Componi la frase con la negazione corretta:",
+      "translationRu": "La stanza non è cara.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "nicht",
+        "teuer"
+      ],
+      "distractors": [
+        "kein",
+        "keine"
+      ],
+      "explanationRu": "Davanti all'aggettivo `teuer` si usa sempre **nicht** (non `kein`)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-04-a",
+      "badge": "Sezione A",
+      "title": "Stanze e articolo determinativo",
+      "subtitle": "Stanze dell'appartamento, der / das / die, hier / dort e accento",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-04-b",
+      "badge": "Sezione B",
+      "title": "Aggettivi, er / es / sie e negazione",
+      "subtitle": "Contrari, sehr / aber, pronomi e nicht vs kein / keine",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-04-c",
+      "badge": "Sezione C",
+      "title": "Mobili, plurale, gefallen e colori",
+      "subtitle": "Mobili, 5 modelli di Plural, giudizi e sfumature di colori",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-04-d",
+      "badge": "Sezione D",
+      "title": "Numeri fino al milione e annunci",
+      "subtitle": "Centinaia, migliaia, prezzi in franchi e abbreviazioni negli Inserate",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-04-e",
+      "badge": "Sezione E e riepilogo",
+      "title": "Telefonata, contratto d'affitto, ufficio e ripasso",
+      "subtitle": "Dialogo telefonico, fonetica, estratto conto e regole d'ufficio",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l04-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Stanze",
+      "type": "choice",
+      "promptRu": "Quale stanza serve per lavorare da casa?",
+      "options": [
+        "das Schlafzimmer",
+        "das Arbeitszimmer",
+        "das Kinderzimmer",
+        "das Badezimmer"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Arbeit` (lavoro) + `das Zimmer` (stanza) = **das Arbeitszimmer** (studio)."
+    },
+    {
+      "id": "l04-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · ein / eine → der / das / die",
+      "type": "cloze",
+      "promptRu": "Metti prima l'articolo indeterminativo e poi quello determinativo:",
+      "parts": [
+        "St. Gallen ist ",
+        " Stadt in der Ostschweiz. ",
+        " Stadt ist sehr schön."
+      ],
+      "bank": [
+        "eine",
+        "Die",
+        "ein",
+        "Der"
+      ],
+      "answers": [
+        "eine",
+        "Die"
+      ],
+      "translationRu": "San Gallo è una città nella Svizzera orientale. La città è molto bella.",
+      "explanationRu": "`die Stadt` è femminile: alla prima menzione **eine Stadt**, alla seconda **Die Stadt**."
+    },
+    {
+      "id": "l04-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Singular vs Plural",
+      "type": "choice",
+      "promptRu": "Scegli il verbo corretto per la frase al plurale:",
+      "contextDe": "Hier ___ die Kinderzimmer.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "L'articolo `die` con `Kinderzimmer` (al sg. `das Kinderzimmer`) indica il plurale → serve il verbo **sind**."
+    },
+    {
+      "id": "l04-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Ordine delle parole",
+      "type": "builder",
+      "promptRu": "Componi la conferma indicando il balcone:",
+      "translationRu": "Sì, questo qui è il balcone.",
+      "correctTokens": [
+        "Ja",
+        "das",
+        "hier",
+        "ist",
+        "der",
+        "Balkon"
+      ],
+      "distractors": [
+        "die",
+        "sind"
+      ],
+      "explanationRu": "`der Balkon` è maschile singolare → `ist der Balkon`."
+    },
+    {
+      "id": "l04-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Articoli degli ambienti",
+      "type": "match",
+      "promptRu": "Abbina ogni parola al suo articolo corretto:",
+      "pairs": [
+        {
+          "left": "Balkon",
+          "right": "der Balkon"
+        },
+        {
+          "left": "Bad",
+          "right": "das Bad"
+        },
+        {
+          "left": "Toilette",
+          "right": "die Toilette"
+        },
+        {
+          "left": "Gang",
+          "right": "der Gang"
+        }
+      ],
+      "explanationRu": "`der Balkon` e lo svizzero `der Gang` sono maschili, `das Bad` è neutro, `die Toilette` è femminile."
+    },
+    {
+      "id": "l04-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Phonetik (Wortakzent)",
+      "type": "choice",
+      "promptRu": "Su quale parte cade l'accento principale nelle parole composte «das Wohnzimmer» e «der Kühlschrank»?",
+      "options": [
+        "Sulla prima parte (Wohn-, Kühl-)",
+        "Sull'ultima parte (-zimmer, -schrank)",
+        "Sull'articolo (das, der)",
+        "Sull'ultima sillaba (-mer, -ank)"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nei sostantivi composti tedeschi (*Komposita*) l'accento principale cade sempre sul **primo** elemento, mentre l'articolo si determina dall'ultimo."
+    },
+    {
+      "id": "l04-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · hier e dort",
+      "type": "cloze",
+      "promptRu": "Completa la visita dell'appartamento con hier (vicino) e dort (più lontano):",
+      "parts": [
+        "Natürlich, ",
+        " ist der Gang und ",
+        " hinten ist das Schlafzimmer."
+      ],
+      "bank": [
+        "hier",
+        "dort",
+        "wo",
+        "wer"
+      ],
+      "answers": [
+        "hier",
+        "dort"
+      ],
+      "translationRu": "Certo, qui c'è il corridoio e lì in fondo c'è la camera da letto.",
+      "explanationRu": "Ciò che è vicino a te → **hier** (qui), più in là → **dort** (lì)."
+    },
+    {
+      "id": "l04-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Visita dell'appartamento",
+      "type": "dialogue",
+      "situationRu": "Un ospite guarda il tuo appartamento e chiede dov'è la cucina",
+      "speakerName": "Ospite",
+      "speakerLineDe": "Das ist eine schöne Wohnung! Wo ist denn die Küche?",
+      "speakerLineRu": "Che bell'appartamento! E dov'è la cucina?",
+      "options": [
+        "Die Küche ist dort. Und hier ist das Wohnzimmer.",
+        "Der Küche ist dort. Und das ist ein Balkon.",
+        "Sie kostet 550 Franken im Monat.",
+        "Es geht. Ich habe keine Küche."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Küche` è femminile, quindi la forma corretta è **Die Küche ist dort.**"
+    },
+    {
+      "id": "l04-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Non numerabili e ripetizione",
+      "type": "choice",
+      "promptRu": "Scegli gli articoli corretti per un prodotto alla prima e alla seconda menzione:",
+      "contextDe": "Ist noch ___ Mineralwasser da? — Ja, ___ Mineralwasser kostet 50 Rappen.",
+      "options": [
+        "senza articolo / das",
+        "ein / die",
+        "eine / der",
+        "der / das"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Sostanze e bevande non numerabili alla prima menzione vanno senza articolo (*Ist noch Mineralwasser da?*), mentre alla seconda prendono quello determinativo (**das Mineralwasser**)."
+    },
+    {
+      "id": "l04-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-04-a",
+      "topic": "A · Domanda sulla stanza",
+      "type": "builder",
+      "promptRu": "Componi la domanda per sapere se nell'appartamento c'è uno studio:",
+      "translationRu": "E qui c'è anche uno studio?",
+      "correctTokens": [
+        "Ist",
+        "hier",
+        "auch",
+        "ein",
+        "Arbeitszimmer"
+      ],
+      "distractors": [
+        "eine",
+        "dort"
+      ],
+      "explanationRu": "Nelle domande senza parola interrogativa il verbo **Ist** va al 1° posto; `das Arbeitszimmer` è neutro → **ein Arbeitszimmer**."
+    },
+    {
+      "id": "l04-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Contrari",
+      "type": "choice",
+      "promptRu": "Scegli il contrario dell'aggettivo «schön»:",
+      "contextDe": "Die Küche ist nicht schön, sie ist ___.",
+      "options": [
+        "hell",
+        "hässlich",
+        "breit",
+        "neu"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Il contrario di `schön` (bello) è **hässlich** (brutto, con la `ss` svizzera)."
+    },
+    {
+      "id": "l04-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Contrari",
+      "type": "choice",
+      "promptRu": "Scegli il contrario dell'aggettivo «breit»:",
+      "contextDe": "Die Strasse ist nicht breit, sie ist ___.",
+      "options": [
+        "schmal",
+        "teuer",
+        "dunkel",
+        "alt"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`breit` (largo) ↔ **schmal** (stretto)."
+    },
+    {
+      "id": "l04-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Pronomi personali",
+      "type": "cloze",
+      "promptRu": "Sostituisci i sostantivi con i pronomi Sie, Er ed Es:",
+      "parts": [
+        "Wie ist die Wohnung? — ",
+        " ist gross. Und der Balkon? — ",
+        " ist sehr schön. Und das Bad? — ",
+        " ist klein."
+      ],
+      "bank": [
+        "Sie",
+        "Er",
+        "Es",
+        "Wir"
+      ],
+      "answers": [
+        "Sie",
+        "Er",
+        "Es"
+      ],
+      "translationRu": "Com'è l'appartamento? — È grande. E il balcone? — È molto bello. E il bagno? — È piccolo.",
+      "explanationRu": "`die Wohnung → Sie`, `der Balkon → Er`, `das Bad → Es`."
+    },
+    {
+      "id": "l04-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Negazione dell'aggettivo",
+      "type": "choice",
+      "promptRu": "Scegli la negazione corretta:",
+      "contextDe": "Ich bin ___ verheiratet.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verheiratet` (sposato/a) è una qualità (aggettivo), quindi si usa **nicht**."
+    },
+    {
+      "id": "l04-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Negazione dei sostantivi",
+      "type": "choice",
+      "promptRu": "Scegli la coppia corretta di negazioni:",
+      "contextDe": "Sie hat ___ Kinder und ___ Haus.",
+      "options": [
+        "keine / kein",
+        "nicht / nicht",
+        "kein / keine",
+        "keine / nicht"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kinder` (plurale) → **keine Kinder**; `das Haus` (neutro) → **kein Haus**."
+    },
+    {
+      "id": "l04-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Descrizione della casa",
+      "type": "builder",
+      "promptRu": "Componi la descrizione di una casa stretta:",
+      "translationRu": "La mia casa è molto stretta.",
+      "correctTokens": [
+        "Mein",
+        "Haus",
+        "ist",
+        "sehr",
+        "schmal"
+      ],
+      "distractors": [
+        "sind",
+        "breit"
+      ],
+      "explanationRu": "`das Haus` è neutro (`Mein Haus`), il verbo **ist** sta al 2° posto, poi `sehr schmal`."
+    },
+    {
+      "id": "l04-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Messaggi sull'appartamento",
+      "type": "dialogue",
+      "situationRu": "Un'amica ti chiede in chat del nuovo appartamento (die Wohnung), che è grande ma molto buio",
+      "speakerName": "Amica",
+      "speakerLineDe": "Hallo Felix, wie ist die neue Wohnung?",
+      "speakerLineRu": "Ciao Felix, com'è il nuovo appartamento?",
+      "options": [
+        "Nicht so schön. Sie ist gross, aber sehr dunkel!",
+        "Nicht so schön. Es ist gross, aber sehr dunkel!",
+        "Nicht so schön. Er ist klein und kein hell!",
+        "Ja, sie kostet 1'000'000 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Wohnung` è femminile, quindi viene sostituita dal pronome **Sie**."
+    },
+    {
+      "id": "l04-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Negazione nei dati personali",
+      "type": "cloze",
+      "promptRu": "Smentisci le informazioni su di te con nicht e kein:",
+      "parts": [
+        "Ich komme ",
+        " aus Mexiko, ich habe ",
+        " Haus und ich wohne ",
+        " in Zug."
+      ],
+      "bank": [
+        "nicht",
+        "kein",
+        "nicht",
+        "keine"
+      ],
+      "answers": [
+        "nicht",
+        "kein",
+        "nicht"
+      ],
+      "translationRu": "Non vengo dal Messico, non ho una casa e non abito a Zugo.",
+      "explanationRu": "Paese (`aus Mexiko`) e città (`in Zug`) si negano con **nicht**, mentre il sostantivo `ein Haus` si nega con **kein**."
+    },
+    {
+      "id": "l04-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Genere → pronome",
+      "type": "match",
+      "promptRu": "Abbina il sostantivo al pronome che lo sostituisce:",
+      "pairs": [
+        {
+          "left": "der Gang",
+          "right": "er"
+        },
+        {
+          "left": "das Schlafzimmer",
+          "right": "es"
+        },
+        {
+          "left": "die Toilette",
+          "right": "sie (sg.)"
+        },
+        {
+          "left": "die Wohnungen",
+          "right": "sie (pl.)"
+        }
+      ],
+      "explanationRu": "Il pronome riprende sempre il genere dell'articolo tedesco: `der → er`, `das → es`, `die (sg. e pl.) → sie`."
+    },
+    {
+      "id": "l04-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-04-b",
+      "topic": "B · Contrari della casa",
+      "type": "choice",
+      "promptRu": "Scegli i contrari esatti per descrivere la stanza: «non luminosa e non larga»:",
+      "contextDe": "Das Zimmer ist nicht hell und nicht breit — es ist ___ und ___.",
+      "options": [
+        "dunkel / schmal",
+        "billig / alt",
+        "klein / neu",
+        "teuer / ruhig"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il contrario di `hell` (luminoso) è **dunkel** (buio), e di `breit` (largo) è **schmal** (stretto)."
+    },
+    {
+      "id": "l04-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Oggetti di casa",
+      "type": "match",
+      "promptRu": "Abbina la parola tedesca alla traduzione:",
+      "pairs": [
+        {
+          "left": "der Herd",
+          "right": "fornello / cucina"
+        },
+        {
+          "left": "die Badewanne",
+          "right": "vasca da bagno"
+        },
+        {
+          "left": "das Waschbecken",
+          "right": "lavandino"
+        },
+        {
+          "left": "das Regal",
+          "right": "scaffale, libreria"
+        }
+      ],
+      "explanationRu": "`der Herd` (fornello), `die Badewanne` (vasca da bagno), `das Waschbecken` (lavandino), `das Regal` (scaffale / libreria)."
+    },
+    {
+      "id": "l04-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Plurale",
+      "type": "choice",
+      "promptRu": "Come si forma il plurale di «der Kühlschrank»?",
+      "options": [
+        "die Kühlschränke",
+        "die Kühlschranken",
+        "die Kühlschranks",
+        "die Kühlschrank"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nelle parole composte il plurale si prende dall'ultima parte: `der Schrank → die Schränke`, quindi **die Kühlschränke**."
+    },
+    {
+      "id": "l04-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Modello ¨-er",
+      "type": "choice",
+      "promptRu": "Scegli la coppia corretta di forme plurali per «das Haus» e «das Bad»:",
+      "options": [
+        "die Häuser / die Bäder",
+        "die Hausen / die Baden",
+        "die Hause / die Bade",
+        "die Haus / die Bads"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Entrambe le parole seguono il modello `¨-er`: **die Häuser** e **die Bäder**."
+    },
+    {
+      "id": "l04-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · gefällt vs gefallen",
+      "type": "cloze",
+      "promptRu": "Inserisci la forma corretta del verbo gefallen:",
+      "parts": [
+        "Wie ",
+        " dir das Regal? — Gut. Und wie ",
+        " dir die Sessel? — Sehr gut!"
+      ],
+      "bank": [
+        "gefällt",
+        "gefallen",
+        "findet",
+        "sind"
+      ],
+      "answers": [
+        "gefällt",
+        "gefallen"
+      ],
+      "translationRu": "Come ti piace la libreria? — Bene. E come ti piacciono le poltrone? — Moltissimo!",
+      "explanationRu": "`das Regal` è un solo oggetto (**gefällt**); `die Sessel` sono più d'uno (**gefallen**)."
+    },
+    {
+      "id": "l04-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Scala dei giudizi",
+      "type": "choice",
+      "promptRu": "Che cosa significa la risposta «Es geht.» alla domanda «Wie gefällt Ihnen das Bett hier?»",
+      "options": [
+        "Così così / passabile (giudizio medio)",
+        "Fantastico, perfetto",
+        "Davvero orribile",
+        "Il letto è già stato venduto"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**Es geht.** è un giudizio neutro a metà scala tra `Nicht schlecht` e `Nicht so gut`."
+    },
+    {
+      "id": "l04-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Scelta dei mobili",
+      "type": "dialogue",
+      "situationRu": "Un amico indica una lampada moderna e ti chiede un parere",
+      "speakerName": "Amico",
+      "speakerLineDe": "Schau mal! Wie gefällt dir die Lampe dort?",
+      "speakerLineRu": "Guarda! Come ti piace quella lampada lì?",
+      "options": [
+        "Nicht schlecht. Sie ist sehr modern!",
+        "Nicht schlecht. Er ist sehr modern!",
+        "Nicht schlecht. Sie sind sehr modern!",
+        "Ja, sie kostet 60 mal 120 Meter."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Lampe` è femminile singolare → **Sie ist sehr modern!**"
+    },
+    {
+      "id": "l04-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Colori e sfumature",
+      "type": "match",
+      "promptRu": "Abbina il colore tedesco alla traduzione:",
+      "pairs": [
+        {
+          "left": "hellrot",
+          "right": "rosso chiaro"
+        },
+        {
+          "left": "dunkelbraun",
+          "right": "marrone scuro"
+        },
+        {
+          "left": "weiss",
+          "right": "bianco"
+        },
+        {
+          "left": "grau",
+          "right": "grigio"
+        }
+      ],
+      "explanationRu": "`hell-` indica una tonalità chiara, `dunkel-` una tonalità scura, mentre `weiss` in Svizzera si scrive con `ss`."
+    },
+    {
+      "id": "l04-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Domanda con «Lei» e gefallen",
+      "type": "builder",
+      "promptRu": "Componi la domanda cortese sui letti:",
+      "translationRu": "Come Le piacciono i letti?",
+      "correctTokens": [
+        "Wie",
+        "gefallen",
+        "Ihnen",
+        "die",
+        "Betten"
+      ],
+      "distractors": [
+        "gefällt",
+        "das"
+      ],
+      "explanationRu": "`die Betten` è plurale → verbo **gefallen**, forma di cortesia «a Lei» — **Ihnen**."
+    },
+    {
+      "id": "l04-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Acquisto di mobili",
+      "type": "cloze",
+      "promptRu": "Inserisci gli articoli e il pronome corretti nel dialogo in negozio:",
+      "parts": [
+        "Die Schränke sind hier und ",
+        " Waschmaschinen sind dort. Wie gefällt Ihnen ",
+        " Schrank? — Gut, ",
+        " ist schön."
+      ],
+      "bank": [
+        "die",
+        "der",
+        "er",
+        "es"
+      ],
+      "answers": [
+        "die",
+        "der",
+        "er"
+      ],
+      "translationRu": "Gli armadi sono qui e le lavatrici sono lì. Come Le piace l'armadio? — Bene, è bello.",
+      "explanationRu": "Plurale `die Waschmaschinen`, maschile `der Schrank` e pronome **er**."
+    },
+    {
+      "id": "l04-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-04-c",
+      "topic": "C · Usare il dizionario",
+      "type": "choice",
+      "promptRu": "Nel dizionario c'è scritto: «Regal n., -e». Quali sono articolo e plurale di questa parola?",
+      "options": [
+        "das Regal, die Regale",
+        "der Regal, die Regalen",
+        "die Regal, die Regale",
+        "das Regal, die Regals"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`n.` (*neutral*) indica il genere neutro (`das`), e `-e` la desinenza del plurale: **das Regal, die Regale**."
+    },
+    {
+      "id": "l04-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Centinaia",
+      "type": "choice",
+      "promptRu": "Come si scrive il numero 850 in tedesco?",
+      "options": [
+        "achthundertfünfzig",
+        "achthundertfünfzehn",
+        "fünfzighundertacht",
+        "achtzigfünfhundert"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`800` = `achthundert`, `50` = `fünfzig` → uniti in una parola **achthundertfünfzig**."
+    },
+    {
+      "id": "l04-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Prezzi svizzeri",
+      "type": "choice",
+      "promptRu": "Che cosa indica la scritta «Fr. 1'400.–» in un annuncio svizzero?",
+      "options": [
+        "Esattamente 1'400 franchi (senza centesimi)",
+        "14 franchi e 00 centesimi",
+        "1'400 euro all'anno",
+        "Sconto di 140 franchi"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Fr.` indica i franchi svizzeri, l'apostrofo separa le migliaia (`1'400`), mentre `.–` indica zero centesimi."
+    },
+    {
+      "id": "l04-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Annuncio di appartamento",
+      "type": "cloze",
+      "promptRu": "Completa gli spazi nell'annuncio svizzero:",
+      "parts": [
+        "2-Zi.-Whg., ",
+        " 55 m², Garten, ",
+        " sofort für Fr. 1'400.– ",
+        " NK."
+      ],
+      "bank": [
+        "ca.",
+        "ab",
+        "inkl.",
+        "mal"
+      ],
+      "answers": [
+        "ca.",
+        "ab",
+        "inkl."
+      ],
+      "translationRu": "Appartamento di 2 locali, circa 55 m², giardino, da subito a Fr. 1'400.– spese incluse.",
+      "explanationRu": "`ca.` = circa 55 m², `ab sofort` = da subito, `inkl. NK` = spese accessorie incluse."
+    },
+    {
+      "id": "l04-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Lessico degli annunci",
+      "type": "match",
+      "promptRu": "Abbina la parola dell'annuncio alla traduzione:",
+      "pairs": [
+        {
+          "left": "vermieten",
+          "right": "affittare (dare in affitto)"
+        },
+        {
+          "left": "suchen",
+          "right": "cercare"
+        },
+        {
+          "left": "von privat",
+          "right": "da privato"
+        },
+        {
+          "left": "der Stock",
+          "right": "piano"
+        }
+      ],
+      "explanationRu": "Quattro parole chiave per leggere rapidamente i `Wohnungsinserate`."
+    },
+    {
+      "id": "l04-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Condizioni d'affitto",
+      "type": "choice",
+      "promptRu": "Che cosa significa la riga «3 Monatsmieten Kaution» in un annuncio di affitto?",
+      "options": [
+        "Cauzione pari a tre mensilità di affitto",
+        "Tre mesi di affitto gratuiti",
+        "Contratto solo per tre mesi",
+        "Tre stanze con balcone"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Kaution` è la cauzione / deposito, `3 Monatsmieten` sono tre mensilità di affitto."
+    },
+    {
+      "id": "l04-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Lettura di un annuncio (Zimmer frei!)",
+      "type": "choice",
+      "promptRu": "Martin scrive: «Das Zimmer ist 21 Quadratmeter gross. Es ist hell und ruhig und kostet nur 650 Franken im Monat. Im Bad sind eine Toilette und eine Dusche.» Quale affermazione è vera?",
+      "options": [
+        "La stanza è di 21 m², luminosa, tranquilla e in bagno c'è la doccia",
+        "La stanza è di 65 m² e costa 210 franchi",
+        "La stanza è cara e in bagno c'è una grande vasca",
+        "Nella stanza non ci sono mobili e non c'è il WC"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nel testo sono indicati `21 Quadratmeter`, `hell und ruhig`, `650 Franken im Monat` e `eine Dusche` (doccia, non vasca)."
+    },
+    {
+      "id": "l04-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Superficie della stanza",
+      "type": "builder",
+      "promptRu": "Componi la frase sulla superficie della stanza:",
+      "translationRu": "La stanza è grande 21 metri quadrati.",
+      "correctTokens": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "21",
+        "Quadratmeter",
+        "gross"
+      ],
+      "distractors": [
+        "klein",
+        "sind"
+      ],
+      "explanationRu": "Modello per la superficie: `Das Zimmer ist [numero] Quadratmeter gross`."
+    },
+    {
+      "id": "l04-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Budget per l'affitto",
+      "type": "dialogue",
+      "situationRu": "L'agente immobiliare ti chiede quanto sei disposto a pagare di affitto al mese",
+      "speakerName": "Agente",
+      "speakerLineDe": "Wie viel Miete möchten Sie im Monat bezahlen?",
+      "speakerLineRu": "Quanto affitto vorrebbe pagare al mese?",
+      "options": [
+        "Ich möchte maximal 1'300 Franken inklusive Nebenkosten bezahlen.",
+        "Ich suche 1'300 Quadratmeter inklusive Garage.",
+        "Mein Balkon ist ungefähr zwei Meter lang.",
+        "Die Wohnung ist kein teuer."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Risposta precisa sul budget: **maximal 1'300 Franken inklusive Nebenkosten bezahlen**."
+    },
+    {
+      "id": "l04-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Abbreviazione max.",
+      "type": "choice",
+      "promptRu": "Che cosa significa «bis max. Fr. 1'300.–» in un annuncio di ricerca casa?",
+      "options": [
+        "Non oltre 1'300 franchi",
+        "Almeno 1'300 franchi",
+        "Solo cauzione di 1'300 franchi",
+        "Spese accessorie senza affitto 1'300 franchi"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`bis max.` (`bis maximal`) indica il limite massimo di prezzo — «fino a un massimo di»."
+    },
+    {
+      "id": "l04-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-04-d",
+      "topic": "D · Unità di lunghezza",
+      "type": "cloze",
+      "promptRu": "Completa la regola su lunghezza e misure:",
+      "parts": [
+        "Ein Meter sind 100 ",
+        ". Das Kinderbett ist 60 ",
+        " 120 cm gross."
+      ],
+      "bank": [
+        "Zentimeter",
+        "mal",
+        "Quadratmeter",
+        "Franken"
+      ],
+      "answers": [
+        "Zentimeter",
+        "mal"
+      ],
+      "translationRu": "Un metro sono 100 centimetri. Il lettino misura 60 per 120 cm.",
+      "explanationRu": "`1 m = 100 Zentimeter`, e il segno `×` nelle misure si legge **mal**."
+    },
+    {
+      "id": "l04-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Misure H / B / T",
+      "type": "match",
+      "promptRu": "Abbina la sigla della misura al suo significato:",
+      "pairs": [
+        {
+          "left": "H / h",
+          "right": "altezza (hoch)"
+        },
+        {
+          "left": "B / b",
+          "right": "larghezza (breit)"
+        },
+        {
+          "left": "T / t",
+          "right": "profondità (tief)"
+        },
+        {
+          "left": "ungefähr",
+          "right": "circa (ca.)"
+        }
+      ],
+      "explanationRu": "Negli annunci di mobili `H` = `Höhe / hoch`, `B` = `Breite / breit`, `T` = `Tiefe / tief`, `ungefähr` = circa."
+    },
+    {
+      "id": "l04-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Dialogo telefonico",
+      "type": "cloze",
+      "promptRu": "Ricostruisci l'inizio della telefonata per il divano:",
+      "parts": [
+        "Guten Tag, Herr Schubiger. Sie ",
+        " doch ein Sofa, richtig? — Ja, ",
+        ". — Und wie ",
+        " ist das Sofa ungefähr?"
+      ],
+      "bank": [
+        "verkaufen",
+        "genau",
+        "breit",
+        "suchen"
+      ],
+      "answers": [
+        "verkaufen",
+        "genau",
+        "breit"
+      ],
+      "translationRu": "Buongiorno, signor Schubiger. Lei vende un divano, giusto? — Sì, esatto. — E quanto è largo all'incirca il divano?",
+      "explanationRu": "Vendere — **verkaufen**, confermare un fatto — **Ja, genau**, chiedere la larghezza — **wie breit**."
+    },
+    {
+      "id": "l04-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Appuntamento e indirizzo",
+      "type": "dialogue",
+      "situationRu": "L'acquirente chiede se oggi sei a casa e dove abiti (via in Svizzera)",
+      "speakerName": "Acquirente",
+      "speakerLineDe": "Sind Sie heute zu Hause? Und wo wohnen Sie?",
+      "speakerLineRu": "È a casa oggi? E dove abita?",
+      "options": [
+        "Ja, ich bin da. An der Brunnaustrasse 76.",
+        "Ja, ich bin da. Aus der Brunnaustrasse 76.",
+        "Nein, der Tisch ist dunkelbraun.",
+        "Es geht. Die Möbel sind neu."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«Ci sono / sono a casa» — **Ja, ich bin da**, e in Svizzera la via si indica con **An der …-strasse**."
+    },
+    {
+      "id": "l04-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Fissare una visita",
+      "type": "builder",
+      "promptRu": "Componi la frase per dire che vuoi vedere il tavolo:",
+      "translationRu": "Vorrei vedere il tavolo.",
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "den",
+        "Tisch",
+        "gern",
+        "anschauen"
+      ],
+      "distractors": [
+        "möchten",
+        "verkaufen"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "möchte",
+          "gern",
+          "den",
+          "Tisch",
+          "anschauen"
+        ]
+      ],
+      "explanationRu": "Con `ich` il verbo ha la forma **möchte**, mentre il secondo verbo **anschauen** va alla fine della frase."
+    },
+    {
+      "id": "l04-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (e lunga e breve)",
+      "type": "choice",
+      "promptRu": "In quale coppia di parole la vocale «e» si pronuncia breve (davanti a due consonanti)?",
+      "options": [
+        "das Bett, der Text",
+        "der Tee, zehn",
+        "das Ehepaar, Meter",
+        "lesen, wenig"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Davanti a consonante doppia o gruppo di consonanti (`tt`, `xt`) la `e` suona breve: **das Bett**, **der Text**. In `Tee`, `zehn`, `Meter`, `lesen` è lunga."
+    },
+    {
+      "id": "l04-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Phonetik (i lunga e breve)",
+      "type": "choice",
+      "promptRu": "In quale coppia di parole la vocale «i» si pronuncia lunga?",
+      "options": [
+        "die Miete, hier",
+        "der Tisch, das Zimmer",
+        "billig, richtig",
+        "Milch, Fisch"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il gruppo `ie` dà quasi sempre una `i` lunga: **die Miete**, **hier**. In `Tisch`, `Zimmer`, `billig`, `Fisch` la `i` è breve."
+    },
+    {
+      "id": "l04-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Contratto d'affitto",
+      "type": "choice",
+      "promptRu": "Nel contratto di Ben è indicato: «Miete: Fr. 1'090.–», «Nebenkosten (NK): Fr. 110.–». Qual è la somma totale mensile (Monatsmiete gesamt)?",
+      "options": [
+        "Fr. 1'200.–",
+        "Fr. 980.–",
+        "Fr. 1'090.–",
+        "Fr. 110.–"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Affitto netto (`Fr. 1'090.–`) più spese accessorie (`Fr. 110.–`) = **Fr. 1'200.–** al mese."
+    },
+    {
+      "id": "l04-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Regole in ufficio",
+      "type": "choice",
+      "promptRu": "Nel regolamento d'ufficio c'è scritto: «Essen und Rauchen am Schreibtisch ist verboten. Aber wir haben eine Küche und einen Balkon. Hunde sind im Büro nicht erlaubt.» Che cosa è permesso?",
+      "options": [
+        "Mangiare in cucina e uscire sul balcone",
+        "Venire in ufficio con il cane",
+        "Fumare alla scrivania",
+        "Ascoltare musica ad alto volume alla postazione"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`verboten` e `nicht erlaubt` significano «vietato», mentre per mangiare e fare pausa ci sono `eine Küche und einen Balkon`."
+    },
+    {
+      "id": "l04-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-04-e",
+      "topic": "Riepilogo · Negazioni miste",
+      "type": "cloze",
+      "promptRu": "Inserisci le negazioni corrette nicht e keine:",
+      "parts": [
+        "Das ist Alina. Sie kommt ",
+        " aus der Schweiz. Sie hat ",
+        " Wohnung und wohnt bei Freunden."
+      ],
+      "bank": [
+        "nicht",
+        "keine",
+        "kein",
+        "nein"
+      ],
+      "answers": [
+        "nicht",
+        "keine"
+      ],
+      "translationRu": "Questa è Alina. Non viene dalla Svizzera. Non ha un appartamento e vive da amici.",
+      "explanationRu": "Il paese con preposizione (`aus der Schweiz`) si nega con **nicht**, mentre il sostantivo `die Wohnung` con **keine**."
+    },
+    {
+      "id": "l04-p-50",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-04-e",
+      "topic": "E · Domanda sull'appuntamento",
+      "type": "builder",
+      "promptRu": "Componi la domanda cortese per sapere se il venditore è a casa domani:",
+      "translationRu": "È a casa domani?",
+      "correctTokens": [
+        "Sind",
+        "Sie",
+        "morgen",
+        "zu",
+        "Hause"
+      ],
+      "distractors": [
+        "Ist",
+        "heute"
+      ],
+      "explanationRu": "Con `Sie` serve il verbo **Sind** al 1° posto, «domani» = **morgen**, «a casa» = espressione fissa `zu Hause`."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l04-wohnung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Wohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "appartamento",
+      "exampleDe": "Sie sind in Laras Wohnung.",
+      "exampleRu": "Sono nell'appartamento di Lara."
+    },
+    {
+      "id": "l04-lampe",
+      "section": "Foto",
+      "article": "die",
+      "word": "Lampe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lampada",
+      "exampleDe": "Walter hat eine Lampe für Lara.",
+      "exampleRu": "Walter ha una lampada per Lara."
+    },
+    {
+      "id": "l04-zimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Zimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "stanza, camera",
+      "exampleDe": "Das ist das Zimmer von Lara.",
+      "exampleRu": "Questa è la stanza di Lara."
+    },
+    {
+      "id": "l04-kueche",
+      "section": "Foto",
+      "article": "die",
+      "word": "Küche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "cucina",
+      "exampleDe": "Das ist die Küche.",
+      "exampleRu": "Questa è la cucina."
+    },
+    {
+      "id": "l04-badezimmer",
+      "section": "Foto",
+      "article": "das",
+      "word": "Badezimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "stanza da bagno",
+      "exampleDe": "Das ist das Badezimmer.",
+      "exampleRu": "Questa è la stanza da bagno."
+    },
+    {
+      "id": "l04-alt",
+      "section": "Foto",
+      "article": null,
+      "word": "alt",
+      "partOfSpeech": "adj",
+      "translationRu": "vecchio",
+      "exampleDe": "Die Lampe ist alt.",
+      "exampleRu": "La lampada è vecchia."
+    },
+    {
+      "id": "l04-neu",
+      "section": "Foto",
+      "article": null,
+      "word": "neu",
+      "partOfSpeech": "adj",
+      "translationRu": "nuovo",
+      "exampleDe": "Die Lampe ist neu.",
+      "exampleRu": "La lampada è nuova."
+    },
+    {
+      "id": "l04-gross",
+      "section": "Foto",
+      "article": null,
+      "word": "gross",
+      "partOfSpeech": "adj",
+      "translationRu": "grande",
+      "exampleDe": "Das Badezimmer ist gross.",
+      "exampleRu": "Il bagno è grande."
+    },
+    {
+      "id": "l04-klein",
+      "section": "Foto",
+      "article": null,
+      "word": "klein",
+      "partOfSpeech": "adj",
+      "translationRu": "piccolo",
+      "exampleDe": "Das Badezimmer ist klein.",
+      "exampleRu": "Il bagno è piccolo."
+    },
+    {
+      "id": "l04-hell",
+      "section": "Foto",
+      "article": null,
+      "word": "hell",
+      "wordNote": "anche hell- + colore",
+      "partOfSpeech": "adj",
+      "translationRu": "luminoso, chiaro",
+      "exampleDe": "Das Zimmer ist hell.",
+      "exampleRu": "La stanza è luminosa."
+    },
+    {
+      "id": "l04-dunkel",
+      "section": "Foto",
+      "article": null,
+      "word": "dunkel",
+      "wordNote": "anche dunkel- + colore",
+      "partOfSpeech": "adj",
+      "translationRu": "buio, scuro",
+      "exampleDe": "Das Zimmer ist dunkel.",
+      "exampleRu": "La stanza è buia."
+    },
+    {
+      "id": "l04-teuer",
+      "section": "Foto",
+      "article": null,
+      "word": "teuer",
+      "partOfSpeech": "adj",
+      "translationRu": "caro, costoso",
+      "exampleDe": "Das Zimmer ist teuer.",
+      "exampleRu": "La stanza è cara."
+    },
+    {
+      "id": "l04-billig",
+      "section": "Foto",
+      "article": null,
+      "word": "billig",
+      "partOfSpeech": "adj",
+      "translationRu": "economico, a buon mercato",
+      "exampleDe": "Das Zimmer ist billig.",
+      "exampleRu": "La stanza è economica."
+    },
+    {
+      "id": "l04-schoen",
+      "section": "Foto",
+      "article": null,
+      "word": "schön",
+      "partOfSpeech": "adj",
+      "translationRu": "bello",
+      "exampleDe": "Die Küche ist schön.",
+      "exampleRu": "La cucina è bella."
+    },
+    {
+      "id": "l04-haesslich",
+      "section": "Foto",
+      "article": null,
+      "word": "hässlich",
+      "partOfSpeech": "adj",
+      "translationRu": "brutto",
+      "exampleDe": "Die Küche ist hässlich.",
+      "exampleRu": "La cucina è brutta."
+    },
+    {
+      "id": "l04-kennen",
+      "section": "Foto",
+      "article": null,
+      "word": "kennen",
+      "partOfSpeech": "verb",
+      "translationRu": "conoscere",
+      "exampleDe": "Walter kennt Tim.",
+      "exampleRu": "Walter conosce Tim."
+    },
+    {
+      "id": "l04-schlafzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Schlafzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "camera da letto",
+      "exampleDe": "Das Schlafzimmer ist gross.",
+      "exampleRu": "La camera da letto è grande."
+    },
+    {
+      "id": "l04-bad",
+      "section": "A",
+      "article": "das",
+      "word": "Bad",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "bagno",
+      "exampleDe": "Das Bad ist klein und dunkel.",
+      "exampleRu": "Il bagno è piccolo e buio."
+    },
+    {
+      "id": "l04-gang",
+      "section": "A",
+      "article": "der",
+      "word": "Gang",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "corridoio, ingresso",
+      "exampleDe": "Der Gang ist gross.",
+      "exampleRu": "Il corridoio è grande."
+    },
+    {
+      "id": "l04-toilette",
+      "section": "A",
+      "article": "die",
+      "word": "Toilette",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "gabinetto, WC",
+      "exampleDe": "Die Toilette ist klein.",
+      "exampleRu": "Il WC è piccolo."
+    },
+    {
+      "id": "l04-balkon",
+      "section": "A",
+      "article": "der",
+      "word": "Balkon",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "balcone",
+      "exampleDe": "Der Balkon ist schön.",
+      "exampleRu": "Il balcone è bello."
+    },
+    {
+      "id": "l04-wohnzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Wohnzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "soggiorno",
+      "exampleDe": "Das Wohnzimmer ist hell.",
+      "exampleRu": "Il soggiorno è luminoso."
+    },
+    {
+      "id": "l04-arbeitszimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Arbeitszimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "studio (stanza)",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Lo studio è lì."
+    },
+    {
+      "id": "l04-kinderzimmer",
+      "section": "A",
+      "article": "das",
+      "word": "Kinderzimmer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "cameretta",
+      "exampleDe": "Hier sind die Kinderzimmer.",
+      "exampleRu": "Qui ci sono le camerette."
+    },
+    {
+      "id": "l04-traumwohnung",
+      "section": "A",
+      "article": "die",
+      "word": "Traumwohnung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "appartamento dei sogni",
+      "exampleDe": "Meine Traumwohnung hat fünf Zimmer.",
+      "exampleRu": "Il mio appartamento dei sogni ha cinque stanze."
+    },
+    {
+      "id": "l04-haus",
+      "section": "A",
+      "article": "das",
+      "word": "Haus",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "casa",
+      "exampleDe": "Das ist das Haus.",
+      "exampleRu": "Questa è la casa."
+    },
+    {
+      "id": "l04-hier",
+      "section": "A",
+      "article": null,
+      "word": "hier",
+      "partOfSpeech": "adv",
+      "translationRu": "qui",
+      "exampleDe": "Hier ist der Gang.",
+      "exampleRu": "Qui c'è il corridoio."
+    },
+    {
+      "id": "l04-dort",
+      "section": "A",
+      "article": null,
+      "word": "dort",
+      "partOfSpeech": "adv",
+      "translationRu": "lì, là",
+      "exampleDe": "Das Arbeitszimmer ist dort.",
+      "exampleRu": "Lo studio è lì."
+    },
+    {
+      "id": "l04-aber",
+      "section": "B",
+      "article": null,
+      "word": "aber",
+      "partOfSpeech": "phrase",
+      "translationRu": "ma, però",
+      "exampleDe": "Das Zimmer ist sehr schön, aber es ist teuer.",
+      "exampleRu": "La stanza è molto bella, ma è cara."
+    },
+    {
+      "id": "l04-monat",
+      "section": "B",
+      "article": "der",
+      "word": "Monat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "mese",
+      "exampleDe": "Mein Zimmer kostet 1'100 Franken im Monat.",
+      "exampleRu": "La mia stanza costa 1'100 franchi al mese."
+    },
+    {
+      "id": "l04-schmal",
+      "section": "B",
+      "article": null,
+      "word": "schmal",
+      "partOfSpeech": "adj",
+      "translationRu": "stretto",
+      "exampleDe": "Mein Haus ist sehr schmal.",
+      "exampleRu": "La mia casa è molto stretta."
+    },
+    {
+      "id": "l04-breit",
+      "section": "B",
+      "article": null,
+      "word": "breit",
+      "wordNote": "B / b (Breite)",
+      "partOfSpeech": "adj",
+      "translationRu": "largo",
+      "exampleDe": "Die Strasse ist breit.",
+      "exampleRu": "La strada è larga."
+    },
+    {
+      "id": "l04-ruhig",
+      "section": "B",
+      "article": null,
+      "word": "ruhig",
+      "partOfSpeech": "adj",
+      "translationRu": "tranquillo, silenzioso",
+      "exampleDe": "Das Schlafzimmer ist schön und sehr ruhig.",
+      "exampleRu": "La camera da letto è bella e molto tranquilla."
+    },
+    {
+      "id": "l04-schrank",
+      "section": "C",
+      "article": "der",
+      "word": "Schrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "armadio",
+      "exampleDe": "Hier ist noch ein Schrank.",
+      "exampleRu": "Qui c'è ancora un armadio."
+    },
+    {
+      "id": "l04-kuehlschrank",
+      "section": "C",
+      "article": "der",
+      "word": "Kühlschrank",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "frigorifero",
+      "exampleDe": "Was kostet der Kühlschrank?",
+      "exampleRu": "Quanto costa il frigorifero?"
+    },
+    {
+      "id": "l04-sofa",
+      "section": "C",
+      "article": "das",
+      "word": "Sofa",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "divano",
+      "exampleDe": "Was kostet das Sofa?",
+      "exampleRu": "Quanto costa il divano?"
+    },
+    {
+      "id": "l04-tisch",
+      "section": "C",
+      "article": "der",
+      "word": "Tisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "tavolo",
+      "exampleDe": "Der Tisch ist sehr gross.",
+      "exampleRu": "Il tavolo è molto grande."
+    },
+    {
+      "id": "l04-stuhl",
+      "section": "C",
+      "article": "der",
+      "word": "Stuhl",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "sedia",
+      "exampleDe": "Hier sind Stühle.",
+      "exampleRu": "Qui ci sono sedie."
+    },
+    {
+      "id": "l04-bett",
+      "section": "C",
+      "article": "das",
+      "word": "Bett",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "letto",
+      "exampleDe": "Wo sind denn die Betten?",
+      "exampleRu": "E dove sono i letti?"
+    },
+    {
+      "id": "l04-fernseher",
+      "section": "C",
+      "article": "der",
+      "word": "Fernseher",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "televisore",
+      "exampleDe": "Wie viel kostet der Fernseher?",
+      "exampleRu": "Quanto costa il televisore?"
+    },
+    {
+      "id": "l04-dusche",
+      "section": "C",
+      "article": "die",
+      "word": "Dusche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "doccia",
+      "exampleDe": "In der Wohnung ist ein Bad mit Dusche.",
+      "exampleRu": "Nell'appartamento c'è un bagno con doccia."
+    },
+    {
+      "id": "l04-herd",
+      "section": "C",
+      "article": "der",
+      "word": "Herd",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "fornello, cucina",
+      "exampleDe": "Hier ist der Herd.",
+      "exampleRu": "Qui c'è il fornello."
+    },
+    {
+      "id": "l04-badewanne",
+      "section": "C",
+      "article": "die",
+      "word": "Badewanne",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "vasca da bagno",
+      "exampleDe": "In der Wohnung ist ein Bad mit Badewanne.",
+      "exampleRu": "Nell'appartamento c'è un bagno con vasca."
+    },
+    {
+      "id": "l04-teppich",
+      "section": "C",
+      "article": "der",
+      "word": "Teppich",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "tappeto",
+      "exampleDe": "Der Teppich ist schön.",
+      "exampleRu": "Il tappeto è bello."
+    },
+    {
+      "id": "l04-sessel",
+      "section": "C",
+      "article": "der",
+      "word": "Sessel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "poltrona",
+      "exampleDe": "Der Sessel ist schön.",
+      "exampleRu": "La poltrona è bella."
+    },
+    {
+      "id": "l04-moebel",
+      "section": "C",
+      "article": "die (Pl.)",
+      "word": "Möbel",
+      "wordNote": "solo pl.",
+      "partOfSpeech": "noun",
+      "translationRu": "mobili, arredamento",
+      "exampleDe": "Die Möbel sind sehr schön.",
+      "exampleRu": "I mobili sono molto belli."
+    },
+    {
+      "id": "l04-geraet",
+      "section": "C",
+      "article": "das",
+      "word": "Gerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "apparecchio, dispositivo",
+      "exampleDe": "Das Gerät ist neu.",
+      "exampleRu": "L'apparecchio è nuovo."
+    },
+    {
+      "id": "l04-elektrogeraet",
+      "section": "C",
+      "article": "das",
+      "word": "Elektrogerät",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "elettrodomestico",
+      "exampleDe": "Kühlschrank, Fernseher und Herd sind Elektrogeräte.",
+      "exampleRu": "Frigorifero, televisore e fornello sono elettrodomestici."
+    },
+    {
+      "id": "l04-regal",
+      "section": "C",
+      "article": "das",
+      "word": "Regal",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "scaffale, libreria",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "La mia libreria è rosso chiaro."
+    },
+    {
+      "id": "l04-waschbecken",
+      "section": "C",
+      "article": "das",
+      "word": "Waschbecken",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "lavandino, lavabo",
+      "exampleDe": "Im Bad ist ein neues Waschbecken.",
+      "exampleRu": "In bagno c'è un lavandino nuovo."
+    },
+    {
+      "id": "l04-waschmaschine",
+      "section": "C",
+      "article": "die",
+      "word": "Waschmaschine",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lavatrice",
+      "exampleDe": "Die Waschmaschine dort kostet 250 Franken.",
+      "exampleRu": "Quella lavatrice lì costa 250 franchi."
+    },
+    {
+      "id": "l04-gefallen",
+      "section": "C",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt (sg.) / gefallen (pl.)",
+      "partOfSpeech": "verb",
+      "translationRu": "piacere",
+      "exampleDe": "Wie gefallen Ihnen die Stühle?",
+      "exampleRu": "Come Le piacciono le sedie?"
+    },
+    {
+      "id": "l04-farbe",
+      "section": "C",
+      "article": "die",
+      "word": "Farbe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "colore",
+      "exampleDe": "Die Farbe ist sehr schön.",
+      "exampleRu": "Il colore è molto bello."
+    },
+    {
+      "id": "l04-finden",
+      "section": "C",
+      "article": null,
+      "word": "finden",
+      "partOfSpeech": "verb",
+      "translationRu": "trovare, ritenere",
+      "exampleDe": "Das finde ich auch.",
+      "exampleRu": "Anch'io la penso così."
+    },
+    {
+      "id": "l04-schlecht",
+      "section": "C",
+      "article": null,
+      "word": "schlecht",
+      "partOfSpeech": "adj",
+      "translationRu": "cattivo, male",
+      "exampleDe": "Wie gefällt dir die Lampe dort? — Nicht schlecht.",
+      "exampleRu": "Come ti piace quella lampada lì? — Niente male."
+    },
+    {
+      "id": "l04-modern",
+      "section": "C",
+      "article": null,
+      "word": "modern",
+      "partOfSpeech": "adj",
+      "translationRu": "moderno",
+      "exampleDe": "Die Lampe ist sehr modern!",
+      "exampleRu": "La lampada è molto moderna!"
+    },
+    {
+      "id": "l04-schwarz",
+      "section": "C",
+      "article": null,
+      "word": "schwarz",
+      "partOfSpeech": "adj",
+      "translationRu": "nero",
+      "exampleDe": "Meine Stühle sind schwarz.",
+      "exampleRu": "Le mie sedie sono nere."
+    },
+    {
+      "id": "l04-grau",
+      "section": "C",
+      "article": null,
+      "word": "grau",
+      "partOfSpeech": "adj",
+      "translationRu": "grigio",
+      "exampleDe": "Mein Tisch ist grau.",
+      "exampleRu": "Il mio tavolo è grigio."
+    },
+    {
+      "id": "l04-weiss",
+      "section": "C",
+      "article": null,
+      "word": "weiss",
+      "partOfSpeech": "adj",
+      "translationRu": "bianco",
+      "exampleDe": "Mein Kühlschrank ist weiss.",
+      "exampleRu": "Il mio frigorifero è bianco."
+    },
+    {
+      "id": "l04-gruen",
+      "section": "C",
+      "article": null,
+      "word": "grün",
+      "partOfSpeech": "adj",
+      "translationRu": "verde",
+      "exampleDe": "Die Lampe ist grün.",
+      "exampleRu": "La lampada è verde."
+    },
+    {
+      "id": "l04-braun",
+      "section": "C",
+      "article": null,
+      "word": "braun",
+      "partOfSpeech": "adj",
+      "translationRu": "marrone",
+      "exampleDe": "Meine Sessel sind braun.",
+      "exampleRu": "Le mie poltrone sono marroni."
+    },
+    {
+      "id": "l04-blau",
+      "section": "C",
+      "article": null,
+      "word": "blau",
+      "partOfSpeech": "adj",
+      "translationRu": "blu, azzurro",
+      "exampleDe": "Mein Sofa ist blau.",
+      "exampleRu": "Il mio divano è blu."
+    },
+    {
+      "id": "l04-rot",
+      "section": "C",
+      "article": null,
+      "word": "rot",
+      "partOfSpeech": "adj",
+      "translationRu": "rosso",
+      "exampleDe": "Mein Schrank ist rot.",
+      "exampleRu": "Il mio armadio è rosso."
+    },
+    {
+      "id": "l04-gelb",
+      "section": "C",
+      "article": null,
+      "word": "gelb",
+      "partOfSpeech": "adj",
+      "translationRu": "giallo",
+      "exampleDe": "Der Teppich ist gelb.",
+      "exampleRu": "Il tappeto è giallo."
+    },
+    {
+      "id": "l04-hellrot",
+      "section": "C",
+      "article": null,
+      "word": "hellrot",
+      "wordNote": "hell- + colore",
+      "partOfSpeech": "adj",
+      "translationRu": "rosso chiaro",
+      "exampleDe": "Mein Regal ist hellrot.",
+      "exampleRu": "La mia libreria è rosso chiaro."
+    },
+    {
+      "id": "l04-dunkelrot",
+      "section": "C",
+      "article": null,
+      "word": "dunkelrot",
+      "wordNote": "dunkel- + colore",
+      "partOfSpeech": "adj",
+      "translationRu": "rosso scuro",
+      "exampleDe": "Mein Kühlschrank ist dunkelrot.",
+      "exampleRu": "Il mio frigorifero è rosso scuro."
+    },
+    {
+      "id": "l04-zentimeter",
+      "section": "D",
+      "article": "der",
+      "word": "Zentimeter",
+      "wordNote": "- (cm)",
+      "partOfSpeech": "noun",
+      "translationRu": "centimetro",
+      "exampleDe": "Ungefähr 60 Zentimeter breit.",
+      "exampleRu": "Largo circa 60 centimetri."
+    },
+    {
+      "id": "l04-mal",
+      "section": "D",
+      "article": null,
+      "word": "mal",
+      "partOfSpeech": "adv",
+      "translationRu": "per (nelle misure e moltiplicazioni)",
+      "exampleDe": "Das Kinderbett ist 60 mal 120 Zentimeter gross.",
+      "exampleRu": "Il lettino misura 60 per 120 centimetri."
+    },
+    {
+      "id": "l04-handy",
+      "section": "D",
+      "article": "das",
+      "word": "Handy",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "cellulare, telefonino",
+      "exampleDe": "Meine Handynummer ist 076 666 77 00.",
+      "exampleRu": "Il mio numero di cellulare è 076 666 77 00."
+    },
+    {
+      "id": "l04-buero",
+      "section": "D",
+      "article": "das",
+      "word": "Büro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "ufficio",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "I cani non sono ammessi in ufficio."
+    },
+    {
+      "id": "l04-inserat",
+      "section": "D",
+      "article": "das",
+      "word": "Inserat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "annuncio",
+      "exampleDe": "Hallo Maria, in der Zeitung sind heute Inserate.",
+      "exampleRu": "Ciao Maria, oggi sul giornale ci sono annunci."
+    },
+    {
+      "id": "l04-nett",
+      "section": "D",
+      "article": null,
+      "word": "nett",
+      "partOfSpeech": "adj",
+      "translationRu": "gentile, simpatico",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine Wohnung.",
+      "exampleRu": "Coppia simpatica con bambino cerca appartamento."
+    },
+    {
+      "id": "l04-ehepaar",
+      "section": "D",
+      "article": "das",
+      "word": "Ehepaar",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "coppia sposata",
+      "exampleDe": "Nettes Ehepaar mit Kind sucht eine 3-4-Zimmer-Wohnung.",
+      "exampleRu": "Coppia sposata con bambino cerca appartamento di 3–4 locali."
+    },
+    {
+      "id": "l04-suchen",
+      "section": "D",
+      "article": null,
+      "word": "suchen",
+      "partOfSpeech": "verb",
+      "translationRu": "cercare",
+      "exampleDe": "Sie suchen ein Zimmer.",
+      "exampleRu": "Cercano una stanza."
+    },
+    {
+      "id": "l04-garten",
+      "section": "D",
+      "article": "der",
+      "word": "Garten",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "giardino",
+      "exampleDe": "Ehepaar mit Kind sucht eine Wohnung mit Garten.",
+      "exampleRu": "Coppia con bambino cerca appartamento con giardino."
+    },
+    {
+      "id": "l04-vermieten",
+      "section": "D",
+      "article": null,
+      "word": "vermieten",
+      "partOfSpeech": "verb",
+      "translationRu": "affittare (dare in affitto)",
+      "exampleDe": "Vermiete Appartement, 36 m².",
+      "exampleRu": "Affitto monolocale, 36 m²."
+    },
+    {
+      "id": "l04-appartement",
+      "section": "D",
+      "article": "das",
+      "word": "Appartement",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "monolocale, appartamento",
+      "exampleDe": "Das Appartement kostet 1'600 Franken im Monat.",
+      "exampleRu": "Il monolocale costa 1'600 franchi al mese."
+    },
+    {
+      "id": "l04-raum",
+      "section": "D",
+      "article": "der",
+      "word": "Raum",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "locale, spazio, stanza",
+      "exampleDe": "Der Wohnraum ist gross, 36 m².",
+      "exampleRu": "Il soggiorno è grande, 36 m²."
+    },
+    {
+      "id": "l04-stock",
+      "section": "D",
+      "article": "der",
+      "word": "Stock",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "piano",
+      "exampleDe": "3-Zimmer-Wohnung, 3. Stock.",
+      "exampleRu": "Appartamento di 3 locali, 3° piano."
+    },
+    {
+      "id": "l04-circa",
+      "section": "D",
+      "article": null,
+      "word": "circa",
+      "wordNote": "ca.",
+      "partOfSpeech": "adv",
+      "translationRu": "circa, all'incirca",
+      "exampleDe": "3-Zimmer-Wohnung, ca. 60 m².",
+      "exampleRu": "Appartamento di 3 locali, circa 60 m²."
+    },
+    {
+      "id": "l04-privat",
+      "section": "D",
+      "article": null,
+      "word": "privat",
+      "partOfSpeech": "adj",
+      "translationRu": "privato",
+      "exampleDe": "3-Zimmer-Wohnung, von privat.",
+      "exampleRu": "Appartamento di 3 locali, da privato."
+    },
+    {
+      "id": "l04-ab",
+      "section": "D",
+      "article": null,
+      "word": "ab",
+      "partOfSpeech": "prep",
+      "translationRu": "da, a partire da",
+      "exampleDe": "Ich suche ab sofort eine 2-Zimmer-Wohnung.",
+      "exampleRu": "Cerco da subito un appartamento di 2 locali."
+    },
+    {
+      "id": "l04-sofort",
+      "section": "D",
+      "article": null,
+      "word": "sofort",
+      "partOfSpeech": "adv",
+      "translationRu": "subito, immediatamente",
+      "exampleDe": "Ich suche ab sofort eine Wohnung in Uster.",
+      "exampleRu": "Cerco da subito un appartamento a Uster."
+    },
+    {
+      "id": "l04-maximal",
+      "section": "D",
+      "article": null,
+      "word": "maximal",
+      "wordNote": "max.",
+      "partOfSpeech": "adv",
+      "translationRu": "al massimo",
+      "exampleDe": "2-Zimmer-Wohnung mit Balkon bis maximal 1'300 Franken.",
+      "exampleRu": "Appartamento di 2 locali con balcone fino a massimo 1'300 franchi."
+    },
+    {
+      "id": "l04-anruf",
+      "section": "D",
+      "article": "der",
+      "word": "Anruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "telefonata, chiamata",
+      "exampleDe": "Ich freue mich auf Ihren Anruf.",
+      "exampleRu": "Attendo la Sua chiamata."
+    },
+    {
+      "id": "l04-moebliert",
+      "section": "D",
+      "article": null,
+      "word": "möbliert",
+      "wordNote": "möbl.",
+      "partOfSpeech": "adj",
+      "translationRu": "arredato",
+      "exampleDe": "Das Zimmer ist möbliert.",
+      "exampleRu": "La stanza è arredata."
+    },
+    {
+      "id": "l04-tv",
+      "section": "D",
+      "article": "der",
+      "word": "TV",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "televisore, TV",
+      "exampleDe": "Schöne möblierte 1-Zi.-Wohnung mit Balkon und TV.",
+      "exampleRu": "Bell'appartamento arredato di 1 locale con balcone e TV."
+    },
+    {
+      "id": "l04-garage",
+      "section": "D",
+      "article": "die",
+      "word": "Garage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "garage",
+      "exampleDe": "Sie möchten eine Wohnung mit Garage.",
+      "exampleRu": "Desidera un appartamento con garage."
+    },
+    {
+      "id": "l04-quadratmeter",
+      "section": "D",
+      "article": "der",
+      "word": "Quadratmeter",
+      "wordNote": "- (m² / qm)",
+      "partOfSpeech": "noun",
+      "translationRu": "metro quadrato",
+      "exampleDe": "Das Zimmer ist 21 m² gross.",
+      "exampleRu": "La stanza misura 21 m²."
+    },
+    {
+      "id": "l04-miete",
+      "section": "D",
+      "article": "die",
+      "word": "Miete",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "affitto",
+      "exampleDe": "Sie möchten nur 1'000 bis 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Vuole pagare solo da 1'000 a 1'300 franchi di affitto."
+    },
+    {
+      "id": "l04-bezahlen",
+      "section": "D",
+      "article": null,
+      "word": "bezahlen",
+      "partOfSpeech": "verb",
+      "translationRu": "pagare",
+      "exampleDe": "Ich möchte maximal 1'300 Franken Miete bezahlen.",
+      "exampleRu": "Vorrei pagare al massimo 1'300 franchi di affitto."
+    },
+    {
+      "id": "l04-nebenkosten",
+      "section": "D",
+      "article": "die (Pl.)",
+      "word": "Nebenkosten",
+      "wordNote": "NK (solo pl.)",
+      "partOfSpeech": "noun",
+      "translationRu": "spese accessorie",
+      "exampleDe": "Die Wohnung kostet Fr. 1'600.– inkl. Nebenkosten.",
+      "exampleRu": "L'appartamento costa Fr. 1'600.– spese accessorie incluse."
+    },
+    {
+      "id": "l04-inklusive",
+      "section": "D",
+      "article": null,
+      "word": "inklusive",
+      "wordNote": "inkl.",
+      "partOfSpeech": "prep",
+      "translationRu": "incluso, compreso",
+      "exampleDe": "Fr. 1'200.– inklusive Nebenkosten.",
+      "exampleRu": "Fr. 1'200.– spese accessorie incluse."
+    },
+    {
+      "id": "l04-kaution",
+      "section": "D",
+      "article": "die",
+      "word": "Kaution",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "cauzione, deposito",
+      "exampleDe": "3 Monatsmieten Kaution.",
+      "exampleRu": "Cauzione di 3 mensilità di affitto."
+    },
+    {
+      "id": "l04-mietvertrag",
+      "section": "D",
+      "article": "der",
+      "word": "Mietvertrag",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "contratto d'affitto",
+      "exampleDe": "Im Mietvertrag stehen die Miete und die Nebenkosten.",
+      "exampleRu": "Nel contratto d'affitto sono indicati l'affitto e le spese accessorie."
+    },
+    {
+      "id": "l04-strom",
+      "section": "D",
+      "article": "der",
+      "word": "Strom",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "elettricità, corrente",
+      "exampleDe": "Ben zahlt Fr. 12.– im Monat für Strom.",
+      "exampleRu": "Ben paga Fr. 12.– al mese per l'elettricità."
+    },
+    {
+      "id": "l04-heizung",
+      "section": "D",
+      "article": "die",
+      "word": "Heizung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "riscaldamento",
+      "exampleDe": "Die Heizung im Wohnzimmer hat ein Problem.",
+      "exampleRu": "Il riscaldamento in soggiorno ha un problema."
+    },
+    {
+      "id": "l04-lastschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Lastschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "addebito sul conto",
+      "exampleDe": "Lastschrift Miete Februar: Fr. 1'200.–.",
+      "exampleRu": "Addebito affitto febbraio: Fr. 1'200.–."
+    },
+    {
+      "id": "l04-gutschrift",
+      "section": "D",
+      "article": "die",
+      "word": "Gutschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "accredito sul conto",
+      "exampleDe": "Gutschrift Lohn: Fr. 4'500.–.",
+      "exampleRu": "Accredito stipendio: Fr. 4'500.–."
+    },
+    {
+      "id": "l04-lohn",
+      "section": "D",
+      "article": "der",
+      "word": "Lohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "stipendio, salario",
+      "exampleDe": "Der Lohn kommt Ende Monat als Gutschrift.",
+      "exampleRu": "Lo stipendio arriva a fine mese come accredito."
+    },
+    {
+      "id": "l04-bargeldbezug",
+      "section": "D",
+      "article": "der",
+      "word": "Bargeldbezug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "prelievo di contanti",
+      "exampleDe": "Bargeldbezug vom 31.01.: Fr. 200.–.",
+      "exampleRu": "Prelievo di contanti del 31.01: Fr. 200.–."
+    },
+    {
+      "id": "l04-verkaufen",
+      "section": "E",
+      "article": null,
+      "word": "verkaufen",
+      "partOfSpeech": "verb",
+      "translationRu": "vendere",
+      "exampleDe": "Sie verkaufen doch einen Schreibtisch, richtig?",
+      "exampleRu": "Lei vende una scrivania, giusto?"
+    },
+    {
+      "id": "l04-etwas",
+      "section": "E",
+      "article": null,
+      "word": "etwas",
+      "partOfSpeech": "pron",
+      "translationRu": "qualcosa",
+      "exampleDe": "Wer verkauft etwas?",
+      "exampleRu": "Chi vende qualcosa?"
+    },
+    {
+      "id": "l04-computer",
+      "section": "E",
+      "article": "der",
+      "word": "Computer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "computer",
+      "exampleDe": "Sie verkauft einen Computertisch.",
+      "exampleRu": "Vende una scrivania per computer."
+    },
+    {
+      "id": "l04-schreibtisch",
+      "section": "E",
+      "article": "der",
+      "word": "Schreibtisch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "scrivania",
+      "exampleDe": "Er verkauft einen Schreibtisch.",
+      "exampleRu": "Vende una scrivania."
+    },
+    {
+      "id": "l04-heute",
+      "section": "E",
+      "article": null,
+      "word": "heute",
+      "partOfSpeech": "adv",
+      "translationRu": "oggi",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "È a casa oggi?"
+    },
+    {
+      "id": "l04-welche",
+      "section": "E",
+      "article": null,
+      "word": "welche",
+      "wordNote": "welcher / welche / welches",
+      "partOfSpeech": "pron",
+      "translationRu": "quale, quali",
+      "exampleDe": "Welche Farbe hat der Tisch?",
+      "exampleRu": "Di che colore è il tavolo?"
+    },
+    {
+      "id": "l04-also",
+      "section": "E",
+      "article": null,
+      "word": "also",
+      "partOfSpeech": "adv",
+      "translationRu": "dunque, allora, quindi",
+      "exampleDe": "Also, der Tisch ist dunkelbraun.",
+      "exampleRu": "Dunque, il tavolo è marrone scuro."
+    },
+    {
+      "id": "l04-ungefaehr",
+      "section": "E",
+      "article": null,
+      "word": "ungefähr",
+      "partOfSpeech": "adv",
+      "translationRu": "circa, all'incirca",
+      "exampleDe": "Der Tisch ist ungefähr 80 Zentimeter breit.",
+      "exampleRu": "Il tavolo è largo circa 80 centimetri."
+    },
+    {
+      "id": "l04-meter",
+      "section": "E",
+      "article": "der",
+      "word": "Meter",
+      "wordNote": "- (m)",
+      "partOfSpeech": "noun",
+      "translationRu": "metro",
+      "exampleDe": "Ungefähr zwei Meter lang.",
+      "exampleRu": "Lungo circa due metri."
+    },
+    {
+      "id": "l04-lang",
+      "section": "E",
+      "article": null,
+      "word": "lang",
+      "partOfSpeech": "adj",
+      "translationRu": "lungo",
+      "exampleDe": "Der Tisch ist zwei Meter lang.",
+      "exampleRu": "Il tavolo è lungo due metri."
+    },
+    {
+      "id": "l04-genau",
+      "section": "E",
+      "article": null,
+      "word": "genau",
+      "partOfSpeech": "adv",
+      "translationRu": "esattamente, preciso",
+      "exampleDe": "Wie lang ist er denn genau?",
+      "exampleRu": "Quanto è lungo esattamente?"
+    },
+    {
+      "id": "l04-hoch",
+      "section": "E",
+      "article": null,
+      "word": "hoch",
+      "wordNote": "H / h (Höhe)",
+      "partOfSpeech": "adj",
+      "translationRu": "alto",
+      "exampleDe": "Der Kühlschrank ist 85 Zentimeter hoch.",
+      "exampleRu": "Il frigorifero è alto 85 centimetri."
+    },
+    {
+      "id": "l04-tief",
+      "section": "E",
+      "article": null,
+      "word": "tief",
+      "wordNote": "T / t (Tiefe)",
+      "partOfSpeech": "adj",
+      "translationRu": "profondo",
+      "exampleDe": "Der Schreibtisch ist 80 Zentimeter tief.",
+      "exampleRu": "La scrivania è profonda 80 centimetri."
+    },
+    {
+      "id": "l04-morgen",
+      "section": "E",
+      "article": null,
+      "word": "morgen",
+      "partOfSpeech": "adv",
+      "translationRu": "domani",
+      "exampleDe": "Sind Sie morgen zu Hause?",
+      "exampleRu": "È a casa domani?"
+    },
+    {
+      "id": "l04-anschauen",
+      "section": "E",
+      "article": null,
+      "word": "anschauen",
+      "partOfSpeech": "verb",
+      "translationRu": "guardare, vedere",
+      "exampleDe": "Ich möchte den Tisch gern anschauen.",
+      "exampleRu": "Vorrei vedere il tavolo."
+    },
+    {
+      "id": "l04-erlaubt",
+      "section": "E",
+      "article": null,
+      "word": "erlaubt",
+      "partOfSpeech": "adj",
+      "translationRu": "permesso, consentito",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "I cani non sono ammessi in ufficio."
+    },
+    {
+      "id": "l04-verboten",
+      "section": "E",
+      "article": null,
+      "word": "verboten",
+      "partOfSpeech": "adj",
+      "translationRu": "vietato, proibito",
+      "exampleDe": "Essen und Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "È vietato mangiare e fumare alla scrivania."
+    },
+    {
+      "id": "l04-tausend",
+      "section": "D",
+      "article": null,
+      "word": "tausend",
+      "partOfSpeech": "phrase",
+      "translationRu": "mille (1'000)",
+      "exampleDe": "Die Wohnung kostet tausend Franken.",
+      "exampleRu": "L'appartamento costa mille franchi."
+    },
+    {
+      "id": "l04-million",
+      "section": "D",
+      "article": "die",
+      "word": "Million",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "milione (1'000'000)",
+      "exampleDe": "Das Haus kostet eine Million Franken.",
+      "exampleRu": "La casa costa un milione di franchi."
+    },
+    {
+      "id": "l04-leise",
+      "section": "E",
+      "article": null,
+      "word": "leise",
+      "partOfSpeech": "adj",
+      "translationRu": "piano, a bassa voce",
+      "exampleDe": "Sprechen Sie bitte leise im Büro.",
+      "exampleRu": "Per favore, parli a bassa voce in ufficio."
+    },
+    {
+      "id": "l04-rauchen",
+      "section": "E",
+      "article": null,
+      "word": "rauchen",
+      "partOfSpeech": "verb",
+      "translationRu": "fumare",
+      "exampleDe": "Rauchen am Schreibtisch ist verboten.",
+      "exampleRu": "È vietato fumare alla scrivania."
+    },
+    {
+      "id": "l04-hund",
+      "section": "E",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "cane",
+      "exampleDe": "Hunde sind im Büro nicht erlaubt.",
+      "exampleRu": "I cani non sono ammessi in ufficio."
+    },
+    {
+      "id": "l04-telefonieren",
+      "section": "E",
+      "article": null,
+      "word": "telefonieren",
+      "partOfSpeech": "verb",
+      "translationRu": "telefonare",
+      "exampleDe": "Bitte telefonieren Sie nicht privat.",
+      "exampleRu": "Per favore, non faccia telefonate private."
+    },
+    {
+      "id": "l04-einbaukueche",
+      "section": "D",
+      "article": "die",
+      "word": "Einbauküche",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "cucina componibile",
+      "exampleDe": "Die Wohnung hat eine Einbauküche.",
+      "exampleRu": "L'appartamento ha una cucina componibile."
+    },
+    {
+      "id": "l04-tiefgarage",
+      "section": "D",
+      "article": "die",
+      "word": "Tiefgarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "autorimessa sotterranea",
+      "exampleDe": "3-Zi.-Wohnung mit Balkon und Tiefgarage.",
+      "exampleRu": "Appartamento di 3 locali con balcone e autorimessa sotterranea."
+    },
+    {
+      "id": "l04-zu-hause",
+      "section": "E",
+      "article": null,
+      "word": "zu Hause",
+      "partOfSpeech": "phrase",
+      "translationRu": "a casa",
+      "exampleDe": "Sind Sie heute zu Hause?",
+      "exampleRu": "È a casa oggi?"
+    }
+  ]
+}

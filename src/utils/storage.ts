@@ -100,7 +100,10 @@ function sanitizeLessonProgress(raw: unknown): LessonProgress {
 function sanitizeSettings(raw: unknown): AppSettings {
   if (!raw || typeof raw !== 'object') return { ...DEFAULT_SETTINGS };
   const r = raw as Record<string, unknown>;
-  const uiLang: UiLang = r.uiLang === 'uk' || r.uiLang === 'es' || r.uiLang === 'en' ? r.uiLang : 'ru';
+  const uiLang: UiLang =
+    r.uiLang === 'uk' || r.uiLang === 'es' || r.uiLang === 'en' || r.uiLang === 'it'
+      ? r.uiLang
+      : 'ru';
   const dailyNewLimit =
     typeof r.dailyNewLimit === 'number' && r.dailyNewLimit >= 5 && r.dailyNewLimit <= 100
       ? Math.round(r.dailyNewLimit)
@@ -317,10 +320,12 @@ export function computeStreak(
     uiLang === 'en'
       ? ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su']
       : uiLang === 'es'
-      ? ['Lu', 'Ma', 'Mi', 'Ju', 'Vi', 'Sá', 'Do']
-      : uiLang === 'uk'
-        ? ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд']
-        : ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
+        ? ['Lu', 'Ma', 'Mi', 'Ju', 'Vi', 'Sá', 'Do']
+        : uiLang === 'it'
+          ? ['Lu', 'Ma', 'Me', 'Gi', 'Ve', 'Sa', 'Do']
+          : uiLang === 'uk'
+            ? ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд']
+            : ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Вс'];
   const weekDays = labels.map((label, idx) => {
     const key = formatLocalDateKey(new Date(y, m, d + mondayDelta + idx));
     return {
