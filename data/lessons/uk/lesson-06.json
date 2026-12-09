@@ -1,0 +1,4078 @@
+{
+  "id": 6,
+  "insights": [
+    {
+      "id": "ins-06-1a",
+      "variant": "rule",
+      "badge": "Погода і температура",
+      "title": "Як описувати погоду та називати температуру",
+      "body": "У німецькому реченні завжди потрібен підмет. Тому погоду описують через безособове `es` (*Es regnet* — іде дощ, *Es ist warm* — тепло) або називають явище напряму (*Die Sonne scheint* — світить сонце).\n\n## Зміни та заперечення у прогнозі\n• **Заперечення** — *Es regnet nicht* (дощ не йде) · *Es ist nicht windig* (не вітряно)\n• **Прогноз** — *Es fällt Regen* (випадає дощ) · *Es bleibt trocken* (залишається сухо) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad*",
+      "table": {
+        "caption": "Погода і температура в мовленні",
+        "headers": [
+          "Німецькою",
+          "Переклад"
+        ],
+        "rows": [
+          [
+            "**Wie ist das Wetter?**",
+            "Яка погода?"
+          ],
+          [
+            "**Die Sonne scheint.** / **Es ist sonnig.**",
+            "Світить сонце. / Сонячно."
+          ],
+          [
+            "**Es regnet.** / **Es schneit.**",
+            "Іде дощ. / Іде сніг."
+          ],
+          [
+            "**Es ist bewölkt / windig.**",
+            "Хмарно / вітряно."
+          ],
+          [
+            "**Es ist warm / heiss / kalt / angenehm.**",
+            "Тепло / спекотно / холодно / приємно."
+          ],
+          [
+            "**Es sind 25 Grad.** / **Es ist minus ein Grad.**",
+            "25 градусів. / Мінус один градус (*zwei Grad unter Null*)."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Чому Es ist з одиницею, а Es sind з іншими числами",
+        "text": "У німецькій температура узгоджується в числі з кількістю градусів: з одиницею потрібне дієслово в однині — `Es ist ein Grad` / `Es ist minus ein Grad`, а з усіма іншими числами (разом із нулем) — у множині `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. Саме слово `Grad` після цифр закінчення не змінює."
+      },
+      "swissNote": {
+        "title": "Регіони прогнозу погоди у Швейцарії",
+        "text": "У швейцарських зведеннях погоди часто звучать регіони `Deutschschweiz` (німецькомовна Швейцарія), `Ostschweiz` (східна), `Westschweiz` (західна), `Südschweiz` (південна), `Wallis` (Вале) та `Engadin` (Енгадін)."
+      },
+      "examples": [
+        {
+          "de": "Wie ist das Wetter in Locarno? — Die Sonne scheint und es sind 25 Grad.",
+          "ru": "Яка погода в Локарно? — Світить сонце, 25 градусів."
+        },
+        {
+          "de": "Vor allem in der Ostschweiz fällt am Vormittag Regen.",
+          "ru": "Передусім у Східній Швейцарії до обіду йде дощ."
+        },
+        {
+          "de": "Am Nachmittag bleibt es trocken und die Temperaturen steigen auf 16 Grad.",
+          "ru": "Після обіду залишиться сухо, і температура підніметься до 16 градусів."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-1b",
+      "variant": "rule",
+      "badge": "Пори року й сторони світу",
+      "title": "Пори року, сторони світу й прийменники im, am, um, in",
+      "body": "Усі чотири пори року (*die Jahreszeiten*) і чотири сторони світу (*die Himmelsrichtungen*) у німецькій — чоловічого роду (`der`). На питання «коли?» або «де?» прийменник `in` зливається з артиклем чоловічого роду `dem` у коротку форму `im`.\n\n## Чотири пори року й сторони світу\n• **Пори року** — `der Frühling` → `im Frühling` (навесні) · `der Sommer` → `im Sommer` (влітку) · `der Herbst` → `im Herbst` (восени) · `der Winter` → `im Winter` (взимку)\n• **Сторони світу** — `der Norden` → `im Norden` (на півночі) · `der Osten` → `im Osten` (на сході) · `der Süden` → `im Süden` (на півдні) · `der Westen` → `im Westen` (на заході)\n• **Складені напрямки** — `im Südwesten` (на південному заході) · `im Nordosten` (на північному сході)",
+      "table": {
+        "caption": "Прийменники часу й місця поруч",
+        "headers": [
+          "Прийменник",
+          "Із чим вживається та приклади"
+        ],
+        "rows": [
+          [
+            "**im**",
+            "пори року й сторони світу:\n*im Frühling, im Sommer, im Osten, im Südwesten*"
+          ],
+          [
+            "**am**",
+            "дні тижня й частини дня:\n*am Montag, am Vormittag, am Abend*"
+          ],
+          [
+            "**um**",
+            "точний час:\n*um drei Uhr, um kurz vor sieben*"
+          ],
+          [
+            "**in**",
+            "міста, країни й ніч:\n*in Genf, in Italien, in der Schweiz, in der Nacht*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Чому in der Nacht і in der Schweiz, а не im",
+        "text": "Слова `die Nacht` (ніч) і `die Schweiz` (Швейцарія) — жіночого роду, тому з `in` вони дають `in der Nacht` і `in der Schweiz`. Міста й більшість країн вживаються без артикля: `in Bern`, `in Italien`."
+      },
+      "examples": [
+        {
+          "de": "Basel liegt im Norden, Genf im Südwesten und Chur im Osten.",
+          "ru": "Базель розташований на півночі, Женева — на південному заході, а Кур — на сході."
+        },
+        {
+          "de": "Im Sommer ist es heiss und es sind circa 30 Grad. Im Winter schneit es oft.",
+          "ru": "Влітку спекотно, близько 30 градусів. Взимку часто йде сніг."
+        },
+        {
+          "de": "Am Montag arbeiten wir um drei Uhr und in der Nacht schneit es.",
+          "ru": "У понеділок ми працюємо о третій годині, а вночі йде сніг."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-1c",
+      "variant": "rule",
+      "badge": "Улюблена погода",
+      "title": "Як сказати, яка погода подобається: finden і mögen",
+      "body": "Щоб обговорити улюблену погоду (*das Lieblingswetter*), найчастіше використовують дієслово `mögen` (любити, подобатися — з іменником: *Ich mag Wind*) або оцінку через `finden` (*Ich finde warme Tage gut* — мені подобаються теплі дні).\n\n## Чому змінюється порядок слів із mag\n• **Звичайний порядок** — `Ich mag Sonne.` (Я люблю сонце.) — підмет на 1-му місці, дієслово на 2-му\n• **Акцент на явищі** — `Regen mag ich gar nicht.` (Дощ я зовсім не люблю.) — слово `Regen` винесене на 1-ше місце заради змістового наголосу, дієслово `mag` залишається на 2-му, а `ich` переходить на 3-тє",
+      "table": {
+        "caption": "Форми дієслова mögen і живі оцінки",
+        "headers": [
+          "Фраза",
+          "Переклад і зміст"
+        ],
+        "rows": [
+          [
+            "**Ich mag** Wind / Schnee.",
+            "Я люблю вітер / сніг."
+          ],
+          [
+            "**Du magst** warme Tage.",
+            "Ти любиш теплі дні."
+          ],
+          [
+            "**Er / Sie mag** Regen gar nicht.",
+            "Він / вона зовсім не любить дощ."
+          ],
+          [
+            "**Ich finde** warme Tage gut / toll.",
+            "Мені подобаються теплі дні."
+          ],
+          [
+            "Sonne **ist** schön / angenehm / super.",
+            "Сонце — це гарно / приємно / супер."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Як підсилити або пом'якшити оцінку",
+        "text": "Зв'язка `gar nicht` («зовсім не») робить відмову категоричною (*Wind mag ich gar nicht* — вітер я зовсім не люблю), а `nicht so` («не так уже й») пом'якшує оцінку (*Das Wetter ist nicht so schön* — погода не дуже гарна)."
+      },
+      "examples": [
+        {
+          "de": "Was ist dein Lieblingswetter? — Ich mag Sonne, aber Regen mag ich gar nicht.",
+          "ru": "Яка твоя улюблена погода? — Я люблю сонце, а дощ зовсім не люблю."
+        },
+        {
+          "de": "Ich mag Wind. Dann gehe ich spazieren. Das ist schön.",
+          "ru": "Я люблю вітер. Тоді я йду гуляти. Це чудово."
+        },
+        {
+          "de": "Ich finde warme Tage gut, aber im Winter mag ich auch Schnee.",
+          "ru": "Мені подобаються теплі дні, але взимку я люблю й сніг."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2a",
+      "variant": "rule",
+      "badge": "Граматика · Akkusativ",
+      "title": "Akkusativ: чому змінюється лише чоловічий рід",
+      "body": "**Akkusativ** — знахідний відмінок для прямого додатка (відповідає на питання *Wen? / Was?* — кого? що?). Він показує, на який предмет спрямована дія, на відміну від **Nominativ** (*Wer? / Was?* — хто сам виконує дію).\n\n## Коли потрібен Akkusativ\n• **Після дієслів дії** — `haben` (мати), `möchten` (хотіти), `nehmen` (брати), `kaufen` (купувати), `essen` (їсти), `trinken` (пити), `brauchen` (потребувати), `suchen` (шукати), `finden` (знаходити), `vergessen` (забувати), `kennen` (знати), `verkaufen` (продавати)\n• **Змінюється лише чоловічий рід (der)** — до артикля й присвійного слова додається `-en`: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **Інші форми без змін** — середній (`das`), жіночий (`die`) і множина (`Plural`) повністю збігаються з Nominativ",
+      "table": {
+        "caption": "Nominativ і Akkusativ в одній таблиці",
+        "headers": [
+          "Рід",
+          "Nominativ (хто? що?)",
+          "Akkusativ (кого? що?)"
+        ],
+        "rows": [
+          [
+            "**der**\n*чоловічий*",
+            "**der** Apfelsaft\n**ein / kein / mein** Apfelsaft",
+            "**den** Apfelsaft\n**einen / keinen / meinen** Apfelsaft"
+          ],
+          [
+            "**das**\n*середній*",
+            "**das** Brötchen\n**ein / kein / mein** Brötchen",
+            "**das** Brötchen\n**ein / kein / mein** Brötchen"
+          ],
+          [
+            "**die**\n*жіночий*",
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst",
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst"
+          ],
+          [
+            "**Plural**\n*мн.*",
+            "**die** Salate\n**— / keine / meine** Salate",
+            "**die** Salate\n**— / keine / meine** Salate"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Після sein завжди Nominativ",
+        "text": "Дієслово `sein` (*ist / sind*) не передає дію на предмет, тому після нього завжди стоїть Nominativ: *Wo ist denn **der** Käse?* (Де ж сир?), але *Hast du **den** Käse?* (У тебе є сир?)."
+      },
+      "examples": [
+        {
+          "de": "Sag mal, Sofia: Hast du den Käse? — Moment, wo ist denn der Käse?",
+          "ru": "Скажи, Софіє, у тебе є сир? — Хвилинку, а де ж сир?"
+        },
+        {
+          "de": "Ich verkaufe meinen Schrank und meine Schreibtischlampe.",
+          "ru": "Я продаю свою шафу й свою настільну лампу."
+        },
+        {
+          "de": "Kennst du den Bruder von Kim? — Nein, ich kenne nur die Schwester.",
+          "ru": "Ти знаєш брата Кім? — Ні, я знаю лише сестру."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2b",
+      "variant": "rule",
+      "badge": "Порядок слів і фонетика",
+      "title": "Контраст у мовленні: коли Akkusativ стоїть на 1-му місці",
+      "body": "У живому діалозі предмет в `Akkusativ` часто виносять на самий початок фрази, щоб протиставити його іншому через `aber`. При цьому артикль чоловічого роду все одно залишається `den` або `deinen`, бо підмет (`ich`) стоїть після дієслова.\n\n## Як працює контраст і наголос (Satzakzent)\n• **Позиція 1** — предмет, про який запитали (*Den Zucker…*, *Deine Lampe…*)\n• **Позиція 2** — дієслово (*habe*, *brauche*, *hat*), одразу за ним підмет (*ich*, *Mira*)\n• **Фразовий наголос (Satzakzent)** — у відповіді голосом виділяють обидва протиставлені слова: *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*",
+      "cards": [
+        {
+          "title": "Протиставлення з haben",
+          "badge": "Satzakzent",
+          "lines": [
+            "Nina, hast du den **Zucker**? — Nein, **den Zucker** habe ich nicht, aber das **Salz**.\nНіно, у тебе є цукор? — Ні, цукру в мене немає, але є сіль.",
+            "Hast du das **Brot**? — Nein, **das Brot** habe ich nicht, aber die **Brötchen**.\nУ тебе є хліб? — Ні, хліба в мене немає, але є булочки."
+          ]
+        },
+        {
+          "title": "Оголошення й вибір із mein / dein",
+          "badge": "Akkusativ на 1-му місці",
+          "lines": [
+            "**Deine Lampe** brauche ich nicht. Aber ich kaufe **deinen Schrank**.\nТвоя лампа мені не потрібна. Але я куплю твою шафу.",
+            "Wo ist der Kaffee? — **Den Kaffee** hat Mira.\nДе кава? — Кава в Міри (`Mira` — підмет, `den Kaffee` — Akkusativ)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Не плутай перше місце з Nominativ",
+        "text": "В українській порядок слів вільний, але в німецькій відмінок показує саме артикль. У фразі *Den Apfelsaft habe ich nicht* слово `Apfelsaft` стоїть першим, проте підмет тут `ich`, тому потрібен `den`, а не `der`."
+      },
+      "examples": [
+        {
+          "de": "Oh, tut mir leid, den Apfelsaft habe ich nicht, aber die Milch.",
+          "ru": "Ой, вибач, яблучного соку в мене немає, але є молоко."
+        },
+        {
+          "de": "Hast du die Eier? — Nein, die Eier habe ich nicht, aber das Mehl.",
+          "ru": "У тебе є яйця? — Ні, яєць у мене немає, але є борошно."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2c",
+      "variant": "swiss",
+      "badge": "У Швейцарії · Кіоск",
+      "title": "Замовлення в кіоску, складні слова й швейцарське меню",
+      "body": "У кіоску чи кафе на виніс (*Take-away*) замовляють через `Ich möchte …` (Мені, будь ласка…) або `Ich nehme …` (Я візьму…), тому назва страви одразу стоїть в `Akkusativ`. Якщо слово складається з двох коренів (**Kompositum** — складний іменник), його рід і артикль завжди визначає **остання частина**.",
+      "cards": [
+        {
+          "title": "Що замовляють у кіоску",
+          "badge": "Akkusativ",
+          "lines": [
+            "Ich möchte **einen** Hamburger und **ein** Mineralwasser.\nЯ хочу гамбургер (`der Hamburger`) і мінеральну воду (`das Mineralwasser`).",
+            "Ich möchte **eine** Bratwurst mit Brot und **eine** Portion Pommes frites mit Ketchup.\nЯ хочу смажену ковбаску з хлібом і порцію картоплі фрі з кетчупом.",
+            "Ich nehme **ein** Käsesandwich und **einen** Salat mit Ei und Speck.\nЯ візьму сендвіч із сиром і салат із яйцем та беконом."
+          ]
+        },
+        {
+          "title": "Складні слова (Komposita)",
+          "badge": "Рід за останнім словом",
+          "lines": [
+            "die Kartoffel + **der** Salat → **der** Kartoffelsalat\nкартопляний салат (чоловічий рід, як `der Salat`)",
+            "die Orange + n + **der** Saft → **der** Orangensaft\nапельсиновий сік (сполучна `-n-`, рід як у `der Saft`)",
+            "die Tomate + n + **der** Salat → **der** Tomatensalat\nсалат із помідорів (сполучна `-n-`, чоловічий рід)",
+            "die Früchte + **das** Brot → **das** Früchtebrot\nфруктовий хліб (середній рід, як `das Brot`)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Швейцарське меню кіоску і пікніка",
+        "text": "• **das Wienerli, -** — віденська сосиска (*1 Paar Wienerli mit Kartoffelsalat*).\n• **die Glace, -** — морозиво (*Zimt-Glace* — морозиво з корицею).\n• **das Cola, -s** — у Швейцарії середнього роду (*Ich möchte ein Cola*).\n• **Rivella** — класичний швейцарський газований напій на молочній сироватці.\n• **die Früchte** (Pl.) — стандартне слово для фруктів у Швейцарії.\n• **das Muulörgeli, -** — швейцарська назва губної гармошки."
+      },
+      "examples": [
+        {
+          "de": "Ich möchte keinen Hamburger. Ich glaube, ich trinke nur einen Apfelsaft.",
+          "ru": "Я не хочу гамбургер. Гадаю, вип'ю лише яблучний сік."
+        },
+        {
+          "de": "Was möchtest du essen? — Ich möchte ein Paar Wienerli und ein Cola.",
+          "ru": "Що ти хочеш з'їсти? — Я хочу пару віденських сосисок і колу."
+        },
+        {
+          "de": "Marie möchte Glace, aber Mama hat keine Glace.",
+          "ru": "Марі хоче морозива, але в мами немає морозива."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-3a",
+      "variant": "rule",
+      "badge": "Відповіді · Ja, Nein, Doch",
+      "title": "Коли відповідати Doch замість Ja",
+      "body": "На питання без питального слова (**Ja-/Nein-Frage** — питання, яке починається одразу з дієслова) у німецькій є три відповіді: `Ja`, `Nein` і `Doch`. Третє слово потрібне, щоб прибрати двозначність у заперечних питаннях: `Nein` завжди підтверджує відсутність, а `Doch` завжди спростовує заперечення в питанні.\n\n## Як вибрати слово для відповіді\n• **Питання без заперечення** — згода: `Ja`, відмова: `Nein`\n• **Питання з nicht або kein, і ти заперечуєш (+)** — лише `Doch` («Та ні ж, насправді є / люблю»)\n• **Питання з nicht або kein, і ти підтверджуєш заперечення (−)** — `Nein` («Ні, справді немає»)",
+      "table": {
+        "caption": "Схема відповідей Ja, Nein і Doch",
+        "headers": [
+          "Питання",
+          "Ствердно (+)",
+          "Заперечно (−)"
+        ],
+        "rows": [
+          [
+            "**Möchtest du ein Wienerli?**\n*без заперечення*",
+            "**Ja**, gern.\n*Так, із задоволенням.*",
+            "**Nein**, danke.\n*Ні, дякую.*"
+          ],
+          [
+            "**Haben wir den Käse nicht dabei?**\n*є nicht*",
+            "**Doch!** Hier ist er.\n*Є! Ось він.*",
+            "**Nein**, leider nicht.\n*Ні, на жаль.*"
+          ],
+          [
+            "**Hast du keinen Hunger mehr?**\n*є keinen*",
+            "**Doch.** Ich möchte Käse.\n*Хочу. Я хочу сир.*",
+            "**Nein**, ich habe keinen Hunger.\n*Ні, їсти не хочеться.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Пастка з Nein на заперечне питання",
+        "text": "В українській на питання «У тебе немає собаки?» іноді відповідають «Так, немає». У німецькій так не можна: якщо собаки немає, відповідь завжди `Nein` (*Hast du keinen Hund? — Nein.*). Слово `Doch` вживають лише тоді, коли ти спростовуєш заперечення (*Doch, ich habe einen Hund*)."
+      },
+      "examples": [
+        {
+          "de": "Sag mal, ist der Kuchen nicht gut? — Doch, er ist sehr gut.",
+          "ru": "Скажи, пиріг несмачний? — Ні, він дуже смачний."
+        },
+        {
+          "de": "Spielst du nicht gern Fussball? — Doch. Aber ich habe keine Zeit.",
+          "ru": "Ти не любиш грати у футбол? — Люблю. Але в мене немає часу."
+        },
+        {
+          "de": "Kommt Elisabeth nicht? — Nein, sie hat keine Zeit.",
+          "ru": "Елізабет не прийде? — Ні, у неї немає часу."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-3b",
+      "variant": "rule",
+      "badge": "Дієслово · nehmen",
+      "title": "Дієслово nehmen і ввічливий вибір із lieber",
+      "body": "Дієслово `nehmen` (брати, вибирати їжу чи напої) належить до сильних дієслів зі зміною кореневого голосного (**Vokalwechsel**). У формах `du` і `er/es/sie` голосний `e` змінюється на короткий `i`, тому німа `h` зникає, а літера `m` подвоюється.",
+      "table": {
+        "caption": "Дієвідмінювання nehmen",
+        "headers": [
+          "Особа",
+          "Форма nehmen"
+        ],
+        "rows": [
+          [
+            "ich *я*",
+            "nehm**e**"
+          ],
+          [
+            "du *ти*",
+            "**nimmst**"
+          ],
+          [
+            "er / es / sie *він / воно / вона*",
+            "**nimmt**"
+          ],
+          [
+            "wir *ми*",
+            "nehm**en**"
+          ],
+          [
+            "ihr *ви (друзі)*",
+            "nehm**t**"
+          ],
+          [
+            "sie / Sie *вони / Ви*",
+            "nehm**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Ввічлива заміна: lieber і Warum nicht?",
+        "text": "• **lieber** (краще, охочіше) допомагає ввічливо назвати інший варіант: *Aber ich möchte lieber Käse* (Але я краще хочу сир) · *Marie möchte lieber eine Bratwurst* (Марі краще візьме ковбаску). Сполучник `Aber` займає нульову позицію, тому порядок слів після нього звичайний.\n• **Warum nicht?** (Чому ні?) — природне питання, коли співрозмовник відмовляється від пропозиції."
+      },
+      "examples": [
+        {
+          "de": "He, Luca! Nimmst du keine Wurst? — Nein, ich habe keinen Hunger.",
+          "ru": "Гей, Луко! Ти не береш ковбаску? — Ні, я не хочу їсти."
+        },
+        {
+          "de": "Nehmen Sie Milch und Zucker in den Kaffee? — Nein, danke.",
+          "ru": "Ви берете молоко й цукор до кави? — Ні, дякую."
+        },
+        {
+          "de": "Amélie nimmt den Hamburger. Nimmst du auch einen, Emmanuel?",
+          "ru": "Амелі бере гамбургер. Ти теж візьмеш, Еммануелю?"
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4a",
+      "variant": "rule",
+      "badge": "Хобі й уподобання",
+      "title": "Вільний час, gern і слова з Lieblings-",
+      "body": "Щоб сказати, що тобі подобається чимось займатися, достатньо додати прислівник `gern` (охоче, із задоволенням) після дієслова: *Ich schwimme gern* (Я люблю плавати). А щоб назвати найулюбленішу річ, до іменника додають першу частину `Lieblings-` — рід при цьому залишається від другого слова.",
+      "cards": [
+        {
+          "title": "Розмова про вільний час",
+          "badge": "Freizeit",
+          "lines": [
+            "**Was sind deine / Ihre Hobbys?** — Meine Hobbys sind Kochen und Lesen.\nЯкі в тебе / у Вас хобі? — Мої хобі — готування й читання.",
+            "**Was machst du / machen Sie gern in der Freizeit?** — Ich tanze gern. Das macht Spass.\nЧим ти любиш / Ви любите займатися у вільний час? — Я люблю танцювати. Це приносить задоволення.",
+            "**Ich finde Krimis gut / toll / super / interessant.**\nЯ вважаю детективи гарними / класними / цікавими."
+          ]
+        },
+        {
+          "title": "Слова з префіксом Lieblings-",
+          "badge": "mein vs meine",
+          "lines": [
+            "**mein** Lieblingsfilm / **mein** Lieblingsbuch / **mein** Lieblingsspiel / **mein** Lieblingsessen\nмій улюблений фільм (`der`) / книга (`das`) / гра (`das`) / їжа (`das`)",
+            "**meine** Lieblingsmusik / **meine** Lieblingsfarbe\nмоя улюблена музика (`die`) / колір (`die`)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Velo fahren, grillieren і дозвілля у Швейцарії",
+        "text": "• У Швейцарії велосипед називають **das Velo, -s** (*Ich fahre gern Velo*).\n• Смажити на грилі по-швейцарськи — **grillieren** (*Im Sommer grilliere ich gern*).\n• За швейцарською культурною статистикою у вільний час найчастіше співають (`Singen`, 18 %), малюють (`Zeichnen, Malen`, 16 %), фотографують і грають на інструментах (по 15 %)."
+      },
+      "examples": [
+        {
+          "de": "Ich spiele gern Fussball und ich schwimme viel.",
+          "ru": "Я люблю грати у футбол і багато плаваю."
+        },
+        {
+          "de": "Mein Lieblingsbuch ist «Die Säulen der Erde», meine Lieblingsmusik ist Rock.",
+          "ru": "Моя улюблена книга — «Стовпи Землі», а моя улюблена музика — рок."
+        },
+        {
+          "de": "Im Sommer fahre ich gern Velo und grilliere.",
+          "ru": "Влітку я люблю кататися на велосипеді й смажити на грилі."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4b",
+      "variant": "rule",
+      "badge": "Граматика · Vokalwechsel",
+      "title": "Зміна голосного e → ie та e → i: lesen, treffen, nehmen",
+      "body": "У частини сильних дієслів у теперішньому часі (*Präsens*) змінюється кореневий голосний — **Vokalwechsel**. Головне правило: зміна відбувається **лише у формах du та er/es/sie**, а в `ich`, `wir`, `ihr` і `sie/Sie` основа залишається початковою.\n\n## Які ще дієслова змінюють e\n• **e → ie** — `lesen` (`liest` — читати), `sehen` (`siehst, sieht` — бачити), `fernsehen` (`siehst fern, sieht fern` — дивитися ТВ)\n• **e → i** — `treffen` (`triffst, trifft` — зустрічати), `nehmen` (`nimmst, nimmt` — брати), `essen` (`isst` — їсти), `sprechen` (`sprichst, spricht` — говорити), `vergessen` (`vergisst` — забувати)",
+      "table": {
+        "caption": "Дієвідмінювання lesen, treffen і nehmen",
+        "headers": [
+          "Особа",
+          "lesen\n*e → ie*",
+          "treffen\n*e → i*",
+          "nehmen\n*e → i*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "lese",
+            "treffe",
+            "nehme"
+          ],
+          [
+            "**du**",
+            "**liest**",
+            "**triffst**",
+            "**nimmst**"
+          ],
+          [
+            "**er / es / sie**",
+            "**liest**",
+            "**trifft**",
+            "**nimmt**"
+          ],
+          [
+            "wir",
+            "lesen",
+            "treffen",
+            "nehmen"
+          ],
+          [
+            "ihr",
+            "lest",
+            "trefft",
+            "nehmt"
+          ],
+          [
+            "sie / Sie",
+            "lesen",
+            "treffen",
+            "nehmen"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Чому du liest без зайвої -s-",
+        "text": "Основа `les-` уже закінчується на `s`, тому у формі `du` додається лише `-t`: `du liest` (збігається з `er/sie liest`). Так само поводяться `essen` (`du isst`) і `vergessen` (`du vergisst`)."
+      },
+      "examples": [
+        {
+          "de": "Liest du viel, Halil? — Ja, sehr viel. Vor allem Krimis.",
+          "ru": "Ти багато читаєш, Халілю? — Так, дуже багато. Передусім детективи."
+        },
+        {
+          "de": "Und du, Chiara: Triffst du gern deine Freunde?",
+          "ru": "А ти, К'яро: ти любиш зустрічатися зі своїми друзями?"
+        },
+        {
+          "de": "Gut, Jaime und Halil, ihr lest also gern. Trefft ihr auch gern Freunde?",
+          "ru": "Добре, Хайме й Халілю, отже ви любите читати. А з друзями ви теж любите зустрічатися?"
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4c",
+      "variant": "rule",
+      "badge": "Граматика · Vokalwechsel",
+      "title": "Зміна a → ä (fahren, schlafen) і порядок слів про хобі",
+      "body": "Друга велика група сильних дієслів змінює у формах `du` і `er/es/sie` голосну `a` на `ä`: `fahren` (їхати), `schlafen` (спати), `anfangen` (`fängt an`), `fallen` (`es fällt Regen`) і `gefallen` (`es gefällt mir`).",
+      "table": {
+        "caption": "Дієвідмінювання дієслів із переходом a → ä",
+        "headers": [
+          "Особа",
+          "fahren\n*їхати*",
+          "schlafen\n*спати*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "fahre",
+            "schlafe"
+          ],
+          [
+            "**du**",
+            "**fährst**",
+            "**schläfst**"
+          ],
+          [
+            "**er / es / sie**",
+            "**fährt**",
+            "**schläft**"
+          ],
+          [
+            "wir",
+            "fahren",
+            "schlafen"
+          ],
+          [
+            "ihr",
+            "fahrt",
+            "schlaft"
+          ],
+          [
+            "sie / Sie",
+            "fahren",
+            "schlafen"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Порядок слів з In meiner Freizeit",
+          "badge": "Дієслово 2-ге",
+          "lines": [
+            "Звичайний порядок: *Ich **treffe** in meiner Freizeit gern Freunde.*\nЯ у вільний час люблю зустрічатися з друзями.",
+            "Початок із часу: *In meiner Freizeit **treffe** ich gern Freunde.*\nУся фраза `In meiner Freizeit` займає 1-ше місце, дієслово залишається 2-м, а `ich` переходить на 3-тє."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Форма ihr ніколи не змінює голосний",
+        "text": "Коли звертаєшся до компанії друзів на `ihr`, кореневий голосний завжди залишається звичайним: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
+      },
+      "examples": [
+        {
+          "de": "Du fährst gern Velo? — Ja, und Pauline fährt auch gern Velo.",
+          "ru": "Ти любиш кататися на велосипеді? — Так, і Пауліна теж любить кататися на велосипеді."
+        },
+        {
+          "de": "Chiara? Bist du noch da? Schläfst du?",
+          "ru": "К'яро? Ти ще тут? Ти спиш?"
+        },
+        {
+          "de": "In meiner Freizeit treffe ich gern meine Freunde oder ich gehe spazieren.",
+          "ru": "У вільний час я люблю зустрічатися з друзями або ходити гуляти."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5a",
+      "variant": "rule",
+      "badge": "Дієслова · finden і gefallen",
+      "title": "Два значення finden і як працює gefallen",
+      "body": "У розмові про хобі й речі постійно трапляються дієслова `finden` і `gefallen`. У `finden` два різні значення, а в `gefallen` змінюється підмет — важливо не плутати їхні відмінки.\n\n## Два значення дієслова finden\n• **Вважати, оцінювати** — `finden + Akkusativ + оцінка`: *Chiara findet Hunde super.* (К'яра вважає собак суперськими.) · *Wie findest du das Wetter heute?* (Як тобі сьогоднішня погода?) · *Ich finde Freunde wichtig.* (Для мене важливі друзі.)\n• **Знаходити предмет** — `finden + Akkusativ`: *Said findet das Deutschbuch nicht.* (Саїд не може знайти підручник німецької.) · *Entschuldigung, wo finde ich Milch?* (Вибачте, де мені знайти молоко?)\n\n## Як будується фраза з gefallen (подобатися)\n• **Підмет — сам предмет** — тому дієслово узгоджується з річчю, а не з людиною: один предмет → `gefällt`, кілька → `gefallen`\n• **Кому подобається** — ставлять у давальному відмінку (*Dativ*): `mir` (мені), `dir` (тобі), `Ihnen` (Вам)",
+      "table": {
+        "caption": "Порівняння finden і gefallen",
+        "headers": [
+          "Конструкція",
+          "Приклад і переклад"
+        ],
+        "rows": [
+          [
+            "**finden** (оцінка)\n*+ Akkusativ*",
+            "Ich finde **den Sommer** schön.\n*Мені подобається літо (я вважаю його гарним).*"
+          ],
+          [
+            "**finden** (пошук)\n*+ Akkusativ*",
+            "Tim findet **den Käse**.\n*Тім знаходить сир.*"
+          ],
+          [
+            "**gefällt** (одн.)\n*Nominativ + Dativ*",
+            "**Das Foto** gefällt mir sehr.\n*Це фото мені дуже подобається.*"
+          ],
+          [
+            "**gefallen** (мн.)\n*Nominativ + Dativ*",
+            "Gefallen dir **Wolken** nicht?\n*Тобі не подобаються хмари?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "der Norden проти den Sommer",
+        "text": "Порівняй два способи сказати «мені подобається»: після `finden` предмет стоїть в Akkusativ (*Ich finde **den** Sommer schön*), а з `gefallen` сам предмет — підмет у Nominativ (*Mir gefällt **der** Norden* / *Der Herbst gefällt mir*)."
+      },
+      "examples": [
+        {
+          "de": "Hey, das ist total schön! Das Foto gefällt mir sehr.",
+          "ru": "Ого, це неймовірно гарно! Це фото мені дуже подобається."
+        },
+        {
+          "de": "Ich finde Wolken schön und ich fotografiere gern.",
+          "ru": "Мені подобаються хмари, і я люблю фотографувати."
+        },
+        {
+          "de": "Mir gefällt das Hobby von Karim. Ich spiele auch gern.",
+          "ru": "Мені подобається хобі Каріма. Я теж люблю грати."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5b",
+      "variant": "rule",
+      "badge": "Реакції й фонетика",
+      "title": "Живі реакції в діалозі та вимова слів на -en",
+      "body": "Короткі розмовні зв'язки допомагають природно почати питання, підтримати діалог, відреагувати на дрібну невдачу або ввічливо відмовитися.",
+      "table": {
+        "caption": "Короткі реакції в діалозі",
+        "headers": [
+          "Фраза",
+          "Коли говорити"
+        ],
+        "rows": [
+          [
+            "**Sag mal, …**",
+            "«Скажи-но…» — м'яко почати питання"
+          ],
+          [
+            "**Schau mal!**",
+            "«Поглянь!» — звернути увагу на щось"
+          ],
+          [
+            "**Ja klar, …**",
+            "«Так, звісно…» — впевнена згода"
+          ],
+          [
+            "**Also gut.**",
+            "«Ну гаразд / добре» — поступитися після вмовлянь"
+          ],
+          [
+            "**Oh, wie dumm!**",
+            "«Ох, яка прикрість!» — реакція на дрібну невдачу"
+          ],
+          [
+            "**Kein Problem.**",
+            "«Без проблем» — заспокоїти співрозмовника"
+          ],
+          [
+            "**Leider nicht.**",
+            "«На жаль, ні» — ввічлива відмова"
+          ],
+          [
+            "**immer dabei**",
+            "«завжди із собою» (*Das Spiel habe ich immer dabei.*)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Вимова слів на -en (Phonetik)",
+        "text": "Ненаголошене закінчення `-en` у німецькій вимовляють дуже коротко, майже ковтаючи голосний `e`. Наголос тримається на корені (**Wol**ken, **Wol**kenfotos, **ma**chen, **kei**nen, **spie**len, **kom**men), на відокремлюваному префіксі `an-` (**an**fangen), після ненаголошеного `ge-` (ge**fal**len) або на суфіксі `-ie-` (fotogra**fie**ren)."
+      },
+      "examples": [
+        {
+          "de": "Schau mal! Das hier ist mein Lieblingsfoto. — Stimmt, das gefällt mir sehr!",
+          "ru": "Поглянь! Ось це моє улюблене фото. — Справді, воно мені дуже подобається!"
+        },
+        {
+          "de": "Oh, wie dumm! Wir haben kein Mehl mehr. — Kein Problem, ich gehe schnell einkaufen.",
+          "ru": "Ох, яка прикрість! У нас більше немає борошна. — Без проблем, я швидко сходжу в магазин."
+        },
+        {
+          "de": "Sag mal, sammelst du etwas? — Ja klar, ich sammle Wolkenfotos.",
+          "ru": "Скажи, ти щось колекціонуєш? — Так, звісно, я збираю фотографії хмар."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5c",
+      "variant": "swiss",
+      "badge": "У Швейцарії · SBB",
+      "title": "Поїздки поїздом: розклад і квитки SBB",
+      "body": "У Швейцарії розклад і квитки на поїзд найчастіше дивляться на сайті або в застосунку **SBB CFF FFS** (*Online-Fahrplan*). Знання полів форми допомагає швидко оформити поїздку без помилок.",
+      "table": {
+        "caption": "Основні поля форми SBB",
+        "headers": [
+          "Поле або фраза",
+          "Значення"
+        ],
+        "rows": [
+          [
+            "**Einfache Fahrt**",
+            "Поїздка в один бік"
+          ],
+          [
+            "**Hin- und Rückfahrt**",
+            "Поїздка туди й назад (`Hinfahrt` — туди, `Rückfahrt` — назад)"
+          ],
+          [
+            "**1. Klasse / 2. Klasse**",
+            "Клас вагона"
+          ],
+          [
+            "**Ermässigung: keine / Halbtax**",
+            "Знижка: без знижки / з абонементом Halbtax"
+          ],
+          [
+            "**Eingabe obligatorisch**",
+            "Обов'язкове поле для заповнення"
+          ],
+          [
+            "**Preis CHF / Total CHF**",
+            "Ціна / разом у швейцарських франках"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Де купують Zug-Billette",
+        "text": "У мовленні стануть у пригоді чотири вислови: `am Bahnhof` (на вокзалі), `am Billett-Automaten` (у квитковому автоматі), `im Internet` (в інтернеті), `mit dem Smartphone` (у смартфоні)."
+      },
+      "swissNote": {
+        "title": "SBB, Halbtax і правило для велосипеда",
+        "text": "• **SBB CFF FFS** — Швейцарські федеральні залізниці (трьома мовами країни).\n• **das Billett, -e** — квиток; **das Halbtax** — абонемент зі знижкою 50 % на громадський транспорт.\n• **das Velobillett** — квиток для звичайного велосипеда в поїзді. Складаний велосипед у чохлі (*zusammengeklappt und in einer Tasche*) можна везти безкоштовно як ручну поклажу (*kostenlos als Handgepäck*)."
+      },
+      "examples": [
+        {
+          "de": "Monir wohnt in Lausanne und fährt am Wochenende mit dem Zug nach Basel.",
+          "ru": "Монір живе в Лозанні й на вихідних їде поїздом до Базеля."
+        },
+        {
+          "de": "Er hat ein Halbtax-Abo und kauft seine Zug-Billette im Internet.",
+          "ru": "У нього є абонемент Halbtax, і він купує квитки на поїзд в інтернеті."
+        },
+        {
+          "de": "Zusammengeklappt und in einer Tasche können Sie das Velo kostenlos als Handgepäck mitnehmen.",
+          "ru": "У складеному вигляді та в чохлі Ви можете везти велосипед безкоштовно як ручну поклажу."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5d",
+      "variant": "swiss",
+      "badge": "У Швейцарії · Робота",
+      "title": "Робочий графік змін: як читати Arbeitsplan у Spitex",
+      "body": "У службах догляду та на змінній роботі завдання на день розписані в таблиці **Arbeitsplan** (робочий план): час, прізвище клієнта і позначки потрібних дій.",
+      "cards": [
+        {
+          "title": "Зміна та оформлення графіка",
+          "badge": "Arbeitsplan",
+          "lines": [
+            "**Frühdienst** — ранкова робоча зміна · **Pause** — перерва",
+            "**Klient / Klientin** — клієнт / клієнтка · **Unterschrift** — підпис"
+          ]
+        },
+        {
+          "title": "Завдання з догляду",
+          "badge": "Aufgaben",
+          "lines": [
+            "**beim Aufstehen helfen** (допомогти встати) · **duschen und Zähne putzen** (прийняти душ і почистити зуби)",
+            "**Frühstück / Mittagessen machen** (приготувати сніданок / обід) · **beim Essen helfen** (допомогти з їжею)",
+            "**vorlesen / zusammen spielen** (почитати вголос / погратися разом)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Що таке Spitex і як пишуть час у графіку",
+        "text": "• **Spitex** — швейцарська служба медичного й побутового догляду вдома (скорочення від *spitalexterne Hilfe und Pflege*).\n• У швейцарських розкладах і графіках години та хвилини часто розділяють крапкою: `06.15–11.15 Uhr`."
+      },
+      "examples": [
+        {
+          "de": "Justyna arbeitet bei Spitex Pfäffikon. Sie hat Frühdienst von 06.15 bis 11.15 Uhr.",
+          "ru": "Юстина працює у Spitex Пфеффікон. У неї ранкова зміна з 06:15 до 11:15."
+        },
+        {
+          "de": "Von 09.30 bis 10.00 Uhr hat sie Pause.",
+          "ru": "З 09:30 до 10:00 у неї перерва."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-6a",
+      "variant": "tip",
+      "badge": "Підсумок · Чек-лист",
+      "title": "П’ять частих помилок перед перевіркою",
+      "body": "Коротка перевірка п’яти місць, де найчастіше втрачають точність.",
+      "table": {
+        "caption": "Часта помилка і правильний варіант",
+        "headers": [
+          "Як не треба",
+          "Як правильно"
+        ],
+        "rows": [
+          [
+            "Ich möchte ein Salat / eine Cola",
+            "**einen Salat** (`der → den / einen`), **ein Cola** (`das` у CH)\n*В Akkusativ змінюється лише чоловічий рід*"
+          ],
+          [
+            "In Sommer / Ich finde im Sommer schön",
+            "**Im Sommer** (коли?) · **Ich finde den Sommer schön** (Akkusativ) · **Mir gefällt der Norden** (Nominativ)"
+          ],
+          [
+            "Gefällt dir das Wetter nicht? — Ja!",
+            "**Doch!** (заперечую негативне запитання) / **Nein.** (підтверджую заперечення)"
+          ],
+          [
+            "ihr liest / ihr fahrt → *fährt*?",
+            "**du liest / sie fährt**, але **ihr lest / ihr fahrt / ihr nehmt**\n*Зміна голосної лише в `du` і `er/es/sie`*"
+          ],
+          [
+            "Es ist 25 Grad",
+            "**Es sind 25 Grad** (але **Es ist minus ein Grad**)\n*`finden` = «вважати» і «знаходити»*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Швейцарські маркери уроку",
+        "text": "`das Velo` (`Velo fahren`) · `grillieren` · `die Glace` · `das Wienerli` · `das Cola` · `die Früchte` · `das Muulörgeli` · `das Billett / Velobillett / Halbtax` · `Spitex`."
+      },
+      "examples": [
+        {
+          "de": "Ich finde den Herbst schön. Im Herbst gibt es viele Farben.",
+          "ru": "Мені подобається осінь. Восени багато барв."
+        },
+        {
+          "de": "Gefällt dir das Wetter nicht? — Doch! Im Sommer fahre ich gern Velo und grilliere.",
+          "ru": "Тобі не подобається погода? — Подобається! Влітку я люблю кататися на велосипеді й смажити на грилі."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 головних фраз уроку",
+    "intro": "Опорні фрази за всіма темами уроку.",
+    "items": [
+      {
+        "de": "Wie ist das Wetter heute? — Die Sonne scheint und es sind 22 Grad.",
+        "ru": "Яка сьогодні погода? — Світить сонце і 22 градуси."
+      },
+      {
+        "de": "Im Sommer ist es heiss, im Winter schneit es oft.",
+        "ru": "Влітку спекотно, взимку часто йде сніг."
+      },
+      {
+        "de": "Im Norden ist es windig, im Süden bleibt es sonnig.",
+        "ru": "На півночі вітряно, на півдні залишається сонячно."
+      },
+      {
+        "de": "Hast du den Käse? — Nein, den Käse habe ich nicht.",
+        "ru": "У тебе є сир? — Ні, сиру в мене немає."
+      },
+      {
+        "de": "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
+        "ru": "Я хочу гамбургер, смажену ковбаску й колу."
+      },
+      {
+        "de": "Hast du keinen Hunger mehr? — Doch, aber ich möchte lieber Käse.",
+        "ru": "Ти більше не хочеш їсти? — Хочу, але краще з'їм сир."
+      },
+      {
+        "de": "Nimmst du noch eine Glace? — Ja, gern!",
+        "ru": "Візьмеш ще морозиво? — Так, із задоволенням!"
+      },
+      {
+        "de": "Was machst du gern in der Freizeit? — Ich fahre gern Velo und treffe Freunde.",
+        "ru": "Чим ти любиш займатися у вільний час? — Я люблю кататися на велосипеді й зустрічатися з друзями."
+      },
+      {
+        "de": "Liest du gern Krimis? — Ja, mein Lieblingsbuch ist ein Krimi.",
+        "ru": "Ти любиш читати детективи? — Так, моя улюблена книга — детектив."
+      },
+      {
+        "de": "Wie findest du das Foto? — Super, es gefällt mir sehr!",
+        "ru": "Як тобі це фото? — Супер, воно мені дуже подобається!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Погода, пори року й сторони світу",
+      "subtitle": "Градуси, прогноз погоди, im Sommer / im Norden і улюблена погода",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Akkusativ і замовлення в кіоску",
+      "subtitle": "der → den, контрастний порядок слів, складні слова й швейцарське меню",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Відповідь Doch і дієслово nehmen",
+      "subtitle": "Ja / Nein / Doch на заперечні питання, lieber і дієвідмінювання nehmen",
+      "minutes": 5,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Хобі й дієслова з Vokalwechsel",
+      "subtitle": "Вільний час, Velo fahren, Lieblings- і зміна голосного в lesen / treffen / fahren",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Реакції, поїздки на SBB і Spitex",
+      "subtitle": "finden і gefallen, реакції, вимова -en, квитки SBB і графік Spitex",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Підсумок",
+      "title": "П'ять частих помилок",
+      "subtitle": "Перевірка головних правил перед практикою",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l06-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Погода й градуси",
+      "type": "choice",
+      "promptRu": "У Локарно тепло, 25 градусів. Яка фраза звучить правильно?",
+      "contextDe": "Die Sonne scheint. ___ 25 Grad.",
+      "options": [
+        "Es ist",
+        "Es sind",
+        "Es hat",
+        "Es bleibt"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "З усіма числами, крім одиниці, вживають `Es sind`: **Es sind 25 Grad.** (`Es ist` ставлять лише з `ein Grad` або `minus ein Grad`)."
+    },
+    {
+      "id": "l06-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Погодні фрази",
+      "type": "match",
+      "promptRu": "З'єднай німецьку фразу про погоду з її перекладом:",
+      "pairs": [
+        {
+          "left": "Es schneit.",
+          "right": "Іде сніг."
+        },
+        {
+          "left": "Es ist bewölkt.",
+          "right": "Хмарно."
+        },
+        {
+          "left": "Die Sonne scheint.",
+          "right": "Світить сонце."
+        },
+        {
+          "left": "Es ist windig.",
+          "right": "Вітряно."
+        }
+      ],
+      "explanationRu": "Дієслова `schneien` і `scheinen` описують дію, а прикметники `bewölkt` і `windig` вживаються з `Es ist`."
+    },
+    {
+      "id": "l06-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Пори року й сторони світу",
+      "type": "cloze",
+      "promptRu": "Встав потрібні прийменники для пори року, сторони світу та міста:",
+      "parts": [
+        "",
+        " Winter ist es kalt. Basel liegt ",
+        " Norden und es regnet ",
+        " Bern."
+      ],
+      "bank": [
+        "Im",
+        "im",
+        "in",
+        "am"
+      ],
+      "answers": [
+        "Im",
+        "im",
+        "in"
+      ],
+      "translationRu": "Взимку холодно. Базель розташований на півночі, а в Берні йде дощ.",
+      "explanationRu": "Пори року й сторони світу завжди вживаються з `im` (`Im Winter`, `im Norden`), а міста — з `in` (`in Bern`)."
+    },
+    {
+      "id": "l06-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Улюблена погода",
+      "type": "builder",
+      "promptRu": "Збери фразу про те, що ти зовсім не любиш дощ (почни зі слова Regen):",
+      "translationRu": "Дощ я зовсім не люблю.",
+      "correctTokens": [
+        "Regen",
+        "mag",
+        "ich",
+        "gar",
+        "nicht"
+      ],
+      "distractors": [
+        "finde",
+        "kein"
+      ],
+      "explanationRu": "Слово `Regen` винесене на 1-ше місце заради акценту, дієслово **mag** стоїть на 2-му місці, за ним `ich` і підсилення `gar nicht`."
+    },
+    {
+      "id": "l06-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Akkusativ",
+      "type": "choice",
+      "promptRu": "Вибери правильний артикль в Akkusativ для чоловічого роду (der Käse):",
+      "contextDe": "Sag mal, Sofia: Hast du ___ Käse?",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Після `haben` потрібен Akkusativ. У чоловічому роді `der` змінюється на **den**: **Hast du den Käse?**"
+    },
+    {
+      "id": "l06-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Контраст і порядок слів",
+      "type": "cloze",
+      "promptRu": "Заповни діалог про продукти в Akkusativ:",
+      "parts": [
+        "Hast du ",
+        " Apfelsaft? — Tut mir leid, ",
+        " Apfelsaft habe ich nicht, aber ",
+        " Milch."
+      ],
+      "bank": [
+        "den",
+        "den",
+        "die",
+        "der"
+      ],
+      "answers": [
+        "den",
+        "den",
+        "die"
+      ],
+      "translationRu": "У тебе є яблучний сік? — Вибач, яблучного соку в мене немає, але є молоко.",
+      "explanationRu": "`der Apfelsaft` в Akkusativ → **den Apfelsaft** (навіть коли стоїть на 1-му місці); жіночий рід `die Milch` не змінюється."
+    },
+    {
+      "id": "l06-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Замовлення в кіоску CH",
+      "type": "dialogue",
+      "situationRu": "Ти замовляєш їжу й напій у швейцарському кіоску",
+      "speakerName": "Продавець у кіоску",
+      "speakerLineDe": "Grüezi! Was möchten Sie bitte?",
+      "speakerLineRu": "Вітаю! Що Ви бажаєте?",
+      "options": [
+        "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
+        "Ich möchte ein Hamburger, eine Bratwurst und einen Cola.",
+        "Ich möchte der Hamburger, die Bratwurst und das Cola.",
+        "Ich möchte keinen Hamburger, sondern ein Bratwurst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Hamburger` → **einen Hamburger**, `die Bratwurst` → **eine Bratwurst**, а швейцарське `das Cola` середнього роду → **ein Cola**."
+    },
+    {
+      "id": "l06-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Складні слова й швейцарська їжа",
+      "type": "match",
+      "promptRu": "З'єднай слово з його точним значенням:",
+      "pairs": [
+        {
+          "left": "die Glace",
+          "right": "морозиво"
+        },
+        {
+          "left": "das Wienerli",
+          "right": "віденська сосиска"
+        },
+        {
+          "left": "der Kartoffelsalat",
+          "right": "картопляний салат"
+        },
+        {
+          "left": "das Muulörgeli",
+          "right": "губна гармоніка"
+        }
+      ],
+      "explanationRu": "`die Glace`, `das Wienerli` і `das Muulörgeli` — швейцарські слова; у `der Kartoffelsalat` рід визначає останнє слово `der Salat`."
+    },
+    {
+      "id": "l06-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Ja, Nein, Doch",
+      "type": "choice",
+      "promptRu": "Тато запитує із запереченням, але сир у тебе із собою. Як відповісти?",
+      "contextDe": "Haben wir den Käse nicht dabei? — ___, hier ist er!",
+      "options": [
+        "Ja",
+        "Nein",
+        "Doch",
+        "Lieber"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "У питанні є `nicht`. Щоб спростувати заперечення й сказати «Та ні ж, сир є!», потрібна відповідь **Doch**."
+    },
+    {
+      "id": "l06-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Діалог із Doch",
+      "type": "dialogue",
+      "situationRu": "Друг думає, що ти не любиш футбол, але насправді ти його любиш — просто сьогодні немає часу",
+      "speakerName": "Тім",
+      "speakerLineDe": "Warum nicht? Spielst du nicht gern Fussball?",
+      "speakerLineRu": "Чому ні? Ти не любиш грати у футбол?",
+      "options": [
+        "Doch. Aber ich habe keine Zeit.",
+        "Ja. Aber ich habe keine Zeit.",
+        "Nein, ich spiele sehr gern Fussball.",
+        "Doch, ich spiele gar nicht gern Fussball."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Питання заперечне (`nicht gern`). Ствердне заперечення будується лише через **Doch**: **Doch. Aber ich habe keine Zeit.**"
+    },
+    {
+      "id": "l06-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Дієслово nehmen",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми дієслова nehmen для «er/sie» і «du»:",
+      "parts": [
+        "Amélie ",
+        " den Hamburger. ",
+        " du auch einen Hamburger, Emmanuel?"
+      ],
+      "bank": [
+        "nimmt",
+        "Nimmst",
+        "nehmt",
+        "nehme"
+      ],
+      "answers": [
+        "nimmt",
+        "Nimmst"
+      ],
+      "translationRu": "Амелі бере гамбургер. Ти теж візьмеш гамбургер, Еммануелю?",
+      "explanationRu": "У `nehmen` в `du` і `er/es/sie` голосний `e` змінюється на `i`, `h` зникає, а `m` подвоюється: **Amélie nimmt**, **Nimmst du**."
+    },
+    {
+      "id": "l06-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Вибір із lieber",
+      "type": "builder",
+      "promptRu": "Збери фразу про те, що ти краще вибереш сир:",
+      "translationRu": "Але я краще хочу сир.",
+      "correctTokens": [
+        "Aber",
+        "ich",
+        "möchte",
+        "lieber",
+        "Käse"
+      ],
+      "distractors": [
+        "doch",
+        "nehmt"
+      ],
+      "explanationRu": "Сполучник `Aber` займає нульову позицію, `ich` — 1-шу, дієслово **möchte** — 2-гу, далі `lieber Käse`."
+    },
+    {
+      "id": "l06-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Хобі й Lieblings-",
+      "type": "match",
+      "promptRu": "З'єднай слово з префіксом Lieblings- із правильною формою mein / meine:",
+      "pairs": [
+        {
+          "left": "Mein Lieblingsfilm",
+          "right": "ist Skyfall."
+        },
+        {
+          "left": "Meine Lieblingsmusik",
+          "right": "ist Rock."
+        },
+        {
+          "left": "Mein Lieblingsbuch",
+          "right": "ist ein Krimi."
+        },
+        {
+          "left": "Meine Lieblingsfarbe",
+          "right": "ist Blau."
+        }
+      ],
+      "explanationRu": "`der Film` і `das Buch` → **Mein**, а слова жіночого роду `die Musik` і `die Farbe` → **Meine**."
+    },
+    {
+      "id": "l06-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Швейцарське дозвілля",
+      "type": "choice",
+      "promptRu": "Як природно сказати у Швейцарії «Влітку я люблю кататися на велосипеді й смажити на грилі»?",
+      "options": [
+        "Im Sommer fahre ich gern Velo und grilliere.",
+        "Im Sommer fahren ich gern Velo und grilliert.",
+        "Am Sommer fährt ich gern Velo und grillieren.",
+        "Im Sommer fährst ich gern Velo und grilliere."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Пори року вживаються з `im` (`Im Sommer`), для `ich` голосний у `fahren` не змінюється (`fahre`), а швейцарські слова — **Velo** і **grillieren**."
+    },
+    {
+      "id": "l06-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Vokalwechsel у чаті",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми дієслів lesen, fahren і treffen:",
+      "parts": [
+        "",
+        " du viel, Halil? — Ja, sehr viel. Und du, Chiara: ",
+        " du gern Velo und ",
+        " du gern Freunde?"
+      ],
+      "bank": [
+        "Liest",
+        "fährst",
+        "triffst",
+        "lest"
+      ],
+      "answers": [
+        "Liest",
+        "fährst",
+        "triffst"
+      ],
+      "translationRu": "Ти багато читаєш, Халілю? — Так, дуже багато. А ти, К'яро: любиш кататися на велосипеді й зустрічатися з друзями?",
+      "explanationRu": "У формі `du` працюють усі три зміни голосних: `lesen → liest`, `fahren → fährst`, `treffen → triffst`."
+    },
+    {
+      "id": "l06-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Порядок слів про хобі",
+      "type": "builder",
+      "promptRu": "Збери фразу про вільний час (почни з In meiner Freizeit):",
+      "translationRu": "У вільний час я люблю зустрічатися з друзями.",
+      "correctTokens": [
+        "In",
+        "meiner",
+        "Freizeit",
+        "treffe",
+        "ich",
+        "gern",
+        "Freunde"
+      ],
+      "distractors": [
+        "triffst",
+        "trefft"
+      ],
+      "explanationRu": "Обставина `In meiner Freizeit` займає 1-ше місце, дієслово **treffe** (для `ich` без зміни голосного) стоїть на 2-му, далі `ich gern Freunde`."
+    },
+    {
+      "id": "l06-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Два значення finden",
+      "type": "choice",
+      "promptRu": "У якому реченні дієслово finden означає «вважати / оцінювати», а не «знаходити предмет»?",
+      "options": [
+        "Ich finde mein Smartphone nicht.",
+        "Entschuldigung, wo finde ich Milch?",
+        "Chiara findet Hunde super.",
+        "Tim findet den Käse."
+      ],
+      "correctIndex": 2,
+      "explanationRu": "**Chiara findet Hunde super** — це оцінка («К'яра вважає собак суперськими»). В інших трьох фразах ідеться про пошук предмета."
+    },
+    {
+      "id": "l06-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Реакції в діалозі",
+      "type": "dialogue",
+      "situationRu": "Друг помічає, що вдома закінчилося борошно для млинців, але ти швидко сходиш у магазин",
+      "speakerName": "Карім",
+      "speakerLineDe": "Oh, wie dumm! Wir haben kein Mehl mehr.",
+      "speakerLineRu": "Ох, яка прикрість! У нас більше немає борошна.",
+      "options": [
+        "Kein Problem. Ich gehe schnell einkaufen.",
+        "Leider nicht. Das Foto gefällt mir sehr.",
+        "Ja klar, ich sammle Wolkenfotos.",
+        "Schau mal! Es sind minus zwei Grad."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На прикру дрібницю (`Oh, wie dumm!`) спокійно відповідають **Kein Problem** (Без проблем) і пропонують рішення."
+    },
+    {
+      "id": "l06-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · SBB і квитки у Швейцарії",
+      "type": "choice",
+      "promptRu": "У Моніра складаний велосипед у чохлі (zusammengeklappt und in einer Tasche). Чи потрібен йому Velobillett у поїзді SBB?",
+      "options": [
+        "Nein, er kann es kostenlos als Handgepäck mitnehmen.",
+        "Ja, jedes Velo braucht immer zwei Billette.",
+        "Ja, aber nur in der 1. Klasse.",
+        "Nein, Velos sind in Zügen verboten."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "За правилами SBB звичайний велосипед потребує `Velobillett`, а складаний велосипед у чохлі їде **безкоштовно як ручна поклажа** (`kostenlos als Handgepäck`)."
+    },
+    {
+      "id": "l06-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Поїзди SBB і графік Spitex",
+      "type": "match",
+      "promptRu": "З'єднай термін із розкладу SBB і графіка Spitex з його значенням:",
+      "pairs": [
+        {
+          "left": "Hin- und Rückfahrt",
+          "right": "поїздка туди й назад"
+        },
+        {
+          "left": "Halbtax",
+          "right": "абонемент зі знижкою 50 %"
+        },
+        {
+          "left": "Frühdienst",
+          "right": "ранкова робоча зміна"
+        },
+        {
+          "left": "beim Aufstehen helfen",
+          "right": "допомогти встати"
+        }
+      ],
+      "explanationRu": "`Hin- und Rückfahrt` і `Halbtax` трапляються під час купівлі квитків SBB, а `Frühdienst` і `beim Aufstehen helfen` — у графіку роботи Spitex."
+    },
+    {
+      "id": "l06-s6-01",
+      "stepId": "step-6",
+      "topic": "Підсумок · der, den, im",
+      "type": "cloze",
+      "promptRu": "Вибери правильне слово (der, den або im) для пори року й сторони світу:",
+      "parts": [
+        "Ich finde ",
+        " Sommer schön. ",
+        " Sommer ist es warm. Mir gefällt ",
+        " Norden."
+      ],
+      "bank": [
+        "den",
+        "Im",
+        "der",
+        "dem"
+      ],
+      "answers": [
+        "den",
+        "Im",
+        "der"
+      ],
+      "translationRu": "Мені подобається літо. Влітку тепло. Мені подобається північ.",
+      "explanationRu": "Після `finden` потрібен Akkusativ (`den Sommer`), «влітку» — `Im Sommer`, а з `gefallen` підмет стоїть у Nominativ (`der Norden`)."
+    },
+    {
+      "id": "l06-s6-02",
+      "stepId": "step-6",
+      "topic": "Підсумок · Закінчення Akkusativ",
+      "type": "choice",
+      "promptRu": "Вибери фразу без жодної помилки в артиклях Akkusativ:",
+      "options": [
+        "Mama hat keinen Kuchen, aber sie hat einen Salat und eine Bratwurst.",
+        "Mama hat kein Kuchen, aber sie hat einen Salat und eine Bratwurst.",
+        "Mama hat keinen Kuchen, aber sie hat ein Salat und eine Bratwurst.",
+        "Mama hat keine Kuchen, aber sie hat einen Salat und einen Bratwurst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Kuchen` → **keinen Kuchen**, `der Salat` → **einen Salat**, `die Bratwurst` → **eine Bratwurst**."
+    },
+    {
+      "id": "l06-s6-03",
+      "stepId": "step-6",
+      "topic": "Підсумок · Питання на «ти» й відповідь Doch",
+      "type": "dialogue",
+      "situationRu": "Співрозмовниця дивується, невже тобі не подобається сьогоднішня погода, а вона тобі дуже подобається",
+      "speakerName": "Пауліна",
+      "speakerLineDe": "Gefällt dir das Wetter heute nicht?",
+      "speakerLineRu": "Тобі сьогодні не подобається погода?",
+      "options": [
+        "Doch! Es ist warm und die Sonne scheint.",
+        "Ja! Es ist warm und die Sonne scheint.",
+        "Nein! Es ist warm und die Sonne scheint.",
+        "Doch, das Wetter ist leider schlecht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На заперечне питання (`nicht`) ствердне заперечення завжди починається з **Doch**."
+    },
+    {
+      "id": "l06-s6-04",
+      "stepId": "step-6",
+      "topic": "Підсумок · Збір питання про хобі",
+      "type": "builder",
+      "promptRu": "Збери питання на «ти» про вільний час:",
+      "translationRu": "Чим ти займаєшся у вільний час?",
+      "correctTokens": [
+        "Was",
+        "machst",
+        "du",
+        "in",
+        "der",
+        "Freizeit"
+      ],
+      "distractors": [
+        "machen",
+        "den"
+      ],
+      "explanationRu": "У W-питанні на 1-му місці `Was`, на 2-му дієслово **machst**, далі `du` і вислів `in der Freizeit` (`die Freizeit` після `in` тут дає `in der Freizeit`)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-06-a",
+      "badge": "Розділ A · Погода",
+      "title": "Погода, пори року й сторони світу",
+      "subtitle": "Градуси, прогноз, im Sommer / im Norden і улюблена погода",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-06-b",
+      "badge": "Розділ B · Akkusativ",
+      "title": "Akkusativ і замовлення в кіоску",
+      "subtitle": "den / einen / keinen / meinen, складні слова й швейцарське меню",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-06-c",
+      "badge": "Розділ C · Doch",
+      "title": "Відповіді Ja / Nein / Doch і nehmen",
+      "subtitle": "Заперечні питання, вибір із lieber і форми nehmen",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-06-d",
+      "badge": "Розділи D–E · Хобі",
+      "title": "Хобі, Vokalwechsel, реакції та SBB",
+      "subtitle": "lesen, treffen, fahren, Lieblings-, finden, gefallen і квитки",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-06-test",
+      "badge": "Підсумок",
+      "title": "Підсумкове тренування",
+      "subtitle": "Змішане відпрацювання всіх правил, швейцарських слів і орфографії",
+      "stepId": "step-6"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l06-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Погода в містах CH",
+      "type": "choice",
+      "promptRu": "На карті погоди в Санкт-Моріці −1 °C і сніг. Яка фраза підходить?",
+      "options": [
+        "Es ist minus ein Grad und es schneit.",
+        "Es sind minus ein Grad und es regnet.",
+        "Es ist minus ein Grad und die Sonne scheint.",
+        "Es sind eins Grad und es ist heiss."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "З одиницею ставлять `Es ist` (**Es ist minus ein Grad**), а «іде сніг» — **es schneit**."
+    },
+    {
+      "id": "l06-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Температура нижче нуля",
+      "type": "choice",
+      "promptRu": "Як іще німецькою сказати «minus zwei Grad»?",
+      "options": [
+        "zwei Grad unter Null",
+        "zwei Grad über Null",
+        "plus zwei Grad",
+        "bis zu zwei Grad"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Мінусову температуру називають двома способами: `minus zwei Grad` або **zwei Grad unter Null** (два градуси нижче нуля)."
+    },
+    {
+      "id": "l06-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Прогноз погоди",
+      "type": "cloze",
+      "promptRu": "Заповни прогноз погоди словами зі зведення:",
+      "parts": [
+        "Am Vormittag ",
+        " Regen. Am Nachmittag ",
+        " es trocken und die Temperaturen ",
+        " auf 16 Grad."
+      ],
+      "bank": [
+        "fällt",
+        "bleibt",
+        "steigen",
+        "sinken"
+      ],
+      "answers": [
+        "fällt",
+        "bleibt",
+        "steigen"
+      ],
+      "translationRu": "До обіду йде дощ. Після обіду залишиться сухо, і температура підніметься до 16 градусів.",
+      "explanationRu": "Сталі зв'язки прогнозу: `Es fällt Regen` (випадає дощ), `es bleibt trocken` (залишається сухо), `die Temperaturen steigen auf …` (температура піднімається до…)."
+    },
+    {
+      "id": "l06-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Заперечення погоди",
+      "type": "choice",
+      "promptRu": "Вибери правильне заперечення твердження «Es regnet und es ist windig»:",
+      "options": [
+        "Nein, es regnet nicht und es ist nicht windig.",
+        "Nein, es nicht regnet und es nicht ist windig.",
+        "Nein, es regnet kein und es ist kein windig.",
+        "Nein, es ist nicht regnet und es windig nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Із дієсловом (`es regnet nicht`) і прикметником (`es ist nicht windig`) ставлять `nicht` після дієслова."
+    },
+    {
+      "id": "l06-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Карта Швейцарії",
+      "type": "match",
+      "promptRu": "З'єднай швейцарське місто з його розташуванням на карті:",
+      "pairs": [
+        {
+          "left": "Basel",
+          "right": "im Norden"
+        },
+        {
+          "left": "Locarno",
+          "right": "im Süden"
+        },
+        {
+          "left": "Chur",
+          "right": "im Osten"
+        },
+        {
+          "left": "Genf",
+          "right": "im Südwesten"
+        }
+      ],
+      "explanationRu": "Сторони світу завжди вживаються з `im`: Базель на півночі, Локарно на півдні, Кур на сході, Женева на південному заході."
+    },
+    {
+      "id": "l06-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Прийменники часу",
+      "type": "cloze",
+      "promptRu": "Добери правильний прийменник (im, am, um або in) для кожної фрази:",
+      "parts": [
+        "",
+        " Frühling ist es angenehm. ",
+        " Montag arbeiten wir ",
+        " drei Uhr und ",
+        " der Nacht schneit es."
+      ],
+      "bank": [
+        "Im",
+        "Am",
+        "um",
+        "in"
+      ],
+      "answers": [
+        "Im",
+        "Am",
+        "um",
+        "in"
+      ],
+      "translationRu": "Навесні приємно. У понеділок ми працюємо о третій годині, а вночі йде сніг.",
+      "explanationRu": "Пора року → `Im Frühling`, день тижня → `Am Montag`, години → `um drei Uhr`, виняток «вночі» → `in der Nacht`."
+    },
+    {
+      "id": "l06-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Листівка з відпустки",
+      "type": "choice",
+      "promptRu": "Як правильно написати в листівці «Дуже спекотно і 35 градусів. З любов’ю, Доротея»?",
+      "options": [
+        "Es ist sehr heiss und es sind 35 Grad. Liebe Grüsse Dorothea",
+        "Es ist sehr heiss und es ist 35 Grad. Liebe Grüsse, Dorothea",
+        "Es sind sehr heiss und es sind 35 Grad. Liebe Grüsse! Dorothea",
+        "Es ist sehr heiss und es sind 35 Grads. Liebe Grüsse Dorothea"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Із числом 35 стоїть `Es sind`, слово `Grad` не отримує `-s`, а після підпису `Liebe Grüsse` у Швейцарії розділові знаки не ставлять."
+    },
+    {
+      "id": "l06-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Пори року в Давосі",
+      "type": "cloze",
+      "promptRu": "Заповни розповідь про погоду в Іспанії та в Давосі:",
+      "parts": [
+        "Der ",
+        " in der Schweiz ist super. In Spanien ist es oft sehr ",
+        ". Aber hier in Davos finde ich ",
+        " toll!"
+      ],
+      "bank": [
+        "Winter",
+        "heiss",
+        "Schnee",
+        "Regen"
+      ],
+      "answers": [
+        "Winter",
+        "heiss",
+        "Schnee"
+      ],
+      "translationRu": "Зима у Швейцарії супер. В Іспанії часто дуже спекотно. Але тут, у Давосі, мені дуже подобається сніг!",
+      "explanationRu": "За змістом контраст спекотної Іспанії (`heiss`) і зимового Давоса (`Winter`, `Schnee`)."
+    },
+    {
+      "id": "l06-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Діалог про погоду",
+      "type": "dialogue",
+      "situationRu": "Знайомий запитує, яка в тебе улюблена погода",
+      "speakerName": "Лукас",
+      "speakerLineDe": "Was ist dein Lieblingswetter?",
+      "speakerLineRu": "Яка твоя улюблена погода?",
+      "options": [
+        "Ich mag Wind. Dann gehe ich spazieren, das ist angenehm.",
+        "Im Norden ist es leider stark bewölkt.",
+        "Es sind minus zwei Grad und es schneit.",
+        "Am Bodensee sinken die Temperaturen auf 10 Grad."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На питання про улюблену погоду відповідають через `Ich mag …` або `Ich finde … gut`: **Ich mag Wind. Dann gehe ich spazieren.**"
+    },
+    {
+      "id": "l06-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Збір прогнозу",
+      "type": "builder",
+      "promptRu": "Збери фразу з прогнозу погоди про Східну Швейцарію:",
+      "translationRu": "Передусім у Східній Швейцарії йде дощ.",
+      "correctTokens": [
+        "Vor",
+        "allem",
+        "in",
+        "der",
+        "Ostschweiz",
+        "fällt",
+        "Regen"
+      ],
+      "distractors": [
+        "fallen",
+        "im"
+      ],
+      "explanationRu": "`Vor allem in der Ostschweiz` займає 1-ше місце, дієслово **fällt** стоїть на 2-му місці, за ним `Regen`."
+    },
+    {
+      "id": "l06-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Nominativ vs Akkusativ",
+      "type": "choice",
+      "promptRu": "У якій фразі слово «Kuchen» стоїть в Akkusativ?",
+      "options": [
+        "Der Schokoladekuchen ist sehr gut.",
+        "Wo ist der Kuchen?",
+        "Meine Mutter macht den Kuchen.",
+        "Ist das ein Kuchen?"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "У фразі **Meine Mutter macht den Kuchen** мама — підмет (Nominativ), а пиріг — прямий додаток після `machen` (Akkusativ → **den Kuchen**)."
+    },
+    {
+      "id": "l06-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Пікнік: ein / eine / einen",
+      "type": "cloze",
+      "promptRu": "Вибери правильні артиклі в Akkusativ для пікніка:",
+      "parts": [
+        "Ich habe ",
+        " Käsesandwich, ",
+        " Kuchen und ",
+        " Birne für das Picknick."
+      ],
+      "bank": [
+        "ein",
+        "einen",
+        "eine",
+        "einer"
+      ],
+      "answers": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "translationRu": "У мене є сендвіч із сиром, пиріг і груша для пікніка.",
+      "explanationRu": "`das Käsesandwich` → **ein**, `der Kuchen` (чол. р. в Akkusativ) → **einen**, `die Birne` → **eine**."
+    },
+    {
+      "id": "l06-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Покупки: нульовий артикль у мн.",
+      "type": "choice",
+      "promptRu": "У множині неозначеного артикля немає. Яка фраза правильна?",
+      "options": [
+        "Wir brauchen Brötchen, eine Flasche Wasser und Früchte.",
+        "Wir brauchen ein Brötchen, eine Flasche Wasser und eine Früchte.",
+        "Wir brauchen einen Brötchen, ein Flasche Wasser und Früchte.",
+        "Wir brauchen Brötchen, einen Flasche Wasser und kein Früchte."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Brötchen` і `Früchte` у множині вживаються без артикля, а `die Flasche` жіночого роду → **eine Flasche Wasser**."
+    },
+    {
+      "id": "l06-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Заперечення kein в Akkusativ",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми kein / keine / keinen:",
+      "parts": [
+        "Tut mir leid, wir haben ",
+        " Tomaten, ",
+        " Kaffee und ",
+        " Salz mehr."
+      ],
+      "bank": [
+        "keine",
+        "keinen",
+        "kein",
+        "keiner"
+      ],
+      "answers": [
+        "keine",
+        "keinen",
+        "kein"
+      ],
+      "translationRu": "На жаль, у нас більше немає помідорів, кави й солі.",
+      "explanationRu": "Мн. `die Tomaten` → **keine**, чол. р. `der Kaffee` → **keinen**, сер. р. `das Salz` → **kein**."
+    },
+    {
+      "id": "l06-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · mein / dein в Akkusativ",
+      "type": "cloze",
+      "promptRu": "Паула й друг обговорюють купівлю меблів. Встав потрібні форми mein / dein:",
+      "parts": [
+        "Ich verkaufe ",
+        " Schrank und ",
+        " Lampe. — Super, ich kaufe ",
+        " Schrank!"
+      ],
+      "bank": [
+        "meinen",
+        "meine",
+        "deinen",
+        "dein"
+      ],
+      "answers": [
+        "meinen",
+        "meine",
+        "deinen"
+      ],
+      "translationRu": "Я продаю свою шафу й свою лампу. — Супер, я куплю твою шафу!",
+      "explanationRu": "`der Schrank` в Akkusativ отримує закінчення `-en` (**meinen / deinen Schrank**), а жіночий рід `die Lampe` залишається з `-e` (**meine Lampe**)."
+    },
+    {
+      "id": "l06-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Нова квартира Олени",
+      "type": "choice",
+      "promptRu": "Олена пише подрузі про нову квартиру та меблі. Вибери правильний варіант:",
+      "contextDe": "Ich habe schon ___ Tisch, ___ Bett und ___ Sofa, aber noch ___ Fernseher.",
+      "options": [
+        "einen · ein · ein · keinen",
+        "ein · einen · ein · kein",
+        "einen · ein · eine · keine",
+        "ein · ein · ein · keinen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Чоловічий рід `der Tisch` і `der Fernseher` → **einen** і **keinen**; середній рід `das Bett` і `das Sofa` → **ein**."
+    },
+    {
+      "id": "l06-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Складні слова (Komposita)",
+      "type": "match",
+      "promptRu": "Визнач артикль кожного складного слова за його останньою частиною:",
+      "pairs": [
+        {
+          "left": "der Orangensaft",
+          "right": "від der Saft (чоловічий рід)"
+        },
+        {
+          "left": "das Früchtebrot",
+          "right": "від das Brot (середній рід)"
+        },
+        {
+          "left": "die Zimt-Glace",
+          "right": "від die Glace (жіночий рід)"
+        },
+        {
+          "left": "das Schinkensandwich",
+          "right": "від das Sandwich (середній рід)"
+        }
+      ],
+      "explanationRu": "Рід складного слова завжди збігається з родом останньої частини (`Saft`, `Brot`, `Glace`, `Sandwich`)."
+    },
+    {
+      "id": "l06-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Контрастна відповідь",
+      "type": "dialogue",
+      "situationRu": "На кухні Ніна запитує, чи є в тебе цукор, але в тебе є лише сіль",
+      "speakerName": "Ніна",
+      "speakerLineDe": "Hast du den Zucker?",
+      "speakerLineRu": "У тебе є цукор?",
+      "options": [
+        "Nein, den Zucker habe ich nicht, aber das Salz.",
+        "Nein, der Zucker habe ich nicht, aber das Salz.",
+        "Nein, den Zucker ich habe nicht, aber den Salz.",
+        "Ja, den Zucker habe ich nicht, aber das Salz."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Додаток `den Zucker` в Akkusativ стоїть на 1-му місці, дієслово **habe** — на 2-му, далі `ich nicht, aber das Salz`."
+    },
+    {
+      "id": "l06-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Хто що має",
+      "type": "choice",
+      "promptRu": "У кого кава в реченні «Den Kaffee hat Mira»?",
+      "options": [
+        "У Міри (den Kaffee — додаток в Akkusativ, Mira — підмет)",
+        "У кави (стоїть на першому місці)",
+        "У мовця (ich)",
+        "Ні в кого, кава загубилася"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Артикль `den` однозначно показує Akkusativ (об'єкт), тому діє саме **Mira** (підмет у Nominativ)."
+    },
+    {
+      "id": "l06-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Збір замовлення",
+      "type": "builder",
+      "promptRu": "Збери замовлення картоплі фрі з кетчупом:",
+      "translationRu": "Я хочу, будь ласка, порцію картоплі фрі з кетчупом.",
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "bitte",
+        "eine",
+        "Portion",
+        "Pommes",
+        "frites",
+        "mit",
+        "Ketchup"
+      ],
+      "distractors": [
+        "einen",
+        "ein"
+      ],
+      "explanationRu": "`die Portion` жіночого роду → **eine Portion**, після неї `Pommes frites mit Ketchup`."
+    },
+    {
+      "id": "l06-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Ствердне питання",
+      "type": "choice",
+      "promptRu": "Гість запитує, чи не охолола кава, але кава ще тепла. Що відповісти?",
+      "contextDe": "Ist der Kaffee schon kalt? — ___, er ist noch sehr warm.",
+      "options": [
+        "Nein",
+        "Doch",
+        "Ja",
+        "Lieber"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Питання **ствердне** (у ньому немає `nicht` чи `kein`), тому для заперечної відповіді потрібне звичайне **Nein** — `Doch` тут не підходить."
+    },
+    {
+      "id": "l06-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Відповідь Doch на nicht",
+      "type": "choice",
+      "promptRu": "Подруга думає, що пиріг несмачний, але він чудовий. Як заперечити?",
+      "contextDe": "Sag mal, ist der Kuchen nicht gut? — ___, er ist sehr gut!",
+      "options": [
+        "Ja",
+        "Doch",
+        "Nein",
+        "Warum"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "У питанні є `nicht`. Щоб заперечити й сказати «Ні, він дуже смачний!», вживають **Doch**."
+    },
+    {
+      "id": "l06-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Підтвердити заперечення",
+      "type": "choice",
+      "promptRu": "У тебе справді немає собаки. Що відповісти на питання з keinen?",
+      "contextDe": "Wie bitte? Du hast keinen Hund? — ___.",
+      "options": [
+        "Ja",
+        "Doch",
+        "Nein",
+        "Gern"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Коли ти підтверджуєш заперечення («Так, собаки немає»), у німецькій завжди відповідають **Nein**."
+    },
+    {
+      "id": "l06-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Три відповіді поруч",
+      "type": "cloze",
+      "promptRu": "Заповни три мінідіалоги словами Ja, Nein і Doch:",
+      "parts": [
+        "Hast du Zucker? — ",
+        ", hier bitte. · Kommt Elisabeth nicht? — ",
+        ", sie hat keine Zeit. · Hast du keinen Durst? — ",
+        ", ich möchte ein Wasser!"
+      ],
+      "bank": [
+        "Ja",
+        "Nein",
+        "Doch",
+        "Gern"
+      ],
+      "answers": [
+        "Ja",
+        "Nein",
+        "Doch"
+      ],
+      "translationRu": "У тебе є цукор? — Так, ось будь ласка. · Елізабет не прийде? — Ні, у неї немає часу. · Ти не хочеш пити? — Хочу, я хочу води!",
+      "explanationRu": "Ствердне питання + згода → **Ja**; заперечне питання + згода із запереченням → **Nein**; заперечне питання + заперечення → **Doch**."
+    },
+    {
+      "id": "l06-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Пари питання — відповідь",
+      "type": "match",
+      "promptRu": "З'єднай кожне питання з логічною відповіддю:",
+      "pairs": [
+        {
+          "left": "Möchtest du Apfelsaft?",
+          "right": "Nein, danke. Ich habe keinen Durst."
+        },
+        {
+          "left": "Hast du keinen Durst?",
+          "right": "Doch. Ich habe Durst und Hunger."
+        },
+        {
+          "left": "Nimmst du keinen Zucker?",
+          "right": "Doch, ich nehme Zucker, aber keine Milch."
+        },
+        {
+          "left": "Nimmst du den Fisch?",
+          "right": "Nein, ich glaube, ich esse eine Pizza."
+        }
+      ],
+      "explanationRu": "Питання з `keinen` приймають спростування через **Doch**, а ствердні питання — звичайні `Ja` або `Nein`."
+    },
+    {
+      "id": "l06-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Дієслово nehmen (ihr)",
+      "type": "choice",
+      "promptRu": "Офіціант звертається до компанії друзів на «ihr». Вибери правильну форму nehmen:",
+      "contextDe": "Ihr ___ doch noch Apfelkuchen, oder?",
+      "options": [
+        "nimmt",
+        "nimmst",
+        "nehmt",
+        "nehmen"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "В `ihr` кореневий голосний ніколи не змінюється: **ihr nehmt** (не `nimmt`)."
+    },
+    {
+      "id": "l06-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Дієслово nehmen у кафе",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми дієслова nehmen для «Sie», «wir» і «ich»:",
+      "parts": [
+        "",
+        " Sie Milch in den Kaffee? · Was ",
+        " wir: Weissbrot oder Vollkornbrot? · Ich ",
+        " ein Cola."
+      ],
+      "bank": [
+        "Nehmen",
+        "nehmen",
+        "nehme",
+        "nimmt"
+      ],
+      "answers": [
+        "Nehmen",
+        "nehmen",
+        "nehme"
+      ],
+      "translationRu": "Ви берете молоко до кави? · Що ми візьмемо: білий хліб чи цільнозерновий? · Я візьму колу.",
+      "explanationRu": "Із `Sie` і `wir` форма `nehmen`, з `ich` — `nehme` (без зміни голосного)."
+    },
+    {
+      "id": "l06-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Діалог про Філіппа",
+      "type": "dialogue",
+      "situationRu": "Співрозмовниця впевнена, що Філіпп не працює в цьому місті, але насправді він працює тут графіком",
+      "speakerName": "Лена",
+      "speakerLineDe": "Arbeitet er nicht hier?",
+      "speakerLineRu": "Хіба він не працює тут?",
+      "options": [
+        "Doch, er arbeitet hier. Er ist Grafiker.",
+        "Ja, er arbeitet hier. Er ist Grafiker.",
+        "Nein, er arbeitet hier. Er ist Grafiker.",
+        "Doch, er arbeitet nicht hier."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Питання з `nicht`, а факт ствердний → лише **Doch, er arbeitet hier.**"
+    },
+    {
+      "id": "l06-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Питання з keinen",
+      "type": "builder",
+      "promptRu": "Збери заперечне питання другу про ковбаску:",
+      "translationRu": "Ти не береш ковбаску?",
+      "correctTokens": [
+        "Nimmst",
+        "du",
+        "keine",
+        "Wurst"
+      ],
+      "distractors": [
+        "Nehmst",
+        "keinen"
+      ],
+      "explanationRu": "У Ja-/Nein-питанні дієслово **Nimmst** стоїть на 1-му місці, а `die Wurst` жіночого роду → **keine Wurst**."
+    },
+    {
+      "id": "l06-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Заперечне питання з nicht",
+      "type": "choice",
+      "promptRu": "Співрозмовниця відповідає: «Doch, das ist Philipp Gross.» Яке питання було перед цим?",
+      "options": [
+        "Ist das nicht Philipp Gross?",
+        "Ist das Philipp Gross?",
+        "Wer ist Philipp Gross?",
+        "Wo wohnt Philipp Gross?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Відповідь `Doch` можлива лише на заперечне Ja-/Nein-питання, тому в питанні обов'язково стоїть `nicht`: **Ist das nicht Philipp Gross?**"
+    },
+    {
+      "id": "l06-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Сполучення про хобі",
+      "type": "match",
+      "promptRu": "З'єднай дієслово з правильним додатком із теми дозвілля:",
+      "pairs": [
+        {
+          "left": "im Internet",
+          "right": "surfen"
+        },
+        {
+          "left": "Freunde",
+          "right": "treffen"
+        },
+        {
+          "left": "ins Kino",
+          "right": "gehen"
+        },
+        {
+          "left": "Velo",
+          "right": "fahren"
+        }
+      ],
+      "explanationRu": "Сталі словосполучення: `im Internet surfen`, `Freunde treffen`, `ins Kino gehen`, `Velo fahren`."
+    },
+    {
+      "id": "l06-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Дієслово lesen (er vs ihr)",
+      "type": "cloze",
+      "promptRu": "Встав правильні форми lesen для «er» та «ihr»:",
+      "parts": [
+        "Mein Vater ",
+        " jeden Morgen Zeitung. Und ",
+        " ihr auch gern Krimis?"
+      ],
+      "bank": [
+        "liest",
+        "lest",
+        "lese",
+        "lesen"
+      ],
+      "answers": [
+        "liest",
+        "lest"
+      ],
+      "translationRu": "Мій батько щоранку читає газету. А ви теж любите читати детективи?",
+      "explanationRu": "В `er` (`Mein Vater`) голосний змінюється `e → ie` (**liest**), а в `ihr` зміни голосного немає (**lest**)."
+    },
+    {
+      "id": "l06-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Vokalwechsel: schlafen і fahren",
+      "type": "choice",
+      "promptRu": "К'яра довго не відповідає в чаті. Як запитати «Ти спиш?» на «ти»?",
+      "contextDe": "Chiara? Bist du noch da? ___ du?",
+      "options": [
+        "Schlafst",
+        "Schläfst",
+        "Schläft",
+        "Schlaft"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "У дієслова `schlafen` в `du` змінюється `a → ä`: **Schläfst du?**"
+    },
+    {
+      "id": "l06-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Анкета про себе",
+      "type": "choice",
+      "promptRu": "Вибери правильне продовження фрази «In meiner Freizeit …»:",
+      "options": [
+        "schwimme und wandere ich gern.",
+        "sind Schwimmen und Wandern gut.",
+        "ich schwimme und wandere gern.",
+        "schwimmt und wandert ich gern."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Після `In meiner Freizeit` (1-ше місце) одразу на 2-му місці стоїть дієслово у формі `ich`: **schwimme und wandere ich gern**."
+    },
+    {
+      "id": "l06-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Дієслово gefallen (одн. і мн.)",
+      "type": "cloze",
+      "promptRu": "Встав правильну форму gefallen (gefällt або gefallen):",
+      "parts": [
+        "Das Foto ",
+        " mir sehr! — Und ",
+        " dir Wolken nicht?"
+      ],
+      "bank": [
+        "gefällt",
+        "gefallen",
+        "gefällst",
+        "gefallt"
+      ],
+      "answers": [
+        "gefällt",
+        "gefallen"
+      ],
+      "translationRu": "Це фото мені дуже подобається! — А тобі не подобаються хмари?",
+      "explanationRu": "`Das Foto` (одн.) → **gefällt** (`a → ä`), `Wolken` (мн.) → **gefallen**."
+    },
+    {
+      "id": "l06-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Пошук vs оцінка (finden)",
+      "type": "match",
+      "promptRu": "Розподіли речення на два значення дієслова finden:",
+      "pairs": [
+        {
+          "left": "Wie findest du das Wetter heute?",
+          "right": "оцінка (як тобі…)"
+        },
+        {
+          "left": "Ich finde Freunde wichtig.",
+          "right": "оцінка (вважаю важливим)"
+        },
+        {
+          "left": "Said findet das Deutschbuch nicht.",
+          "right": "пошук (не може знайти)"
+        },
+        {
+          "left": "Wo finde ich Milch?",
+          "right": "пошук (де знайти)"
+        }
+      ],
+      "explanationRu": "`finden` із прикметником або `wie?` виражає думку, а з `wo?` чи загубленим предметом — пошук."
+    },
+    {
+      "id": "l06-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Наголос у словах на -en",
+      "type": "choice",
+      "promptRu": "У якому слові на -en наголос падає на склад «fie», а не на перший склад?",
+      "options": [
+        "Wolken",
+        "fotografieren",
+        "anfangen",
+        "spielen"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Усі дієслова на `-ieren` мають наголос на `-ie-`: fotogra**fie**ren. У **Wol**ken, **an**fangen і **spie**len наголос падає на 1-й склад."
+    },
+    {
+      "id": "l06-p-38",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Діалог про гру",
+      "type": "dialogue",
+      "situationRu": "Карім пропонує зіграти в нарди просто зараз, але ти не знаєш правил",
+      "speakerName": "Карім",
+      "speakerLineDe": "Spielst du Backgammon?",
+      "speakerLineRu": "Ти граєш у нарди?",
+      "options": [
+        "Ich? Nein, leider nicht.",
+        "Schau mal! Es regnet stark.",
+        "Oh, wie dumm! Es sind 20 Grad.",
+        "Ja klar, ich habe keinen Durst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Ввічлива природна відмова: **Nein, leider nicht.** (Ні, на жаль.)"
+    },
+    {
+      "id": "l06-p-39",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Квиток SBB",
+      "type": "choice",
+      "promptRu": "Монір їде з Лозанни до Базеля в п'ятницю, а повертається в неділю. Яку опцію він вибере на сайті SBB?",
+      "options": [
+        "Hin- und Rückfahrt",
+        "Einfache Fahrt",
+        "Frühdienst",
+        "Keine Ermässigung"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Поїздка туди й назад називається **Hin- und Rückfahrt** (`Einfache Fahrt` — лише в один бік)."
+    },
+    {
+      "id": "l06-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Збір фрази про Backgammon",
+      "type": "builder",
+      "promptRu": "Збери фразу Каріма про те, що гра завжди в нього із собою (почни з Das Spiel):",
+      "translationRu": "Цю гру я завжди ношу із собою.",
+      "correctTokens": [
+        "Das",
+        "Spiel",
+        "habe",
+        "ich",
+        "immer",
+        "dabei"
+      ],
+      "distractors": [
+        "bin",
+        "oft"
+      ],
+      "explanationRu": "`Das Spiel` стоїть на 1-му місці, дієслово **habe** — на 2-му, далі `ich` і сталий вислів `immer dabei` (завжди із собою)."
+    },
+    {
+      "id": "l06-p-41",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Зміна голосної в дієсловах",
+      "type": "choice",
+      "promptRu": "У якому реченні всі форми дієслів правильні?",
+      "options": [
+        "Du liest gern Krimis, und ihr fahrt am Wochenende Velo.",
+        "Du lest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du liest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du lisst gern Krimis, und ihr fahrt am Wochenende Velo."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Зміна голосної відбувається лише в `du` і `er/es/sie` (**du liest**), а у формі `ihr` голосна не змінюється (**ihr fahrt**)."
+    },
+    {
+      "id": "l06-p-42",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Прогноз на вихідні",
+      "type": "cloze",
+      "promptRu": "Заповни прогноз погоди на завтра й суботу:",
+      "parts": [
+        "Am Vormittag gibt es viele ",
+        " im Süden. Nur im Norden scheint die ",
+        ". Am Samstag sind es 25 Grad — der ",
+        " kommt!"
+      ],
+      "bank": [
+        "Wolken",
+        "Sonne",
+        "Sommer",
+        "Schnee"
+      ],
+      "answers": [
+        "Wolken",
+        "Sonne",
+        "Sommer"
+      ],
+      "translationRu": "До обіду на півдні багато хмар. Лише на півночі світить сонце. У суботу 25 градусів — приходить літо!",
+      "explanationRu": "Після `viele` стоїть множина `Wolken`, світить `die Sonne`, а 25 градусів приносить `der Sommer`."
+    },
+    {
+      "id": "l06-p-43",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Активний вихідний Пауліни",
+      "type": "cloze",
+      "promptRu": "Встав правильні дієслова для «sie» (Пауліна):",
+      "parts": [
+        "Pauline ",
+        " gern. Sie ",
+        " auch gern Velo und sie ",
+        " Flamenco."
+      ],
+      "bank": [
+        "wandert",
+        "fährt",
+        "tanzt",
+        "fahrt"
+      ],
+      "answers": [
+        "wandert",
+        "fährt",
+        "tanzt"
+      ],
+      "translationRu": "Пауліна любить ходити в походи. Вона також любить кататися на велосипеді й танцює фламенко.",
+      "explanationRu": "У `wandern` форма `wandert`, у `fahren` в `er/es/sie` зміна голосного `a → ä` (**fährt**), у `tanzen` основа на `-z`, тому **tanzt**."
+    },
+    {
+      "id": "l06-p-44",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Швейцарські слова уроку",
+      "type": "match",
+      "promptRu": "Поєднай швейцарське слово з його значенням:",
+      "pairs": [
+        {
+          "left": "das Velo",
+          "right": "велосипед"
+        },
+        {
+          "left": "grillieren",
+          "right": "смажити на грилі"
+        },
+        {
+          "left": "das Billett",
+          "right": "квиток"
+        },
+        {
+          "left": "die Früchte",
+          "right": "фрукти"
+        }
+      ],
+      "explanationRu": "`das Velo`, `grillieren`, `das Billett` і `die Früchte` — живий швейцарський стандарт."
+    },
+    {
+      "id": "l06-p-45",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Узгодження der / den / im",
+      "type": "choice",
+      "promptRu": "Вибери правильну пару слів для осені:",
+      "contextDe": "___ Herbst gefällt mir. ___ Herbst gibt es viele Farben.",
+      "options": [
+        "Der · Im",
+        "Den · Im",
+        "Im · Der",
+        "Der · Am"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Із `gefallen` підмет стоїть у Nominativ (**Der Herbst**), а на питання «коли?» із порами року завжди **Im Herbst**."
+    },
+    {
+      "id": "l06-p-46",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Заперечне питання про каву",
+      "type": "dialogue",
+      "situationRu": "Колега здивовано запитує, невже ти не любиш каву, і ти справді її не п'єш",
+      "speakerName": "Юстина",
+      "speakerLineDe": "Trinkst du nicht auch gern Kaffee?",
+      "speakerLineRu": "Хіба ти теж не любиш пити каву?",
+      "options": [
+        "Nein, ich trinke lieber Tee.",
+        "Doch, ich trinke keinen Kaffee.",
+        "Ja, ich trinke keinen Kaffee.",
+        "Doch, Kaffee mag ich gar nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Щоб підтвердити заперечення («Ні, я каву не п'ю»), на заперечне питання відповідають лише **Nein**."
+    },
+    {
+      "id": "l06-p-47",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Два значення finden",
+      "type": "choice",
+      "promptRu": "У якій фразі дієслово finden означає «знайти» (після пошуку)?",
+      "options": [
+        "Herr Bilaniuk findet Lesen toll.",
+        "Ich finde Krimis interessant.",
+        "Sofia findet den Käse nicht.",
+        "Wie findest du das Wetter?"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "**Sofia findet den Käse nicht** — Софія не може знайти сир (прямий додаток без оцінного прикметника)."
+    },
+    {
+      "id": "l06-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Робочий план Spitex",
+      "type": "choice",
+      "promptRu": "У графіку Spitex навпроти клієнтки стоїть позначка у стовпці «vorlesen / zusammen spielen». Що робить працівниця?",
+      "options": [
+        "Читає клієнтці вголос або грає з нею разом",
+        "Готує сніданок і обід",
+        "Допомагає встати з ліжка",
+        "Купує квитки на поїзд"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`vorlesen` — читати вголос, `zusammen spielen` — грати разом."
+    },
+    {
+      "id": "l06-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Питання на «ти» з Lieblings-",
+      "type": "builder",
+      "promptRu": "Збери питання на «ти» про улюблену гру:",
+      "translationRu": "Яка твоя улюблена гра?",
+      "correctTokens": [
+        "Was",
+        "ist",
+        "dein",
+        "Lieblingsspiel"
+      ],
+      "distractors": [
+        "deine",
+        "sind"
+      ],
+      "explanationRu": "`das Spiel` середнього роду → `das Lieblingsspiel`, тому форма **dein** (без `-e`) і дієслово **ist**."
+    },
+    {
+      "id": "l06-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Підсумок · Замовлення в кіоску без помилок",
+      "type": "builder",
+      "promptRu": "Збери фразу: «Але в неї є салат і булочка»:",
+      "translationRu": "Але в неї є салат і булочка.",
+      "correctTokens": [
+        "Aber",
+        "sie",
+        "hat",
+        "einen",
+        "Salat",
+        "und",
+        "ein",
+        "Brötchen"
+      ],
+      "distractors": [
+        "eine",
+        "keinen"
+      ],
+      "altAccepted": [
+        [
+          "Aber",
+          "sie",
+          "hat",
+          "ein",
+          "Brötchen",
+          "und",
+          "einen",
+          "Salat"
+        ]
+      ],
+      "explanationRu": "Після `haben` стоїть Akkusativ: `der Salat` (чол. р.) → **einen Salat**, `das Brötchen` (сер. р.) → **ein Brötchen**."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l06-ausflug",
+      "section": "Foto",
+      "article": "der",
+      "word": "Ausflug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "екскурсія, поїздка на природу",
+      "exampleDe": "Familie Baumann und Lara machen einen Ausflug.",
+      "exampleRu": "Сім'я Бауманн і Лара їдуть на заміську прогулянку."
+    },
+    {
+      "id": "l06-auto",
+      "section": "Foto",
+      "article": "das",
+      "word": "Auto",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "машина, автомобіль",
+      "exampleDe": "Sofia fährt gern Auto.",
+      "exampleRu": "Софія любить водити машину."
+    },
+    {
+      "id": "l06-wandern",
+      "section": "Foto",
+      "article": null,
+      "word": "wandern",
+      "wordNote": "ich wandere",
+      "partOfSpeech": "verb",
+      "translationRu": "ходити в похід, гуляти стежками",
+      "exampleDe": "Ich wandere sehr gern.",
+      "exampleRu": "Я дуже люблю ходити в походи."
+    },
+    {
+      "id": "l06-picknick",
+      "section": "Foto",
+      "article": "das",
+      "word": "Picknick",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "пікнік",
+      "exampleDe": "Lili hat Hunger und sie machen ein Picknick.",
+      "exampleRu": "Лілі хоче їсти, і вони влаштовують пікнік."
+    },
+    {
+      "id": "l06-gitarre",
+      "section": "Foto",
+      "article": "die",
+      "word": "Gitarre",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "гітара",
+      "exampleDe": "Walter spielt Gitarre.",
+      "exampleRu": "Вальтер грає на гітарі."
+    },
+    {
+      "id": "l06-muuloergeli",
+      "section": "Foto",
+      "article": "das",
+      "word": "Muulörgeli",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "губна гармоніка",
+      "exampleDe": "Walter spielt Gitarre und Muulörgeli.",
+      "exampleRu": "Вальтер грає на гітарі та губній гармоніці."
+    },
+    {
+      "id": "l06-telefonieren",
+      "section": "Foto",
+      "article": null,
+      "word": "telefonieren",
+      "wordNote": "telefoniert",
+      "partOfSpeech": "verb",
+      "translationRu": "телефонувати, говорити по телефону",
+      "exampleDe": "Tim telefoniert.",
+      "exampleRu": "Тім говорить по телефону."
+    },
+    {
+      "id": "l06-sonne",
+      "section": "Foto",
+      "article": "die",
+      "word": "Sonne",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "сонце",
+      "exampleDe": "Die Sonne scheint.",
+      "exampleRu": "Світить сонце."
+    },
+    {
+      "id": "l06-scheinen",
+      "section": "Foto",
+      "article": null,
+      "word": "scheinen",
+      "wordNote": "scheint",
+      "partOfSpeech": "verb",
+      "translationRu": "світити (про сонце)",
+      "exampleDe": "Im Süden scheint heute die Sonne.",
+      "exampleRu": "На півдні сьогодні світить сонце."
+    },
+    {
+      "id": "l06-regnen",
+      "section": "Foto",
+      "article": null,
+      "word": "regnen",
+      "wordNote": "es regnet",
+      "partOfSpeech": "verb",
+      "translationRu": "іти (про дощ)",
+      "exampleDe": "Es regnet.",
+      "exampleRu": "Іде дощ."
+    },
+    {
+      "id": "l06-viel",
+      "section": "Foto",
+      "article": null,
+      "word": "viel",
+      "wordNote": "viele (Pl.)",
+      "partOfSpeech": "adv",
+      "translationRu": "багато",
+      "exampleDe": "Es gibt viele Wolken.",
+      "exampleRu": "Багато хмар."
+    },
+    {
+      "id": "l06-wolke",
+      "section": "Foto",
+      "article": "die",
+      "word": "Wolke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "хмара",
+      "exampleDe": "Siehst du eine Wolke am Himmel?",
+      "exampleRu": "Ти бачиш хмару на небі?"
+    },
+    {
+      "id": "l06-wetter",
+      "section": "Foto",
+      "article": "das",
+      "word": "Wetter",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "погода",
+      "exampleDe": "Das Wetter ist nicht so gut.",
+      "exampleRu": "Погода не дуже добра."
+    },
+    {
+      "id": "l06-losgehen",
+      "section": "Foto",
+      "article": null,
+      "word": "losgehen",
+      "wordNote": "geht los",
+      "partOfSpeech": "verb",
+      "translationRu": "вирушати, виходити",
+      "exampleDe": "Sie gehen los.",
+      "exampleRu": "Вони вирушають у дорогу."
+    },
+    {
+      "id": "l06-vergessen",
+      "section": "Foto",
+      "article": null,
+      "word": "vergessen",
+      "wordNote": "vergisst",
+      "partOfSpeech": "verb",
+      "translationRu": "забувати",
+      "exampleDe": "Sofia vergisst den Käse.",
+      "exampleRu": "Софія забуває сир."
+    },
+    {
+      "id": "l06-durst",
+      "section": "Foto",
+      "article": "der",
+      "word": "Durst",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "спрага",
+      "exampleDe": "Lili hat Durst.",
+      "exampleRu": "Лілі хоче пити."
+    },
+    {
+      "id": "l06-wienerli",
+      "section": "Foto",
+      "article": "das",
+      "word": "Wienerli",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "віденська сосиска",
+      "exampleDe": "Lili möchte keine Wienerli essen.",
+      "exampleRu": "Лілі не хоче їсти віденські сосиски."
+    },
+    {
+      "id": "l06-nachricht",
+      "section": "Foto",
+      "article": "die",
+      "word": "Nachricht",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "повідомлення",
+      "exampleDe": "Lara schreibt eine Nachricht an Tim.",
+      "exampleRu": "Лара пише повідомлення Тіму."
+    },
+    {
+      "id": "l06-grad",
+      "section": "A",
+      "article": "das",
+      "word": "Grad",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "градус",
+      "exampleDe": "Es sind 25 Grad.",
+      "exampleRu": "Зараз 25 градусів."
+    },
+    {
+      "id": "l06-warm",
+      "section": "A",
+      "article": null,
+      "word": "warm",
+      "partOfSpeech": "adj",
+      "translationRu": "теплий, тепло",
+      "exampleDe": "Es ist warm.",
+      "exampleRu": "Тепло."
+    },
+    {
+      "id": "l06-windig",
+      "section": "A",
+      "article": null,
+      "word": "windig",
+      "partOfSpeech": "adj",
+      "translationRu": "вітряний, вітряно",
+      "exampleDe": "Es ist windig.",
+      "exampleRu": "Вітряно."
+    },
+    {
+      "id": "l06-kalt",
+      "section": "A",
+      "article": null,
+      "word": "kalt",
+      "partOfSpeech": "adj",
+      "translationRu": "холодний, холодно",
+      "exampleDe": "Es sind nur 7 Grad. Es ist kalt.",
+      "exampleRu": "Лише 7 градусів. Холодно."
+    },
+    {
+      "id": "l06-schneien",
+      "section": "A",
+      "article": null,
+      "word": "schneien",
+      "wordNote": "es schneit",
+      "partOfSpeech": "verb",
+      "translationRu": "іти (про сніг)",
+      "exampleDe": "In St. Moritz schneit es.",
+      "exampleRu": "У Санкт-Моріці йде сніг."
+    },
+    {
+      "id": "l06-bewoelkt",
+      "section": "A",
+      "article": null,
+      "word": "bewölkt",
+      "partOfSpeech": "adj",
+      "translationRu": "хмарний, хмарно",
+      "exampleDe": "Am Bodensee ist es bewölkt.",
+      "exampleRu": "На Боденському озері хмарно."
+    },
+    {
+      "id": "l06-wetterbericht",
+      "section": "A",
+      "article": "der",
+      "word": "Wetterbericht",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "прогноз погоди",
+      "exampleDe": "Hier kommt der Wetterbericht für morgen.",
+      "exampleRu": "А тепер прогноз погоди на завтра."
+    },
+    {
+      "id": "l06-vor-allem",
+      "section": "A",
+      "article": null,
+      "word": "vor allem",
+      "partOfSpeech": "phrase",
+      "translationRu": "передусім, особливо",
+      "exampleDe": "Vor allem in der Ostschweiz fällt Regen.",
+      "exampleRu": "Передусім у Східній Швейцарії йде дощ."
+    },
+    {
+      "id": "l06-ostschweiz",
+      "section": "A",
+      "article": "die",
+      "word": "Ostschweiz",
+      "wordNote": "Sg. · Ost- = східний",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Східна Швейцарія",
+      "exampleDe": "In der Ostschweiz regnet es am Vormittag.",
+      "exampleRu": "У Східній Швейцарії до обіду йде дощ."
+    },
+    {
+      "id": "l06-fallen",
+      "section": "A",
+      "article": null,
+      "word": "fallen",
+      "wordNote": "fällt",
+      "partOfSpeech": "verb",
+      "translationRu": "падати, випадати (про опади)",
+      "exampleDe": "Am Vormittag fällt immer wieder Regen.",
+      "exampleRu": "До обіду час від часу йде дощ."
+    },
+    {
+      "id": "l06-regen",
+      "section": "A",
+      "article": "der",
+      "word": "Regen",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "дощ",
+      "exampleDe": "Am Vormittag fällt Regen.",
+      "exampleRu": "До обіду йде дощ."
+    },
+    {
+      "id": "l06-bleiben",
+      "section": "A",
+      "article": null,
+      "word": "bleiben",
+      "wordNote": "bleibt",
+      "partOfSpeech": "verb",
+      "translationRu": "залишатися",
+      "exampleDe": "Es bleibt warm und sonnig.",
+      "exampleRu": "Залишається тепло й сонячно."
+    },
+    {
+      "id": "l06-osten",
+      "section": "A",
+      "article": "der",
+      "word": "Osten",
+      "wordNote": "Sg., im Osten",
+      "partOfSpeech": "noun",
+      "translationRu": "схід",
+      "exampleDe": "Im Osten maximal 19 Grad.",
+      "exampleRu": "На сході максимум 19 градусів."
+    },
+    {
+      "id": "l06-norden",
+      "section": "A",
+      "article": "der",
+      "word": "Norden",
+      "wordNote": "Sg., im Norden",
+      "partOfSpeech": "noun",
+      "translationRu": "північ",
+      "exampleDe": "Basel liegt im Norden.",
+      "exampleRu": "Базель розташований на півночі."
+    },
+    {
+      "id": "l06-sueden",
+      "section": "A",
+      "article": "der",
+      "word": "Süden",
+      "wordNote": "Sg., im Süden",
+      "partOfSpeech": "noun",
+      "translationRu": "південь",
+      "exampleDe": "Locarno liegt im Süden.",
+      "exampleRu": "Локарно розташоване на півдні."
+    },
+    {
+      "id": "l06-westen",
+      "section": "A",
+      "article": "der",
+      "word": "Westen",
+      "wordNote": "Sg., im Westen",
+      "partOfSpeech": "noun",
+      "translationRu": "захід",
+      "exampleDe": "Im Westen bleibt es trocken.",
+      "exampleRu": "На заході залишиться сухо."
+    },
+    {
+      "id": "l06-stark",
+      "section": "A",
+      "article": null,
+      "word": "stark",
+      "partOfSpeech": "adj",
+      "translationRu": "сильний, сильно",
+      "exampleDe": "Im Süden ist es stark bewölkt.",
+      "exampleRu": "На півдні сильна хмарність."
+    },
+    {
+      "id": "l06-sonnig",
+      "section": "A",
+      "article": null,
+      "word": "sonnig",
+      "partOfSpeech": "adj",
+      "translationRu": "сонячний, сонячно",
+      "exampleDe": "Morgen bleibt es sonnig.",
+      "exampleRu": "Завтра залишиться сонячно."
+    },
+    {
+      "id": "l06-temperatur",
+      "section": "A",
+      "article": "die",
+      "word": "Temperatur",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "температура",
+      "exampleDe": "Die Temperaturen: bis zu 20 Grad.",
+      "exampleRu": "Температура: до 20 градусів."
+    },
+    {
+      "id": "l06-steigen",
+      "section": "A",
+      "article": null,
+      "word": "steigen",
+      "wordNote": "steigt",
+      "partOfSpeech": "verb",
+      "translationRu": "підніматися, зростати",
+      "exampleDe": "Die Temperaturen steigen auf 16 Grad.",
+      "exampleRu": "Температура піднімається до 16 градусів."
+    },
+    {
+      "id": "l06-sinken",
+      "section": "A",
+      "article": null,
+      "word": "sinken",
+      "wordNote": "sinkt",
+      "partOfSpeech": "verb",
+      "translationRu": "опускатися, падати",
+      "exampleDe": "Die Temperaturen sinken auf 10 Grad.",
+      "exampleRu": "Температура опускається до 10 градусів."
+    },
+    {
+      "id": "l06-plus",
+      "section": "A",
+      "article": null,
+      "word": "plus",
+      "partOfSpeech": "adv",
+      "translationRu": "плюс",
+      "exampleDe": "Es sind plus fünf Grad.",
+      "exampleRu": "Плюс п'ять градусів."
+    },
+    {
+      "id": "l06-minus",
+      "section": "A",
+      "article": null,
+      "word": "minus",
+      "partOfSpeech": "adv",
+      "translationRu": "мінус",
+      "exampleDe": "Es ist minus ein Grad.",
+      "exampleRu": "Мінус один градус."
+    },
+    {
+      "id": "l06-schnee",
+      "section": "A",
+      "article": "der",
+      "word": "Schnee",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "сніг",
+      "exampleDe": "Ich mag Schnee.",
+      "exampleRu": "Я люблю сніг."
+    },
+    {
+      "id": "l06-radio",
+      "section": "A",
+      "article": "das",
+      "word": "Radio",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "радіо",
+      "exampleDe": "Im Radio kommt der Wetterbericht für morgen.",
+      "exampleRu": "По радіо передають прогноз погоди на завтра."
+    },
+    {
+      "id": "l06-internet",
+      "section": "A",
+      "article": "das",
+      "word": "Internet",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "інтернет",
+      "exampleDe": "Der Wetterbericht steht im Internet.",
+      "exampleRu": "Прогноз погоди є в інтернеті."
+    },
+    {
+      "id": "l06-sommer",
+      "section": "A",
+      "article": "der",
+      "word": "Sommer",
+      "wordNote": "- · im Sommer",
+      "partOfSpeech": "noun",
+      "translationRu": "літо",
+      "exampleDe": "Im Sommer ist das Wetter sehr gut.",
+      "exampleRu": "Влітку погода дуже гарна."
+    },
+    {
+      "id": "l06-heiss",
+      "section": "A",
+      "article": null,
+      "word": "heiss",
+      "partOfSpeech": "adj",
+      "translationRu": "спекотний, спекотно",
+      "exampleDe": "Es ist heiss und es sind circa 30 Grad.",
+      "exampleRu": "Спекотно, близько 30 градусів."
+    },
+    {
+      "id": "l06-fruehling",
+      "section": "A",
+      "article": "der",
+      "word": "Frühling",
+      "wordNote": "-e · im Frühling",
+      "partOfSpeech": "noun",
+      "translationRu": "весна",
+      "exampleDe": "Im Frühling ist das Wetter oft schön.",
+      "exampleRu": "Навесні погода часто гарна."
+    },
+    {
+      "id": "l06-herbst",
+      "section": "A",
+      "article": "der",
+      "word": "Herbst",
+      "wordNote": "-e · im Herbst",
+      "partOfSpeech": "noun",
+      "translationRu": "осінь",
+      "exampleDe": "Im Herbst regnet es viel.",
+      "exampleRu": "Восени часто йдуть дощі."
+    },
+    {
+      "id": "l06-schlecht",
+      "section": "A",
+      "article": null,
+      "word": "schlecht",
+      "partOfSpeech": "adj",
+      "translationRu": "поганий, погано",
+      "exampleDe": "Am Nachmittag ist das Wetter schlecht.",
+      "exampleRu": "Після обіду погода погана."
+    },
+    {
+      "id": "l06-winter",
+      "section": "A",
+      "article": "der",
+      "word": "Winter",
+      "wordNote": "- · im Winter",
+      "partOfSpeech": "noun",
+      "translationRu": "зима",
+      "exampleDe": "Im Winter ist es kalt.",
+      "exampleRu": "Взимку холодно."
+    },
+    {
+      "id": "l06-wind",
+      "section": "A",
+      "article": "der",
+      "word": "Wind",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "вітер",
+      "exampleDe": "Ich mag Wind.",
+      "exampleRu": "Я люблю вітер."
+    },
+    {
+      "id": "l06-angenehm",
+      "section": "A",
+      "article": null,
+      "word": "angenehm",
+      "partOfSpeech": "adj",
+      "translationRu": "приємний, приємно",
+      "exampleDe": "Wind ist angenehm.",
+      "exampleRu": "Вітер — це приємно."
+    },
+    {
+      "id": "l06-sehen",
+      "section": "B",
+      "article": null,
+      "word": "sehen",
+      "wordNote": "siehst, sieht",
+      "partOfSpeech": "verb",
+      "translationRu": "бачити, дивитися",
+      "exampleDe": "Hier ist der Käse, siehst du?",
+      "exampleRu": "Ось сир, бачиш?"
+    },
+    {
+      "id": "l06-speisekarte",
+      "section": "B",
+      "article": "die",
+      "word": "Speisekarte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "меню",
+      "exampleDe": "Wo ist die Speisekarte?",
+      "exampleRu": "Де меню?"
+    },
+    {
+      "id": "l06-hamburger",
+      "section": "B",
+      "article": "der",
+      "word": "Hamburger",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "гамбургер",
+      "exampleDe": "Also, ich möchte einen Hamburger.",
+      "exampleRu": "Отже, я хочу гамбургер."
+    },
+    {
+      "id": "l06-speise",
+      "section": "B",
+      "article": "die",
+      "word": "Speise",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "страва",
+      "exampleDe": "Kleine Speisen: Bratwurst, Wienerli, Salat.",
+      "exampleRu": "Легкі страви: смажена ковбаска, сосиски, салат."
+    },
+    {
+      "id": "l06-bratwurst",
+      "section": "B",
+      "article": "die",
+      "word": "Bratwurst",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "смажена ковбаска",
+      "exampleDe": "Ich möchte eine Bratwurst mit Brot.",
+      "exampleRu": "Я хочу смажену ковбаску з хлібом."
+    },
+    {
+      "id": "l06-pommes-frites",
+      "section": "B",
+      "article": "die (Pl.)",
+      "word": "Pommes frites",
+      "partOfSpeech": "noun",
+      "translationRu": "картопля фрі",
+      "exampleDe": "Ich möchte bitte Pommes frites mit Ketchup.",
+      "exampleRu": "Я хочу, будь ласка, картоплю фрі з кетчупом."
+    },
+    {
+      "id": "l06-portion",
+      "section": "B",
+      "article": "die",
+      "word": "Portion",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "порція",
+      "exampleDe": "Ich möchte eine Portion Pommes frites.",
+      "exampleRu": "Я хочу порцію картоплі фрі."
+    },
+    {
+      "id": "l06-ketchup",
+      "section": "B",
+      "article": "der",
+      "word": "Ketchup",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "кетчуп",
+      "exampleDe": "Pommes frites schmecken gut mit Ketchup.",
+      "exampleRu": "Картопля фрі смакує з кетчупом."
+    },
+    {
+      "id": "l06-sandwich",
+      "section": "B",
+      "article": "das",
+      "word": "Sandwich",
+      "wordNote": "-es",
+      "partOfSpeech": "noun",
+      "translationRu": "сендвіч",
+      "exampleDe": "Ich möchte ein Käsesandwich.",
+      "exampleRu": "Я хочу сендвіч із сиром."
+    },
+    {
+      "id": "l06-schinken",
+      "section": "B",
+      "article": "der",
+      "word": "Schinken",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "шинка",
+      "exampleDe": "Ich habe zwei Schinkensandwiches für das Picknick.",
+      "exampleRu": "У мене є два сендвічі із шинкою для пікніка."
+    },
+    {
+      "id": "l06-salat",
+      "section": "B",
+      "article": "der",
+      "word": "Salat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "салат",
+      "exampleDe": "Ich möchte einen Salat mit Ei und Speck.",
+      "exampleRu": "Я хочу салат із яйцем і беконом."
+    },
+    {
+      "id": "l06-getraenk",
+      "section": "B",
+      "article": "das",
+      "word": "Getränk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "напій",
+      "exampleDe": "Papa kauft die Getränke.",
+      "exampleRu": "Тато купує напої."
+    },
+    {
+      "id": "l06-cola",
+      "section": "B",
+      "article": "das",
+      "word": "Cola",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "кола",
+      "exampleDe": "Ich möchte ein Cola.",
+      "exampleRu": "Я хочу колу."
+    },
+    {
+      "id": "l06-glace",
+      "section": "B",
+      "article": "die",
+      "word": "Glace",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "морозиво",
+      "exampleDe": "Unsere Spezialität: Zimt-Glace.",
+      "exampleRu": "Наша фірмова страва: морозиво з корицею."
+    },
+    {
+      "id": "l06-fruechte",
+      "section": "B",
+      "article": "die (Pl.)",
+      "word": "Früchte",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "фрукти",
+      "exampleDe": "Wir brauchen Brötchen, Wasser und Früchte.",
+      "exampleRu": "Нам потрібні булочки, вода і фрукти."
+    },
+    {
+      "id": "l06-kiosk",
+      "section": "B",
+      "article": "der",
+      "word": "Kiosk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "кіоск",
+      "exampleDe": "Am Kiosk kaufen wir Getränke und Glace.",
+      "exampleRu": "У кіоску ми купуємо напої та морозиво."
+    },
+    {
+      "id": "l06-doch",
+      "section": "C",
+      "article": null,
+      "word": "doch",
+      "partOfSpeech": "adv",
+      "translationRu": "так (на заперечне питання), усе ж таки",
+      "exampleDe": "Haben wir den Käse nicht dabei? — Doch.",
+      "exampleRu": "У нас немає із собою сиру? — Ні, є."
+    },
+    {
+      "id": "l06-lieber",
+      "section": "C",
+      "article": null,
+      "word": "lieber",
+      "partOfSpeech": "adv",
+      "translationRu": "краще, охочіше",
+      "exampleDe": "Aber ich möchte lieber Käse.",
+      "exampleRu": "Але я краще візьму сир."
+    },
+    {
+      "id": "l06-nehmen",
+      "section": "C",
+      "article": null,
+      "word": "nehmen",
+      "wordNote": "nimmst, nimmt",
+      "partOfSpeech": "verb",
+      "translationRu": "брати, замовляти",
+      "exampleDe": "Nimmst du keine Wurst?",
+      "exampleRu": "Ти не береш ковбаску?"
+    },
+    {
+      "id": "l06-warum",
+      "section": "C",
+      "article": null,
+      "word": "warum",
+      "partOfSpeech": "adv",
+      "translationRu": "чому",
+      "exampleDe": "Warum nicht? Spielst du nicht gern Fussball?",
+      "exampleRu": "Чому ні? Ти не любиш грати у футбол?"
+    },
+    {
+      "id": "l06-hund",
+      "section": "C",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "собака",
+      "exampleDe": "Hast du einen Hund?",
+      "exampleRu": "У тебе є собака?"
+    },
+    {
+      "id": "l06-tanzen",
+      "section": "D",
+      "article": null,
+      "word": "tanzen",
+      "wordNote": "tanzt",
+      "partOfSpeech": "verb",
+      "translationRu": "танцювати",
+      "exampleDe": "Ich tanze gern.",
+      "exampleRu": "Я люблю танцювати."
+    },
+    {
+      "id": "l06-schwimmen",
+      "section": "D",
+      "article": null,
+      "word": "schwimmen",
+      "wordNote": "schwimmt",
+      "partOfSpeech": "verb",
+      "translationRu": "плавати",
+      "exampleDe": "Ich schwimme viel.",
+      "exampleRu": "Я багато плаваю."
+    },
+    {
+      "id": "l06-treffen",
+      "section": "D",
+      "article": null,
+      "word": "treffen",
+      "wordNote": "triffst, trifft",
+      "partOfSpeech": "verb",
+      "translationRu": "зустрічати, зустрічатися",
+      "exampleDe": "Und ich treffe gern meine Freunde.",
+      "exampleRu": "А ще я люблю зустрічатися з друзями."
+    },
+    {
+      "id": "l06-fahrrad",
+      "section": "D",
+      "article": "das",
+      "word": "Fahrrad",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "велосипед",
+      "exampleDe": "Ich finde Fahrrad fahren super.",
+      "exampleRu": "Мені дуже подобається кататися на велосипеді."
+    },
+    {
+      "id": "l06-velo",
+      "section": "D",
+      "article": "das",
+      "word": "Velo",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "велосипед",
+      "exampleDe": "Ich fahre gern Velo.",
+      "exampleRu": "Я люблю кататися на велосипеді."
+    },
+    {
+      "id": "l06-fahren",
+      "section": "D",
+      "article": null,
+      "word": "fahren",
+      "wordNote": "fährst, fährt",
+      "partOfSpeech": "verb",
+      "translationRu": "їхати, кататися",
+      "exampleDe": "Im Sommer mache ich gern Sport: Wandern und Velo fahren.",
+      "exampleRu": "Влітку я люблю займатися спортом: ходити в походи й кататися на велосипеді."
+    },
+    {
+      "id": "l06-grillieren",
+      "section": "D",
+      "article": null,
+      "word": "grillieren",
+      "wordNote": "grilliert",
+      "partOfSpeech": "verb",
+      "isSwiss": true,
+      "translationRu": "смажити на грилі",
+      "exampleDe": "Im Sommer grilliere ich gern.",
+      "exampleRu": "Влітку я люблю смажити на грилі."
+    },
+    {
+      "id": "l06-stricken",
+      "section": "D",
+      "article": null,
+      "word": "stricken",
+      "wordNote": "strickt",
+      "partOfSpeech": "verb",
+      "translationRu": "в'язати",
+      "exampleDe": "Abends stricke ich gern auf dem Sofa.",
+      "exampleRu": "Увечері я люблю в'язати на дивані."
+    },
+    {
+      "id": "l06-spazieren-gehen",
+      "section": "D",
+      "article": null,
+      "word": "spazieren gehen",
+      "wordNote": "geht spazieren",
+      "partOfSpeech": "phrase",
+      "translationRu": "ходити гуляти пішки",
+      "exampleDe": "José geht gern mit seinem Hund Blacky spazieren.",
+      "exampleRu": "Хосе любить гуляти зі своїм собакою Блекі."
+    },
+    {
+      "id": "l06-fussball-spielen",
+      "section": "D",
+      "article": null,
+      "word": "Fussball spielen",
+      "wordNote": "spielt Fussball",
+      "partOfSpeech": "phrase",
+      "translationRu": "грати у футбол",
+      "exampleDe": "Ich spiele gern Fussball.",
+      "exampleRu": "Я люблю грати у футбол."
+    },
+    {
+      "id": "l06-freizeit",
+      "section": "D",
+      "article": "die",
+      "word": "Freizeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "вільний час",
+      "exampleDe": "Was machst du gern in der Freizeit?",
+      "exampleRu": "Чим ти любиш займатися у вільний час?"
+    },
+    {
+      "id": "l06-hobby",
+      "section": "D",
+      "article": "das",
+      "word": "Hobby",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "хобі, захоплення",
+      "exampleDe": "Was sind deine Hobbys?",
+      "exampleRu": "Які в тебе хобі?"
+    },
+    {
+      "id": "l06-lesen",
+      "section": "D",
+      "article": null,
+      "word": "lesen",
+      "wordNote": "liest, liest",
+      "partOfSpeech": "verb",
+      "translationRu": "читати",
+      "exampleDe": "Ich lese gern.",
+      "exampleRu": "Я люблю читати."
+    },
+    {
+      "id": "l06-krimi",
+      "section": "D",
+      "article": "der",
+      "word": "Krimi",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "детектив",
+      "exampleDe": "Ich finde Krimis gut.",
+      "exampleRu": "Мені подобаються детективи."
+    },
+    {
+      "id": "l06-lieblingsfilm",
+      "section": "D",
+      "article": "der",
+      "word": "Lieblingsfilm",
+      "wordNote": "-e · Lieblings- = улюблений",
+      "partOfSpeech": "noun",
+      "translationRu": "улюблений фільм",
+      "exampleDe": "Mein Lieblingsfilm ist der James-Bond-Film Skyfall.",
+      "exampleRu": "Мій улюблений фільм — фільм про Джеймса Бонда «Скайфолл»."
+    },
+    {
+      "id": "l06-film",
+      "section": "D",
+      "article": "der",
+      "word": "Film",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "фільм",
+      "exampleDe": "Ich sehe am Wochenende gern einen Film.",
+      "exampleRu": "На вихідних я люблю подивитися фільм."
+    },
+    {
+      "id": "l06-wichtig",
+      "section": "D",
+      "article": null,
+      "word": "wichtig",
+      "partOfSpeech": "adj",
+      "translationRu": "важливий, важливо",
+      "exampleDe": "Das ist wichtig: meine Familie.",
+      "exampleRu": "Це важливо: моя сім'я."
+    },
+    {
+      "id": "l06-sammeln",
+      "section": "E",
+      "article": null,
+      "word": "sammeln",
+      "wordNote": "ich sammle",
+      "partOfSpeech": "verb",
+      "translationRu": "збирати, колекціонувати",
+      "exampleDe": "Alma sammelt Wolkenfotos.",
+      "exampleRu": "Альма збирає фотографії хмар."
+    },
+    {
+      "id": "l06-beruf",
+      "section": "E",
+      "article": "der",
+      "word": "Beruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "професія",
+      "exampleDe": "Was ist dein Beruf?",
+      "exampleRu": "Хто ти за професією?"
+    },
+    {
+      "id": "l06-foto",
+      "section": "E",
+      "article": "das",
+      "word": "Foto",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "фотографія",
+      "exampleDe": "Das Foto gefällt mir sehr.",
+      "exampleRu": "Ця фотографія мені дуже подобається."
+    },
+    {
+      "id": "l06-gefallen",
+      "section": "E",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt",
+      "partOfSpeech": "verb",
+      "translationRu": "подобатися",
+      "exampleDe": "Gefallen dir Wolken nicht?",
+      "exampleRu": "Тобі не подобаються хмари?"
+    },
+    {
+      "id": "l06-fotografieren",
+      "section": "E",
+      "article": null,
+      "word": "fotografieren",
+      "wordNote": "fotografiert",
+      "partOfSpeech": "verb",
+      "translationRu": "фотографувати",
+      "exampleDe": "Ich finde Wolken schön und ich fotografiere gern.",
+      "exampleRu": "Я вважаю хмари гарними й люблю фотографувати."
+    },
+    {
+      "id": "l06-spass",
+      "section": "E",
+      "article": "der",
+      "word": "Spass",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "задоволення, веселощі",
+      "exampleDe": "Das macht Spass.",
+      "exampleRu": "Це приносить задоволення."
+    },
+    {
+      "id": "l06-smartphone",
+      "section": "E",
+      "article": "das",
+      "word": "Smartphone",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "смартфон",
+      "exampleDe": "Ich brauche nur mein Smartphone.",
+      "exampleRu": "Мені потрібен лише мій смартфон."
+    },
+    {
+      "id": "l06-dumm",
+      "section": "E",
+      "article": null,
+      "word": "dumm",
+      "partOfSpeech": "adj",
+      "translationRu": "дурний, прикрий",
+      "exampleDe": "Oh, wie dumm!",
+      "exampleRu": "Ох, яка прикрість!"
+    },
+    {
+      "id": "l06-oft",
+      "section": "E",
+      "article": null,
+      "word": "oft",
+      "partOfSpeech": "adv",
+      "translationRu": "часто",
+      "exampleDe": "Spielst du oft?",
+      "exampleRu": "Ти часто граєш?"
+    },
+    {
+      "id": "l06-meinen",
+      "section": "E",
+      "article": null,
+      "word": "meinen",
+      "wordNote": "meint",
+      "partOfSpeech": "verb",
+      "translationRu": "мати на увазі, думати",
+      "exampleDe": "Du meinst das Würfelspiel?",
+      "exampleRu": "Ти маєш на увазі гру з кубиками?"
+    },
+    {
+      "id": "l06-wuerfel",
+      "section": "E",
+      "article": "der",
+      "word": "Würfel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "гральний кубик",
+      "exampleDe": "Für Backgammon braucht man zwei Würfel.",
+      "exampleRu": "Для нард потрібні два гральні кубики."
+    },
+    {
+      "id": "l06-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "гра",
+      "exampleDe": "Hast du kein Backgammon-Spiel?",
+      "exampleRu": "У тебе немає нард?"
+    },
+    {
+      "id": "l06-leider",
+      "section": "E",
+      "article": null,
+      "word": "leider",
+      "partOfSpeech": "adv",
+      "translationRu": "на жаль",
+      "exampleDe": "Aber da gibt es leider ein Problem.",
+      "exampleRu": "Але тут, на жаль, є проблема."
+    },
+    {
+      "id": "l06-problem",
+      "section": "E",
+      "article": "das",
+      "word": "Problem",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "проблема",
+      "exampleDe": "Kein Problem, wir fangen gleich an.",
+      "exampleRu": "Без проблем, починаємо просто зараз."
+    },
+    {
+      "id": "l06-immer",
+      "section": "E",
+      "article": null,
+      "word": "immer",
+      "partOfSpeech": "adv",
+      "translationRu": "завжди",
+      "exampleDe": "Das Backgammon-Spiel habe ich immer dabei.",
+      "exampleRu": "Нарди в мене завжди із собою."
+    },
+    {
+      "id": "l06-dabei",
+      "section": "E",
+      "article": null,
+      "word": "dabei",
+      "partOfSpeech": "adv",
+      "translationRu": "із собою, при собі",
+      "exampleDe": "Haben wir den Käse nicht dabei?",
+      "exampleRu": "У нас немає із собою сиру?"
+    },
+    {
+      "id": "l06-vielleicht",
+      "section": "E",
+      "article": null,
+      "word": "vielleicht",
+      "partOfSpeech": "adv",
+      "translationRu": "можливо, мабуть",
+      "exampleDe": "Oder vielleicht doch?",
+      "exampleRu": "Чи все ж таки так?"
+    },
+    {
+      "id": "l06-einfach",
+      "section": "E",
+      "article": null,
+      "word": "einfach",
+      "partOfSpeech": "adj",
+      "translationRu": "простий, просто, легко",
+      "exampleDe": "Ach, das ist ganz einfach.",
+      "exampleRu": "Та це зовсім просто."
+    },
+    {
+      "id": "l06-schnell",
+      "section": "E",
+      "article": null,
+      "word": "schnell",
+      "partOfSpeech": "adj",
+      "translationRu": "швидкий, швидко",
+      "exampleDe": "Das lernst du schnell.",
+      "exampleRu": "Ти швидко цього навчишся."
+    },
+    {
+      "id": "l06-billett",
+      "section": "E",
+      "article": "das",
+      "word": "Billett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "квиток",
+      "exampleDe": "Ich kaufe Zug-Billette im Internet.",
+      "exampleRu": "Я купую квитки на поїзд в інтернеті."
+    },
+    {
+      "id": "l06-halbtax",
+      "section": "E",
+      "article": "das",
+      "word": "Halbtax",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "абонемент зі знижкою 50 % на транспорт",
+      "exampleDe": "Monir hat ein Halbtax-Abo.",
+      "exampleRu": "У Моніра є абонемент Halbtax."
+    },
+    {
+      "id": "l06-velobillett",
+      "section": "E",
+      "article": "das",
+      "word": "Velobillett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "квиток для провезення велосипеда",
+      "exampleDe": "Mit einem Velobillett können Sie das Velo im Zug mitnehmen.",
+      "exampleRu": "Із квитком для велосипеда Ви можете взяти велосипед у поїзд."
+    },
+    {
+      "id": "l06-zug",
+      "section": "E",
+      "article": "der",
+      "word": "Zug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "поїзд",
+      "exampleDe": "Er fährt am Wochenende mit dem Zug nach Basel.",
+      "exampleRu": "На вихідних він їде поїздом до Базеля."
+    },
+    {
+      "id": "l06-bahnhof",
+      "section": "E",
+      "article": "der",
+      "word": "Bahnhof",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "вокзал",
+      "exampleDe": "Ich kaufe das Billett am Bahnhof.",
+      "exampleRu": "Я купую квиток на вокзалі."
+    },
+    {
+      "id": "l06-hinfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Hinfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "поїздка туди",
+      "exampleDe": "Die Hinfahrt ist am Freitag.",
+      "exampleRu": "Поїздка туди — у п’ятницю."
+    },
+    {
+      "id": "l06-rueckfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Rückfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "поїздка назад",
+      "exampleDe": "Hin- und Rückfahrt, 2. Klasse.",
+      "exampleRu": "Туди і назад, 2-й клас."
+    },
+    {
+      "id": "l06-ermaessigung",
+      "section": "E",
+      "article": "die",
+      "word": "Ermässigung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "знижка, пільга",
+      "exampleDe": "Ermässigung: Halbtax.",
+      "exampleRu": "Знижка: Halbtax."
+    },
+    {
+      "id": "l06-kostenlos",
+      "section": "E",
+      "article": null,
+      "word": "kostenlos",
+      "partOfSpeech": "adj",
+      "translationRu": "безкоштовний, безкоштовно",
+      "exampleDe": "In einer Tasche ist das Velo kostenlos.",
+      "exampleRu": "У чохлі провезення велосипеда безкоштовне."
+    },
+    {
+      "id": "l06-arbeitsplan",
+      "section": "E",
+      "article": "der",
+      "word": "Arbeitsplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "робочий графік, план змін",
+      "exampleDe": "Das ist der Arbeitsplan für den Frühdienst.",
+      "exampleRu": "Це робочий графік на ранкову зміну."
+    },
+    {
+      "id": "l06-fruehdienst",
+      "section": "E",
+      "article": "der",
+      "word": "Frühdienst",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "ранкова зміна",
+      "exampleDe": "Justyna hat Frühdienst von 06.15 bis 11.15 Uhr.",
+      "exampleRu": "У Юстини ранкова зміна з 06:15 до 11:15."
+    },
+    {
+      "id": "l06-duschen",
+      "section": "E",
+      "article": null,
+      "word": "duschen",
+      "partOfSpeech": "verb",
+      "translationRu": "приймати душ",
+      "exampleDe": "Am Morgen hilft sie beim Duschen.",
+      "exampleRu": "Вранці вона допомагає прийняти душ."
+    },
+    {
+      "id": "l06-vorlesen",
+      "section": "E",
+      "article": null,
+      "word": "vorlesen",
+      "wordNote": "liest … vor",
+      "partOfSpeech": "verb",
+      "translationRu": "читати вголос",
+      "exampleDe": "Am Vormittag liest sie vor.",
+      "exampleRu": "До обіду вона читає вголос."
+    }
+  ]
+}

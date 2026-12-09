@@ -1,0 +1,3771 @@
+{
+  "id": 14,
+  "insights": [
+    {
+      "id": "ins-14-1a",
+      "variant": "rule",
+      "badge": "Date e numeri",
+      "title": "Come si formano i numeri ordinali (Ordinalzahlen)",
+      "body": "Le date in tedesco si esprimono con i numeri ordinali (*Ordinalzahlen* — rispondono alla domanda «quale in ordine?»: *primo, terzo, ventesimo*). Nello scritto dopo la cifra si mette sempre il punto (`1.`, `15.`, `31.`), mentre nel parlato si aggiunge una desinenza al numero.\n\n## Due desinenze e quattro radici speciali\n• **Numeri da 1 a 19 — desinenza -te**\n  `der zweite` (il secondo) · `der vierte` (il quarto) · `der fünfzehnte` (il quindicesimo) · `der neunzehnte` (il diciannovesimo)\n• **Numeri da 20 in poi — desinenza -ste**\n  `der zwanzigste` (il ventesimo) · `der einundzwanzigste` (il ventunesimo) · `der dreissigste` (il trentesimo)\n• **Quattro radici speciali**\n  `1.` → `der erste` (primo, radice speciale `erst-`) · `3.` → `der dritte` (terzo, radice `dritt-`) · `7.` → `der siebte` (settimo, senza `-en`) · `8.` → `der achte` (ottavo, una sola `t`, senza raddoppio)",
+      "table": {
+        "caption": "Numeri ordinali nelle date (Nominativ)",
+        "headers": [
+          "Cifra",
+          "Regola",
+          "Forma con der"
+        ],
+        "rows": [
+          [
+            "1.",
+            "radice speciale",
+            "**der erste**"
+          ],
+          [
+            "2.",
+            "1–19 → -te",
+            "**der zweite**"
+          ],
+          [
+            "3.",
+            "radice speciale",
+            "**der dritte**"
+          ],
+          [
+            "7.",
+            "senza -en",
+            "**der siebte**"
+          ],
+          [
+            "8.",
+            "una sola t",
+            "**der achte**"
+          ],
+          [
+            "15.",
+            "1–19 → -te",
+            "**der fünfzehnte**"
+          ],
+          [
+            "20.",
+            "da 20 → -ste",
+            "**der zwanzigste**"
+          ],
+          [
+            "31.",
+            "da 20 → -ste",
+            "**der einunddreissigste**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Come leggere i numeri composti (21., 23., 31.)",
+        "text": "Nei numeri lunghi cambia solo la parte finale, a cui si aggiunge `-ste`: `21.` → *der einundzwanzigste*, `23.` → *der dreiundzwanzigste*, `31.` → *der einunddreissigste*. La prima parte del numero (`ein-`, `drei-`) resta invariata."
+      },
+      "examples": [
+        {
+          "de": "Welches Datum ist heute? — Der elfte März.",
+          "ru": "Quanti ne abbiamo oggi? — L'undici marzo."
+        },
+        {
+          "de": "Der einunddreissigste Juli ist der letzte Tag im Monat.",
+          "ru": "Il trentuno luglio è l'ultimo giorno del mese."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-1b",
+      "variant": "rule",
+      "badge": "Date · Quando?",
+      "title": "Oggi (der) e «quando?» (am, vom … bis am)",
+      "body": "Il punto dopo la cifra nella data si legge in modi diversi a seconda del caso. Nella risposta alla domanda «che giorno è oggi?» si usa il *Nominativ* (senza `-n`), mentre nella risposta alla domanda *Wann?* («quando?») si usa il *Dativ* (con `-n`).\n\n## Perché dopo am e vom compare la -n\n• **Senza preposizione — Nominativ (-te / -ste)**\n  *Welches Datum ist heute?* — *Der elfte März.* (L'undici marzo.) · *Der zwanzigste April.* (Il venti aprile.)\n• **Dopo am (= an dem) — Dativ (-ten / -sten)**\n  *Wann fängt Tim an?* — *Am fünfzehnten Januar.* (Il quindici gennaio.) Dopo `dem` il numero ordinale prende sempre `-n`.\n• **Periodo con vom (= von dem) … bis am — sempre Dativ**\n  *Vom ersten bis am siebten Mai hat Bruno Ferien.* (Dal primo al sette maggio Bruno è in ferie.)",
+      "table": {
+        "caption": "Confronto: che giorno è? vs quando?",
+        "headers": [
+          "Data",
+          "Oggi (der)",
+          "Quando? (am / vom)"
+        ],
+        "rows": [
+          [
+            "1. Januar",
+            "**der erste**",
+            "**am ersten**"
+          ],
+          [
+            "3. Oktober",
+            "**der dritte**",
+            "**am dritten**"
+          ],
+          [
+            "7. Mai",
+            "**der siebte**",
+            "**am siebten**"
+          ],
+          [
+            "8. Mai",
+            "**der achte**",
+            "**am achten**"
+          ],
+          [
+            "15. Januar",
+            "**der fünfzehnte**",
+            "**am fünfzehnten**"
+          ],
+          [
+            "20. April",
+            "**der zwanzigste**",
+            "**am zwanzigsten**"
+          ],
+          [
+            "30. November",
+            "**der dreissigste**",
+            "**am dreissigsten**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Ordine delle parole quando la data è all'inizio",
+        "text": "L'intera data occupa il 1° posto, quindi il verbo coniugato va subito al 2° posto e il prefisso separabile va in fondo: *Am fünfzehnten Januar **fängt** Tim mit der Arbeit **an**.*"
+      },
+      "swissNote": {
+        "title": "bis am + data in Svizzera",
+        "text": "In Svizzera la data finale di un periodo si indica di solito con la preposizione `am`: *Vom 1. bis am 7. Mai*, *Die Fasnacht dauert bis am 28. Februar*, *Ja, noch bis am 3. Oktober*."
+      },
+      "examples": [
+        {
+          "de": "Am fünfzehnten Januar fängt Tim mit der Arbeit an.",
+          "ru": "Il quindici gennaio Tim comincia a lavorare."
+        },
+        {
+          "de": "Am dreissigsten November reist Lara nach Hause.",
+          "ru": "Il trenta novembre Lara torna a casa."
+        },
+        {
+          "de": "Vom ersten bis am siebten Mai hat Bruno Ferien.",
+          "ru": "Dal primo al sette maggio Bruno è in ferie."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-1c",
+      "variant": "rule",
+      "badge": "Mesi e compleanni",
+      "title": "Mesi, stagioni e compleanni",
+      "body": "Tutti e dodici i mesi e le quattro stagioni sono maschili (`der Januar`, `der Frühling`). Se nomini solo il mese o la stagione, usa la preposizione `im` (*in dem*), mentre con un giorno preciso usa `am` (*an dem*).\n\n## Chiedere e rispondere sul compleanno\n• **Domanda sulla data**\n  *Wann hast du Geburtstag?* — Quando compi gli anni?\n• **Risposta con Geburtstag haben**\n  *Ich habe am 4. Januar Geburtstag.* (Compio gli anni il 4 gennaio.) · *Ich habe im August Geburtstag.* (Compio gli anni in agosto.)\n• **Risposta con geboren sein (essere nato)**\n  *Ich bin am 19. Januar geboren.* (Sono nato il 19 gennaio.) · *Ich bin im September geboren.* (Sono nato in settembre.)",
+      "cards": [
+        {
+          "title": "Mesi per stagione",
+          "badge": "der + im",
+          "lines": [
+            "**Frühling (primavera):** März, April, Mai\n*im März, im April, im Mai* — in marzo, aprile, maggio",
+            "**Sommer (estate):** Juni, Juli, August\n*im Juni, im Juli, im August* — in giugno, luglio, agosto",
+            "**Herbst (autunno):** September, Oktober, November\n*im September, im Oktober, im November* — in settembre, ottobre, novembre",
+            "**Winter (inverno):** Dezember, Januar, Februar\n*im Dezember, im Januar, im Februar* — in dicembre, gennaio, febbraio"
+          ]
+        },
+        {
+          "title": "Auguri di compleanno",
+          "badge": "Glückwünsche",
+          "lines": [
+            "**Alles Gute zum Geburtstag!** / **Alles Gute!**\nBuon compleanno! / Ogni bene!",
+            "**Herzlichen Glückwunsch!** / **(Ich) Gratuliere!**\nTanti auguri! / Congratulazioni!",
+            "**Ich wünsche dir viel Glück!**\nTi auguro tanta fortuna!",
+            "**Ich wünsche dir vor allem Gesundheit.**\nTi auguro soprattutto salute."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "im con il mese, am con il giorno",
+        "text": "Se nella frase c'è solo il mese, scegli `im`: *im Februar*, *im Oktober*. Appena compare il numero del giorno, la preposizione diventa `am`: *am 11. Februar*, *am 14. Februar ist Valentinstag*."
+      },
+      "swissNote": {
+        "title": "Fasnacht, 1° maggio e pantofole Finken",
+        "text": "Il carnevale invernale in Svizzera si chiama `die Fasnacht` (senza la `t` dopo la `s`) ed è considerato la «quinta stagione» (*die fünfte Jahreszeit*), soprattutto a Lucerna e Basilea. Con esso si usa la preposizione `an`: *an der Fasnacht in Basel*. Il Primo maggio (*Tag der Arbeit*) in molti cantoni è giorno festivo (*Feiertag*). Le pantofole calde da casa in Svizzera si chiamano `die Finken`."
+      },
+      "examples": [
+        {
+          "de": "Wann hast du Geburtstag? — Am dreizehnten März. Und du?",
+          "ru": "Quando fai il compleanno? — Il tredici marzo. E tu?"
+        },
+        {
+          "de": "Alles Gute zum Geburtstag! Ich wünsche dir vor allem Gesundheit.",
+          "ru": "Buon compleanno! Ti auguro soprattutto salute."
+        },
+        {
+          "de": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+          "ru": "Gli ultimi due giorni di carnevale cadono il 27 e 28 febbraio."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2a",
+      "variant": "rule",
+      "badge": "Akkusativ · Pronomi",
+      "title": "Pronomi personali all'Akkusativ",
+      "body": "I pronomi personali all'*Akkusativ* (*Personalpronomen im Akkusativ*) rispondono alla domanda *Wen oder was?* («chi? che cosa?»). Servono quando l'azione ricade su una persona o una cosa, e sempre dopo la preposizione `für` («per»).\n\n## Come ricordare subito la tabella\n• **Cambiano solo cinque forme**\n  `ich → mich` (me) · `du → dich` (te) · `er → ihn` (lui) · `wir → uns` (noi) · `ihr → euch` (voi)\n• **Quattro forme restano uguali**\n  `es → es` (lo / esso) · `sie → sie` (la / loro) · `Sie → Sie` (Lei, cortese)",
+      "table": {
+        "caption": "Chi? (Nominativ) → Chi? Che cosa? (Akkusativ)",
+        "headers": [
+          "Nominativ",
+          "Akkusativ",
+          "Esempio con für"
+        ],
+        "rows": [
+          [
+            "**ich** (io)",
+            "**mich** (me)",
+            "*für mich*"
+          ],
+          [
+            "**du** (tu)",
+            "**dich** (te)",
+            "*für dich*"
+          ],
+          [
+            "**er** (lui)",
+            "**ihn** (lui)",
+            "*für ihn*"
+          ],
+          [
+            "**es** (esso)",
+            "**es** (lo / esso)",
+            "*für es*"
+          ],
+          [
+            "**sie** (lei)",
+            "**sie** (lei)",
+            "*für sie*"
+          ],
+          [
+            "**wir** (noi)",
+            "**uns** (noi)",
+            "*für uns*"
+          ],
+          [
+            "**ihr** (voi, amici)",
+            "**euch** (voi)",
+            "*für euch*"
+          ],
+          [
+            "**sie** (loro)",
+            "**sie** (loro)",
+            "*für sie*"
+          ],
+          [
+            "**Sie** (Lei, cortese)",
+            "**Sie** (Lei)",
+            "*für Sie*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Come distinguere le tre forme sie / Sie",
+        "text": "Il cortese `Sie` («Lei») si scrive sempre con la lettera maiuscola anche a metà frase: *Kann ich Sie etwas fragen?* Il minuscolo `sie` («lei» o «loro») si distingue dal contesto del dialogo."
+      },
+      "swissNote": {
+        "title": "Grosspapi, Grossmama e il saluto Hoi",
+        "text": "In Svizzera in famiglia il nonno e la nonna si chiamano spesso `der Grosspapi` / `der Grosspapa` e `die Grossmama` (*Ich habe dich sehr gern, Grosspapi!*). Un messaggio amichevole a un collega o conoscente inizia spesso con `Hoi`: *Hoi Leo! Kannst du mich später abholen?*"
+      },
+      "examples": [
+        {
+          "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+          "ru": "Ti voglio molto bene, nonno! — Anch'io a te."
+        },
+        {
+          "de": "Für mich gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für uns.",
+          "ru": "Per me ora fai parte della famiglia. Sei come una seconda figlia per noi."
+        },
+        {
+          "de": "Hast du schon ein Geschenk für ihn?",
+          "ru": "Hai già un regalo per lui?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2b",
+      "variant": "rule",
+      "badge": "Verbi con Akkusativ",
+      "title": "Dopo quali verbi si usa l'Akkusativ",
+      "body": "La maggior parte dei verbi d'azione in tedesco regge l'*Akkusativ* — il complemento oggetto diretto senza preposizione. Se il verbo risponde alla domanda «chi? che cosa?» (*amare, vedere, visitare, invitare*), usa `mich, dich, ihn, uns, euch`.",
+      "cards": [
+        {
+          "title": "Sentimenti e comunicazione",
+          "badge": "+ Akkusativ",
+          "lines": [
+            "**lieben / gern haben** — amare / voler bene\n*Ich liebe dich.* (Ti amo.) · *Ich habe dich sehr gern.* (Ti voglio molto bene.)",
+            "**anrufen** — chiamare al telefono qualcuno\n*Ich rufe dich heute Abend an.* (Ti chiamo stasera.)",
+            "**fragen** — chiedere a qualcuno\n*Kann ich Sie etwas fragen?* (Posso chiederLe una cosa?)",
+            "**einladen** — invitare qualcuno\n*Ich lade euch herzlich ein.* (Vi invito cordialmente.)"
+          ]
+        },
+        {
+          "title": "Incontri e azioni",
+          "badge": "+ Akkusativ",
+          "lines": [
+            "**besuchen / sehen / kennen** — andare a trovare / vedere / conoscere\n*Ich besuche euch am Sonntag.* (Vengo a trovarvi domenica.)",
+            "**abholen / mitnehmen** — passare a prendere / portare con sé\n*Nimmst du mich mit?* (Mi porti con te?) · *Ich hole dich ab.* (Passo a prenderti.)",
+            "**vergessen / empfehlen** — dimenticare / consigliare\n*Vergiss sie nicht!* (Non dimenticarli!) · *Ich kann es empfehlen.* (Posso consigliarlo.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Trappola con il verbo anrufen",
+        "text": "In italiano si può dire «telefonare *a qualcuno*», ma il verbo tedesco `anrufen` regge sempre l'*Akkusativ* (letteralmente «chiamare qualcuno»): *Ich rufe **dich** an*, *Ruf **mich** bitte an!* (non *dir / mir*)."
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, Frau Schubiger, kann ich Sie etwas fragen?",
+          "ru": "Mi scusi, signora Schubiger, posso chiederLe una cosa?"
+        },
+        {
+          "de": "Hallo Mama, hallo Papa, ich besuche euch am Sonntag. Okay?",
+          "ru": "Ciao mamma, ciao papà, vengo a trovarvi domenica. Va bene?"
+        },
+        {
+          "de": "Ich fahre später in die Stadt. — Wunderbar! Nimmst du mich mit?",
+          "ru": "Più tardi vado in città. — Meraviglioso! Mi porti con te?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2c",
+      "variant": "rule",
+      "badge": "Sostituzione dei nomi",
+      "title": "Come sostituire un oggetto con il pronome e chiedere aiuto",
+      "body": "Per non ripetere lo stesso sostantivo nel dialogo, lo si sostituisce con il pronome all'*Akkusativ*. La scelta dipende rigorosamente dall'articolo tedesco della parola.\n\n## L'articolo indica il pronome\n• **Maschile (der) → ihn**\n  *der Wein* (vino) · *der Laptop* (portatile) · *der Rock* (gonna) · *der Film* (film) → `ihn`\n• **Neutro (das) → es**\n  *das Geschenk* (regalo) · *das Dessert* (dessert) · *das Bad* (bagno) · *das Auto* (auto) · *das Geschirr* (stoviglie) → `es`\n• **Femminile (die) e plurale → sie**\n  *die Pizza* (pizza) · *die Küche* (cucina) · *die Bluse* (camicetta) · *die Getränke* (bibite) · *die Blumen* (fiori) → `sie`",
+      "cards": [
+        {
+          "title": "È già tutto fatto (Perfekt + Akkusativ)",
+          "badge": "Dialogo",
+          "lines": [
+            "Ich muss noch **den Wein** holen. — Ich habe **ihn** schon geholt.\nDevo ancora prendere il vino. — L'ho già preso.",
+            "Wir müssen noch **das Dessert** machen. — Ich habe **es** schon gemacht.\nDobbiamo ancora preparare il dessert. — L'ho già preparato.",
+            "Wir müssen noch **die Küche** putzen. — Ich habe **sie** schon geputzt.\nDobbiamo ancora pulire la cucina. — L'ho già pulita.",
+            "Vergiss **die Blumen** nicht! — Ich habe **sie** schon gekauft.\nNon dimenticare i fiori! — Li ho già comprati."
+          ]
+        },
+        {
+          "title": "Chiedere aiuto (Um Hilfe bitten)",
+          "badge": "Richiesta",
+          "lines": [
+            "Mein **Laptop** ist kaputt. Kannst du **ihn** bitte reparieren?\nIl mio portatile è rotto. Puoi ripararlo per favore?",
+            "Meine **Bluse** ist schmutzig. Kannst du **sie** bitte waschen?\nLa mia camicetta è sporca. Puoi lavarla per favore?",
+            "Mein **Velo** ist kaputt. Vielleicht kannst du **es** reparieren.\nLa mia bicicletta è rotta. Forse puoi ripararla."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Segui il genere tedesco, non quello italiano",
+        "text": "Il genere italiano spesso inganna: *der Rock* (la gonna) in tedesco è maschile → `ihn` (*Ich finde ihn nicht so schön*). Invece *das Auto* (l'auto) e *das Velo* (la bicicletta) sono neutri → `es` (*Ich liebe es einfach!*)."
+      },
+      "swissNote": {
+        "title": "das Velo, die Reception e an meinen Geburtstag",
+        "text": "In Svizzera la bicicletta è sempre `das Velo` (neutro → `es`), la reception in albergo si scrive alla francese `die Reception` (*Wo finde ich die Reception? — Sie finden sie da hinten*), e per il compleanno si usa spesso la preposizione `an`: *Hakim kommt auch an meinen Geburtstag.*"
+      },
+      "examples": [
+        {
+          "de": "Kaufst du den Rock? — Nein, ich finde ihn nicht so schön.",
+          "ru": "Compri questa gonna? — No, non la trovo così bella."
+        },
+        {
+          "de": "Das ist mein Auto. Es ist neu. Ich liebe es einfach!",
+          "ru": "Questa è la mia auto. È nuova. La adoro semplicemente!"
+        },
+        {
+          "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+          "ru": "Il mio portatile è rotto. Puoi ripararlo per favore?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3a",
+      "variant": "rule",
+      "badge": "Congiunzione denn",
+      "title": "La causa con denn (posizione 0)",
+      "body": "La congiunzione *denn* (*Konjunktion denn* — «perché», «poiché») collega due frasi indipendenti e spiega il motivo. Davanti a `denn` si mette sempre la virgola.\n\n## Regola principale — posizione 0\n• **L'ordine delle parole non cambia**\n  `denn` sta alla posizione zero e non toglie il posto al soggetto. Subito dopo inizia una frase normale: al 1° posto il soggetto o il tempo, al 2° posto il verbo coniugato.\n• **Ordine normale (soggetto al 1° posto)**\n  *Sie feiern Abschied, **denn** Lara und Tim **reisen** nach Hause.* — Festeggiano l'addio, perché Lara e Tim tornano a casa.\n• **Tempo al 1° posto (inversione)**\n  *Frau Nehm putzt die Wohnung, **denn** heute Abend **kommen** Freunde.* — La signora Nehm pulisce l'appartamento, perché stasera vengono degli amici. Il verbo `kommen` resta al 2° posto.",
+      "table": {
+        "caption": "Ordine delle parole dopo la congiunzione denn",
+        "headers": [
+          "Posizione 0",
+          "Posizione 1",
+          "Posizione 2 (verbo) + resto"
+        ],
+        "rows": [
+          [
+            "**denn**",
+            "er",
+            "**hat** nicht genug Geld."
+          ],
+          [
+            "**denn**",
+            "heute Abend",
+            "**kommen** Freunde."
+          ],
+          [
+            "**denn**",
+            "in einer Stunde",
+            "**ist** ihr Flug."
+          ],
+          [
+            "**denn**",
+            "ein Trambillett",
+            "**kostet** nicht viel."
+          ],
+          [
+            "**denn**",
+            "sie",
+            "**geht** an eine Hochzeit."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Non mandare il verbo in fondo dopo denn",
+        "text": "Nel parlato ricorre spesso un'altra congiunzione causale, `weil`, che manda il verbo alla fine della frase. Dopo `denn` invece non si fa: il verbo coniugato resta sempre rigorosamente al 2° posto."
+      },
+      "swissNote": {
+        "title": "an eine Hochzeit, das Tram e das Trambillett",
+        "text": "In Svizzera a una festa, a un matrimonio o a un party si va con la preposizione `an`: *an die Abschiedsfeier kommen*, *an eine Hochzeit gehen*. Il tram è neutro — `das Tram`, e il biglietto del tram si chiama `das Trambillett` (*Stefan nimmt gern das Tram, denn ein Trambillett kostet nicht viel*)."
+      },
+      "examples": [
+        {
+          "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+          "ru": "Oggi festeggiamo l'addio, perché la settimana prossima il corso di tedesco finisce."
+        },
+        {
+          "de": "Meine Grossmutter fährt viel Velo, denn sie hat keinen Führerausweis.",
+          "ru": "Mia nonna va molto in bicicletta, perché non ha la patente."
+        },
+        {
+          "de": "Herr Illi kann nicht zur Arbeit fahren, denn heute fahren die S-Bahnen nicht.",
+          "ru": "Il signor Illi non può andare al lavoro, perché oggi i treni S-Bahn non circolano."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3b",
+      "variant": "rule",
+      "badge": "Congiunzioni e fonetica",
+      "title": "Virgole e intonazione con denn, und, aber, oder",
+      "body": "Le congiunzioni `denn`, `und`, `aber` e `oder` seguono la stessa regola: stanno tutte in posizione 0 e lasciano il verbo al 2° posto. Si distinguono per significato, virgola e intonazione (*Phonetik*).",
+      "table": {
+        "caption": "Le quattro congiunzioni di posizione 0",
+        "headers": [
+          "Congiunzione",
+          "Virgola",
+          "Esempio e traduzione"
+        ],
+        "rows": [
+          [
+            "**denn** (perché)",
+            "sempre",
+            "*…, denn nächste Woche ist der Kurs fertig.* (perché la settimana prossima il corso finisce)"
+          ],
+          [
+            "**aber** (ma)",
+            "sempre",
+            "*…, aber ich habe kein Geld.* (ma non ho soldi)"
+          ],
+          [
+            "**und** (e)",
+            "di solito no",
+            "*Ich bringe Salat mit und Peter kauft Getränke.* (Porto l'insalata e Peter compra le bibite)"
+          ],
+          [
+            "**oder** (o / oppure)",
+            "di solito no",
+            "*Kommst du um drei oder erst um fünf?* (Vieni alle tre o solo alle cinque?)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Melodia della frase (Phonetik)",
+        "text": "Nelle affermazioni con `denn`, `und`, `aber`, `oder` la voce alla fine della prima parte resta sospesa sullo stesso tono (segnale che il discorso continua), mentre alla fine scende: *Ich möchte gern ein Auto kaufen, aber ich habe kein Geld.*\n\nNelle domande di scelta con `oder` la voce sale sulla prima opzione e scende sulla seconda: *Trinkst du einen Kaffee oder möchtest du lieber einen Tee?*"
+      },
+      "examples": [
+        {
+          "de": "Ich bringe einen Salat mit und Peter kauft die Getränke.",
+          "ru": "Porto un'insalata e Peter compra le bibite."
+        },
+        {
+          "de": "Ich möchte gern ein Auto kaufen, aber ich habe kein Geld.",
+          "ru": "Vorrei comprare volentieri una macchina, ma non ho soldi."
+        },
+        {
+          "de": "Kommst du um drei Uhr oder kannst du erst um fünf kommen?",
+          "ru": "Vieni alle tre o puoi venire solo alle cinque?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3c",
+      "variant": "rule",
+      "badge": "Accettare e rifiutare",
+      "title": "Come accettare o rifiutare cortesemente un invito",
+      "body": "A un invito è buona norma rispondere in tempo — in tedesco esiste l'espressione fissa `Bescheid geben` («far sapere», «rispondere»). L'accettazione si chiama *Zusage*, il rifiuto — *Absage*.\n\n## Da cosa è composto un rifiuto cortese\n• **Prima il ringraziamento o il dispiacere**\n  `Vielen Dank für die Einladung.` (Molte grazie per l'invito.) · `Tut mir leid, …` (Mi dispiace, …)\n• **Poi il rifiuto con leider e il motivo con denn o aber**\n  `Leider kann ich nicht kommen, denn ich muss arbeiten.` (Purtroppo non posso venire, perché devo lavorare.)",
+      "cards": [
+        {
+          "title": "Accettare l'invito (Zusagen)",
+          "badge": "Zusage",
+          "lines": [
+            "**Super Idee. Ich komme gern!**\nOttima idea. Vengo volentieri!",
+            "**Danke für die Einladung! Ich bin dabei.**\nGrazie per l'invito! Ci sono (partecipo).",
+            "**Vielen Dank! Bis Freitag im Restaurant.**\nMolte grazie! A venerdì al ristorante."
+          ]
+        },
+        {
+          "title": "Rifiutare cortesemente (Absagen)",
+          "badge": "Absage",
+          "lines": [
+            "**Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn …**\nMolte grazie per l'invito. Purtroppo non posso venire, perché …",
+            "**Ich kann leider nicht mitkommen, denn ich habe am Abend noch einen Termin.**\nPurtroppo non posso venire con voi, perché la sera ho un altro appuntamento.",
+            "**Tut mir leid, aber ich muss arbeiten. Am Freitag habe ich Nachtschicht.**\nMi dispiace, ma devo lavorare. Venerdì ho il turno di notte."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Non sbagliare il verbo in Bescheid geben",
+        "text": "L'espressione si costruisce sempre con il verbo `geben` (non `haben` e non `machen`): *Gebt bitte Bescheid bis 25. November* (Fate sapere per favore entro il 25 novembre) · *Bitte geben Sie bis Mittwoch Bescheid* (Per favore faccia sapere entro mercoledì)."
+      },
+      "examples": [
+        {
+          "de": "Liebe Lara, lieber Tim! Leider kann ich nicht kommen, denn ich habe am Abend noch einen Kurs.",
+          "ru": "Cara Lara, caro Tim! Purtroppo non posso venire, perché la sera ho un altro corso."
+        },
+        {
+          "de": "Danke für die Einladung! Ich bin dabei. Bis morgen im Kurs.",
+          "ru": "Grazie per l'invito! Ci sono. A domani al corso."
+        },
+        {
+          "de": "Ich kann leider nicht mitkommen, denn mein Flug nach Hause ist schon am Freitagmittag. Schade!",
+          "ru": "Purtroppo non posso venire con voi, perché il mio volo per casa è già venerdì a mezzogiorno. Peccato!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4a",
+      "variant": "rule",
+      "badge": "Il verbo werden",
+      "title": "Coniugazione di werden e parlare dell'età",
+      "body": "Quando si parla dell'età attuale, si usa il verbo `sein` (*Ich bin 29*). Per dire invece quanti anni **compie** una persona al prossimo compleanno, si usa il verbo *werden* («diventare»): *Am Donnerstag werde ich 30!* Al passato (*Perfekt*) forma `ist geworden`.",
+      "table": {
+        "caption": "Coniugazione del verbo werden al presente",
+        "headers": [
+          "Persona",
+          "Forma",
+          "Esempio"
+        ],
+        "rows": [
+          [
+            "**ich**",
+            "**werde**",
+            "*Ich werde nächste Woche 40.*"
+          ],
+          [
+            "**du**",
+            "**wirst**",
+            "*Was? Du wirst schon 30?!*"
+          ],
+          [
+            "**er / es / sie**",
+            "**wird**",
+            "*Grosspapa wird am Samstag 75.*"
+          ],
+          [
+            "**wir**",
+            "**werden**",
+            "*Wir werden zusammen 65.*"
+          ],
+          [
+            "**ihr**",
+            "**werdet**",
+            "*Wie alt werdet ihr?*"
+          ],
+          [
+            "**sie / Sie**",
+            "**werden**",
+            "*Sie werden heute 80, Frau Becker?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Tre trappole frequenti in werden",
+        "text": "Alla 2ª e 3ª persona singolare la vocale della radice `e` cambia in `i`: con `du` cade la `d` — **du wirst** (non *wirdst*), con `er / es / sie` manca la `-t` finale — **er wird** (non *wirdt*). Con `ihr` ricompare la `-e-`: **ihr werdet**."
+      },
+      "examples": [
+        {
+          "de": "Am Donnerstag werde ich 30! Das müssen wir feiern.",
+          "ru": "Giovedì compio 30 anni! Dobbiamo festeggiare."
+        },
+        {
+          "de": "Mein Arbeitskollege Urs wird am 21. Mai 49.",
+          "ru": "Il mio collega Urs il 21 maggio compie 49 anni."
+        },
+        {
+          "de": "Mein Mann und ich, wir werden dieses Jahr zusammen 65 Jahre alt.",
+          "ru": "Io e mio marito quest'anno compiamo insieme 65 anni."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4b",
+      "variant": "rule",
+      "badge": "Il verbo einladen",
+      "title": "Come invitare: einladen + Akkusativ + zu + Dativ",
+      "body": "Il verbo `einladen` («invitare») segue tre regole insieme: stacca il prefisso `ein` in fondo, mette l'invitato all'*Akkusativ* e richiede `zu + Dativ` davanti al nome dell'evento.\n\n## Tre passi per costruire la frase\n• **Il prefisso ein va in fondo (con du ed er cambia la vocale)**\n  *Ich **lade** … **ein*** (invito) · *du **lädst** … **ein*** (inviti) · *er/sie **lädt** … **ein*** (invita)\n• **Chi invitiamo — Akkusativ**\n  *dich* (te) · *euch* (voi) · *Sie* (Lei) · *alle Freunde* (tutti gli amici)\n• **Dove invitiamo — zu + Dativ**\n  maschile e neutro (`der / das`) → `zum` / `zu meinem` · femminile (`die`) → `zur` / `zu meiner`",
+      "table": {
+        "caption": "L'evento dopo einladen zu + Dativ",
+        "headers": [
+          "Evento (articolo)",
+          "Forma fusa (zum / zur)",
+          "Con possessivo"
+        ],
+        "rows": [
+          [
+            "**der** Geburtstag / Apéro",
+            "**zum** Geburtstag / Apéro",
+            "**zu meinem** Geburtstag"
+          ],
+          [
+            "**das** Grillfest / Sommerfest",
+            "**zum** Grillfest / Sommerfest",
+            "**zu unserem** Sommerfest"
+          ],
+          [
+            "**die** Party / Feier",
+            "**zur** Party / Feier",
+            "**zu meiner** Party / Feier"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "La parola corta dazu («a ciò / all'evento»)",
+        "text": "Se l'occasione è già stata nominata nella prima parte della frase, nella seconda si sostituisce comodamente con `dazu`: *Ich möchte meinen Geburtstag feiern und lade Dich **dazu** ein.* (Voglio festeggiare il mio compleanno e ti invito a parteciparvi.)"
+      },
+      "swissNote": {
+        "title": "Apéro, Cervelat e Wienerli alle feste",
+        "text": "Sul lavoro in Svizzera un commiato o un compleanno si festeggia quasi sempre con `der Apéro` — un rinfresco informale con bibite e stuzzichini (*Ich lade Sie alle zum Apéro ein*). Alle feste estive accanto al `Bratwurst` si griglia immancabilmente la salsiccia svizzera `der Cervelat`, mentre in mensa ai colleghi si offrono spesso `Wienerli und Kartoffelsalat` (würstel con insalata di patate)."
+      },
+      "examples": [
+        {
+          "de": "Ich lade dich zu meiner Party ein.",
+          "ru": "Ti invito alla mia festa."
+        },
+        {
+          "de": "Ich möchte meinen Abschied mit Ihnen feiern und lade Sie alle zum Apéro ein.",
+          "ru": "Vorrei festeggiare il mio commiato con voi e vi invito tutti all'apéro."
+        },
+        {
+          "de": "Wir laden alle herzlich zu unserem Sommerfest im Kindergarten ein.",
+          "ru": "Invitiamo tutti cordialmente alla nostra festa d'estate alla scuola dell'infanzia."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4c",
+      "variant": "swiss",
+      "badge": "In Svizzera · Inviti",
+      "title": "Come scrivere un invito ad amici e colleghi",
+      "body": "Ogni invito (*die Einladung*) è composto da cinque brevi blocchi: formula di apertura (*Anrede*), motivo (*Grund*), data e luogo (*Zeit / Ort*), richiesta di risposta (*Frage / Bitte*) e saluto finale (*Gruss*).\n\n## Espressioni fisse sul tema delle feste\n• **Organizzare e festeggiare**\n  `ein Fest organisieren` (organizzare una festa) · `Geburtstag feiern` (festeggiare il compleanno) · `Gäste einladen` (invitare ospiti)\n• **Scrivere, regali e auguri**\n  `eine Einladung schreiben` (scrivere un invito) · `ein Geschenk kaufen` (comprare un regalo) · `Glück wünschen` (augurare fortuna) · `Bescheid geben` (far sapere)",
+      "cards": [
+        {
+          "title": "Agli amici (con «du»)",
+          "badge": "Informale",
+          "lines": [
+            "**Anrede:** Liebe Vanessa / Lieber Paul\nCara Vanessa / Caro Paul",
+            "**Grund:** Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.\nGiovedì compio 30 anni! Ti invito alla mia festa.",
+            "**Wann / Wo:** Samstag, 19. August, ab 19 Uhr, bei mir zu Hause.\nSabato 19 agosto, dalle 19, a casa mia.",
+            "**Bitte & Gruss:** Kannst Du kommen? Ich würde mich freuen. Bitte gib Bescheid bis … / Viele Grüsse / Herzliche Grüsse\nPuoi venire? Ne sarei felice. Per favore fammi sapere entro … / Tanti saluti / Cordiali saluti"
+          ]
+        },
+        {
+          "title": "Ai colleghi e formale (con «Sie»)",
+          "badge": "Formale",
+          "lines": [
+            "**Anrede:** Liebe Mitarbeiterinnen und Mitarbeiter / Liebe Kolleginnen und Kollegen\nGentili collaboratrici e collaboratori / Cari colleghi e colleghe",
+            "**Grund:** Ganz herzlich möchten wir Sie zu unserer Weihnachtsfeier einladen.\nDesideriamo invitarVi di cuore alla nostra festa di Natale.",
+            "**Bitte:** Wir freuen uns auf Ihr Kommen. Bitte melden Sie sich bis 1. Dezember an.\nSaremo lieti della Vostra presenza. Vi preghiamo di iscriverVi entro il 1° dicembre.",
+            "**Gruss:** Freundliche Grüsse / Herzliche Grüsse\nCordiali saluti / Un caro saluto"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Ich würde mich freuen e le maiuscole Du / Dich",
+        "text": "La frase *Ich würde mich freuen* («Ne sarei molto felice») è il modo più naturale per chiudere un invito. Nelle lettere personali e nei biglietti i pronomi `Du`, `Dich`, `Euch` si scrivono spesso con la maiuscola in segno di attenzione verso l'amico, anche se la minuscola `du / dich` è altrettanto corretta."
+      },
+      "swissNote": {
+        "title": "Impostazione di lettere ed E-Mail in Svizzera",
+        "text": "In Svizzera dopo l'apertura (`Liebe Vanessa`, `Liebe Mitarbeiterinnen und Mitarbeiter`, `Liebe Kolleginnen und Kollegen`) non si mette la virgola, e il paragrafo successivo inizia con la maiuscola. Dopo la chiusura `Viele Grüsse`, `Herzliche Grüsse`, `Freundliche Grüsse` non si mettono né la virgola né il punto esclamativo."
+      },
+      "examples": [
+        {
+          "de": "Am Mittwoch habe ich Geburtstag und werde 33 Jahre alt! Ich lade Dich zu Kaffee und Kuchen ein.",
+          "ru": "Mercoledì è il mio compleanno e compio 33 anni! Ti invito per caffè e torta."
+        },
+        {
+          "de": "Ganz herzlich möchten wir Sie auch dieses Jahr zu unserer Weihnachtsfeier im Restaurant Lindenhof einladen.",
+          "ru": "Desideriamo invitarVi di cuore anche quest'anno alla nostra festa di Natale al ristorante Lindenhof."
+        },
+        {
+          "de": "Wann und wo: am Freitag, 29.3., um 15 Uhr in meinem Büro. Bitte geben Sie bis Mittwoch Bescheid.",
+          "ru": "Quando e dove: venerdì 29.03 alle 15 nel mio ufficio. Per favore fate sapere entro mercoledì."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5a",
+      "variant": "rule",
+      "badge": "Feste e auguri",
+      "title": "Feste principali e formule di auguri",
+      "body": "Ogni festa importante in tedesco ha la propria formula fissa di auguri. Il verbo `gratulieren` («congratularsi / fare gli auguri») richiede sempre la preposizione `zu` con il *Dativ*: *zur Hochzeit* (`die Hochzeit`), *zum Geburtstag* (`der Geburtstag`).\n\n## Perché in Herzlichen Glückwunsch c'è -en\nLa formula breve `Herzlichen Glückwunsch!` è l'abbreviazione della frase completa *Ich wünsche dir einen herzlichen Glückwunsch*. Il sostantivo maschile `der Glückwunsch` è all'*Akkusativ*, quindi l'aggettivo prende la desinenza `-en`.",
+      "table": {
+        "caption": "Feste, date e formule di auguri",
+        "headers": [
+          "Festa e simboli",
+          "Come fare gli auguri"
+        ],
+        "rows": [
+          [
+            "**Ostern** (in primavera)\n*die Ostereier, der Osterhase*",
+            "**Frohe Ostern!**\nBuona Pasqua!"
+          ],
+          [
+            "**Weihnachten** (25. Dezember)\n*der Christbaum, das Christkind*",
+            "**Schöne Weihnachten!**\nBuon Natale!"
+          ],
+          [
+            "**Silvester / Neujahr** (31.12. / 1.1.)\n*das Feuerwerk*",
+            "**(Ein) Gutes neues Jahr!**\nBuon anno!"
+          ],
+          [
+            "**die Hochzeit** (matrimonio)\n*der Hochzeitstag* (anniversario)",
+            "**Wir gratulieren zur Hochzeit!**\nCongratulazioni per il matrimonio!"
+          ],
+          [
+            "**der Geburtstag** (compleanno)\n*das Geschenk, die Karte*",
+            "**Alles Gute zum Geburtstag!**\n**Herzlichen Glückwunsch!**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Articolo dei nomi delle feste",
+        "text": "Nel dizionario i nomi delle feste sono neutri singolari: `das Ostern`, `das Weihnachten`, `das Silvester`, `das Neujahr`. Nel parlato l'articolo davanti a questi nomi si omette quasi sempre: *Ostern kommt der Osterhase*, *Am 1. Januar ist Neujahr*."
+      },
+      "examples": [
+        {
+          "de": "Am 24. August sind Maria und Urs zehn Jahre verheiratet. Herzlichen Glückwunsch!",
+          "ru": "Il 24 agosto Maria e Urs compiono dieci anni di matrimonio. Tanti auguri!"
+        },
+        {
+          "de": "Wir gratulieren zur Hochzeit und wünschen euch viel Glück!",
+          "ru": "Congratulazioni per il matrimonio e vi auguriamo tanta felicità!"
+        },
+        {
+          "de": "Ich wünsche euch schöne Weihnachten und ein gutes neues Jahr!",
+          "ru": "Vi auguro buon Natale e un felice anno nuovo!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5b",
+      "variant": "swiss",
+      "badge": "In Svizzera · Tradizioni",
+      "title": "Come si festeggia in Svizzera e in altri paesi",
+      "body": "In Svizzera le feste invernali e primaverili hanno nomi, personaggi e usanze propri.",
+      "cards": [
+        {
+          "title": "Feste in Svizzera",
+          "badge": "Tradizioni svizzere",
+          "lines": [
+            "**6. Dezember: der Samichlaus & der Schmutzli**\nSan Nicolao (`Samichlaus`) e il suo compagno (`Schmutzli`) portano noci e dolci ai bambini.",
+            "**25. Dezember: an Weihnachten**\nI regali li porta `das Christkind` (Gesù Bambino), e l'albero di Natale si chiama `der Christbaum`.",
+            "**In primavera: an Ostern**\nA colazione si mangiano la torta dolce `Osterkuchen` e il pane intrecciato `der Zopf`, si gioca a `Eiertütsche` (si battono le uova sode una contro l'altra) e si cercano le `Ostereier` nascoste da `der Osterhase`.",
+            "**31. Dezember: an Silvester**\nA mezzanotte si fanno i fuochi d'artificio (`das Feuerwerk`) e ci si augura buon anno."
+          ]
+        },
+        {
+          "title": "Altre tradizioni dalle storie della lezione",
+          "badge": "Diversi paesi",
+          "lines": [
+            "**Capodanno e Natale il 7 gennaio**\nL'albero si prepara per Capodanno (*Neujahrsbaum*), i regali si scambiano il 31 dicembre, e il 7 gennaio si festeggia il Natale (i bambini ricevono regali un'altra volta).",
+            "**Festa dello zucchero (das Zuckerfest / Şeker Bayramı)**\nInizia il primo giorno dopo il mese di Ramadan e dura tre giorni: si pulisce casa a fondo (`sauber`), si va a trovare i parenti (`Verwandte`), e i bambini ricevono regali e dolci (`Süssigkeiten`)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Preposizione an davanti alle feste",
+        "text": "In Svizzera davanti ai nomi delle feste si usa la preposizione `an`: *an Ostern*, *an Weihnachten*, *an Silvester*, *an der Fasnacht*."
+      },
+      "examples": [
+        {
+          "de": "An Weihnachten bekommen alle Geschenke. Schöne Weihnachten!",
+          "ru": "A Natale tutti ricevono regali. Buon Natale!"
+        },
+        {
+          "de": "An Ostern gibt es Ostereier, Osterkuchen und Zopf. Frohe Ostern!",
+          "ru": "A Pasqua ci sono uova di Pasqua, torta pasquale e treccia Zopf. Buona Pasqua!"
+        },
+        {
+          "de": "Am 6. Dezember kommen der Samichlaus und der Schmutzli.",
+          "ru": "Il 6 dicembre arrivano Samichlaus e Schmutzli."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5c",
+      "variant": "swiss",
+      "badge": "In Svizzera · Locandine e Müesli",
+      "title": "Come leggere le locandine degli eventi e le parole svizzere",
+      "body": "Sulle locandine cittadine, sui siti e sui fogli informativi in Svizzera (*Veranstaltungshinweise*) i dati principali sono riassunti in righe brevi: tema, data, luogo e modalità di iscrizione.\n\n## Cosa cercare subito su un annuncio\n• **Formato e tema**\n  `Art` (tipo: *Infoveranstaltung*, *Messe*) · `Thema` (tema: *Hochzeit*, *Arbeitssuche*)\n• **Orario e luogo**\n  `Termin` (data e ora) · `Öffnungszeiten` (orari di apertura) · `Ort` (luogo) · `Abfahrt` (partenza dell'autobus)\n• **Iscrizione e organizzatore**\n  `Anmeldung: keine Anmeldung nötig` (nessuna iscrizione necessaria) · `Veranstalter` (organizzatore) · `Inhalt` (contenuto) · `Kontakt` (telefono ed E-Mail)",
+      "cards": [
+        {
+          "title": "Eventi e carriera in Svizzera",
+          "badge": "Fokus Beruf",
+          "lines": [
+            "**BIZ (Berufsinformationszentrum)**\nCentro gratuito di orientamento professionale: aiuta a scegliere un mestiere e a scrivere la *Bewerbung*.",
+            "**Lernende & Berufsbildner / Berufsbildnerin**\nApprendisti nella formazione duale (*Lehrberufe*) e i loro formatori nelle aziende.",
+            "**Coiffeuse / Coiffeur**\nParrucchiere / parrucchiera (in Svizzera si usa la parola francese al posto di *Friseur*).",
+            "**die Autogarage**\nAutofficina (*Ihr Auto hat ein Problem? Fahren Sie in die Autogarage.*)."
+          ]
+        },
+        {
+          "title": "Parole svizzere del finale di A1",
+          "badge": "Lessico svizzero",
+          "lines": [
+            "**das Müesli** vs **das «Müsli»**\n`Müesli` (con `ue`) è il muesli; il dialettale `Müsli` (con `ü`) è il topolino.",
+            "**Juhui!**\nGioioso «Evviva!» (*Juhui! Italien!* · *Juhui! Fertig mit A1!*).",
+            "**der Flohmarkt / die Sommerparty**\nMercatino delle pulci (`Kinderflohmarkt`) e festa estiva sul lago (*Tickets: 20 Franken*)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Perché in Svizzera si scrive Müesli e non Müsli",
+        "text": "La parola *Birchermüesli* è stata inventata a Zurigo. Nel tedesco svizzero `Müsli` con l'Umlaut `ü` significa «topolino» (*kleine Maus*), quindi la colazione di avena e frutta si scrive sempre con `ue`: `das Müesli`."
+      },
+      "examples": [
+        {
+          "de": "Infoveranstaltung im BIZ Olten: Thema Arbeitssuche, 18. Mai, 17–19 Uhr, keine Anmeldung nötig.",
+          "ru": "Incontro informativo al centro BIZ di Olten: tema ricerca lavoro, 18 maggio, ore 17–19, senza iscrizione."
+        },
+        {
+          "de": "Yvonne Hefti ist Coiffeuse von Beruf und besucht die Hochzeitsmesse in Bern.",
+          "ru": "Yvonne Hefti è parrucchiera di professione e visita la fiera degli sposi a Berna."
+        },
+        {
+          "de": "Juhui! Der A1-Deutschkurs ist fertig — bald geht es mit A2 weiter!",
+          "ru": "Evviva! Il corso di tedesco A1 è finito — presto si continua con l'A2!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-6a",
+      "variant": "tip",
+      "badge": "Riepilogo · Checklist",
+      "title": "Cinque errori frequenti prima della verifica",
+      "body": "Cinque errori frequenti nei temi della lezione — controlla la tabella prima della verifica finale.",
+      "swissNote": {
+        "title": "Termini svizzeri della lezione",
+        "text": "`bis am` + data · `an Ostern / an Weihnachten / an Silvester / an der Fasnacht / an eine Hochzeit` · lettera senza virgola dopo l'apertura e senza segni dopo `Freundliche Grüsse` · `Finken`, `Grosspapi`, `Apéro`, `Cervelat`, `Samichlaus`, `Christkind`, `Christbaum`, `Zopf`, `Eiertütsche`, `Müesli`, `Juhui!`, `Coiffeuse`, `Autogarage`, `BIZ`."
+      },
+      "examples": [
+        {
+          "de": "Am elften März werde ich 35 und lade euch alle herzlich zu meiner Feier ein.",
+          "ru": "L'undici marzo compio 35 anni e vi invito tutti di cuore alla mia festa."
+        },
+        {
+          "de": "Leider kann ich nicht an deine Party kommen, denn vom ersten bis am siebten Mai bin ich in den Ferien.",
+          "ru": "Purtroppo non posso venire alla tua festa, perché dal primo al sette maggio sono in ferie."
+        }
+      ],
+      "table": {
+        "caption": "Errori frequenti e forme corrette",
+        "headers": [
+          "Forma errata",
+          "Forma corretta"
+        ],
+        "rows": [
+          [
+            "*am **dreissigte** / am **dritte** Mai*",
+            "am **dreissigsten** / am **dritten** Mai *(`am` → `-n`, da 20 → `-sten`)*"
+          ],
+          [
+            "*Kannst du **er** reparieren?* *(der Laptop)*",
+            "Kannst du **ihn** reparieren? *(Akkusativ maschile → `ihn`)*"
+          ],
+          [
+            "*…, denn sie an eine Hochzeit **geht***",
+            "…, denn sie **geht** an eine Hochzeit *(`denn` = posizione 0)*"
+          ],
+          [
+            "*Du **werdest** 30 / Er **wirdt** 30*",
+            "Du **wirst** 30 / Er **wird** 30 *(forme speciali di `werden`)*"
+          ],
+          [
+            "*Ich lade dich **an** Geburtstag ein*",
+            "Ich lade dich **zum** Geburtstag **ein** *(`einladen zu + Dativ`)*"
+          ]
+        ]
+      }
+    }
+  ],
+  "cheatsheet": {
+    "title": "Le 10 frasi chiave della lezione",
+    "intro": "Frasi di riferimento per tutti i temi della lezione.",
+    "items": [
+      {
+        "de": "Wann hast du Geburtstag? — Ich habe am 13. März Geburtstag.",
+        "ru": "Quando compi gli anni? — Compio gli anni il 13 marzo."
+      },
+      {
+        "de": "Vom ersten bis am siebten Mai habe ich Ferien.",
+        "ru": "Dal primo al sette maggio sono in ferie."
+      },
+      {
+        "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+        "ru": "Ti voglio molto bene, nonno! — Anch'io a te."
+      },
+      {
+        "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "ru": "Il mio portatile è rotto. Puoi ripararlo per favore?"
+      },
+      {
+        "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+        "ru": "Oggi festeggiamo l'addio, perché la settimana prossima il corso di tedesco finisce."
+      },
+      {
+        "de": "Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn ich habe Nachtschicht.",
+        "ru": "Molte grazie per l'invito. Purtroppo non posso venire, perché ho il turno di notte."
+      },
+      {
+        "de": "Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.",
+        "ru": "Giovedì compio 30 anni! Ti invito alla mia festa."
+      },
+      {
+        "de": "Ich lade Sie alle zum Apéro ein. Bitte geben Sie bis Mittwoch Bescheid.",
+        "ru": "Vi invito tutti all'apéro. Per favore fate sapere entro mercoledì."
+      },
+      {
+        "de": "Alles Gute zum Geburtstag! Ich wünsche dir viel Glück und vor allem Gesundheit.",
+        "ru": "Buon compleanno! Ti auguro tanta fortuna e soprattutto salute."
+      },
+      {
+        "de": "Frohe Ostern! / Schöne Weihnachten! / Ein gutes neues Jahr! / Wir gratulieren zur Hochzeit!",
+        "ru": "Buona Pasqua! / Buon Natale! / Buon anno! / Congratulazioni per il matrimonio!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Passo 1",
+      "title": "Numeri ordinali, date e mesi",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, compleanni e Fasnacht",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Passo 2",
+      "title": "Pronomi all'Akkusativ e richieste",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, verbi, für e aiuto",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Passo 3",
+      "title": "Congiunzione denn, risposte e intonazione",
+      "subtitle": "Causa in posizione 0, virgole, accettazione, rifiuto cortese e fonetica",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Passo 4",
+      "title": "Il verbo werden e gli inviti",
+      "subtitle": "Coniugazione di werden, einladen zu + Dativ, Apéro e lettere in Svizzera",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Passo 5",
+      "title": "Feste, tradizioni e locandine svizzere",
+      "subtitle": "Ostern, Weihnachten, Silvester, Samichlaus, BIZ e Müesli",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Riepilogo",
+      "title": "Cinque errori frequenti",
+      "subtitle": "Verifica di date, pronomi, congiunzione denn, werden e inviti",
+      "minutes": 5,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l14-s1-01",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Numeri ordinali",
+      "type": "choice",
+      "promptRu": "Scegli la data giusta per «il 7 maggio» alla domanda «Quando?»:",
+      "contextDe": "___ Mai muss Bruno zum Zahnarzt.",
+      "options": [
+        "Am siebten",
+        "Am siebente",
+        "Der siebte",
+        "Am siebsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il numero `7.` è un'eccezione (`siebt-`), rientra nella fascia `1.–19.` (`-te`), e dopo la preposizione `am` al *Dativ* aggiunge `-n`: **Am siebten Mai**."
+    },
+    {
+      "id": "l14-s1-02",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Date e periodi",
+      "type": "cloze",
+      "promptRu": "Inserisci le forme giuste dei numeri ordinali per «30.» e «1.»:",
+      "parts": [
+        "Am ",
+        " November reist Lara ab. Vom ",
+        " bis am siebten Mai hat Bruno frei."
+      ],
+      "bank": [
+        "dreissigsten",
+        "dreissigste",
+        "ersten",
+        "erste",
+        "dreissigten"
+      ],
+      "answers": [
+        "dreissigsten",
+        "ersten"
+      ],
+      "translationRu": "Il trenta novembre Lara parte. Dal primo al sette maggio Bruno è libero.",
+      "explanationRu": "Dal 20 in poi si usa la desinenza `-ste`, dopo `am` — `-sten` (**dreissigsten**, con `ss`). Per il 1° c'è la radice speciale `erst-`, dopo `vom` — **ersten**."
+    },
+    {
+      "id": "l14-s1-03",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Mesi e preposizioni",
+      "type": "match",
+      "promptRu": "Collega la situazione all'espressione tedesca corretta:",
+      "pairs": [
+        {
+          "left": "in agosto (solo il mese)",
+          "right": "im August"
+        },
+        {
+          "left": "il 13 marzo (giorno e mese)",
+          "right": "am 13. März"
+        },
+        {
+          "left": "al carnevale di Basilea",
+          "right": "an der Fasnacht"
+        },
+        {
+          "left": "fino al 28 febbraio (uso svizzero)",
+          "right": "bis am 28. Februar"
+        }
+      ],
+      "explanationRu": "Con il solo mese si usa `im`, con la data precisa `am`, mentre in Svizzera per la data finale si dice `bis am` e `an der Fasnacht`."
+    },
+    {
+      "id": "l14-s1-04",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Frase con la data",
+      "type": "builder",
+      "promptRu": "Componi la frase: «Il quindici gennaio Tim comincia a lavorare»:",
+      "translationRu": "Il quindici gennaio Tim inizia il lavoro.",
+      "correctTokens": [
+        "Am",
+        "fünfzehnten",
+        "Januar",
+        "fängt",
+        "Tim",
+        "mit",
+        "der",
+        "Arbeit",
+        "an"
+      ],
+      "distractors": [
+        "fünfzehnte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Tim",
+          "fängt",
+          "am",
+          "fünfzehnten",
+          "Januar",
+          "mit",
+          "der",
+          "Arbeit",
+          "an"
+        ]
+      ],
+      "explanationRu": "La data `Am fünfzehnten Januar` occupa il 1° posto, il verbo coniugato **fängt** sta al 2° posto e il prefisso separabile **an** va in fondo."
+    },
+    {
+      "id": "l14-s2-01",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Pronomi e für",
+      "type": "cloze",
+      "promptRu": "Inserisci i pronomi giusti all'Akkusativ (per me / per noi):",
+      "parts": [
+        "Für ",
+        " gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für ",
+        "."
+      ],
+      "bank": [
+        "mich",
+        "ich",
+        "uns",
+        "wir",
+        "dich"
+      ],
+      "answers": [
+        "mich",
+        "uns"
+      ],
+      "translationRu": "Per me ora fai parte della famiglia. Sei come una seconda figlia per noi.",
+      "explanationRu": "La preposizione `für` regge sempre l'*Akkusativ*: `ich` → **mich**, `wir` → **uns**."
+    },
+    {
+      "id": "l14-s2-02",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Akkusativ nel dialogo",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta di cortesia per rivolgerti alla signora Schubiger:",
+      "contextDe": "Entschuldigung, Frau Schubiger, kann ich ___ etwas fragen?",
+      "options": [
+        "Sie",
+        "euch",
+        "dich",
+        "ihr"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il verbo `fragen` regge l'*Akkusativ*. Il cortese `Sie` (Lei) all'*Akkusativ* mantiene la forma **Sie** e si scrive sempre con la maiuscola."
+    },
+    {
+      "id": "l14-s2-03",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Sostituzione dell'oggetto",
+      "type": "cloze",
+      "promptRu": "Sostituisci gli oggetti evidenziati con i pronomi all'Akkusativ (`der Wein`, `das Dessert`, `die Küche`):",
+      "parts": [
+        "Ich muss noch den Wein holen. — Ich habe ",
+        " schon geholt. Und das Dessert? — Ich habe ",
+        " schon gemacht. Und die Küche? — Ich habe ",
+        " schon geputzt."
+      ],
+      "bank": [
+        "ihn",
+        "es",
+        "sie",
+        "er",
+        "mich"
+      ],
+      "answers": [
+        "ihn",
+        "es",
+        "sie"
+      ],
+      "translationRu": "Devo ancora prendere il vino. — L'ho già preso. E il dessert? — L'ho già fatto. E la cucina? — L'ho già pulita.",
+      "explanationRu": "Segui l'articolo: `der Wein` → **ihn**, `das Dessert` → **es**, `die Küche` → **sie**."
+    },
+    {
+      "id": "l14-s2-04",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Richiesta di aiuto",
+      "type": "dialogue",
+      "situationRu": "Ti si è rotto il portatile (`der Laptop`). Chiedi aiuto a un amico.",
+      "speakerName": "Tim",
+      "speakerLineDe": "Was ist los? Brauchst du Hilfe?",
+      "speakerLineRu": "Che succede? Ti serve aiuto?",
+      "options": [
+        "Ja, mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du er bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du sie bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du es bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La parola `der Laptop` è maschile, quindi all'*Akkusativ* si sostituisce con **ihn**, e «riparare» si dice `reparieren`."
+    },
+    {
+      "id": "l14-s3-01",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Ordine delle parole con denn",
+      "type": "choice",
+      "promptRu": "Scegli il proseguimento grammaticalmente corretto dopo la congiunzione denn:",
+      "contextDe": "Alina gibt das Gepäck ab, ___",
+      "options": [
+        "denn in einer Stunde ist ihr Flug.",
+        "denn in einer Stunde ihr Flug ist.",
+        "denn ist ihr Flug in einer Stunde.",
+        "denn ihr Flug in einer Stunde ist."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La congiunzione `denn` sta in posizione 0. Al 1° posto qui c'è il tempo `in einer Stunde`, quindi il verbo **ist** deve stare al 2° posto."
+    },
+    {
+      "id": "l14-s3-02",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Abbina la causa",
+      "type": "match",
+      "promptRu": "Abbina la causa logica con denn a ciascuna frase:",
+      "pairs": [
+        {
+          "left": "Herr Blatter kauft das Auto nicht,",
+          "right": "denn er hat nicht genug Geld."
+        },
+        {
+          "left": "Frau Nehm putzt die Wohnung,",
+          "right": "denn heute Abend kommen Freunde."
+        },
+        {
+          "left": "Meine Grossmutter fährt viel Velo,",
+          "right": "denn sie hat keinen Führerausweis."
+        },
+        {
+          "left": "Stefan nimmt gern das Tram,",
+          "right": "denn ein Trambillett kostet nicht viel."
+        }
+      ],
+      "explanationRu": "In ogni frase dopo la virgola e `denn` (posizione 0) il verbo sta rigorosamente al 2° posto (`hat`, `kommen`, `hat`, `kostet`)."
+    },
+    {
+      "id": "l14-s3-03",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Rifiuto cortese",
+      "type": "dialogue",
+      "situationRu": "Lara e Tim ti invitano alla festa d'addio venerdì, ma hai il turno di notte.",
+      "speakerName": "Lara e Tim",
+      "speakerLineDe": "Wir feiern am Freitag ab 18.30 Uhr Abschied in der Park-Bar. Kommst du?",
+      "speakerLineRu": "Festeggiamo l'addio venerdì dalle 18:30 al Park-Bar. Vieni?",
+      "options": [
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag habe ich Nachtschicht.",
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag ich habe Nachtschicht.",
+        "Nein, ich habe keine Lust. Tschüss!",
+        "Super Idee, ich komme gern, denn ich habe Nachtschicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In un rifiuto cortese prima si ringrazia per l'invito e poi si dà la spiegazione con `denn`, mantenendo il verbo **habe** al 2° posto."
+    },
+    {
+      "id": "l14-s3-04",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Componi la causa con denn",
+      "type": "builder",
+      "promptRu": "Completa la causa dopo «Wir feiern heute Abschied, …»:",
+      "translationRu": "… perché la settimana prossima il corso di tedesco finisce.",
+      "correctTokens": [
+        "denn",
+        "nächste",
+        "Woche",
+        "ist",
+        "der",
+        "Deutschkurs",
+        "fertig"
+      ],
+      "distractors": [
+        "sind",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "der",
+          "Deutschkurs",
+          "ist",
+          "nächste",
+          "Woche",
+          "fertig"
+        ]
+      ],
+      "explanationRu": "Dopo `denn` al 1° posto sta `nächste Woche`, il verbo **ist** va al 2° posto e `fertig` chiude la frase."
+    },
+    {
+      "id": "l14-s4-01",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Il verbo werden",
+      "type": "cloze",
+      "promptRu": "Inserisci le forme giuste del verbo werden per `du`, `er` e `ihr`:",
+      "parts": [
+        "Was? Du ",
+        " schon 30?! Mein Kollege Urs ",
+        " am 21. Mai 49. Und wie alt ",
+        " ihr?"
+      ],
+      "bank": [
+        "wirst",
+        "wird",
+        "werdet",
+        "wirdst",
+        "wirdt",
+        "werden"
+      ],
+      "answers": [
+        "wirst",
+        "wird",
+        "werdet"
+      ],
+      "translationRu": "Cosa? Compi già 30 anni?! Il mio collega Urs il 21 maggio ne compie 49. E quanti anni compite voi?",
+      "explanationRu": "In `werden` cambia la vocale alla 2ª e 3ª persona: `du` → **wirst** (senza `d`), `er` → **wird** (senza `-t`), mentre per `ihr` — **werdet**."
+    },
+    {
+      "id": "l14-s4-02",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Invito con einladen",
+      "type": "builder",
+      "promptRu": "Componi la frase: «Ti invito alla mia festa»:",
+      "translationRu": "Ti invito alla mia festa.",
+      "correctTokens": [
+        "Ich",
+        "lade",
+        "dich",
+        "zu",
+        "meiner",
+        "Party",
+        "ein"
+      ],
+      "distractors": [
+        "einlade",
+        "meinem"
+      ],
+      "explanationRu": "Il verbo `einladen` stacca il prefisso **ein** in fondo, `dich` sta all'*Akkusativ*, e dopo `zu` va il *Dativ* femminile: **zu meiner Party**."
+    },
+    {
+      "id": "l14-s4-03",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Espressioni fisse",
+      "type": "match",
+      "promptRu": "Collega il sostantivo al verbo giusto sul tema delle feste:",
+      "pairs": [
+        {
+          "left": "ein Fest",
+          "right": "organisieren"
+        },
+        {
+          "left": "Bescheid",
+          "right": "geben"
+        },
+        {
+          "left": "Gäste",
+          "right": "einladen"
+        },
+        {
+          "left": "viel Glück",
+          "right": "wünschen"
+        }
+      ],
+      "explanationRu": "Le coppie fisse della lezione: `ein Fest organisieren`, `Bescheid geben`, `Gäste einladen`, `Glück wünschen`."
+    },
+    {
+      "id": "l14-s4-04",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Lettera in Svizzera",
+      "type": "choice",
+      "promptRu": "Come si imposta correttamente la chiusura in un invito formale in Svizzera?",
+      "options": [
+        "Freundliche Grüsse",
+        "Freundliche Grüsse,",
+        "Freundliche Grüsse!",
+        "Freundliche Grüsse."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera dopo i saluti finali `Freundliche Grüsse` non si mette né la virgola, né il punto, né il punto esclamativo."
+    },
+    {
+      "id": "l14-s5-01",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Auguri per le feste",
+      "type": "match",
+      "promptRu": "Abbina l'augurio giusto a ogni ricorrenza:",
+      "pairs": [
+        {
+          "left": "Pasqua (Ostern)",
+          "right": "Frohe Ostern!"
+        },
+        {
+          "left": "Natale (Weihnachten)",
+          "right": "Schöne Weihnachten!"
+        },
+        {
+          "left": "Capodanno (Neujahr)",
+          "right": "Ein gutes neues Jahr!"
+        },
+        {
+          "left": "Matrimonio (Hochzeit)",
+          "right": "Wir gratulieren zur Hochzeit!"
+        }
+      ],
+      "explanationRu": "Per il matrimonio si usa `gratulieren zu + Dativ` (`zur Hochzeit`), per Pasqua `Frohe Ostern!`, per Natale `Schöne Weihnachten!`, per Capodanno `Ein gutes neues Jahr!`."
+    },
+    {
+      "id": "l14-s5-02",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Tradizioni svizzere",
+      "type": "choice",
+      "promptRu": "Chi visita i bambini il 6 dicembre in Svizzera e chi porta i regali a Natale?",
+      "options": [
+        "6 dicembre — der Samichlaus und der Schmutzli, a Natale — das Christkind",
+        "6 dicembre — der Osterhase, a Natale — der Samichlaus",
+        "6 dicembre — das Christkind, a Natale — der Schmutzli",
+        "6 dicembre — der Christbaum, a Natale — der Osterhase"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il 6 dicembre arrivano **der Samichlaus und der Schmutzli**, mentre i regali `an Weihnachten` in Svizzera li porta **das Christkind**."
+    },
+    {
+      "id": "l14-s5-03",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Locandine e parole svizzere",
+      "type": "choice",
+      "promptRu": "Che cosa significa su un annuncio svizzero la riga «Anmeldung: keine Anmeldung nötig»?",
+      "contextDe": "Infoveranstaltung im BIZ Olten · Thema: Arbeitssuche · Anmeldung: keine Anmeldung nötig",
+      "options": [
+        "Non serve iscriversi prima — si può semplicemente partecipare",
+        "L'iscrizione è obbligatoria per telefono una settimana prima",
+        "L'evento è stato annullato, non ci sono più posti",
+        "L'ingresso è a pagamento — 20 franchi all'iscrizione"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`keine Anmeldung nötig` significa «non è necessaria alcuna iscrizione». E `BIZ` è il centro svizzero di orientamento professionale (*Berufsinformationszentrum*)."
+    },
+    {
+      "id": "l14-s5-04",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Conversazione alla festa",
+      "type": "dialogue",
+      "situationRu": "Una collega racconta che sabato si sposa e ti chiede se vieni.",
+      "speakerName": "Maria",
+      "speakerLineDe": "Am Samstag heiraten Urs und ich! Kommst du auch an unsere Hochzeit?",
+      "speakerLineRu": "Sabato io e Urs ci sposiamo! Vieni anche tu al nostro matrimonio?",
+      "options": [
+        "Oh, wunderbar! Herzlichen Glückwunsch! Ich komme sehr gern!",
+        "Frohe Ostern! Ich habe leider Nachtschicht.",
+        "Gute Besserung! Viel Glück beim Zahnarzt.",
+        "Schöne Weihnachten! Ich lade euch zum Apéro ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Alla notizia di un matrimonio è naturale rispondere **Herzlichen Glückwunsch!** («Tanti auguri!») e ringraziare accettando **Ich komme sehr gern!**."
+    },
+    {
+      "id": "l14-s6-01",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Date e numeri",
+      "type": "cloze",
+      "promptRu": "Scrivi le forme corrette delle date (`31.` dopo `am` e `11.` al Nominativ):",
+      "parts": [
+        "Wann fährst du nach Lugano? — Am ",
+        " Juli. Welches Datum ist heute? — Der ",
+        " März."
+      ],
+      "bank": [
+        "einunddreissigsten",
+        "einunddreissigste",
+        "elfte",
+        "elften",
+        "einunddreissigten"
+      ],
+      "answers": [
+        "einunddreissigsten",
+        "elfte"
+      ],
+      "translationRu": "Quando vai a Lugano? — Il trentuno luglio. Quanti ne abbiamo oggi? — L'undici marzo.",
+      "explanationRu": "Dopo `am` al *Dativ* serve `-sten` (**einunddreissigsten**, con `ss`), mentre dopo `Der` al *Nominativ* basta `-te` (**elfte**)."
+    },
+    {
+      "id": "l14-s6-02",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Pronomi nel messaggio",
+      "type": "cloze",
+      "promptRu": "Completa il messaggio di Sonja a Leo con i pronomi giusti all'Akkusativ:",
+      "parts": [
+        "Hoi Leo! Kannst du ",
+        " später abholen? Mein Velo ist kaputt. Vielleicht kannst du ",
+        " reparieren. Sonja"
+      ],
+      "bank": [
+        "mich",
+        "es",
+        "ihn",
+        "ich",
+        "sie"
+      ],
+      "answers": [
+        "mich",
+        "es"
+      ],
+      "translationRu": "Ciao Leo! Puoi passare a prendermi più tardi? La mia bicicletta è rotta. Forse puoi ripararla. Sonja",
+      "explanationRu": "Dopo `abholen` «me» è **mich** (*Akkusativ*). In Svizzera la bicicletta è neutra (`das Velo`), quindi «la» è **es**."
+    },
+    {
+      "id": "l14-s6-03",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Congiunzione denn",
+      "type": "builder",
+      "promptRu": "Completa la causa dopo «Galina braucht ein Kleid, …»:",
+      "translationRu": "… perché va a un matrimonio.",
+      "correctTokens": [
+        "denn",
+        "sie",
+        "geht",
+        "an",
+        "eine",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "gehen",
+        "einer"
+      ],
+      "explanationRu": "Dopo `denn` (posizione 0) segue l'ordine normale: `sie` (1) + **geht** (2). In Svizzera a un matrimonio si va con `an + Akkusativ`: **an eine Hochzeit**."
+    },
+    {
+      "id": "l14-s6-04",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Invito e werden",
+      "type": "choice",
+      "promptRu": "In quale frase d'invito non c'è nessun errore con `werden`, `einladen` e la data?",
+      "options": [
+        "Am 3. März werde ich 33 und lade euch herzlich zu meiner Feier ein.",
+        "Am 3. März wird ich 33 und einlade euch herzlich zu meine Feier.",
+        "Im 3. März werde ich 33 und lade ihr herzlich zur Feier ein.",
+        "Am 3. März werdet ich 33 und lade euch herzlich zu meinem Feier ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Con la data si usa `Am`, con `ich` il verbo `werden` ha la forma **werde**, `euch` è all'*Akkusativ*, dopo `zu` c'è il *Dativ* (`zu meiner Feier`), e il prefisso **ein** va in fondo."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-14-a",
+      "badge": "Sezione A",
+      "title": "Date, numeri ordinali e mesi",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, stagioni e Fasnacht",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-14-b",
+      "badge": "Sezione B",
+      "title": "Pronomi all'Akkusativ e richieste",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, preposizione für e aiuto",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-14-c",
+      "badge": "Sezione C",
+      "title": "Congiunzione denn, risposte e intonazione",
+      "subtitle": "Causa in posizione 0, accettazione, rifiuto e melodia della frase",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-14-d",
+      "badge": "Sezione D",
+      "title": "Il verbo werden e gli inviti",
+      "subtitle": "Coniugazione di werden, einladen zu + Dativ, Apéro e lettere in Svizzera",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-14-e",
+      "badge": "Sezione E e Riepilogo",
+      "title": "Feste, locandine e mix finale",
+      "subtitle": "Ostern, Weihnachten, Silvester, tradizioni svizzere, BIZ, Müesli e test",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l14-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Numeri ordinali",
+      "type": "choice",
+      "promptRu": "Come si dice correttamente «l'otto maggio» in tedesco?",
+      "contextDe": "___ Mai kauft Bruno Blumen für Julia.",
+      "options": [
+        "Am achten",
+        "Am achtte",
+        "Am achtten",
+        "Der achte"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nel numero `8.` si scrive una sola lettera `t` (`acht-` + `-e/-en`). Dopo `am` serve il *Dativ*: **Am achten Mai**."
+    },
+    {
+      "id": "l14-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · bis am + data",
+      "type": "choice",
+      "promptRu": "Scegli la forma svizzera corretta per «fino al tre ottobre»:",
+      "contextDe": "Hast du noch Ferien? — Ja, noch bis am ___ Oktober.",
+      "options": [
+        "dritten",
+        "dritte",
+        "dreiten",
+        "drittsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il numero `3.` ha la radice speciale `dritt-`, e dopo `bis am` al *Dativ* aggiunge `-en`: **bis am dritten Oktober**."
+    },
+    {
+      "id": "l14-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Data al Nominativ",
+      "type": "cloze",
+      "promptRu": "Scrivi le date in lettere al Nominativ (`23.08.` e `20.04.`):",
+      "parts": [
+        "23.08. — der ",
+        " August. 20.04. — der ",
+        " April."
+      ],
+      "bank": [
+        "dreiundzwanzigste",
+        "dreiundzwanzigsten",
+        "zwanzigste",
+        "zwanzigsten",
+        "zwanzigte"
+      ],
+      "answers": [
+        "dreiundzwanzigste",
+        "zwanzigste"
+      ],
+      "translationRu": "23.08 — il ventitré agosto. 20.04 — il venti aprile.",
+      "explanationRu": "Dal 20 in poi si usa la desinenza `-ste`. Dopo l'articolo `der` al *Nominativ* non si aggiunge `-n`: **der dreiundzwanzigste**, **der zwanzigste**."
+    },
+    {
+      "id": "l14-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Stagioni e mesi",
+      "type": "match",
+      "promptRu": "Collega la stagione ai suoi mesi:",
+      "pairs": [
+        {
+          "left": "der Frühling (primavera)",
+          "right": "März, April, Mai"
+        },
+        {
+          "left": "der Sommer (estate)",
+          "right": "Juni, Juli, August"
+        },
+        {
+          "left": "der Herbst (autunno)",
+          "right": "September, Oktober, November"
+        },
+        {
+          "left": "der Winter (inverno)",
+          "right": "Dezember, Januar, Februar"
+        }
+      ],
+      "explanationRu": "Tutti i mesi e le stagioni sono maschili (`der`) e si usano con la preposizione `im`: `im Frühling`, `im März`."
+    },
+    {
+      "id": "l14-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Compleanno",
+      "type": "builder",
+      "promptRu": "Componi la frase: «Compio gli anni il quattro gennaio»:",
+      "translationRu": "Compio gli anni il quattro gennaio.",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "am",
+        "vierten",
+        "Januar",
+        "Geburtstag"
+      ],
+      "distractors": [
+        "vierte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Am",
+          "vierten",
+          "Januar",
+          "habe",
+          "ich",
+          "Geburtstag"
+        ]
+      ],
+      "explanationRu": "Costruzione «compiere gli anni»: `Ich habe am … Geburtstag`. Il numero `4.` dopo `am` prende `-ten`: **am vierten Januar**."
+    },
+    {
+      "id": "l14-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · im o am con geboren",
+      "type": "choice",
+      "promptRu": "Scegli la coppia giusta di preposizioni per il mese e la data precisa:",
+      "contextDe": "Ich bin ___ September geboren, und meine Schwester ist ___ 19. Januar geboren.",
+      "options": [
+        "im / am",
+        "am / im",
+        "am / am",
+        "in / an"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Davanti al nome del mese senza numero si usa sempre **im** (`im September`), mentre davanti al giorno preciso si usa **am** (`am 19. Januar`)."
+    },
+    {
+      "id": "l14-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Calendario di Bruno",
+      "type": "cloze",
+      "promptRu": "Completa il calendario di Bruno con le forme giuste delle date (`2.`, `3.`, `10.`):",
+      "parts": [
+        "Vom ",
+        " bis am ",
+        " Mai besucht Bruno Tante Eva in Lugano. Am ",
+        " Mai spielt er Fussball."
+      ],
+      "bank": [
+        "zweiten",
+        "dritten",
+        "zehnten",
+        "zweite",
+        "dritte",
+        "zehnte"
+      ],
+      "answers": [
+        "zweiten",
+        "dritten",
+        "zehnten"
+      ],
+      "translationRu": "Dal due al tre maggio Bruno va a trovare la zia Eva a Lugano. Il dieci maggio gioca a calcio.",
+      "explanationRu": "Dopo `vom`, `bis am` e `am` i numeri ordinali stanno al *Dativ* con desinenza `-n`: **zweiten**, **dritten**, **zehnten**."
+    },
+    {
+      "id": "l14-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Domanda sul compleanno",
+      "type": "dialogue",
+      "situationRu": "Un compagno di corso ti chiede quando compi gli anni.",
+      "speakerName": "Pavel",
+      "speakerLineDe": "Wann hast du Geburtstag?",
+      "speakerLineRu": "Quando fai il compleanno?",
+      "options": [
+        "Am 13. März. Und du?",
+        "Im 13. März. Und du?",
+        "Der 13. März. Und du?",
+        "Bis 13. März. Und du?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Alla domanda `Wann?` con una data precisa si risponde con `Am + data`: **Am 13. März** (*am dreizehnten März*)."
+    },
+    {
+      "id": "l14-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Date dal 20 in poi",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta per «il 30 novembre» (alla domanda Wann?):",
+      "options": [
+        "am dreissigsten November",
+        "am dreissigten November",
+        "am dreissigste November",
+        "im dreissigsten November"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Per le date alla domanda `Wann?` si mette la preposizione `am`, e per gli ordinali dal 20 in poi la desinenza `-sten`: **am dreissigsten November**."
+    },
+    {
+      "id": "l14-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Sezione A · Feste sul calendario",
+      "type": "choice",
+      "promptRu": "Quale festa a Lucerna e Basilea viene chiamata la «quinta stagione» (*die fünfte Jahreszeit*)?",
+      "options": [
+        "die Fasnacht",
+        "der Valentinstag",
+        "der erste Mai",
+        "der Geburtstag"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**die Fasnacht** (si scrive senza `t` dopo la `s`) è il celebre carnevale invernale svizzero chiamato *die fünfte Jahreszeit*."
+    },
+    {
+      "id": "l14-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Akkusativ per ihr",
+      "type": "choice",
+      "promptRu": "Karin scrive ai genitori in chat. Quale pronome va nello spazio?",
+      "contextDe": "Hallo Mama, hallo Papa, ich besuche ___ am Sonntag. Okay?",
+      "options": [
+        "euch",
+        "ihr",
+        "uns",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il verbo `besuchen` regge l'*Akkusativ*. Rivolgendosi ai genitori («voi» = `ihr`), all'*Akkusativ* si usa **euch**."
+    },
+    {
+      "id": "l14-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Sostituzione nel dialogo",
+      "type": "cloze",
+      "promptRu": "Inserisci i pronomi giusti all'Akkusativ (`der Film` → lo; `du` → ti):",
+      "parts": [
+        "Den Film musst du sehen, der ist super. Ich habe ",
+        " schon zweimal gesehen. — Ja, klar. Ich hole ",
+        " um 19 Uhr ab."
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "es",
+        "du",
+        "er"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "Devi vedere questo film, è fantastico. L'ho già visto due volte. — Sì, certo. Passo a prenderti alle 19.",
+      "explanationRu": "`der Film` (maschile) all'*Akkusativ* si sostituisce con **ihn**, e `du` dopo il verbo `abholen` diventa **dich**."
+    },
+    {
+      "id": "l14-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Il verbo mitnehmen",
+      "type": "choice",
+      "promptRu": "Scegli il pronome giusto nella domanda «Mi porti con te?»:",
+      "contextDe": "Ich fahre später in die Stadt. — Wunderbar! Nimmst du ___ mit?",
+      "options": [
+        "mich",
+        "ich",
+        "dich",
+        "uns"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Il verbo `mitnehmen` regge l'*Akkusativ* (chi?): `ich` → **mich** (*Nimmst du mich mit?*)."
+    },
+    {
+      "id": "l14-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Invito agli amici",
+      "type": "cloze",
+      "promptRu": "Completa l'invito ad Ali e Zoltán (`ihr` → vi; `eure Familien` → le/loro):",
+      "parts": [
+        "Hallo Ali, hallo Zoltán, ich lade ",
+        " herzlich zu meinem Geburtstag ein. Bringt auch eure Familien mit. Ich möchte ",
+        " gern kennenlernen."
+      ],
+      "bank": [
+        "euch",
+        "sie",
+        "Sie",
+        "ihr",
+        "uns"
+      ],
+      "answers": [
+        "euch",
+        "sie"
+      ],
+      "translationRu": "Ciao Ali, ciao Zoltán, vi invito di cuore al mio compleanno. Portate anche le vostre famiglie. Vorrei conoscerle.",
+      "explanationRu": "Per più amici `ihr` all'*Akkusativ* è **euch**, mentre per il plurale `eure Familien` («le / loro») è **sie** con la minuscola."
+    },
+    {
+      "id": "l14-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Regalo per il nonno",
+      "type": "cloze",
+      "promptRu": "Completa il messaggio di Irene a Paul (`für` + lui; `anrufen` + te):",
+      "parts": [
+        "Hallo Paul, Grosspapa wird am Samstag 75. Hast du schon ein Geschenk für ",
+        "? Ich rufe ",
+        " heute Abend an, o.k.?"
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "er",
+        "du",
+        "es"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "Ciao Paul, sabato il nonno compie 75 anni. Hai già un regalo per lui? Ti chiamo stasera, ok?",
+      "explanationRu": "Dopo la preposizione `für` e dopo il verbo `anrufen` va sempre l'*Akkusativ*: `er` → **ihn**, `du` → **dich**."
+    },
+    {
+      "id": "l14-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Coppie di pronomi",
+      "type": "match",
+      "promptRu": "Collega il pronome al Nominativ alla sua forma all'Akkusativ:",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "mich"
+        },
+        {
+          "left": "du",
+          "right": "dich"
+        },
+        {
+          "left": "er",
+          "right": "ihn"
+        },
+        {
+          "left": "wir",
+          "right": "uns"
+        },
+        {
+          "left": "ihr",
+          "right": "euch"
+        }
+      ],
+      "explanationRu": "Questi sono tutti e cinque i pronomi personali che cambiano forma all'*Akkusativ*. Gli altri (`es`, `sie`, `Sie`) restano invariati."
+    },
+    {
+      "id": "l14-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Frase per il nonno",
+      "type": "builder",
+      "promptRu": "Componi la frase affettuosa di Lili: «Ti voglio molto bene, nonno»:",
+      "translationRu": "Ti voglio molto bene, nonno!",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "dich",
+        "sehr",
+        "gern",
+        "Grosspapi"
+      ],
+      "distractors": [
+        "du",
+        "mich"
+      ],
+      "explanationRu": "L'espressione `jemanden sehr gern haben` regge l'*Akkusativ* (**dich**), e in Svizzera il nonno si chiama affettuosamente **Grosspapi**."
+    },
+    {
+      "id": "l14-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Sostituzione del neutro",
+      "type": "choice",
+      "promptRu": "Quale pronome sostituisce `das Hotel «Rössli»` nella risposta?",
+      "contextDe": "Kannst du das Hotel «Rössli» empfehlen? — Nein, ich kann ___ nicht empfehlen.",
+      "options": [
+        "es",
+        "ihn",
+        "sie",
+        "er"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La parola `das Hotel` è neutra, quindi all'*Akkusativ* si sostituisce con **es** (*Nein, ich kann es nicht empfehlen*)."
+    },
+    {
+      "id": "l14-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Richiesta di aiuto",
+      "type": "dialogue",
+      "situationRu": "La tua camicetta (`die Bluse`) si è sporcata. Chiedi al coinquilino di lavarla.",
+      "speakerName": "Lara",
+      "speakerLineDe": "Ich mache gleich die Waschmaschine an. Brauchst du noch etwas?",
+      "speakerLineRu": "Accendo subito la lavatrice. Ti serve qualcos'altro?",
+      "options": [
+        "Ja, meine Bluse ist schmutzig. Kannst du sie bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du ihn bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du es bitte putzen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du mich bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Bluse` è femminile → **sie**, e «lavare i vestiti» in tedesco si dice `waschen` (il verbo `putzen` si usa per pulire stanze o scarpe)."
+    },
+    {
+      "id": "l14-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Sezione B · Sostituzione del femminile",
+      "type": "choice",
+      "promptRu": "In un albergo svizzero ti chiedono dov'è la reception (`die Reception`). Scegli la risposta giusta:",
+      "contextDe": "Wo finde ich die Reception? — Sie finden ___ da hinten.",
+      "options": [
+        "sie",
+        "ihn",
+        "es",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La parola `die Reception` è femminile, quindi all'*Akkusativ* si sostituisce con **sie** minuscolo (con la maiuscola `Sie` significa invece «Lei»)."
+    },
+    {
+      "id": "l14-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Congiunzione denn e verbo modale",
+      "type": "choice",
+      "promptRu": "Scegli l'ordine corretto delle parole dopo la congiunzione denn:",
+      "contextDe": "Leo darf nicht fernsehen, ___",
+      "options": [
+        "denn er muss noch lernen.",
+        "denn er noch lernen muss.",
+        "denn muss er noch lernen.",
+        "denn lernen er muss noch."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La congiunzione `denn` sta in posizione 0. Dopo di essa vanno il soggetto `er` (1), il verbo modale **muss** (2) e l'infinito `lernen` in fondo."
+    },
+    {
+      "id": "l14-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Causa con gern haben",
+      "type": "choice",
+      "promptRu": "Perché il signor Kaiser preferisce andare in auto?",
+      "contextDe": "Herr Kaiser fährt lieber mit dem Auto, ___",
+      "options": [
+        "denn er hat Busse und Züge nicht gern.",
+        "denn er Busse und Züge nicht gern hat.",
+        "denn hat er Busse und Züge nicht gern.",
+        "denn er nicht gern hat Busse und Züge."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo `denn` (posizione 0) il verbo **hat** sta al 2° posto subito dopo il soggetto `er`, mentre `nicht gern` chiude la frase."
+    },
+    {
+      "id": "l14-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Unire frasi con denn",
+      "type": "cloze",
+      "promptRu": "Inserisci la congiunzione e i verbi al 2° posto in due frasi causali:",
+      "parts": [
+        "Bob feiert seinen Geburtstag nicht, ",
+        " er ",
+        " Geburtstage nicht wichtig. Mandy organisiert eine Party, denn sie ",
+        " eine neue Wohnung."
+      ],
+      "bank": [
+        "denn",
+        "findet",
+        "hat",
+        "finden",
+        "haben",
+        "oder"
+      ],
+      "answers": [
+        "denn",
+        "findet",
+        "hat"
+      ],
+      "translationRu": "Bob non festeggia il compleanno, perché non ritiene importanti i compleanni. Mandy organizza una festa, perché ha un nuovo appartamento.",
+      "explanationRu": "La causa è introdotta da **denn** (posizione 0). Alla 3ª persona singolare i verbi stanno al 2° posto: `er` **findet**, `sie` **hat**."
+    },
+    {
+      "id": "l14-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Inversione dopo denn",
+      "type": "builder",
+      "promptRu": "Completa la causa dopo «Herr Illi kann nicht zur Arbeit fahren, …»:",
+      "translationRu": "… perché oggi i treni S-Bahn non circolano.",
+      "correctTokens": [
+        "denn",
+        "heute",
+        "fahren",
+        "die",
+        "S-Bahnen",
+        "nicht"
+      ],
+      "distractors": [
+        "fährt",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "die",
+          "S-Bahnen",
+          "fahren",
+          "heute",
+          "nicht"
+        ]
+      ],
+      "explanationRu": "Al 1° posto dopo `denn` c'è `heute`, quindi il verbo **fahren** (plurale per `die S-Bahnen`) sta al 2° posto e `nicht` in fondo."
+    },
+    {
+      "id": "l14-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Motivo del rifiuto",
+      "type": "builder",
+      "promptRu": "Completa il motivo di Eduardo dopo «Ich kann leider nicht mitkommen, …»:",
+      "translationRu": "… perché il mio volo è già venerdì a mezzogiorno.",
+      "correctTokens": [
+        "denn",
+        "mein",
+        "Flug",
+        "ist",
+        "schon",
+        "am",
+        "Freitagmittag"
+      ],
+      "distractors": [
+        "im",
+        "sind"
+      ],
+      "explanationRu": "Dopo `denn` segue l'ordine normale: `mein Flug` (1) + **ist** (2) + `schon am Freitagmittag`."
+    },
+    {
+      "id": "l14-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Intonazione dell'affermazione",
+      "type": "choice",
+      "promptRu": "Come si muove la voce nell'affermazione «Ich möchte gern ein Auto kaufen, aber ich habe kein Geld»?",
+      "options": [
+        "Alla fine della prima parte la voce resta sospesa, mentre alla fine della frase scende",
+        "Alla fine della prima parte la voce scende di colpo e alla fine della frase sale",
+        "Entrambe le parti si pronunciano con la voce che sale come una domanda",
+        "Tra le parti non c'è pausa e la voce sale sempre"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In un'affermazione composta con `denn`, `und`, `aber`, `oder` il tono fermo alla fine della prima parte segnala la continuazione, mentre la discesa finale chiude il pensiero."
+    },
+    {
+      "id": "l14-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Intonazione della scelta con oder",
+      "type": "choice",
+      "promptRu": "Come suona la domanda di scelta «Trinkst du einen Kaffee oder möchtest du lieber einen Tee?»?",
+      "options": [
+        "Sulla prima opzione (Kaffee) la voce sale, sulla seconda (Tee) scende",
+        "Sulla prima opzione la voce scende e sulla seconda sale",
+        "Su entrambe le opzioni la voce scende",
+        "Su entrambe le opzioni la voce resta piatta"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nella domanda alternativa con `oder` la prima opzione (`einen Kaffee`) ha intonazione ascendente, mentre la seconda (`lieber einen Tee`) discendente."
+    },
+    {
+      "id": "l14-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Accettare un invito",
+      "type": "dialogue",
+      "situationRu": "I compagni di corso ti invitano venerdì sera al Park-Bar e tu sei libero.",
+      "speakerName": "Joanna",
+      "speakerLineDe": "Wir feiern am Freitag das Ende vom Deutschkurs. Kommst du auch?",
+      "speakerLineRu": "Venerdì festeggiamo la fine del corso di tedesco. Vieni anche tu?",
+      "options": [
+        "Super Idee! Danke für die Einladung, ich bin dabei!",
+        "Tut mir leid, aber ich komme gern.",
+        "Danke für die Einladung, denn ich bin dabei.",
+        "Leider kann ich nicht kommen. Bis Freitag in der Bar!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Accettazione spontanea a un invito: **Super Idee! Danke für die Einladung, ich bin dabei!** («Ottima idea! Grazie per l'invito, ci sono!»)."
+    },
+    {
+      "id": "l14-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Frasi di assenso e rifiuto",
+      "type": "match",
+      "promptRu": "Collega la frase tedesca di risposta all'invito al suo significato esatto:",
+      "pairs": [
+        {
+          "left": "Ich bin dabei!",
+          "right": "Ci sono, partecipo!"
+        },
+        {
+          "left": "Gebt bitte Bescheid bis 25. November.",
+          "right": "Fate sapere per favore entro il 25 novembre."
+        },
+        {
+          "left": "Leider kann ich nicht mitkommen.",
+          "right": "Purtroppo non posso venire con voi."
+        },
+        {
+          "left": "Am Freitag habe ich Nachtschicht.",
+          "right": "Venerdì ho il turno di notte."
+        }
+      ],
+      "explanationRu": "Queste quattro espressioni aiutano a mettersi d'accordo su un incontro, comunicare la propria decisione (`Bescheid geben`) e spiegare un impegno."
+    },
+    {
+      "id": "l14-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Sezione C · Motivo del viaggio a Basilea",
+      "type": "choice",
+      "promptRu": "Scegli la frase costruita correttamente con la congiunzione denn:",
+      "options": [
+        "Henry fährt am Montag nach Basel, denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel, denn es Fasnacht ist.",
+        "Henry fährt am Montag nach Basel, denn ist es Fasnacht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Davanti a `denn` è obbligatoria la virgola, e dopo `denn` resta l'ordine diretto delle parole: `es` (1) + **ist** (2) + `Fasnacht`."
+    },
+    {
+      "id": "l14-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · werden al plurale",
+      "type": "choice",
+      "promptRu": "Scegli la forma giusta del verbo werden per il soggetto `wir`:",
+      "contextDe": "Mein Mann und ich, wir ___ dieses Jahr zusammen 65 Jahre alt.",
+      "options": [
+        "werden",
+        "werdet",
+        "wirst",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Con il pronome `wir` il verbo coincide con l'infinito: **wir werden**."
+    },
+    {
+      "id": "l14-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · werden con «Lei»",
+      "type": "choice",
+      "promptRu": "Fai gli auguri alla signora Becker per il compleanno, scegliendo la forma giusta di werden:",
+      "contextDe": "Sie ___ heute 80? Herzlichen Glückwunsch, Frau Becker!",
+      "options": [
+        "werden",
+        "wird",
+        "werdet",
+        "wirst"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Per il cortese `Sie` (Lei) si usa la forma **werden**: *Sie werden heute 80?*"
+    },
+    {
+      "id": "l14-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · einladen zu + Dativ",
+      "type": "cloze",
+      "promptRu": "Inserisci le fusioni giuste della preposizione `zu` + Dativ (`der Geburtstag`, `die Party`, `das Grillfest`):",
+      "parts": [
+        "Ich lade dich ",
+        " Geburtstag, ",
+        " Party und ",
+        " Grillfest ein."
+      ],
+      "bank": [
+        "zum",
+        "zur",
+        "zum",
+        "zu",
+        "zur"
+      ],
+      "answers": [
+        "zum",
+        "zur",
+        "zum"
+      ],
+      "translationRu": "Ti invito al compleanno, alla festa e alla grigliata.",
+      "explanationRu": "Dopo `zu` va il *Dativ*: maschile e neutro (`der Geburtstag`, `das Grillfest`) danno **zum** (*zu dem*), il femminile (`die Party`) dà **zur** (*zu der*)."
+    },
+    {
+      "id": "l14-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Età con werden",
+      "type": "builder",
+      "promptRu": "Componi la frase di Vanessa: «Giovedì compio 30 anni»:",
+      "translationRu": "Giovedì compio 30 anni.",
+      "correctTokens": [
+        "Am",
+        "Donnerstag",
+        "werde",
+        "ich",
+        "dreissig"
+      ],
+      "distractors": [
+        "wird",
+        "bin"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "werde",
+          "am",
+          "Donnerstag",
+          "dreissig"
+        ]
+      ],
+      "explanationRu": "Il complemento di tempo `Am Donnerstag` è al 1° posto, il verbo **werde** (per `ich`) al 2° posto, poi il soggetto `ich`."
+    },
+    {
+      "id": "l14-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Frase da un invito",
+      "type": "builder",
+      "promptRu": "Componi la frase dall'invito alla festa d'estate: «Siamo contenti di avere tanti ospiti»:",
+      "translationRu": "Aspettiamo tanti ospiti (siamo lieti di accogliere tanti ospiti).",
+      "correctTokens": [
+        "Wir",
+        "freuen",
+        "uns",
+        "auf",
+        "viele",
+        "Gäste"
+      ],
+      "distractors": [
+        "euch",
+        "zu"
+      ],
+      "explanationRu": "Il verbo `sich freuen auf + Akkusativ` («essere felici per qualcosa in arrivo»): con `wir` il pronome riflessivo è **uns**."
+    },
+    {
+      "id": "l14-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Apéro di commiato in Svizzera",
+      "type": "choice",
+      "promptRu": "Alexandra Bächli lascia il lavoro in Svizzera e invita i colleghi nel suo ufficio. Che cosa significa «Apéro»?",
+      "contextDe": "Am Freitag ist mein letzter Arbeitstag. Ich lade Sie alle zum Apéro ein.",
+      "options": [
+        "Un rinfresco informale con bibite e stuzzichini per celebrare un'occasione",
+        "Un colloquio formale con il direttore dell'azienda",
+        "Il resoconto annuale dell'ultimo giorno di lavoro",
+        "Il biglietto per una cena di gala al ristorante"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**der Apéro** è un'importante tradizione svizzera: un rinfresco informale con bevande e stuzzichini sul lavoro, dopo un matrimonio o prima di cena."
+    },
+    {
+      "id": "l14-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Struttura dell'invito",
+      "type": "match",
+      "promptRu": "Collega ogni parte dell'invito alla riga adatta tratta dalla lettera:",
+      "pairs": [
+        {
+          "left": "Anrede (apertura)",
+          "right": "Liebe Kolleginnen und Kollegen"
+        },
+        {
+          "left": "Grund (motivo)",
+          "right": "Am Freitag ist mein letzter Arbeitstag."
+        },
+        {
+          "left": "Zeit und Ort (ora e luogo)",
+          "right": "am Freitag, 29.3., um 15 Uhr in meinem Büro"
+        },
+        {
+          "left": "Bitte um Antwort (richiesta di risposta)",
+          "right": "Bitte geben Sie bis Mittwoch Bescheid."
+        }
+      ],
+      "explanationRu": "Quest'ordine dei blocchi rende chiaro qualsiasi invito a prima vista."
+    },
+    {
+      "id": "l14-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Impostazione della lettera in Svizzera",
+      "type": "choice",
+      "promptRu": "Come si inizia di norma un invito formale via E-Mail in Svizzera?",
+      "options": [
+        "Dopo «Liebe Mitarbeiterinnen und Mitarbeiter» non si mette la virgola, e la riga seguente inizia con la maiuscola",
+        "Dopo l'apertura si mette sempre il punto esclamativo e la riga seguente inizia con la minuscola",
+        "Dopo l'apertura si mette il punto fermo e si scrive il cognome del mittente",
+        "In Svizzera non si usa proprio la formula di apertura negli inviti"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nelle lettere formali e nelle E-Mail svizzere dopo la formula di apertura (`Liebe Mitarbeiterinnen und Mitarbeiter`) di solito si omette la virgola e il testo inizia con la maiuscola (*Ganz herzlich möchten wir Sie…*)."
+    },
+    {
+      "id": "l14-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Invito a una collega",
+      "type": "dialogue",
+      "situationRu": "Compirai gli anni il 4 aprile. Inviti la collega a mangiare Wienerli e insalata di patate in mensa.",
+      "speakerName": "Signora Kunze",
+      "speakerLineDe": "Hallo! Du feierst nächste Woche deinen Geburtstag, oder?",
+      "speakerLineRu": "Ciao! La settimana prossima festeggi il tuo compleanno, vero?",
+      "options": [
+        "Ja, genau! Ich lade dich am 4. April um 12.30 Uhr zu Wienerli und Kartoffelsalat in die Cafeteria ein.",
+        "Ja, genau! Ich einlade dich im 4. April um 12.30 Uhr in Cafeteria.",
+        "Ja, genau! Du wirst am 4. April 30 und ich gebe dir Bescheid.",
+        "Nein, ich habe keinen Geburtstag, denn ich bin verheiratet."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In `einladen` il prefisso **ein** va in fondo, con la data si usa `am 4. April`, e l'invito a mangiare qualcosa si costruisce con `zu`: **zu Wienerli und Kartoffelsalat**."
+    },
+    {
+      "id": "l14-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Sezione D · Verbi del tema",
+      "type": "cloze",
+      "promptRu": "Inserisci i verbi giusti nelle espressioni fisse:",
+      "parts": [
+        "Am Samstag möchte ich meinen Geburtstag ",
+        ". Zuerst muss ich eine Einladung ",
+        " und ein Geschenk ",
+        "."
+      ],
+      "bank": [
+        "feiern",
+        "schreiben",
+        "kaufen",
+        "nehmen",
+        "freuen"
+      ],
+      "answers": [
+        "feiern",
+        "schreiben",
+        "kaufen"
+      ],
+      "translationRu": "Sabato voglio festeggiare il mio compleanno. Prima devo scrivere un invito e comprare un regalo.",
+      "explanationRu": "Le coppie giuste sono: `Geburtstag feiern`, `eine Einladung schreiben`, `ein Geschenk kaufen`."
+    },
+    {
+      "id": "l14-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Pasqua in Svizzera",
+      "type": "choice",
+      "promptRu": "Che cos'è il gioco pasquale svizzero «Eiertütsche» di cui racconta Mia?",
+      "options": [
+        "I partecipanti battono le uova sode di Pasqua l'una contro l'altra: vince chi ha l'uovo ancora intero",
+        "I bambini preparano la torta di Pasqua e la treccia Zopf a tempo",
+        "La famiglia accende i fuochi d'artificio in giardino la mattina di Pasqua",
+        "I partecipanti si scambiano fiori e scrivono biglietti"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nel gioco **Eiertütsche** ciascuno prende un uovo sodo e lo batte contro quello degli altri (*Peng, peng, peng!*): *Sind am Ende alle anderen Eier kaputt und nur dein Ei nicht? Dann hast du gewonnen!*"
+    },
+    {
+      "id": "l14-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Tradizioni di Zuckerfest",
+      "type": "choice",
+      "promptRu": "Quale fatto sulla festa «Zuckerfest» (Şeker Bayramı) tratta dal racconto di Pinar è vero?",
+      "options": [
+        "Inizia il primo giorno dopo il mese di Ramadan, dura tre giorni e i bambini ricevono regali e dolci",
+        "Inizia il primo giorno del Ramadan e dura tre settimane",
+        "Si festeggia il 7 gennaio sotto l'albero di Capodanno",
+        "In questa festa i bambini cercano in giardino i coniglietti di cioccolato"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Pinar racconta: *Das Zuckerfest beginnt am ersten Tag nach dem Ramadan und dauert drei Tage. Die Kinder bekommen Geschenke und Süssigkeiten.*"
+    },
+    {
+      "id": "l14-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Preposizione an con le feste",
+      "type": "choice",
+      "promptRu": "Quale preposizione si usa tipicamente davanti ai nomi delle feste in Svizzera?",
+      "contextDe": "___ Weihnachten bekommen alle Geschenke, und ___ Silvester gibt es ein Feuerwerk.",
+      "options": [
+        "An / an",
+        "Im / im",
+        "Auf / auf",
+        "Bei / bei"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nello standard svizzero davanti a `Weihnachten`, `Ostern` e `Silvester` si usa la preposizione **an**: *An Weihnachten*, *An Ostern*, *An Silvester*."
+    },
+    {
+      "id": "l14-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Parole svizzere",
+      "type": "match",
+      "promptRu": "Collega la parola svizzera al suo significato:",
+      "pairs": [
+        {
+          "left": "der Samichlaus",
+          "right": "San Nicolao, arriva il 6 dicembre"
+        },
+        {
+          "left": "der Zopf",
+          "right": "pane intrecciato della domenica"
+        },
+        {
+          "left": "die Finken",
+          "right": "pantofole da casa"
+        },
+        {
+          "left": "der Cervelat",
+          "right": "salsiccia svizzera da griglia"
+        }
+      ],
+      "explanationRu": "Queste quattro parole ricorrono continuamente nella vita quotidiana e nelle feste in Svizzera."
+    },
+    {
+      "id": "l14-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Müesli o Müsli?",
+      "type": "choice",
+      "promptRu": "Perché in Svizzera il muesli si scrive «das Müesli» e non «Müsli»?",
+      "options": [
+        "La parola «Müsli» nel dialetto svizzero significa «topolino»",
+        "In Svizzera non si usa proprio la lettera ü",
+        "«Müesli» è il plurale e «Müsli» il singolare",
+        "«Müesli» indica solo la colazione di Pasqua"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Nel dialetto svizzero `Müsli` significa «topolino» (*kleine Maus*), quindi il celebre piatto zurighese si scrive con `ue`: **das Müesli**."
+    },
+    {
+      "id": "l14-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Locandine di eventi in Svizzera",
+      "type": "choice",
+      "promptRu": "Akram sta per finire la scuola e cerca il suo futuro mestiere. Quale evento fa per lui?",
+      "options": [
+        "Nacht der Ausbildung in Basel — oltre 40 Lehrberufe, incontri con Lernenden e Berufsbildnern",
+        "Hochzeitsmesse Bern — moda per spose e workshop per Coiffeusen e Floristinnen",
+        "Sommerparty am See — festa con DJ, biglietti a 20 franchi",
+        "Malschule Kunterbunt — pittura di uova pasquali per bambini"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Alla **Nacht der Ausbildung** le aziende fanno conoscere agli studenti oltre 40 professioni della formazione duale (*Lehrberufe*) e permettono di parlare con apprendisti (*Lernende*) e formatori (*Berufsbildner*)."
+    },
+    {
+      "id": "l14-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Sezione E · Ricerca di servizi in Svizzera",
+      "type": "choice",
+      "promptRu": "Reto è attualmente senza lavoro e vuole imparare a scrivere candidature efficaci (Bewerbungen). Dove gli conviene andare?",
+      "options": [
+        "All'incontro gratuito «Die Bewerbung – Werbung für mich» al BIZ Olten (keine Anmeldung nötig)",
+        "In Autogarage, per ritirare l'auto dopo la riparazione",
+        "Alla festa per bambini con Clown Konrad",
+        "Alla fiera degli sposi Hochzeitsmesse Bern"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**BIZ** (*Berufsinformationszentrum*) è il centro pubblico di orientamento professionale in Svizzera, dove si tengono regolarmente incontri gratuiti su `Arbeitssuche` e `Bewerbung`."
+    },
+    {
+      "id": "l14-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Riepilogo · Anniversario di matrimonio",
+      "type": "cloze",
+      "promptRu": "Completa il breve racconto sull'anniversario di Maria e Urs:",
+      "parts": [
+        "Am 24. ",
+        " sind Maria und Urs zehn Jahre verheiratet. Urs kauft ",
+        " für Maria und sagt: «Ich ",
+        " dich.» Ihren Hochzeitstag ",
+        " sie mit der ganzen Familie."
+      ],
+      "bank": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern",
+        "Geschenk",
+        "Glückwunsch"
+      ],
+      "answers": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern"
+      ],
+      "translationRu": "Il 24 agosto Maria e Urs compiono dieci anni di matrimonio. Urs compra dei fiori per Maria e dice: «Ti amo». Festeggiano il loro anniversario con tutta la famiglia.",
+      "explanationRu": "Verifica senso e grammatica: `am 24. August`, `Blumen kaufen`, `Ich liebe dich` (*Akkusativ*), `den Hochzeitstag feiern`."
+    },
+    {
+      "id": "l14-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Riepilogo · Auguri per il matrimonio",
+      "type": "builder",
+      "promptRu": "Componi l'augurio: «Congratulazioni di cuore per il matrimonio»:",
+      "translationRu": "Congratulazioni di cuore per il matrimonio!",
+      "correctTokens": [
+        "Wir",
+        "gratulieren",
+        "herzlich",
+        "zur",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "zum",
+        "für"
+      ],
+      "explanationRu": "Il verbo `gratulieren` richiede la preposizione `zu + Dativ`: la parola femminile `die Hochzeit` dà **zur Hochzeit**."
+    },
+    {
+      "id": "l14-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Riepilogo · Auguri al festeggiato",
+      "type": "dialogue",
+      "situationRu": "Oggi è il compleanno del tuo amico Walter. Scegli gli auguri più naturali.",
+      "speakerName": "Walter",
+      "speakerLineDe": "Schön, dass ihr alle da seid! Kommt herein, die Torte ist schon fertig!",
+      "speakerLineRu": "Che bello che siate tutti qui! Entrate, la torta è già pronta!",
+      "options": [
+        "Alles Gute zum Geburtstag, Walter! Wir wünschen dir viel Glück und vor allem Gesundheit!",
+        "Gute Besserung, Walter! Ich habe dir einen Termin gemacht.",
+        "Frohe Ostern, Walter! Der Osterhase hat ein Geschenk versteckt.",
+        "Gut gemacht, Walter! Bitte gib bis Montag Bescheid."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Classica formula di auguri per il compleanno: **Alles Gute zum Geburtstag!** + **Wir wünschen dir viel Glück und vor allem Gesundheit!**"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l14-geburtstag",
+      "section": "Foto",
+      "article": "der",
+      "word": "Geburtstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "compleanno",
+      "exampleDe": "Wer hat heute Geburtstag? — Walter!",
+      "exampleRu": "Chi compie gli anni oggi? — Walter!"
+    },
+    {
+      "id": "l14-reifen",
+      "section": "Foto",
+      "article": "der",
+      "word": "Reifen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "cerchio; pneumatico",
+      "exampleDe": "Tim schenkt Walter einen Hula-Hoop-Reifen.",
+      "exampleRu": "Tim regala a Walter un cerchio hula hoop."
+    },
+    {
+      "id": "l14-finken",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Finken",
+      "wordNote": "Pl.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "pantofole da casa",
+      "exampleDe": "Sofia, Lara und Lili schenken Walter Finken.",
+      "exampleRu": "Sofia, Lara e Lili regalano a Walter delle pantofole da casa."
+    },
+    {
+      "id": "l14-erzaehlen",
+      "section": "Foto",
+      "article": null,
+      "word": "erzählen",
+      "wordNote": "hat erzählt",
+      "partOfSpeech": "verb",
+      "translationRu": "raccontare",
+      "exampleDe": "Tim erzählt von seiner neuen Stelle in der Schweiz.",
+      "exampleRu": "Tim racconta del suo nuovo lavoro in Svizzera."
+    },
+    {
+      "id": "l14-feiern",
+      "section": "Foto",
+      "article": null,
+      "word": "feiern",
+      "wordNote": "hat gefeiert",
+      "partOfSpeech": "verb",
+      "translationRu": "festeggiare, celebrare",
+      "exampleDe": "Die Freunde feiern heute nicht nur Geburtstag.",
+      "exampleRu": "Gli amici oggi non festeggiano solo un compleanno."
+    },
+    {
+      "id": "l14-abschied",
+      "section": "Foto",
+      "article": "der",
+      "word": "Abschied",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "addio, commiato",
+      "exampleDe": "Sie feiern auch Abschied, denn Lara reist nach Hause.",
+      "exampleRu": "Festeggiano anche il commiato, perché Lara torna a casa."
+    },
+    {
+      "id": "l14-bald",
+      "section": "Foto",
+      "article": null,
+      "word": "bald",
+      "partOfSpeech": "adv",
+      "translationRu": "presto, tra poco",
+      "exampleDe": "Lara und Tim reisen bald nach Hause.",
+      "exampleRu": "Lara e Tim tornano presto a casa."
+    },
+    {
+      "id": "l14-beginnen",
+      "section": "Foto",
+      "article": null,
+      "word": "beginnen",
+      "wordNote": "hat begonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "iniziare, cominciare",
+      "exampleDe": "Tim beginnt bald eine Ausbildung.",
+      "exampleRu": "Tim inizia presto una formazione."
+    },
+    {
+      "id": "l14-glueck",
+      "section": "Foto",
+      "article": "das",
+      "word": "Glück",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "fortuna, felicità",
+      "exampleDe": "Ich wünsche dir viel Glück!",
+      "exampleRu": "Ti auguro tanta fortuna!"
+    },
+    {
+      "id": "l14-wuenschen",
+      "section": "Foto",
+      "article": null,
+      "word": "wünschen",
+      "wordNote": "hat gewünscht; (sich) wünschen",
+      "partOfSpeech": "verb",
+      "translationRu": "augurare, desiderare",
+      "exampleDe": "Ich wünsche dir vor allem Gesundheit.",
+      "exampleRu": "Ti auguro soprattutto salute."
+    },
+    {
+      "id": "l14-gratulieren",
+      "section": "Foto",
+      "article": null,
+      "word": "gratulieren",
+      "wordNote": "hat gratuliert; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "congratularsi, fare gli auguri",
+      "exampleDe": "Alles Gute zum Geburtstag! Ich gratuliere!",
+      "exampleRu": "Buon compleanno! Tanti auguri!"
+    },
+    {
+      "id": "l14-glueckwunsch",
+      "section": "Foto",
+      "article": "der",
+      "word": "Glückwunsch",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "augurio, felicitazione",
+      "exampleDe": "Herzlichen Glückwunsch zum Geburtstag!",
+      "exampleRu": "Tanti auguri di buon compleanno!"
+    },
+    {
+      "id": "l14-januar",
+      "section": "A",
+      "article": "der",
+      "word": "Januar",
+      "wordNote": "im Januar",
+      "partOfSpeech": "noun",
+      "translationRu": "gennaio",
+      "exampleDe": "Am 15. Januar fängt Tim mit der Arbeit an.",
+      "exampleRu": "Il 15 gennaio Tim comincia a lavorare."
+    },
+    {
+      "id": "l14-februar",
+      "section": "A",
+      "article": "der",
+      "word": "Februar",
+      "wordNote": "im Februar",
+      "partOfSpeech": "noun",
+      "translationRu": "febbraio",
+      "exampleDe": "Ich habe am 11. Februar Geburtstag.",
+      "exampleRu": "Compio gli anni l'11 febbraio."
+    },
+    {
+      "id": "l14-maerz",
+      "section": "A",
+      "article": "der",
+      "word": "März",
+      "wordNote": "im März",
+      "partOfSpeech": "noun",
+      "translationRu": "marzo",
+      "exampleDe": "Wann hast du Geburtstag? — Am 13. März.",
+      "exampleRu": "Quando fai il compleanno? — Il 13 marzo."
+    },
+    {
+      "id": "l14-april",
+      "section": "A",
+      "article": "der",
+      "word": "April",
+      "wordNote": "im April",
+      "partOfSpeech": "noun",
+      "translationRu": "aprile",
+      "exampleDe": "Ich bin am 29. April geboren.",
+      "exampleRu": "Sono nato il 29 aprile."
+    },
+    {
+      "id": "l14-mai",
+      "section": "A",
+      "article": "der",
+      "word": "Mai",
+      "wordNote": "im Mai",
+      "partOfSpeech": "noun",
+      "translationRu": "maggio",
+      "exampleDe": "Ich habe am 5. Mai Geburtstag.",
+      "exampleRu": "Compio gli anni il 5 maggio."
+    },
+    {
+      "id": "l14-juni",
+      "section": "A",
+      "article": "der",
+      "word": "Juni",
+      "wordNote": "im Juni",
+      "partOfSpeech": "noun",
+      "translationRu": "giugno",
+      "exampleDe": "Ich habe am 16. Juni Geburtstag.",
+      "exampleRu": "Compio gli anni il 16 giugno."
+    },
+    {
+      "id": "l14-juli",
+      "section": "A",
+      "article": "der",
+      "word": "Juli",
+      "wordNote": "im Juli",
+      "partOfSpeech": "noun",
+      "translationRu": "luglio",
+      "exampleDe": "Ich bin am 20. Juli geboren.",
+      "exampleRu": "Sono nato il 20 luglio."
+    },
+    {
+      "id": "l14-august",
+      "section": "A",
+      "article": "der",
+      "word": "August",
+      "wordNote": "im August",
+      "partOfSpeech": "noun",
+      "translationRu": "agosto",
+      "exampleDe": "Ich habe im August Geburtstag.",
+      "exampleRu": "Compio gli anni in agosto."
+    },
+    {
+      "id": "l14-september",
+      "section": "A",
+      "article": "der",
+      "word": "September",
+      "wordNote": "im September",
+      "partOfSpeech": "noun",
+      "translationRu": "settembre",
+      "exampleDe": "Ich bin im September geboren.",
+      "exampleRu": "Sono nato in settembre."
+    },
+    {
+      "id": "l14-oktober",
+      "section": "A",
+      "article": "der",
+      "word": "Oktober",
+      "wordNote": "im Oktober",
+      "partOfSpeech": "noun",
+      "translationRu": "ottobre",
+      "exampleDe": "Ich habe im Oktober Geburtstag.",
+      "exampleRu": "Compio gli anni in ottobre."
+    },
+    {
+      "id": "l14-november",
+      "section": "A",
+      "article": "der",
+      "word": "November",
+      "wordNote": "im November",
+      "partOfSpeech": "noun",
+      "translationRu": "novembre",
+      "exampleDe": "Am 30. November reist Lara nach Hause.",
+      "exampleRu": "Il 30 novembre Lara torna a casa."
+    },
+    {
+      "id": "l14-dezember",
+      "section": "A",
+      "article": "der",
+      "word": "Dezember",
+      "wordNote": "im Dezember",
+      "partOfSpeech": "noun",
+      "translationRu": "dicembre",
+      "exampleDe": "Ich bin am 6. Dezember geboren.",
+      "exampleRu": "Sono nato il 6 dicembre."
+    },
+    {
+      "id": "l14-erste",
+      "section": "A",
+      "article": null,
+      "word": "erste",
+      "wordNote": "1. / am ersten",
+      "partOfSpeech": "adj",
+      "translationRu": "primo",
+      "exampleDe": "Ich habe am ersten Januar Geburtstag.",
+      "exampleRu": "Compio gli anni il primo gennaio."
+    },
+    {
+      "id": "l14-zweite",
+      "section": "A",
+      "article": null,
+      "word": "zweite",
+      "wordNote": "2. / am zweiten",
+      "partOfSpeech": "adj",
+      "translationRu": "secondo",
+      "exampleDe": "Ich habe am zweiten Januar Geburtstag.",
+      "exampleRu": "Compio gli anni il due gennaio."
+    },
+    {
+      "id": "l14-dritte",
+      "section": "A",
+      "article": null,
+      "word": "dritte",
+      "wordNote": "3. / am dritten",
+      "partOfSpeech": "adj",
+      "translationRu": "terzo",
+      "exampleDe": "Ich habe am dritten Januar Geburtstag.",
+      "exampleRu": "Compio gli anni il tre gennaio."
+    },
+    {
+      "id": "l14-blume",
+      "section": "A",
+      "article": "die",
+      "word": "Blume",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "fiore",
+      "exampleDe": "Am 14. Februar soll man Blumen kaufen.",
+      "exampleRu": "Il 14 febbraio conviene comprare fiori."
+    },
+    {
+      "id": "l14-fasnacht",
+      "section": "A",
+      "article": "die",
+      "word": "Fasnacht",
+      "wordNote": "Sg.; an der Fasnacht",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "carnevale, Fasnacht",
+      "exampleDe": "Die Fasnacht dauert in diesem Jahr bis am 28. Februar.",
+      "exampleRu": "Quest'anno il carnevale dura fino al 28 febbraio."
+    },
+    {
+      "id": "l14-veranstaltung",
+      "section": "A",
+      "article": "die",
+      "word": "Veranstaltung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "evento, manifestazione",
+      "exampleDe": "Hier finden Sie alle Infos und Veranstaltungen.",
+      "exampleRu": "Qui trova tutte le informazioni e gli eventi."
+    },
+    {
+      "id": "l14-letzte",
+      "section": "A",
+      "article": null,
+      "word": "letzte",
+      "wordNote": "letzter, letzte, letztes",
+      "partOfSpeech": "adj",
+      "translationRu": "ultimo",
+      "exampleDe": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+      "exampleRu": "Gli ultimi due giorni di carnevale cadono il 27 e 28 febbraio."
+    },
+    {
+      "id": "l14-mitmachen",
+      "section": "A",
+      "article": null,
+      "word": "mitmachen",
+      "wordNote": "hat mitgemacht",
+      "partOfSpeech": "verb",
+      "translationRu": "partecipare, aderire",
+      "exampleDe": "Machen Sie mit und schreiben Sie uns!",
+      "exampleRu": "Partecipi e ci scriva!"
+    },
+    {
+      "id": "l14-feiertag",
+      "section": "A",
+      "article": "der",
+      "word": "Feiertag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "giorno festivo",
+      "exampleDe": "Was machen Sie an diesem Feiertag?",
+      "exampleRu": "Che cosa fa in questo giorno festivo?"
+    },
+    {
+      "id": "l14-juhui",
+      "section": "A",
+      "article": null,
+      "word": "Juhui",
+      "partOfSpeech": "phrase",
+      "isSwiss": true,
+      "translationRu": "Evviva!",
+      "exampleDe": "Juhui! Vom 11. bis am 16. Mai habe ich Ferien!",
+      "exampleRu": "Evviva! Dall'11 al 16 maggio sono in ferie!"
+    },
+    {
+      "id": "l14-autogarage",
+      "section": "A",
+      "article": "die",
+      "word": "Autogarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "autofficina",
+      "exampleDe": "Am fünften Mai holt Bruno sein Auto in der Autogarage ab.",
+      "exampleRu": "Il cinque maggio Bruno ritira la sua auto dall'autofficina."
+    },
+    {
+      "id": "l14-grosspapi",
+      "section": "B",
+      "article": "der",
+      "word": "Grosspapi",
+      "wordNote": "-s / der Grosspapa",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "nonno",
+      "exampleDe": "Ich habe dich sehr gern, Grosspapi!",
+      "exampleRu": "Ti voglio molto bene, nonno!"
+    },
+    {
+      "id": "l14-geschenk",
+      "section": "B",
+      "article": "das",
+      "word": "Geschenk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "regalo",
+      "exampleDe": "Wir brauchen ein Geschenk für Andrej.",
+      "exampleRu": "Ci serve un regalo per Andrej."
+    },
+    {
+      "id": "l14-lieben",
+      "section": "B",
+      "article": null,
+      "word": "lieben",
+      "wordNote": "hat geliebt",
+      "partOfSpeech": "verb",
+      "translationRu": "amare",
+      "exampleDe": "Ich liebe dich!",
+      "exampleRu": "Ti amo!"
+    },
+    {
+      "id": "l14-wunderbar",
+      "section": "B",
+      "article": null,
+      "word": "wunderbar",
+      "partOfSpeech": "adj",
+      "translationRu": "meraviglioso, splendido",
+      "exampleDe": "Wunderbar! Deine Schwester kommt auch.",
+      "exampleRu": "Meraviglioso! Viene anche tua sorella."
+    },
+    {
+      "id": "l14-dessert",
+      "section": "B",
+      "article": "das",
+      "word": "Dessert",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "dessert, dolce",
+      "exampleDe": "Wir müssen noch das Dessert machen.",
+      "exampleRu": "Dobbiamo ancora preparare il dessert."
+    },
+    {
+      "id": "l14-putzen",
+      "section": "B",
+      "article": null,
+      "word": "putzen",
+      "wordNote": "hat geputzt",
+      "partOfSpeech": "verb",
+      "translationRu": "pulire",
+      "exampleDe": "Wir müssen noch das Bad putzen.",
+      "exampleRu": "Dobbiamo ancora pulire il bagno."
+    },
+    {
+      "id": "l14-laptop",
+      "section": "B",
+      "article": "der",
+      "word": "Laptop",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "portatile, laptop",
+      "exampleDe": "Mein Laptop ist kaputt. Kannst du ihn reparieren?",
+      "exampleRu": "Il mio portatile è rotto. Puoi ripararlo?"
+    },
+    {
+      "id": "l14-schmutzig",
+      "section": "B",
+      "article": null,
+      "word": "schmutzig",
+      "partOfSpeech": "adj",
+      "translationRu": "sporco",
+      "exampleDe": "Meine Bluse ist schmutzig.",
+      "exampleRu": "La mia camicetta è sporca."
+    },
+    {
+      "id": "l14-waschen",
+      "section": "B",
+      "article": null,
+      "word": "waschen",
+      "wordNote": "wäschst, wäscht, hat gewaschen",
+      "partOfSpeech": "verb",
+      "translationRu": "lavare",
+      "exampleDe": "Kannst du die Bluse bitte waschen?",
+      "exampleRu": "Puoi lavare la camicetta per favore?"
+    },
+    {
+      "id": "l14-denn",
+      "section": "C",
+      "article": null,
+      "word": "denn",
+      "wordNote": "congiunzione (posizione 0)",
+      "partOfSpeech": "phrase",
+      "translationRu": "perché, poiché",
+      "exampleDe": "Sie feiern Abschied, denn Lara und Tim reisen nach Hause.",
+      "exampleRu": "Festeggiano l'addio, perché Lara e Tim tornano a casa."
+    },
+    {
+      "id": "l14-feier",
+      "section": "C",
+      "article": "die",
+      "word": "Feier",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "festa, cerimonia, ricevimento",
+      "exampleDe": "Lara und Tim organisieren eine Abschiedsfeier.",
+      "exampleRu": "Lara e Tim organizzano una festa d'addio."
+    },
+    {
+      "id": "l14-organisieren",
+      "section": "C",
+      "article": null,
+      "word": "organisieren",
+      "wordNote": "hat organisiert",
+      "partOfSpeech": "verb",
+      "translationRu": "organizzare",
+      "exampleDe": "Mandy organisiert eine Party für ihre Freunde.",
+      "exampleRu": "Mandy organizza una festa per i suoi amici."
+    },
+    {
+      "id": "l14-bescheid-geben",
+      "section": "C",
+      "article": null,
+      "word": "Bescheid geben",
+      "wordNote": "gibst Bescheid, hat Bescheid gegeben",
+      "partOfSpeech": "phrase",
+      "translationRu": "far sapere, avvisare",
+      "exampleDe": "Gebt bitte Bescheid bis 25. November.",
+      "exampleRu": "Fate sapere per favore entro il 25 novembre."
+    },
+    {
+      "id": "l14-schicht",
+      "section": "C",
+      "article": "die",
+      "word": "Schicht",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "turno (di lavoro)",
+      "exampleDe": "Am Freitag habe ich Nachtschicht.",
+      "exampleRu": "Venerdì ho il turno di notte."
+    },
+    {
+      "id": "l14-werden",
+      "section": "D",
+      "article": null,
+      "word": "werden",
+      "wordNote": "du wirst, er wird, ist geworden",
+      "partOfSpeech": "verb",
+      "translationRu": "diventare; compiere (anni)",
+      "exampleDe": "Am Donnerstag werde ich 30.",
+      "exampleRu": "Giovedì compio 30 anni."
+    },
+    {
+      "id": "l14-sich-freuen",
+      "section": "D",
+      "article": null,
+      "word": "sich freuen",
+      "wordNote": "hat sich gefreut; auf + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "rallegrarsi, essere contento",
+      "exampleDe": "Kannst du kommen? Ich würde mich freuen.",
+      "exampleRu": "Puoi venire? Ne sarei felice."
+    },
+    {
+      "id": "l14-fest",
+      "section": "D",
+      "article": "das",
+      "word": "Fest",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "festa, festival",
+      "exampleDe": "Einladung zum Sommerfest im Kindergarten «Regenbogen».",
+      "exampleRu": "Invito alla festa d'estate alla scuola dell'infanzia «Regenbogen»."
+    },
+    {
+      "id": "l14-herzlich",
+      "section": "D",
+      "article": null,
+      "word": "herzlich",
+      "partOfSpeech": "adj",
+      "translationRu": "cordiale, caloroso",
+      "exampleDe": "Wir laden alle herzlich zu diesem Fest ein.",
+      "exampleRu": "Invitiamo tutti cordialmente a questa festa."
+    },
+    {
+      "id": "l14-flohmarkt",
+      "section": "D",
+      "article": "der",
+      "word": "Flohmarkt",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "mercatino delle pulci / dell'usato",
+      "exampleDe": "Am Samstag ist Sommerfest mit Kinderflohmarkt.",
+      "exampleRu": "Sabato c'è la festa d'estate con il mercatino dei bambini."
+    },
+    {
+      "id": "l14-gast",
+      "section": "D",
+      "article": "der",
+      "word": "Gast",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "ospite",
+      "exampleDe": "Wir freuen uns auf viele Gäste.",
+      "exampleRu": "Siamo felici di accogliere tanti ospiti."
+    },
+    {
+      "id": "l14-grund",
+      "section": "D",
+      "article": "der",
+      "word": "Grund",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "motivo, ragione",
+      "exampleDe": "Nennen Sie den Grund für die Einladung.",
+      "exampleRu": "Indichi il motivo dell'invito."
+    },
+    {
+      "id": "l14-antwort",
+      "section": "D",
+      "article": "die",
+      "word": "Antwort",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "risposta",
+      "exampleDe": "Bitten Sie in der Einladung um Antwort.",
+      "exampleRu": "Chieda una risposta nell'invito."
+    },
+    {
+      "id": "l14-bitten",
+      "section": "D",
+      "article": null,
+      "word": "bitten",
+      "wordNote": "hat gebeten; um + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "chiedere, pregare",
+      "exampleDe": "Ich bitte Sie um eine kurze Antwort bis Montag.",
+      "exampleRu": "Le chiedo una breve risposta entro lunedì."
+    },
+    {
+      "id": "l14-einladen",
+      "section": "D",
+      "article": null,
+      "word": "einladen",
+      "wordNote": "lädst ein, lädt ein, hat eingeladen; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "invitare",
+      "exampleDe": "Ich lade Dich zu meiner Geburtstagsparty ein.",
+      "exampleRu": "Ti invito alla mia festa di compleanno."
+    },
+    {
+      "id": "l14-einladung",
+      "section": "D",
+      "article": "die",
+      "word": "Einladung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "invito",
+      "exampleDe": "Vielen Dank für die Einladung!",
+      "exampleRu": "Molte grazie per l'invito!"
+    },
+    {
+      "id": "l14-gruss",
+      "section": "D",
+      "article": "der",
+      "word": "Gruss",
+      "wordNote": "-̈e; Freundliche / Viele Grüsse",
+      "partOfSpeech": "noun",
+      "translationRu": "saluto (nella firma)",
+      "exampleDe": "Wir freuen uns auf Ihr Kommen. Freundliche Grüsse",
+      "exampleRu": "Siamo lieti della Sua presenza. Cordiali saluti"
+    },
+    {
+      "id": "l14-apero",
+      "section": "D",
+      "article": "der",
+      "word": "Apéro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "apéro, rinfresco con bibite e stuzzichini",
+      "exampleDe": "Ich lade Sie alle am Freitag um 15 Uhr zum Apéro ein.",
+      "exampleRu": "Vi invito tutti venerdì alle 15 all'apéro."
+    },
+    {
+      "id": "l14-cervelat",
+      "section": "D",
+      "article": "der",
+      "word": "Cervelat",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "cervelat, salsiccia da griglia",
+      "exampleDe": "Auf dem Sommerfest gibt es Bratwurst und Cervelat.",
+      "exampleRu": "Alla festa d'estate ci sono bratwurst e cervelat."
+    },
+    {
+      "id": "l14-coiffeuse",
+      "section": "D",
+      "article": "die",
+      "word": "Coiffeuse",
+      "wordNote": "-n / der Coiffeur",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "parrucchiera",
+      "exampleDe": "Yvonne Hefti ist Coiffeuse und besucht die Hochzeitsmesse.",
+      "exampleRu": "Yvonne Hefti è parrucchiera e visita la fiera degli sposi."
+    },
+    {
+      "id": "l14-weihnachten",
+      "section": "E",
+      "article": "das",
+      "word": "Weihnachten",
+      "wordNote": "Sg.; an Weihnachten",
+      "partOfSpeech": "noun",
+      "translationRu": "Natale",
+      "exampleDe": "An Weihnachten bekommen alle Geschenke.",
+      "exampleRu": "A Natale tutti ricevono regali."
+    },
+    {
+      "id": "l14-ostern",
+      "section": "E",
+      "article": "das",
+      "word": "Ostern",
+      "wordNote": "Sg.; an Ostern",
+      "partOfSpeech": "noun",
+      "translationRu": "Pasqua",
+      "exampleDe": "An Ostern gibt es Ostereier und Zopf.",
+      "exampleRu": "A Pasqua ci sono uova di Pasqua e treccia Zopf."
+    },
+    {
+      "id": "l14-hase",
+      "section": "E",
+      "article": "der",
+      "word": "Hase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lepre, coniglio",
+      "exampleDe": "An Ostern bekommen die Kinder Schokoladenhasen.",
+      "exampleRu": "A Pasqua i bambini ricevono coniglietti di cioccolato."
+    },
+    {
+      "id": "l14-osterhase",
+      "section": "E",
+      "article": "der",
+      "word": "Osterhase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "coniglietto pasquale",
+      "exampleDe": "Ostern kommt der Osterhase und versteckt die Eier.",
+      "exampleRu": "A Pasqua arriva il coniglietto pasquale e nasconde le uova."
+    },
+    {
+      "id": "l14-osterei",
+      "section": "E",
+      "article": "das",
+      "word": "Osterei",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "uovo di Pasqua",
+      "exampleDe": "Nach dem Frühstück suchen wir im Garten unsere Ostereier.",
+      "exampleRu": "Dopo colazione cerchiamo in giardino le nostre uova di Pasqua."
+    },
+    {
+      "id": "l14-silvester",
+      "section": "E",
+      "article": "das",
+      "word": "Silvester",
+      "wordNote": "Sg.; an Silvester",
+      "partOfSpeech": "noun",
+      "translationRu": "San Silvestro (31 dicembre)",
+      "exampleDe": "An Silvester gibt es ein Feuerwerk.",
+      "exampleRu": "La notte di San Silvestro ci sono i fuochi d'artificio."
+    },
+    {
+      "id": "l14-neujahr",
+      "section": "E",
+      "article": "das",
+      "word": "Neujahr",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "Capodanno (1° gennaio)",
+      "exampleDe": "Am 1. Januar ist Neujahr. Ein gutes neues Jahr!",
+      "exampleRu": "Il 1° gennaio è Capodanno. Buon anno!"
+    },
+    {
+      "id": "l14-feuerwerk",
+      "section": "E",
+      "article": "das",
+      "word": "Feuerwerk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "fuochi d'artificio",
+      "exampleDe": "Um Mitternacht finde ich das Feuerwerk immer so toll!",
+      "exampleRu": "A mezzanotte i fuochi d'artificio mi sembrano sempre stupendi!"
+    },
+    {
+      "id": "l14-gewinnen",
+      "section": "E",
+      "article": null,
+      "word": "gewinnen",
+      "wordNote": "hat gewonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "vincere",
+      "exampleDe": "Alle anderen Eier sind kaputt — dann hast du gewonnen!",
+      "exampleRu": "Tutte le altre uova sono rotte — allora hai vinto!"
+    },
+    {
+      "id": "l14-verstecken",
+      "section": "E",
+      "article": null,
+      "word": "verstecken",
+      "wordNote": "hat versteckt; (sich) verstecken",
+      "partOfSpeech": "verb",
+      "translationRu": "nascondere, nascondersi",
+      "exampleDe": "Grossmama sagt: Der Osterhase hat die Ostereier versteckt.",
+      "exampleRu": "La nonna dice: il coniglietto pasquale ha nascosto le uova."
+    },
+    {
+      "id": "l14-sauber",
+      "section": "E",
+      "article": null,
+      "word": "sauber",
+      "partOfSpeech": "adj",
+      "translationRu": "pulito",
+      "exampleDe": "Wir räumen die Wohnung auf und machen alles ganz sauber.",
+      "exampleRu": "Riordiniamo l'appartamento e rendiamo tutto pulitissimo."
+    },
+    {
+      "id": "l14-froehlich",
+      "section": "E",
+      "article": null,
+      "word": "fröhlich",
+      "partOfSpeech": "adj",
+      "translationRu": "allegro, gioioso",
+      "exampleDe": "Am Zuckerfest sind alle fröhlich.",
+      "exampleRu": "Alla festa dello zucchero sono tutti allegri."
+    },
+    {
+      "id": "l14-verwandte",
+      "section": "E",
+      "article": "der",
+      "word": "Verwandte",
+      "wordNote": "-n / die Verwandte",
+      "partOfSpeech": "noun",
+      "translationRu": "parente",
+      "exampleDe": "Man macht Besuche bei Freunden und Verwandten.",
+      "exampleRu": "Si fanno visite ad amici e parenti."
+    },
+    {
+      "id": "l14-suessigkeit",
+      "section": "E",
+      "article": "die",
+      "word": "Süssigkeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "dolce, caramella",
+      "exampleDe": "Die Kinder bekommen Geschenke und Süssigkeiten.",
+      "exampleRu": "I bambini ricevono regali e dolci."
+    },
+    {
+      "id": "l14-karte",
+      "section": "E",
+      "article": "die",
+      "word": "Karte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "cartolina, biglietto",
+      "exampleDe": "Ich schreibe eine Karte zum Geburtstag.",
+      "exampleRu": "Scrivo un biglietto per il compleanno."
+    },
+    {
+      "id": "l14-hochzeit",
+      "section": "E",
+      "article": "die",
+      "word": "Hochzeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "matrimonio, nozze",
+      "exampleDe": "Wir gratulieren zur Hochzeit!",
+      "exampleRu": "Congratulazioni per il matrimonio!"
+    },
+    {
+      "id": "l14-hochzeitstag",
+      "section": "E",
+      "article": "der",
+      "word": "Hochzeitstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "anniversario di matrimonio",
+      "exampleDe": "Ihren Hochzeitstag feiern Maria und Urs mit der ganzen Familie.",
+      "exampleRu": "Maria e Urs festeggiano il loro anniversario di matrimonio con tutta la famiglia."
+    },
+    {
+      "id": "l14-samichlaus",
+      "section": "E",
+      "article": "der",
+      "word": "Samichlaus",
+      "wordNote": "Sg.; mit Schmutzli",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "San Nicolao (arriva il 6 dicembre)",
+      "exampleDe": "Am 6. Dezember kommen der Samichlaus und der Schmutzli.",
+      "exampleRu": "Il 6 dicembre arrivano Samichlaus e Schmutzli."
+    },
+    {
+      "id": "l14-christbaum",
+      "section": "E",
+      "article": "der",
+      "word": "Christbaum",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "albero di Natale",
+      "exampleDe": "Der Christbaum ist an Weihnachten immer so schön.",
+      "exampleRu": "L'albero di Natale a Natale è sempre così bello."
+    },
+    {
+      "id": "l14-christkind",
+      "section": "E",
+      "article": "das",
+      "word": "Christkind",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Gesù Bambino (porta i regali)",
+      "exampleDe": "In der Schweiz bringt das Christkind an Weihnachten die Geschenke.",
+      "exampleRu": "In Svizzera a Natale i regali li porta Gesù Bambino."
+    },
+    {
+      "id": "l14-zopf",
+      "section": "E",
+      "article": "der",
+      "word": "Zopf",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "treccia, pane intrecciato della domenica",
+      "exampleDe": "Am Ostersonntag gibt es Osterkuchen und Zopf.",
+      "exampleRu": "La domenica di Pasqua si mangiano torta pasquale e treccia Zopf."
+    },
+    {
+      "id": "l14-mueesli",
+      "section": "E",
+      "article": "das",
+      "word": "Müesli",
+      "wordNote": "- / -s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "muesli (Birchermüesli)",
+      "exampleDe": "Zum Frühstück esse ich gern ein frisches Müesli.",
+      "exampleRu": "A colazione mangio volentieri un muesli fresco."
+    }
+  ]
+}

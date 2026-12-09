@@ -1,0 +1,244 @@
+{
+  "courseTitle": "Schritte PLUS NEU A1",
+  "editionNote": "Швейцарское издание (Schweiz): ss вместо ß и живая швейцарская лексика",
+  "lessons": [
+    {
+      "id": 1,
+      "level": "A1.1",
+      "icon": "hand-waving",
+      "titleDe": "Guten Tag. Mein Name ist …",
+      "titleRu": "Знакомство и приветствие",
+      "subtitleRu": "Grüezi, представление, страны с aus, языки, алфавит, звонок и адрес",
+      "coverImage": "./photos/l01-kennenlernen.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Здороваться, прощаться и представляться на ты и на Вы (включая швейцарские Grüezi, Hoi, Salü)",
+        "Называть страну с предлогом aus, языки и спрягать kommen, heissen, sprechen, sein",
+        "Диктовать фамилию по буквам, звонить в фирму и заполнять анкету с адресом"
+      ],
+      "status": "available",
+      "file": "lesson-01.json"
+    },
+    {
+      "id": 2,
+      "level": "A1.1",
+      "icon": "users",
+      "titleDe": "Meine Familie",
+      "titleRu": "Моя семья",
+      "subtitleRu": "Wie geht's?, семья, mein / dein / Ihr, все 6 лиц глаголов, числа до 20 и Швейцария",
+      "coverImage": "./photos/l02-familie.jpg",
+      "coverPosition": "center 52%",
+      "goalsRu": [
+        "Спрашивать о делах и рассказывать о семье с mein / dein / Ihr",
+        "Спрягать глаголы во всех шести лицах (включая er / sie / wir / ihr и haben)",
+        "Считать до 20, заполнять анкету о себе и ориентироваться по карте Швейцарии"
+      ],
+      "status": "available",
+      "file": "lesson-02.json"
+    },
+    {
+      "id": 3,
+      "level": "A1.1",
+      "icon": "shopping-bag",
+      "titleDe": "Einkaufen",
+      "titleRu": "Покупки и продукты",
+      "subtitleRu": "Продукты, Ja-/Nein-Fragen, ein / kein, Plural, цены во франках и диалог на рынке",
+      "coverImage": "./photos/l03-einkaufen.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Спрашивать о продуктах (Ja-/Nein-Frage), использовать ein / eine, kein / keine и формы множественного числа",
+        "Понимать цены во франках и раппенах, числа до 100, меры веса и вопрос Was kostet / Was kosten?",
+        "Делать заказы на рынке и в пекарне с möchte / Ich hätte gern, читать простые рецепты и этикетки на упаковке"
+      ],
+      "status": "available",
+      "file": "lesson-03.json"
+    },
+    {
+      "id": 4,
+      "level": "A1.1",
+      "icon": "armchair",
+      "titleDe": "Meine Wohnung",
+      "titleRu": "Моя квартира",
+      "subtitleRu": "Комнаты, der / das / die, er / es / sie, nicht vs kein, мебель, цвета, числа до миллиона и объявления",
+      "coverImage": "./photos/l04-wohnung.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Называть комнаты и мебель, различать ein / eine и der / das / die, er / es / sie и отрицание nicht / kein",
+        "Оценивать мебель с gefallen, называть цвета и оттенки и образовывать множественное число",
+        "Считать до миллиона, читать швейцарские объявления о жилье (Inserate) и звонить по объявлению"
+      ],
+      "status": "available",
+      "file": "lesson-04.json"
+    },
+    {
+      "id": 5,
+      "level": "A1.1",
+      "icon": "clock",
+      "titleDe": "Tagesabläufe",
+      "titleRu": "Распорядок дня и время",
+      "subtitleRu": "Отделяемые глаголы, часы (privat и offiziell), дни недели, Position 2, Kita и вывески",
+      "coverImage": "./photos/l05-tag.jpg",
+      "coverPosition": "center 48%",
+      "goalsRu": [
+        "Рассказывать о распорядке дня с отделяемыми глаголами (trennbare Verben) и gern / nicht gern",
+        "Называть бытовое и официальное время, дни недели, части суток и соблюдать глагол на 2-м месте",
+        "Понимать швейцарские вывески с часами работы, форматы присмотра за детьми (Kita, Spielgruppe) и договариваться о встречах"
+      ],
+      "status": "available",
+      "file": "lesson-05.json"
+    },
+    {
+      "id": 6,
+      "level": "A1.1",
+      "icon": "mountains",
+      "titleDe": "Freizeit",
+      "titleRu": "Свободное время и погода",
+      "subtitleRu": "Погода, Akkusativ, киоск, ответ doch, хобби, Vokalwechsel и SBB",
+      "coverImage": "./photos/l06-freizeit.jpg",
+      "coverPosition": "center 45%",
+      "goalsRu": [
+        "Говорить о погоде, температуре, временах года и сторонах света (im Sommer, im Norden)",
+        "Заказывать еду в швейцарском киоске в Akkusativ и отвечать через ja / nein / doch",
+        "Рассказывать о хобби с глаголами с Vokalwechsel (lesen, treffen, nehmen, fahren) и понимать расписание SBB и Spitex"
+      ],
+      "status": "available",
+      "file": "lesson-06.json"
+    },
+    {
+      "id": 7,
+      "level": "A1.1",
+      "icon": "backpack",
+      "titleDe": "Kinder und Schule",
+      "titleRu": "Дети и школа",
+      "subtitleRu": "können и wollen, Perfekt с haben и sein, фонетика sch / st / sp, швейцарская школа и диалект",
+      "coverImage": "./photos/l07-schule.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Говорить об умениях, желаниях и планах с können, wollen и möchte в глагольной рамке",
+        "Рассказывать о прошедших событиях в Perfekt с haben и sein и различать сильные формы Partizip II",
+        "Сообщать о болезни в школу, на курс и на работу, понимать швейцарские школьные письма, расписание и слова диалекта"
+      ],
+      "status": "available",
+      "file": "lesson-07.json"
+    },
+    {
+      "id": 8,
+      "level": "A1.2",
+      "icon": "briefcase",
+      "titleDe": "Beruf und Arbeit",
+      "titleRu": "Профессия и работа",
+      "subtitleRu": "Профессии, vor / seit / für, Präteritum sein и haben, вакансии",
+      "coverImage": "./photos/l08-beruf.jpg",
+      "coverPosition": "center 45%",
+      "goalsRu": [
+        "Рассказывать о своей профессии и прошлом опыте (Präteritum + Perfekt)",
+        "Уверенно различать vor, seit, für и длительность без предлога",
+        "Понимать швейцарские вакансии (Inserate) и звонить работодателю"
+      ],
+      "status": "available",
+      "file": "lesson-08.json"
+    },
+    {
+      "id": 9,
+      "level": "A1.2",
+      "icon": "buildings",
+      "titleDe": "Ämter",
+      "titleRu": "Ведомства и документы",
+      "subtitleRu": "müssen и dürfen, Imperativ, безличное man, переспросы и документы",
+      "coverImage": "./photos/l09-amter.jpg",
+      "coverPosition": "center 38%",
+      "goalsRu": [
+        "Говорить о том, что нужно, можно и запрещено (müssen, dürfen, man)",
+        "Строить вежливые просьбы и указания (Imperativ для du, ihr, Sie)",
+        "Общаться в швейцарских ведомствах, переспрашивать и понимать документы"
+      ],
+      "status": "available",
+      "file": "lesson-09.json"
+    },
+    {
+      "id": 10,
+      "level": "A1.2",
+      "icon": "first-aid",
+      "titleDe": "Gesundheit, Krankheit und Unfall",
+      "titleRu": "Здоровье, болезни и несчастный случай",
+      "subtitleRu": "Части тела, wehtun, Possessivartikel в Akkusativ, sollen, Arztzeugnis и скорая 144",
+      "coverImage": "./photos/l10-gesundheit.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Называть части тела и симптомы с wehtun и использовать все Possessivartikel (sein, ihr, unser, euer → eure и окончание -en в Akkusativ)",
+        "Передавать советы и указания врача с sollen, различать 5 модальных глаголов и понимать инструкции к лекарствам (Packungsbeilage)",
+        "Писать больничное письмо по нормам Швейцарии (Arztzeugnis, In der Beilage), записываться в праксис и вызывать скорую по номеру 144"
+      ],
+      "status": "available",
+      "file": "lesson-10.json"
+    },
+    {
+      "id": 11,
+      "level": "A1.2",
+      "icon": "train",
+      "titleDe": "In der Stadt unterwegs",
+      "titleRu": "В городе и в дороге",
+      "subtitleRu": "Дорога в городе, mit / zu + Dativ, 9 предлогов места, Wo? vs Wohin?, звук z и вокзал SBB",
+      "coverImage": "./photos/l11-stadt.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Спрашивать и объяснять дорогу в городе, называть места на плане и транспорт с mit + Dativ и zu Fuss",
+        "Уверенно различать предлоги на вопрос Wo? (+ Dativ, Dativ Plural) и Wohin? (bei / zu, im / ins, in / nach, zu / nach Hause)",
+        "Понимать расписание и объявления SBB, покупать билет am Schalter (einfach / retour, Halbtax, Tageskarte) и чётко произносить звук z"
+      ],
+      "status": "available",
+      "file": "lesson-11.json"
+    },
+    {
+      "id": 12,
+      "level": "A1.2",
+      "icon": "bank",
+      "titleDe": "Kundenservice",
+      "titleRu": "Клиентский сервис и время",
+      "subtitleRu": "vor / nach / bei / in / ab / bis, Konjunktiv II (könnten / würden), Combox, гарантия и инструкции",
+      "coverImage": "./photos/l12-kundenservice.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Описывать распорядок дня и точные сроки ремонта с предлогами vor, nach, bei (+ Dativ), in, ab и bis",
+        "Формулировать вежливые просьбы в Konjunktiv II (könnten / würden) и различать ein-/ausschalten и auf-/zumachen",
+        "Понимать швейцарскую Combox, писать письма-рекламации, читать инструкции, сервисные Inserate и прайсы в CHF"
+      ],
+      "status": "available",
+      "file": "lesson-12.json"
+    },
+    {
+      "id": 13,
+      "level": "A1.2",
+      "icon": "tshirt",
+      "titleDe": "Neue Kleider",
+      "titleRu": "Новая одежда",
+      "subtitleRu": "Одежда, der / das / die, Dativ, gut / gern / viel, welcher / dieser, mögen и универмаг",
+      "coverImage": "./photos/l13-kleider.jpg",
+      "coverPosition": "center 52%",
+      "goalsRu": [
+        "Называть одежду (включая der Jupe и das Foulard), оценивать вещи с der / das / die и строить фразы в Dativ (gefallen, stehen, passen, gehören)",
+        "Сравнивать качества и предпочтения с gut / besser / am besten, gern / lieber / am liebsten, viel / mehr / am meisten и выбирать вещи через welcher / dieser и mögen",
+        "Ориентироваться по этажам в Warenhaus, примерять одежду (probieren), обсуждать скидку (Rabatt) и понимать названия спецодежды (Schutzkleidung)"
+      ],
+      "status": "available",
+      "file": "lesson-13.json"
+    },
+    {
+      "id": 14,
+      "level": "A1.2",
+      "icon": "confetti",
+      "titleDe": "Feste",
+      "titleRu": "Праздники и приглашения",
+      "subtitleRu": "Даты (Ordinalzahlen), местоимения в Akkusativ, союз denn, werden, приглашения и традиции CH",
+      "coverImage": "./photos/l14-feste.jpg",
+      "coverPosition": "center 48%",
+      "goalsRu": [
+        "Называть даты, месяцы и дни рождения (Ordinalzahlen, am / vom … bis am) и поздравлять с праздниками",
+        "Использовать личные местоимения в Akkusativ (mich, dich, ihn, es, sie, uns, euch, Sie), предлог für и союз denn",
+        "Писать приглашения и ответы по швейцарским нормам с werden и einladen zu, понимать афиши и традиции Швейцарии"
+      ],
+      "status": "available",
+      "file": "lesson-14.json"
+    }
+  ]
+}

@@ -1,0 +1,3767 @@
+{
+  "id": 13,
+  "insights": [
+    {
+      "id": "ins-13-1a",
+      "variant": "rule",
+      "badge": "Clothes and accessories",
+      "title": "Wardrobe items: articles and plurals",
+      "body": "When talking about shopping and choosing clothes, it is helpful to learn nouns together with their article (`der`, `die`, `das`) and plural form. The gender determines which pronoun and ending you use later in the sentence.",
+      "cards": [
+        {
+          "title": "Tops and outerwear",
+          "badge": "Wardrobe",
+          "lines": [
+            "**der Mantel** (`¨`) — coat · **die Jacke** (`-n`) — jacket",
+            "**der Pullover** (`-`) — jumper · **der Anzug** (`¨-e`) — suit",
+            "**das Hemd** (`-en`) — shirt · **die Bluse** (`-n`) — blouse · **das T-Shirt** (`-s`) — T-shirt"
+          ]
+        },
+        {
+          "title": "Bottoms and full-length clothes",
+          "badge": "Wardrobe",
+          "lines": [
+            "**die Hose** (`-n`) — trousers · **die Jeans** (`Pl.`) — jeans",
+            "**das Kleid** (`-er`) — dress · **der Jupe** (`-s`) / **der Rock** (`¨-e`) — skirt"
+          ]
+        },
+        {
+          "title": "Shoes and accessories",
+          "badge": "Details",
+          "lines": [
+            "**der Schuh** (`-e`) — shoe · **der Stiefel** (`-`) — boot · **die Socke** (`-n`) — sock",
+            "**der Gürtel** (`-`) — belt · **der Schirm** (`-e`) — umbrella · **die Tasche** (`-n`) — bag",
+            "**das Tuch** (`¨-er`) / **das Foulard** (`-s`) — scarf · **die Brille** (`-n`) / **die Sonnenbrille** — glasses / sunglasses"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Hose and Brille are singular, Jeans is plural",
+        "text": "The words `die Hose` (trousers) and `die Brille` (glasses) are feminine singular in German, so the verb takes the 3rd person singular form: *Die Hose ist super.* (The trousers are great.) · *Die Brille sieht toll aus.* (The glasses look great.) The exception is `die Jeans`, which is always plural: *Die Jeans sind zu lang.* (The jeans are too long.)"
+      },
+      "swissNote": {
+        "title": "In Switzerland: der Jupe and das Foulard",
+        "text": "• **der Jupe** (`-s`, masculine) — skirt.\n• **das Foulard** (`-s`, neuter) — light or silk neck scarf."
+      },
+      "examples": [
+        {
+          "de": "Schau mal, der Jupe und das Foulard da! Die finde ich günstig.",
+          "ru": "Look, that skirt and scarf over there! I think they are inexpensive."
+        },
+        {
+          "de": "Die Hose ist super, und die Bluse sieht auch toll aus.",
+          "ru": "The trousers are great, and the blouse looks great too."
+        },
+        {
+          "de": "Die Sonnenbrille ist nicht schlecht, aber die Schuhe sind zu teuer.",
+          "ru": "The sunglasses aren't bad, but the shoes are too expensive."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-1b",
+      "variant": "rule",
+      "badge": "Describing items",
+      "title": "Antonyms for describing clothes and the word zu",
+      "body": "To evaluate an item in a shop, a few pairs of opposite adjectives and the short word `zu` ('too') are enough. Place `zu` right before the adjective when the size, cut, or price is not right: *Die Jacke ist zu weit.* (The jacket is too wide.)\n\nIf you like the item overall, soft praise works well: `super` (super), `toll` (great), `nicht schlecht` (not bad), `günstig` (good value).",
+      "table": {
+        "caption": "Antonym pairs for shopping",
+        "headers": [
+          "Feature",
+          "Word pairs and translation"
+        ],
+        "rows": [
+          [
+            "Price",
+            "**teuer** (expensive) ≠ **billig / günstig** (cheap / good value)"
+          ],
+          [
+            "Appearance",
+            "**schön** (pretty) ≠ **hässlich** (ugly)\n**interessant** (interesting) ≠ **langweilig** (boring)"
+          ],
+          [
+            "Size and cut",
+            "**gross** (big) ≠ **klein** (small)\n**lang** (long) ≠ **kurz** (short)\n**weit / breit** (wide) ≠ **schmal** (narrow)"
+          ],
+          [
+            "Fabric and weather",
+            "**dünn** (thin) · **kalt** (cold) ≠ **warm** (warm)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "billig vs. günstig: what is the difference",
+        "text": "Both words mean 'inexpensive', but the nuance differs. `günstig` praises a good price (*Der Mantel ist sehr günstig* — a bargain), whereas `billig` can sometimes sound 'cheap and low-quality'."
+      },
+      "examples": [
+        {
+          "de": "Ist die Regenjacke nicht zu dünn? — Nein, aber die Jacke da ist zu weit.",
+          "ru": "Isn't this rain jacket too thin? — No, but that jacket over there is too wide."
+        },
+        {
+          "de": "Die Schuhe sind langweilig und auch zu teuer.",
+          "ru": "These shoes are boring and also too expensive."
+        },
+        {
+          "de": "Der Anzug ist sehr günstig, aber leider ein bisschen zu klein.",
+          "ru": "The suit is very good value, but unfortunately a bit too small."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-1c",
+      "variant": "rule",
+      "badge": "der, das, die · pointing",
+      "title": "Demonstrative pronouns der, das, die (Demonstrativpronomen)",
+      "body": "**Demonstrativpronomen** (`der / das / die / den`) are demonstrative pronouns that replace an item already mentioned ('this one / that one / these'). In spoken German they are stressed to single out a specific item.\n\nWhich form you choose depends on the case: **Nominativ** is for the subject (who or what *is / looks / pleases*), and **Akkusativ** is for the direct object (whom or what you *find / buy / take*).\n\n## Why only masculine changes\n• **Nominativ** — with `sein`, `aussehen`, `gefallen`, `stehen`, `passen`, the form matches the article (`Der / Das / Die`)\n• **Akkusativ** — with `finden`, `kaufen`, `nehmen`, `haben`, `kennen`, only masculine changes: `der → den`\n• **Word order** — the demonstrative often moves to 1st position for emphasis, while the verb stays in 2nd: *Den **finde** ich super.* (I think this one is great.)",
+      "table": {
+        "caption": "Demonstrative der / das / die in Nominativ and Akkusativ",
+        "headers": [
+          "Item",
+          "Nominativ",
+          "Akkusativ"
+        ],
+        "rows": [
+          [
+            "der Gürtel / der Schirm\n*masculine*",
+            "**Der** ist schön.\n*This one is nice.*",
+            "**Den** finde ich super.\n*I think this one is great.*"
+          ],
+          [
+            "das Hemd / das Kleid\n*neuter*",
+            "**Das** ist schön.\n*This one (shirt) is nice.*",
+            "**Das** finde ich super.\n*I think this one (dress) is great.*"
+          ],
+          [
+            "die Jacke / die Tasche\n*feminine*",
+            "**Die** ist schön.\n*This one is nice.*",
+            "**Die** finde ich super.\n*I think this one is great.*"
+          ],
+          [
+            "die Schuhe / die Stiefel\n*plural*",
+            "**Die** sind schön.\n*These ones are nice.*",
+            "**Die** finde ich super.\n*I think these ones are great.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Quick check for masculine: der or den",
+        "text": "Look at the verb. If the masculine item (`der Mantel`, `der Anzug`, `der Schirm`) itself 'is / looks / pleases', use **der**: *Der ist toll.* If a person 'finds / takes / buys' it, use **den**: *Wie findest du den Anzug? — Den finde ich sehr schön.*"
+      },
+      "examples": [
+        {
+          "de": "Schau mal, die Jacke da! Die ist super!",
+          "ru": "Look, that jacket over there! It's great!"
+        },
+        {
+          "de": "Wie findest du den Schirm? — Den finde ich sehr schön.",
+          "ru": "What do you think of this umbrella? — I think it's very nice."
+        },
+        {
+          "de": "Und das Kleid? — Hm, das finde ich hässlich. Aber die Tasche, die finde ich super!",
+          "ru": "And the dress? — Hmm, I think it's ugly. But the bag — that one is great!"
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2a",
+      "variant": "rule",
+      "badge": "Dativ · pronouns",
+      "title": "Personal pronouns in Dativ (Personalpronomen im Dativ)",
+      "body": "**Dativ** is the case that answers the question 'to whom / for whom?' (whom an item pleases, suits, fits, belongs to, or whom you help). **Personalpronomen im Dativ** are the personal pronoun forms for this question (`mir`, `dir`, `ihm`, `ihr`, `uns`, `euch`, `ihnen`, `Ihnen`).\n\nYou need these forms not only for shopping, but also with `helfen` (to help): *Kannst du **uns** helfen? — Klar helfe ich **euch**.* (Can you help us? — Of course I'll help you.)",
+      "table": {
+        "caption": "Personalpronomen im Dativ ('to whom?')",
+        "headers": [
+          "Nominativ",
+          "Dativ",
+          "Example and translation"
+        ],
+        "rows": [
+          [
+            "ich *(I)*",
+            "**mir**",
+            "Der Mantel gefällt **mir**.\n*I like the coat.*"
+          ],
+          [
+            "du *(you, sg.)*",
+            "**dir**",
+            "Die Jacke passt **dir** perfekt.\n*The jacket fits you perfectly.*"
+          ],
+          [
+            "er / es *(he / it)*",
+            "**ihm**",
+            "Der Mantel steht **ihm** richtig gut.\n*The coat really suits him.*"
+          ],
+          [
+            "sie *(she)*",
+            "**ihr**",
+            "Die Brille steht **ihr** toll.\n*The glasses look great on her.*"
+          ],
+          [
+            "wir *(we)*",
+            "**uns**",
+            "Die Tasche gehört **uns**.\n*The bag belongs to us.*"
+          ],
+          [
+            "ihr *(you, pl.)*",
+            "**euch**",
+            "Klar helfe ich **euch**.\n*Of course I'll help you.*"
+          ],
+          [
+            "sie *(they)*",
+            "**ihnen**",
+            "Das Restaurant gefällt **ihnen**.\n*They like the restaurant.*"
+          ],
+          [
+            "Sie *(you, formal)*",
+            "**Ihnen**",
+            "Der Pullover steht **Ihnen** sehr gut.\n*The jumper suits you very well.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Don't mix up ihm / ihr / ihnen / Ihnen",
+        "text": "For a man use **ihm** (*der Mantel von Jan → steht ihm*), for a woman use **ihr** (*die Hose von Maria → passt ihr*), for several people ('to them') use lowercase **ihnen**, and formal 'you' is always capitalised: **Ihnen**."
+      },
+      "examples": [
+        {
+          "de": "Mir gefällt Ihr Pullover. Der steht Ihnen sehr gut! — Oh, danke!",
+          "ru": "I like your jumper. It really suits you! — Oh, thank you!"
+        },
+        {
+          "de": "Wie gefällt dir denn der Mantel von Jan? — Super! Der steht ihm richtig gut!",
+          "ru": "What do you think of Jan's coat? — Great! It really suits him!"
+        },
+        {
+          "de": "Kannst du uns mit den Koffern helfen? — Klar helfe ich euch!",
+          "ru": "Can you help us with the suitcases? — Of course I'll help you!"
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2b",
+      "variant": "rule",
+      "badge": "Dativ · verbs",
+      "title": "Five verbs with Dativ: why the verb agrees with the item",
+      "body": "With `gefallen`, `stehen`, `passen`, `gehören`, and `schmecken`, the subject is the **item** itself (in Nominativ), while the **person** is in Dativ. That is why the verb ending depends on whether the item is singular or plural, not on the person.\n\n## Singular or plural\n• **One item (sg.)** — verb in 3rd person singular: *Die Jacke **passt** mir.* (The jacket fits me.) · *Der Mantel **gefällt** uns.* (We like the coat.)\n• **Several items (pl.)** — verb in plural: *Deine Schuhe **gefallen** mir.* (I like your shoes.) · *Die Jeans **passen** ihm nicht.* (The jeans don't fit him.)",
+      "cards": [
+        {
+          "title": "Five key verbs with Dativ",
+          "badge": "Learn together",
+          "lines": [
+            "**gefallen** (`gefällt / gefallen`, `hat gefallen`) — to please (appearance)\n*Deine Schuhe gefallen mir sehr gut.* (I really like your shoes.)",
+            "**stehen** (`steht / stehen`, `hat gestanden`) — to suit (colour, style)\n*Die Farbe steht dir gar nicht.* (That colour doesn't suit you at all.)",
+            "**passen** (`passt / passen`, `hat gepasst`) — to fit (size)\n*Passt Ihnen die Hose? — Ja, die passt mir super.* (Do the trousers fit you? — Yes, they fit me great.)",
+            "**gehören** (`gehört / gehören`, `hat gehört`) — to belong to\n*Gehört euch das Velo?* (Does the bike belong to you?)",
+            "**schmecken** (`schmeckt / schmecken`, `hat geschmeckt`) — to taste good\n*Schmeckt dir der Käse?* (Do you like the cheese?)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Umlaut in gefallen and the difference between stehen and passen",
+        "text": "• In 3rd person singular, `gefallen` changes `a` to `ä`: *Der Mantel **gefällt** mir*, while in the plural it stays `a`: *Die Schuhe **gefallen** mir*.\n• `stehen` judges look and colour (whether it suits you), whereas `passen` is only about size (not too small or too big)."
+      },
+      "examples": [
+        {
+          "de": "Die Hose passt ihm nicht richtig, finde ich.",
+          "ru": "I don't think these trousers fit him very well."
+        },
+        {
+          "de": "Deine Bluse ist schön! Die steht dir sehr gut. — Danke, mir gefällt sie auch sehr gut.",
+          "ru": "Your blouse is lovely! It really suits you. — Thanks, I like it a lot too."
+        },
+        {
+          "de": "Gehört euch die Tasche? — Ja, die gehört uns.",
+          "ru": "Is this bag yours? — Yes, it's ours."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2c",
+      "variant": "rule",
+      "badge": "Reactions and nature",
+      "title": "Short reactions about tastes and nature words",
+      "body": "When someone says they like or dislike something, German uses a short Dativ reply without repeating the verb. To agree with a negative statement, say `Mir auch nicht`; to politely disagree with a negative one, say `Mir schon` ('Well, I do!').\n\n## Nature and experience with noch nie\n• **Landscape** — `die Landschaft` (landscape), `der Berg` (mountain), `der See` (lake), `der Wald` (forest), `das Dorf` (village), `der Strand` (beach), `die Insel` (island)\n• **If you haven't tried or been somewhere** — use `noch nie` ('never yet'): *Ich war noch nie in Luzern.* (I have never been to Lucerne.) · *Ich habe noch nie Bratwurst gegessen.* (I have never eaten bratwurst.)",
+      "table": {
+        "caption": "How to agree or disagree briefly",
+        "headers": [
+          "Other person's line",
+          "Replies"
+        ],
+        "rows": [
+          [
+            "**Positive:**\nMir gefällt der See.\n*I like the lake.*",
+            "**Mir auch.** *(Me too.)*\n**Mir nicht.** *(I don't.)*"
+          ],
+          [
+            "**Negative:**\nBratwurst schmeckt mir nicht.\n*I don't like bratwurst.*",
+            "**Mir auch nicht.** *(Me neither.)*\n**Mir schon.** *(Well, I like it!)*"
+          ],
+          [
+            "**No experience:**\nWarst du schon in Luzern?\n*Have you been to Lucerne?*",
+            "**Ich war noch nie in Luzern.**\n*I have never been to Lucerne.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Why you cannot answer 'Mir auch' to a negative",
+        "text": "`Mir auch` only agrees with a positive statement. If the first line contains `nicht` (*Luzern gefällt mir nicht*), then 'me neither' is `Mir auch nicht`, and 'well, I do' is `Mir schon`."
+      },
+      "swissNote": {
+        "title": "Switzerland in conversations about tastes",
+        "text": "Conversations about Switzerland often mention `Luzern` (Lucerne with its lake and wooden bridges), `Schweizer Uhren` (Swiss watches), `Schokolade` (chocolate), and `Bratwurst` (grilled sausage)."
+      },
+      "examples": [
+        {
+          "de": "Luzern gefällt mir nicht. Und dir? — Mir schon. Mir gefallen die Häuser und die Brücken.",
+          "ru": "I don't like Lucerne. What about you? — Well, I do. I like the houses and the bridges."
+        },
+        {
+          "de": "Also, Bratwurst schmeckt mir nicht. — Mir auch nicht. Ich habe noch nie Bratwurst gegessen.",
+          "ru": "Well, I don't like bratwurst. — Me neither. I have never eaten it."
+        },
+        {
+          "de": "Die Seen gefallen mir besonders gut. — Mir auch!",
+          "ru": "I especially like the lakes. — Me too!"
+        }
+      ]
+    },
+    {
+      "id": "ins-13-2d",
+      "variant": "tip",
+      "badge": "Phonetics · Phonetik",
+      "title": "Linking identical and paired consonants across word boundaries",
+      "body": "In natural German speech, words are not pronounced one by one with pauses. When a word ends in the same consonant (or its voiceless/voiced pair) that the next word starts with, the two sounds merge into one smooth, slightly longer consonant without a break or double release.",
+      "table": {
+        "caption": "Consonant pairs at word boundaries and examples",
+        "headers": [
+          "Sound boundary",
+          "How it sounds in natural speech"
+        ],
+        "rows": [
+          [
+            "`m + m`, `n + n`, `s + s`",
+            "*am Mittwoch* (on Wednesday) · *in Neuenburg* (in Neuchâtel)\n*Wohnst du in Nänikon?* (Do you live in Nänikon?)\n*aus Solothurn* (from Solothurn) · *aus Süditalien* (from southern Italy)"
+          ],
+          [
+            "`t + d`, `d + d`",
+            "*mit dem Bus* (by bus) · *mit dem Velo* (by bike)\n*Und du?* (And you?) · *Gefällt dir das?* (Do you like that?)\n*Wie findest du das?* (What do you think of that?) · *Was ist denn das?* (What is that then?)"
+          ],
+          [
+            "`t + t`, `s + s`",
+            "*Sind das seine Bücher?* (Are those his books?)\n*Das Hemd ist teuer, aber es sieht toll aus.* (The shirt is expensive, but it looks great.)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "How to practise smooth linking",
+        "text": "Try saying *mit dem Velo* or *Gefällt dir das?* like one long word on a single breath. Don't pull your tongue away after `t`—move straight into `d`, and your speech will immediately sound smoother and easier to follow."
+      },
+      "swissNote": {
+        "title": "Swiss towns and Velo in phonetics examples",
+        "text": "The pronunciation drills feature real Swiss places: `Neuenburg` (Neuchâtel), `Solothurn`, and `Nänikon` (near Zurich), as well as the phrase *Fährst du mit dem Velo?* (Are you going by bike?)."
+      },
+      "examples": [
+        {
+          "de": "Fährst du mit dem Velo? — Ja, am Mittwoch fahre ich nach Solothurn.",
+          "ru": "Are you going by bike? — Yes, on Wednesday I'm cycling to Solothurn."
+        },
+        {
+          "de": "Das Hemd ist teuer, aber es sieht toll aus.",
+          "ru": "The shirt is expensive, but it looks great."
+        },
+        {
+          "de": "Wohnst du in Nänikon? — Nein, in Neuenburg.",
+          "ru": "Do you live in Nänikon? — No, in Neuchâtel."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-3a",
+      "variant": "rule",
+      "badge": "Komparation · gut, gern, viel",
+      "title": "Three special comparison forms: gut, gern, and viel",
+      "body": "**Komparation** is the three degrees of comparison: base form (**Positiv**), comparative (**Komparativ**, 'better / rather / more'), and superlative (**Superlativ**, 'best / most of all'). For three very common words—`gut`, `gern`, and `viel`—the stem itself changes, so they are learnt as fixed trios.\n\n## Intensifying and word order\n• **Even more** — `noch` often comes before Komparativ: *noch besser* (even better), *noch lieber* (even more gladly), *noch mehr* (even more).\n• **Superlativ in 1st position** — if you put `Am liebsten` or `Am meisten` at the start, the verb stays in 2nd position: *Am liebsten **esse** ich Spaghetti.* (I like eating spaghetti best of all.)",
+      "table": {
+        "caption": "Comparison forms of gut, gern, viel",
+        "headers": [
+          "Positiv",
+          "Komparativ",
+          "Superlativ"
+        ],
+        "rows": [
+          [
+            "**gut**\n*good / well*",
+            "**besser**\n*better*",
+            "**am besten**\n*best*"
+          ],
+          [
+            "**gern**\n*gladly*",
+            "**lieber**\n*rather / more gladly*",
+            "**am liebsten**\n*most gladly / best of all*"
+          ],
+          [
+            "**viel**\n*much / a lot*",
+            "**mehr**\n*more*",
+            "**am meisten**\n*most*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Superlativ always has two words: am + -sten",
+        "text": "Don't drop the preposition `am` before the superlative: *am besten*, *am liebsten*, *am meisten*. These forms are not used on their own without `am` at the end of a sentence."
+      },
+      "examples": [
+        {
+          "de": "Hier, die Jacke ist gut, oder? — Und hier, die ist noch besser. Aber mein Mantel steht mir am besten!",
+          "ru": "Here, this jacket is nice, isn't it? — And this one is even better. But my coat suits me best!"
+        },
+        {
+          "de": "Ich esse gern Bratwurst. Aber noch lieber esse ich Pommes frites. Am liebsten esse ich Spaghetti.",
+          "ru": "I like eating bratwurst. But I prefer chips. And I like spaghetti best of all."
+        },
+        {
+          "de": "Amidou macht viel Sport. Aber noch mehr hört er Musik. Und am meisten surft er im Internet.",
+          "ru": "Amidou does a lot of sport. He listens to music even more. And he spends the most time on the internet."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-3b",
+      "variant": "rule",
+      "badge": "besser · lieber · mehr",
+      "title": "How not to mix up besser, lieber, and mehr",
+      "body": "The three comparison trios have a clear meaning split: quality and well-being (`besser`), personal preference for an action (`lieber`), and quantity or price (`mehr`). Your choice depends on what exactly you are comparing.",
+      "cards": [
+        {
+          "title": "gut → besser → am besten",
+          "badge": "Quality and skill",
+          "lines": [
+            "**Rating an item** — *Was findest du besser? Das Hemd oder die Bluse?* (Which do you think is better—the shirt or the blouse?)",
+            "**Skill** — *Er kann gut kochen, noch besser Velos reparieren und am besten Schach spielen.* (He can cook well, repair bikes even better, and play chess best of all.)",
+            "**Well-being** — *Ich war krank, aber jetzt geht es mir wieder besser.* (I was ill, but now I'm feeling better again.)"
+          ]
+        },
+        {
+          "title": "gern → lieber → am liebsten",
+          "badge": "Personal preference",
+          "lines": [
+            "**Choosing an action** — *Ich möchte lieber nur halbtags arbeiten.* (I would rather work only part-time.)",
+            "**Favourite activity** — *Am liebsten koche ich.* (What I like doing most is cooking.)",
+            "**With taste verbs** — *Welche Farben mögt ihr am liebsten?* (Which colours do you like best?)"
+          ]
+        },
+        {
+          "title": "viel → mehr → am meisten",
+          "badge": "Quantity and price",
+          "lines": [
+            "**Price** — *Im Supermarkt kostet Kaffee mehr, aber am meisten kostet er im Café.* (In the supermarket coffee costs more, and in a café it costs the most.)",
+            "**Frequency and amount** — *Noch mehr isst mein Bruder. Und am meisten esse ich.* (My brother eats even more. And I eat the most.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Quick check: besser or lieber",
+        "text": "If you can replace the word with 'rather / prefer to', use **lieber** (*Ich möchte lieber halbtags arbeiten*). If you mean quality, health, or result ('better in standard'), use **besser** (*Es geht mir wieder besser*)."
+      },
+      "examples": [
+        {
+          "de": "Wie ist dein Job? — Es geht. Ich möchte lieber nur halbtags arbeiten.",
+          "ru": "How's your job? — So-so. I would rather work only part-time."
+        },
+        {
+          "de": "Was findest du besser? Das Hemd oder die Bluse? — Die Bluse, aber am besten gefällt mir der Pullover.",
+          "ru": "Which do you think is better—the shirt or the blouse? — The blouse, but I like the jumper best."
+        },
+        {
+          "de": "Im Supermarkt kostet der Kuchen viel, in der Bäckerei mehr und am meisten kostet er im Café.",
+          "ru": "In the supermarket cake costs a lot, at the bakery more, and in a café it costs the most."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-3c",
+      "variant": "swiss",
+      "badge": "In Switzerland · Velo and idioms",
+      "title": "Records, das Velo, and clothing idioms",
+      "body": "To talk about hobbies, training, and achievements, words from the cycling record story come in handy: `vorwärts` (forwards), `rückwärts` (backwards), `schwer` (difficult), `trainieren` (to train), `der Rekord` (record), `zufrieden` (satisfied).\n\nEveryday speech also uses fixed idioms (**Redewendungen**) with clothing words—their meaning is figurative, not literal.",
+      "cards": [
+        {
+          "title": "Three clothing idioms (Redewendungen)",
+          "badge": "Everyday speech",
+          "lines": [
+            "**zu Hause die Hosen anhaben** — to wear the trousers at home (be the boss)\n*Sabine hat zu Hause die Hosen an.* (Sabine calls the shots at home.)",
+            "**sich auf die Socken machen** — to get going, set off\n*Es ist spät. Sabine macht sich auf die Socken.* (It's late. Sabine is heading off.)",
+            "**in neuem Kleid** — in a new look, freshly renovated or redesigned\n*Die Wohnung von Sabine ist in neuem Kleid.* (Sabine's flat has a fresh new look.)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "In Switzerland: das Velo and the phrase in neuem Kleid",
+        "text": "• **das Velo** (`-s`) — bicycle: `Velo fahren` (to ride a bike), `Velos reparieren` (to repair bikes), `der Velohelm` (cycle helmet).\n• The expression **in neuem Kleid** ('in a new guise') is especially popular in Switzerland for a renovated flat, restaurant, website, or newspaper."
+      },
+      "examples": [
+        {
+          "de": "Velo fahren ist nicht schwer, aber rückwärts fahren und dabei Geige spielen ist schwer.",
+          "ru": "Riding a bike isn't hard, but riding backwards while playing the violin is hard."
+        },
+        {
+          "de": "Christian Adam trainiert jeden Tag und ist mit seinem Rekord sehr zufrieden.",
+          "ru": "Christian Adam trains every day and is very happy with his record."
+        },
+        {
+          "de": "Es ist schon spät — wir müssen uns auf die Socken machen.",
+          "ru": "It's late—it's time for us to head off."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-4a",
+      "variant": "rule",
+      "badge": "welcher? and dieser",
+      "title": "Asking 'which?' (welcher) and answering 'this one' (dieser)",
+      "body": "When there are several similar items in front of you, use the question word (**Frageartikel**) `welch-` to ask 'which one?', and the demonstrative (**Demonstrativpronomen**) `dies-` ('this one / these ones') in the answer. Both words simply copy the endings of the definite article `der / das / die / den`.\n\n## How to choose the masculine ending\n• **Nominativ** (who / what — with `gefallen`, `stehen`, `passen`, `gehören`, `sein`) — ending `-er`: *Welch**er** Mantel gefällt dir? — Dies**er** hier.* (Which coat do you like? — This one here.)\n• **Akkusativ** (whom / what — with `finden`, `kaufen`, `nehmen`, `mögen`, `möchten`, `hören`) — ending `-en`: *Welch**en** Koffer findest du schön? — Dies**en** da.* (Which suitcase do you think is nice? — That one there.)\n• **Neuter, feminine, and plural** have the same endings in both cases (`-es`, `-e`, `-e`).",
+      "table": {
+        "caption": "Endings of welcher? and dieser in Nominativ and Akkusativ",
+        "headers": [
+          "Gender / number",
+          "Nominativ",
+          "Akkusativ"
+        ],
+        "rows": [
+          [
+            "der *(masc.)*",
+            "**Welcher** Mantel?\n**Dieser** (hier).",
+            "**Welchen** Koffer?\n**Diesen** (hier)."
+          ],
+          [
+            "das *(neut.)*",
+            "**Welches** Hemd?\n**Dieses** (hier).",
+            "**Welches** Velo?\n**Dieses** (hier)."
+          ],
+          [
+            "die *(fem.)*",
+            "**Welche** Jacke?\n**Diese** (hier).",
+            "**Welche** Tasche?\n**Diese** (hier)."
+          ],
+          [
+            "die *(Pl.)*",
+            "**Welche** Schuhe?\n**Diese** (hier).",
+            "**Welche** Schuhe?\n**Diese** (hier)."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "hier, da, dort and time in Akkusativ",
+        "text": "• `hier` (this one here), `da`, or `dort` (that one there) are often added to `dieser`: *Welche Jacke meinst du? — Diese hier.* Once the item has been named, you can leave out the noun in the reply.\n• Time expressions with `dies-` take Akkusativ: *Gehen wir **dieses** Wochenende ins Kino?* (Shall we go to the cinema this weekend?)"
+      },
+      "swissNote": {
+        "title": "Swiss words with welcher and dieser",
+        "text": "Watch the gender in questions: **der Jupe** (masc. → *Welcher Jupe gefällt dir? — Dieser hier.*), **das Velo** (neut. → *Welches Velo gehört dir? — Dieses da.*), and 'to barbecue' is **grillieren**: *Diese Würste kann man gut grillieren.*"
+      },
+      "examples": [
+        {
+          "de": "Welche Jacke meinst du? — Diese hier. — Soll das ein Witz sein? Die ist ja total langweilig.",
+          "ru": "Which jacket do you mean? — This one here. — Are you joking? It's really boring."
+        },
+        {
+          "de": "Welcher Koffer gehört Tom? — Ich glaube, dieser da. Und wem gehört dieser Koffer?",
+          "ru": "Which suitcase belongs to Tom? — I think that one there. And who does this suitcase belong to?"
+        },
+        {
+          "de": "Welchen Koffer findest du schön? — Diesen hier. Und du?",
+          "ru": "Which suitcase do you think is nice? — This one here. What about you?"
+        }
+      ]
+    },
+    {
+      "id": "ins-13-4b",
+      "variant": "rule",
+      "badge": "The verb mögen",
+      "title": "Conjugation of mögen and how it differs from möchten",
+      "body": "The verb `mögen` (to like) usually takes a **noun** in Akkusativ: a colour, food, day of the week, or person (*Ich mag Rot*, *Ich mag den Montag nicht*). It conjugates like a modal verb: in the singular `ö` changes to `a`, and `ich` and `er / es / sie` have no personal endings.\n\n## When to use mögen vs. gefallen or gern\n• **mögen + noun (Akkusativ)** — *Welchen Wochentag magst du am liebsten?* (Which day of the week do you like best?)\n• **gefallen + Dativ** — *Mir gefällt Blau besser.* (I like blue better.)\n• **verb + gern / lieber** — *Welche Musik hörst du gern?* (What music do you like listening to?)",
+      "table": {
+        "caption": "Conjugation of mögen (Perfekt: hat gemocht)",
+        "headers": [
+          "Person",
+          "mögen",
+          "Example and translation"
+        ],
+        "rows": [
+          [
+            "ich *(I)*",
+            "**mag**",
+            "Ich **mag** Rot und Gelb.\n*I like red and yellow.*"
+          ],
+          [
+            "du *(you, sg.)*",
+            "**magst**",
+            "Welchen Wochentag **magst** du?\n*Which day of the week do you like?*"
+          ],
+          [
+            "er / es / sie *(he / it / she)*",
+            "**mag**",
+            "Mein Sohn **mag** Bratwürste.\n*My son likes bratwurst.*"
+          ],
+          [
+            "wir *(we)*",
+            "**mögen**",
+            "Wir **mögen** alles: Fisch, Fleisch und Gemüse.\n*We like everything: fish, meat, and vegetables.*"
+          ],
+          [
+            "ihr *(you, pl.)*",
+            "**mögt**",
+            "Welche Farben **mögt** ihr am liebsten?\n*Which colours do you like best?*"
+          ],
+          [
+            "sie / Sie *(they / you, formal)*",
+            "**mögen**",
+            "**Mögen** Ihre Kinder Bratwürste?\n*Do your children like bratwurst?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Don't mix up mögen and möchten",
+        "text": "`mögen` states a general, lasting like (*Ich **mag** Fisch* — I like fish), whereas `möchten` expresses a polite wish right now (*Ich **möchte** ein Spiel kaufen* — I would like to buy a game). With `mögen` in the singular, `ö` always disappears (`mag / magst / mag`), and returns in the plural (`mögen / mögt`)."
+      },
+      "examples": [
+        {
+          "de": "Welche Farben mögt ihr am liebsten? — Ich mag Blau am besten.",
+          "ru": "Which colours do you like best? — I like blue best."
+        },
+        {
+          "de": "Ich mag den Montag nicht so toll. Nach dem Wochenende ist die Arbeit so schwer.",
+          "ru": "I don't really like Monday. Working after the weekend is so hard."
+        },
+        {
+          "de": "Sie haben eine blaue Jacke probiert, aber Sie mögen Grün lieber.",
+          "ru": "You tried on the blue jacket, but you like green better."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5a",
+      "variant": "rule",
+      "badge": "Department store · Floors",
+      "title": "Finding your way in a Warenhaus: floors, departments, and im / ins",
+      "body": "In a large department store (`das Warenhaus`), you navigate across three floors: `das Untergeschoss` (basement / lower ground floor), `das Erdgeschoss` (ground floor), and `das Obergeschoss` (upper floor). All three words are neuter (`das`), so the preposition `in` merges with the article into a short form.\n\n## Where (im) and where to (ins)\n• **Wo? (where? — Dativ)** — `in + dem = im`: *Die Drogerie finden Sie **im Erdgeschoss**.* (You'll find the chemist's on the ground floor.)\n• **Wohin? (where to? — Akkusativ)** — `in + das = ins`: *Da müssen Sie **ins Obergeschoss** gehen.* (You need to go up to the upper floor.)\n• **Departments and signs** — `Damenmode / Herrenmode / Kindermode` (clothing), `Drogerie / Kosmetik` (`Zahnbürste`, `Zahnpasta`, `Seife`), `Schmuck` (jewellery), `Glas und Geschirr` (glassware and crockery), `Eingang` (entrance), `Ausgang` (exit).",
+      "cards": [
+        {
+          "title": "At the information desk (Kundendienst)",
+          "badge": "Finding a department",
+          "lines": [
+            "**Entschuldigen Sie bitte, ich suche Stiefel. Wo gibt es die?**\nExcuse me, I'm looking for boots. Where do you sell them?",
+            "**Wissen Sie das vielleicht? / Wo finde ich Kinderkleider?**\nDo you happen to know? / Where can I find children's clothes?",
+            "**Da müssen Sie ins Obergeschoss gehen. / Die finden Sie im Erdgeschoss.**\nYou need to go up to the upper floor. / You'll find them on the ground floor."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "The irregular verb wissen ('to know')",
+        "text": "In the singular, `wissen` changes its vowel to `ei`, and `ich` and `er / es / sie` have no personal endings: `ich weiss`, `du weisst`, `er weiss`, `wir wissen`, `ihr wisst`, `Sie wissen` (Perfekt: `hat gewusst`). Example: *Weisst du das?* (Do you know that?)"
+      },
+      "swissNote": {
+        "title": "In Switzerland: das Warenhaus",
+        "text": "**das Warenhaus** (`¨-er`) — department store. Floors: `das Untergeschoss` (lower ground floor), `das Erdgeschoss` (ground floor), `das Obergeschoss` (upper floor)."
+      },
+      "examples": [
+        {
+          "de": "Entschuldigen Sie bitte, wo finde ich den Schmuck? — Den gibt es im Erdgeschoss.",
+          "ru": "Excuse me, where can I find jewellery? — It's on the ground floor."
+        },
+        {
+          "de": "Ich möchte ein Spiel für meine Tochter kaufen. Wo finde ich das? — Da müssen Sie ins Obergeschoss gehen.",
+          "ru": "I want to buy a game for my daughter. Where can I find it? — You need to go up to the upper floor."
+        },
+        {
+          "de": "Wo gibt es denn hier Blusen? Weisst du das? — Ja, im Erdgeschoss.",
+          "ru": "And where are the blouses sold here? Do you know? — Yes, on the ground floor."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5b",
+      "variant": "rule",
+      "badge": "Department store · Trying on",
+      "title": "Trying on clothes, size, colour, and the till",
+      "body": "In the clothing department, talking to the shop assistant revolves around four things: asking for help, checking the size (`die Grösse`), asking for another colour (`in Rot / in Weiss`), and finding the till (`die Kasse`).\n\nIf an item fits, you simply say: *Die passt mir. Die nehme ich.* (It fits me. I'll take it.)",
+      "cards": [
+        {
+          "title": "Dialogue with the shop assistant",
+          "badge": "Trying on and buying",
+          "lines": [
+            "**Entschuldigung, können Sie mir bitte helfen? Ich brauche eine Hose.**\nExcuse me, could you help me please? I need a pair of trousers.",
+            "**Haben Sie die Hose auch in Grösse 38 / in Rot?**\nDo you also have these trousers in size 38 / in red?",
+            "**Ist die Grösse so richtig? / Danke, dann probiere ich sie gern mal.**\nIs the size right like this? / Thanks, then I'd like to try them on.",
+            "**Ja, die passt mir. Die nehme ich. Wo ist denn die Kasse?**\nYes, they fit me. I'll take them. Where is the till?"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Separable verb anziehen ('to put on')",
+        "text": "In `anziehen` (Perfekt: `hat angezogen`), the prefix `an-` separates and moves to the end of the clause: *Ich **ziehe** sie mal **an**.* (I'll try/put it on.) With a modal verb, `anziehen` stays together at the end: *Welchen Pullover soll ich **anziehen**?* (Which jumper should I put on?)"
+      },
+      "swissNote": {
+        "title": "In Switzerland: probieren ('to try on')",
+        "text": "In Switzerland, **probieren** (`hat probiert`) means 'to try on clothes': *Sie haben eine blaue Jacke probiert.* (You tried on a blue jacket.)"
+      },
+      "examples": [
+        {
+          "de": "Hm, die Hose ist ein bisschen klein. Haben Sie die auch in Grösse 38? — Leider nicht in Schwarz. Aber in Weiss habe ich sie auch in 38.",
+          "ru": "Hmm, these trousers are a bit small. Do you have them in size 38? — Unfortunately not in black. But we do have them in white in 38."
+        },
+        {
+          "de": "Haben Sie den Jupe auch in Grösse 40? — In Grösse 40 haben wir ihn nur noch in Blau.",
+          "ru": "Do you also have this skirt in size 40? — In size 40 we only have it in blue."
+        },
+        {
+          "de": "Entschuldigung, wo ist denn die Kasse? — Dort vor dem Ausgang können Sie bezahlen.",
+          "ru": "Excuse me, where is the till? — You can pay over there by the exit."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5c",
+      "variant": "swiss",
+      "badge": "In Switzerland · Discounts",
+      "title": "When to ask for a discount (Rabatt) and how to read signs",
+      "body": "In Swiss shops prices are fixed, but if there is a minor flaw (`ein kleiner Fehler`), you can politely ask for a discount (**einen Rabatt aushandeln**). The main condition is that the item is sold at the regular price (**Normalpreis**), not on special offer (**Aktion**).\n\nOn sale signs and opening hours notices, read the wording literally: it tells you both the price and whether the shop is open.",
+      "cards": [
+        {
+          "title": "How to ask for a discount at the till",
+          "badge": "Rabatt",
+          "lines": [
+            "**Reason for a discount** — `Ein Knopf fehlt.` (A button is missing.) · `Das T-Shirt hat einen Fleck.` (The T-shirt has a stain.) · `Die Farbe ist weg.` (The colour has come off.)",
+            "**Polite question** — *Schauen Sie, der Velohelm hat hier einen kleinen Fehler. Gibt es da einen Rabatt?* (Look, this cycle helmet has a small flaw here. Is there a discount on it?)",
+            "**Assistant's reply** — *Hm, wir können Ihnen einen Rabatt von 5 Franken geben. In Ordnung?* (Hmm, we can give you a 5-franc discount. Is that alright?)"
+          ]
+        },
+        {
+          "title": "Common shop signs",
+          "badge": "Signs",
+          "lines": [
+            "**Grosser Winter-Ausverkauf: Alles muss raus — nur noch 50 %** — winter sale: everything costs only half the previous price",
+            "**Wir machen Betriebsferien! Vom 03.07. – 24.07. geschlossen** — shop holiday closure; reopens on 25.07",
+            "**Samstag 8.00 – 13.00 Uhr** — on Saturdays many bakeries and small shops close at lunchtime"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Don't confuse 'nur noch 50 %' with a surcharge",
+        "text": "The wording `Ab sofort nur noch 50 %` means 'from now on only 50 % of the price', so items are half price, not more expensive. If a sign says `10–25 % Rabatt`, then 10 to 25 per cent is taken off the price."
+      },
+      "swissNote": {
+        "title": "Swiss terms: Aktion, Fr., and das E-Mail",
+        "text": "• **die Aktion** (`-en`) — special offer in a shop; an extra `Rabatt` is usually not given on `Aktion` items.\n• Prices are written with `Fr.` and a dot before the centimes (`Fr. 55.00`, `Fr. 69.95`).\n• An email in Switzerland is neuter: **ein E-Mail schreiben** (`das E-Mail`)."
+      },
+      "examples": [
+        {
+          "de": "Ich hätte gern den Velohelm, aber er hat einen kleinen Fehler. Gibt es da einen Rabatt?",
+          "ru": "I'd take this cycle helmet, but it has a small flaw. Is a discount possible?"
+        },
+        {
+          "de": "Hm, wir können Ihnen einen Rabatt von 5 Franken geben. In Ordnung? — Okay, dann nehme ich ihn.",
+          "ru": "Hmm, we can give you a 5-franc discount. Is that alright? — Good, I'll take it then."
+        },
+        {
+          "de": "Unser Geschäft ist vom 03.07. bis 24.07. geschlossen. Ab dem 25.07. sind wir wieder da.",
+          "ru": "Our shop is closed from 03.07 to 24.07. From 25.07 we are open again."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-5d",
+      "variant": "swiss",
+      "badge": "In Switzerland · Work",
+      "title": "Protective clothing at work (Schutzkleidung)",
+      "body": "In many workplaces in Switzerland, special protective clothing (**die Schutzkleidung**) is mandatory. It reduces the risk of workplace accidents (`der Arbeitsunfall = der Berufsunfall`, around 250'000 cases a year), especially hand and finger injuries.\n\nNames of protective gear are easy to build from two roots: `Schutz-` (protection) or `Sicherheits-` (safety) + the item of clothing.",
+      "table": {
+        "caption": "Items of Schutzkleidung and what they protect",
+        "headers": [
+          "Body part",
+          "Protective item and translation"
+        ],
+        "rows": [
+          [
+            "Head (`der Kopf`)",
+            "**der Schutzhelm** (`-e`) — hard hat / safety helmet"
+          ],
+          [
+            "Eyes (`die Augen`)",
+            "**die Schutzbrille** (`-n`) — safety goggles"
+          ],
+          [
+            "Hands (`die Hände`)",
+            "**die Schutzhandschuhe** (`Pl.`) — protective gloves"
+          ],
+          [
+            "Body (`der Körper`)",
+            "**der Schutzanzug** (`¨-e`) — protective suit"
+          ],
+          [
+            "Feet (`die Füsse`)",
+            "**die Sicherheitsschuhe** (`Pl.`) — safety boots"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Who needs which protection at work",
+        "text": "Workplace dialogues often mention professions: `der Bauarbeiter` (builder), `der Automechaniker` (car mechanic), `der Chemiker` (chemist), `der Schweisser` (welder), and `der Feuerwehrmann` (firefighter). For example, welders and chemists need `Schutzbrille` and `Schutzhandschuhe`, while builders and firefighters need `Schutzhelm` and `Sicherheitsschuhe`."
+      },
+      "swissNote": {
+        "title": "In Switzerland: writing numbers like 250'000",
+        "text": "• Thousands in numbers are separated with an apostrophe in Switzerland: `250'000` (two hundred and fifty thousand).\n• A workplace accident is called **der Arbeitsunfall** or **der Berufsunfall**."
+      },
+      "examples": [
+        {
+          "de": "Ich bin Feuerwehrmann. Da brauche ich einen Schutzhelm und Sicherheitsschuhe.",
+          "ru": "I'm a firefighter. For this job I need a hard hat and safety boots."
+        },
+        {
+          "de": "Ich denke, ein Automechaniker braucht eine Schutzbrille, Handschuhe und Sicherheitsschuhe.",
+          "ru": "I think a car mechanic needs safety goggles, gloves, and safety boots."
+        },
+        {
+          "de": "Ich arbeite als Verkäuferin. Ich brauche keine Schutzkleidung.",
+          "ru": "I work as a shop assistant. I don't need protective clothing."
+        }
+      ]
+    },
+    {
+      "id": "ins-13-6a",
+      "variant": "tip",
+      "badge": "Summary · Checklist",
+      "title": "Five common mistakes before the practice test",
+      "body": "Five common mistakes in this lesson's topics—check this table before the final practice.",
+      "examples": [
+        {
+          "de": "Welcher Mantel gefällt dir? — Dieser dort. — Hm, den finde ich nicht so schön.",
+          "ru": "Which coat do you like? — That one there. — Hmm, I don't like it much."
+        },
+        {
+          "de": "Deine Bluse steht dir sehr gut! — Danke, mir gefällt sie auch sehr gut.",
+          "ru": "Your blouse really suits you! — Thanks, I like it a lot too."
+        },
+        {
+          "de": "Isst du gern Salat? — Ja, aber noch lieber esse ich Früchte und am liebsten Pizza.",
+          "ru": "Do you like salad? — Yes, but I like fruit even more, and pizza best of all."
+        }
+      ],
+      "table": {
+        "caption": "Common mistakes and correct forms",
+        "headers": [
+          "Don't say",
+          "Say instead"
+        ],
+        "rows": [
+          [
+            "***Welcher** Mantel findest du schön?*",
+            "**Welchen** Mantel findest du schön? — **Diesen.** *(`finden` + Akkusativ)*"
+          ],
+          [
+            "*Die Schuhe **passt** mir gut*",
+            "Die Schuhe **passen** mir gut *(verb agrees with the item)*"
+          ],
+          [
+            "*Ich trinke **besser** Tee als Kaffee*",
+            "Ich trinke **lieber** Tee als Kaffee *(preference → `lieber`)*"
+          ],
+          [
+            "*Ich **möge** / Er **magt** keine Jacken*",
+            "Ich **mag** / Er **mag** keine Jacken *(no ending)*"
+          ],
+          [
+            "*Gehen Sie **im** Obergeschoss*",
+            "Gehen Sie **ins** Obergeschoss *(where to? → `ins`, where? → `im`)*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Swiss markers in this lesson",
+        "text": "`der Jupe` · `das Foulard` · `das Velo` · `das Warenhaus` · `probieren` (to try on) · `die Aktion` · `grillieren` · `in neuem Kleid` · apostrophe in numbers (`250'000`)."
+      }
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 key phrases from this lesson",
+    "intro": "Key phrases for shopping, opinions, preferences, and department stores.",
+    "items": [
+      {
+        "de": "Schau mal, die Jacke da! Die ist super!",
+        "ru": "Look, that jacket over there! It's great!"
+      },
+      {
+        "de": "Wie findest du den Anzug? — Den finde ich sehr schön.",
+        "ru": "What do you think of this suit? — I think it's very nice."
+      },
+      {
+        "de": "Mir gefällt Ihr Pullover. Der steht Ihnen sehr gut!",
+        "ru": "I like your jumper. It really suits you!"
+      },
+      {
+        "de": "Die Jacke passt dir perfekt, aber die Schuhe sind zu gross.",
+        "ru": "The jacket fits you perfectly, but the shoes are too big."
+      },
+      {
+        "de": "Luzern gefällt mir nicht. — Mir schon! / Mir auch nicht.",
+        "ru": "I don't like Lucerne. — Well, I do! / Me neither."
+      },
+      {
+        "de": "Ich esse gern Salat, noch lieber Früchte und am liebsten Pizza.",
+        "ru": "I like salad, fruit even more, and pizza best of all."
+      },
+      {
+        "de": "Welcher Koffer gehört Tom? — Ich glaube, dieser da.",
+        "ru": "Which suitcase belongs to Tom? — I think that one there."
+      },
+      {
+        "de": "Welchen Koffer findest du schön? — Diesen hier.",
+        "ru": "Which suitcase do you like? — This one here."
+      },
+      {
+        "de": "Entschuldigen Sie bitte, ich suche Stiefel. Wo gibt es die? — Im Obergeschoss.",
+        "ru": "Excuse me, I'm looking for boots. Where do you sell them? — On the upper floor."
+      },
+      {
+        "de": "Haben Sie die Hose auch in Grösse 38? Danke, dann probiere ich sie gern mal.",
+        "ru": "Do you have these trousers in size 38? Thanks, then I'd like to try them on."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Step 1",
+      "title": "Clothes and demonstratives der / das / die",
+      "subtitle": "Wardrobe, antonyms with zu, der Jupe / das Foulard, and Nominativ vs. Akkusativ",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s1-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Step 2",
+      "title": "Dativ: likes, suits, and fits",
+      "subtitle": "mir / dir / ihm / ihr / Ihnen, 5 Dativ verbs, reactions, and phonetics",
+      "minutes": 8,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s2-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s2-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-2d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s2-03"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Step 3",
+      "title": "Comparisons: gut, gern, viel",
+      "subtitle": "besser / lieber / mehr, Superlativ, das Velo, and clothing idioms",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s3-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s3-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s3-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s3-03"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Step 4",
+      "title": "Choosing items: welcher, dieser, and mögen",
+      "subtitle": "Questions with welcher, pointing with dieser, and conjugation of mögen",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Step 5",
+      "title": "Department stores, discounts, and workwear",
+      "subtitle": "Warenhaus floors, trying on (probieren), Rabatt, and Schutzkleidung",
+      "minutes": 8,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-13-5d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Summary",
+      "title": "Five common mistakes",
+      "subtitle": "Review of the main rules before practice",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-13-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l13-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l13-s1-01",
+      "stepId": "step-1",
+      "topic": "Step 1 · Clothes in Switzerland",
+      "type": "choice",
+      "promptRu": "What is the usual word for 'skirt' in Switzerland (and what is its article)?",
+      "options": [
+        "der Jupe",
+        "die Jupe",
+        "das Kleid",
+        "die Bluse"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Switzerland, 'skirt' is **der Jupe** (masculine, pl. `die Jupes`). `das Kleid` is a dress, `die Bluse` is a blouse."
+    },
+    {
+      "id": "l13-s1-02",
+      "stepId": "step-1",
+      "topic": "Step 1 · Antonyms for opinions",
+      "type": "match",
+      "promptRu": "Match each adjective with its opposite:",
+      "pairs": [
+        {
+          "left": "teuer",
+          "right": "billig / günstig"
+        },
+        {
+          "left": "schön",
+          "right": "hässlich"
+        },
+        {
+          "left": "interessant",
+          "right": "langweilig"
+        },
+        {
+          "left": "weit / breit",
+          "right": "schmal"
+        }
+      ],
+      "explanationRu": "`teuer` (expensive) ≠ `billig / günstig`, `schön` (pretty) ≠ `hässlich`, `interessant` ≠ `langweilig` (boring), `breit / weit` ≠ `schmal` (narrow)."
+    },
+    {
+      "id": "l13-s1-03",
+      "stepId": "step-1",
+      "topic": "Step 1 · der and den",
+      "type": "cloze",
+      "promptRu": "Fill in the demonstrative pronouns (Nominativ and Akkusativ) for masculine nouns:",
+      "parts": [
+        "Schau mal, der Gürtel da! ",
+        " ist ja toll! — Und wie findest du den Schirm? — ",
+        " finde ich sehr schön."
+      ],
+      "bank": [
+        "Der",
+        "Den",
+        "Das",
+        "Die"
+      ],
+      "answers": [
+        "Der",
+        "Den"
+      ],
+      "translationRu": "Look, that belt over there! It's great! — And what do you think of the umbrella? — I like this one a lot.",
+      "explanationRu": "With `sein` you need Nominativ (**Der** ist toll), and with `finden` you need Akkusativ (**Den** finde ich schön)."
+    },
+    {
+      "id": "l13-s1-04",
+      "stepId": "step-1",
+      "topic": "Step 1 · Word order with Akkusativ",
+      "type": "builder",
+      "promptRu": "Build the reply to 'Wie findest du den Anzug?':",
+      "translationRu": "I think this one (suit) is great.",
+      "correctTokens": [
+        "Den",
+        "finde",
+        "ich",
+        "sehr",
+        "schön"
+      ],
+      "distractors": [
+        "Der",
+        "ist"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "finde",
+          "den",
+          "sehr",
+          "schön"
+        ]
+      ],
+      "explanationRu": "With `finden`, masculine is in Akkusativ (**Den**). When `Den` comes first, the verb `finde` stays in 2nd position."
+    },
+    {
+      "id": "l13-s2-01",
+      "stepId": "step-2",
+      "topic": "Step 2 · Pronouns in Dativ",
+      "type": "cloze",
+      "promptRu": "Fill in the right Dativ pronouns (talking about Jan):",
+      "parts": [
+        "Wie gefällt ",
+        " denn der Mantel von Jan? — Super! Der steht ",
+        " richtig gut!"
+      ],
+      "bank": [
+        "dir",
+        "ihm",
+        "ihr",
+        "mir"
+      ],
+      "answers": [
+        "dir",
+        "ihm"
+      ],
+      "translationRu": "What do you think of Jan's coat? — Great! It really suits him!",
+      "explanationRu": "Question 'to you' (`du`) → **dir**; Jan is a man (`er`) → **ihm** (`ihr` refers to a woman)."
+    },
+    {
+      "id": "l13-s2-02",
+      "stepId": "step-2",
+      "topic": "Step 2 · Verb with Dativ",
+      "type": "choice",
+      "promptRu": "Choose the right verb form for 'die Schuhe':",
+      "contextDe": "Deine Schuhe ___ mir sehr gut.",
+      "options": [
+        "gefällt",
+        "gefallen",
+        "passt",
+        "steht"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "The subject here is `die Schuhe` (plural), so the verb takes the plural form: **gefallen**."
+    },
+    {
+      "id": "l13-s2-03",
+      "stepId": "step-2",
+      "topic": "Step 2 · Reacting to a negative",
+      "type": "dialogue",
+      "situationRu": "The other person says they don't like Lucerne, but you do",
+      "speakerName": "Colleague",
+      "speakerLineDe": "Luzern gefällt mir nicht. Und dir?",
+      "speakerLineRu": "I don't like Lucerne. What about you?",
+      "options": [
+        "Mir schon. Mir gefallen die Häuser und die Brücken.",
+        "Mir auch. Mir gefallen die Häuser und die Brücken.",
+        "Mir nicht. Mir gefallen die Häuser und die Brücken.",
+        "Ich gefällt Luzern sehr gut."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To disagree with a negative statement ('Well, I do!'), say **Mir schon.** `Mir auch` only replies to a positive statement."
+    },
+    {
+      "id": "l13-s2-04",
+      "stepId": "step-2",
+      "topic": "Step 2 · Meanings of Dativ verbs",
+      "type": "match",
+      "promptRu": "Match each Dativ verb with its exact meaning:",
+      "pairs": [
+        {
+          "left": "gefallen",
+          "right": "to like (appearance)"
+        },
+        {
+          "left": "stehen",
+          "right": "to suit (look good on)"
+        },
+        {
+          "left": "passen",
+          "right": "to fit (size)"
+        },
+        {
+          "left": "gehören",
+          "right": "to belong to"
+        }
+      ],
+      "explanationRu": "All four verbs take Dativ: `gefallen` (to like), `stehen` (to suit), `passen` (to fit), `gehören` (to belong to)."
+    },
+    {
+      "id": "l13-s3-01",
+      "stepId": "step-3",
+      "topic": "Step 3 · gut → besser → am besten",
+      "type": "cloze",
+      "promptRu": "Complete the comparison of jackets and coats with forms of 'gut':",
+      "parts": [
+        "Die Jacke ist gut, die da ist noch ",
+        ". Aber mein Mantel steht mir ",
+        "!"
+      ],
+      "bank": [
+        "besser",
+        "am besten",
+        "lieber",
+        "am liebsten"
+      ],
+      "answers": [
+        "besser",
+        "am besten"
+      ],
+      "translationRu": "This jacket is good, that one is even better. But my coat suits me best!",
+      "explanationRu": "To rate quality and how something looks on you, use the trio `gut` → **besser** → **am besten**."
+    },
+    {
+      "id": "l13-s3-02",
+      "stepId": "step-3",
+      "topic": "Step 3 · besser or lieber",
+      "type": "choice",
+      "promptRu": "Which word do you need for preference ('rather / would prefer to')?",
+      "contextDe": "Wie ist dein Job? — Es geht. Ich möchte ___ nur halbtags arbeiten.",
+      "options": [
+        "besser",
+        "lieber",
+        "mehr",
+        "am besten"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "With an action (`arbeiten`) to express preference ('rather / would prefer to'), use the comparative of `gern`: **lieber**."
+    },
+    {
+      "id": "l13-s3-03",
+      "stepId": "step-3",
+      "topic": "Step 3 · Idioms and Velo",
+      "type": "match",
+      "promptRu": "Match each expression or Swiss word with its meaning:",
+      "pairs": [
+        {
+          "left": "zu Hause die Hosen anhaben",
+          "right": "to be the boss at home"
+        },
+        {
+          "left": "sich auf die Socken machen",
+          "right": "to get going and leave"
+        },
+        {
+          "left": "in neuem Kleid",
+          "right": "with a fresh new look"
+        },
+        {
+          "left": "das Velo",
+          "right": "bicycle"
+        }
+      ],
+      "explanationRu": "`die Hosen anhaben` — to be in charge at home, `sich auf die Socken machen` — to set off, `in neuem Kleid` — in a new look, `das Velo` — Swiss word for bicycle."
+    },
+    {
+      "id": "l13-s3-04",
+      "stepId": "step-3",
+      "topic": "Step 3 · Food preferences",
+      "type": "builder",
+      "promptRu": "Build the sentence about your favourite dish:",
+      "translationRu": "I like eating spaghetti best of all.",
+      "correctTokens": [
+        "Am",
+        "liebsten",
+        "esse",
+        "ich",
+        "Spaghetti"
+      ],
+      "distractors": [
+        "besten",
+        "meisten"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "esse",
+          "am",
+          "liebsten",
+          "Spaghetti"
+        ]
+      ],
+      "explanationRu": "'Like (eating) best of all' is `am liebsten` (from `gern`). When `Am liebsten` is at the start, the verb `esse` stands in 2nd position."
+    },
+    {
+      "id": "l13-s4-01",
+      "stepId": "step-4",
+      "topic": "Step 4 · Welchen and Diesen",
+      "type": "cloze",
+      "promptRu": "Choose the right Akkusativ forms for 'der Koffer':",
+      "parts": [
+        "",
+        " Koffer findest du schön? — ",
+        " hier. Und du?"
+      ],
+      "bank": [
+        "Welchen",
+        "Diesen",
+        "Welcher",
+        "Dieser"
+      ],
+      "answers": [
+        "Welchen",
+        "Diesen"
+      ],
+      "translationRu": "Which suitcase do you think is nice? — This one here. What about you?",
+      "explanationRu": "The verb `finden` takes Akkusativ, so for masculine (`der Koffer`) the endings change to `-en`: **Welchen** and **Diesen**."
+    },
+    {
+      "id": "l13-s4-02",
+      "stepId": "step-4",
+      "topic": "Step 4 · Welcher in Nominativ",
+      "type": "choice",
+      "promptRu": "Choose the right form for the Swiss noun 'der Jupe':",
+      "contextDe": "___ Jupe gefällt dir? — Dieser hier.",
+      "options": [
+        "Welche",
+        "Welcher",
+        "Welches",
+        "Welchen"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`der Jupe` is masculine, and `gefallen` takes Nominativ (the item is the subject): **Welcher Jupe**."
+    },
+    {
+      "id": "l13-s4-03",
+      "stepId": "step-4",
+      "topic": "Step 4 · Conjugation of mögen",
+      "type": "cloze",
+      "promptRu": "Fill in the right forms of 'mögen':",
+      "parts": [
+        "Welche Farben ",
+        " ihr am liebsten? — Ich ",
+        " Rot und Gelb, und mein Sohn ",
+        " Blau."
+      ],
+      "bank": [
+        "mögt",
+        "mag",
+        "mag",
+        "magst",
+        "mögen"
+      ],
+      "answers": [
+        "mögt",
+        "mag",
+        "mag"
+      ],
+      "translationRu": "Which colours do you like best? — I like red and yellow, and my son likes blue.",
+      "explanationRu": "For `ihr`, `ö` stays (**mögt**), while for `ich` and `er` (`mein Sohn`) the stem changes to `mag` with no ending."
+    },
+    {
+      "id": "l13-s4-04",
+      "stepId": "step-4",
+      "topic": "Step 4 · Question with mögen",
+      "type": "builder",
+      "promptRu": "Build a question to a friend about their favourite day of the week:",
+      "translationRu": "Which day of the week do you like best?",
+      "correctTokens": [
+        "Welchen",
+        "Wochentag",
+        "magst",
+        "du",
+        "am",
+        "liebsten"
+      ],
+      "distractors": [
+        "Welcher",
+        "mag"
+      ],
+      "explanationRu": "`der Wochentag` after `mögen` is in Akkusativ (**Welchen Wochentag**), and with `du` the verb form is **magst**."
+    },
+    {
+      "id": "l13-s5-01",
+      "stepId": "step-5",
+      "topic": "Step 5 · Floors in a Warenhaus",
+      "type": "choice",
+      "promptRu": "A customer asks the way. What does the assistant reply with 'gehen'?",
+      "contextDe": "Da müssen Sie ___ Obergeschoss gehen.",
+      "options": [
+        "im",
+        "ins",
+        "in den",
+        "auf"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "The motion verb `gehen` answers 'where to?' (Akkusativ). `das Obergeschoss` → `in + das` = **ins Obergeschoss**."
+    },
+    {
+      "id": "l13-s5-02",
+      "stepId": "step-5",
+      "topic": "Step 5 · Trying on in a Warenhaus",
+      "type": "dialogue",
+      "situationRu": "You work in the clothing department; a customer asks for size 38, and you only have the black trousers in 36, but you do have them in white in 38",
+      "speakerName": "Customer",
+      "speakerLineDe": "Hm, die Hose ist ein bisschen klein. Haben Sie die auch in Grösse 38?",
+      "speakerLineRu": "Hmm, these trousers are a bit small. Do you also have them in size 38?",
+      "options": [
+        "Leider nicht in Schwarz. Aber in Weiss habe ich sie auch in 38. Hier, bitte.",
+        "Da müssen Sie ins Untergeschoss gehen, vor dem Ausgang.",
+        "Nein, ich habe noch nie eine Hose gegessen.",
+        "Welchen Koffer findest du schön?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Polite and accurate reply from the assistant: say that this colour is unavailable (`Leider nicht`), and immediately offer the available option (`Aber in Weiss habe ich sie auch in 38`)."
+    },
+    {
+      "id": "l13-s5-03",
+      "stepId": "step-5",
+      "topic": "Step 5 · Discount (Rabatt) in Switzerland",
+      "type": "choice",
+      "promptRu": "When can you realistically ask for a discount (Rabatt) in a Swiss shop?",
+      "options": [
+        "The item is sold at the regular price, but has a flaw (a missing button or a stain)",
+        "The item is already on special offer (Aktion), and you want it even cheaper",
+        "The jacket looks out of fashion, even though it is completely undamaged",
+        "Shops in Switzerland never give discounts even for flaws"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "If an item is sold at `Normalpreis` and has a minor flaw (`ein Knopf fehlt`, `ein Fleck`), you can ask for a discount. On `Aktion` items, an extra `Rabatt` is usually not given."
+    },
+    {
+      "id": "l13-s5-04",
+      "stepId": "step-5",
+      "topic": "Step 5 · Protective clothing",
+      "type": "match",
+      "promptRu": "Match each item of Schutzkleidung with what it protects:",
+      "pairs": [
+        {
+          "left": "der Schutzhelm",
+          "right": "head (Kopf)"
+        },
+        {
+          "left": "die Schutzbrille",
+          "right": "eyes (Augen)"
+        },
+        {
+          "left": "die Schutzhandschuhe",
+          "right": "hands (Hände)"
+        },
+        {
+          "left": "die Sicherheitsschuhe",
+          "right": "feet (Füsse)"
+        }
+      ],
+      "explanationRu": "`Schutzhelm` protects the head, `Schutzbrille` the eyes, `Schutzhandschuhe` the hands, and `Sicherheitsschuhe` the feet."
+    },
+    {
+      "id": "l13-s6-01",
+      "stepId": "step-6",
+      "topic": "Summary · Nominativ and Akkusativ",
+      "type": "cloze",
+      "promptRu": "Complete the mini-dialogue with the right forms for 'der Mantel':",
+      "parts": [
+        "Wie gefällt dir der Mantel? — ",
+        "? Der hier? — Nein, dieser dort. — ",
+        " finde ich nicht so schön."
+      ],
+      "bank": [
+        "Welcher",
+        "Den",
+        "Welchen",
+        "Der"
+      ],
+      "answers": [
+        "Welcher",
+        "Den"
+      ],
+      "translationRu": "How do you like this coat? — Which one? This one? — No, that one. — I don't think that one is very nice.",
+      "explanationRu": "The first question continues the sentence with `gefallen` (Nominativ → **Welcher**), while the answer with `finden` needs Akkusativ (**Den**)."
+    },
+    {
+      "id": "l13-s6-02",
+      "stepId": "step-6",
+      "topic": "Summary · Dativ with helfen",
+      "type": "cloze",
+      "promptRu": "Fill in the right Dativ pronouns in a request for help:",
+      "parts": [
+        "Kannst du ",
+        " mit den Koffern helfen? — Klar helfe ich ",
+        "!"
+      ],
+      "bank": [
+        "uns",
+        "euch",
+        "ihnen",
+        "mir"
+      ],
+      "answers": [
+        "uns",
+        "euch"
+      ],
+      "translationRu": "Can you help us with the suitcases? — Of course I'll help you!",
+      "explanationRu": "The verb `helfen` takes Dativ: 'us' (`wir`) → **uns**, 'you (pl.)' (`ihr`) → **euch**."
+    },
+    {
+      "id": "l13-s6-03",
+      "stepId": "step-6",
+      "topic": "Summary · viel → mehr → am meisten",
+      "type": "cloze",
+      "promptRu": "Fill in the comparison forms of 'viel' to compare prices:",
+      "parts": [
+        "Im Supermarkt kostet der Kuchen viel. In der Bäckerei kostet er ",
+        ", aber ",
+        " kostet er im Café."
+      ],
+      "bank": [
+        "mehr",
+        "am meisten",
+        "besser",
+        "am besten"
+      ],
+      "answers": [
+        "mehr",
+        "am meisten"
+      ],
+      "translationRu": "In the supermarket cake costs a lot. At the bakery it costs more, and in a café it costs the most.",
+      "explanationRu": "For quantity and price, use the trio `viel` → **mehr** → **am meisten**."
+    },
+    {
+      "id": "l13-s6-04",
+      "stepId": "step-6",
+      "topic": "Summary · welcher, dieser, and Dativ",
+      "type": "choice",
+      "promptRu": "Choose the sentence with no case mistakes (Akkusativ and Dativ):",
+      "options": [
+        "Welchen Jupe findest du schön? — Diesen hier! Er gefällt mir sehr gut.",
+        "Welcher Jupe findest du schön? — Dieser hier! Er gefällt mir sehr gut.",
+        "Welchen Jupe findest du schön? — Dieser hier! Er gefällt mich sehr gut.",
+        "Welches Jupe findest du schön? — Dieses hier! Er gefällt mir sehr gut."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Jupe` is masculine: with `finden` you need Akkusativ (`Welchen Jupe? — Diesen hier!`), and `gefallen` takes Dativ (`mir`)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-13-a",
+      "badge": "Section A",
+      "title": "Clothes and der / das / die",
+      "subtitle": "Wardrobe, antonyms, der Jupe / das Foulard, and Nominativ vs. Akkusativ",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-13-b",
+      "badge": "Section B",
+      "title": "Dativ, reactions, and phonetics",
+      "subtitle": "mir / dir / ihm / ihr / Ihnen, Dativ verbs, Mir schon, and landscapes",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-13-c",
+      "badge": "Section C",
+      "title": "gut, gern, viel, and idioms",
+      "subtitle": "besser / lieber / mehr, Superlativ, das Velo, and clothing idioms",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-13-d",
+      "badge": "Section D",
+      "title": "welcher, dieser, and mögen",
+      "subtitle": "Choosing items in Nominativ and Akkusativ, conjugation of mögen, and possession",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-13-e",
+      "badge": "Section E + Summary",
+      "title": "Department stores, discounts, and workwear",
+      "subtitle": "Warenhaus floors, trying on, signs, Rabatt, and Schutzkleidung",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l13-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Hose and Jeans",
+      "type": "choice",
+      "promptRu": "Choose the right forms of 'sein' for 'die Hose' and 'die Jeans':",
+      "contextDe": "Die Hose ___ super, aber die Jeans ___ leider zu lang.",
+      "options": [
+        "ist · sind",
+        "sind · ist",
+        "sind · sind",
+        "ist · ist"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Hose` (trousers) is singular (**ist**), while `die Jeans` (jeans) is always plural (**sind**)."
+    },
+    {
+      "id": "l13-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Swiss vocabulary",
+      "type": "choice",
+      "promptRu": "What does the Swiss word 'das Foulard' mean?",
+      "options": [
+        "A light or silk neck scarf",
+        "A winter coat",
+        "A trouser belt",
+        "Sunglasses"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**das Foulard** (`-s`) is the Swiss word for a light or silk neck scarf (alongside `das Tuch`)."
+    },
+    {
+      "id": "l13-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Articles when shopping",
+      "type": "cloze",
+      "promptRu": "Complete the story about Hugo's shopping with the right articles:",
+      "parts": [
+        "Hugo kauft eine Hose, ",
+        " Hemd und ",
+        " Pullover. ",
+        " Pullover ist braun."
+      ],
+      "bank": [
+        "ein",
+        "einen",
+        "Der",
+        "Den"
+      ],
+      "answers": [
+        "ein",
+        "einen",
+        "Der"
+      ],
+      "translationRu": "Hugo buys a pair of trousers, a shirt, and a jumper. The jumper is brown.",
+      "explanationRu": "After `kauft` (Akkusativ): `das Hemd` → **ein**, `der Pullover` → **einen**. In the second sentence the jumper is already known and in Nominativ → **Der**."
+    },
+    {
+      "id": "l13-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Evaluating a jacket",
+      "type": "choice",
+      "promptRu": "It's cold outside and a friend suggests a rain jacket. Which adjective means 'thin'?",
+      "contextDe": "Nimm doch so eine Regenjacke. — Ist die nicht zu ___?",
+      "options": [
+        "dünn",
+        "teuer",
+        "günstig",
+        "breit"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`dünn` — thin (*Ist die nicht zu dünn?* — Isn't it too thin?)."
+    },
+    {
+      "id": "l13-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Demonstrative das",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue about a dress (`das Kleid`) with demonstrative pronouns:",
+      "parts": [
+        "Und wie findest du das Kleid? — ",
+        " ist doch zu weit, oder? — Ja, stimmt. ",
+        " ist zu gross."
+      ],
+      "bank": [
+        "Das",
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "answers": [
+        "Das",
+        "Das"
+      ],
+      "translationRu": "And what do you think of the dress? — It's too wide, isn't it? — Yes, that's right. It's too big.",
+      "explanationRu": "`das Kleid` is neuter, so both in the question and in the confirmation with `sein`, you use **Das**."
+    },
+    {
+      "id": "l13-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Masculine Akkusativ",
+      "type": "choice",
+      "promptRu": "Choose the right pair for 'der Fernseher' with 'kaufen':",
+      "contextDe": "Wo hast du ___ Fernseher gekauft? — ___ habe ich im E-Markt gekauft.",
+      "options": [
+        "den · Den",
+        "der · Der",
+        "das · Das",
+        "den · Der"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In both sentences `der Fernseher` depends on `kaufen` (Akkusativ), so both the article and the demonstrative take the form **den / Den**."
+    },
+    {
+      "id": "l13-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Neuter in Akkusativ",
+      "type": "choice",
+      "promptRu": "Complete the question and answer about the shelf (`das Regal`):",
+      "contextDe": "Hast du ___ Regal für 200 Franken oder ___ für 350 Franken gekauft? — ___ für 200 Franken.",
+      "options": [
+        "das · das · Das",
+        "den · den · Den",
+        "der · der · Der",
+        "die · die · Die"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "For the neuter noun `das Regal`, the form in Nominativ and Akkusativ is the same — **das / Das**."
+    },
+    {
+      "id": "l13-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Expressing an opinion",
+      "type": "builder",
+      "promptRu": "Build the sentence saying you don't like the dress:",
+      "translationRu": "Unfortunately I think this dress is ugly.",
+      "correctTokens": [
+        "Das",
+        "Kleid",
+        "finde",
+        "ich",
+        "leider",
+        "hässlich"
+      ],
+      "distractors": [
+        "Der",
+        "ist"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "finde",
+          "das",
+          "Kleid",
+          "leider",
+          "hässlich"
+        ]
+      ],
+      "explanationRu": "You can start with `Das Kleid` (for emphasis) or `Ich`; in both cases the verb **finde** stands in 2nd position."
+    },
+    {
+      "id": "l13-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Clothing articles",
+      "type": "match",
+      "promptRu": "Match each word with its right article:",
+      "pairs": [
+        {
+          "left": "Mantel (coat)",
+          "right": "der"
+        },
+        {
+          "left": "Hemd (shirt)",
+          "right": "das"
+        },
+        {
+          "left": "Bluse (blouse)",
+          "right": "die"
+        },
+        {
+          "left": "Jeans (jeans)",
+          "right": "die (Pl.)"
+        }
+      ],
+      "explanationRu": "`der Mantel`, `das Hemd`, `die Bluse`, `die Jeans (Pl.)` are core wardrobe articles."
+    },
+    {
+      "id": "l13-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-13-a",
+      "topic": "A · Dialogue in a shop",
+      "type": "dialogue",
+      "situationRu": "A friend points to sunglasses (`die Sonnenbrille`), and you like them",
+      "speakerName": "Lara",
+      "speakerLineDe": "Schau mal, die Sonnenbrille da! Wie findest du sie?",
+      "speakerLineRu": "Look, those sunglasses over there! What do you think of them?",
+      "options": [
+        "Die ist nicht schlecht! Und auch sehr günstig.",
+        "Der ist nicht schlecht! Und auch sehr günstig.",
+        "Den finde ich nicht schlecht!",
+        "Die sind zu kalt heute Morgen."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Sonnenbrille` is feminine singular, so the right answer is **Die ist nicht schlecht!**"
+    },
+    {
+      "id": "l13-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · ihm or ihr",
+      "type": "choice",
+      "promptRu": "We are talking about Bettina. Which Dativ pronoun is needed?",
+      "contextDe": "Hast du das Kleid von Bettina gesehen? Das steht ___ richtig gut!",
+      "options": [
+        "ihr",
+        "ihm",
+        "sie",
+        "dir"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Bettina (`sie` — she) becomes **ihr** ('to/for her') in Dativ."
+    },
+    {
+      "id": "l13-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Polite compliment",
+      "type": "cloze",
+      "promptRu": "Complete the polite compliment using 'Sie' for Ms Rohr:",
+      "parts": [
+        "",
+        " gefällt Ihr Kleid, Frau Rohr. Das steht ",
+        " sehr gut!"
+      ],
+      "bank": [
+        "Mir",
+        "Ihnen",
+        "Euch",
+        "dir"
+      ],
+      "answers": [
+        "Mir",
+        "Ihnen"
+      ],
+      "translationRu": "I like your dress, Ms Rohr. It really suits you!",
+      "explanationRu": "'I like' → **Mir**; formal 'you' (`Sie`) in Dativ is always capitalised: **Ihnen**."
+    },
+    {
+      "id": "l13-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · The verb passen",
+      "type": "choice",
+      "promptRu": "Choose the right form of 'passen' for 'die Stiefel':",
+      "contextDe": "Und? ___ dir die Stiefel? — Nein, leider nicht. Die sind zu klein.",
+      "options": [
+        "Passen",
+        "Passt",
+        "Steht",
+        "Gefällt"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Stiefel` (boots) is plural, so the verb is also plural: **Passen**."
+    },
+    {
+      "id": "l13-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · The verb gehören",
+      "type": "cloze",
+      "promptRu": "Complete the question and answer about the bag (`euch` / `uns`):",
+      "parts": [
+        "Gehört ",
+        " die Tasche? — Ja, die gehört ",
+        "."
+      ],
+      "bank": [
+        "euch",
+        "uns",
+        "ihnen",
+        "mir"
+      ],
+      "answers": [
+        "euch",
+        "uns"
+      ],
+      "translationRu": "Does this bag belong to you? — Yes, it belongs to us.",
+      "explanationRu": "In a question to several friends use **euch** ('to you'), and in their reply use **uns** ('to us')."
+    },
+    {
+      "id": "l13-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Dativ for sie (they)",
+      "type": "choice",
+      "promptRu": "Olek and Renata are having dinner at a new restaurant. Which pronoun replaces 'Olek und Renata'?",
+      "contextDe": "Das Restaurant gefällt ___ sehr gut.",
+      "options": [
+        "ihnen",
+        "ihr",
+        "ihm",
+        "uns"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "For 'they' (`sie`), the Dativ form ('to them') is lowercase **ihnen**."
+    },
+    {
+      "id": "l13-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Agreeing with a negative",
+      "type": "dialogue",
+      "situationRu": "Your friend says he doesn't like bratwurst, and you completely agree",
+      "speakerName": "Martin",
+      "speakerLineDe": "Also, Bratwurst schmeckt mir nicht.",
+      "speakerLineRu": "Well, I don't like bratwurst.",
+      "options": [
+        "Mir auch nicht. Ich esse lieber Käse.",
+        "Mir schon. Ich esse lieber Käse.",
+        "Mir auch. Ich esse lieber Käse.",
+        "Mir nicht. Ich esse gern Bratwurst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To agree with a negative statement ('Me neither'), say **Mir auch nicht.**"
+    },
+    {
+      "id": "l13-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Disagreeing with a positive",
+      "type": "choice",
+      "promptRu": "A friend says: 'Mir gefällt der Strand.' You don't like the beach. How do you reply briefly?",
+      "options": [
+        "Mir nicht.",
+        "Mir auch nicht.",
+        "Mir schon.",
+        "Mir auch."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In reply to a positive statement, disagreement is expressed briefly: **Mir nicht.** ('I don't.')."
+    },
+    {
+      "id": "l13-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Compliment about glasses",
+      "type": "builder",
+      "promptRu": "Build a compliment to a friend about their new glasses (`die Brille`):",
+      "translationRu": "These glasses really suit you.",
+      "correctTokens": [
+        "Die",
+        "Brille",
+        "steht",
+        "dir",
+        "richtig",
+        "gut"
+      ],
+      "distractors": [
+        "stehen",
+        "du"
+      ],
+      "explanationRu": "`die Brille` is singular in German (**steht**), and 'you' in Dativ is **dir**."
+    },
+    {
+      "id": "l13-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Swiss landscapes",
+      "type": "match",
+      "promptRu": "Match the nature words with their translations:",
+      "pairs": [
+        {
+          "left": "die Landschaft",
+          "right": "landscape"
+        },
+        {
+          "left": "der Wald",
+          "right": "forest"
+        },
+        {
+          "left": "das Dorf",
+          "right": "village"
+        },
+        {
+          "left": "die Insel",
+          "right": "island"
+        }
+      ],
+      "explanationRu": "`die Landschaft` (landscape), `der Wald` (forest), `das Dorf` (village), `die Insel` (island)."
+    },
+    {
+      "id": "l13-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-13-b",
+      "topic": "B · Phonetics (Phonetik)",
+      "type": "choice",
+      "promptRu": "How are consonant boundaries like 'am Mittwoch', 'in Neuenburg', 'Gefällt dir das?' pronounced in natural German speech?",
+      "options": [
+        "Two identical or paired consonants link smoothly into one slightly longer sound with no pause",
+        "Speakers make a clear pause between words and release the consonant twice",
+        "Both consonants are dropped completely at the word boundary",
+        "Speakers shift the stress to the final syllable"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "When words meet with identical or paired consonants (`m + M`, `n + N`, `s + S`, `t + d`, `t + t`), they are pronounced smoothly together with no break."
+    },
+    {
+      "id": "l13-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Well-being with besser",
+      "type": "choice",
+      "promptRu": "Choose the right word to talk about feeling better after being ill:",
+      "contextDe": "Geht es dir gut? — Ich war krank, aber jetzt geht es mir wieder ___.",
+      "options": [
+        "besser",
+        "lieber",
+        "mehr",
+        "am liebsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In the phrase `es geht mir gut` ('I'm well'), the comparative is **besser** (`jetzt geht es mir wieder besser`)."
+    },
+    {
+      "id": "l13-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Favourite activity",
+      "type": "choice",
+      "promptRu": "Choose the superlative of 'gern' for a favourite hobby:",
+      "contextDe": "Ich gehe gern tanzen oder ins Kino, aber ___ koche ich.",
+      "options": [
+        "am liebsten",
+        "am besten",
+        "am meisten",
+        "lieber"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "'Like (cooking) best of all' is the superlative of `gern`: **am liebsten**."
+    },
+    {
+      "id": "l13-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Comparing clothes",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue about rating clothes with forms of 'gut':",
+      "parts": [
+        "Was findest du ",
+        "? Das Hemd oder die Bluse? — Die Bluse, aber ",
+        " gefällt mir der Pullover."
+      ],
+      "bank": [
+        "besser",
+        "am besten",
+        "lieber",
+        "am liebsten"
+      ],
+      "answers": [
+        "besser",
+        "am besten"
+      ],
+      "translationRu": "Which do you think is better? The shirt or the blouse? — The blouse, but I like the jumper best.",
+      "explanationRu": "With `finden` and `gefallen` for rating items, use `gut` → **besser** → **am besten**."
+    },
+    {
+      "id": "l13-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Sports skills",
+      "type": "cloze",
+      "promptRu": "Complete the comparison of sports skills with forms of 'gut':",
+      "parts": [
+        "Kannst du gut Fussball spielen? — Ja, aber noch ",
+        " kann ich Handball spielen. Und ",
+        " spiele ich Tennis."
+      ],
+      "bank": [
+        "besser",
+        "am besten",
+        "mehr",
+        "am meisten"
+      ],
+      "answers": [
+        "besser",
+        "am besten"
+      ],
+      "translationRu": "Are you good at football? — Yes, but I'm even better at handball. And I'm best at tennis.",
+      "explanationRu": "The question uses `gut` (skill), so the chain continues with **besser** and **am besten**."
+    },
+    {
+      "id": "l13-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Quantity with viel",
+      "type": "cloze",
+      "promptRu": "Complete the story about Amidou's hobbies with forms of 'viel':",
+      "parts": [
+        "Amidou macht viel Sport. Aber noch ",
+        " hört er Musik. Und ",
+        " surft er im Internet."
+      ],
+      "bank": [
+        "mehr",
+        "am meisten",
+        "lieber",
+        "am liebsten"
+      ],
+      "answers": [
+        "mehr",
+        "am meisten"
+      ],
+      "translationRu": "Amidou does a lot of sport. He listens to music even more. And he spends the most time on the internet.",
+      "explanationRu": "The starting point `viel` (a lot) changes to **mehr** (more) and **am meisten** (most)."
+    },
+    {
+      "id": "l13-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Words from the record text",
+      "type": "choice",
+      "promptRu": "Which word means 'backwards'?",
+      "contextDe": "Christian Adam fährt 113 km ___ Velo und spielt dabei Geige.",
+      "options": [
+        "rückwärts",
+        "vorwärts",
+        "schwer",
+        "zufrieden"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`rückwärts` — backwards (opposite: `vorwärts`, forwards)."
+    },
+    {
+      "id": "l13-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Understanding the record story",
+      "type": "choice",
+      "promptRu": "Musician Christian Adam says: 'Ich spiele viel Geige, fahre noch mehr Rad, aber am meisten trainiere ich natürlich beides zusammen.' What does he train most of all?",
+      "options": [
+        "Both skills at once: cycling and playing the violin",
+        "Only playing the violin, since he is a musician",
+        "Only cycling forwards",
+        "Playing tennis at weekends"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The key phrase is `am meisten trainiere ich natürlich beides zusammen` ('most of all I naturally train both together')."
+    },
+    {
+      "id": "l13-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Word order with lieber",
+      "type": "builder",
+      "promptRu": "Build the sentence saying you like cycling (`Velo`) even more:",
+      "translationRu": "I like cycling even more.",
+      "correctTokens": [
+        "Noch",
+        "lieber",
+        "fahre",
+        "ich",
+        "Velo"
+      ],
+      "distractors": [
+        "besser",
+        "mehr"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "fahre",
+          "noch",
+          "lieber",
+          "Velo"
+        ]
+      ],
+      "explanationRu": "For a preference in an action use **noch lieber**, and in Switzerland a bicycle is `Velo` (`Velo fahren`)."
+    },
+    {
+      "id": "l13-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Comparison table",
+      "type": "match",
+      "promptRu": "Match each base word with its forms or translation:",
+      "pairs": [
+        {
+          "left": "gut",
+          "right": "besser · am besten"
+        },
+        {
+          "left": "gern",
+          "right": "lieber · am liebsten"
+        },
+        {
+          "left": "viel",
+          "right": "mehr · am meisten"
+        },
+        {
+          "left": "zufrieden",
+          "right": "satisfied"
+        }
+      ],
+      "explanationRu": "`gut → besser → am besten`, `gern → lieber → am liebsten`, `viel → mehr → am meisten`, `zufrieden` — satisfied."
+    },
+    {
+      "id": "l13-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-13-c",
+      "topic": "C · Idiom in conversation",
+      "type": "dialogue",
+      "situationRu": "In the evening after dinner a friend looks at the clock and uses an idiom",
+      "speakerName": "Sabine",
+      "speakerLineDe": "Oh, es ist schon halb elf! Ich mache mich jetzt auf die Socken.",
+      "speakerLineRu": "Oh, it's already half past ten! I need to get going.",
+      "options": [
+        "Okay, komm gut nach Hause! Bis bald!",
+        "Welche Socken kaufst du dir morgen?",
+        "Deine Wohnung ist wirklich in neuem Kleid!",
+        "Nein, die Socken passen dir nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`sich auf die Socken machen` means 'to set off / head home', not to buy socks."
+    },
+    {
+      "id": "l13-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Neuter (das Velo)",
+      "type": "cloze",
+      "promptRu": "Complete the question and answer about the Swiss bicycle (`das Velo`):",
+      "parts": [
+        "",
+        " Velo gehört dir? — ",
+        " da. Mein Velo ist rot."
+      ],
+      "bank": [
+        "Welches",
+        "Dieses",
+        "Welcher",
+        "Dieser"
+      ],
+      "answers": [
+        "Welches",
+        "Dieses"
+      ],
+      "translationRu": "Which bicycle is yours? — That one there. My bicycle is red.",
+      "explanationRu": "`das Velo` is neuter, so both the question word and the demonstrative take the ending `-es`: **Welches** and **Dieses**."
+    },
+    {
+      "id": "l13-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Feminine (die Tasche)",
+      "type": "cloze",
+      "promptRu": "Complete the question and answer about the bag (`die Tasche`):",
+      "parts": [
+        "",
+        " Tasche gehört Ira? — Ich glaube, ",
+        " da."
+      ],
+      "bank": [
+        "Welche",
+        "diese",
+        "Welcher",
+        "dieser"
+      ],
+      "answers": [
+        "Welche",
+        "diese"
+      ],
+      "translationRu": "Which bag belongs to Ira? — I think that one there.",
+      "explanationRu": "`die Tasche` is feminine: `-e` ending in both the question (**Welche**) and the reply (**diese**)."
+    },
+    {
+      "id": "l13-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Plural",
+      "type": "choice",
+      "promptRu": "Choose the right forms for the plural (`die Stiefel`):",
+      "contextDe": "___ Stiefel stehen mir am besten? — ___ hier.",
+      "options": [
+        "Welche · Diese",
+        "Welchen · Diesen",
+        "Welcher · Dieser",
+        "Welches · Dieses"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In the plural, `welch-` and `dies-` take the ending `-e` in both Nominativ and Akkusativ: **Welche** and **Diese**."
+    },
+    {
+      "id": "l13-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Masculine Akkusativ",
+      "type": "choice",
+      "promptRu": "Choose the right forms for 'der Film' with 'schauen':",
+      "contextDe": "___ Film wollen wir schauen? — Am liebsten ___ hier, den Krimi.",
+      "options": [
+        "Welchen · diesen",
+        "Welcher · dieser",
+        "Welches · dieses",
+        "Welche · diese"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The verb `schauen` (to watch what?) takes Akkusativ, so masculine (`der Film`) gets `-en`: **Welchen** and **diesen**."
+    },
+    {
+      "id": "l13-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Time with dies-",
+      "type": "choice",
+      "promptRu": "How do you say 'this weekend' (`das Wochenende`)?",
+      "contextDe": "Gehen wir ___ Wochenende ins Kino?",
+      "options": [
+        "dieses",
+        "diesen",
+        "dieser",
+        "diese"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`das Wochenende` is neuter; in Akkusativ the ending is `-es`: **dieses Wochenende**."
+    },
+    {
+      "id": "l13-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Conjugation of mögen",
+      "type": "cloze",
+      "promptRu": "Fill in the right forms of 'mögen' for 'du' and 'meine Kinder':",
+      "parts": [
+        "",
+        " du Fisch? — Ja, aber meine Kinder ",
+        " lieber Pasta."
+      ],
+      "bank": [
+        "Magst",
+        "mögen",
+        "Mag",
+        "mögt"
+      ],
+      "answers": [
+        "Magst",
+        "mögen"
+      ],
+      "translationRu": "Do you like fish? — Yes, but my children prefer pasta.",
+      "explanationRu": "For `du` → **Magst** (without `ö`), and for `meine Kinder` (`sie`, pl.) → **mögen**."
+    },
+    {
+      "id": "l13-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · gefallen and mögen",
+      "type": "choice",
+      "promptRu": "Choose the right pair of verbs for Nominativ/Dativ and Akkusativ:",
+      "contextDe": "Welcher Wochentag ___ dir gar nicht? — Ich ___ den Montag nicht so toll.",
+      "options": [
+        "gefällt · mag",
+        "mag · gefällt",
+        "gefallen · magst",
+        "gefällt · mögen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In the first question `dir` (Dativ) is used → **gefällt**; in the second, `ich` + `den Montag` (Akkusativ) → **mag**."
+    },
+    {
+      "id": "l13-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Asking about a favourite book",
+      "type": "builder",
+      "promptRu": "Build a question to a friend about their favourite book (`das Buch`):",
+      "translationRu": "Which book do you like best?",
+      "correctTokens": [
+        "Welches",
+        "Buch",
+        "hast",
+        "du",
+        "am",
+        "liebsten"
+      ],
+      "distractors": [
+        "Welcher",
+        "Welchen"
+      ],
+      "explanationRu": "`das Buch` is neuter → **Welches Buch**; `etwas am liebsten haben` means 'to like something best'."
+    },
+    {
+      "id": "l13-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Endings of welch-",
+      "type": "match",
+      "promptRu": "Match each form of 'welch-' with the right phrase:",
+      "pairs": [
+        {
+          "left": "Welcher",
+          "right": "... Regenschirm gehört dir?"
+        },
+        {
+          "left": "Welchen",
+          "right": "... Salat meinst du?"
+        },
+        {
+          "left": "Welches",
+          "right": "... Formular muss ich ausfüllen?"
+        },
+        {
+          "left": "Welche",
+          "right": "... Übungen sollen wir machen?"
+        }
+      ],
+      "explanationRu": "`der Regenschirm` (Nom.) → `Welcher`; `der Salat` (Akk.) → `Welchen`; `das Formular` → `Welches`; `die Übungen` (Pl.) → `Welche`."
+    },
+    {
+      "id": "l13-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-13-d",
+      "topic": "D · Clarifying which item",
+      "type": "dialogue",
+      "situationRu": "Tim points to a jacket for Lara, but you can't see which one he is pointing at",
+      "speakerName": "Tim",
+      "speakerLineDe": "Da, schau mal! Die Jacke gefällt ihr sicher.",
+      "speakerLineRu": "Look over there! She'll definitely like that jacket.",
+      "options": [
+        "Welche denn? Welche meinst du?",
+        "Welcher denn? Welcher meinst du?",
+        "Welchen Koffer gehört dir?",
+        "Ja, die Kasse ist im Erdgeschoss."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Jacke` is feminine, so you ask to clarify with **Welche denn? Welche meinst du?**"
+    },
+    {
+      "id": "l13-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Where in the Warenhaus (im)",
+      "type": "choice",
+      "promptRu": "A customer asks where a department is. What does the assistant reply?",
+      "contextDe": "Die Drogerie finden Sie ___ Erdgeschoss.",
+      "options": [
+        "im",
+        "ins",
+        "am",
+        "auf"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To answer 'where?' (Dativ) with `das Erdgeschoss`, use `in + dem` = **im Erdgeschoss**."
+    },
+    {
+      "id": "l13-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Department store sections",
+      "type": "match",
+      "promptRu": "Match each department with the goods sold there:",
+      "pairs": [
+        {
+          "left": "Drogerie und Kosmetik",
+          "right": "Zahnbürste, Zahnpasta, Seife"
+        },
+        {
+          "left": "Glas und Geschirr",
+          "right": "Becher, Gläser, Teller"
+        },
+        {
+          "left": "Damenmode",
+          "right": "Bluse, Kleid, Jupe"
+        },
+        {
+          "left": "Elektrogeräte",
+          "right": "Kühlschrank, Kaffeemaschine"
+        }
+      ],
+      "explanationRu": "In `Drogerie` you buy a toothbrush, toothpaste, and soap; in `Geschirr` — crockery; in `Damenmode` — women's clothing; in `Elektrogeräte` — home appliances."
+    },
+    {
+      "id": "l13-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · The verb wissen",
+      "type": "cloze",
+      "promptRu": "Fill in the forms of 'wissen' (in Swiss spelling with 'ss'):",
+      "parts": [
+        "Wo gibt es denn hier Blusen? ",
+        " du das? — Nein, das ",
+        " ich leider nicht."
+      ],
+      "bank": [
+        "Weisst",
+        "weiss",
+        "Wissen",
+        "weisst"
+      ],
+      "answers": [
+        "Weisst",
+        "weiss"
+      ],
+      "translationRu": "Where are blouses sold here? Do you know? — No, unfortunately I don't know.",
+      "explanationRu": "In `wissen`, `du` is **Weisst** and `ich` is **weiss** (no ending, always spelled with `ss` in Switzerland)."
+    },
+    {
+      "id": "l13-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Trying on in Switzerland",
+      "type": "choice",
+      "promptRu": "The assistant brings the right size. Which verb in Switzerland means 'to try on clothes'?",
+      "contextDe": "Danke, dann ___ ich die Hose gern mal.",
+      "options": [
+        "probiere",
+        "schmecke",
+        "gehöre",
+        "trainiere"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Switzerland, 'to try on clothes' is simply **probieren** (*dann probiere ich sie gern mal*)."
+    },
+    {
+      "id": "l13-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · At the information desk",
+      "type": "dialogue",
+      "situationRu": "You work at Kundendienst; a customer is looking for the jewellery department (`der Schmuck`), which is on the ground floor",
+      "speakerName": "Customer",
+      "speakerLineDe": "Entschuldigen Sie bitte, wo finde ich den Schmuck? Wissen Sie das vielleicht?",
+      "speakerLineRu": "Excuse me, where can I find jewellery? Do you happen to know?",
+      "options": [
+        "Den gibt es im Erdgeschoss, gleich neben den Uhren.",
+        "Die gibt es ins Erdgeschoss.",
+        "Ja, ich probiere den Schmuck gern in Grösse 40.",
+        "Nein, der Schmuck passt dir leider nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Schmuck` is masculine, after `es gibt` you need Akkusativ (**Den gibt es**), and location 'where?' is **im Erdgeschoss**."
+    },
+    {
+      "id": "l13-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Sale sign",
+      "type": "choice",
+      "promptRu": "A poster in the window says: 'Grosser Winter-Ausverkauf · Alles muss raus · Jacken, Mäntel, Stiefel ab sofort nur noch 50 %'. What does it mean?",
+      "options": [
+        "Winter clothes now cost half as much as usual",
+        "Winter clothes have gone up by 50 %",
+        "The shop is closed for the winter holidays",
+        "The discount only applies to summer T-shirts"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Ausverkauf` (sale) and `ab sofort nur noch 50 %` mean items are sold at half price."
+    },
+    {
+      "id": "l13-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Betriebsferien sign",
+      "type": "choice",
+      "promptRu": "A sign on the shop door says: 'Wir machen Betriebsferien! Unser Geschäft ist vom 03.07. – 24.07. geschlossen.' When can you shop there again?",
+      "options": [
+        "On 25 July (am 25.07.)",
+        "On 24 July in the evening",
+        "On 3 July in the morning",
+        "The shop has closed permanently"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The shop is closed up to and including 24.07 (`vom 03.07. – 24.07. geschlossen`), so it reopens on **25.07.**"
+    },
+    {
+      "id": "l13-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Asking for a discount (Rabatt)",
+      "type": "dialogue",
+      "situationRu": "You want to buy a cycle helmet at the regular price, but you notice some paint has come off",
+      "speakerName": "Assistant",
+      "speakerLineDe": "Möchten Sie den Velohelm nehmen? Er kostet Fr. 55.00.",
+      "speakerLineRu": "Would you like to take this cycle helmet? It costs 55 francs.",
+      "options": [
+        "Ich hätte ihn gern, aber schauen Sie, er hat hier einen kleinen Fehler. Gibt es da einen Rabatt?",
+        "Nein, ich habe nur 50 Franken, geben Sie ihn mir umsonst.",
+        "Der Helm ist eine Aktion, ich will noch 50 % Rabatt.",
+        "Wo gibt es denn hier Zahnpasta und Seife?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Switzerland, you politely point out the specific flaw (`er hat hier einen kleinen Fehler`) and calmly ask: **Gibt es da einen Rabatt?**"
+    },
+    {
+      "id": "l13-p-49",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-13-e",
+      "topic": "E · Asking for another colour",
+      "type": "builder",
+      "promptRu": "Build a polite question to the assistant about a red jumper (`der Pullover`):",
+      "translationRu": "Do you also have this jumper in red?",
+      "correctTokens": [
+        "Haben",
+        "Sie",
+        "den",
+        "Pullover",
+        "auch",
+        "in",
+        "Rot"
+      ],
+      "distractors": [
+        "der",
+        "im"
+      ],
+      "explanationRu": "After `haben`, masculine is in Akkusativ (**den Pullover**), and a colour is named with `in` and no article (**in Rot**)."
+    },
+    {
+      "id": "l13-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-13-e",
+      "topic": "Summary · Schutzkleidung at work",
+      "type": "choice",
+      "promptRu": "A welder (`der Schweisser`) works with sparks and hot metal. What do they need first and foremost for their eyes and hands?",
+      "options": [
+        "die Schutzbrille und die Schutzhandschuhe",
+        "die Sonnenbrille und das Foulard",
+        "der Jupe und der Regenschirm",
+        "der Koffer und die Zahnbürste"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To protect eyes and hands in workwear (`Schutzkleidung`), you need **die Schutzbrille** (safety goggles) and **die Schutzhandschuhe** (protective gloves)."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l13-frieren",
+      "section": "Foto",
+      "article": null,
+      "word": "frieren",
+      "wordNote": "hat gefroren",
+      "partOfSpeech": "verb",
+      "translationRu": "to feel cold",
+      "exampleDe": "Das ist aber kalt heute Morgen! Wer friert?",
+      "exampleRu": "How cold it is this morning! Who is feeling cold?"
+    },
+    {
+      "id": "l13-jacke",
+      "section": "Foto",
+      "article": "die",
+      "word": "Jacke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "jacket",
+      "exampleDe": "Sie kaufen eine Jacke für Lara.",
+      "exampleRu": "They are buying a jacket for Lara."
+    },
+    {
+      "id": "l13-mantel",
+      "section": "Foto",
+      "article": "der",
+      "word": "Mantel",
+      "wordNote": "¨",
+      "partOfSpeech": "noun",
+      "translationRu": "coat",
+      "exampleDe": "Ist der Mantel nicht toll?",
+      "exampleRu": "Isn't that coat great?"
+    },
+    {
+      "id": "l13-duenn",
+      "section": "Foto",
+      "article": null,
+      "word": "dünn",
+      "partOfSpeech": "adj",
+      "translationRu": "thin",
+      "exampleDe": "Ist die Regenjacke nicht zu dünn?",
+      "exampleRu": "Isn't this rain jacket too thin?"
+    },
+    {
+      "id": "l13-stehen",
+      "section": "Foto",
+      "article": null,
+      "word": "stehen",
+      "wordNote": "hat gestanden",
+      "partOfSpeech": "verb",
+      "translationRu": "to suit (clothes, look good on)",
+      "exampleDe": "Die Farbe steht dir gar nicht.",
+      "exampleRu": "That colour doesn't suit you at all."
+    },
+    {
+      "id": "l13-weit",
+      "section": "Foto",
+      "article": null,
+      "word": "weit",
+      "partOfSpeech": "adj",
+      "translationRu": "wide, loose (clothes)",
+      "exampleDe": "Die Jacke ist zu weit!",
+      "exampleRu": "This jacket is too wide!"
+    },
+    {
+      "id": "l13-kleidungsstueck",
+      "section": "A",
+      "article": "das",
+      "word": "Kleidungsstück",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "item of clothing",
+      "exampleDe": "Wie heissen die Kleidungsstücke?",
+      "exampleRu": "What are these items of clothing called?"
+    },
+    {
+      "id": "l13-bluse",
+      "section": "A",
+      "article": "die",
+      "word": "Bluse",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "blouse",
+      "exampleDe": "Wie findest du die Bluse?",
+      "exampleRu": "What do you think of this blouse?"
+    },
+    {
+      "id": "l13-t-shirt",
+      "section": "A",
+      "article": "das",
+      "word": "T-Shirt",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "T-shirt",
+      "exampleDe": "Wie findest du das T-Shirt?",
+      "exampleRu": "What do you think of this T-shirt?"
+    },
+    {
+      "id": "l13-schuh",
+      "section": "A",
+      "article": "der",
+      "word": "Schuh",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "shoe (pl. shoes)",
+      "exampleDe": "Die Schuhe sind nicht so schön.",
+      "exampleRu": "These shoes aren't very nice."
+    },
+    {
+      "id": "l13-hose",
+      "section": "A",
+      "article": "die",
+      "word": "Hose",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "trousers",
+      "exampleDe": "Die Hose ist super!",
+      "exampleRu": "These trousers are great!"
+    },
+    {
+      "id": "l13-jupe",
+      "section": "A",
+      "article": "der",
+      "word": "Jupe",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "skirt",
+      "exampleDe": "Schau mal, der Jupe da!",
+      "exampleRu": "Look, that skirt over there!"
+    },
+    {
+      "id": "l13-kleid",
+      "section": "A",
+      "article": "das",
+      "word": "Kleid",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "dress",
+      "exampleDe": "Und wie findest du das Kleid?",
+      "exampleRu": "And what do you think of this dress?"
+    },
+    {
+      "id": "l13-rock",
+      "section": "A",
+      "article": "der",
+      "word": "Rock",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "skirt",
+      "exampleDe": "Welchen Rock soll ich anziehen?",
+      "exampleRu": "Which skirt should I put on?"
+    },
+    {
+      "id": "l13-stiefel",
+      "section": "A",
+      "article": "der",
+      "word": "Stiefel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "boot",
+      "exampleDe": "Die Stiefel finde ich auch toll.",
+      "exampleRu": "I really like the boots too."
+    },
+    {
+      "id": "l13-pullover",
+      "section": "A",
+      "article": "der",
+      "word": "Pullover",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "jumper",
+      "exampleDe": "Mir gefällt Ihr Pullover.",
+      "exampleRu": "I like your jumper."
+    },
+    {
+      "id": "l13-socke",
+      "section": "A",
+      "article": "die",
+      "word": "Socke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "sock",
+      "exampleDe": "Welche Socken passen euch?",
+      "exampleRu": "Which socks suit you?"
+    },
+    {
+      "id": "l13-jeans",
+      "section": "A",
+      "article": "die (Pl.)",
+      "word": "Jeans",
+      "partOfSpeech": "noun",
+      "translationRu": "jeans",
+      "exampleDe": "Die Jeans finde ich sehr schön.",
+      "exampleRu": "I really like these jeans."
+    },
+    {
+      "id": "l13-tuch",
+      "section": "A",
+      "article": "das",
+      "word": "Tuch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "scarf",
+      "exampleDe": "Schau mal, das Tuch da!",
+      "exampleRu": "Look, that scarf over there!"
+    },
+    {
+      "id": "l13-foulard",
+      "section": "A",
+      "article": "das",
+      "word": "Foulard",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "light or silk neck scarf",
+      "exampleDe": "Das Foulard passt gut zu deiner Bluse.",
+      "exampleRu": "This scarf goes well with your blouse."
+    },
+    {
+      "id": "l13-guertel",
+      "section": "A",
+      "article": "der",
+      "word": "Gürtel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "belt",
+      "exampleDe": "Schau mal, der Gürtel! Der ist ja toll!",
+      "exampleRu": "Look at that belt! It's great!"
+    },
+    {
+      "id": "l13-hemd",
+      "section": "A",
+      "article": "das",
+      "word": "Hemd",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "shirt",
+      "exampleDe": "Das Hemd hier ist auch super!",
+      "exampleRu": "This shirt is great too!"
+    },
+    {
+      "id": "l13-anzug",
+      "section": "A",
+      "article": "der",
+      "word": "Anzug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "suit (men's)",
+      "exampleDe": "Der Anzug hier gefällt Tim sicher!",
+      "exampleRu": "Tim will definitely like this suit!"
+    },
+    {
+      "id": "l13-brille",
+      "section": "A",
+      "article": "die",
+      "word": "Brille",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "glasses",
+      "exampleDe": "Die Brille sieht toll aus. Die steht ihr richtig gut!",
+      "exampleRu": "The glasses look great. They really suit her!"
+    },
+    {
+      "id": "l13-sonnenbrille",
+      "section": "A",
+      "article": "die",
+      "word": "Sonnenbrille",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "sunglasses",
+      "exampleDe": "Die Sonnenbrille ist nicht schlecht.",
+      "exampleRu": "These sunglasses aren't bad."
+    },
+    {
+      "id": "l13-langweilig",
+      "section": "A",
+      "article": null,
+      "word": "langweilig",
+      "partOfSpeech": "adj",
+      "translationRu": "boring",
+      "exampleDe": "Die Schuhe sind langweilig und auch zu teuer!",
+      "exampleRu": "These shoes are boring and also too expensive!"
+    },
+    {
+      "id": "l13-haesslich",
+      "section": "A",
+      "article": null,
+      "word": "hässlich",
+      "partOfSpeech": "adj",
+      "translationRu": "ugly",
+      "exampleDe": "Hm, das Kleid finde ich hässlich.",
+      "exampleRu": "Hmm, I think this dress is ugly."
+    },
+    {
+      "id": "l13-schirm",
+      "section": "A",
+      "article": "der",
+      "word": "Schirm",
+      "wordNote": "-e / der Regenschirm",
+      "partOfSpeech": "noun",
+      "translationRu": "umbrella",
+      "exampleDe": "Wie findest du den Schirm? — Den finde ich sehr schön.",
+      "exampleRu": "What do you think of this umbrella? — I think it's very nice."
+    },
+    {
+      "id": "l13-guenstig",
+      "section": "A",
+      "article": null,
+      "word": "günstig",
+      "partOfSpeech": "adj",
+      "translationRu": "good value, inexpensive",
+      "exampleDe": "Die Tasche finde ich günstig.",
+      "exampleRu": "I think this bag is inexpensive."
+    },
+    {
+      "id": "l13-passen",
+      "section": "B",
+      "article": null,
+      "word": "passen",
+      "wordNote": "hat gepasst",
+      "partOfSpeech": "verb",
+      "translationRu": "to fit (size)",
+      "exampleDe": "Die Jacke passt dir perfekt!",
+      "exampleRu": "This jacket fits you perfectly!"
+    },
+    {
+      "id": "l13-perfekt",
+      "section": "B",
+      "article": null,
+      "word": "perfekt",
+      "partOfSpeech": "adj",
+      "translationRu": "perfect",
+      "exampleDe": "Die Hose passt ihr perfekt.",
+      "exampleRu": "The trousers fit her perfectly."
+    },
+    {
+      "id": "l13-gefallen",
+      "section": "B",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt, hat gefallen",
+      "partOfSpeech": "verb",
+      "translationRu": "to please, to like",
+      "exampleDe": "Deine Schuhe gefallen mir sehr gut.",
+      "exampleRu": "I really like your shoes."
+    },
+    {
+      "id": "l13-landschaft",
+      "section": "B",
+      "article": "die",
+      "word": "Landschaft",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "landscape",
+      "exampleDe": "Mir gefällt die Landschaft in der Schweiz.",
+      "exampleRu": "I like Switzerland's landscape."
+    },
+    {
+      "id": "l13-berg",
+      "section": "B",
+      "article": "der",
+      "word": "Berg",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "mountain",
+      "exampleDe": "Die Berge finde ich schön!",
+      "exampleRu": "I really like the mountains!"
+    },
+    {
+      "id": "l13-see",
+      "section": "B",
+      "article": "der",
+      "word": "See",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lake",
+      "exampleDe": "Die Seen gefallen mir besonders gut.",
+      "exampleRu": "I especially like the lakes."
+    },
+    {
+      "id": "l13-dorf",
+      "section": "B",
+      "article": "das",
+      "word": "Dorf",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "village",
+      "exampleDe": "Das Dorf gefällt mir nicht.",
+      "exampleRu": "I don't like this village."
+    },
+    {
+      "id": "l13-wald",
+      "section": "B",
+      "article": "der",
+      "word": "Wald",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "forest",
+      "exampleDe": "Der Wald gefällt mir.",
+      "exampleRu": "I like the forest."
+    },
+    {
+      "id": "l13-strand",
+      "section": "B",
+      "article": "der",
+      "word": "Strand",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "beach",
+      "exampleDe": "Mir gefällt der Strand.",
+      "exampleRu": "I like this beach."
+    },
+    {
+      "id": "l13-insel",
+      "section": "B",
+      "article": "die",
+      "word": "Insel",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "island",
+      "exampleDe": "Mir gefällt die Insel.",
+      "exampleRu": "I like this island."
+    },
+    {
+      "id": "l13-uhr",
+      "section": "B",
+      "article": "die",
+      "word": "Uhr",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "watch, clock",
+      "exampleDe": "Schweizer Uhren sind sehr gut.",
+      "exampleRu": "Swiss watches are very good."
+    },
+    {
+      "id": "l13-schmecken",
+      "section": "B",
+      "article": null,
+      "word": "schmecken",
+      "wordNote": "hat geschmeckt",
+      "partOfSpeech": "verb",
+      "translationRu": "to taste good, to like (food)",
+      "exampleDe": "Also, Bratwurst schmeckt mir nicht.",
+      "exampleRu": "Well, I don't like bratwurst."
+    },
+    {
+      "id": "l13-nie",
+      "section": "B",
+      "article": null,
+      "word": "nie",
+      "partOfSpeech": "adv",
+      "translationRu": "never",
+      "exampleDe": "Ich habe noch nie Bratwurst gegessen.",
+      "exampleRu": "I have never eaten bratwurst."
+    },
+    {
+      "id": "l13-besser",
+      "section": "C",
+      "article": null,
+      "word": "besser",
+      "wordNote": "gut → besser",
+      "partOfSpeech": "adj",
+      "translationRu": "better",
+      "exampleDe": "Und hier, die Jacke ist noch besser.",
+      "exampleRu": "And this jacket here is even better."
+    },
+    {
+      "id": "l13-am-besten",
+      "section": "C",
+      "article": null,
+      "word": "am besten",
+      "wordNote": "gut → besser → am besten",
+      "partOfSpeech": "phrase",
+      "translationRu": "best",
+      "exampleDe": "Aber mein Mantel, der steht mir am besten!",
+      "exampleRu": "But my coat suits me best!"
+    },
+    {
+      "id": "l13-lieber",
+      "section": "C",
+      "article": null,
+      "word": "lieber",
+      "wordNote": "gern → lieber",
+      "partOfSpeech": "adv",
+      "translationRu": "rather, more gladly",
+      "exampleDe": "Noch lieber spielt er Geige.",
+      "exampleRu": "He likes playing the violin even more."
+    },
+    {
+      "id": "l13-am-liebsten",
+      "section": "C",
+      "article": null,
+      "word": "am liebsten",
+      "wordNote": "gern → lieber → am liebsten",
+      "partOfSpeech": "phrase",
+      "translationRu": "most gladly, best of all",
+      "exampleDe": "Was macht Christian Adam in seiner Freizeit am liebsten?",
+      "exampleRu": "What does Christian Adam like doing most in his free time?"
+    },
+    {
+      "id": "l13-mehr",
+      "section": "C",
+      "article": null,
+      "word": "mehr",
+      "wordNote": "viel → mehr",
+      "partOfSpeech": "adv",
+      "translationRu": "more",
+      "exampleDe": "Im Supermarkt kostet der Kaffee mehr.",
+      "exampleRu": "In the supermarket coffee costs more."
+    },
+    {
+      "id": "l13-am-meisten",
+      "section": "C",
+      "article": null,
+      "word": "am meisten",
+      "wordNote": "viel → mehr → am meisten",
+      "partOfSpeech": "phrase",
+      "translationRu": "most (by quantity)",
+      "exampleDe": "Was trainiert er am meisten?",
+      "exampleRu": "What does he train most of all?"
+    },
+    {
+      "id": "l13-rueckwaerts",
+      "section": "C",
+      "article": null,
+      "word": "rückwärts",
+      "partOfSpeech": "adv",
+      "translationRu": "backwards",
+      "exampleDe": "Können Sie auch rückwärts fahren und dabei Geige spielen?",
+      "exampleRu": "And can you ride backwards while playing the violin?"
+    },
+    {
+      "id": "l13-vorwaerts",
+      "section": "C",
+      "article": null,
+      "word": "vorwärts",
+      "partOfSpeech": "adv",
+      "translationRu": "forwards",
+      "exampleDe": "Er kann auch vorwärts Velo fahren.",
+      "exampleRu": "He can ride a bike forwards too."
+    },
+    {
+      "id": "l13-schwer",
+      "section": "C",
+      "article": null,
+      "word": "schwer",
+      "partOfSpeech": "adj",
+      "translationRu": "difficult, hard",
+      "exampleDe": "Velo fahren ist nicht schwer.",
+      "exampleRu": "Riding a bike isn't hard."
+    },
+    {
+      "id": "l13-velo",
+      "section": "C",
+      "article": "das",
+      "word": "Velo",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "bicycle",
+      "exampleDe": "Welches Velo gehört dir? — Dieses da.",
+      "exampleRu": "Which bicycle is yours? — That one there."
+    },
+    {
+      "id": "l13-musiker",
+      "section": "C",
+      "article": "der",
+      "word": "Musiker",
+      "wordNote": "- / die Musikerin, -nen",
+      "partOfSpeech": "noun",
+      "translationRu": "musician",
+      "exampleDe": "Er ist Musiker von Beruf.",
+      "exampleRu": "He is a musician by profession."
+    },
+    {
+      "id": "l13-trainieren",
+      "section": "C",
+      "article": null,
+      "word": "trainieren",
+      "wordNote": "hat trainiert",
+      "partOfSpeech": "verb",
+      "translationRu": "to train",
+      "exampleDe": "Er trainiert jeden Tag.",
+      "exampleRu": "He trains every day."
+    },
+    {
+      "id": "l13-rekord",
+      "section": "C",
+      "article": "der",
+      "word": "Rekord",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "record",
+      "exampleDe": "Mit diesem Rekord ist er ins Guinness-Buch gekommen.",
+      "exampleRu": "With this record he entered the Guinness Book of Records."
+    },
+    {
+      "id": "l13-zufrieden",
+      "section": "C",
+      "article": null,
+      "word": "zufrieden",
+      "partOfSpeech": "adj",
+      "translationRu": "satisfied",
+      "exampleDe": "Christian Adam ist sehr zufrieden.",
+      "exampleRu": "Christian Adam is very satisfied."
+    },
+    {
+      "id": "l13-witz",
+      "section": "D",
+      "article": "der",
+      "word": "Witz",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "joke",
+      "exampleDe": "Soll das ein Witz sein? Die Jacke ist ja total langweilig.",
+      "exampleRu": "Are you joking? That jacket is completely boring."
+    },
+    {
+      "id": "l13-dieser",
+      "section": "D",
+      "article": null,
+      "word": "dieser",
+      "wordNote": "dieses, diese, diesen",
+      "partOfSpeech": "pron",
+      "translationRu": "this (one)",
+      "exampleDe": "Welche Jacke meinst du? — Diese hier.",
+      "exampleRu": "Which jacket do you mean? — This one here."
+    },
+    {
+      "id": "l13-welcher",
+      "section": "D",
+      "article": null,
+      "word": "welcher",
+      "wordNote": "welches, welche, welchen",
+      "partOfSpeech": "pron",
+      "translationRu": "which",
+      "exampleDe": "Welchen Koffer findest du schön?",
+      "exampleRu": "Which suitcase do you like?"
+    },
+    {
+      "id": "l13-koffer",
+      "section": "D",
+      "article": "der",
+      "word": "Koffer",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "suitcase",
+      "exampleDe": "Welcher Koffer gehört Tom?",
+      "exampleRu": "Which suitcase belongs to Tom?"
+    },
+    {
+      "id": "l13-gehoeren",
+      "section": "D",
+      "article": null,
+      "word": "gehören",
+      "wordNote": "hat gehört",
+      "partOfSpeech": "verb",
+      "translationRu": "to belong to",
+      "exampleDe": "Gehört euch die Tasche? — Ja, die gehört uns.",
+      "exampleRu": "Does this bag belong to you? — Yes, it's ours."
+    },
+    {
+      "id": "l13-moegen",
+      "section": "D",
+      "article": null,
+      "word": "mögen",
+      "wordNote": "ich mag, du magst, er mag, hat gemocht",
+      "partOfSpeech": "verb",
+      "translationRu": "to like",
+      "exampleDe": "Welchen Wochentag magst du am liebsten?",
+      "exampleRu": "Which day of the week do you like best?"
+    },
+    {
+      "id": "l13-wochentag",
+      "section": "D",
+      "article": "der",
+      "word": "Wochentag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "day of the week",
+      "exampleDe": "Welcher Wochentag gefällt dir gar nicht?",
+      "exampleRu": "Which day of the week do you not like at all?"
+    },
+    {
+      "id": "l13-warenhaus",
+      "section": "E",
+      "article": "das",
+      "word": "Warenhaus",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "department store",
+      "exampleDe": "Im Warenhaus gibt es auch einen Kundendienst.",
+      "exampleRu": "There is also an information desk in the department store."
+    },
+    {
+      "id": "l13-erdgeschoss",
+      "section": "E",
+      "article": "das",
+      "word": "Erdgeschoss",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "ground floor",
+      "exampleDe": "Die Drogerie finden Sie im Erdgeschoss.",
+      "exampleRu": "You'll find the chemist's on the ground floor."
+    },
+    {
+      "id": "l13-obergeschoss",
+      "section": "E",
+      "article": "das",
+      "word": "Obergeschoss",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "upper floor",
+      "exampleDe": "Da müssen Sie ins Obergeschoss gehen.",
+      "exampleRu": "You need to go up to the upper floor."
+    },
+    {
+      "id": "l13-untergeschoss",
+      "section": "E",
+      "article": "das",
+      "word": "Untergeschoss",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "lower ground floor, basement",
+      "exampleDe": "Die Lampen sind im Untergeschoss.",
+      "exampleRu": "The lamps are on the lower ground floor."
+    },
+    {
+      "id": "l13-ausgang",
+      "section": "E",
+      "article": "der",
+      "word": "Ausgang",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "exit",
+      "exampleDe": "Der Ausgang ist im Untergeschoss.",
+      "exampleRu": "The exit is on the lower ground floor."
+    },
+    {
+      "id": "l13-drogerie",
+      "section": "E",
+      "article": "die",
+      "word": "Drogerie",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "chemist's, drugstore",
+      "exampleDe": "Die Drogerie ist im Erdgeschoss.",
+      "exampleRu": "The chemist's is on the ground floor."
+    },
+    {
+      "id": "l13-kosmetik",
+      "section": "E",
+      "article": "die",
+      "word": "Kosmetik",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "cosmetics",
+      "exampleDe": "Kosmetik finden Sie im Erdgeschoss.",
+      "exampleRu": "You'll find cosmetics on the ground floor."
+    },
+    {
+      "id": "l13-schmuck",
+      "section": "E",
+      "article": "der",
+      "word": "Schmuck",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "jewellery",
+      "exampleDe": "Schmuck finden Sie im Erdgeschoss.",
+      "exampleRu": "You'll find jewellery on the ground floor."
+    },
+    {
+      "id": "l13-geschirr",
+      "section": "E",
+      "article": "das",
+      "word": "Geschirr",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "crockery, dishes",
+      "exampleDe": "Glas und Geschirr gibt es im Untergeschoss.",
+      "exampleRu": "Glassware and crockery are sold on the lower ground floor."
+    },
+    {
+      "id": "l13-glas",
+      "section": "E",
+      "article": "das",
+      "word": "Glas",
+      "wordNote": "Sg. / ¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "glass",
+      "exampleDe": "Glas und Geschirr finden Sie im Untergeschoss.",
+      "exampleRu": "You'll find glassware and crockery on the lower ground floor."
+    },
+    {
+      "id": "l13-mode",
+      "section": "E",
+      "article": "die",
+      "word": "Mode",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "fashion, clothing department",
+      "exampleDe": "Die Herrenmode ist im Obergeschoss.",
+      "exampleRu": "Men's fashion is on the upper floor."
+    },
+    {
+      "id": "l13-eingang",
+      "section": "E",
+      "article": "der",
+      "word": "Eingang",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "entrance",
+      "exampleDe": "Der Eingang zum Restaurant ist im Obergeschoss.",
+      "exampleRu": "The entrance to the restaurant is on the upper floor."
+    },
+    {
+      "id": "l13-entschuldigen",
+      "section": "E",
+      "article": null,
+      "word": "entschuldigen",
+      "wordNote": "(sich), hat entschuldigt",
+      "partOfSpeech": "verb",
+      "translationRu": "to excuse oneself, apologise",
+      "exampleDe": "Entschuldigen Sie bitte, ich suche Stiefel.",
+      "exampleRu": "Excuse me, I'm looking for boots."
+    },
+    {
+      "id": "l13-wissen",
+      "section": "E",
+      "article": null,
+      "word": "wissen",
+      "wordNote": "ich weiss, du weisst, er weiss, hat gewusst",
+      "partOfSpeech": "verb",
+      "translationRu": "to know",
+      "exampleDe": "Wo gibt es denn hier Blusen? Weisst du das?",
+      "exampleRu": "Where are blouses sold here? Do you know?"
+    },
+    {
+      "id": "l13-zahnbuerste",
+      "section": "E",
+      "article": "die",
+      "word": "Zahnbürste",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "toothbrush",
+      "exampleDe": "Ich muss auch noch Zahnbürsten kaufen.",
+      "exampleRu": "I still need to buy toothbrushes."
+    },
+    {
+      "id": "l13-zahnpasta",
+      "section": "E",
+      "article": "die",
+      "word": "Zahnpasta",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "toothpaste",
+      "exampleDe": "Zahnpasta brauche ich auch noch.",
+      "exampleRu": "I still need toothpaste too."
+    },
+    {
+      "id": "l13-seife",
+      "section": "E",
+      "article": "die",
+      "word": "Seife",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "soap",
+      "exampleDe": "Seife brauche ich auch noch.",
+      "exampleRu": "I still need soap too."
+    },
+    {
+      "id": "l13-groesse",
+      "section": "E",
+      "article": "die",
+      "word": "Grösse",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "size",
+      "exampleDe": "Haben Sie die Hose auch in Grösse 52?",
+      "exampleRu": "Do you also have these trousers in size 52?"
+    },
+    {
+      "id": "l13-anziehen",
+      "section": "E",
+      "article": null,
+      "word": "anziehen",
+      "wordNote": "zieht an, hat angezogen",
+      "partOfSpeech": "verb",
+      "translationRu": "to put on",
+      "exampleDe": "Welchen Pullover soll ich anziehen?",
+      "exampleRu": "Which jumper should I put on?"
+    },
+    {
+      "id": "l13-probieren",
+      "section": "E",
+      "article": null,
+      "word": "probieren",
+      "wordNote": "hat probiert",
+      "partOfSpeech": "verb",
+      "isSwiss": true,
+      "translationRu": "to try on (clothes), try",
+      "exampleDe": "Danke, dann probiere ich die Hose gern mal.",
+      "exampleRu": "Thanks, then I'd like to try on these trousers."
+    },
+    {
+      "id": "l13-rabatt",
+      "section": "E",
+      "article": "der",
+      "word": "Rabatt",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "discount",
+      "exampleDe": "Wir können Ihnen einen Rabatt von 5 Franken geben.",
+      "exampleRu": "We can give you a 5-franc discount."
+    },
+    {
+      "id": "l13-aktion",
+      "section": "E",
+      "article": "die",
+      "word": "Aktion",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "special offer, promotion",
+      "exampleDe": "Ist die Ware eine Aktion, kann man keinen Rabatt bekommen.",
+      "exampleRu": "If an item is on special offer, you cannot get an extra discount."
+    },
+    {
+      "id": "l13-ausverkauf",
+      "section": "E",
+      "article": "der",
+      "word": "Ausverkauf",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "sale, clearance",
+      "exampleDe": "Im Winter-Ausverkauf kosten Mäntel nur noch 50 %.",
+      "exampleRu": "In the winter sale coats cost only 50 % of the price."
+    },
+    {
+      "id": "l13-schutzkleidung",
+      "section": "E",
+      "article": "die",
+      "word": "Schutzkleidung",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "protective clothing, workwear",
+      "exampleDe": "Immer mehr Arbeiter tragen ihre eigene Schutzkleidung.",
+      "exampleRu": "More and more workers wear their own protective clothing."
+    },
+    {
+      "id": "l13-schutzhelm",
+      "section": "E",
+      "article": "der",
+      "word": "Schutzhelm",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "hard hat, safety helmet",
+      "exampleDe": "Ich bin Feuerwehrmann. Da brauche ich einen Schutzhelm.",
+      "exampleRu": "I'm a firefighter. For my work I need a hard hat."
+    },
+    {
+      "id": "l13-schutzbrille",
+      "section": "E",
+      "article": "die",
+      "word": "Schutzbrille",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "safety goggles",
+      "exampleDe": "Ein Schweisser braucht eine Schutzbrille.",
+      "exampleRu": "A welder needs safety goggles."
+    },
+    {
+      "id": "l13-schutzanzug",
+      "section": "E",
+      "article": "der",
+      "word": "Schutzanzug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "protective suit",
+      "exampleDe": "Im Labor trägt der Chemiker einen Schutzanzug.",
+      "exampleRu": "In the laboratory the chemist wears a protective suit."
+    },
+    {
+      "id": "l13-schutzhandschuhe",
+      "section": "E",
+      "article": "die (Pl.)",
+      "word": "Schutzhandschuhe",
+      "partOfSpeech": "noun",
+      "translationRu": "protective gloves",
+      "exampleDe": "Für Arme und Hände braucht man Schutzhandschuhe.",
+      "exampleRu": "To protect your hands you need protective gloves."
+    },
+    {
+      "id": "l13-sicherheitsschuhe",
+      "section": "E",
+      "article": "die (Pl.)",
+      "word": "Sicherheitsschuhe",
+      "partOfSpeech": "noun",
+      "translationRu": "safety boots",
+      "exampleDe": "Auf der Baustelle trägt man Sicherheitsschuhe.",
+      "exampleRu": "On a building site people wear safety boots."
+    }
+  ]
+}

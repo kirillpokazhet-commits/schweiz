@@ -1,0 +1,244 @@
+{
+  "courseTitle": "Schritte PLUS NEU A1",
+  "editionNote": "Edición suiza (Schweiz): ss en lugar de ß y vocabulario vivo de Suiza",
+  "lessons": [
+    {
+      "id": 1,
+      "level": "A1.1",
+      "icon": "hand-waving",
+      "titleDe": "Guten Tag. Mein Name ist …",
+      "titleRu": "Saludos y presentaciones",
+      "subtitleRu": "Grüezi, presentarse, países con aus, idiomas, alfabeto, llamada y dirección",
+      "coverImage": "./photos/l01-kennenlernen.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Saludar, despedirse y presentarse de tú y de usted (incluidos los saludos suizos Grüezi, Hoi, Salü)",
+        "Decir el país de origen con aus, los idiomas y conjugar kommen, heissen, sprechen, sein",
+        "Deletrear el apellido, llamar a una empresa y completar un formulario con la dirección"
+      ],
+      "status": "available",
+      "file": "lesson-01.json"
+    },
+    {
+      "id": 2,
+      "level": "A1.1",
+      "icon": "users",
+      "titleDe": "Meine Familie",
+      "titleRu": "Mi familia",
+      "subtitleRu": "Wie geht's?, familia, mein / dein / Ihr, las 6 personas verbales, números hasta 20 y Suiza",
+      "coverImage": "./photos/l02-familie.jpg",
+      "coverPosition": "center 52%",
+      "goalsRu": [
+        "Preguntar qué tal y presentar a la familia con mein / dein / Ihr",
+        "Conjugar los verbos en las seis personas (incluidos er / sie / wir / ihr y haben)",
+        "Contar hasta 20, completar tus datos personales y orientarte en el mapa de Suiza"
+      ],
+      "status": "available",
+      "file": "lesson-02.json"
+    },
+    {
+      "id": 3,
+      "level": "A1.1",
+      "icon": "shopping-bag",
+      "titleDe": "Einkaufen",
+      "titleRu": "Compras y alimentos",
+      "subtitleRu": "Alimentos, Ja-/Nein-Fragen, ein / kein, plural, precios en francos y diálogo en el mercado",
+      "coverImage": "./photos/l03-einkaufen.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Preguntar por alimentos (Ja-/Nein-Frage), usar ein / eine, kein / keine y las formas de plural",
+        "Entender precios en francos y Rappen, números hasta 100, pesos y Was kostet / Was kosten?",
+        "Pedir en el mercado y en la panadería con möchte / Ich hätte gern, leer recetas sencillas y etiquetas"
+      ],
+      "status": "available",
+      "file": "lesson-03.json"
+    },
+    {
+      "id": 4,
+      "level": "A1.1",
+      "icon": "armchair",
+      "titleDe": "Meine Wohnung",
+      "titleRu": "Mi apartamento",
+      "subtitleRu": "Habitaciones, der / das / die, er / es / sie, nicht vs kein, muebles, colores, números hasta un millón y anuncios",
+      "coverImage": "./photos/l04-wohnung.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Nombrar habitaciones y muebles, distinguir ein / eine y der / das / die, er / es / sie y nicht / kein",
+        "Valorar muebles con gefallen, decir colores y tonos y formar el plural",
+        "Contar hasta un millón, leer anuncios suizos de vivienda (Inserate) y llamar por teléfono"
+      ],
+      "status": "available",
+      "file": "lesson-04.json"
+    },
+    {
+      "id": 5,
+      "level": "A1.1",
+      "icon": "clock",
+      "titleDe": "Tagesabläufe",
+      "titleRu": "Rutina diaria y la hora",
+      "subtitleRu": "Verbos separables, la hora (informal y oficial), días de la semana, posición 2, Kita y horarios",
+      "coverImage": "./photos/l05-tag.jpg",
+      "coverPosition": "center 48%",
+      "goalsRu": [
+        "Hablar de tu rutina diaria con verbos separables (trennbare Verben) y gern / nicht gern",
+        "Decir la hora informal y oficial, los días, partes del día y mantener el verbo en 2.ª posición",
+        "Entender letreros suizos de horarios, guarderías (Kita, Spielgruppe) y acordar una cita"
+      ],
+      "status": "available",
+      "file": "lesson-05.json"
+    },
+    {
+      "id": 6,
+      "level": "A1.1",
+      "icon": "mountains",
+      "titleDe": "Freizeit",
+      "titleRu": "Tiempo libre y el clima",
+      "subtitleRu": "El clima, Akkusativ, quiosco, respuesta doch, aficiones, cambio vocálico y SBB",
+      "coverImage": "./photos/l06-freizeit.jpg",
+      "coverPosition": "center 45%",
+      "goalsRu": [
+        "Hablar del clima, la temperatura, las estaciones y los puntos cardinales (im Sommer, im Norden)",
+        "Pedir comida en un quiosco suizo en Akkusativ y responder con ja / nein / doch",
+        "Hablar de aficiones con verbos de cambio vocálico (lesen, treffen, nehmen, fahren) y entender horarios de SBB y Spitex"
+      ],
+      "status": "available",
+      "file": "lesson-06.json"
+    },
+    {
+      "id": 7,
+      "level": "A1.1",
+      "icon": "backpack",
+      "titleDe": "Kinder und Schule",
+      "titleRu": "Niños y escuela",
+      "subtitleRu": "können y wollen, Perfekt con haben y sein, fonética sch / st / sp, escuela suiza y dialecto",
+      "coverImage": "./photos/l07-schule.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Expresar habilidades, deseos y planes con können, wollen y möchte en el marco verbal",
+        "Contar hechos pasados en Perfekt con haben y sein y distinguir participios fuertes (Partizip II)",
+        "Avisar de una baja por enfermedad en el colegio, el curso o el trabajo y entender cartas escolares suizas y palabras de dialecto"
+      ],
+      "status": "available",
+      "file": "lesson-07.json"
+    },
+    {
+      "id": 8,
+      "level": "A1.2",
+      "icon": "briefcase",
+      "titleDe": "Beruf und Arbeit",
+      "titleRu": "Profesión y trabajo",
+      "subtitleRu": "Profesiones, vor / seit / für, Präteritum de sein y haben, ofertas de empleo",
+      "coverImage": "./photos/l08-beruf.jpg",
+      "coverPosition": "center 45%",
+      "goalsRu": [
+        "Hablar de tu profesión y experiencia pasada (Präteritum + Perfekt)",
+        "Distinguir con seguridad vor, seit, für y la duración sin preposición",
+        "Entender ofertas de empleo suizas (Inserate) y llamar a una empresa"
+      ],
+      "status": "available",
+      "file": "lesson-08.json"
+    },
+    {
+      "id": 9,
+      "level": "A1.2",
+      "icon": "buildings",
+      "titleDe": "Ämter",
+      "titleRu": "Oficinas públicas y trámites",
+      "subtitleRu": "müssen y dürfen, Imperativ, impersonal man, pedir aclaraciones y formularios",
+      "coverImage": "./photos/l09-amter.jpg",
+      "coverPosition": "center 38%",
+      "goalsRu": [
+        "Expresar qué es obligatorio, permitido o prohibido (müssen, dürfen, man)",
+        "Formular peticiones e indicaciones con Imperativ (du, ihr, Sie)",
+        "Desenvolverte en oficinas públicas suizas, pedir que repitan y entender formularios"
+      ],
+      "status": "available",
+      "file": "lesson-09.json"
+    },
+    {
+      "id": 10,
+      "level": "A1.2",
+      "icon": "first-aid",
+      "titleDe": "Gesundheit, Krankheit und Unfall",
+      "titleRu": "Salud, enfermedad y accidentes",
+      "subtitleRu": "Partes del cuerpo, wehtun, posesivos en Akkusativ, sollen, Arztzeugnis y urgencias 144",
+      "coverImage": "./photos/l10-gesundheit.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Nombrar partes del cuerpo y síntomas con wehtun y usar todos los posesivos (sein, ihr, unser, euer → eure y -en en Akkusativ)",
+        "Transmitir indicaciones médicas con sollen, contrastar 5 verbos modales y leer prospectos (Packungsbeilage)",
+        "Escribir un aviso de baja médica según las normas suizas (Arztzeugnis, In der Beilage), pedir cita y llamar al 144"
+      ],
+      "status": "available",
+      "file": "lesson-10.json"
+    },
+    {
+      "id": 11,
+      "level": "A1.2",
+      "icon": "train",
+      "titleDe": "In der Stadt unterwegs",
+      "titleRu": "Por la ciudad y en transporte",
+      "subtitleRu": "Indicaciones, mit / zu + Dativ, 9 preposiciones de lugar, Wo? vs Wohin?, sonido z y estación SBB",
+      "coverImage": "./photos/l11-stadt.jpg",
+      "coverPosition": "center 55%",
+      "goalsRu": [
+        "Preguntar y dar indicaciones en la ciudad, nombrar lugares y medios de transporte con mit + Dativ y zu Fuss",
+        "Distinguir preposiciones de lugar con Wo? (+ Dativ, Dativ Plural) y dirección con Wohin? (bei / zu, im / ins, in / nach, zu / nach Hause)",
+        "Entender horarios y avisos de SBB, comprar billetes am Schalter (einfach / retour, Halbtax, Tageskarte) y pronunciar la z"
+      ],
+      "status": "available",
+      "file": "lesson-11.json"
+    },
+    {
+      "id": 12,
+      "level": "A1.2",
+      "icon": "bank",
+      "titleDe": "Kundenservice",
+      "titleRu": "Atención al cliente y plazos",
+      "subtitleRu": "vor / nach / bei / in / ab / bis, Konjunktiv II (könnten / würden), Combox, garantía e instrucciones",
+      "coverImage": "./photos/l12-kundenservice.jpg",
+      "coverPosition": "center 50%",
+      "goalsRu": [
+        "Expresar horarios y plazos de reparación con vor, nach, bei (+ Dativ), in, ab y bis",
+        "Hacer peticiones corteses en Konjunktiv II (könnten / würden) y distinguir ein-/ausschalten y auf-/zumachen",
+        "Entender el buzón suizo Combox, escribir reclamaciones, leer manuales, anuncios Inserate y tarifas en CHF"
+      ],
+      "status": "available",
+      "file": "lesson-12.json"
+    },
+    {
+      "id": 13,
+      "level": "A1.2",
+      "icon": "tshirt",
+      "titleDe": "Neue Kleider",
+      "titleRu": "Ropa nueva",
+      "subtitleRu": "Ropa, der / das / die, Dativ, gut / gern / viel, welcher / dieser, mögen y grandes almacenes",
+      "coverImage": "./photos/l13-kleider.jpg",
+      "coverPosition": "center 52%",
+      "goalsRu": [
+        "Nombrar prendas (incluidos der Jupe y das Foulard), opinar con der / das / die y usar verbos con Dativ (gefallen, stehen, passen, gehören)",
+        "Comparar gustos con gut / besser / am besten, gern / lieber / am liebsten, viel / mehr / am meisten y elegir con welcher / dieser y mögen",
+        "Orientarte por plantas en un Warenhaus, probarte ropa (probieren), pedir un descuento (Rabatt) y conocer la ropa de protección (Schutzkleidung)"
+      ],
+      "status": "available",
+      "file": "lesson-13.json"
+    },
+    {
+      "id": 14,
+      "level": "A1.2",
+      "icon": "confetti",
+      "titleDe": "Feste",
+      "titleRu": "Fiestas e invitaciones",
+      "subtitleRu": "Fechas (Ordinalzahlen), pronombres en Akkusativ, conjunción denn, werden, invitaciones y tradiciones de Suiza",
+      "coverImage": "./photos/l14-feste.jpg",
+      "coverPosition": "center 48%",
+      "goalsRu": [
+        "Decir fechas, meses y cumpleaños (Ordinalzahlen, am / vom … bis am) y felicitar en fiestas",
+        "Usar los pronombres personales en Akkusativ (mich, dich, ihn, es, sie, uns, euch, Sie), für y la conjunción denn",
+        "Escribir invitaciones y respuestas al estilo suizo con werden y einladen zu, leer carteles de eventos y conocer tradiciones de Suiza"
+      ],
+      "status": "available",
+      "file": "lesson-14.json"
+    }
+  ]
+}

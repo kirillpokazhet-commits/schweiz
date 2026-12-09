@@ -1,0 +1,3958 @@
+{
+  "id": 11,
+  "insights": [
+    {
+      "id": "ins-11-1a",
+      "variant": "rule",
+      "badge": "Дорога · Как спросить путь",
+      "title": "Как вежливо спросить дорогу в городе",
+      "body": "Разговор с прохожим начинают с `Entschuldigung` (Извините) и сразу называют нужное место. Если собеседник приезжий, он отвечает `Tut mir leid, ich bin nicht von hier.` (Извините, я не местный).\n\n## Три рабочих способа спросить дорогу\n• **С глаголом suchen (искать)** — требует **Akkusativ** (винительный падеж для прямого объекта: `der` меняется на `den`, а `das` и `die` остаются прежними)\n  *Entschuldigung, ich suche **den** Bahnhof / **das** Museum / **die** Post.* (Извините, я ищу вокзал / музей / почту.)\n• **С вопросом wo (где)** — место стоит в обычном **Nominativ** (именительный падеж, как в словаре)\n  *Entschuldigung, wo ist hier **der** Bahnhof / **die** Post?* (Извините, где здесь вокзал / почта?)\n• **С вопросом о ближайшем месте (in der Nähe)** — перед неизвестным местом ставят неопределённый артикль `ein / eine`\n  *Entschuldigung, ist hier **ein** Hotel / **ein** Supermarkt in der Nähe?* (Извините, здесь есть рядом отель / супермаркет?)",
+      "table": {
+        "caption": "Вопросы прохожему и вежливый отказ",
+        "headers": [
+          "Фраза",
+          "Перевод и когда подходит"
+        ],
+        "rows": [
+          [
+            "**Entschuldigung, ich suche den Bahnhof.**",
+            "Извините, я ищу вокзал (глагол `suchen` + `Akkusativ`)."
+          ],
+          [
+            "**Entschuldigung, wo ist hier die Post?**",
+            "Извините, где здесь почта (глагол `sein` + `Nominativ`)."
+          ],
+          [
+            "**Ist hier ein Hotel in der Nähe?**",
+            "Есть ли здесь поблизости отель (ищем любое подходящее место)."
+          ],
+          [
+            "**Tut mir leid, ich bin auch nicht von hier.**",
+            "Извините, я тоже не местный (вежливый ответ, если не знаешь дорогу)."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Почему ich suche den Bahnhof, но wo ist der Bahnhof",
+        "text": "После `suchen` («искать кого? что?») всегда нужен **Akkusativ**, поэтому мужской род `der` превращается в `den` (`den Bahnhof`, `den Parkplatz`). А после `ist` («где есть кто? что?») стоит **Nominativ**, где артикль не меняется (`der Bahnhof`)."
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, ich suche den Bahnhof.",
+          "ru": "Извините, я ищу вокзал."
+        },
+        {
+          "de": "Entschuldigung, wo ist hier die Tankstelle?",
+          "ru": "Извините, где здесь автозаправка?"
+        },
+        {
+          "de": "Ist hier ein Supermarkt in der Nähe? — Tut mir leid, ich bin auch nicht von hier.",
+          "ru": "Здесь есть рядом супермаркет? — Извините, я тоже не местный."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-1b",
+      "variant": "rule",
+      "badge": "Дорога · Повороты и маршрут",
+      "title": "Как понять и объяснить маршрут",
+      "body": "В описании дороги комбинируют три элемента: направление движения, номер поворота по счёту и ориентир вроде светофора или расстояния.\n\n## Из чего строится маршрут\n• **Базовые направления** — `immer geradeaus` (всё время прямо), `nach links` (налево), `nach rechts` (направо)\n• **Повороты по счёту** — `die erste Strasse` (первая улица), `die zweite Strasse` (вторая улица), `die dritte Strasse` (третья улица) + `links` или `rechts`\n• **Дистанция и ориентир** — `nach 300 Metern links` (через 300 метров налево), `am Lichtsignal rechts` (на светофоре направо), `Dann sind Sie nach 100 Metern da.` (Через 100 метров Вы на месте.)",
+      "table": {
+        "caption": "Опорные фразы для объяснения пути",
+        "headers": [
+          "Фраза",
+          "Перевод и контекст"
+        ],
+        "rows": [
+          [
+            "**Gehen Sie immer geradeaus.**",
+            "Идите всё время прямо (пешеходу)."
+          ],
+          [
+            "**Fahren Sie nach links / nach rechts.**",
+            "Поверните налево / направо (водителю)."
+          ],
+          [
+            "**Fahren Sie die zweite Strasse links.**",
+            "Поверните на вторую улицу налево."
+          ],
+          [
+            "**Nehmen Sie die dritte Strasse rechts.**",
+            "Сверните на третью улицу направо."
+          ],
+          [
+            "**Gehen Sie zuerst geradeaus und dann am Lichtsignal links.**",
+            "Идите сначала прямо, а потом на светофоре налево."
+          ],
+          [
+            "**Fahren Sie 300 Meter geradeaus.**",
+            "Проедьте 300 метров прямо."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Незнакомцу на «Вы» и другу на «ты» (Imperativ)",
+        "text": "Чтобы дать инструкцию незнакомцу, используют повелительное наклонение (**Imperativ** — глагол на 1-м месте, сразу после него `Sie`): *Gehen Sie geradeaus.* (Идите прямо.) · *Fahren Sie links.* (Поверните налево.)\nА другу на «ты» дорогу обычно объясняют в обычном настоящем времени: *Du gehst rechts, dann geradeaus, dann die zweite Strasse links. Dann bist du nach 100 Metern da.* (Идёшь направо, потом прямо, потом вторая улица налево. Через 100 метров ты на месте.)"
+      },
+      "swissNote": {
+        "title": "Дорожные слова Швейцарии",
+        "text": "• **das Lichtsignal** (`-e`) — светофор: *am Lichtsignal links* (на светофоре налево).\n• **die Strasse** (`-n`) — улица: *die zweite Strasse rechts*, *Bahnhofstrasse*."
+      },
+      "examples": [
+        {
+          "de": "Gehen Sie zuerst geradeaus und dann am Lichtsignal links.",
+          "ru": "Идите сначала прямо, а потом на светофоре налево."
+        },
+        {
+          "de": "Fahren Sie die dritte Strasse rechts. Dann sind Sie nach 100 Metern da.",
+          "ru": "Поверните на третью улицу направо. Через 100 метров Вы на месте."
+        },
+        {
+          "de": "Gehen Sie geradeaus und nach 300 Metern links.",
+          "ru": "Идите прямо и через 300 метров налево."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-1c",
+      "variant": "rule",
+      "badge": "Город · Места и дела",
+      "title": "Места на плане города и дела в городе",
+      "body": "На плане города (`der Stadtplan`) встречаются десятки вывесок. Проще запоминать их сразу с артиклем и с действием, ради которого туда идут.\n\n## Подсказки по артиклям\n• **Окончание -ei всегда даёт die** — `die Bäckerei` (пекарня), `die Metzgerei` (мясная лавка)\n• **Окончания -ung, -thek и -e часто дают die** — `die Buchhandlung` (книжный магазин), `die Bibliothek` (библиотека), `die Apotheke` (аптека), `die Brücke` (мост)\n• **Сложные слова берут род последнего корня** — `der Fussballplatz` (`der Platz`), `die Fussgängerzone` (`die Zone`), `die Tankstelle` (`die Stelle`), `der Autoschlüssel` (`der Schlüssel`)",
+      "table": {
+        "caption": "Куда и зачем идут в городе",
+        "headers": [
+          "Место",
+          "Что там делают"
+        ],
+        "rows": [
+          [
+            "**die Metzgerei** (`-en`)",
+            "мясная лавка — покупать мясо и колбасы (*Fleisch kaufen*)"
+          ],
+          [
+            "**die Bäckerei** (`-en`)",
+            "пекарня — брать хлеб и булочки (*Brötchen kaufen*)"
+          ],
+          [
+            "**die Buchhandlung** (`-en`)",
+            "книжный магазин — покупать книги и газеты (*Bücher kaufen*)"
+          ],
+          [
+            "**die Bibliothek** (`-en`)",
+            "библиотека — брать книги на время (*Bücher ausleihen*)"
+          ],
+          [
+            "**der Copy Shop** (`-s`)",
+            "копицентр — делать копии (*kopieren*)"
+          ],
+          [
+            "**die Tankstelle** (`-n`)",
+            "автозаправка — заправлять машину"
+          ],
+          [
+            "**die Autogarage** (`-n`)",
+            "автосервис — отдать машину в ремонт"
+          ],
+          [
+            "**der Kiosk** (`-e`)",
+            "киоск — купить газету, воду или билет (*eine Zeitung kaufen*)"
+          ],
+          [
+            "**das Spital** (`¨-er`)",
+            "больница"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Разговорный оборот: Alles im grünen Bereich",
+        "text": "Фраза **Alles im grünen Bereich** буквально значит «всё в зелёной зоне» (как стрелка прибора). В живой речи так говорят в значении «всё в порядке, всё окей» (*Alles ist okay*)."
+      },
+      "swissNote": {
+        "title": "Швейцарские названия мест и глагол parkieren",
+        "text": "• **die Autogarage** (`-n`) — автосервис, автомастерская.\n• **das Spital** (`¨-er`) — больница; отсюда же *der Spitalclown* (больничный клоун).\n• **die Glace** (`-n`) — мороженое.\n• **parkieren** (`hat parkiert`) — парковаться: *Sie muss am Bahnhof parkieren.* (Ей приходится припарковаться у вокзала.)"
+      },
+      "examples": [
+        {
+          "de": "In der Metzgerei kann man Fleisch und gute Würste kaufen.",
+          "ru": "В мясной лавке можно купить мясо и хорошие колбаски."
+        },
+        {
+          "de": "Wo kann ich Bücher ausleihen? — In der Bibliothek.",
+          "ru": "Где я могу взять книги почитать? — В библиотеке."
+        },
+        {
+          "de": "Sie bringen das Auto in die Autogarage.",
+          "ru": "Они отвозят машину в автосервис."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-2a",
+      "variant": "rule",
+      "badge": "Транспорт · mit + Dativ",
+      "title": "На чём ехать: предлог mit и падеж Dativ",
+      "body": "Когда называют вид транспорта (вопрос `Wie?` / `Womit?` — «чем / на чём?»), ставят предлог `mit` и меняют артикль в **Dativ** (дательный падеж — его всегда требуют предлоги `mit`, `zu`, `bei`, а также предлоги места на вопрос «где?»).\n\n## Как меняются артикли в Dativ\n• **Мужской (der) и средний (das) род → dem** — оба рода в Dativ дают один артикль `dem`\n• **Женский род (die) → der** — `die S-Bahn` превращается в `mit der S-Bahn`\n• **Множественное число (die) → den + окончание -n у слова** — `mit den Kindern` (с детьми)\n• **Пешком — исключение без mit** — всегда `zu Fuss` (говорить *mit Fuss* нельзя)",
+      "table": {
+        "caption": "Транспорт с предлогом mit (+ Dativ)",
+        "headers": [
+          "Род и форма",
+          "Вид транспорта"
+        ],
+        "rows": [
+          [
+            "**der → dem**",
+            "**mit dem Bus** (на автобусе)\n**mit dem Zug** (на поезде)"
+          ],
+          [
+            "**das → dem**",
+            "**mit dem Auto** (на машине)\n**mit dem Taxi** (на такси)\n**mit dem Flugzeug** (на самолёте)\n**mit dem Velo** (на велосипеде)\n**mit dem Tram** (на трамвае)\n**mit dem Postauto** (на почтовом автобусе)"
+          ],
+          [
+            "**die → der**",
+            "**mit der S-Bahn** (на городской электричке)"
+          ],
+          [
+            "**Исключение**",
+            "**zu Fuss gehen** (идти пешком)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Глаголы движения: fahren, fliegen, gehen",
+        "text": "• С наземным транспортом ставят **fahren** (`fährt, ist gefahren`): *Wir fahren mit dem Zug.* (Мы едем на поезде.)\n• С самолётом — **fliegen** (`ist geflogen`): *Sie fliegen mit dem Flugzeug.* (Они летят на самолёте.)\n• Пешком — **gehen** (`ist gegangen`): *Kann ich zu Fuss gehen?* (Могу я дойти пешком?)\nВсе три глагола в прошедшем времени (**Perfekt**) строятся с `sein`."
+      },
+      "swissNote": {
+        "title": "Транспорт в Швейцарии: das Tram, das Velo и das Postauto",
+        "text": "• **das Tram** (`-s`) среднего рода, поэтому с `mit` всегда **mit dem Tram**.\n• **das Velo** (`-s`) — велосипед: *mit dem Velo fahren*.\n• **das Postauto** (`-s`) — жёлтый почтовый автобус, который связывает города, деревни и горные перевалы."
+      },
+      "examples": [
+        {
+          "de": "Am Samstag sind wir mit dem Velo zum Museum gefahren.",
+          "ru": "В субботу мы ездили на велосипеде в музей."
+        },
+        {
+          "de": "Fahren Sie doch mit der S-Bahn. Gleich an der nächsten Station ist die Hauptpost.",
+          "ru": "Поезжайте на электричке S-Bahn. Прямо на следующей станции главпочтамт."
+        },
+        {
+          "de": "Lara fährt mit dem Tram zur Praxis.",
+          "ru": "Лара едет на трамвае в клинику."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-2b",
+      "variant": "rule",
+      "badge": "Направление · zum и zur",
+      "title": "Куда ехать: предлог zu, zum и zur",
+      "body": "Когда цель поездки — место в городе, остановка или конкретный человек (вопрос `Wohin?` — «куда?»), ставят предлог `zu`. Он всегда требует **Dativ** и перед существительными с артиклем почти всегда сливается с ним в одно слово.\n\n## Как работает предлог zu\n• **zu + dem = zum** (мужской и средний род `der / das`)\n  *zum Bahnhof* (на вокзал) · *zum Fussballplatz* (на футбольное поле) · *zum Museum* (в музей) · *zum Schwimmbad* (в бассейн)\n• **zu + der = zur** (женский род `die`)\n  *zur Post* (на почту) · *zur Tankstelle* (на заправку) · *zur Arbeit* (на работу) · *zur Station* (до станции)\n• **С именами людей артикль не нужен** — остаётся просто `zu`\n  *zu Walter* (к Вальтеру) · *zu Katja* (к Кате) · *zu Freunden* (к друзьям)",
+      "cards": [
+        {
+          "title": "К месту мужского или среднего рода",
+          "badge": "zum",
+          "subtitle": "der / das → zu + dem = zum",
+          "lines": [
+            "**zum Bahnhof / zum Spital**\nна вокзал / в больницу",
+            "**zum Fitnessstudio / zum Strassenverkehrsamt**\nв фитнес-зал / в дорожное ведомство",
+            "**zum Zahnarzt**\nк стоматологу"
+          ]
+        },
+        {
+          "title": "К месту женского рода",
+          "badge": "zur",
+          "subtitle": "die → zu + der = zur",
+          "lines": [
+            "**zur Tankstelle / zur Hauptpost**\nна заправку / на главпочтамт",
+            "**zur Schule / zur Universität / zur Arbeit**\nв школу / в университет / на работу",
+            "**zur Autogarage / zur Praxis**\nв автосервис / в клинику (врачебный кабинет)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Когда ставят zum / zur",
+        "text": "Предлог `zu` обозначает саму цель маршрута — добраться до здания, остановки, врача или на работу (`zum Bahnhof`, `zur Arbeit`, `zum Zahnarzt`). А если хочется подчеркнуть заход внутрь помещения (`ins Kino`, `in den Supermarkt`), используют `in + Akkusativ` — об этом подробнее в уроке 4."
+      },
+      "examples": [
+        {
+          "de": "Zuerst bringt Herr Roth Briefe zur Post. Dann fährt er zum Strassenverkehrsamt.",
+          "ru": "Сначала господин Рот относит письма на почту. Затем он едет в дорожное ведомство."
+        },
+        {
+          "de": "Ich fahre mit dem Auto zur Arbeit. Zum Fitnessstudio fahre ich mit dem Bus.",
+          "ru": "На работу я езжу на машине. В фитнес-клуб я езжу на автобусе."
+        },
+        {
+          "de": "Am Nachmittag gehen wir zu Katja.",
+          "ru": "После обеда мы идём к Кате."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-2c",
+      "variant": "rule",
+      "badge": "Маршрут · Общественный транспорт",
+      "title": "Как спросить и объяснить маршрут на транспорте",
+      "body": "В реальном разговоре на вокзале или остановке `mit + Dativ` и `zu + Dativ` работают в паре: вопрос строят через `Wie komme ich zum / zur …?` (Как мне добраться до …?), а в ответе называют транспорт и нужную остановку через `bis zum / bis zur` (до …).\n\n## Из чего состоит короткий диалог о транспорте\n• **Вопрос о маршруте** — `Entschuldigung, wie komme ich zum Schwimmbad / zur Autogarage?` (Извините, как мне добраться до бассейна / до автосервиса?)\n• **Уточнение про пеший путь** — `Kann ich zu Fuss gehen?` (Я могу дойти пешком?) → `Ja, es ist nicht weit.` (Да, это недалеко.) или `Nein, das ist viel zu weit.` (Нет, это слишком далеко.)\n• **Совет с линией и остановкой** — `Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».` (Поезжайте на автобусе 31 до остановки «Бассейн».)",
+      "cards": [
+        {
+          "title": "Вопрос пассажира",
+          "badge": "Wie komme ich …?",
+          "subtitle": "Для любого места в городе",
+          "lines": [
+            "**Entschuldigung, wie komme ich zum Schwimmbad?**\nИзвините, как мне добраться до бассейна?",
+            "**Kann ich zu Fuss gehen?**\nЯ могу дойти пешком?"
+          ]
+        },
+        {
+          "title": "Ответ с транспортом",
+          "badge": "mit … bis zum / zur",
+          "subtitle": "Номер линии + конечная остановка",
+          "lines": [
+            "**Zu Fuss? Nein, das ist viel zu weit.**\nПешком? Нет, это слишком далеко.",
+            "**Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».**\nПоезжайте на автобусе 31 до остановки «Бассейн».",
+            "**Fahren Sie doch mit der S-Bahn. Gleich an der nächsten Station ist die Hauptpost.**\nПоезжайте на электричке S-Bahn. Прямо на следующей станции главпочтамт."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Схема транспорта в Швейцарии (der Netzplan)",
+        "text": "На схемах городского транспорта (`der Netzplan`) линии обозначают типом и номером: например, в Рапперсвиле ходят электрички **S5, S7** и автобусы **991, 992**. До ведомства или сервиса в маршруте говорят **zum Strassenverkehrsamt** и **zur Autogarage**."
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, wie komme ich zum Schwimmbad? Kann ich zu Fuss gehen?",
+          "ru": "Извините, как мне добраться до бассейна? Я могу дойти пешком?"
+        },
+        {
+          "de": "Zu Fuss? Nein, das ist viel zu weit. Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
+          "ru": "Пешком? Нет, это слишком далеко. Поезжайте на автобусе 31 до остановки «Бассейн»."
+        },
+        {
+          "de": "Das Paar will zum Filmmuseum, aber zu Fuss ist das zu weit.",
+          "ru": "Пара хочет в музей кино, но пешком это слишком далеко."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-3a",
+      "variant": "rule",
+      "badge": "Где? · 9 предлогов с Dativ",
+      "title": "Девять предлогов места на вопрос Wo?",
+      "body": "Чтобы описать, где уже находится здание, машина или предмет (вопрос `Wo?` — «где?»), в немецком используют девять пространственных предлогов (*lokale Präpositionen mit Dativ*). На вопрос «где?» все девять требуют **Dativ** (`der / das → dem`, `die → der`, Plural `die → den`).\n\n## Два слияния, которые говорят всегда\n• **an + dem = am** — `am Kiosk` (у киоска), `am Lichtsignal` (у светофора), `am Kühlschrank` (на холодильнике)\n• **in + dem = im** — `im Büro` (в офисе), `im Park` (в парке), `im Bett` (в кровати)",
+      "table": {
+        "caption": "Девять предлогов места (+ Dativ)",
+        "headers": [
+          "Предлог",
+          "Значение и пример"
+        ],
+        "rows": [
+          [
+            "**in** (`im`)",
+            "внутри: *Ein Paar sitzt im Café.* (Пара сидит в кафе.)"
+          ],
+          [
+            "**an** (`am`)",
+            "у, рядом вплотную, на вертикали: *Eva wartet an der Bushaltestelle.* (Ева ждёт на остановке.)"
+          ],
+          [
+            "**auf**",
+            "сверху на горизонтали, на открытой площадке: *Zwei Lastwagen stehen auf dem Parkplatz.* (Два грузовика стоят на парковке.)"
+          ],
+          [
+            "**vor**",
+            "перед: *Vor der Brücke links.* (Перед мостом налево.)"
+          ],
+          [
+            "**hinter**",
+            "за, позади: *Hinter dem Haus ist ein Park.* (За домом парк.)"
+          ],
+          [
+            "**neben**",
+            "рядом с: *Der Parkplatz ist neben der Fussgängerzone.* (Парковка рядом с пешеходной зоной.)"
+          ],
+          [
+            "**über**",
+            "над (выше этажом или в воздухе): *Die Bibliothek ist über der Bäckerei.* (Библиотека над пекарней.)"
+          ],
+          [
+            "**unter**",
+            "под (ниже): *Der Zettel ist unter dem Tisch.* (Записка под столом.)"
+          ],
+          [
+            "**zwischen**",
+            "между: *Ein Baum steht zwischen der Post und der Bank.* (Дерево стоит между почтой и банком.)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Как не путать an и auf",
+        "text": "• **auf** — предмет лежит сверху на плоской поверхности или стоит на открытой дороге и площадке: *auf dem Tisch* (на столе), *auf der Strasse* (на улице), *auf dem Parkplatz* (на парковке), *auf der Autobahn* (на автобане).\n• **an** — контакт сбоку, на вертикальной поверхности или у точки остановки: *am Kühlschrank* (на дверце холодильника), *an der Bushaltestelle* (на остановке), *am Kiosk* (у киоска), *an der Tankstelle* (на заправке)."
+      },
+      "examples": [
+        {
+          "de": "Ein Mann kauft am Kiosk eine Zeitung.",
+          "ru": "Мужчина покупает в киоске газету."
+        },
+        {
+          "de": "Die Praxis ist über der Bäckerei und unter den Wohnungen.",
+          "ru": "Врачебный кабинет находится над пекарней и под квартирами."
+        },
+        {
+          "de": "Wo ist der Parkplatz? — Neben der Fussgängerzone.",
+          "ru": "Где парковка? — Рядом с пешеходной зоной."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-3b",
+      "variant": "rule",
+      "badge": "Где? · Dativ Plural и глаголы положения",
+      "title": "Множественное число в Dativ и глаголы stehen, liegen, sitzen",
+      "body": "Во множественном числе в **Dativ** (*Dativ Plural*) меняется не только артикль (`die → den`), но и само существительное: к нему почти всегда добавляют окончание `-n`. Это правило срабатывает после всех предлогов с `Dativ` (`mit`, `bei`, `in`, `hinter`, `unter`, `zwischen`).\n\n## Когда добавлять -n в Dativ Plural\n• **Окончание -n нужно** — если форма множественного числа заканчивается не на `-n` и не на `-s`: `die Häuser → hinter den Häusern` (за домами), `die Bücher → unter den Büchern` (под книгами), `die Kinder → mit den Kindern` (с детьми)\n• **Окончание -n не добавляют** — если `-n` уже есть в слове (`die Flaschen → zwischen den Flaschen`, `die Wohnungen → unter den Wohnungen`) или если множественное число на `-s` (`die Autos → neben den Autos`)",
+      "table": {
+        "caption": "Как меняется множественное число в Dativ",
+        "headers": [
+          "Plural (Nominativ)",
+          "Dativ Plural",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "die Häuser",
+            "**den Häusern**",
+            "*Ein Baum steht hinter den Häusern.* (Дерево стоит за домами.)"
+          ],
+          [
+            "die Bücher",
+            "**den Büchern**",
+            "*Der Zettel liegt unter den Büchern.* (Записка лежит под книгами.)"
+          ],
+          [
+            "die Kinder",
+            "**den Kindern**",
+            "*Sie fährt mit den Kindern.* (Она едет с детьми.)"
+          ],
+          [
+            "die Wohnungen",
+            "**den Wohnungen**",
+            "*Die Praxis ist unter den Wohnungen.* (Кабинет под квартирами.)"
+          ],
+          [
+            "die Autos",
+            "**den Autos**",
+            "*Er parkiert neben den Autos.* (Он паркуется рядом с машинами.)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Глаголы положения stehen, liegen, sitzen",
+        "text": "Все три глагола описывают состояние на месте (вопрос `Wo?`) и требуют после себя предлог + **Dativ**:\n• **stehen** (стоять): *Zwei Lastwagen stehen auf dem Parkplatz.* (Два грузовика стоят на парковке.)\n• **liegen** (лежать): *Thomas liegt im Bett.* (Томас лежит в кровати.)\n• **sitzen** (сидеть): *Ein Paar sitzt im Café.* (Пара сидит в кафе.)"
+      },
+      "swissNote": {
+        "title": "Perfekt у глагола sitzen и глагол schauen",
+        "text": "• В Швейцарии прошедшее время **Perfekt** от `sitzen` обычно строят с `sein`: **Ich bin im Café gesessen.** (Я сидел в кафе.)\n• «Смотреть» в повседневной речи естественно передаёт глагол **schauen** (`hat geschaut`): *Wir haben einen Film geschaut.* (Мы посмотрели фильм.)"
+      },
+      "examples": [
+        {
+          "de": "Ein Baum steht hinter den Häusern.",
+          "ru": "Дерево стоит за домами."
+        },
+        {
+          "de": "Der Einkaufszettel liegt unter den Büchern.",
+          "ru": "Список покупок лежит под книгами."
+        },
+        {
+          "de": "Der Einkaufszettel liegt zwischen den Flaschen.",
+          "ru": "Список покупок лежит между бутылками."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-3c",
+      "variant": "rule",
+      "badge": "Город · Ориентиры и сервисы рядом",
+      "title": "Указатели «вон там» и поиск сервисов в районе",
+      "body": "Когда нужное место находится в двух шагах, немцы не диктуют длинный маршрут, а показывают рукой и добавляют короткий ориентир со словом `da` (там) и усилителем `gleich` (прямо).\n\n## Как спросить, где найти сервис\n• **Где здесь есть …?** — `Wo gibt es hier einen Kiosk / eine Bäckerei?` (Где здесь есть киоск / пекарня?)\n• **Где мне найти …?** — `Wo finde ich einen Copy Shop?` (Где мне найти копицентр?)\n• **Где здесь можно …?** — `Wo kann ich hier kopieren / eine Zeitung kaufen?` (Где здесь можно сделать копии / купить газету?)",
+      "cards": [
+        {
+          "title": "Быстрые указатели «вон там»",
+          "badge": "da …",
+          "subtitle": "Живые ответы на вопрос Wo finde ich …?",
+          "lines": [
+            "**gleich da vorne**\nпрямо там впереди",
+            "**gleich da drüben**\nпрямо там напротив (через дорогу)",
+            "**da hinten**\nтам позади (дальше по улице)",
+            "**da an der Ecke**\nтам на углу",
+            "**gleich hier in der Nähe / gar nicht weit weg**\nпрямо здесь поблизости / совсем недалеко"
+          ]
+        },
+        {
+          "title": "Короткий диалог о сервисе",
+          "badge": "Диалог",
+          "subtitle": "Когда нужен копицентр или киоск",
+          "lines": [
+            "**Wo kann ich hier kopieren?**\nГде здесь можно сделать копии?",
+            "**Da gehen Sie in den Copy Shop. Er ist gleich da vorne, an der Ecke.**\nТогда идите в копицентр. Он прямо там впереди, на углу."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Падеж после Wo gibt es …? и Wo finde ich …?",
+        "text": "Оба вопроса требуют **Akkusativ** («найти / иметь что?»), поэтому мужской род `ein` меняется на `einen`: *Wo finde ich **einen** Copy Shop?* · *Wo gibt es hier **einen** Kiosk?* У женского (`eine Bäckerei`) и среднего (`ein Hotel`) рода артикль не меняется."
+      },
+      "examples": [
+        {
+          "de": "Der Copy Shop ist gleich da vorne, neben der Buchhandlung an der Ecke.",
+          "ru": "Копицентр прямо там впереди, рядом с книжным магазином на углу."
+        },
+        {
+          "de": "Wo gibt es hier einen Kiosk? — Gleich da drüben, neben der Post.",
+          "ru": "Где здесь есть киоск? — Прямо там напротив, рядом с почтой."
+        },
+        {
+          "de": "Ist die Adlerstrasse da hinten? — Nein, sie ist gleich da vorne.",
+          "ru": "Адлерштрассе там позади? — Нет, она прямо там впереди."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-4a",
+      "variant": "rule",
+      "badge": "Wo? и Wohin? · Люди, здания и дом",
+      "title": "Где (Wo?) и куда (Wohin?): люди, здания и дом",
+      "body": "Выбор предлога и падежа зависит от вопроса: мы описываем точку на месте (`Wo?` — где?) или движение к цели (`Wohin?` — куда?). Для людей, зданий и дома действуют три чёткие пары.\n\n## Три главные пары\n• **Люди и врачи** — где: `bei + Dativ` (`bei + dem = beim`), куда: `zu + Dativ` (`zum / zur`); перед именем артикль не ставят (`bei Walter` / `zu Walter`)\n• **Здания и закрытые места** — где внутри: `in + Dativ` (`in + dem = im`, `in der`), куда внутрь: `in + Akkusativ` (`in + das = ins`, `der → den`, `in die`)\n• **Дом** — устойчивая пара с фиксированными предлогами: `zu Hause` (дома — где?) и `nach Hause` (домой — куда?)",
+      "table": {
+        "caption": "Сравнение Wo? (где) и Wohin? (куда)",
+        "headers": [
+          "Категория",
+          "Где? (Wo?)",
+          "Куда? (Wohin?)"
+        ],
+        "rows": [
+          [
+            "Человек / врач",
+            "**beim** Arzt\n**bei der** Freundin\n**bei** Walter",
+            "**zum** Zahnarzt\n**zur** Freundin\n**zu** Walter"
+          ],
+          [
+            "Здание / место",
+            "**im** Kindergarten\n**im** Kino\n**in der** Apotheke",
+            "**in den** Kindergarten\n**ins** Kino\n**in die** Apotheke"
+          ],
+          [
+            "Дом",
+            "**zu Hause**\n*дома*",
+            "**nach Hause**\n*домой*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Почему у in меняется падеж, а у bei и zu — нет",
+        "text": "Предлоги `bei` и `zu` всегда требуют только **Dativ** — сам предлог уже показывает «где» (`beim Arzt`) или «куда» (`zum Arzt`). А предлог `in` работает в обе стороны, поэтому смысл различает падеж: **Dativ** = уже внутри (`im Kino`), **Akkusativ** = идём внутрь (`ins Kino`, `in den Supermarkt`)."
+      },
+      "examples": [
+        {
+          "de": "Ist der Chef nicht da? — Nein, tut mir leid. Er ist beim Zahnarzt.",
+          "ru": "Шефа нет на месте? — Нет, к сожалению. Он у стоматолога."
+        },
+        {
+          "de": "Am Donnerstag geht Paulo ins Kino, am Freitag geht er in den Supermarkt.",
+          "ru": "В четверг Пауло идёт в кино, а в пятницу — в супермаркет."
+        },
+        {
+          "de": "Heute Abend sind wir zu Hause. Ich bin müde, ich gehe nach Hause.",
+          "ru": "Сегодня вечером мы дома. Я устал, я иду домой."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-4b",
+      "variant": "rule",
+      "badge": "Wo? и Wohin? · Города и страны",
+      "title": "Города и страны: когда nach, а когда in",
+      "body": "Большинство городов и стран в немецком употребляются без артикля — для них работает простая пара `in` (где?) и `nach` (куда?). Но у части стран есть обязательный артикль (`die Schweiz`, `die Türkei`, `der Jemen`, `die USA`), и с ними `nach` не используют.\n\n## Как выбрать предлог для географии\n• **Города и страны без артикля** — где: `in` (`in Italien`, `in Rom`, `in Wien`), куда: `nach` (`nach Italien`, `nach München`, `nach Luzern`)\n• **Страны с артиклем** — всегда предлог `in`: где с **Dativ** (`in der Schweiz`, `im Jemen`, `in den USA`), куда с **Akkusativ** (`in die Schweiz`, `in den Jemen`, `in die USA`)",
+      "table": {
+        "caption": "География на вопросы Wo? и Wohin?",
+        "headers": [
+          "Страна / город",
+          "Где? (Wo?)",
+          "Куда? (Wohin?)"
+        ],
+        "rows": [
+          [
+            "Без артикля",
+            "**in** Italien\n**in** Rom / Wien",
+            "**nach** Italien\n**nach** München / Luzern"
+          ],
+          [
+            "Женский род (`die`)",
+            "**in der** Schweiz\n**in der** Türkei",
+            "**in die** Schweiz\n**in die** Türkei"
+          ],
+          [
+            "Мужской род (`der`)",
+            "**im** Jemen",
+            "**in den** Jemen"
+          ],
+          [
+            "Множ. число (`die`)",
+            "**in den** USA",
+            "**in die** USA"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Главная ловушка со Швейцарией",
+        "text": "Слово `die Schweiz` всегда идёт с женским артиклем `die`, поэтому фраза *nach Schweiz* — грубая ошибка. Правильно: жить и работать **in der Schweiz** (`Wo?`, `Dativ`), ехать **in die Schweiz** (`Wohin?`, `Akkusativ`)."
+      },
+      "swissNote": {
+        "title": "die Westschweiz — тоже всегда с артиклем",
+        "text": "Франкоязычную часть Швейцарии (Романдию) называют **die Westschweiz**. Она ведёт себя точно так же, как *die Schweiz*:\n• Где? — *Sie wohnen **in der** Westschweiz.* (Они живут в Западной Швейцарии.)\n• Куда? — *Am Wochenende fährt sie **in die** Westschweiz.* (На выходных она едет в Западную Швейцарию.)"
+      },
+      "examples": [
+        {
+          "de": "Am Montag fährt Paulo nach Deutschland, nach München.",
+          "ru": "В понедельник Пауло едет в Германию, в Мюнхен."
+        },
+        {
+          "de": "Im Herbst reisen wir in die USA. Lars arbeitet in der Schweiz.",
+          "ru": "Осенью мы едем в США. Ларс работает в Швейцарии."
+        },
+        {
+          "de": "Wohin reist du im Sommer? — In die Türkei, nach Izmir.",
+          "ru": "Куда ты едешь летом? — В Турцию, в Измир."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-4c",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Детский сад",
+      "title": "Поиск детского сада рядом с домом (Kinderbetreuung)",
+      "body": "При переезде или выходе на работу в Швейцарии родители ищут присмотр за детьми (`die Kinderbetreuung`) через сайты общин и каталоги садов. В фильтрах поиска всегда повторяются одни и те же поля.\n\n## Слова из анкеты поиска\n• **Место и дистанция** — `Postleitzahl und Ort` (индекс и город), `Entfernung zum Suchort` (расстояние до адреса, например `ca. 890 Meter`)\n• **Возраст и места** — `Betreuungsalter` (возраст приёма, например `1 Jahr bis 5 Jahre`), `freie Plätze` (свободные места)\n• **График** — `Betreuungszeiten` (часы присмотра): `halbtags` (полдня), `ganztags` (весь день), `auch am Wochenende` (также по выходным)",
+      "cards": [
+        {
+          "title": "Поля фильтра на сайте поиска",
+          "badge": "Kinderbetreuung",
+          "subtitle": "Что отмечают родители в заявке",
+          "lines": [
+            "**die Kindertagesstätte (Kita) / die Krippe**\nдетский сад полного дня / ясли для малышей",
+            "**die Entfernung zum Suchort** (`max. 1000 Meter`)\nрасстояние от нужного адреса",
+            "**Betreuungsalter / freie Plätze**\nвозраст приёма / свободные места",
+            "**Termin vereinbaren**\nдоговориться о встрече (визите в сад)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Четыре типа присмотра за детьми в Швейцарии",
+        "text": "На сайтах швейцарских общин (например, в Хаме кантона Цуг) различают четыре формата:\n• **Tagesmutter** — няня на дому.\n• **Krippe / Kita** — ясли для детей примерно с 3 месяцев до школы.\n• **Kindergarten** — обязательный детский сад перед школой.\n• **Hort** — продлёнка для школьников."
+      },
+      "examples": [
+        {
+          "de": "Ich suche eine Kinderbetreuung für meine Tochter. Der Weg darf maximal 1000 Meter sein.",
+          "ru": "Я ищу присмотр за ребёнком для моей дочери. Путь должен быть максимум 1000 метров."
+        },
+        {
+          "de": "Die Kindertagesstätte ist 890 Meter entfernt, neben dem Schwimmbad.",
+          "ru": "Детский сад находится в 890 метрах, рядом с бассейном."
+        },
+        {
+          "de": "Ich arbeite von acht bis zwölf Uhr und brauche die Betreuung halbtags.",
+          "ru": "Я работаю с восьми до двенадцати и мне нужен присмотр на полдня."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-4d",
+      "variant": "tip",
+      "badge": "Фонетика · Звук z [ц]",
+      "title": "Произношение буквы z и отличие от s",
+      "body": "В немецкой фонетике (**Phonetik**) буква `z` — частая ловушка для русскоязычных. Она никогда не читается как звонкое «з»: немецкое `z` в любой позиции слова — это чёткое, резкое **«ц»** `[ts]`.\n\n## Как отличить z от s на слух\n• **Буква z всегда звучит как «ц»** — `Zug` [цук] (поезд / город Цуг), `zwischen` [цвишен] (между), `Zahnarzt` [цанартст] (стоматолог), `zum / zur` [цум / цур], `zuerst` [цуэрст] (сначала), `Zeitung` [цайтунг] (газета), `Fussgängerzone` [фусгенгерцоне]\n• **Буква s перед гласной** — звучит мягко, без взрывного «т» в начале: `suchen` (искать), `Supermarkt` (супермаркет), `Samstag` (суббота), `Sofa` (диван)",
+      "cards": [
+        {
+          "title": "Цепочки для тренировки звука z [ц]",
+          "badge": "Phonetik",
+          "subtitle": "Проговаривай вслух от короткого слова к полной фразе",
+          "lines": [
+            "**Zug** – mit dem **Zug** – mit dem **Zug** nach **Zug** – Wir fahren mit dem **Zug** nach **Zug**.\nМы едем на поезде в Цуг.",
+            "**zwischen** – **zwischen** der Post und der Metzgerei – **Zwischen** der Post und der Metzgerei gibt es einen Kiosk.\nМежду почтой и мясной лавкой есть киоск.",
+            "**Zahnarzt** – **zum Zahnarzt** – mit dem Bus **zum Zahnarzt** – Isa fährt mit dem Bus **zum Zahnarzt**.\nИза едет на автобусе к стоматологу."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Как поймать правильный звук в слове Zug",
+        "text": "В фразе *Wir fahren mit dem Zug nach Zug* оба слова `Zug` звучат одинаково — с твёрдым «ц» в начале. Если рука тянется сказать «з», упри кончик языка в верхние зубы и произнеси слитное `т+с`."
+      },
+      "examples": [
+        {
+          "de": "Wir fahren mit dem Zug nach Zug.",
+          "ru": "Мы едем на поезде в Цуг."
+        },
+        {
+          "de": "Zwischen der Post und der Metzgerei gibt es einen Kiosk.",
+          "ru": "Между почтой и мясной лавкой есть киоск."
+        },
+        {
+          "de": "Isa fährt mit dem Bus zum Zahnarzt.",
+          "ru": "Иза едет на автобусе к стоматологу."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-5a",
+      "variant": "rule",
+      "badge": "Вокзал · Глаголы поездки",
+      "title": "Пять главных глаголов на вокзале",
+      "body": "Все пять базовых глаголов для поезда и автобуса — глаголы с отделяемыми приставками (**trennbare Verben**). В настоящем времени (**Präsens**) приставка уходит в самый конец предложения, а в прошедшем времени (**Perfekt**) все пять строятся с `sein`, потому что обозначают перемещение.\n\n## Как меняется порядок слов\n• **Обычное предложение (Präsens)** — основа глагола на 2-м месте, приставка в самом конце: *Der Zug **fährt** auf Gleis 5 **ab**.* (Поезд отправляется с 5-го пути.)\n• **С модальным глаголом (müssen, können, sollen)** — модальный глагол стоит на 2-м месте, а вокзальный глагол уходит в конец целиком, без отделения приставки: *Muss ich **umsteigen**?* (Мне нужно пересаживаться?)",
+      "table": {
+        "caption": "Пять глаголов поездки и связанные существительные",
+        "headers": [
+          "Глагол и формы",
+          "Значение и пример"
+        ],
+        "rows": [
+          [
+            "**abfahren**\n*fährt ab, ist abgefahren*\n**die Abfahrt** (`-en`)",
+            "отправляться / отправление:\n*Der Zug fährt auf Gleis 33 ab.*"
+          ],
+          [
+            "**ankommen**\n*kommt an, ist angekommen*\n**die Ankunft** (`¨-e`)",
+            "прибывать / прибытие:\n*Der Zug kommt 10 Minuten später an.*"
+          ],
+          [
+            "**einsteigen**\n*ist eingestiegen*",
+            "садиться в транспорт:\n*Die Fahrgäste sollen einsteigen.*"
+          ],
+          [
+            "**aussteigen**\n*ist ausgestiegen*",
+            "выходить из транспорта:\n*Die Fahrgäste sollen aussteigen.*"
+          ],
+          [
+            "**umsteigen**\n*ist umgestiegen*",
+            "пересаживаться:\n*Die Fahrgäste können in einen Zug nach Zürich umsteigen.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Логика приставок ein-, aus-, um-",
+        "text": "Корень `-steigen` (подниматься по ступенькам) легко запомнить по приставкам: `ein-` — внутрь вагона (`einsteigen`), `aus-` — наружу из вагона (`aussteigen`), `um-` — смена транспорта (`umsteigen`)."
+      },
+      "examples": [
+        {
+          "de": "Der InterCity 782 fährt heute auf Gleis 33 ab.",
+          "ru": "Поезд InterCity 782 отправляется сегодня с 33-го пути."
+        },
+        {
+          "de": "Wann kommt der Zug in Arth-Goldau an?",
+          "ru": "Когда поезд прибывает в Арт-Гольдау?"
+        },
+        {
+          "de": "Muss ich umsteigen? — Ja, in Arth-Goldau.",
+          "ru": "Мне нужно пересаживаться? — Да, в Арт-Гольдау."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-5b",
+      "variant": "rule",
+      "badge": "Вокзал · Расписание и объявления",
+      "title": "Табло, расписание (Fahrplan) и объявления на перроне",
+      "body": "На табло вокзала и в приложении SBB расписание (`der Fahrplan`) показывает сокращённые метки времени, пути и пересадок. При задержках или смене пути важно уловить ключевые слова в объявлении по громкой связи (`die Durchsage`).\n\n## Как читать расписание\n• **ab / an** — время отправления (`ab 14:16`) и прибытия (`an 15:17`)\n• **Gleis и Dauer** — номер пути (`Gleis 5`) и общее время в пути (`Dauer: 1:17`)\n• **direkt и Anschluss** — прямой поезд без пересадок (`direkt`) или стыковочный рейс (`Sie haben Anschluss nach Sargans.` — У Вас пересадка на поезд до Зарганса.)",
+      "table": {
+        "caption": "Слова на табло и в объявлениях",
+        "headers": [
+          "Слово",
+          "Перевод и пример"
+        ],
+        "rows": [
+          [
+            "**das Gleis** (`-e`)",
+            "путь: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.*"
+          ],
+          [
+            "**die Verspätung** (`-en`)",
+            "опоздание: *Der Zug hat circa 10 Minuten Verspätung.*"
+          ],
+          [
+            "**die Durchsage** (`-n`)",
+            "объявление по громкой связи: *Bitte achten Sie auf die Durchsagen.*"
+          ],
+          [
+            "**der Anschluss** (`¨-e`)",
+            "стыковка, пересадка: *Sie haben Anschluss nach Sargans.*"
+          ],
+          [
+            "**direkt**",
+            "прямой (без пересадок): *Der Zug fährt aber nicht direkt.*"
+          ],
+          [
+            "**der Fahrplan** (`¨-e`)",
+            "расписание: *Schauen Sie den Fahrplan an.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Предлог для номера пути — всегда auf",
+        "text": "Номер пути называют с предлогом **auf** и без артикля перед цифрой: *Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.* (С какого пути отправляется поезд? — С 5-го пути.) Если путь заменили на другой, добавляют артикль: *auf einem anderen Gleis*."
+      },
+      "swissNote": {
+        "title": "das Perron, das Gleis и поезда SBB",
+        "text": "В Швейцарии железнодорожную платформу называют **das Perron** (`-s`): *Gleich am Perron gegenüber* (прямо на платформе напротив). Путь поезда — **das Gleis** (`-e`). В расписаниях SBB поезда делятся на **S** (S-Bahn), **RE** (RegioExpress) и **IC** (InterCity)."
+      },
+      "examples": [
+        {
+          "de": "Der Zug nach Arth-Goldau hat leider circa 10 Minuten Verspätung.",
+          "ru": "Поезд до Арт-Гольдау, к сожалению, опаздывает примерно на 10 минут."
+        },
+        {
+          "de": "Bitte achten Sie auf die Durchsagen. Vielleicht fährt der Zug auf einem anderen Gleis ab.",
+          "ru": "Пожалуйста, слушайте объявления. Возможно, поезд отправится с другого пути."
+        },
+        {
+          "de": "In Arth-Goldau haben Sie um 10.50 Uhr Anschluss nach Bellinzona.",
+          "ru": "В Арт-Гольдау у Вас в 10:50 пересадка на поезд до Беллинцоны."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-5c",
+      "variant": "swiss",
+      "badge": "В Швейцарии · Касса и проездные",
+      "title": "Покупка билета am Schalter и проездные SBB",
+      "body": "Купить билет на поезд можно в автомате (`am Billettautomaten`) или в кассе (`am Schalter`). В кассе удобно сразу уточнить время отправления, путь и пересадку — разговор идёт по простой схеме.\n\n## Шаги диалога у кассы\n• **Запрос справки** — `Ich brauche eine Auskunft: Wann fährt der nächste Zug nach …?` (Мне нужна справка: когда идёт следующий поезд до …?)\n• **Путь и пересадка** — `Auf welchem Gleis fährt der Zug ab?` (С какого пути отправляется поезд?) · `Muss ich umsteigen?` (Мне нужно пересаживаться?)\n• **Покупка билета** — кассир спросит `Einfach oder retour?` (В один конец или туда и обратно?), а пассажир отвечает `Bitte ein Billett einfach.` или `Retour, bitte.`",
+      "cards": [
+        {
+          "title": "Диалог у кассы (Am Schalter)",
+          "badge": "SBB",
+          "subtitle": "Типовые реплики пассажира и сотрудника",
+          "lines": [
+            "**Wann fährt der nächste Zug nach Bad Ragaz?** — Um 9 Uhr 07.\nКогда идёт следующий поезд до Бад-Рагаца? — В 9:07.",
+            "**Muss ich umsteigen?** — Ja, in Sargans. Gleich am Perron gegenüber.\nМне нужно пересаживаться? — Да, в Заргансе. Прямо на платформе напротив.",
+            "**Einfach oder retour?** — Bitte ein Billett einfach.\nВ один конец или туда и обратно? — Пожалуйста, один билет в один конец.",
+            "**30.50 Fr., bitte. Und hier Ihr Billett.**\n30.50 франков, пожалуйста. И вот Ваш билет."
+          ]
+        },
+        {
+          "title": "Билеты и абонементы в Швейцарии",
+          "badge": "Тарифы",
+          "subtitle": "Что выбрать для разовых и ежедневных поездок",
+          "lines": [
+            "**das Halbtax**\nскидочная карта SBB: даёт 50 % скидки на поезда, автобусы и трамваи",
+            "**die Tageskarte**\nсуточный билет: 24 часа поездок по стране, включая трамвай и автобус",
+            "**das Monatsabo** (`Monatsabonnement`)\nмесячный проездной",
+            "**das Jahresabo** (`Jahresabonnement`)\nгодовой проездной (обходится дешевле оплаты за 12 отдельных месяцев)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Контроль билетов (Fahrausweiskontrolle)",
+        "text": "При проверке в поезде контролёр часто говорит **der Fahrausweis** (`-e`) — это официальный синоним слова `das Billett` (проездной документ). Если ездишь на транспорте почти каждый день, `Monatsabo` или `Jahresabo` заметно выгоднее разовых билетов."
+      },
+      "swissNote": {
+        "title": "Ключевые швейцарские слова для билетов",
+        "text": "• **das Billett** (`-e`) / **der Billettautomat** (`-en`) — билет / билетный автомат.\n• **retour** — туда и обратно: *Einfach oder retour?*\n• Цены пишут через точку и `Fr.` или `CHF`: *30.50 Fr.*, *CHF 34.00*."
+      },
+      "examples": [
+        {
+          "de": "Ich brauche eine Auskunft: Wann fährt der nächste Zug nach Bellinzona?",
+          "ru": "Мне нужна справка: когда отправляется следующий поезд до Беллинцоны?"
+        },
+        {
+          "de": "Kann ich das Billett bei Ihnen oder am Billettautomaten kaufen?",
+          "ru": "Я могу купить билет у Вас или в билетном автомате?"
+        },
+        {
+          "de": "Mit der Tageskarte kann man 24 Stunden durch die Schweiz fahren und auch Tram und Bus benutzen.",
+          "ru": "По суточному билету можно 24 часа ездить по Швейцарии, а также пользоваться трамваем и автобусом."
+        }
+      ]
+    },
+    {
+      "id": "ins-11-6a",
+      "variant": "tip",
+      "badge": "Итог · Главные ловушки",
+      "title": "Пять ошибок, которые легко обойти",
+      "body": "Пять частых ошибок в темах урока — сверься с таблицей перед финальной проверкой.",
+      "table": {
+        "caption": "Частые ошибки и правильные формы",
+        "headers": [
+          "Как не надо",
+          "Как правильно"
+        ],
+        "rows": [
+          [
+            "*mit Fuss / mit der Tram*",
+            "**zu Fuss** / **mit dem Tram** *(`das Tram` → `dem`)*"
+          ],
+          [
+            "*nach Schweiz / in die Schweiz arbeiten*",
+            "**in die Schweiz** fahren *(куда?)* / **in der Schweiz** arbeiten *(где?)*"
+          ],
+          [
+            "*nach Hause sein / zu Hause fahren*",
+            "**zu Hause** sein *(где?)* / **nach Hause** fahren *(куда?)*"
+          ],
+          [
+            "*hinter den Häuser / zwischen den Bücher*",
+            "hinter den **Häusern** / zwischen den **Büchern** *(Dativ Plural `-n`)*"
+          ],
+          [
+            "*Ich gehe **beim** Arzt*",
+            "Ich gehe **zum** Arzt *(куда к человеку → `zu`, где у человека → `bei`)*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Швейцарская памятка",
+        "text": "• **Средний род (das → dem)**: `mit dem Tram`, `mit dem Velo`, `mit dem Postauto`, `am Lichtsignal`, `am Perron`, `das Billett`, `das Spital`.\n• **Женский род и глаголы**: `die Autogarage`, `die Glace`, `die Westschweiz`, `parkieren`, `schauen`.\n• **На вокзале**: `einfach oder retour?`, `das Halbtax`, `die Tageskarte`, `das Monatsabo / Jahresabo`."
+      },
+      "examples": [
+        {
+          "de": "Linda fährt mit dem Bus zur Arbeit. Sie arbeitet bei einem Arzt.",
+          "ru": "Линда ездит на работу на автобусе. Она работает у врача."
+        },
+        {
+          "de": "Am Abend fährt sie nach Hause. Zu Hause wartet ihr Hund Max.",
+          "ru": "Вечером она едет домой. Дома её ждёт собака Макс."
+        },
+        {
+          "de": "Am Wochenende fährt sie mit dem Zug in die Westschweiz.",
+          "ru": "На выходных она едет на поезде в Западную Швейцарию."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 главных фраз урока",
+    "intro": "Опорные выражения для города, транспорта и вокзала.",
+    "items": [
+      {
+        "de": "Entschuldigung, ich suche den Bahnhof. Ist er in der Nähe?",
+        "ru": "Извините, я ищу вокзал. Он поблизости?"
+      },
+      {
+        "de": "Gehen Sie zuerst geradeaus und dann die zweite Strasse rechts.",
+        "ru": "Идите сначала прямо, а потом на вторую улицу направо."
+      },
+      {
+        "de": "Tut mir leid, ich bin nicht von hier.",
+        "ru": "Извините, я не местный."
+      },
+      {
+        "de": "Wie komme ich zum Schwimmbad? — Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
+        "ru": "Как мне добраться до бассейна? — Поезжайте на автобусе 31 до остановки «Бассейн»."
+      },
+      {
+        "de": "Kann ich zu Fuss gehen? — Nein, das ist viel zu weit. Nehmen Sie das Tram.",
+        "ru": "Я могу дойти пешком? — Нет, это слишком далеко. Садитесь на трамвай."
+      },
+      {
+        "de": "Die Praxis ist zwischen dem Hotel Ritz und der Post, über der Bäckerei.",
+        "ru": "Врачебный кабинет между отелем «Ритц» и почтой, над пекарней."
+      },
+      {
+        "de": "Wo finde ich einen Copy Shop? — Gleich da vorne, an der Ecke.",
+        "ru": "Где мне найти копицентр? — Прямо там впереди, на углу."
+      },
+      {
+        "de": "Am Montag fährt er nach München, am Mittwoch muss er zum Zahnarzt.",
+        "ru": "В понедельник он едет в Мюнхен, а в среду ему нужно к стоматологу."
+      },
+      {
+        "de": "Heute Abend bin ich zu Hause. Später gehe ich ins Kino.",
+        "ru": "Сегодня вечером я дома. Позже я пойду в кино."
+      },
+      {
+        "de": "Wann fährt der nächste Zug nach Bellinzona? — Um 10.31 Uhr auf Gleis 5. Einfach oder retour?",
+        "ru": "Когда идёт следующий поезд до Беллинцоны? — В 10:31 с 5-го пути. В один конец или туда и обратно?"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Урок 1",
+      "title": "Дорога и ориентиры в городе",
+      "subtitle": "Как спросить дорогу, повороты, 1-я / 2-я / 3-я улица и места на плане города",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s1-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s1-03"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Урок 2",
+      "title": "Транспорт с mit и цель с zu",
+      "subtitle": "Dativ после mit и zu, сокращения zum / zur, zu Fuss и маршруты на транспорте",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s2-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Урок 3",
+      "title": "Предлоги места на вопрос Wo?",
+      "subtitle": "Девять предлогов с Dativ, Dativ Plural, глаголы положения и указатели da vorne / drüben",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s3-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Урок 4",
+      "title": "Wo? против Wohin?, детский сад и звук z",
+      "subtitle": "Люди (bei / zu), места (im / ins), страны (in / nach), дом, Kinderbetreuung и фонетика z",
+      "minutes": 8,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s4-04"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-4c"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-4d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s4-03"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Урок 5",
+      "title": "Вокзал, расписание и билеты SBB",
+      "subtitle": "Глаголы поездки, табло и объявления на перроне, касса и швейцарские проездные",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-11-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Итог",
+      "title": "Пять главных ловушек темы",
+      "subtitle": "Проверка ключевых правил, предлогов и швейцарских форм",
+      "minutes": 5,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-11-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l11-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l11-s1-01",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Ориентация",
+      "type": "choice",
+      "promptRu": "Как по-немецки сказать «на светофоре налево» в Швейцарии?",
+      "contextDe": "Gehen Sie zuerst geradeaus und dann ___.",
+      "options": [
+        "am Lichtsignal links",
+        "im Lichtsignal rechts",
+        "zu Lichtsignal geradeaus",
+        "am Stadtplan links"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии светофор — `das Lichtsignal`. «На светофоре» — `an + dem = am`: **am Lichtsignal links**."
+    },
+    {
+      "id": "l11-s1-02",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Диалог на улице",
+      "type": "dialogue",
+      "situationRu": "Прохожий спрашивает дорогу к супермаркету, но ты сам приезжий и не знаешь этот район",
+      "speakerName": "Прохожий",
+      "speakerLineDe": "Entschuldigung, ist hier ein Supermarkt in der Nähe?",
+      "speakerLineRu": "Извините, здесь есть супермаркет поблизости?",
+      "options": [
+        "Tut mir leid, ich bin auch nicht von hier.",
+        "Gehen Sie nach Hause, das ist weit.",
+        "Ich suche den Bahnhof und die Post.",
+        "Fahren Sie mit dem Flugzeug geradeaus."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Вежливый способ сказать, что ты не местный: **Tut mir leid, ich bin auch nicht von hier.**"
+    },
+    {
+      "id": "l11-s1-03",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Места в городе",
+      "type": "match",
+      "promptRu": "Соедини место в городе с тем, что там делают:",
+      "pairs": [
+        {
+          "left": "die Metzgerei",
+          "right": "Fleisch kaufen (купить мясо)"
+        },
+        {
+          "left": "die Bibliothek",
+          "right": "Bücher ausleihen (взять книги)"
+        },
+        {
+          "left": "der Copy Shop",
+          "right": "kopieren (сделать копии)"
+        },
+        {
+          "left": "die Autogarage",
+          "right": "das Auto reparieren lassen (отдать машину в сервис)"
+        }
+      ],
+      "explanationRu": "`die Metzgerei` — мясная лавка, `die Bibliothek` — библиотека (берут книги на время), `der Copy Shop` — копицентр, `die Autogarage` — швейцарское название автосервиса."
+    },
+    {
+      "id": "l11-s1-04",
+      "stepId": "step-1",
+      "topic": "Урок 1 · Объяснить дорогу",
+      "type": "builder",
+      "promptRu": "Собери инструкцию на «Вы» для водителя:",
+      "translationRu": "Поверните на вторую улицу налево.",
+      "correctTokens": [
+        "Fahren",
+        "Sie",
+        "die",
+        "zweite",
+        "Strasse",
+        "links"
+      ],
+      "distractors": [
+        "zwei",
+        "fährt"
+      ],
+      "explanationRu": "В вежливом `Imperativ` глагол `Fahren` стоит на 1-м месте, затем `Sie`, а порядковое «вторая улица» — **die zweite Strasse** (через `ss`)."
+    },
+    {
+      "id": "l11-s2-01",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Транспорт в Швейцарии",
+      "type": "choice",
+      "promptRu": "Какой артикль нужен после «mit» со словом «Tram» в Швейцарии?",
+      "contextDe": "Lara fährt ___ zur Praxis.",
+      "options": [
+        "mit der Tram",
+        "mit dem Tram",
+        "mit das Tram",
+        "mit den Tram"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В Швейцарии трамвай среднего рода (`das Tram`). После `mit` нужен `Dativ`: `das → dem`, значит **mit dem Tram**."
+    },
+    {
+      "id": "l11-s2-02",
+      "stepId": "step-2",
+      "topic": "Урок 2 · mit + Dativ и пешком",
+      "type": "cloze",
+      "promptRu": "Вставь нужные предлоги и артикли для транспорта и ходьбы пешком:",
+      "parts": [
+        "Wir fahren ",
+        " ",
+        " Velo zum See. Oder gehen wir ",
+        " Fuss? Mit ",
+        " S-Bahn geht es am schnellsten."
+      ],
+      "bank": [
+        "mit",
+        "dem",
+        "zu",
+        "der",
+        "das",
+        "den"
+      ],
+      "answers": [
+        "mit",
+        "dem",
+        "zu",
+        "der"
+      ],
+      "translationRu": "Мы едем на велосипеде к озеру. Или пойдём пешком? На электричке S-Bahn быстрее всего.",
+      "explanationRu": "`das Velo → mit dem Velo`, пешком всегда без `mit` — **zu Fuss**, `die S-Bahn → mit der S-Bahn`."
+    },
+    {
+      "id": "l11-s2-03",
+      "stepId": "step-2",
+      "topic": "Урок 2 · zum или zur",
+      "type": "cloze",
+      "promptRu": "Выбери «zum» или «zur» для маршрута господина Рота:",
+      "parts": [
+        "Zuerst bringt Herr Roth Briefe ",
+        " Post. Dann fährt er ",
+        " Strassenverkehrsamt. Am Schluss geht er ",
+        " Bahnhof."
+      ],
+      "bank": [
+        "zur",
+        "zum",
+        "zum",
+        "zur",
+        "beim"
+      ],
+      "answers": [
+        "zur",
+        "zum",
+        "zum"
+      ],
+      "translationRu": "Сначала господин Рот относит письма на почту. Затем он едет в дорожное ведомство. В конце идёт на вокзал.",
+      "explanationRu": "`die Post → zur Post`, `das Strassenverkehrsamt → zum Strassenverkehrsamt`, `der Bahnhof → zum Bahnhof`."
+    },
+    {
+      "id": "l11-s2-04",
+      "stepId": "step-2",
+      "topic": "Урок 2 · Как добраться",
+      "type": "dialogue",
+      "situationRu": "У тебя на вокзале спрашивают, можно ли дойти пешком до бассейна, но это далеко — нужен автобус 31",
+      "speakerName": "Пассажирка",
+      "speakerLineDe": "Entschuldigung, wie komme ich zum Schwimmbad? Kann ich zu Fuss gehen?",
+      "speakerLineRu": "Извините, как мне добраться до бассейна? Я могу дойти пешком?",
+      "options": [
+        "Zu Fuss? Nein, das ist viel zu weit. Fahren Sie mit dem Bus 31 bis zur Station «Schwimmbad».",
+        "Ja, fahren Sie mit der Bus 31 zum Station «Schwimmbad».",
+        "Nein, gehen Sie mit Fuss bis zum Station.",
+        "Fahren Sie mit das Bus 31 bei der Station."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Верные формы в `Dativ`: `mit dem Bus` (`der Bus`) и `bis zur Station` (`die Station`)."
+    },
+    {
+      "id": "l11-s3-01",
+      "stepId": "step-3",
+      "topic": "Урок 3 · 9 предлогов места",
+      "type": "match",
+      "promptRu": "Соедини немецкий предлог места с его точным значением:",
+      "pairs": [
+        {
+          "left": "über der Bäckerei",
+          "right": "над пекарней"
+        },
+        {
+          "left": "hinter dem Haus",
+          "right": "за домом"
+        },
+        {
+          "left": "neben der Post",
+          "right": "рядом с почтой"
+        },
+        {
+          "left": "zwischen der Post und der Bank",
+          "right": "между почтой и банком"
+        }
+      ],
+      "explanationRu": "Все эти предлоги на вопрос `Wo?` требуют `Dativ`: `über` (над), `hinter` (за), `neben` (рядом), `zwischen` (между)."
+    },
+    {
+      "id": "l11-s3-02",
+      "stepId": "step-3",
+      "topic": "Урок 3 · an или auf",
+      "type": "choice",
+      "promptRu": "Выбери правильный предлог и артикль для автобусной остановки:",
+      "contextDe": "Die Kinder warten ___ Bushaltestelle.",
+      "options": [
+        "auf der",
+        "an der",
+        "im",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "С остановкой ставят предлог `an` («у, на остановке»). `die Bushaltestelle` — женского рода, в `Dativ` это **an der Bushaltestelle**."
+    },
+    {
+      "id": "l11-s3-03",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Dativ Plural",
+      "type": "cloze",
+      "promptRu": "Заполни пропуски в Dativ Plural (вспомни про окончание -n):",
+      "parts": [
+        "Ein Baum steht hinter ",
+        " ",
+        ". Der Zettel liegt unter ",
+        " ",
+        "."
+      ],
+      "bank": [
+        "den",
+        "Häusern",
+        "den",
+        "Büchern",
+        "Häuser",
+        "Bücher"
+      ],
+      "answers": [
+        "den",
+        "Häusern",
+        "den",
+        "Büchern"
+      ],
+      "translationRu": "Дерево стоит за домами. Записка лежит под книгами.",
+      "explanationRu": "В `Dativ Plural` артикль `die` меняется на `den`, а к существительным без `-n` добавляется `-n`: **den Häusern**, **den Büchern**."
+    },
+    {
+      "id": "l11-s3-04",
+      "stepId": "step-3",
+      "topic": "Урок 3 · Вон там на углу",
+      "type": "builder",
+      "promptRu": "Собери короткий ответ о том, где находится копицентр:",
+      "translationRu": "Копицентр прямо там впереди, на углу.",
+      "correctTokens": [
+        "Der",
+        "Copy",
+        "Shop",
+        "ist",
+        "gleich",
+        "da",
+        "vorne",
+        "an",
+        "der",
+        "Ecke"
+      ],
+      "distractors": [
+        "hinten",
+        "im"
+      ],
+      "explanationRu": "Устойчивые ориентиры: **gleich da vorne** (прямо там впереди) и **an der Ecke** (на углу, `die Ecke` в `Dativ`)."
+    },
+    {
+      "id": "l11-s4-01",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Wo? против Wohin?",
+      "type": "choice",
+      "promptRu": "Пауло едет в Швейцарию на выходные. Какой вариант правильный?",
+      "contextDe": "Am Wochenende fährt Paulo ___.",
+      "options": [
+        "nach Schweiz",
+        "in der Schweiz",
+        "in die Schweiz",
+        "zur Schweiz"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "У страны `die Schweiz` есть артикль, поэтому `nach` не подходит. На вопрос `Wohin?` (куда?) ставят `in + Akkusativ`: **in die Schweiz**."
+    },
+    {
+      "id": "l11-s4-02",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Пары Wo? и Wohin?",
+      "type": "match",
+      "promptRu": "Соедини выражение с тем, на какой вопрос оно отвечает (где или куда):",
+      "pairs": [
+        {
+          "left": "beim Zahnarzt",
+          "right": "где? (у стоматолога)"
+        },
+        {
+          "left": "zum Zahnarzt",
+          "right": "куда? (к стоматологу)"
+        },
+        {
+          "left": "zu Hause",
+          "right": "где? (дома)"
+        },
+        {
+          "left": "nach Hause",
+          "right": "куда? (домой)"
+        }
+      ],
+      "explanationRu": "Для людей: `bei` = где (`beim Arzt`), `zu` = куда (`zum Arzt`). Для дома: `zu Hause` = дома, `nach Hause` = домой."
+    },
+    {
+      "id": "l11-s4-03",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Фонетика z",
+      "type": "choice",
+      "promptRu": "Как произносится буква «z» в словах Zug, zwischen и Zahnarzt?",
+      "options": [
+        "Всегда чётко как «ц» [ts]",
+        "Как мягкое русское «з»",
+        "Как «ш» перед согласными",
+        "В начале слова как «з», в середине как «ц»"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В немецком буква `z` в любой позиции читается строго как **«ц»** `[ts]`: `Zug` [цук], `zwischen` [цвишен], `Zahnarzt` [цанартст]."
+    },
+    {
+      "id": "l11-s4-04",
+      "stepId": "step-4",
+      "topic": "Урок 4 · Расписание на неделю",
+      "type": "cloze",
+      "promptRu": "Вставь нужные предлоги для планов Пауло на неделю:",
+      "parts": [
+        "Am Montag fährt er ",
+        " München. Am Donnerstag geht er ",
+        " Kino. Am Freitag geht er ",
+        " den Supermarkt."
+      ],
+      "bank": [
+        "nach",
+        "ins",
+        "in",
+        "im",
+        "zu"
+      ],
+      "answers": [
+        "nach",
+        "ins",
+        "in"
+      ],
+      "translationRu": "В понедельник он едет в Мюнхен. В четверг идёт в кино. В пятницу идёт в супермаркет.",
+      "explanationRu": "В город без артикля — **nach München**; внутрь здания (`Wohin?`, `Akkusativ`) — **ins Kino** (`in + das`) и **in den Supermarkt** (`der → den`)."
+    },
+    {
+      "id": "l11-s5-01",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Глаголы на вокзале",
+      "type": "match",
+      "promptRu": "Соедини глагол поездки с его значением:",
+      "pairs": [
+        {
+          "left": "einsteigen",
+          "right": "садиться в поезд или автобус"
+        },
+        {
+          "left": "aussteigen",
+          "right": "выходить из транспорта"
+        },
+        {
+          "left": "umsteigen",
+          "right": "пересаживаться на другой поезд"
+        },
+        {
+          "left": "abfahren",
+          "right": "отправляться (о поезде, автобусе)"
+        }
+      ],
+      "explanationRu": "Все четыре глагола — отделяемые (`trennbare Verben`) и в `Perfekt` идут с `sein`: `ist eingestiegen / ausgestiegen / umgestiegen / abgefahren`."
+    },
+    {
+      "id": "l11-s5-02",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Объявление на перроне",
+      "type": "cloze",
+      "promptRu": "Дополни сообщение сотрудника на вокзале:",
+      "parts": [
+        "Der Zug nach Bellinzona fährt auf ",
+        " 5 ",
+        ". Leider hat er circa 10 Minuten ",
+        ". In Arth-Goldau haben Sie ",
+        "."
+      ],
+      "bank": [
+        "Gleis",
+        "ab",
+        "Verspätung",
+        "Anschluss",
+        "an",
+        "Schalter"
+      ],
+      "answers": [
+        "Gleis",
+        "ab",
+        "Verspätung",
+        "Anschluss"
+      ],
+      "translationRu": "Поезд до Беллинцоны отправляется с 5-го пути. К сожалению, у него около 10 минут опоздания. В Арт-Гольдау у Вас пересадка.",
+      "explanationRu": "`fährt … ab` (отправляется, отделяемая приставка в конце), `auf Gleis 5`, `Verspätung` (опоздание), `Anschluss` (стыковка / пересадка)."
+    },
+    {
+      "id": "l11-s5-03",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Покупка билета SBB",
+      "type": "dialogue",
+      "situationRu": "Ты покупаешь в кассе SBB билет туда и обратно до Бад-Рагаца",
+      "speakerName": "Сотрудница кассы",
+      "speakerLineDe": "Gern. Ein Billett nach Bad Ragaz. Einfach oder retour?",
+      "speakerLineRu": "Пожалуйста. Билет до Бад-Рагаца. В один конец или туда и обратно?",
+      "options": [
+        "Retour, bitte. Und auf welchem Gleis fährt der Zug ab?",
+        "Einfach, bitte. Ich möchte hin und zurück fahren.",
+        "Auf Gleis 5, bitte. Ich bin nicht von hier.",
+        "Ich nehme ein Halbtax nach Hause."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии «туда и обратно» — **retour** (`einfach` — только в одну сторону). Номер пути спрашивают через `Auf welchem Gleis fährt der Zug ab?`"
+    },
+    {
+      "id": "l11-s5-04",
+      "stepId": "step-5",
+      "topic": "Урок 5 · Вопрос у кассы",
+      "type": "builder",
+      "promptRu": "Собери вежливый вопрос о следующем поезде в Бад-Рагац:",
+      "translationRu": "Когда отправляется следующий поезд в Бад-Рагац?",
+      "correctTokens": [
+        "Wann",
+        "fährt",
+        "der",
+        "nächste",
+        "Zug",
+        "nach",
+        "Bad",
+        "Ragaz"
+      ],
+      "distractors": [
+        "fahren",
+        "zu"
+      ],
+      "explanationRu": "С городом без артикля ставят **nach** (`nach Bad Ragaz`), а для `der nächste Zug` (единственное число) глагол — **fährt** на 2-м месте."
+    },
+    {
+      "id": "l11-s6-01",
+      "stepId": "step-6",
+      "topic": "Итог · День Линды",
+      "type": "cloze",
+      "promptRu": "Заполни предлоги и артикли в рассказе о дне Линды:",
+      "parts": [
+        "Linda fährt mit ",
+        " Bus ",
+        " Arbeit. Am Abend fährt sie ",
+        " Hause und geht später mit Anna ",
+        " Kino."
+      ],
+      "bank": [
+        "dem",
+        "zur",
+        "nach",
+        "ins",
+        "zu",
+        "im"
+      ],
+      "answers": [
+        "dem",
+        "zur",
+        "nach",
+        "ins"
+      ],
+      "translationRu": "Линда ездит на автобусе на работу. Вечером она едет домой, а позже идёт с Анной в кино.",
+      "explanationRu": "`mit dem Bus` (`Dativ`), `zur Arbeit` (`zu + der`), `nach Hause` (домой — куда), `ins Kino` (`in + das`, внутрь — куда)."
+    },
+    {
+      "id": "l11-s6-02",
+      "stepId": "step-6",
+      "topic": "Итог · Предлоги и транспорт",
+      "type": "choice",
+      "promptRu": "Выбери фразу без ошибок в предлогах и транспорте:",
+      "options": [
+        "Ich fahre mit dem Tram zum Bahnhof und am Abend fahre ich nach Hause.",
+        "Ich fahre mit der Tram zum Bahnhof und am Abend fahre ich zu Hause.",
+        "Ich fahre mit dem Tram beim Bahnhof und am Abend fahre ich nach Hause.",
+        "Ich fahre mit Fuss zum Bahnhof und am Abend fahre ich nach Hause."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии `das Tram` среднего рода (`mit dem Tram`), направление к вокзалу — `zum Bahnhof`, а «домой» (куда?) — всегда `nach Hause`."
+    },
+    {
+      "id": "l11-s6-03",
+      "stepId": "step-6",
+      "topic": "Итог · Как доехать до больницы",
+      "type": "dialogue",
+      "situationRu": "Прохожий спрашивает дорогу в больницу (das Spital), туда лучше доехать на автобусе до площади Барбараплац",
+      "speakerName": "Прохожий",
+      "speakerLineDe": "Entschuldigung, wie komme ich zum Spital?",
+      "speakerLineRu": "Извините, как мне добраться до больницы?",
+      "options": [
+        "Fahren Sie mit dem Bus bis zum Barbaraplatz.",
+        "Das ist zu Hause, neben dem Bett.",
+        "Da gehen Sie in die Bibliothek und leihen Bücher aus.",
+        "Fahren Sie mit der Bus nach Barbaraplatz."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Правильный и естественный ответ: **Fahren Sie mit dem Bus bis zum Barbaraplatz.** (`der Bus → mit dem Bus`, `der Platz → bis zum Barbaraplatz`)."
+    },
+    {
+      "id": "l11-s6-04",
+      "stepId": "step-6",
+      "topic": "Итог · Где находится кабинет",
+      "type": "builder",
+      "promptRu": "Собери фразу о расположении врачебного кабинета:",
+      "translationRu": "Кабинет находится между отелем и почтой.",
+      "correctTokens": [
+        "Die",
+        "Praxis",
+        "ist",
+        "zwischen",
+        "dem",
+        "Hotel",
+        "und",
+        "der",
+        "Post"
+      ],
+      "distractors": [
+        "das",
+        "die"
+      ],
+      "altAccepted": [
+        [
+          "Die",
+          "Praxis",
+          "ist",
+          "zwischen",
+          "der",
+          "Post",
+          "und",
+          "dem",
+          "Hotel"
+        ]
+      ],
+      "explanationRu": "Предлог `zwischen` на вопрос `Wo?` требует `Dativ` для обоих слов: `das Hotel → dem Hotel`, `die Post → der Post`."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-11-a",
+      "badge": "Раздел A",
+      "title": "Ориентация и дорога",
+      "subtitle": "Как спросить дорогу, повороты, 1–3-я улица и места города",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-11-b",
+      "badge": "Раздел B",
+      "title": "Транспорт с mit и цель с zu",
+      "subtitle": "Dativ после mit, zum / zur, zu Fuss и транспорт Швейцарии",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-11-c",
+      "badge": "Раздел C",
+      "title": "Предлоги места на вопрос Wo?",
+      "subtitle": "9 предлогов с Dativ, am / im, Dativ Plural и da vorne / drüben",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-11-d",
+      "badge": "Раздел D",
+      "title": "Wo? против Wohin? и звук z",
+      "subtitle": "bei / zu, im / ins, страны, zu / nach Hause, фонетика z и Kita",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-11-e",
+      "badge": "Раздел E и Итог",
+      "title": "Вокзал, расписание и итог",
+      "subtitle": "Посадка, пересадка, билеты SBB, Halbtax и смешанный тест",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l11-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Глагол suchen",
+      "type": "choice",
+      "promptRu": "Выбери правильный артикль после глагола «suchen» (искать):",
+      "contextDe": "Entschuldigung, ich suche ___ Bahnhof.",
+      "options": [
+        "der",
+        "den",
+        "dem",
+        "das"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Глагол `suchen` требует `Akkusativ`. Мужской род `der Bahnhof` меняется на **den Bahnhof**."
+    },
+    {
+      "id": "l11-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Порядок улиц",
+      "type": "choice",
+      "promptRu": "Как сказать «третья улица направо»?",
+      "contextDe": "Fahren Sie die ___ Strasse rechts.",
+      "options": [
+        "drei",
+        "dreite",
+        "dritte",
+        "dritten"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Порядковые для маршрута: `die erste` (первая), `die zweite` (вторая), **die dritte** (третья) — особая основа без «еи»."
+    },
+    {
+      "id": "l11-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Описание пути",
+      "type": "cloze",
+      "promptRu": "Заполни объяснение дороги к кинотеатру и вокзалу:",
+      "parts": [
+        "Entschuldigung, wo ist hier das Kino? — Fahren Sie immer ",
+        ". Und der Bahnhof? — Gehen Sie zuerst ",
+        " und nach 300 Metern ",
+        "."
+      ],
+      "bank": [
+        "geradeaus",
+        "rechts",
+        "links",
+        "wohin",
+        "retour"
+      ],
+      "answers": [
+        "geradeaus",
+        "rechts",
+        "links"
+      ],
+      "translationRu": "Извините, где здесь кино? — Езжайте всё время прямо. А вокзал? — Идите сначала направо, а через 300 метров налево.",
+      "explanationRu": "`immer geradeaus` — всё время прямо; затем два направления поворота `rechts` и `links`."
+    },
+    {
+      "id": "l11-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Слова на карте",
+      "type": "match",
+      "promptRu": "Соедини немецкое название объекта на плане города с переводом:",
+      "pairs": [
+        {
+          "left": "der Stadtplan",
+          "right": "план города, карта"
+        },
+        {
+          "left": "die Brücke",
+          "right": "мост"
+        },
+        {
+          "left": "die Tankstelle",
+          "right": "автозаправка"
+        },
+        {
+          "left": "die Autobahn",
+          "right": "автобан, скоростная трасса"
+        }
+      ],
+      "explanationRu": "Все четыре слова встречаются на картах и дорожных указателях: `der Stadtplan`, `die Brücke`, `die Tankstelle`, `die Autobahn`."
+    },
+    {
+      "id": "l11-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Диалог с картой",
+      "type": "dialogue",
+      "situationRu": "Турист ищет почту; она прямо, а потом вторая улица направо",
+      "speakerName": "Турист",
+      "speakerLineDe": "Entschuldigung, wo ist hier die Post?",
+      "speakerLineRu": "Извините, где здесь почта?",
+      "options": [
+        "Gehen Sie zuerst geradeaus und dann die zweite Strasse rechts.",
+        "Fahren Sie mit der Post geradeaus.",
+        "Die Post hat 10 Minuten Verspätung.",
+        "Ich möchte ein Billett nach Post."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Чёткая инструкция на «Вы»: **Gehen Sie zuerst geradeaus und dann die zweite Strasse rechts.**"
+    },
+    {
+      "id": "l11-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Швейцарские слова",
+      "type": "choice",
+      "promptRu": "Что означает швейцарское слово «die Autogarage»?",
+      "options": [
+        "Автомастерская, автосервис",
+        "Подземная парковка у вокзала",
+        "Автозаправка самообслуживания",
+        "Остановка почтового автобуса"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии **die Autogarage** — это автомастерская / автосервис (куда Лара и Лили везут машину Вальтера)."
+    },
+    {
+      "id": "l11-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Сборка вопроса",
+      "type": "builder",
+      "promptRu": "Собери вежливый вопрос об отеле поблизости:",
+      "translationRu": "Извините, здесь есть отель поблизости?",
+      "correctTokens": [
+        "Entschuldigung",
+        "ist",
+        "hier",
+        "ein",
+        "Hotel",
+        "in",
+        "der",
+        "Nähe"
+      ],
+      "distractors": [
+        "sind",
+        "eine"
+      ],
+      "explanationRu": "В вопросе без вопросительного слова глагол `ist` стоит на 1-м месте (после вводного `Entschuldigung`), `das Hotel → ein Hotel`, «поблизости» — **in der Nähe**."
+    },
+    {
+      "id": "l11-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Идиома",
+      "type": "choice",
+      "promptRu": "Что значит выражение «Alles im grünen Bereich»?",
+      "options": [
+        "Nichts funktioniert.",
+        "Alles ist okay.",
+        "Das Lichtsignal ist rot.",
+        "Der Park ist sehr gross."
+      ],
+      "correctIndex": 1,
+      "explanationRu": "**Alles im grünen Bereich** — живой оборот со значением «Всё в порядке / Всё окей» (`Alles ist okay`)."
+    },
+    {
+      "id": "l11-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Артикли мест",
+      "type": "cloze",
+      "promptRu": "Вставь правильные артикли для мест на городском плане:",
+      "parts": [
+        "Auf dem Stadtplan sehe ich ",
+        " Museum, ",
+        " Metzgerei, ",
+        " Hotel und ",
+        " Bahnhof."
+      ],
+      "bank": [
+        "das",
+        "die",
+        "das",
+        "den",
+        "der",
+        "dem"
+      ],
+      "answers": [
+        "das",
+        "die",
+        "das",
+        "den"
+      ],
+      "translationRu": "На плане города я вижу музей, мясную лавку, отель и вокзал.",
+      "explanationRu": "После `sehen` нужен `Akkusativ`: `das Museum`, `die Metzgerei`, `das Hotel`, а `der Bahnhof` меняется на **den Bahnhof**."
+    },
+    {
+      "id": "l11-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-11-a",
+      "topic": "A · Путь на «ты»",
+      "type": "builder",
+      "promptRu": "Собери фразу на «ты», объясняя другу дорогу:",
+      "translationRu": "Через 100 метров ты на месте.",
+      "correctTokens": [
+        "Dann",
+        "bist",
+        "du",
+        "nach",
+        "100",
+        "Metern",
+        "da"
+      ],
+      "distractors": [
+        "sind",
+        "Meter"
+      ],
+      "explanationRu": "На 1-м месте `Dann`, на 2-м глагол `bist`, затем `du`. После `nach` стоит `Dativ Plural`: **nach 100 Metern**."
+    },
+    {
+      "id": "l11-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · mit + Dativ",
+      "type": "choice",
+      "promptRu": "Какой вариант правильный для поездки на жёлтом швейцарском автобусе?",
+      "contextDe": "Im Sommer fahren wir ___ in die Berge.",
+      "options": [
+        "mit der Postauto",
+        "mit dem Postauto",
+        "mit das Postauto",
+        "zu Postauto"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`das Postauto` среднего рода, в `Dativ` после `mit` получается **mit dem Postauto**."
+    },
+    {
+      "id": "l11-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · Пешком",
+      "type": "choice",
+      "promptRu": "Выбери верный способ сказать «Я иду в школу пешком»:",
+      "options": [
+        "Ich gehe mit Fuss zur Schule.",
+        "Ich gehe mit dem Fuss zur Schule.",
+        "Ich gehe zu Fuss zur Schule.",
+        "Ich fahre zum Fuss in die Schule."
+      ],
+      "correctIndex": 2,
+      "explanationRu": "«Пешком» — устойчивое выражение **zu Fuss** (всегда без `mit` и через `ss`)."
+    },
+    {
+      "id": "l11-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · Транспорт и глагол",
+      "type": "match",
+      "promptRu": "Соедини средство передвижения с правильной формой и переводом:",
+      "pairs": [
+        {
+          "left": "mit dem Flugzeug fliegen",
+          "right": "лететь на самолёте"
+        },
+        {
+          "left": "mit der S-Bahn fahren",
+          "right": "ехать на электричке"
+        },
+        {
+          "left": "mit dem Velo fahren",
+          "right": "ехать на велосипеде"
+        },
+        {
+          "left": "mit dem Taxi fahren",
+          "right": "ехать на такси"
+        }
+      ],
+      "explanationRu": "Самолёт (`das Flugzeug`) идёт с глаголом `fliegen`, `die S-Bahn → mit der S-Bahn`, `das Velo / das Taxi → mit dem`."
+    },
+    {
+      "id": "l11-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · zum или zur",
+      "type": "cloze",
+      "promptRu": "Вставь «zum» или «zur» для разных целей в городе:",
+      "parts": [
+        "Lara soll ",
+        " Tankstelle fahren. Der Mann will ",
+        " Fussballplatz. Danach fahren wir ",
+        " Hauptpost und ",
+        " Filmmuseum."
+      ],
+      "bank": [
+        "zur",
+        "zum",
+        "zur",
+        "zum",
+        "beim"
+      ],
+      "answers": [
+        "zur",
+        "zum",
+        "zur",
+        "zum"
+      ],
+      "translationRu": "Лара должна поехать на заправку. Мужчина хочет на футбольное поле. Затем мы едем на главпочтамт и в музей кино.",
+      "explanationRu": "`die Tankstelle / die Hauptpost → zur`; `der Fussballplatz / das Filmmuseum → zum`."
+    },
+    {
+      "id": "l11-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · Поездка на вело и автобусе",
+      "type": "cloze",
+      "promptRu": "Заполни диалог формами mit dem / mit der / zum / zur:",
+      "parts": [
+        "Entschuldigen Sie, wie komme ich ",
+        " Autogarage «Autofix»? — Fahren Sie immer geradeaus. Mit ",
+        " Auto sind Sie in zwei Minuten dort. Oder fahren Sie mit ",
+        " S-Bahn."
+      ],
+      "bank": [
+        "zur",
+        "dem",
+        "der",
+        "zum",
+        "das"
+      ],
+      "answers": [
+        "zur",
+        "dem",
+        "der"
+      ],
+      "translationRu": "Извините, как мне добраться до автосервиса «Автофикс»? — Езжайте всё время прямо. На машине Вы там через две минуты. Или поезжайте на S-Bahn.",
+      "explanationRu": "`die Autogarage → zur`, `das Auto → mit dem Auto`, `die S-Bahn → mit der S-Bahn`."
+    },
+    {
+      "id": "l11-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · Диалог о маршруте",
+      "type": "dialogue",
+      "situationRu": "Коллега удивляется, почему вы ездили в музей на велосипеде, а не на автобусе",
+      "speakerName": "Коллега",
+      "speakerLineDe": "Ihr seid mit dem Velo zum Museum gefahren? Warum seid ihr nicht mit dem Bus gefahren?",
+      "speakerLineRu": "Вы ездили в музей на велосипеде? Почему вы не поехали на автобусе?",
+      "options": [
+        "Ach, das Wetter war so schön!",
+        "Nein, der Bus ist auf dem Tisch.",
+        "Weil ich mit dem Flugzeug gegangen bin.",
+        "Tut mir leid, das Museum ist ein Postauto."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Естественная живая реакция: **Ach, das Wetter war so schön!** (Да погода была такая прекрасная!)"
+    },
+    {
+      "id": "l11-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · Сборка с mit и zum",
+      "type": "builder",
+      "promptRu": "Собери предложение о поездке госпожи Зингер:",
+      "translationRu": "Госпожа Зингер едет на велосипеде на вокзал.",
+      "correctTokens": [
+        "Frau",
+        "Singer",
+        "fährt",
+        "mit",
+        "dem",
+        "Velo",
+        "zum",
+        "Bahnhof"
+      ],
+      "distractors": [
+        "zur",
+        "der"
+      ],
+      "explanationRu": "`das Velo → mit dem Velo`, `der Bahnhof → zum Bahnhof` (`zu + dem`)."
+    },
+    {
+      "id": "l11-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · mit + Dativ Plural",
+      "type": "choice",
+      "promptRu": "Как сказать «с детьми» в Dativ Plural?",
+      "contextDe": "Am Sonntag fahren wir ___ zum See.",
+      "options": [
+        "mit die Kinder",
+        "mit den Kinder",
+        "mit den Kindern",
+        "mit dem Kindern"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "В `Dativ Plural` артикль `die → den`, а к слову `Kinder` добавляется `-n`: **mit den Kindern**."
+    },
+    {
+      "id": "l11-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · К людям без артикля",
+      "type": "choice",
+      "promptRu": "Какой вариант правильный для поездки в гости к Кате?",
+      "contextDe": "Am Nachmittag fahre ich ___ Katja.",
+      "options": [
+        "zum",
+        "zur",
+        "zu",
+        "bei"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Перед личными именами артикль не ставят, поэтому на вопрос `Wohin?` просто **zu Katja**."
+    },
+    {
+      "id": "l11-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-11-b",
+      "topic": "B · До остановки",
+      "type": "builder",
+      "promptRu": "Собери совет доехать на трамвае до университета:",
+      "translationRu": "Поезжайте на трамвае до университета.",
+      "correctTokens": [
+        "Fahren",
+        "Sie",
+        "mit",
+        "dem",
+        "Tram",
+        "bis",
+        "zur",
+        "Universität"
+      ],
+      "distractors": [
+        "der",
+        "zum"
+      ],
+      "explanationRu": "В Швейцарии `das Tram → mit dem Tram`, а `die Universität → bis zur Universität`."
+    },
+    {
+      "id": "l11-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · vor + Dativ",
+      "type": "choice",
+      "promptRu": "Лара спрашивает, где поворот на автобан. Выбери правильную форму:",
+      "contextDe": "Wo geht es zur Autobahn? — ___ Brücke links.",
+      "options": [
+        "Vor die",
+        "Vor der",
+        "Vor dem",
+        "Vor den"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "На вопрос `Wo?` после `vor` нужен `Dativ`. `die Brücke` женского рода → **Vor der Brücke links.**"
+    },
+    {
+      "id": "l11-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · am и im",
+      "type": "cloze",
+      "promptRu": "Вставь слитные формы «am» или «im»:",
+      "parts": [
+        "Ein Mann kauft ",
+        " Kiosk eine Zeitung. Ein Paar sitzt ",
+        " Café. Thomas liegt ",
+        " Bett. Der Zettel hängt ",
+        " Kühlschrank."
+      ],
+      "bank": [
+        "am",
+        "im",
+        "im",
+        "am",
+        "auf"
+      ],
+      "answers": [
+        "am",
+        "im",
+        "im",
+        "am"
+      ],
+      "translationRu": "Мужчина покупает в киоске газету. Пара сидит в кафе. Томас лежит в кровати. Записка висит на холодильнике.",
+      "explanationRu": "`am Kiosk` и `am Kühlschrank` (`an + dem`, у точки / на вертикали); `im Café` и `im Bett` (`in + dem`, внутри)."
+    },
+    {
+      "id": "l11-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Где машина?",
+      "type": "match",
+      "promptRu": "Соедини положение машины с правильной немецкой фразой:",
+      "pairs": [
+        {
+          "left": "на парковке",
+          "right": "auf dem Parkplatz"
+        },
+        {
+          "left": "на заправке",
+          "right": "an der Tankstelle"
+        },
+        {
+          "left": "перед вокзалом",
+          "right": "vor dem Bahnhof"
+        },
+        {
+          "left": "под отелем (в паркинге)",
+          "right": "unter dem Hotel"
+        }
+      ],
+      "explanationRu": "Открытая площадка — `auf dem Parkplatz`, точка остановки — `an der Tankstelle`, перед зданием — `vor dem Bahnhof`, под — `unter dem Hotel`."
+    },
+    {
+      "id": "l11-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Дом на Idastrasse",
+      "type": "cloze",
+      "promptRu": "Заполни описание дома на улице Idastrasse 40:",
+      "parts": [
+        "",
+        " der Buchhandlung ist eine Bäckerei. ",
+        " der Bäckerei ist die Praxis von Dr. Zahnstein. ",
+        " dem Haus ist ein Park. ",
+        " Park gibt es ein Café."
+      ],
+      "bank": [
+        "Neben",
+        "Über",
+        "Hinter",
+        "Im",
+        "Am",
+        "Unter"
+      ],
+      "answers": [
+        "Neben",
+        "Über",
+        "Hinter",
+        "Im"
+      ],
+      "translationRu": "Рядом с книжным находится пекарня. Над пекарней — кабинет доктора Цанштайна. За домом парк. В парке есть кафе.",
+      "explanationRu": "Рядом — `Neben der Buchhandlung`, этажом выше — `Über der Bäckerei`, позади — `Hinter dem Haus`, внутри парка — `Im Park`."
+    },
+    {
+      "id": "l11-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · auf der Autobahn",
+      "type": "choice",
+      "promptRu": "Какой предлог ставят со словами «Strasse» и «Autobahn» на вопрос «Где?»?",
+      "contextDe": "Ich fahre gern ___ Autobahn. Das geht schnell.",
+      "options": [
+        "in der",
+        "auf der",
+        "an der",
+        "bei der"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "С дорогой и трассой ставят `auf + Dativ`: **auf der Autobahn**, **auf der Strasse**."
+    },
+    {
+      "id": "l11-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Dativ Plural с -n",
+      "type": "choice",
+      "promptRu": "Список покупок лежит между бутылками (`die Flaschen`). Какая форма верна?",
+      "contextDe": "Der Einkaufszettel ist zwischen ___.",
+      "options": [
+        "die Flaschen",
+        "den Flaschen",
+        "der Flaschen",
+        "dem Flaschen"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "В `Dativ Plural` артикль меняется на `den`. У `Flaschen` уже есть `-n` на конце, поэтому просто **zwischen den Flaschen**."
+    },
+    {
+      "id": "l11-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Указатели da …",
+      "type": "match",
+      "promptRu": "Соедини быстрый ориентир на улице с переводом:",
+      "pairs": [
+        {
+          "left": "da vorne",
+          "right": "там впереди"
+        },
+        {
+          "left": "da drüben",
+          "right": "там напротив / на той стороне"
+        },
+        {
+          "left": "da hinten",
+          "right": "там позади"
+        },
+        {
+          "left": "gar nicht weit weg",
+          "right": "совсем недалеко"
+        }
+      ],
+      "explanationRu": "Четыре разговорных ориентира для короткого ответа на улице: `da vorne`, `da drüben`, `da hinten`, `gar nicht weit weg`."
+    },
+    {
+      "id": "l11-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Сборка про парковку",
+      "type": "builder",
+      "promptRu": "Собери ответ о том, где находится парковка:",
+      "translationRu": "Парковка рядом с пешеходной зоной.",
+      "correctTokens": [
+        "Der",
+        "Parkplatz",
+        "ist",
+        "neben",
+        "der",
+        "Fussgängerzone"
+      ],
+      "distractors": [
+        "die",
+        "dem"
+      ],
+      "explanationRu": "`die Fussgängerzone` женского рода, после `neben` (вопрос `Wo?`) ставим `Dativ`: **neben der Fussgängerzone**."
+    },
+    {
+      "id": "l11-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Диалог про киоск",
+      "type": "dialogue",
+      "situationRu": "Новый житель района спрашивает, где здесь купить газету",
+      "speakerName": "Сосед",
+      "speakerLineDe": "Wo kann ich hier eine Zeitung kaufen? Gibt es hier einen Kiosk?",
+      "speakerLineRu": "Где я могу купить здесь газету? Есть ли тут киоск?",
+      "options": [
+        "Ja, gleich da drüben an der Ecke, neben der Post.",
+        "Nein, der Kiosk fährt um 10 Uhr ab.",
+        "Da müssen Sie nach Kiosk fahren.",
+        "Der Kiosk ist unter die Post."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Грамотный и естественный ответ с `Dativ`: **an der Ecke, neben der Post**."
+    },
+    {
+      "id": "l11-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-11-c",
+      "topic": "C · Perfekt sitzen в Швейцарии",
+      "type": "choice",
+      "promptRu": "Как в Швейцарии и на юге часто строят Perfekt от глагола «sitzen»?",
+      "contextDe": "Wir ___ eine Stunde im Café ___.",
+      "options": [
+        "sind … gesessen",
+        "haben … gesitzt",
+        "sind … gesitzt",
+        "waren … sitzen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "У сильного глагола `sitzen` причастие — `gesessen`. В Швейцарии в `Perfekt` широко используют `sein`: **sind … gesessen** (рядом со стандартным `haben … gesessen`)."
+    },
+    {
+      "id": "l11-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Страна с артиклем (Wo?)",
+      "type": "choice",
+      "promptRu": "Ларс работает в Швейцарии (где?). Выбери верную форму:",
+      "contextDe": "Lars arbeitet ___ Schweiz.",
+      "options": [
+        "in die",
+        "in der",
+        "nach der",
+        "im"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "На вопрос `Wo?` (`arbeitet`) нужен `Dativ`: `die Schweiz →` **in der Schweiz**."
+    },
+    {
+      "id": "l11-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Страна без артикля",
+      "type": "choice",
+      "promptRu": "Грузовик едет в Германию (куда?). Какой предлог нужен?",
+      "contextDe": "Fährt der Lastwagen ___ Deutschland?",
+      "options": [
+        "bei",
+        "in",
+        "nach",
+        "zu"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "У слова `Deutschland` нет артикля, поэтому направление (куда?) передаёт предлог **nach Deutschland**."
+    },
+    {
+      "id": "l11-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Врач: beim или zum",
+      "type": "cloze",
+      "promptRu": "Различи «где» и «куда» в разговоре о враче и аптеке:",
+      "parts": [
+        "Warst du schon ",
+        " Arzt? — Nein, zuerst gehe ich ",
+        " Zahnarzt und dann ",
+        " die Apotheke."
+      ],
+      "bank": [
+        "beim",
+        "zum",
+        "in",
+        "zur",
+        "bei"
+      ],
+      "answers": [
+        "beim",
+        "zum",
+        "in"
+      ],
+      "translationRu": "Ты уже был у врача? — Нет, сначала иду к стоматологу, а потом в аптеку.",
+      "explanationRu": "Был где — **beim Arzt** (`bei + dem`), иду к кому — **zum Zahnarzt** (`zu + dem`), захожу в аптеку — **in die Apotheke** (`Akkusativ`)."
+    },
+    {
+      "id": "l11-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Wo? vs Wohin? (микс)",
+      "type": "match",
+      "promptRu": "Соедини немецкую фразу с правильным переводом:",
+      "pairs": [
+        {
+          "left": "in den USA leben",
+          "right": "жить в США (где?)"
+        },
+        {
+          "left": "in die USA reisen",
+          "right": "ехать в США (куда?)"
+        },
+        {
+          "left": "im Garten lesen",
+          "right": "читать в саду (где?)"
+        },
+        {
+          "left": "in den Park gehen",
+          "right": "идти в парк (куда?)"
+        }
+      ],
+      "explanationRu": "`Wo?` → `Dativ` (`in den USA`, `im Garten`); `Wohin?` → `Akkusativ` (`in die USA`, `in den Park`)."
+    },
+    {
+      "id": "l11-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Планы на выходные",
+      "type": "cloze",
+      "promptRu": "Заполни предлоги в коротких репликах о поездках и доме:",
+      "parts": [
+        "Wo warst du am Wochenende? — Ich war ",
+        " meinen Grosseltern. Fährst du bald wieder ",
+        " Luzern? — Ja! Aber heute Abend bleibe ich ",
+        " Hause."
+      ],
+      "bank": [
+        "bei",
+        "nach",
+        "zu",
+        "in",
+        "zum"
+      ],
+      "answers": [
+        "bei",
+        "nach",
+        "zu"
+      ],
+      "translationRu": "Где ты был на выходных? — Я был у бабушки с дедушкой. Скоро снова поедешь в Люцерн? — Да! Но сегодня вечером я остаюсь дома.",
+      "explanationRu": "У людей — **bei meinen Grosseltern**, в город — **nach Luzern**, дома (где) — **zu Hause**."
+    },
+    {
+      "id": "l11-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Разговор в офисе",
+      "type": "dialogue",
+      "situationRu": "Клиент спрашивает, на месте ли шеф, но шеф сейчас у стоматолога",
+      "speakerName": "Клиент",
+      "speakerLineDe": "Guten Tag. Ist der Chef nicht da?",
+      "speakerLineRu": "Добрый день. Шефа нет на месте?",
+      "options": [
+        "Nein, tut mir leid. Er ist beim Zahnarzt.",
+        "Nein, tut mir leid. Er ist zum Zahnarzt.",
+        "Ja, er fährt nach dem Zahnarzt.",
+        "Nein, er wohnt in den Zahnarzt."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "На вопрос «где он сейчас?» с человеком всегда используют `bei + Dativ`: **Er ist beim Zahnarzt.**"
+    },
+    {
+      "id": "l11-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · История Лауры (CH)",
+      "type": "choice",
+      "promptRu": "В рассказе Лаура не находит места у клиники и паркуется у вокзала. Какой глагол используют в Швейцарии?",
+      "contextDe": "Sie findet keinen Parkplatz und muss am Bahnhof ___.",
+      "options": [
+        "parkieren",
+        "kopieren",
+        "ausleihen",
+        "umsteigen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "В Швейцарии глагол «парковаться» — **parkieren** (`hat parkiert`)."
+    },
+    {
+      "id": "l11-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Фонетика z",
+      "type": "builder",
+      "promptRu": "Собери фразу-тренировку на звук «z» [ц]:",
+      "translationRu": "Мы едем на поезде в Цуг.",
+      "correctTokens": [
+        "Wir",
+        "fahren",
+        "mit",
+        "dem",
+        "Zug",
+        "nach",
+        "Zug"
+      ],
+      "distractors": [
+        "zu",
+        "der"
+      ],
+      "explanationRu": "`mit dem Zug` (на поезде) + `nach Zug` (в город Цуг). Оба `Zug` начинаются с чёткого «ц» `[ts]`."
+    },
+    {
+      "id": "l11-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Поиск Kita",
+      "type": "choice",
+      "promptRu": "Эдит ищет присмотр для годовалой дочери с 8 до 12 часов (со вторника по субботу). Какой формат времени ей нужен?",
+      "options": [
+        "halbtags und auch am Wochenende",
+        "nur am Sonntag",
+        "ganztags von Montag bis Freitag",
+        "nur für Kinder ab 6 Jahren"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "С 8 до 12 часов — это полдня (**halbtags**), а суббота относится к выходным (**auch am Wochenende**)."
+    },
+    {
+      "id": "l11-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-11-d",
+      "topic": "D · Сборка про Westschweiz",
+      "type": "builder",
+      "promptRu": "Собери предложение о друзьях в Западной Швейцарии:",
+      "translationRu": "Они живут в Западной Швейцарии.",
+      "correctTokens": [
+        "Sie",
+        "wohnen",
+        "in",
+        "der",
+        "Westschweiz"
+      ],
+      "distractors": [
+        "die",
+        "nach"
+      ],
+      "explanationRu": "`die Westschweiz` женского рода; с глаголом `wohnen` (где?) нужен `Dativ`: **in der Westschweiz**."
+    },
+    {
+      "id": "l11-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Путь и платформа",
+      "type": "choice",
+      "promptRu": "Какой предлог нужен, чтобы спросить номер пути на вокзале?",
+      "contextDe": "___ welchem Gleis fährt der Zug ab?",
+      "options": [
+        "In",
+        "Auf",
+        "Bei",
+        "Zu"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "С номером пути (`das Gleis`) всегда используют предлог `auf`: **Auf welchem Gleis fährt der Zug ab? — Auf Gleis 5.**"
+    },
+    {
+      "id": "l11-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Швейцарская платформа",
+      "type": "choice",
+      "promptRu": "Сотрудник SBB говорит: «Gleich am Perron gegenüber». Что такое «das Perron»?",
+      "options": [
+        "Билетная касса",
+        "Платформа, перрон",
+        "Зал ожидания",
+        "Камера хранения"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "**das Perron** (`-s`) — железнодорожная платформа (перрон) в Швейцарии."
+    },
+    {
+      "id": "l11-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Словарь вокзала",
+      "type": "match",
+      "promptRu": "Соедини слово из расписания и кассы с его значением:",
+      "pairs": [
+        {
+          "left": "die Abfahrt",
+          "right": "отправление"
+        },
+        {
+          "left": "die Ankunft",
+          "right": "прибытие"
+        },
+        {
+          "left": "die Durchsage",
+          "right": "объявление по громкой связи"
+        },
+        {
+          "left": "der Schalter",
+          "right": "касса, окошко обслуживания"
+        }
+      ],
+      "explanationRu": "Основные ориентиры на вокзале: `die Abfahrt` (отправление), `die Ankunft` (прибытие), `die Durchsage` (объявление), `der Schalter` (касса)."
+    },
+    {
+      "id": "l11-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Пересадка в Ольтене",
+      "type": "cloze",
+      "promptRu": "Заполни диалог о поезде до Женевы (Genf):",
+      "parts": [
+        "Ich brauche eine ",
+        ": Wann fährt der nächste Zug nach Genf? — Um 14.56 Uhr. Auf ",
+        " 23. — Muss ich ",
+        "? — Ja, in Olten. Sie haben ",
+        " um 15.40 Uhr."
+      ],
+      "bank": [
+        "Auskunft",
+        "Gleis",
+        "umsteigen",
+        "Anschluss",
+        "einsteigen",
+        "Verspätung"
+      ],
+      "answers": [
+        "Auskunft",
+        "Gleis",
+        "umsteigen",
+        "Anschluss"
+      ],
+      "translationRu": "Мне нужна справка: когда идёт следующий поезд в Женеву? — В 14:56. С 23-го пути. — Мне нужно пересаживаться? — Да, в Ольтене. У Вас стыковка в 15:40.",
+      "explanationRu": "`eine Auskunft` (справка), `auf Gleis 23`, `umsteigen` (пересаживаться), `Anschluss haben` (иметь стыковочный рейс)."
+    },
+    {
+      "id": "l11-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Швейцарские проездные",
+      "type": "match",
+      "promptRu": "Соедини тип билета SBB с его описанием:",
+      "pairs": [
+        {
+          "left": "das Halbtax",
+          "right": "карта на 50 % скидки на транспорт"
+        },
+        {
+          "left": "die Tageskarte",
+          "right": "24 часа поездок по всей Швейцарии"
+        },
+        {
+          "left": "der Fahrausweis",
+          "right": "официальное название билета на контроле"
+        },
+        {
+          "left": "das Jahresabo",
+          "right": "годовой проездной (выгоднее 12 месячных)"
+        }
+      ],
+      "explanationRu": "Эти четыре термина встречаются на сайте SBB, в билетных автоматах и при контроле билетов (`Fahrausweiskontrolle`)."
+    },
+    {
+      "id": "l11-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Разговор у кассы",
+      "type": "dialogue",
+      "situationRu": "Ты спрашиваешь в кассе, можно ли купить билет прямо здесь или нужно идти к автомату",
+      "speakerName": "Пассажир",
+      "speakerLineDe": "Kann ich das Billett bei Ihnen oder am Billettautomaten kaufen?",
+      "speakerLineRu": "Я могу купить билет у Вас или в билетном автомате?",
+      "options": [
+        "Am Automaten und hier am Schalter. Einfach oder retour?",
+        "Nein, Sie müssen nach Hause umsteigen.",
+        "Der Automat hat 10 Minuten Verspätung.",
+        "Bitte fahren Sie die dritte Strasse links."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Кассир подтверждает, что билет продают и в автомате, и в кассе (`am Schalter`), и уточняет тип билета: **Einfach oder retour?**"
+    },
+    {
+      "id": "l11-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Отделяемый глагол ankommen",
+      "type": "builder",
+      "promptRu": "Собери вопрос о времени прибытия поезда в Базель:",
+      "translationRu": "Когда поезд прибывает в Базель?",
+      "correctTokens": [
+        "Wann",
+        "kommt",
+        "der",
+        "Zug",
+        "in",
+        "Basel",
+        "an"
+      ],
+      "distractors": [
+        "ab",
+        "ankommt"
+      ],
+      "explanationRu": "`ankommen` — отделяемый глагол: `kommt` стоит на 2-м месте, а приставка `an` уходит в самый конец вопроса."
+    },
+    {
+      "id": "l11-p-48",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Опоздание автобуса",
+      "type": "cloze",
+      "promptRu": "Заполни короткий диалог из итогового теста:",
+      "parts": [
+        "Gestern hatte der Bus ",
+        ". Ich habe 40 Minuten an der ",
+        " gewartet. — Mit dem Auto musst du aber am ",
+        " warten."
+      ],
+      "bank": [
+        "Verspätung",
+        "Haltestelle",
+        "Lichtsignal",
+        "Autobahn",
+        "Anschluss"
+      ],
+      "answers": [
+        "Verspätung",
+        "Haltestelle",
+        "Lichtsignal"
+      ],
+      "translationRu": "Вчера автобус опоздал. Я 40 минут прождал на остановке. — Зато на машине тебе приходится ждать на светофоре.",
+      "explanationRu": "`Verspätung haben` (опаздывать), `an der Haltestelle warten` (ждать на остановке), `am Lichtsignal` (на светофоре)."
+    },
+    {
+      "id": "l11-p-49",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Сборка про пересадку",
+      "type": "builder",
+      "promptRu": "Собери фразу о пересадке на поезд в Цюрих:",
+      "translationRu": "Пассажиры могут пересесть на поезд до Цюриха.",
+      "correctTokens": [
+        "Die",
+        "Fahrgäste",
+        "können",
+        "in",
+        "einen",
+        "Zug",
+        "nach",
+        "Zürich",
+        "umsteigen"
+      ],
+      "distractors": [
+        "ein",
+        "aussteigen"
+      ],
+      "explanationRu": "С модальным глаголом `können` инфинитив `umsteigen` стоит в самом конце и не разделяется; `in einen Zug` (`Akkusativ`)."
+    },
+    {
+      "id": "l11-p-50",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-11-e",
+      "topic": "E · Итоговый выбор",
+      "type": "choice",
+      "promptRu": "Выбери предложение, в котором нет ни одной ошибки в падежах и предлогах:",
+      "options": [
+        "Ich fahre mit dem Tram zum Bahnhof und kaufe am Schalter ein Billett retour.",
+        "Ich fahre mit der Tram zum Bahnhof und kaufe im Schalter ein Billett retour.",
+        "Ich fahre mit dem Tram nach Bahnhof und kaufe am Schalter ein Billett retour.",
+        "Ich gehe mit Fuss zur Bahnhofstrasse und fahre in die Schweiz zurück."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Безупречная фраза: `mit dem Tram` (средний род), `zum Bahnhof`, `am Schalter` и `ein Billett retour`."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l11-autogarage",
+      "section": "Foto",
+      "article": "die",
+      "word": "Autogarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "автомастерская, автосервис",
+      "exampleDe": "Sie bringen das Auto in die Autogarage.",
+      "exampleRu": "Они отвозят машину в автосервис."
+    },
+    {
+      "id": "l11-schluessel",
+      "section": "Foto",
+      "article": "der",
+      "word": "Schlüssel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "ключ",
+      "exampleDe": "Lili hat den Autoschlüssel.",
+      "exampleRu": "Ключ от машины у Лили."
+    },
+    {
+      "id": "l11-autobahn",
+      "section": "Foto",
+      "article": "die",
+      "word": "Autobahn",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "автобан, скоростная трасса",
+      "exampleDe": "Entschuldigung, wo ist die Autobahn?",
+      "exampleRu": "Извините, где автобан?"
+    },
+    {
+      "id": "l11-bruecke",
+      "section": "Foto",
+      "article": "die",
+      "word": "Brücke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "мост",
+      "exampleDe": "Die Autobahn ist vor der Brücke links.",
+      "exampleRu": "Поворот на автобан перед мостом налево."
+    },
+    {
+      "id": "l11-rechts",
+      "section": "Foto",
+      "article": null,
+      "word": "rechts",
+      "partOfSpeech": "adv",
+      "translationRu": "направо, справа",
+      "exampleDe": "Fahren Sie nach rechts.",
+      "exampleRu": "Поверните направо."
+    },
+    {
+      "id": "l11-geradeaus",
+      "section": "Foto",
+      "article": null,
+      "word": "geradeaus",
+      "partOfSpeech": "adv",
+      "translationRu": "прямо",
+      "exampleDe": "Fahren Sie immer geradeaus.",
+      "exampleRu": "Езжайте всё время прямо."
+    },
+    {
+      "id": "l11-links",
+      "section": "Foto",
+      "article": null,
+      "word": "links",
+      "partOfSpeech": "adv",
+      "translationRu": "налево, слева",
+      "exampleDe": "Fahren Sie nach links.",
+      "exampleRu": "Поверните налево."
+    },
+    {
+      "id": "l11-weg",
+      "section": "Foto",
+      "article": "der",
+      "word": "Weg",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "путь, дорога",
+      "exampleDe": "Sie finden den Weg nicht.",
+      "exampleRu": "Они не могут найти дорогу."
+    },
+    {
+      "id": "l11-glace",
+      "section": "Foto",
+      "article": "die",
+      "word": "Glace",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "мороженое",
+      "exampleDe": "Nach dem Zahnarzt isst Laura eine Glace.",
+      "exampleRu": "После стоматолога Лаура ест мороженое."
+    },
+    {
+      "id": "l11-bahnhof",
+      "section": "A",
+      "article": "der",
+      "word": "Bahnhof",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "вокзал",
+      "exampleDe": "Entschuldigung, ich suche den Bahnhof.",
+      "exampleRu": "Извините, я ищу вокзал."
+    },
+    {
+      "id": "l11-metzgerei",
+      "section": "A",
+      "article": "die",
+      "word": "Metzgerei",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "мясная лавка",
+      "exampleDe": "Entschuldigung, ich suche die Metzgerei.",
+      "exampleRu": "Извините, я ищу мясную лавку."
+    },
+    {
+      "id": "l11-post",
+      "section": "A",
+      "article": "die",
+      "word": "Post",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "почта",
+      "exampleDe": "Entschuldigung, wo ist hier die Post?",
+      "exampleRu": "Извините, где здесь почта?"
+    },
+    {
+      "id": "l11-hotel",
+      "section": "A",
+      "article": "das",
+      "word": "Hotel",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "отель, гостиница",
+      "exampleDe": "Entschuldigung, ist hier ein Hotel in der Nähe?",
+      "exampleRu": "Извините, здесь есть отель поблизости?"
+    },
+    {
+      "id": "l11-museum",
+      "section": "A",
+      "article": "das",
+      "word": "Museum",
+      "wordNote": "Museen",
+      "partOfSpeech": "noun",
+      "translationRu": "музей",
+      "exampleDe": "Entschuldigung, ich suche das Museum.",
+      "exampleRu": "Извините, я ищу музей."
+    },
+    {
+      "id": "l11-lichtsignal",
+      "section": "A",
+      "article": "das",
+      "word": "Lichtsignal",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "светофор",
+      "exampleDe": "Gehen Sie zuerst geradeaus und dann am Lichtsignal links.",
+      "exampleRu": "Идите сначала прямо, а потом на светофоре налево."
+    },
+    {
+      "id": "l11-tankstelle",
+      "section": "A",
+      "article": "die",
+      "word": "Tankstelle",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "автозаправка",
+      "exampleDe": "Entschuldigung, wo ist hier die Tankstelle?",
+      "exampleRu": "Извините, где здесь автозаправка?"
+    },
+    {
+      "id": "l11-stadtplan",
+      "section": "A",
+      "article": "der",
+      "word": "Stadtplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "план города, карта",
+      "exampleDe": "Schauen Sie den Stadtplan an.",
+      "exampleRu": "Посмотрите на план города."
+    },
+    {
+      "id": "l11-naehe",
+      "section": "A",
+      "article": "die",
+      "word": "Nähe",
+      "wordNote": "Sg., in der Nähe",
+      "partOfSpeech": "noun",
+      "translationRu": "близость, поблизости",
+      "exampleDe": "Ist hier ein Supermarkt in der Nähe?",
+      "exampleRu": "Здесь есть супермаркет поблизости?"
+    },
+    {
+      "id": "l11-fliegen",
+      "section": "B",
+      "article": null,
+      "word": "fliegen",
+      "wordNote": "ist geflogen",
+      "partOfSpeech": "verb",
+      "translationRu": "лететь, летать",
+      "exampleDe": "Sie fliegen mit dem Flugzeug.",
+      "exampleRu": "Они летят на самолёте."
+    },
+    {
+      "id": "l11-flugzeug",
+      "section": "B",
+      "article": "das",
+      "word": "Flugzeug",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "самолёт",
+      "exampleDe": "Wir fliegen mit dem Flugzeug nach Spanien.",
+      "exampleRu": "Мы летим на самолёте в Испанию."
+    },
+    {
+      "id": "l11-taxi",
+      "section": "B",
+      "article": "das",
+      "word": "Taxi",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "такси",
+      "exampleDe": "Sie fahren mit dem Taxi zum Hauptbahnhof.",
+      "exampleRu": "Они едут на такси на главный вокзал."
+    },
+    {
+      "id": "l11-tram",
+      "section": "B",
+      "article": "das",
+      "word": "Tram",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "трамвай",
+      "exampleDe": "Sie fahren mit dem Tram zur Praxis.",
+      "exampleRu": "Они едут на трамвае в клинику."
+    },
+    {
+      "id": "l11-zug",
+      "section": "B",
+      "article": "der",
+      "word": "Zug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "поезд",
+      "exampleDe": "Wir fahren mit dem Zug nach Zug.",
+      "exampleRu": "Мы едем на поезде в Цуг."
+    },
+    {
+      "id": "l11-postauto",
+      "section": "B",
+      "article": "das",
+      "word": "Postauto",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "почтовый автобус",
+      "exampleDe": "Sie fahren mit dem Postauto ins Dorf.",
+      "exampleRu": "Они едут на почтовом автобусе в деревню."
+    },
+    {
+      "id": "l11-bus",
+      "section": "B",
+      "article": "der",
+      "word": "Bus",
+      "wordNote": "-se",
+      "partOfSpeech": "noun",
+      "translationRu": "автобус",
+      "exampleDe": "Sie fahren mit dem Bus zur Arbeit.",
+      "exampleRu": "Они ездят на работу на автобусе."
+    },
+    {
+      "id": "l11-s-bahn",
+      "section": "B",
+      "article": "die",
+      "word": "S-Bahn",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "городская электричка",
+      "exampleDe": "Sie fahren mit der S-Bahn nach Zürich.",
+      "exampleRu": "Они едут на электричке S-Bahn в Цюрих."
+    },
+    {
+      "id": "l11-wohin",
+      "section": "B",
+      "article": null,
+      "word": "wohin",
+      "partOfSpeech": "adv",
+      "translationRu": "куда",
+      "exampleDe": "Wohin möchten die Personen fahren?",
+      "exampleRu": "Куда хотят поехать люди?"
+    },
+    {
+      "id": "l11-paar",
+      "section": "B",
+      "article": "das",
+      "word": "Paar",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "пара (два человека)",
+      "exampleDe": "Das Paar will zum Filmmuseum, aber zu Fuss ist es zu weit.",
+      "exampleRu": "Пара хочет в музей кино, но пешком слишком далеко."
+    },
+    {
+      "id": "l11-station",
+      "section": "B",
+      "article": "die",
+      "word": "Station",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "станция, остановка",
+      "exampleDe": "Fahren Sie mit dem Bus bis zur Station «Schwimmbad».",
+      "exampleRu": "Поезжайте на автобусе до остановки «Бассейн»."
+    },
+    {
+      "id": "l11-velo",
+      "section": "B",
+      "article": "das",
+      "word": "Velo",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "велосипед",
+      "exampleDe": "Am Samstag sind wir mit dem Velo zum Museum gefahren.",
+      "exampleRu": "В субботу мы ездили на велосипеде в музей."
+    },
+    {
+      "id": "l11-zu-fuss",
+      "section": "B",
+      "article": null,
+      "word": "zu Fuss",
+      "partOfSpeech": "phrase",
+      "translationRu": "пешком",
+      "exampleDe": "Kann ich zu Fuss zur Schule gehen?",
+      "exampleRu": "Я могу дойти до школы пешком?"
+    },
+    {
+      "id": "l11-mit",
+      "section": "B",
+      "article": null,
+      "word": "mit",
+      "wordNote": "+ Dativ",
+      "partOfSpeech": "prep",
+      "translationRu": "с, на (о транспорте)",
+      "exampleDe": "Ich fahre mit dem Auto zur Arbeit.",
+      "exampleRu": "Я езжу на работу на машине."
+    },
+    {
+      "id": "l11-zu",
+      "section": "B",
+      "article": null,
+      "word": "zu",
+      "wordNote": "+ Dativ (zum / zur)",
+      "partOfSpeech": "prep",
+      "translationRu": "к, в, на (направление)",
+      "exampleDe": "Wir gehen zu Walter und holen das Auto.",
+      "exampleRu": "Мы идём к Вальтеру и забираем машину."
+    },
+    {
+      "id": "l11-spital",
+      "section": "B",
+      "article": "das",
+      "word": "Spital",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "больница",
+      "exampleDe": "Wie komme ich zum Spital?",
+      "exampleRu": "Как мне добраться до больницы?"
+    },
+    {
+      "id": "l11-lastwagen",
+      "section": "C",
+      "article": "der",
+      "word": "Lastwagen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "грузовик",
+      "exampleDe": "Zwei Lastwagen stehen auf dem Parkplatz.",
+      "exampleRu": "Два грузовика стоят на парковке."
+    },
+    {
+      "id": "l11-kiosk",
+      "section": "C",
+      "article": "der",
+      "word": "Kiosk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "киоск",
+      "exampleDe": "Ein Mann kauft am Kiosk eine Zeitung.",
+      "exampleRu": "Мужчина покупает в киоске газету."
+    },
+    {
+      "id": "l11-haltestelle",
+      "section": "C",
+      "article": "die",
+      "word": "Haltestelle",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "остановка (автобуса, трамвая)",
+      "exampleDe": "Die Kinder warten an der Bushaltestelle.",
+      "exampleRu": "Дети ждут на автобусной остановке."
+    },
+    {
+      "id": "l11-buchhandlung",
+      "section": "C",
+      "article": "die",
+      "word": "Buchhandlung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "книжный магазин",
+      "exampleDe": "Ein Mann kauft ein Buch in der Buchhandlung.",
+      "exampleRu": "Мужчина покупает книгу в книжном магазине."
+    },
+    {
+      "id": "l11-sitzen",
+      "section": "C",
+      "article": null,
+      "word": "sitzen",
+      "wordNote": "ist/hat gesessen",
+      "partOfSpeech": "verb",
+      "translationRu": "сидеть",
+      "exampleDe": "Ein Paar sitzt im Café.",
+      "exampleRu": "Пара сидит в кафе."
+    },
+    {
+      "id": "l11-baum",
+      "section": "C",
+      "article": "der",
+      "word": "Baum",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "дерево",
+      "exampleDe": "Ein Baum steht zwischen der Post und der Bank.",
+      "exampleRu": "Дерево стоит между почтой и банком."
+    },
+    {
+      "id": "l11-bank",
+      "section": "C",
+      "article": "die",
+      "word": "Bank",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "банк",
+      "exampleDe": "Die Bank ist gleich an der Ecke.",
+      "exampleRu": "Банк прямо на углу."
+    },
+    {
+      "id": "l11-an",
+      "section": "C",
+      "article": null,
+      "word": "an",
+      "wordNote": "+ Dativ (am)",
+      "partOfSpeech": "prep",
+      "translationRu": "у, рядом вплотную, на (вертикали / остановке)",
+      "exampleDe": "Die Kinder warten an der Bushaltestelle.",
+      "exampleRu": "Дети ждут на автобусной остановке."
+    },
+    {
+      "id": "l11-auf",
+      "section": "C",
+      "article": null,
+      "word": "auf",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "на (горизонтальной поверхности / открытой площадке)",
+      "exampleDe": "Zwei Lastwagen stehen auf dem Parkplatz.",
+      "exampleRu": "Два грузовика стоят на парковке."
+    },
+    {
+      "id": "l11-hinter",
+      "section": "C",
+      "article": null,
+      "word": "hinter",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "за, позади",
+      "exampleDe": "Ein Baum steht hinter den Häusern.",
+      "exampleRu": "Дерево стоит за домами."
+    },
+    {
+      "id": "l11-neben",
+      "section": "C",
+      "article": null,
+      "word": "neben",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "рядом с",
+      "exampleDe": "Der Parkplatz ist neben der Bushaltestelle.",
+      "exampleRu": "Парковка рядом с автобусной остановкой."
+    },
+    {
+      "id": "l11-ueber",
+      "section": "C",
+      "article": null,
+      "word": "über",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "над",
+      "exampleDe": "Die Bibliothek ist über der Bäckerei.",
+      "exampleRu": "Библиотека находится над пекарней."
+    },
+    {
+      "id": "l11-unter",
+      "section": "C",
+      "article": null,
+      "word": "unter",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "под",
+      "exampleDe": "Die Bäckerei ist unter der Bibliothek.",
+      "exampleRu": "Пекарня находится под библиотекой."
+    },
+    {
+      "id": "l11-zwischen",
+      "section": "C",
+      "article": null,
+      "word": "zwischen",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "между",
+      "exampleDe": "Ein Baum steht zwischen der Post und der Bank.",
+      "exampleRu": "Дерево стоит между почтой и банком."
+    },
+    {
+      "id": "l11-fussgaengerzone",
+      "section": "C",
+      "article": "die",
+      "word": "Fussgängerzone",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "пешеходная зона",
+      "exampleDe": "Der Parkplatz ist neben der Fussgängerzone.",
+      "exampleRu": "Парковка рядом с пешеходной зоной."
+    },
+    {
+      "id": "l11-vor",
+      "section": "C",
+      "article": null,
+      "word": "vor",
+      "wordNote": "+ Dativ (Wo?)",
+      "partOfSpeech": "prep",
+      "translationRu": "перед",
+      "exampleDe": "Das Auto steht vor dem Bahnhof.",
+      "exampleRu": "Машина стоит перед вокзалом."
+    },
+    {
+      "id": "l11-in",
+      "section": "C",
+      "article": null,
+      "word": "in",
+      "wordNote": "Wo? Dativ (im) / Wohin? Akk. (ins)",
+      "partOfSpeech": "prep",
+      "translationRu": "в (внутри или внутрь)",
+      "exampleDe": "Im Park gibt es ein Café.",
+      "exampleRu": "В парке есть кафе."
+    },
+    {
+      "id": "l11-parkplatz",
+      "section": "C",
+      "article": "der",
+      "word": "Parkplatz",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "парковка, парковочное место",
+      "exampleDe": "Auf dem Parkplatz sind oft Autos.",
+      "exampleRu": "На парковке часто стоят машины."
+    },
+    {
+      "id": "l11-bibliothek",
+      "section": "C",
+      "article": "die",
+      "word": "Bibliothek",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "библиотека",
+      "exampleDe": "In der Bibliothek kann man Bücher ausleihen.",
+      "exampleRu": "В библиотеке можно брать книги."
+    },
+    {
+      "id": "l11-baeckerei",
+      "section": "C",
+      "article": "die",
+      "word": "Bäckerei",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "пекарня",
+      "exampleDe": "Ich gehe in die Bäckerei Brötchen kaufen.",
+      "exampleRu": "Я иду в пекарню покупать булочки."
+    },
+    {
+      "id": "l11-schauen",
+      "section": "D",
+      "article": null,
+      "word": "schauen",
+      "wordNote": "hat geschaut",
+      "partOfSpeech": "verb",
+      "translationRu": "смотреть",
+      "exampleDe": "Wir haben einen Film geschaut.",
+      "exampleRu": "Мы посмотрели фильм."
+    },
+    {
+      "id": "l11-ausleihen",
+      "section": "D",
+      "article": null,
+      "word": "ausleihen",
+      "wordNote": "hat ausgeliehen",
+      "partOfSpeech": "verb",
+      "translationRu": "брать на время, одалживать",
+      "exampleDe": "Wo kann ich Bücher ausleihen?",
+      "exampleRu": "Где я могу взять книги почитать?"
+    },
+    {
+      "id": "l11-kopieren",
+      "section": "D",
+      "article": null,
+      "word": "kopieren",
+      "wordNote": "hat kopiert",
+      "partOfSpeech": "verb",
+      "translationRu": "копировать, делать копии",
+      "exampleDe": "Wo kann ich kopieren?",
+      "exampleRu": "Где я могу сделать копии?"
+    },
+    {
+      "id": "l11-vorne",
+      "section": "D",
+      "article": null,
+      "word": "vorne",
+      "wordNote": "da vorne",
+      "partOfSpeech": "adv",
+      "translationRu": "впереди, спереди",
+      "exampleDe": "Der Copy Shop ist gleich da vorne.",
+      "exampleRu": "Копицентр прямо там впереди."
+    },
+    {
+      "id": "l11-drueben",
+      "section": "D",
+      "article": null,
+      "word": "drüben",
+      "wordNote": "da drüben",
+      "partOfSpeech": "adv",
+      "translationRu": "напротив, на той стороне",
+      "exampleDe": "Es ist gleich da drüben.",
+      "exampleRu": "Это прямо там напротив."
+    },
+    {
+      "id": "l11-ecke",
+      "section": "D",
+      "article": "die",
+      "word": "Ecke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "угол",
+      "exampleDe": "Es ist da an der Ecke.",
+      "exampleRu": "Это там на углу."
+    },
+    {
+      "id": "l11-hinten",
+      "section": "D",
+      "article": null,
+      "word": "hinten",
+      "wordNote": "da hinten",
+      "partOfSpeech": "adv",
+      "translationRu": "сзади, позади",
+      "exampleDe": "Es ist gleich da hinten.",
+      "exampleRu": "Это прямо там позади."
+    },
+    {
+      "id": "l11-bei",
+      "section": "D",
+      "article": null,
+      "word": "bei",
+      "wordNote": "+ Dativ (beim)",
+      "partOfSpeech": "prep",
+      "translationRu": "у (о человеке или месте работы)",
+      "exampleDe": "Er ist beim Zahnarzt.",
+      "exampleRu": "Он у стоматолога."
+    },
+    {
+      "id": "l11-zu-hause",
+      "section": "D",
+      "article": null,
+      "word": "zu Hause",
+      "wordNote": "Wo?",
+      "partOfSpeech": "phrase",
+      "translationRu": "дома",
+      "exampleDe": "Heute Abend sind wir zu Hause.",
+      "exampleRu": "Сегодня вечером мы дома."
+    },
+    {
+      "id": "l11-nach-hause",
+      "section": "D",
+      "article": null,
+      "word": "nach Hause",
+      "wordNote": "Wohin?",
+      "partOfSpeech": "phrase",
+      "translationRu": "домой",
+      "exampleDe": "Ich bin müde, ich gehe nach Hause.",
+      "exampleRu": "Я устал, иду домой."
+    },
+    {
+      "id": "l11-westschweiz",
+      "section": "D",
+      "article": "die",
+      "word": "Westschweiz",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Западная Швейцария (Романдия)",
+      "exampleDe": "Am Wochenende fährt sie in die Westschweiz.",
+      "exampleRu": "На выходных она едет в Западную Швейцарию."
+    },
+    {
+      "id": "l11-copy-shop",
+      "section": "D",
+      "article": "der",
+      "word": "Copy Shop",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "копицентр",
+      "exampleDe": "Wo finde ich einen Copy Shop?",
+      "exampleRu": "Где мне найти копицентр?"
+    },
+    {
+      "id": "l11-parkieren",
+      "section": "D",
+      "article": null,
+      "word": "parkieren",
+      "wordNote": "hat parkiert",
+      "partOfSpeech": "verb",
+      "isSwiss": true,
+      "translationRu": "парковаться",
+      "exampleDe": "Laura muss am Bahnhof parkieren.",
+      "exampleRu": "Лауре приходится припарковаться у вокзала."
+    },
+    {
+      "id": "l11-kindertagesstaette",
+      "section": "D",
+      "article": "die",
+      "word": "Kindertagesstätte",
+      "wordNote": "-n · Kita",
+      "partOfSpeech": "noun",
+      "translationRu": "детский сад полного дня, ясли",
+      "exampleDe": "Die Kindertagesstätte ist neben dem Schwimmbad.",
+      "exampleRu": "Детский сад находится рядом с бассейном."
+    },
+    {
+      "id": "l11-gleis",
+      "section": "E",
+      "article": "das",
+      "word": "Gleis",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "путь (железнодорожный)",
+      "exampleDe": "Der Zug fährt auf Gleis 33 ab.",
+      "exampleRu": "Поезд отправляется с 33-го пути."
+    },
+    {
+      "id": "l11-einsteigen",
+      "section": "E",
+      "article": null,
+      "word": "einsteigen",
+      "wordNote": "ist eingestiegen",
+      "partOfSpeech": "verb",
+      "translationRu": "садиться (в транспорт)",
+      "exampleDe": "Die Fahrgäste sollen einsteigen.",
+      "exampleRu": "Пассажирам следует зайти в поезд."
+    },
+    {
+      "id": "l11-verspaetung",
+      "section": "E",
+      "article": "die",
+      "word": "Verspätung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "опоздание, задержка",
+      "exampleDe": "Der Zug hat circa 10 Minuten Verspätung.",
+      "exampleRu": "Поезд опаздывает примерно на 10 минут."
+    },
+    {
+      "id": "l11-ankommen",
+      "section": "E",
+      "article": null,
+      "word": "ankommen",
+      "wordNote": "ist angekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "прибывать, приезжать",
+      "exampleDe": "Der Zug kommt zehn Minuten später an.",
+      "exampleRu": "Поезд прибывает на десять минут позже."
+    },
+    {
+      "id": "l11-umsteigen",
+      "section": "E",
+      "article": null,
+      "word": "umsteigen",
+      "wordNote": "ist umgestiegen",
+      "partOfSpeech": "verb",
+      "translationRu": "пересаживаться",
+      "exampleDe": "Die Fahrgäste können in einen Zug nach Zürich umsteigen.",
+      "exampleRu": "Пассажиры могут пересесть на поезд до Цюриха."
+    },
+    {
+      "id": "l11-aussteigen",
+      "section": "E",
+      "article": null,
+      "word": "aussteigen",
+      "wordNote": "ist ausgestiegen",
+      "partOfSpeech": "verb",
+      "translationRu": "выходить (из транспорта)",
+      "exampleDe": "Die Fahrgäste sollen aussteigen.",
+      "exampleRu": "Пассажирам следует выйти."
+    },
+    {
+      "id": "l11-abfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Abfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "отправление",
+      "exampleDe": "Abfahrt: 9.50 Uhr auf Gleis 5.",
+      "exampleRu": "Отправление: в 9:50 с 5-го пути."
+    },
+    {
+      "id": "l11-ankunft",
+      "section": "E",
+      "article": "die",
+      "word": "Ankunft",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "прибытие",
+      "exampleDe": "Ankunft in Basel: 11.05 Uhr.",
+      "exampleRu": "Прибытие в Базель: в 11:05."
+    },
+    {
+      "id": "l11-anschluss",
+      "section": "E",
+      "article": "der",
+      "word": "Anschluss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "стыковочный рейс, пересадка",
+      "exampleDe": "Sie haben Anschluss nach Sargans.",
+      "exampleRu": "У Вас пересадка на поезд до Зарганса."
+    },
+    {
+      "id": "l11-perron",
+      "section": "E",
+      "article": "das",
+      "word": "Perron",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "платформа, перрон",
+      "exampleDe": "Der Zug fährt gleich am Perron gegenüber.",
+      "exampleRu": "Поезд отправляется прямо с платформы напротив."
+    },
+    {
+      "id": "l11-direkt",
+      "section": "E",
+      "article": null,
+      "word": "direkt",
+      "partOfSpeech": "adj",
+      "translationRu": "прямой, без пересадок",
+      "exampleDe": "Der Zug fährt aber nicht direkt.",
+      "exampleRu": "Но этот поезд идёт не напрямую."
+    },
+    {
+      "id": "l11-durchsage",
+      "section": "E",
+      "article": "die",
+      "word": "Durchsage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "объявление по громкой связи",
+      "exampleDe": "Bitte achten Sie auf die Durchsagen.",
+      "exampleRu": "Пожалуйста, слушайте объявления."
+    },
+    {
+      "id": "l11-schalter",
+      "section": "E",
+      "article": "der",
+      "word": "Schalter",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "касса, окошко обслуживания",
+      "exampleDe": "Sie können das Billett am Automaten oder hier am Schalter kaufen.",
+      "exampleRu": "Вы можете купить билет в автомате или здесь в кассе."
+    },
+    {
+      "id": "l11-einfach",
+      "section": "E",
+      "article": null,
+      "word": "einfach",
+      "partOfSpeech": "adj",
+      "translationRu": "в один конец (о билете); простой",
+      "exampleDe": "Gut, dann bitte ein Billett einfach.",
+      "exampleRu": "Хорошо, тогда, пожалуйста, один билет в один конец."
+    },
+    {
+      "id": "l11-retour",
+      "section": "E",
+      "article": null,
+      "word": "retour",
+      "partOfSpeech": "adv",
+      "isSwiss": true,
+      "translationRu": "туда и обратно",
+      "exampleDe": "Möchten Sie das Billett einfach oder retour?",
+      "exampleRu": "Вам билет в один конец или туда и обратно?"
+    },
+    {
+      "id": "l11-fahrplan",
+      "section": "E",
+      "article": "der",
+      "word": "Fahrplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "расписание транспорта",
+      "exampleDe": "Wann fährt der nächste Zug? Schauen wir in den Fahrplan.",
+      "exampleRu": "Когда идёт следующий поезд? Посмотрим в расписание."
+    },
+    {
+      "id": "l11-abfahren",
+      "section": "E",
+      "article": null,
+      "word": "abfahren",
+      "wordNote": "fährt ab, ist abgefahren",
+      "partOfSpeech": "verb",
+      "translationRu": "отправляться, отъезжать",
+      "exampleDe": "Auf welchem Gleis fährt der Zug ab?",
+      "exampleRu": "С какого пути отправляется поезд?"
+    },
+    {
+      "id": "l11-fahrgast",
+      "section": "E",
+      "article": "der",
+      "word": "Fahrgast",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "пассажир",
+      "exampleDe": "Die Fahrgäste sollen mit dem Bus oder dem Tram fahren.",
+      "exampleRu": "Пассажирам следует воспользоваться автобусом или трамваем."
+    },
+    {
+      "id": "l11-auskunft",
+      "section": "E",
+      "article": "die",
+      "word": "Auskunft",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "справка, информация",
+      "exampleDe": "Ich möchte eine Auskunft: Wann fährt der nächste Zug nach Bad Ragaz?",
+      "exampleRu": "Мне нужна справка: когда идёт следующий поезд в Бад-Рагац?"
+    },
+    {
+      "id": "l11-billett",
+      "section": "E",
+      "article": "das",
+      "word": "Billett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "билет",
+      "exampleDe": "30.50 Fr., bitte. Und hier Ihr Billett.",
+      "exampleRu": "30.50 франков, пожалуйста. И вот Ваш билет."
+    },
+    {
+      "id": "l11-billettautomat",
+      "section": "E",
+      "article": "der",
+      "word": "Billettautomat",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "билетный автомат",
+      "exampleDe": "Kann ich das Billett am Billettautomaten kaufen?",
+      "exampleRu": "Я могу купить билет в билетном автомате?"
+    },
+    {
+      "id": "l11-halbtax",
+      "section": "E",
+      "article": "das",
+      "word": "Halbtax",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "скидочная карта на полцены (SBB)",
+      "exampleDe": "Mit Halbtax kostet das Billett nur 109 Franken.",
+      "exampleRu": "С картой Halbtax билет стоит всего 109 франков."
+    },
+    {
+      "id": "l11-tageskarte",
+      "section": "E",
+      "article": "die",
+      "word": "Tageskarte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "суточный проездной билет",
+      "exampleDe": "Mit der Tageskarte kann man 24 Stunden durch die Schweiz fahren.",
+      "exampleRu": "По суточному билету можно 24 часа ездить по Швейцарии."
+    },
+    {
+      "id": "l11-fahrausweis",
+      "section": "E",
+      "article": "der",
+      "word": "Fahrausweis",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "проездной документ, билет",
+      "exampleDe": "Fahrausweis ist ein anderes Wort für Billett.",
+      "exampleRu": "Fahrausweis — другое слово для обозначения билета."
+    },
+    {
+      "id": "l11-monatsabo",
+      "section": "E",
+      "article": "das",
+      "word": "Monatsabo",
+      "wordNote": "-s · Monatsabonnement",
+      "partOfSpeech": "noun",
+      "translationRu": "месячный проездной",
+      "exampleDe": "Ich fahre fast täglich mit dem Bus und habe ein Monatsabo.",
+      "exampleRu": "Я езжу на автобусе почти каждый день и пользуюсь месячным проездным."
+    },
+    {
+      "id": "l11-jahresabo",
+      "section": "E",
+      "article": "das",
+      "word": "Jahresabo",
+      "wordNote": "-s · Jahresabonnement",
+      "partOfSpeech": "noun",
+      "translationRu": "годовой проездной",
+      "exampleDe": "Ein Jahresabo ist günstiger als zwölf Monatsabos.",
+      "exampleRu": "Годовой проездной выгоднее двенадцати месячных."
+    },
+    {
+      "id": "l11-kinderbetreuung",
+      "section": "D",
+      "article": "die",
+      "word": "Kinderbetreuung",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "присмотр за детьми, уход за детьми",
+      "exampleDe": "Ich suche eine Kinderbetreuung für meine Tochter.",
+      "exampleRu": "Я ищу присмотр за детьми для своей дочери."
+    },
+    {
+      "id": "l11-kinderkrippe",
+      "section": "D",
+      "article": "die",
+      "word": "Kinderkrippe",
+      "wordNote": "-n · разг. die Kita",
+      "partOfSpeech": "noun",
+      "translationRu": "ясли, детский сад",
+      "exampleDe": "Die Kinderkrippe ist nur 500 Meter von uns entfernt.",
+      "exampleRu": "Ясли находятся всего в 500 метрах от нас."
+    }
+  ]
+}

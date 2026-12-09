@@ -1,0 +1,4078 @@
+{
+  "id": 6,
+  "insights": [
+    {
+      "id": "ins-06-1a",
+      "variant": "rule",
+      "badge": "Weather and temperature",
+      "title": "How to describe the weather and state the temperature",
+      "body": "A German sentence always needs a subject. Therefore, weather is described using the impersonal `es` (*Es regnet* — it is raining, *Es ist warm* — it is warm) or by naming the phenomenon directly (*Die Sonne scheint* — the sun is shining).\n\n## Changes and negation in the forecast\n• **Negation** — *Es regnet nicht* (it is not raining) · *Es ist nicht windig* (it is not windy)\n• **Forecast** — *Es fällt Regen* (rain falls) · *Es bleibt trocken* (it stays dry) · *Die Temperaturen steigen auf 16 Grad / sinken auf 10 Grad*",
+      "table": {
+        "caption": "Weather and temperature in speech",
+        "headers": [
+          "German",
+          "Translation"
+        ],
+        "rows": [
+          [
+            "**Wie ist das Wetter?**",
+            "What is the weather like?"
+          ],
+          [
+            "**Die Sonne scheint.** / **Es ist sonnig.**",
+            "The sun is shining. / It is sunny."
+          ],
+          [
+            "**Es regnet.** / **Es schneit.**",
+            "It is raining. / It is snowing."
+          ],
+          [
+            "**Es ist bewölkt / windig.**",
+            "It is cloudy / windy."
+          ],
+          [
+            "**Es ist warm / heiss / kalt / angenehm.**",
+            "It is warm / hot / cold / pleasant."
+          ],
+          [
+            "**Es sind 25 Grad.** / **Es ist minus ein Grad.**",
+            "25 degrees. / Minus one degree (*zwei Grad unter Null*)."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Why Es ist with 1, but Es sind with all other numbers",
+        "text": "In German the verb agrees with the number of degrees: with 1 you need a singular verb — `Es ist ein Grad` / `Es ist minus ein Grad`, and with all other numbers (including zero) the plural `Es sind`: *Es sind 0 Grad*, *Es sind 25 Grad*, *Es sind minus zwei Grad*. The word `Grad` itself does not change its ending after numbers."
+      },
+      "swissNote": {
+        "title": "Weather forecast regions in Switzerland",
+        "text": "Swiss weather reports often mention the regions `Deutschschweiz` (German-speaking Switzerland), `Ostschweiz` (eastern), `Westschweiz` (western), `Südschweiz` (southern), `Wallis` (Valais) and `Engadin` (Engadine)."
+      },
+      "examples": [
+        {
+          "de": "Wie ist das Wetter in Locarno? — Die Sonne scheint und es sind 25 Grad.",
+          "ru": "What is the weather like in Locarno? — The sun is shining, 25 degrees."
+        },
+        {
+          "de": "Vor allem in der Ostschweiz fällt am Vormittag Regen.",
+          "ru": "Especially in eastern Switzerland it rains before midday."
+        },
+        {
+          "de": "Am Nachmittag bleibt es trocken und die Temperaturen steigen auf 16 Grad.",
+          "ru": "In the afternoon it will stay dry, and temperatures will rise to 16 degrees."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-1b",
+      "variant": "rule",
+      "badge": "Seasons and compass points",
+      "title": "Seasons, compass points and the prepositions im, am, um, in",
+      "body": "All four seasons (*die Jahreszeiten*) and four compass points (*die Himmelsrichtungen*) are masculine in German (`der`). To answer “when?” or “where?”, the preposition `in` merges with the masculine article `dem` into the short form `im`.\n\n## The four seasons and compass points\n• **Seasons** — `der Frühling` → `im Frühling` (in spring) · `der Sommer` → `im Sommer` (in summer) · `der Herbst` → `im Herbst` (in autumn) · `der Winter` → `im Winter` (in winter)\n• **Compass points** — `der Norden` → `im Norden` (in the north) · `der Osten` → `im Osten` (in the east) · `der Süden` → `im Süden` (in the south) · `der Westen` → `im Westen` (in the west)\n• **Compound directions** — `im Südwesten` (in the southwest) · `im Nordosten` (in the northeast)",
+      "table": {
+        "caption": "Prepositions of time and place side by side",
+        "headers": [
+          "Preposition",
+          "What it is used with and examples"
+        ],
+        "rows": [
+          [
+            "**im**",
+            "seasons and compass points:\n*im Frühling, im Sommer, im Osten, im Südwesten*"
+          ],
+          [
+            "**am**",
+            "days of the week and parts of the day:\n*am Montag, am Vormittag, am Abend*"
+          ],
+          [
+            "**um**",
+            "exact clock time:\n*um drei Uhr, um kurz vor sieben*"
+          ],
+          [
+            "**in**",
+            "cities, countries and night:\n*in Genf, in Italien, in der Schweiz, in der Nacht*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Why in der Nacht and in der Schweiz, not im",
+        "text": "The words `die Nacht` (night) and `die Schweiz` (Switzerland) are feminine, so with `in` they give `in der Nacht` and `in der Schweiz`. Cities and most countries take no article: `in Bern`, `in Italien`."
+      },
+      "examples": [
+        {
+          "de": "Basel liegt im Norden, Genf im Südwesten und Chur im Osten.",
+          "ru": "Basel is in the north, Geneva in the southwest, and Chur in the east."
+        },
+        {
+          "de": "Im Sommer ist es heiss und es sind circa 30 Grad. Im Winter schneit es oft.",
+          "ru": "In summer it is hot, around 30 degrees. In winter it often snows."
+        },
+        {
+          "de": "Am Montag arbeiten wir um drei Uhr und in der Nacht schneit es.",
+          "ru": "On Monday we work at three o’clock, and at night it snows."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-1c",
+      "variant": "rule",
+      "badge": "Favourite weather",
+      "title": "How to say what weather you like: finden and mögen",
+      "body": "To talk about your favourite weather (*das Lieblingswetter*), you most often use the verb `mögen` (to like — with a noun: *Ich mag Wind*) or give an opinion with `finden` (*Ich finde warme Tage gut* — I think warm days are good).\n\n## Why word order changes with mag\n• **Standard order** — `Ich mag Sonne.` (I like sun.) — subject in 1st position, verb in 2nd\n• **Emphasis on the weather** — `Regen mag ich gar nicht.` (I do not like rain at all.) — the word `Regen` is moved to 1st position for emphasis, the verb `mag` stays in 2nd, and `ich` moves to 3rd",
+      "table": {
+        "caption": "Forms of the verb mögen and natural opinions",
+        "headers": [
+          "Phrase",
+          "Translation and meaning"
+        ],
+        "rows": [
+          [
+            "**Ich mag** Wind / Schnee.",
+            "I like wind / snow."
+          ],
+          [
+            "**Du magst** warme Tage.",
+            "You like warm days."
+          ],
+          [
+            "**Er / Sie mag** Regen gar nicht.",
+            "He / she does not like rain at all."
+          ],
+          [
+            "**Ich finde** warme Tage gut / toll.",
+            "I like warm days."
+          ],
+          [
+            "Sonne **ist** schön / angenehm / super.",
+            "The sun is nice / pleasant / great."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "How to strengthen or soften an opinion",
+        "text": "The phrase `gar nicht` (“not at all”) makes a refusal emphatic (*Wind mag ich gar nicht* — I do not like wind at all), while `nicht so` (“not very”) softens the opinion (*Das Wetter ist nicht so schön* — the weather is not very nice)."
+      },
+      "examples": [
+        {
+          "de": "Was ist dein Lieblingswetter? — Ich mag Sonne, aber Regen mag ich gar nicht.",
+          "ru": "What is your favourite weather? — I like sun, and I do not like rain at all."
+        },
+        {
+          "de": "Ich mag Wind. Dann gehe ich spazieren. Das ist schön.",
+          "ru": "I like wind. Then I go for a walk. That is great."
+        },
+        {
+          "de": "Ich finde warme Tage gut, aber im Winter mag ich auch Schnee.",
+          "ru": "I like warm days, but in winter I also like snow."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2a",
+      "variant": "rule",
+      "badge": "Grammar · Akkusativ",
+      "title": "Akkusativ: why only the masculine gender changes",
+      "body": "**Akkusativ** is the accusative case for the direct object (answering *Wen? / Was?* — whom? / what?). It shows which thing the action is directed at, unlike **Nominativ** (*Wer? / Was?* — who performs the action).\n\n## When Akkusativ is needed\n• **After action verbs** — `haben` (to have), `möchten` (would like), `nehmen` (to take), `kaufen` (to buy), `essen` (to eat), `trinken` (to drink), `brauchen` (to need), `suchen` (to look for), `finden` (to find), `vergessen` (to forget), `kennen` (to know), `verkaufen` (to sell)\n• **Only masculine (der) changes** — `-en` is added to the article and possessive determiner: `der → den`, `ein → einen`, `kein → keinen`, `mein → meinen`, `dein → deinen`\n• **The other forms stay unchanged** — neuter (`das`), feminine (`die`) and plural (`Plural`) are identical to Nominativ",
+      "table": {
+        "caption": "Nominativ and Akkusativ in one table",
+        "headers": [
+          "Gender",
+          "Nominativ (who? what?)",
+          "Akkusativ (whom? what?)"
+        ],
+        "rows": [
+          [
+            "**der**\n*masculine*",
+            "**der** Apfelsaft\n**ein / kein / mein** Apfelsaft",
+            "**den** Apfelsaft\n**einen / keinen / meinen** Apfelsaft"
+          ],
+          [
+            "**das**\n*neuter*",
+            "**das** Brötchen\n**ein / kein / mein** Brötchen",
+            "**das** Brötchen\n**ein / kein / mein** Brötchen"
+          ],
+          [
+            "**die**\n*feminine*",
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst",
+            "**die** Bratwurst\n**eine / keine / meine** Bratwurst"
+          ],
+          [
+            "**Plural**\n*plural*",
+            "**die** Salate\n**— / keine / meine** Salate",
+            "**die** Salate\n**— / keine / meine** Salate"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "After sein it is always Nominativ",
+        "text": "The verb `sein` (*ist / sind*) does not transfer an action onto an object, so Nominativ always follows it: *Wo ist denn **der** Käse?* (Where is the cheese?), but *Hast du **den** Käse?* (Do you have the cheese?)."
+      },
+      "examples": [
+        {
+          "de": "Sag mal, Sofia: Hast du den Käse? — Moment, wo ist denn der Käse?",
+          "ru": "Tell me, Sofia, do you have the cheese? — One moment, where is the cheese?"
+        },
+        {
+          "de": "Ich verkaufe meinen Schrank und meine Schreibtischlampe.",
+          "ru": "I am selling my wardrobe and my desk lamp."
+        },
+        {
+          "de": "Kennst du den Bruder von Kim? — Nein, ich kenne nur die Schwester.",
+          "ru": "Do you know Kim’s brother? — No, I only know her sister."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2b",
+      "variant": "rule",
+      "badge": "Word order and phonetics",
+      "title": "Contrast in speech: when Akkusativ comes in 1st position",
+      "body": "In natural dialogue an object in the `Akkusativ` is often placed at the very start of the sentence to contrast it with another using `aber`. Even there, the masculine article stays `den` or `deinen`, because the subject (`ich`) stands after the verb.\n\n## How contrast and stress work (Satzakzent)\n• **Position 1** — the item asked about (*Den Zucker…*, *Deine Lampe…*)\n• **Position 2** — the verb (*habe*, *brauche*, *hat*), followed right away by the subject (*ich*, *Mira*)\n• **Sentence stress (Satzakzent)** — in the reply, both contrasted words are stressed: *Nein, den **Zucker** habe ich nicht, aber das **Salz**.*",
+      "cards": [
+        {
+          "title": "Contrasting with haben",
+          "badge": "Satzakzent",
+          "lines": [
+            "Nina, hast du den **Zucker**? — Nein, **den Zucker** habe ich nicht, aber das **Salz**.\nNina, do you have the sugar? — No, I do not have the sugar, but I have the salt.",
+            "Hast du das **Brot**? — Nein, **das Brot** habe ich nicht, aber die **Brötchen**.\nDo you have the bread? — No, I do not have the bread, but I have the bread rolls."
+          ]
+        },
+        {
+          "title": "An ad and choosing with mein / dein",
+          "badge": "Akkusativ in 1st position",
+          "lines": [
+            "**Deine Lampe** brauche ich nicht. Aber ich kaufe **deinen Schrank**.\nI do not need your lamp. But I am buying your wardrobe.",
+            "Wo ist der Kaffee? — **Den Kaffee** hat Mira.\nWhere is the coffee? — Mira has the coffee (`Mira` is the subject, `den Kaffee` is Akkusativ)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Do not confuse 1st position with Nominativ",
+        "text": "In German, case is shown by the article rather than word order alone. In *Den Apfelsaft habe ich nicht*, `Apfelsaft` stands first, yet the subject is `ich`, so you need `den`, not `der`."
+      },
+      "examples": [
+        {
+          "de": "Oh, tut mir leid, den Apfelsaft habe ich nicht, aber die Milch.",
+          "ru": "Oh, sorry, I do not have the apple juice, but I have milk."
+        },
+        {
+          "de": "Hast du die Eier? — Nein, die Eier habe ich nicht, aber das Mehl.",
+          "ru": "Do you have the eggs? — No, I do not have the eggs, but I have flour."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-2c",
+      "variant": "swiss",
+      "badge": "In Switzerland · Kiosk",
+      "title": "Ordering at a kiosk, compound words and a Swiss menu",
+      "body": "At a kiosk or takeaway café (*Take-away*) you order with `Ich möchte …` (I would like…) or `Ich nehme …` (I will take…), so the name of the dish immediately takes the `Akkusativ`. If a word consists of two stems (**Kompositum** — compound noun), its gender and article are always set by the **last part**.",
+      "cards": [
+        {
+          "title": "What people order at a kiosk",
+          "badge": "Akkusativ",
+          "lines": [
+            "Ich möchte **einen** Hamburger und **ein** Mineralwasser.\nI would like a hamburger (`der Hamburger`) and a mineral water (`das Mineralwasser`).",
+            "Ich möchte **eine** Bratwurst mit Brot und **eine** Portion Pommes frites mit Ketchup.\nI would like a grilled sausage with bread and a portion of chips with ketchup.",
+            "Ich nehme **ein** Käsesandwich und **einen** Salat mit Ei und Speck.\nI will take a cheese sandwich and a salad with egg and bacon."
+          ]
+        },
+        {
+          "title": "Compound nouns (Komposita)",
+          "badge": "Gender from the last word",
+          "lines": [
+            "die Kartoffel + **der** Salat → **der** Kartoffelsalat\npotato salad (masculine, like `der Salat`)",
+            "die Orange + n + **der** Saft → **der** Orangensaft\norange juice (linking `-n-`, gender like `der Saft`)",
+            "die Tomate + n + **der** Salat → **der** Tomatensalat\ntomato salad (linking `-n-`, masculine)",
+            "die Früchte + **das** Brot → **das** Früchtebrot\nfruit bread (neuter, like `das Brot`)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Swiss kiosk and picnic menu",
+        "text": "• **das Wienerli, -** — Vienna sausage (*1 Paar Wienerli mit Kartoffelsalat*).\n• **die Glace, -** — ice cream (*Zimt-Glace* — cinnamon ice cream).\n• **das Cola, -s** — neuter in Switzerland (*Ich möchte ein Cola*).\n• **Rivella** — a classic Swiss fizzy drink made from milk whey.\n• **die Früchte** (Pl.) — the standard word for fruit in Switzerland.\n• **das Muulörgeli, -** — the Swiss word for a harmonica."
+      },
+      "examples": [
+        {
+          "de": "Ich möchte keinen Hamburger. Ich glaube, ich trinke nur einen Apfelsaft.",
+          "ru": "I do not want a hamburger. I think I will just drink apple juice."
+        },
+        {
+          "de": "Was möchtest du essen? — Ich möchte ein Paar Wienerli und ein Cola.",
+          "ru": "What do you want to eat? — I want a pair of Vienna sausages and a cola."
+        },
+        {
+          "de": "Marie möchte Glace, aber Mama hat keine Glace.",
+          "ru": "Marie wants ice cream, but Mum has no ice cream."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-3a",
+      "variant": "rule",
+      "badge": "Answers · Ja, Nein, Doch",
+      "title": "When to answer Doch instead of Ja",
+      "body": "To a question without a question word (**Ja-/Nein-Frage** — a question starting directly with the verb), German has three answers: `Ja`, `Nein` and `Doch`. The third word removes ambiguity in negative questions: `Nein` always confirms an absence, while `Doch` always contradicts the negation in the question.\n\n## How to choose the word for your answer\n• **Question without negation** — yes: `Ja`, no: `Nein`\n• **Question with nicht or kein, and you contradict it (+)** — only `Doch` (“Yes, actually there is / I do”)\n• **Question with nicht or kein, and you confirm the negation (−)** — `Nein` (“No, indeed not”)",
+      "table": {
+        "caption": "Pattern of answers Ja, Nein and Doch",
+        "headers": [
+          "Question",
+          "Positive (+)",
+          "Negative (−)"
+        ],
+        "rows": [
+          [
+            "**Möchtest du ein Wienerli?**\n*no negation*",
+            "**Ja**, gern.\n*Yes, with pleasure.*",
+            "**Nein**, danke.\n*No, thank you.*"
+          ],
+          [
+            "**Haben wir den Käse nicht dabei?**\n*has nicht*",
+            "**Doch!** Hier ist er.\n*Yes we do! Here it is.*",
+            "**Nein**, leider nicht.\n*No, unfortunately not.*"
+          ],
+          [
+            "**Hast du keinen Hunger mehr?**\n*has keinen*",
+            "**Doch.** Ich möchte Käse.\n*Yes I am. I want cheese.*",
+            "**Nein**, ich habe keinen Hunger.\n*No, I am not hungry.*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "The Nein trap in a negative question",
+        "text": "Do not answer “Yes, I don’t” to a negative question: if you have no dog, the answer in German is always `Nein` (*Hast du keinen Hund? — Nein.*). You use `Doch` only when contradicting the negation (*Doch, ich habe einen Hund* — Yes, I do)."
+      },
+      "examples": [
+        {
+          "de": "Sag mal, ist der Kuchen nicht gut? — Doch, er ist sehr gut.",
+          "ru": "Tell me, isn’t the cake tasty? — No, it is very tasty."
+        },
+        {
+          "de": "Spielst du nicht gern Fussball? — Doch. Aber ich habe keine Zeit.",
+          "ru": "Don’t you like playing football? — Yes, I do. But I have no time."
+        },
+        {
+          "de": "Kommt Elisabeth nicht? — Nein, sie hat keine Zeit.",
+          "ru": "Isn’t Elisabeth coming? — No, she has no time."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-3b",
+      "variant": "rule",
+      "badge": "The verb · nehmen",
+      "title": "The verb nehmen and a polite choice with lieber",
+      "body": "The verb `nehmen` (to take, to choose food or drinks) belongs to strong verbs with a stem-vowel change (**Vokalwechsel**). In `du` and `er/es/sie`, the vowel `e` changes to a short `i`, so the silent `h` disappears and `m` doubles.",
+      "table": {
+        "caption": "Conjugation of the verb nehmen",
+        "headers": [
+          "Person",
+          "Form of nehmen"
+        ],
+        "rows": [
+          [
+            "ich *I*",
+            "nehm**e**"
+          ],
+          [
+            "du *you*",
+            "**nimmst**"
+          ],
+          [
+            "er / es / sie *he / it / she*",
+            "**nimmt**"
+          ],
+          [
+            "wir *we*",
+            "nehm**en**"
+          ],
+          [
+            "ihr *you (friends)*",
+            "nehm**t**"
+          ],
+          [
+            "sie / Sie *they / you (formal)*",
+            "nehm**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "A polite alternative: lieber and Warum nicht?",
+        "text": "• **lieber** (rather, preferably) helps you politely name another option: *Aber ich möchte lieber Käse* (But I would rather have cheese) · *Marie möchte lieber eine Bratwurst* (Marie would rather have a grilled sausage). The conjunction `Aber` takes zero position, so word order after it stays normal.\n• **Warum nicht?** (Why not?) — a natural question when someone turns down an offer."
+      },
+      "examples": [
+        {
+          "de": "He, Luca! Nimmst du keine Wurst? — Nein, ich habe keinen Hunger.",
+          "ru": "Hey, Luca! Aren’t you taking a grilled sausage? — No, I am not hungry."
+        },
+        {
+          "de": "Nehmen Sie Milch und Zucker in den Kaffee? — Nein, danke.",
+          "ru": "Do you take milk and sugar in your coffee? — No, thank you."
+        },
+        {
+          "de": "Amélie nimmt den Hamburger. Nimmst du auch einen, Emmanuel?",
+          "ru": "Amélie is taking a hamburger. Will you take one too, Emmanuel?"
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4a",
+      "variant": "rule",
+      "badge": "Hobbies and preferences",
+      "title": "Free time, gern and words with Lieblings-",
+      "body": "To say that you enjoy doing something, simply add the adverb `gern` (gladly) after the verb: *Ich schwimme gern* (I like swimming). And to name your favourite thing, add the first part `Lieblings-` to a noun — the gender stays that of the second word.",
+      "cards": [
+        {
+          "title": "Talking about free time",
+          "badge": "Freizeit",
+          "lines": [
+            "**Was sind deine / Ihre Hobbys?** — Meine Hobbys sind Kochen und Lesen.\nWhat are your hobbies? — My hobbies are cooking and reading.",
+            "**Was machst du / machen Sie gern in der Freizeit?** — Ich tanze gern. Das macht Spass.\nWhat do you like doing in your free time? — I like dancing. It is fun.",
+            "**Ich finde Krimis gut / toll / super / interessant.**\nI think crime novels are good / great / super / interesting."
+          ]
+        },
+        {
+          "title": "Words with the prefix Lieblings-",
+          "badge": "mein vs meine",
+          "lines": [
+            "**mein** Lieblingsfilm / **mein** Lieblingsbuch / **mein** Lieblingsspiel / **mein** Lieblingsessen\nmy favourite film (`der`) / book (`das`) / game (`das`) / food (`das`)",
+            "**meine** Lieblingsmusik / **meine** Lieblingsfarbe\nmy favourite music (`die`) / colour (`die`)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Velo fahren, grillieren and leisure in Switzerland",
+        "text": "• In Switzerland a bicycle is called **das Velo, -s** (*Ich fahre gern Velo*).\n• To barbecue the Swiss way is **grillieren** (*Im Sommer grilliere ich gern*).\n• According to Swiss cultural statistics, in their free time people most often sing (`Singen`, 18 %), draw and paint (`Zeichnen, Malen`, 16 %), take photos and play instruments (15 % each)."
+      },
+      "examples": [
+        {
+          "de": "Ich spiele gern Fussball und ich schwimme viel.",
+          "ru": "I like playing football and I swim a lot."
+        },
+        {
+          "de": "Mein Lieblingsbuch ist «Die Säulen der Erde», meine Lieblingsmusik ist Rock.",
+          "ru": "My favourite book is “The Pillars of the Earth”, and my favourite music is rock."
+        },
+        {
+          "de": "Im Sommer fahre ich gern Velo und grilliere.",
+          "ru": "In summer I like cycling and barbecuing."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4b",
+      "variant": "rule",
+      "badge": "Grammar · Vokalwechsel",
+      "title": "Vowel change e → ie and e → i: lesen, treffen, nehmen",
+      "body": "Some strong verbs change their stem vowel in the present tense (*Präsens*) — **Vokalwechsel**. The main rule: the change happens **only in du and er/es/sie**, while in `ich`, `wir`, `ihr` and `sie/Sie` the stem stays unchanged.\n\n## Which other verbs change e\n• **e → ie** — `lesen` (`liest` — to read), `sehen` (`siehst, sieht` — to see), `fernsehen` (`siehst fern, sieht fern` — to watch TV)\n• **e → i** — `treffen` (`triffst, trifft` — to meet), `nehmen` (`nimmst, nimmt` — to take), `essen` (`isst` — to eat), `sprechen` (`sprichst, spricht` — to speak), `vergessen` (`vergisst` — to forget)",
+      "table": {
+        "caption": "Conjugation of lesen, treffen and nehmen",
+        "headers": [
+          "Person",
+          "lesen\n*e → ie*",
+          "treffen\n*e → i*",
+          "nehmen\n*e → i*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "lese",
+            "treffe",
+            "nehme"
+          ],
+          [
+            "**du**",
+            "**liest**",
+            "**triffst**",
+            "**nimmst**"
+          ],
+          [
+            "**er / es / sie**",
+            "**liest**",
+            "**trifft**",
+            "**nimmt**"
+          ],
+          [
+            "wir",
+            "lesen",
+            "treffen",
+            "nehmen"
+          ],
+          [
+            "ihr",
+            "lest",
+            "trefft",
+            "nehmt"
+          ],
+          [
+            "sie / Sie",
+            "lesen",
+            "treffen",
+            "nehmen"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Why du liest has no extra -s-",
+        "text": "The stem `les-` already ends in `s`, so in the `du` form only `-t` is added: `du liest` (identical to `er/sie liest`). `essen` (`du isst`) and `vergessen` (`du vergisst`) behave the same way."
+      },
+      "examples": [
+        {
+          "de": "Liest du viel, Halil? — Ja, sehr viel. Vor allem Krimis.",
+          "ru": "Do you read a lot, Khalil? — Yes, very much. Especially crime novels."
+        },
+        {
+          "de": "Und du, Chiara: Triffst du gern deine Freunde?",
+          "ru": "And you, Chiara: do you like meeting up with your friends?"
+        },
+        {
+          "de": "Gut, Jaime und Halil, ihr lest also gern. Trefft ihr auch gern Freunde?",
+          "ru": "Right, Jaime and Khalil, so you like reading. And do you like meeting up with friends too?"
+        }
+      ]
+    },
+    {
+      "id": "ins-06-4c",
+      "variant": "rule",
+      "badge": "Grammar · Vokalwechsel",
+      "title": "Change a → ä (fahren, schlafen) and word order about hobbies",
+      "body": "A second large group of strong verbs changes the vowel `a` to `ä` in `du` and `er/es/sie`: `fahren` (to drive/ride), `schlafen` (to sleep), `anfangen` (`fängt an`), `fallen` (`es fällt Regen`) and `gefallen` (`es gefällt mir`).",
+      "table": {
+        "caption": "Conjugation of verbs with a → ä",
+        "headers": [
+          "Person",
+          "fahren\n*to drive, to ride*",
+          "schlafen\n*to sleep*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "fahre",
+            "schlafe"
+          ],
+          [
+            "**du**",
+            "**fährst**",
+            "**schläfst**"
+          ],
+          [
+            "**er / es / sie**",
+            "**fährt**",
+            "**schläft**"
+          ],
+          [
+            "wir",
+            "fahren",
+            "schlafen"
+          ],
+          [
+            "ihr",
+            "fahrt",
+            "schlaft"
+          ],
+          [
+            "sie / Sie",
+            "fahren",
+            "schlafen"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Word order with In meiner Freizeit",
+          "badge": "Verb 2nd",
+          "lines": [
+            "Standard order: *Ich **treffe** in meiner Freizeit gern Freunde.*\nIn my free time I like meeting friends.",
+            "Starting with time: *In meiner Freizeit **treffe** ich gern Freunde.*\nThe whole phrase `In meiner Freizeit` takes 1st position, the verb stays 2nd, and `ich` moves to 3rd."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "The ihr form never changes the vowel",
+        "text": "When addressing a group of friends with `ihr`, the stem vowel always stays regular: `ihr fahrt`, `ihr schlaft`, `ihr lest`, `ihr trefft`, `ihr nehmt`."
+      },
+      "examples": [
+        {
+          "de": "Du fährst gern Velo? — Ja, und Pauline fährt auch gern Velo.",
+          "ru": "Do you like cycling? — Yes, and Paulina likes cycling too."
+        },
+        {
+          "de": "Chiara? Bist du noch da? Schläfst du?",
+          "ru": "Chiara? Are you still here? Are you sleeping?"
+        },
+        {
+          "de": "In meiner Freizeit treffe ich gern meine Freunde oder ich gehe spazieren.",
+          "ru": "In my free time I like meeting friends or going for a walk."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5a",
+      "variant": "rule",
+      "badge": "Verbs · finden and gefallen",
+      "title": "Two meanings of finden and how gefallen works",
+      "body": "When talking about hobbies and things, the verbs `finden` and `gefallen` come up constantly. `finden` has two different meanings, and with `gefallen` the subject flips — it is important not to mix up their cases.\n\n## Two meanings of finden\n• **To think, to judge** — `finden + Akkusativ + opinion`: *Chiara findet Hunde super.* (Chiara thinks dogs are great.) · *Wie findest du das Wetter heute?* (What do you think of today’s weather?) · *Ich finde Freunde wichtig.* (I find friends important.)\n• **To find an item** — `finden + Akkusativ`: *Said findet das Deutschbuch nicht.* (Said cannot find the German book.) · *Entschuldigung, wo finde ich Milch?* (Excuse me, where can I find milk?)\n\n## How a phrase with gefallen (to like) is built\n• **The subject is the item itself** — so the verb agrees with the thing, not the person: one item → `gefällt`, several → `gefallen`\n• **Who likes it** — goes in the dative (*Dativ*): `mir` (to me), `dir` (to you), `Ihnen` (to you, formal)",
+      "table": {
+        "caption": "Comparing finden and gefallen",
+        "headers": [
+          "Structure",
+          "Example and translation"
+        ],
+        "rows": [
+          [
+            "**finden** (opinion)\n*+ Akkusativ*",
+            "Ich finde **den Sommer** schön.\n*I like summer (I think it is nice).*"
+          ],
+          [
+            "**finden** (searching)\n*+ Akkusativ*",
+            "Tim findet **den Käse**.\n*Tim finds the cheese.*"
+          ],
+          [
+            "**gefällt** (sing.)\n*Nominativ + Dativ*",
+            "**Das Foto** gefällt mir sehr.\n*I like this photo very much.*"
+          ],
+          [
+            "**gefallen** (pl.)\n*Nominativ + Dativ*",
+            "Gefallen dir **Wolken** nicht?\n*Don’t you like clouds?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "der Norden versus den Sommer",
+        "text": "Compare two ways to say “I like”: after `finden` the item is in the Akkusativ (*Ich finde **den** Sommer schön*), while with `gefallen` the item itself is the subject in the Nominativ (*Mir gefällt **der** Norden* / *Der Herbst gefällt mir*)."
+      },
+      "examples": [
+        {
+          "de": "Hey, das ist total schön! Das Foto gefällt mir sehr.",
+          "ru": "Wow, that is stunningly beautiful! I like this photo very much."
+        },
+        {
+          "de": "Ich finde Wolken schön und ich fotografiere gern.",
+          "ru": "I like clouds, and I like taking photos."
+        },
+        {
+          "de": "Mir gefällt das Hobby von Karim. Ich spiele auch gern.",
+          "ru": "I like Karim’s hobby. I like playing too."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5b",
+      "variant": "rule",
+      "badge": "Reactions and phonetics",
+      "title": "Natural reactions in dialogue and pronouncing words in -en",
+      "body": "Short conversational phrases help you start a question naturally, keep a dialogue going, react to a small setback or politely decline.",
+      "table": {
+        "caption": "Short reactions in dialogue",
+        "headers": [
+          "Phrase",
+          "When to say it"
+        ],
+        "rows": [
+          [
+            "**Sag mal, …**",
+            "“Tell me…” — softly starting a question"
+          ],
+          [
+            "**Schau mal!**",
+            "“Look!” — drawing attention to something"
+          ],
+          [
+            "**Ja klar, …**",
+            "“Of course…” — confident agreement"
+          ],
+          [
+            "**Also gut.**",
+            "“Oh well / alright” — giving in after persuasion"
+          ],
+          [
+            "**Oh, wie dumm!**",
+            "“Oh, what a pity!” — reacting to a small setback"
+          ],
+          [
+            "**Kein Problem.**",
+            "“No problem” — reassuring someone"
+          ],
+          [
+            "**Leider nicht.**",
+            "“Unfortunately not” — polite refusal"
+          ],
+          [
+            "**immer dabei**",
+            "“always with me” (*Das Spiel habe ich immer dabei.*)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Pronouncing words in -en (Phonetik)",
+        "text": "The unstressed ending `-en` in German is pronounced very shortly, almost swallowing the `e`. Stress stays on the stem (**Wol**ken, **Wol**kenfotos, **ma**chen, **kei**nen, **spie**len, **kom**men), on the separable prefix `an-` (**an**fangen), after the unstressed `ge-` (ge**fal**len) or on the suffix `-ie-` (fotogra**fie**ren)."
+      },
+      "examples": [
+        {
+          "de": "Schau mal! Das hier ist mein Lieblingsfoto. — Stimmt, das gefällt mir sehr!",
+          "ru": "Look! This is my favourite photo. — Really, I like it very much!"
+        },
+        {
+          "de": "Oh, wie dumm! Wir haben kein Mehl mehr. — Kein Problem, ich gehe schnell einkaufen.",
+          "ru": "Oh, what a pity! We have no more flour. — No problem, I will pop to the shop."
+        },
+        {
+          "de": "Sag mal, sammelst du etwas? — Ja klar, ich sammle Wolkenfotos.",
+          "ru": "Tell me, do you collect anything? — Yes, of course, I collect photos of clouds."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5c",
+      "variant": "swiss",
+      "badge": "In Switzerland · SBB",
+      "title": "Train journeys: SBB timetables and tickets",
+      "body": "In Switzerland train timetables and tickets are most often checked on the **SBB CFF FFS** website or app (*Online-Fahrplan*). Knowing the form fields helps you book a trip quickly without mistakes.",
+      "table": {
+        "caption": "Main fields of the SBB form",
+        "headers": [
+          "Field or phrase",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "**Einfache Fahrt**",
+            "One-way journey"
+          ],
+          [
+            "**Hin- und Rückfahrt**",
+            "Return journey (`Hinfahrt` — outbound, `Rückfahrt` — return)"
+          ],
+          [
+            "**1. Klasse / 2. Klasse**",
+            "Carriage class"
+          ],
+          [
+            "**Ermässigung: keine / Halbtax**",
+            "Discount: no discount / with a Halbtax pass"
+          ],
+          [
+            "**Eingabe obligatorisch**",
+            "Required field"
+          ],
+          [
+            "**Preis CHF / Total CHF**",
+            "Price / total in Swiss francs"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Where Zug-Billette are bought",
+        "text": "Four expressions are useful in speech: `am Bahnhof` (at the station), `am Billett-Automaten` (at the ticket machine), `im Internet` (online), `mit dem Smartphone` (on a smartphone)."
+      },
+      "swissNote": {
+        "title": "SBB, Halbtax and the bicycle rule",
+        "text": "• **SBB CFF FFS** — Swiss Federal Railways (in three languages of the country).\n• **das Billett, -e** — ticket; **das Halbtax** — 50 % discount pass for public transport.\n• **das Velobillett** — ticket for an ordinary bicycle on the train. A folding bicycle in a bag (*zusammengeklappt und in einer Tasche*) can be carried free as hand luggage (*kostenlos als Handgepäck*)."
+      },
+      "examples": [
+        {
+          "de": "Monir wohnt in Lausanne und fährt am Wochenende mit dem Zug nach Basel.",
+          "ru": "Monir lives in Lausanne and travels to Basel by train at the weekend."
+        },
+        {
+          "de": "Er hat ein Halbtax-Abo und kauft seine Zug-Billette im Internet.",
+          "ru": "He has a Halbtax pass and buys train tickets online."
+        },
+        {
+          "de": "Zusammengeklappt und in einer Tasche können Sie das Velo kostenlos als Handgepäck mitnehmen.",
+          "ru": "When folded and in a bag, you can carry your bicycle free as hand luggage."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-5d",
+      "variant": "swiss",
+      "badge": "In Switzerland · Work",
+      "title": "Shift schedule: how to read an Arbeitsplan at Spitex",
+      "body": "In care services and shift work, tasks for the day are laid out in an **Arbeitsplan** table (work schedule): time, client’s surname and checkboxes for the required tasks.",
+      "cards": [
+        {
+          "title": "Shift and layout of the schedule",
+          "badge": "Arbeitsplan",
+          "lines": [
+            "**Frühdienst** — morning shift · **Pause** — break",
+            "**Klient / Klientin** — client · **Unterschrift** — signature"
+          ]
+        },
+        {
+          "title": "Care tasks",
+          "badge": "Aufgaben",
+          "lines": [
+            "**beim Aufstehen helfen** (help get up) · **duschen und Zähne putzen** (shower and brush teeth)",
+            "**Frühstück / Mittagessen machen** (make breakfast / lunch) · **beim Essen helfen** (help with eating)",
+            "**vorlesen / zusammen spielen** (read aloud / play together)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "What Spitex is and how time is written in the schedule",
+        "text": "• **Spitex** — Swiss home medical and domestic care service (short for *spitalexterne Hilfe und Pflege*).\n• In Swiss timetables and schedules, hours and minutes are often separated with a dot: `06.15–11.15 Uhr`."
+      },
+      "examples": [
+        {
+          "de": "Justyna arbeitet bei Spitex Pfäffikon. Sie hat Frühdienst von 06.15 bis 11.15 Uhr.",
+          "ru": "Justyna works at Spitex Pfäffikon. She has a morning shift from 06:15 to 11:15."
+        },
+        {
+          "de": "Von 09.30 bis 10.00 Uhr hat sie Pause.",
+          "ru": "From 09:30 to 10:00 she has a break."
+        }
+      ]
+    },
+    {
+      "id": "ins-06-6a",
+      "variant": "tip",
+      "badge": "Summary · Checklist",
+      "title": "Five common mistakes before the check",
+      "body": "A quick check of five places where precision is most often lost.",
+      "table": {
+        "caption": "A common mistake and the correct version",
+        "headers": [
+          "What not to do",
+          "What is correct"
+        ],
+        "rows": [
+          [
+            "Ich möchte ein Salat / eine Cola",
+            "**einen Salat** (`der → den / einen`), **ein Cola** (neuter in Switzerland)\n*In Akkusativ only the masculine gender changes*"
+          ],
+          [
+            "In Sommer / Ich finde im Sommer schön",
+            "**Im Sommer** (when?) · **Ich finde den Sommer schön** (Akkusativ) · **Mir gefällt der Norden** (Nominativ)"
+          ],
+          [
+            "Gefällt dir das Wetter nicht? — Ja!",
+            "**Doch!** (contradicting a negative question) / **Nein.** (confirming a negation)"
+          ],
+          [
+            "ihr liest / ihr fahrt → *fährt*?",
+            "**du liest / sie fährt**, but **ihr lest / ihr fahrt / ihr nehmt**\n*Vowel change only in `du` and `er/es/sie`*"
+          ],
+          [
+            "Es ist 25 Grad",
+            "**Es sind 25 Grad** (but **Es ist minus ein Grad**)\n*`finden` = “to think / judge” and “to find”*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Swiss markers of the lesson",
+        "text": "`das Velo` (`Velo fahren`) · `grillieren` · `die Glace` · `das Wienerli` · `das Cola` · `die Früchte` · `das Muulörgeli` · `das Billett / Velobillett / Halbtax` · `Spitex`."
+      },
+      "examples": [
+        {
+          "de": "Ich finde den Herbst schön. Im Herbst gibt es viele Farben.",
+          "ru": "I like autumn. In autumn there are many colours."
+        },
+        {
+          "de": "Gefällt dir das Wetter nicht? — Doch! Im Sommer fahre ich gern Velo und grilliere.",
+          "ru": "Don’t you like the weather? — Yes I do! In summer I like cycling and barbecuing."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 key phrases of the lesson",
+    "intro": "Core phrases from all topics of the lesson.",
+    "items": [
+      {
+        "de": "Wie ist das Wetter heute? — Die Sonne scheint und es sind 22 Grad.",
+        "ru": "What is the weather like today? — The sun is shining and it is 22 degrees."
+      },
+      {
+        "de": "Im Sommer ist es heiss, im Winter schneit es oft.",
+        "ru": "In summer it is hot, in winter it often snows."
+      },
+      {
+        "de": "Im Norden ist es windig, im Süden bleibt es sonnig.",
+        "ru": "In the north it is windy, in the south it stays sunny."
+      },
+      {
+        "de": "Hast du den Käse? — Nein, den Käse habe ich nicht.",
+        "ru": "Do you have the cheese? — No, I do not have the cheese."
+      },
+      {
+        "de": "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
+        "ru": "I would like a hamburger, a grilled sausage and a cola."
+      },
+      {
+        "de": "Hast du keinen Hunger mehr? — Doch, aber ich möchte lieber Käse.",
+        "ru": "Aren’t you hungry any more? — Yes I am, but I would rather eat cheese."
+      },
+      {
+        "de": "Nimmst du noch eine Glace? — Ja, gern!",
+        "ru": "Will you take an ice cream too? — Yes, with pleasure!"
+      },
+      {
+        "de": "Was machst du gern in der Freizeit? — Ich fahre gern Velo und treffe Freunde.",
+        "ru": "What do you like doing in your free time? — I like cycling and meeting friends."
+      },
+      {
+        "de": "Liest du gern Krimis? — Ja, mein Lieblingsbuch ist ein Krimi.",
+        "ru": "Do you like reading crime novels? — Yes, my favourite book is a crime novel."
+      },
+      {
+        "de": "Wie findest du das Foto? — Super, es gefällt mir sehr!",
+        "ru": "How do you like this photo? — Great, I like it very much!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Step 1",
+      "title": "Weather, seasons and compass points",
+      "subtitle": "Degrees, weather forecast, im Sommer / im Norden and favourite weather",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Step 2",
+      "title": "Akkusativ and ordering at a kiosk",
+      "subtitle": "der → den, contrast word order, compound words and Swiss menu",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Step 3",
+      "title": "The answer Doch and the verb nehmen",
+      "subtitle": "Ja / Nein / Doch to negative questions, lieber and conjugation of nehmen",
+      "minutes": 5,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Step 4",
+      "title": "Hobbies and verbs with Vokalwechsel",
+      "subtitle": "Free time, Velo fahren, Lieblings- and vowel change in lesen / treffen / fahren",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Step 5",
+      "title": "Reactions, SBB train trips and Spitex",
+      "subtitle": "finden and gefallen, reactions, pronouncing -en, SBB tickets and Spitex schedule",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-06-5d"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Summary",
+      "title": "Five common mistakes",
+      "subtitle": "Check of the main rules before practice",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-06-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l06-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l06-s1-01",
+      "stepId": "step-1",
+      "topic": "Step 1 · Weather and degrees",
+      "type": "choice",
+      "promptRu": "In Locarno it is warm, 25 degrees. Which phrase sounds right?",
+      "contextDe": "Die Sonne scheint. ___ 25 Grad.",
+      "options": [
+        "Es ist",
+        "Es sind",
+        "Es hat",
+        "Es bleibt"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "With all numbers except 1 you use `Es sind`: **Es sind 25 Grad.** (`Es ist` is only used with `ein Grad` or `minus ein Grad`)."
+    },
+    {
+      "id": "l06-s1-02",
+      "stepId": "step-1",
+      "topic": "Step 1 · Weather phrases",
+      "type": "match",
+      "promptRu": "Match the German weather phrase with its translation:",
+      "pairs": [
+        {
+          "left": "Es schneit.",
+          "right": "It is snowing."
+        },
+        {
+          "left": "Es ist bewölkt.",
+          "right": "It is cloudy."
+        },
+        {
+          "left": "Die Sonne scheint.",
+          "right": "The sun is shining."
+        },
+        {
+          "left": "Es ist windig.",
+          "right": "It is windy."
+        }
+      ],
+      "explanationRu": "The verbs `schneien` and `scheinen` describe an action, while the adjectives `bewölkt` and `windig` go with `Es ist`."
+    },
+    {
+      "id": "l06-s1-03",
+      "stepId": "step-1",
+      "topic": "Step 1 · Seasons and compass points",
+      "type": "cloze",
+      "promptRu": "Insert the right prepositions for the season, compass point and city:",
+      "parts": [
+        "",
+        " Winter ist es kalt. Basel liegt ",
+        " Norden und es regnet ",
+        " Bern."
+      ],
+      "bank": [
+        "Im",
+        "im",
+        "in",
+        "am"
+      ],
+      "answers": [
+        "Im",
+        "im",
+        "in"
+      ],
+      "translationRu": "In winter it is cold. Basel is in the north, and in Bern it is raining.",
+      "explanationRu": "Seasons and compass points always take `im` (`Im Winter`, `im Norden`), while cities take `in` (`in Bern`)."
+    },
+    {
+      "id": "l06-s1-04",
+      "stepId": "step-1",
+      "topic": "Step 1 · Favourite weather",
+      "type": "builder",
+      "promptRu": "Build a phrase saying you do not like rain at all (start with Regen):",
+      "translationRu": "I do not like rain at all.",
+      "correctTokens": [
+        "Regen",
+        "mag",
+        "ich",
+        "gar",
+        "nicht"
+      ],
+      "distractors": [
+        "finde",
+        "kein"
+      ],
+      "explanationRu": "The word `Regen` is moved to 1st position for emphasis, the verb **mag** is in 2nd position, followed by `ich` and the intensifier `gar nicht`."
+    },
+    {
+      "id": "l06-s2-01",
+      "stepId": "step-2",
+      "topic": "Step 2 · Akkusativ",
+      "type": "choice",
+      "promptRu": "Choose the right article in the Akkusativ for masculine (der Käse):",
+      "contextDe": "Sag mal, Sofia: Hast du ___ Käse?",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "After `haben` you need the Akkusativ. In the masculine, `der` changes to **den**: **Hast du den Käse?**"
+    },
+    {
+      "id": "l06-s2-02",
+      "stepId": "step-2",
+      "topic": "Step 2 · Contrast and word order",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue about groceries in the Akkusativ:",
+      "parts": [
+        "Hast du ",
+        " Apfelsaft? — Tut mir leid, ",
+        " Apfelsaft habe ich nicht, aber ",
+        " Milch."
+      ],
+      "bank": [
+        "den",
+        "den",
+        "die",
+        "der"
+      ],
+      "answers": [
+        "den",
+        "den",
+        "die"
+      ],
+      "translationRu": "Do you have the apple juice? — Sorry, I do not have the apple juice, but I have milk.",
+      "explanationRu": "`der Apfelsaft` in the Akkusativ → **den Apfelsaft** (even when it stands in 1st position); feminine `die Milch` does not change."
+    },
+    {
+      "id": "l06-s2-03",
+      "stepId": "step-2",
+      "topic": "Step 2 · Ordering at a Swiss kiosk",
+      "type": "dialogue",
+      "situationRu": "You order food and a drink at a Swiss kiosk",
+      "speakerName": "Kiosk seller",
+      "speakerLineDe": "Grüezi! Was möchten Sie bitte?",
+      "speakerLineRu": "Hello! What would you like?",
+      "options": [
+        "Ich möchte einen Hamburger, eine Bratwurst und ein Cola.",
+        "Ich möchte ein Hamburger, eine Bratwurst und einen Cola.",
+        "Ich möchte der Hamburger, die Bratwurst und das Cola.",
+        "Ich möchte keinen Hamburger, sondern ein Bratwurst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Hamburger` → **einen Hamburger**, `die Bratwurst` → **eine Bratwurst**, and Swiss `das Cola` is neuter → **ein Cola**."
+    },
+    {
+      "id": "l06-s2-04",
+      "stepId": "step-2",
+      "topic": "Step 2 · Compound words and Swiss food",
+      "type": "match",
+      "promptRu": "Match the word with its exact meaning:",
+      "pairs": [
+        {
+          "left": "die Glace",
+          "right": "ice cream"
+        },
+        {
+          "left": "das Wienerli",
+          "right": "Vienna sausage"
+        },
+        {
+          "left": "der Kartoffelsalat",
+          "right": "potato salad"
+        },
+        {
+          "left": "das Muulörgeli",
+          "right": "harmonica"
+        }
+      ],
+      "explanationRu": "`die Glace`, `das Wienerli` and `das Muulörgeli` are Swiss words; in `der Kartoffelsalat` the gender is set by the last word `der Salat`."
+    },
+    {
+      "id": "l06-s3-01",
+      "stepId": "step-3",
+      "topic": "Step 3 · Ja, Nein, Doch",
+      "type": "choice",
+      "promptRu": "Dad asks with a negation, but you do have the cheese with you. How do you answer?",
+      "contextDe": "Haben wir den Käse nicht dabei? — ___, hier ist er!",
+      "options": [
+        "Ja",
+        "Nein",
+        "Doch",
+        "Lieber"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "The question has `nicht`. To contradict the negation and say “Yes we do, the cheese is here!”, you need **Doch**."
+    },
+    {
+      "id": "l06-s3-02",
+      "stepId": "step-3",
+      "topic": "Step 3 · Dialogue with Doch",
+      "type": "dialogue",
+      "situationRu": "A friend thinks you do not like football, but in fact you do — you just have no time today",
+      "speakerName": "Tim",
+      "speakerLineDe": "Warum nicht? Spielst du nicht gern Fussball?",
+      "speakerLineRu": "Why not? Don’t you like playing football?",
+      "options": [
+        "Doch. Aber ich habe keine Zeit.",
+        "Ja. Aber ich habe keine Zeit.",
+        "Nein, ich spiele sehr gern Fussball.",
+        "Doch, ich spiele gar nicht gern Fussball."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The question is negative (`nicht gern`). A positive contradiction is built only with **Doch**: **Doch. Aber ich habe keine Zeit.**"
+    },
+    {
+      "id": "l06-s3-03",
+      "stepId": "step-3",
+      "topic": "Step 3 · The verb nehmen",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of the verb nehmen for “er/sie” and “du”:",
+      "parts": [
+        "Amélie ",
+        " den Hamburger. ",
+        " du auch einen Hamburger, Emmanuel?"
+      ],
+      "bank": [
+        "nimmt",
+        "Nimmst",
+        "nehmt",
+        "nehme"
+      ],
+      "answers": [
+        "nimmt",
+        "Nimmst"
+      ],
+      "translationRu": "Amélie is taking a hamburger. Will you take a hamburger too, Emmanuel?",
+      "explanationRu": "In `nehmen` with `du` and `er/es/sie`, `e` changes to `i`, `h` disappears, and `m` doubles: **Amélie nimmt**, **Nimmst du**."
+    },
+    {
+      "id": "l06-s3-04",
+      "stepId": "step-3",
+      "topic": "Step 3 · Choosing with lieber",
+      "type": "builder",
+      "promptRu": "Build a phrase saying you would rather have cheese:",
+      "translationRu": "But I would rather have cheese.",
+      "correctTokens": [
+        "Aber",
+        "ich",
+        "möchte",
+        "lieber",
+        "Käse"
+      ],
+      "distractors": [
+        "doch",
+        "nehmt"
+      ],
+      "explanationRu": "The conjunction `Aber` takes zero position, `ich` takes 1st, the verb **möchte** 2nd, then `lieber Käse`."
+    },
+    {
+      "id": "l06-s4-01",
+      "stepId": "step-4",
+      "topic": "Step 4 · Hobbies and Lieblings-",
+      "type": "match",
+      "promptRu": "Match the word with the prefix Lieblings- with the right form of mein / meine:",
+      "pairs": [
+        {
+          "left": "Mein Lieblingsfilm",
+          "right": "ist Skyfall."
+        },
+        {
+          "left": "Meine Lieblingsmusik",
+          "right": "ist Rock."
+        },
+        {
+          "left": "Mein Lieblingsbuch",
+          "right": "ist ein Krimi."
+        },
+        {
+          "left": "Meine Lieblingsfarbe",
+          "right": "ist Blau."
+        }
+      ],
+      "explanationRu": "`der Film` and `das Buch` → **Mein**, while feminine `die Musik` and `die Farbe` → **Meine**."
+    },
+    {
+      "id": "l06-s4-02",
+      "stepId": "step-4",
+      "topic": "Step 4 · Swiss leisure",
+      "type": "choice",
+      "promptRu": "How do people naturally say in Switzerland “In summer I like cycling and barbecuing”?",
+      "options": [
+        "Im Sommer fahre ich gern Velo und grilliere.",
+        "Im Sommer fahren ich gern Velo und grilliert.",
+        "Am Sommer fährt ich gern Velo und grillieren.",
+        "Im Sommer fährst ich gern Velo und grilliere."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Seasons take `im` (`Im Sommer`), for `ich` the vowel in `fahren` does not change (`fahre`), and the Swiss words are **Velo** and **grillieren**."
+    },
+    {
+      "id": "l06-s4-03",
+      "stepId": "step-4",
+      "topic": "Step 4 · Vokalwechsel in chat",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of the verbs lesen, fahren and treffen:",
+      "parts": [
+        "",
+        " du viel, Halil? — Ja, sehr viel. Und du, Chiara: ",
+        " du gern Velo und ",
+        " du gern Freunde?"
+      ],
+      "bank": [
+        "Liest",
+        "fährst",
+        "triffst",
+        "lest"
+      ],
+      "answers": [
+        "Liest",
+        "fährst",
+        "triffst"
+      ],
+      "translationRu": "Do you read a lot, Khalil? — Yes, very much. And you, Chiara: do you like cycling and meeting up with friends?",
+      "explanationRu": "In the `du` form all three vowel changes apply: `lesen → liest`, `fahren → fährst`, `treffen → triffst`."
+    },
+    {
+      "id": "l06-s4-04",
+      "stepId": "step-4",
+      "topic": "Step 4 · Word order about hobbies",
+      "type": "builder",
+      "promptRu": "Build a phrase about free time (start with In meiner Freizeit):",
+      "translationRu": "In my free time I like meeting friends.",
+      "correctTokens": [
+        "In",
+        "meiner",
+        "Freizeit",
+        "treffe",
+        "ich",
+        "gern",
+        "Freunde"
+      ],
+      "distractors": [
+        "triffst",
+        "trefft"
+      ],
+      "explanationRu": "The time phrase `In meiner Freizeit` takes 1st position, the verb **treffe** (for `ich` without vowel change) is in 2nd, followed by `ich gern Freunde`."
+    },
+    {
+      "id": "l06-s5-01",
+      "stepId": "step-5",
+      "topic": "Step 5 · Two meanings of finden",
+      "type": "choice",
+      "promptRu": "In which sentence does the verb finden mean “to think / judge”, not “to find an item”?",
+      "options": [
+        "Ich finde mein Smartphone nicht.",
+        "Entschuldigung, wo finde ich Milch?",
+        "Chiara findet Hunde super.",
+        "Tim findet den Käse."
+      ],
+      "correctIndex": 2,
+      "explanationRu": "**Chiara findet Hunde super** is an opinion (“Chiara thinks dogs are great”). The other three sentences are about looking for an item."
+    },
+    {
+      "id": "l06-s5-02",
+      "stepId": "step-5",
+      "topic": "Step 5 · Reactions in dialogue",
+      "type": "dialogue",
+      "situationRu": "A friend notices there is no flour left at home for crêpes, but you will pop to the shop",
+      "speakerName": "Karim",
+      "speakerLineDe": "Oh, wie dumm! Wir haben kein Mehl mehr.",
+      "speakerLineRu": "Oh, what a pity! We have no more flour.",
+      "options": [
+        "Kein Problem. Ich gehe schnell einkaufen.",
+        "Leider nicht. Das Foto gefällt mir sehr.",
+        "Ja klar, ich sammle Wolkenfotos.",
+        "Schau mal! Es sind minus zwei Grad."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To a minor setback (`Oh, wie dumm!`) you calmly reply **Kein Problem** (No problem) and offer a solution."
+    },
+    {
+      "id": "l06-s5-03",
+      "stepId": "step-5",
+      "topic": "Step 5 · SBB and tickets in Switzerland",
+      "type": "choice",
+      "promptRu": "Monir has a folding bicycle in a bag (zusammengeklappt und in einer Tasche). Does he need a Velobillett on an SBB train?",
+      "options": [
+        "Nein, er kann es kostenlos als Handgepäck mitnehmen.",
+        "Ja, jedes Velo braucht immer zwei Billette.",
+        "Ja, aber nur in der 1. Klasse.",
+        "Nein, Velos sind in Zügen verboten."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Under SBB rules an ordinary bicycle needs a `Velobillett`, whereas a folding bicycle in a bag travels **free as hand luggage** (`kostenlos als Handgepäck`)."
+    },
+    {
+      "id": "l06-s5-04",
+      "stepId": "step-5",
+      "topic": "Step 5 · SBB trains and Spitex schedule",
+      "type": "match",
+      "promptRu": "Match the term from the SBB timetable and Spitex schedule with its meaning:",
+      "pairs": [
+        {
+          "left": "Hin- und Rückfahrt",
+          "right": "return journey"
+        },
+        {
+          "left": "Halbtax",
+          "right": "50 % discount pass"
+        },
+        {
+          "left": "Frühdienst",
+          "right": "morning shift"
+        },
+        {
+          "left": "beim Aufstehen helfen",
+          "right": "to help get up"
+        }
+      ],
+      "explanationRu": "`Hin- und Rückfahrt` and `Halbtax` appear when buying SBB tickets, while `Frühdienst` and `beim Aufstehen helfen` appear in a Spitex work schedule."
+    },
+    {
+      "id": "l06-s6-01",
+      "stepId": "step-6",
+      "topic": "Summary · der, den, im",
+      "type": "cloze",
+      "promptRu": "Choose the right word (der, den or im) for the season and compass point:",
+      "parts": [
+        "Ich finde ",
+        " Sommer schön. ",
+        " Sommer ist es warm. Mir gefällt ",
+        " Norden."
+      ],
+      "bank": [
+        "den",
+        "Im",
+        "der",
+        "dem"
+      ],
+      "answers": [
+        "den",
+        "Im",
+        "der"
+      ],
+      "translationRu": "I like summer. In summer it is warm. I like the north.",
+      "explanationRu": "After `finden` you need the Akkusativ (`den Sommer`), “in summer” is `Im Sommer`, and with `gefallen` the subject is in the Nominativ (`der Norden`)."
+    },
+    {
+      "id": "l06-s6-02",
+      "stepId": "step-6",
+      "topic": "Summary · Akkusativ endings",
+      "type": "choice",
+      "promptRu": "Choose the sentence without a single mistake in Akkusativ articles:",
+      "options": [
+        "Mama hat keinen Kuchen, aber sie hat einen Salat und eine Bratwurst.",
+        "Mama hat kein Kuchen, aber sie hat einen Salat und eine Bratwurst.",
+        "Mama hat keinen Kuchen, aber sie hat ein Salat und eine Bratwurst.",
+        "Mama hat keine Kuchen, aber sie hat einen Salat und einen Bratwurst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Kuchen` → **keinen Kuchen**, `der Salat` → **einen Salat**, `die Bratwurst` → **eine Bratwurst**."
+    },
+    {
+      "id": "l06-s6-03",
+      "stepId": "step-6",
+      "topic": "Summary · Question with du and Doch",
+      "type": "dialogue",
+      "situationRu": "The other person is surprised that you do not like today’s weather, while you like it a lot",
+      "speakerName": "Paulina",
+      "speakerLineDe": "Gefällt dir das Wetter heute nicht?",
+      "speakerLineRu": "Don’t you like the weather today?",
+      "options": [
+        "Doch! Es ist warm und die Sonne scheint.",
+        "Ja! Es ist warm und die Sonne scheint.",
+        "Nein! Es ist warm und die Sonne scheint.",
+        "Doch, das Wetter ist leider schlecht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To a negative question (`nicht`), a positive contradiction always starts with **Doch**."
+    },
+    {
+      "id": "l06-s6-04",
+      "stepId": "step-6",
+      "topic": "Summary · Building a question about hobbies",
+      "type": "builder",
+      "promptRu": "Build a question with du about free time:",
+      "translationRu": "What do you do in your free time?",
+      "correctTokens": [
+        "Was",
+        "machst",
+        "du",
+        "in",
+        "der",
+        "Freizeit"
+      ],
+      "distractors": [
+        "machen",
+        "den"
+      ],
+      "explanationRu": "In a W-question `Was` is in 1st position, the verb **machst** in 2nd, then `du` and `in der Freizeit` (`die Freizeit` after `in` gives `in der Freizeit` here)."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-06-a",
+      "badge": "Section A · Weather",
+      "title": "Weather, seasons and compass points",
+      "subtitle": "Degrees, forecast, im Sommer / im Norden and favourite weather",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-06-b",
+      "badge": "Section B · Akkusativ",
+      "title": "Akkusativ and ordering at a kiosk",
+      "subtitle": "den / einen / keinen / meinen, compound words and Swiss menu",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-06-c",
+      "badge": "Section C · Doch",
+      "title": "Ja / Nein / Doch and nehmen",
+      "subtitle": "Negative questions, choosing with lieber and forms of nehmen",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-06-d",
+      "badge": "Sections D–E · Hobbies",
+      "title": "Hobbies, Vokalwechsel, reactions and SBB",
+      "subtitle": "lesen, treffen, fahren, Lieblings-, finden, gefallen and tickets",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-06-test",
+      "badge": "Summary",
+      "title": "Final practice",
+      "subtitle": "Mixed practice of all rules, Swiss words and spelling",
+      "stepId": "step-6"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l06-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Weather in Swiss cities",
+      "type": "choice",
+      "promptRu": "On the weather map, St. Moritz is −1 °C and snowing. Which phrase fits?",
+      "options": [
+        "Es ist minus ein Grad und es schneit.",
+        "Es sind minus ein Grad und es regnet.",
+        "Es ist minus ein Grad und die Sonne scheint.",
+        "Es sind eins Grad und es ist heiss."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With 1 you use `Es ist` (**Es ist minus ein Grad**), and “it is snowing” is **es schneit**."
+    },
+    {
+      "id": "l06-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Temperature below zero",
+      "type": "choice",
+      "promptRu": "How else can you say “minus zwei Grad” in German?",
+      "options": [
+        "zwei Grad unter Null",
+        "zwei Grad über Null",
+        "plus zwei Grad",
+        "bis zu zwei Grad"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Negative temperatures can be stated in two ways: `minus zwei Grad` or **zwei Grad unter Null** (two degrees below zero)."
+    },
+    {
+      "id": "l06-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Weather forecast",
+      "type": "cloze",
+      "promptRu": "Complete the weather forecast with words from the report:",
+      "parts": [
+        "Am Vormittag ",
+        " Regen. Am Nachmittag ",
+        " es trocken und die Temperaturen ",
+        " auf 16 Grad."
+      ],
+      "bank": [
+        "fällt",
+        "bleibt",
+        "steigen",
+        "sinken"
+      ],
+      "answers": [
+        "fällt",
+        "bleibt",
+        "steigen"
+      ],
+      "translationRu": "Before midday it rains. In the afternoon it will stay dry, and temperatures will rise to 16 degrees.",
+      "explanationRu": "Fixed forecast phrases: `Es fällt Regen` (rain falls), `es bleibt trocken` (it stays dry), `die Temperaturen steigen auf …` (temperatures rise to…)."
+    },
+    {
+      "id": "l06-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Negating weather",
+      "type": "choice",
+      "promptRu": "Choose the right negation of “Es regnet und es ist windig”:",
+      "options": [
+        "Nein, es regnet nicht und es ist nicht windig.",
+        "Nein, es nicht regnet und es nicht ist windig.",
+        "Nein, es regnet kein und es ist kein windig.",
+        "Nein, es ist nicht regnet und es windig nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With a verb (`es regnet nicht`) and an adjective (`es ist nicht windig`), `nicht` goes after the verb."
+    },
+    {
+      "id": "l06-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Map of Switzerland",
+      "type": "match",
+      "promptRu": "Match the Swiss city with its location on the map:",
+      "pairs": [
+        {
+          "left": "Basel",
+          "right": "im Norden"
+        },
+        {
+          "left": "Locarno",
+          "right": "im Süden"
+        },
+        {
+          "left": "Chur",
+          "right": "im Osten"
+        },
+        {
+          "left": "Genf",
+          "right": "im Südwesten"
+        }
+      ],
+      "explanationRu": "Compass points always take `im`: Basel in the north, Locarno in the south, Chur in the east, Geneva in the southwest."
+    },
+    {
+      "id": "l06-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Time prepositions",
+      "type": "cloze",
+      "promptRu": "Pick the right preposition (im, am, um or in) for each phrase:",
+      "parts": [
+        "",
+        " Frühling ist es angenehm. ",
+        " Montag arbeiten wir ",
+        " drei Uhr und ",
+        " der Nacht schneit es."
+      ],
+      "bank": [
+        "Im",
+        "Am",
+        "um",
+        "in"
+      ],
+      "answers": [
+        "Im",
+        "Am",
+        "um",
+        "in"
+      ],
+      "translationRu": "In spring it is pleasant. On Monday we work at three o’clock, and at night it snows.",
+      "explanationRu": "Season → `Im Frühling`, day of the week → `Am Montag`, clock time → `um drei Uhr`, exception “at night” → `in der Nacht`."
+    },
+    {
+      "id": "l06-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Holiday postcard",
+      "type": "choice",
+      "promptRu": "How do you correctly write on a postcard “It is very hot and 35 degrees. Best wishes, Dorothea”?",
+      "options": [
+        "Es ist sehr heiss und es sind 35 Grad. Liebe Grüsse Dorothea",
+        "Es ist sehr heiss und es ist 35 Grad. Liebe Grüsse, Dorothea",
+        "Es sind sehr heiss und es sind 35 Grad. Liebe Grüsse! Dorothea",
+        "Es ist sehr heiss und es sind 35 Grads. Liebe Grüsse Dorothea"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With 35 you use `Es sind`, the word `Grad` does not take `-s`, and after `Liebe Grüsse` in Switzerland no punctuation is put."
+    },
+    {
+      "id": "l06-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Seasons in Davos",
+      "type": "cloze",
+      "promptRu": "Complete the story about the weather in Spain and in Davos:",
+      "parts": [
+        "Der ",
+        " in der Schweiz ist super. In Spanien ist es oft sehr ",
+        ". Aber hier in Davos finde ich ",
+        " toll!"
+      ],
+      "bank": [
+        "Winter",
+        "heiss",
+        "Schnee",
+        "Regen"
+      ],
+      "answers": [
+        "Winter",
+        "heiss",
+        "Schnee"
+      ],
+      "translationRu": "Winter in Switzerland is great. In Spain it is often very hot. But here in Davos I really like the snow!",
+      "explanationRu": "The contrast is between hot Spain (`heiss`) and winter Davos (`Winter`, `Schnee`)."
+    },
+    {
+      "id": "l06-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Weather dialogue",
+      "type": "dialogue",
+      "situationRu": "An acquaintance asks what your favourite weather is",
+      "speakerName": "Lukas",
+      "speakerLineDe": "Was ist dein Lieblingswetter?",
+      "speakerLineRu": "What is your favourite weather?",
+      "options": [
+        "Ich mag Wind. Dann gehe ich spazieren, das ist angenehm.",
+        "Im Norden ist es leider stark bewölkt.",
+        "Es sind minus zwei Grad und es schneit.",
+        "Am Bodensee sinken die Temperaturen auf 10 Grad."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To a question about favourite weather you answer with `Ich mag …` or `Ich finde … gut`: **Ich mag Wind. Dann gehe ich spazieren.**"
+    },
+    {
+      "id": "l06-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-06-a",
+      "topic": "A · Building a forecast",
+      "type": "builder",
+      "promptRu": "Build a phrase from the weather forecast about eastern Switzerland:",
+      "translationRu": "Especially in eastern Switzerland it rains.",
+      "correctTokens": [
+        "Vor",
+        "allem",
+        "in",
+        "der",
+        "Ostschweiz",
+        "fällt",
+        "Regen"
+      ],
+      "distractors": [
+        "fallen",
+        "im"
+      ],
+      "explanationRu": "`Vor allem in der Ostschweiz` takes 1st position, the verb **fällt** is in 2nd, followed by `Regen`."
+    },
+    {
+      "id": "l06-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Nominativ vs Akkusativ",
+      "type": "choice",
+      "promptRu": "In which sentence is the word “Kuchen” in the Akkusativ?",
+      "options": [
+        "Der Schokoladekuchen ist sehr gut.",
+        "Wo ist der Kuchen?",
+        "Meine Mutter macht den Kuchen.",
+        "Ist das ein Kuchen?"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "In **Meine Mutter macht den Kuchen**, mum is the subject (Nominativ) and the cake is the direct object after `machen` (Akkusativ → **den Kuchen**)."
+    },
+    {
+      "id": "l06-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Picnic: ein / eine / einen",
+      "type": "cloze",
+      "promptRu": "Choose the right articles in the Akkusativ for the picnic:",
+      "parts": [
+        "Ich habe ",
+        " Käsesandwich, ",
+        " Kuchen und ",
+        " Birne für das Picknick."
+      ],
+      "bank": [
+        "ein",
+        "einen",
+        "eine",
+        "einer"
+      ],
+      "answers": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "translationRu": "I have a cheese sandwich, a cake and a pear for the picnic.",
+      "explanationRu": "`das Käsesandwich` → **ein**, `der Kuchen` (masc. in Akkusativ) → **einen**, `die Birne` → **eine**."
+    },
+    {
+      "id": "l06-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Shopping: zero article in the plural",
+      "type": "choice",
+      "promptRu": "In the plural there is no indefinite article. Which sentence is correct?",
+      "options": [
+        "Wir brauchen Brötchen, eine Flasche Wasser und Früchte.",
+        "Wir brauchen ein Brötchen, eine Flasche Wasser und eine Früchte.",
+        "Wir brauchen einen Brötchen, ein Flasche Wasser und Früchte.",
+        "Wir brauchen Brötchen, einen Flasche Wasser und kein Früchte."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Brötchen` and `Früchte` in the plural take no article, while `die Flasche` is feminine → **eine Flasche Wasser**."
+    },
+    {
+      "id": "l06-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Negation kein in the Akkusativ",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms kein / keine / keinen:",
+      "parts": [
+        "Tut mir leid, wir haben ",
+        " Tomaten, ",
+        " Kaffee und ",
+        " Salz mehr."
+      ],
+      "bank": [
+        "keine",
+        "keinen",
+        "kein",
+        "keiner"
+      ],
+      "answers": [
+        "keine",
+        "keinen",
+        "kein"
+      ],
+      "translationRu": "Unfortunately we have no more tomatoes, coffee and salt.",
+      "explanationRu": "Plural `die Tomaten` → **keine**, masc. `der Kaffee` → **keinen**, neuter `das Salz` → **kein**."
+    },
+    {
+      "id": "l06-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · mein / dein in the Akkusativ",
+      "type": "cloze",
+      "promptRu": "Paula and a friend are discussing buying furniture. Insert the right forms of mein / dein:",
+      "parts": [
+        "Ich verkaufe ",
+        " Schrank und ",
+        " Lampe. — Super, ich kaufe ",
+        " Schrank!"
+      ],
+      "bank": [
+        "meinen",
+        "meine",
+        "deinen",
+        "dein"
+      ],
+      "answers": [
+        "meinen",
+        "meine",
+        "deinen"
+      ],
+      "translationRu": "I am selling my wardrobe and my lamp. — Great, I will buy your wardrobe!",
+      "explanationRu": "`der Schrank` in the Akkusativ gets the ending `-en` (**meinen / deinen Schrank**), while feminine `die Lampe` keeps `-e` (**meine Lampe**)."
+    },
+    {
+      "id": "l06-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Elena’s new flat",
+      "type": "choice",
+      "promptRu": "Elena writes to a friend about her new flat and furniture. Choose the right option:",
+      "contextDe": "Ich habe schon ___ Tisch, ___ Bett und ___ Sofa, aber noch ___ Fernseher.",
+      "options": [
+        "einen · ein · ein · keinen",
+        "ein · einen · ein · kein",
+        "einen · ein · eine · keine",
+        "ein · ein · ein · keinen"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Masculine `der Tisch` and `der Fernseher` → **einen** and **keinen**; neuter `das Bett` and `das Sofa` → **ein**."
+    },
+    {
+      "id": "l06-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Compound nouns (Komposita)",
+      "type": "match",
+      "promptRu": "Identify the article of each compound word from its last part:",
+      "pairs": [
+        {
+          "left": "der Orangensaft",
+          "right": "from der Saft (masculine)"
+        },
+        {
+          "left": "das Früchtebrot",
+          "right": "from das Brot (neuter)"
+        },
+        {
+          "left": "die Zimt-Glace",
+          "right": "from die Glace (feminine)"
+        },
+        {
+          "left": "das Schinkensandwich",
+          "right": "from das Sandwich (neuter)"
+        }
+      ],
+      "explanationRu": "The gender of a compound noun always matches the gender of its last part (`Saft`, `Brot`, `Glace`, `Sandwich`)."
+    },
+    {
+      "id": "l06-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Contrast reply",
+      "type": "dialogue",
+      "situationRu": "In the kitchen Nina asks whether you have sugar, but you only have salt",
+      "speakerName": "Nina",
+      "speakerLineDe": "Hast du den Zucker?",
+      "speakerLineRu": "Do you have the sugar?",
+      "options": [
+        "Nein, den Zucker habe ich nicht, aber das Salz.",
+        "Nein, der Zucker habe ich nicht, aber das Salz.",
+        "Nein, den Zucker ich habe nicht, aber den Salz.",
+        "Ja, den Zucker habe ich nicht, aber das Salz."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The object `den Zucker` in the Akkusativ stands in 1st position, the verb **habe** in 2nd, then `ich nicht, aber das Salz`."
+    },
+    {
+      "id": "l06-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Who has what",
+      "type": "choice",
+      "promptRu": "Who is holding the coffee in “Den Kaffee hat Mira”?",
+      "options": [
+        "Mira (den Kaffee is the object in Akkusativ, Mira is the subject)",
+        "The coffee (it comes first in the sentence)",
+        "The speaker (ich)",
+        "Nobody, the coffee is lost"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The article `den` clearly shows the Akkusativ (object), so **Mira** is the one acting (subject in Nominativ)."
+    },
+    {
+      "id": "l06-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-06-b",
+      "topic": "B · Building an order",
+      "type": "builder",
+      "promptRu": "Build an order for chips with ketchup:",
+      "translationRu": "I would like a portion of chips with ketchup, please.",
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "bitte",
+        "eine",
+        "Portion",
+        "Pommes",
+        "frites",
+        "mit",
+        "Ketchup"
+      ],
+      "distractors": [
+        "einen",
+        "ein"
+      ],
+      "explanationRu": "`die Portion` is feminine → **eine Portion**, followed by `Pommes frites mit Ketchup`."
+    },
+    {
+      "id": "l06-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Negative question",
+      "type": "choice",
+      "promptRu": "A guest asks whether the coffee is cold, but the coffee is still warm. How do you answer?",
+      "contextDe": "Ist der Kaffee schon kalt? — ___, er ist noch sehr warm.",
+      "options": [
+        "Nein",
+        "Doch",
+        "Ja",
+        "Lieber"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The question is **positive** (it has no `nicht` or `kein`), so for a negative answer you need ordinary **Nein** — `Doch` does not fit here."
+    },
+    {
+      "id": "l06-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Answering Doch to nicht",
+      "type": "choice",
+      "promptRu": "A friend thinks the cake is not tasty, but it is great. How do you contradict?",
+      "contextDe": "Sag mal, ist der Kuchen nicht gut? — ___, er ist sehr gut!",
+      "options": [
+        "Ja",
+        "Doch",
+        "Nein",
+        "Warum"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "The question has `nicht`. To contradict and say “Yes it is, it is very tasty!”, you use **Doch**."
+    },
+    {
+      "id": "l06-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Confirming a negation",
+      "type": "choice",
+      "promptRu": "You really do not have a dog. What do you answer to a question with keinen?",
+      "contextDe": "Wie bitte? Du hast keinen Hund? — ___.",
+      "options": [
+        "Ja",
+        "Doch",
+        "Nein",
+        "Gern"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "When you confirm a negation (“No, I don’t have a dog”), in German you always answer **Nein**."
+    },
+    {
+      "id": "l06-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Three answers side by side",
+      "type": "cloze",
+      "promptRu": "Complete the three mini-dialogues with Ja, Nein and Doch:",
+      "parts": [
+        "Hast du Zucker? — ",
+        ", hier bitte. · Kommt Elisabeth nicht? — ",
+        ", sie hat keine Zeit. · Hast du keinen Durst? — ",
+        ", ich möchte ein Wasser!"
+      ],
+      "bank": [
+        "Ja",
+        "Nein",
+        "Doch",
+        "Gern"
+      ],
+      "answers": [
+        "Ja",
+        "Nein",
+        "Doch"
+      ],
+      "translationRu": "Do you have sugar? — Yes, here you are. · Isn’t Elisabeth coming? — No, she has no time. · Aren’t you thirsty? — Yes I am, I want water!",
+      "explanationRu": "Positive question + yes → **Ja**; negative question + confirming negation → **Nein**; negative question + contradiction → **Doch**."
+    },
+    {
+      "id": "l06-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Question–answer pairs",
+      "type": "match",
+      "promptRu": "Match each question with a logical answer:",
+      "pairs": [
+        {
+          "left": "Möchtest du Apfelsaft?",
+          "right": "Nein, danke. Ich habe keinen Durst."
+        },
+        {
+          "left": "Hast du keinen Durst?",
+          "right": "Doch. Ich habe Durst und Hunger."
+        },
+        {
+          "left": "Nimmst du keinen Zucker?",
+          "right": "Doch, ich nehme Zucker, aber keine Milch."
+        },
+        {
+          "left": "Nimmst du den Fisch?",
+          "right": "Nein, ich glaube, ich esse eine Pizza."
+        }
+      ],
+      "explanationRu": "Questions with `keinen` take a contradiction with **Doch**, while positive questions take ordinary `Ja` or `Nein`."
+    },
+    {
+      "id": "l06-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · The verb nehmen (ihr)",
+      "type": "choice",
+      "promptRu": "A waiter addresses a group of friends using ihr. Choose the right form of nehmen:",
+      "contextDe": "Ihr ___ doch noch Apfelkuchen, oder?",
+      "options": [
+        "nimmt",
+        "nimmst",
+        "nehmt",
+        "nehmen"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "With `ihr` the stem vowel never changes: **ihr nehmt** (not `nimmt`)."
+    },
+    {
+      "id": "l06-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · The verb nehmen in a café",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of nehmen for “Sie”, “wir” and “ich”:",
+      "parts": [
+        "",
+        " Sie Milch in den Kaffee? · Was ",
+        " wir: Weissbrot oder Vollkornbrot? · Ich ",
+        " ein Cola."
+      ],
+      "bank": [
+        "Nehmen",
+        "nehmen",
+        "nehme",
+        "nimmt"
+      ],
+      "answers": [
+        "Nehmen",
+        "nehmen",
+        "nehme"
+      ],
+      "translationRu": "Do you take milk in your coffee? · What shall we take: white bread or wholemeal bread? · I will take a cola.",
+      "explanationRu": "With `Sie` and `wir` the form is `nehmen`, with `ich` — `nehme` (without vowel change)."
+    },
+    {
+      "id": "l06-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Dialogue about Philipp",
+      "type": "dialogue",
+      "situationRu": "The other woman is sure Philipp does not work in this town, but in fact he works here as a graphic designer",
+      "speakerName": "Lena",
+      "speakerLineDe": "Arbeitet er nicht hier?",
+      "speakerLineRu": "Doesn’t he work here?",
+      "options": [
+        "Doch, er arbeitet hier. Er ist Grafiker.",
+        "Ja, er arbeitet hier. Er ist Grafiker.",
+        "Nein, er arbeitet hier. Er ist Grafiker.",
+        "Doch, er arbeitet nicht hier."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Question with `nicht`, positive fact → only **Doch, er arbeitet hier.**"
+    },
+    {
+      "id": "l06-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Question with keinen",
+      "type": "builder",
+      "promptRu": "Build a negative question to a friend about a sausage:",
+      "translationRu": "Aren’t you taking a sausage?",
+      "correctTokens": [
+        "Nimmst",
+        "du",
+        "keine",
+        "Wurst"
+      ],
+      "distractors": [
+        "Nehmst",
+        "keinen"
+      ],
+      "explanationRu": "In a Ja-/Nein-question the verb **Nimmst** stands in 1st position, and `die Wurst` is feminine → **keine Wurst**."
+    },
+    {
+      "id": "l06-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-06-c",
+      "topic": "C · Negative question with nicht",
+      "type": "choice",
+      "promptRu": "The other woman answers: “Doch, das ist Philipp Gross.” Which question came before this?",
+      "options": [
+        "Ist das nicht Philipp Gross?",
+        "Ist das Philipp Gross?",
+        "Wer ist Philipp Gross?",
+        "Wo wohnt Philipp Gross?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The answer `Doch` is only possible to a negative Ja-/Nein-question, so the question must have `nicht`: **Ist das nicht Philipp Gross?**"
+    },
+    {
+      "id": "l06-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Hobby collocations",
+      "type": "match",
+      "promptRu": "Match the verb with the right leisure object:",
+      "pairs": [
+        {
+          "left": "im Internet",
+          "right": "surfen"
+        },
+        {
+          "left": "Freunde",
+          "right": "treffen"
+        },
+        {
+          "left": "ins Kino",
+          "right": "gehen"
+        },
+        {
+          "left": "Velo",
+          "right": "fahren"
+        }
+      ],
+      "explanationRu": "Fixed collocations: `im Internet surfen`, `Freunde treffen`, `ins Kino gehen`, `Velo fahren`."
+    },
+    {
+      "id": "l06-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · The verb lesen (er vs ihr)",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of lesen for “er” and “ihr”:",
+      "parts": [
+        "Mein Vater ",
+        " jeden Morgen Zeitung. Und ",
+        " ihr auch gern Krimis?"
+      ],
+      "bank": [
+        "liest",
+        "lest",
+        "lese",
+        "lesen"
+      ],
+      "answers": [
+        "liest",
+        "lest"
+      ],
+      "translationRu": "My father reads the newspaper every morning. And do you like reading crime novels too?",
+      "explanationRu": "For `er` (`Mein Vater`) the vowel changes `e → ie` (**liest**), while for `ihr` there is no vowel change (**lest**)."
+    },
+    {
+      "id": "l06-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Vokalwechsel: schlafen and fahren",
+      "type": "choice",
+      "promptRu": "Chiara has not replied in the chat for a long time. How do you ask “Are you sleeping?” with du?",
+      "contextDe": "Chiara? Bist du noch da? ___ du?",
+      "options": [
+        "Schlafst",
+        "Schläfst",
+        "Schläft",
+        "Schlaft"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "In `schlafen` with `du`, `a → ä` changes: **Schläfst du?**"
+    },
+    {
+      "id": "l06-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "D · Profile about yourself",
+      "type": "choice",
+      "promptRu": "Choose the right continuation of “In meiner Freizeit …”:",
+      "options": [
+        "schwimme und wandere ich gern.",
+        "sind Schwimmen und Wandern gut.",
+        "ich schwimme und wandere gern.",
+        "schwimmt und wandert ich gern."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "After `In meiner Freizeit` (1st position), the verb in the `ich` form stands directly in 2nd position: **schwimme und wandere ich gern**."
+    },
+    {
+      "id": "l06-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · The verb gefallen (sing. and pl.)",
+      "type": "cloze",
+      "promptRu": "Insert the correct form of gefallen (gefällt or gefallen):",
+      "parts": [
+        "Das Foto ",
+        " mir sehr! — Und ",
+        " dir Wolken nicht?"
+      ],
+      "bank": [
+        "gefällt",
+        "gefallen",
+        "gefällst",
+        "gefallt"
+      ],
+      "answers": [
+        "gefällt",
+        "gefallen"
+      ],
+      "translationRu": "I like this photo very much! — And don’t you like clouds?",
+      "explanationRu": "`Das Foto` (sing.) → **gefällt** (`a → ä`), `Wolken` (pl.) → **gefallen**."
+    },
+    {
+      "id": "l06-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Search vs opinion (finden)",
+      "type": "match",
+      "promptRu": "Sort the sentences into the two meanings of the verb finden:",
+      "pairs": [
+        {
+          "left": "Wie findest du das Wetter heute?",
+          "right": "opinion (how do you like…)"
+        },
+        {
+          "left": "Ich finde Freunde wichtig.",
+          "right": "opinion (I think it is important)"
+        },
+        {
+          "left": "Said findet das Deutschbuch nicht.",
+          "right": "search (cannot find)"
+        },
+        {
+          "left": "Wo finde ich Milch?",
+          "right": "search (where to find)"
+        }
+      ],
+      "explanationRu": "`finden` with an adjective or `wie?` expresses an opinion, while with `wo?` or a missing item it means searching."
+    },
+    {
+      "id": "l06-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Stress in words in -en",
+      "type": "choice",
+      "promptRu": "In which word ending in -en does the stress fall on the syllable “fie”, not on the first syllable?",
+      "options": [
+        "Wolken",
+        "fotografieren",
+        "anfangen",
+        "spielen"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "All verbs in `-ieren` carry stress on `-ie-`: fotogra**fie**ren. In **Wol**ken, **an**fangen and **spie**len the stress falls on the 1st syllable."
+    },
+    {
+      "id": "l06-p-38",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Dialogue about a game",
+      "type": "dialogue",
+      "situationRu": "Karim suggests playing backgammon right now, but you do not know the rules",
+      "speakerName": "Karim",
+      "speakerLineDe": "Spielst du Backgammon?",
+      "speakerLineRu": "Do you play backgammon?",
+      "options": [
+        "Ich? Nein, leider nicht.",
+        "Schau mal! Es regnet stark.",
+        "Oh, wie dumm! Es sind 20 Grad.",
+        "Ja klar, ich habe keinen Durst."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A polite natural refusal: **Nein, leider nicht.** (No, unfortunately not.)"
+    },
+    {
+      "id": "l06-p-39",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · SBB ticket",
+      "type": "choice",
+      "promptRu": "Monir travels from Lausanne to Basel on Friday and returns on Sunday. Which option will he choose on the SBB website?",
+      "options": [
+        "Hin- und Rückfahrt",
+        "Einfache Fahrt",
+        "Frühdienst",
+        "Keine Ermässigung"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A round trip is called **Hin- und Rückfahrt** (`Einfache Fahrt` is one-way only)."
+    },
+    {
+      "id": "l06-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-06-d",
+      "topic": "E · Building a phrase about Backgammon",
+      "type": "builder",
+      "promptRu": "Build Karim’s phrase saying he always has the game with him (start with Das Spiel):",
+      "translationRu": "I always carry this game with me.",
+      "correctTokens": [
+        "Das",
+        "Spiel",
+        "habe",
+        "ich",
+        "immer",
+        "dabei"
+      ],
+      "distractors": [
+        "bin",
+        "oft"
+      ],
+      "explanationRu": "`Das Spiel` stands in 1st position, the verb **habe** in 2nd, then `ich` and the fixed phrase `immer dabei` (always with me)."
+    },
+    {
+      "id": "l06-p-41",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Vowel change in verbs",
+      "type": "choice",
+      "promptRu": "In which sentence are all verb forms correct?",
+      "options": [
+        "Du liest gern Krimis, und ihr fahrt am Wochenende Velo.",
+        "Du lest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du liest gern Krimis, und ihr fährt am Wochenende Velo.",
+        "Du lisst gern Krimis, und ihr fahrt am Wochenende Velo."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The vowel change happens only in `du` and `er/es/sie` (**du liest**), while in the `ihr` form the vowel does not change (**ihr fahrt**)."
+    },
+    {
+      "id": "l06-p-42",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Weekend forecast",
+      "type": "cloze",
+      "promptRu": "Complete the weather forecast for tomorrow and Saturday:",
+      "parts": [
+        "Am Vormittag gibt es viele ",
+        " im Süden. Nur im Norden scheint die ",
+        ". Am Samstag sind es 25 Grad — der ",
+        " kommt!"
+      ],
+      "bank": [
+        "Wolken",
+        "Sonne",
+        "Sommer",
+        "Schnee"
+      ],
+      "answers": [
+        "Wolken",
+        "Sonne",
+        "Sommer"
+      ],
+      "translationRu": "Before midday there are many clouds in the south. Only in the north is the sun shining. On Saturday it is 25 degrees — summer is coming!",
+      "explanationRu": "After `viele` comes the plural `Wolken`, `die Sonne` shines, and `der Sommer` brings 25 degrees."
+    },
+    {
+      "id": "l06-p-43",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Paulina’s active weekend",
+      "type": "cloze",
+      "promptRu": "Insert the right verbs for “sie” (Paulina):",
+      "parts": [
+        "Pauline ",
+        " gern. Sie ",
+        " auch gern Velo und sie ",
+        " Flamenco."
+      ],
+      "bank": [
+        "wandert",
+        "fährt",
+        "tanzt",
+        "fahrt"
+      ],
+      "answers": [
+        "wandert",
+        "fährt",
+        "tanzt"
+      ],
+      "translationRu": "Paulina likes going hiking. She also likes cycling and dances flamenco.",
+      "explanationRu": "`wandern` has the form `wandert`, `fahren` in `er/es/sie` changes `a → ä` (**fährt**), and `tanzen` has a `-z` stem, so **tanzt**."
+    },
+    {
+      "id": "l06-p-44",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Swiss words of the lesson",
+      "type": "match",
+      "promptRu": "Match the Swiss word with its meaning:",
+      "pairs": [
+        {
+          "left": "das Velo",
+          "right": "bicycle"
+        },
+        {
+          "left": "grillieren",
+          "right": "to barbecue"
+        },
+        {
+          "left": "das Billett",
+          "right": "ticket"
+        },
+        {
+          "left": "die Früchte",
+          "right": "fruit"
+        }
+      ],
+      "explanationRu": "`das Velo`, `grillieren`, `das Billett` and `die Früchte` are everyday standard Swiss German."
+    },
+    {
+      "id": "l06-p-45",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Agreeing der / den / im",
+      "type": "choice",
+      "promptRu": "Choose the right pair of words for autumn:",
+      "contextDe": "___ Herbst gefällt mir. ___ Herbst gibt es viele Farben.",
+      "options": [
+        "Der · Im",
+        "Den · Im",
+        "Im · Der",
+        "Der · Am"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With `gefallen` the subject is in the Nominativ (**Der Herbst**), and to answer “when?” with seasons it is always **Im Herbst**."
+    },
+    {
+      "id": "l06-p-46",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Negative question about coffee",
+      "type": "dialogue",
+      "situationRu": "A colleague asks in surprise whether you don’t like coffee, and you really do not drink it",
+      "speakerName": "Justyna",
+      "speakerLineDe": "Trinkst du nicht auch gern Kaffee?",
+      "speakerLineRu": "Don’t you like drinking coffee either?",
+      "options": [
+        "Nein, ich trinke lieber Tee.",
+        "Doch, ich trinke keinen Kaffee.",
+        "Ja, ich trinke keinen Kaffee.",
+        "Doch, Kaffee mag ich gar nicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To confirm a negation (“No, I do not drink coffee”), to a negative question you answer only **Nein**."
+    },
+    {
+      "id": "l06-p-47",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Two meanings of finden",
+      "type": "choice",
+      "promptRu": "In which sentence does the verb finden mean “to find” (after searching)?",
+      "options": [
+        "Herr Bilaniuk findet Lesen toll.",
+        "Ich finde Krimis interessant.",
+        "Sofia findet den Käse nicht.",
+        "Wie findest du das Wetter?"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "**Sofia findet den Käse nicht** — Sofia cannot find the cheese (direct object without an evaluative adjective)."
+    },
+    {
+      "id": "l06-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Spitex work schedule",
+      "type": "choice",
+      "promptRu": "In the Spitex schedule, against a client there is a tick in the column “vorlesen / zusammen spielen”. What does the staff member do?",
+      "options": [
+        "Reads aloud to the client or plays together with her",
+        "Makes breakfast and lunch",
+        "Helps her get out of bed",
+        "Buys train tickets"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`vorlesen` — to read aloud, `zusammen spielen` — to play together."
+    },
+    {
+      "id": "l06-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Question with du and Lieblings-",
+      "type": "builder",
+      "promptRu": "Build a question with du about a favourite game:",
+      "translationRu": "What is your favourite game?",
+      "correctTokens": [
+        "Was",
+        "ist",
+        "dein",
+        "Lieblingsspiel"
+      ],
+      "distractors": [
+        "deine",
+        "sind"
+      ],
+      "explanationRu": "`das Spiel` is neuter → `das Lieblingsspiel`, so the form is **dein** (no `-e`) and the verb is **ist**."
+    },
+    {
+      "id": "l06-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-06-test",
+      "topic": "Summary · Ordering at a kiosk without mistakes",
+      "type": "builder",
+      "promptRu": "Build the phrase: “But she has a salad and a bread roll”:",
+      "translationRu": "But she has a salad and a bread roll.",
+      "correctTokens": [
+        "Aber",
+        "sie",
+        "hat",
+        "einen",
+        "Salat",
+        "und",
+        "ein",
+        "Brötchen"
+      ],
+      "distractors": [
+        "eine",
+        "keinen"
+      ],
+      "altAccepted": [
+        [
+          "Aber",
+          "sie",
+          "hat",
+          "ein",
+          "Brötchen",
+          "und",
+          "einen",
+          "Salat"
+        ]
+      ],
+      "explanationRu": "After `haben` comes the Akkusativ: `der Salat` (masc.) → **einen Salat**, `das Brötchen` (neuter) → **ein Brötchen**."
+    }
+  ],
+  "cards": [
+    {
+      "id": "l06-ausflug",
+      "section": "Foto",
+      "article": "der",
+      "word": "Ausflug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "day trip, outing",
+      "exampleDe": "Familie Baumann und Lara machen einen Ausflug.",
+      "exampleRu": "The Baumann family and Lara go on a day trip."
+    },
+    {
+      "id": "l06-auto",
+      "section": "Foto",
+      "article": "das",
+      "word": "Auto",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "car",
+      "exampleDe": "Sofia fährt gern Auto.",
+      "exampleRu": "Sofia likes driving."
+    },
+    {
+      "id": "l06-wandern",
+      "section": "Foto",
+      "article": null,
+      "word": "wandern",
+      "wordNote": "ich wandere",
+      "partOfSpeech": "verb",
+      "translationRu": "to hike, to walk on trails",
+      "exampleDe": "Ich wandere sehr gern.",
+      "exampleRu": "I really like hiking."
+    },
+    {
+      "id": "l06-picknick",
+      "section": "Foto",
+      "article": "das",
+      "word": "Picknick",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "picnic",
+      "exampleDe": "Lili hat Hunger und sie machen ein Picknick.",
+      "exampleRu": "Lili is hungry, and they have a picnic."
+    },
+    {
+      "id": "l06-gitarre",
+      "section": "Foto",
+      "article": "die",
+      "word": "Gitarre",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "guitar",
+      "exampleDe": "Walter spielt Gitarre.",
+      "exampleRu": "Walter plays the guitar."
+    },
+    {
+      "id": "l06-muuloergeli",
+      "section": "Foto",
+      "article": "das",
+      "word": "Muulörgeli",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "harmonica",
+      "exampleDe": "Walter spielt Gitarre und Muulörgeli.",
+      "exampleRu": "Walter plays the guitar and the harmonica."
+    },
+    {
+      "id": "l06-telefonieren",
+      "section": "Foto",
+      "article": null,
+      "word": "telefonieren",
+      "wordNote": "telefoniert",
+      "partOfSpeech": "verb",
+      "translationRu": "to phone, to talk on the phone",
+      "exampleDe": "Tim telefoniert.",
+      "exampleRu": "Tim is talking on the phone."
+    },
+    {
+      "id": "l06-sonne",
+      "section": "Foto",
+      "article": "die",
+      "word": "Sonne",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "sun",
+      "exampleDe": "Die Sonne scheint.",
+      "exampleRu": "The sun is shining."
+    },
+    {
+      "id": "l06-scheinen",
+      "section": "Foto",
+      "article": null,
+      "word": "scheinen",
+      "wordNote": "scheint",
+      "partOfSpeech": "verb",
+      "translationRu": "to shine (of the sun)",
+      "exampleDe": "Im Süden scheint heute die Sonne.",
+      "exampleRu": "In the south the sun is shining today."
+    },
+    {
+      "id": "l06-regnen",
+      "section": "Foto",
+      "article": null,
+      "word": "regnen",
+      "wordNote": "es regnet",
+      "partOfSpeech": "verb",
+      "translationRu": "to rain",
+      "exampleDe": "Es regnet.",
+      "exampleRu": "It is raining."
+    },
+    {
+      "id": "l06-viel",
+      "section": "Foto",
+      "article": null,
+      "word": "viel",
+      "wordNote": "viele (Pl.)",
+      "partOfSpeech": "adv",
+      "translationRu": "many, a lot",
+      "exampleDe": "Es gibt viele Wolken.",
+      "exampleRu": "Many clouds."
+    },
+    {
+      "id": "l06-wolke",
+      "section": "Foto",
+      "article": "die",
+      "word": "Wolke",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "cloud",
+      "exampleDe": "Siehst du eine Wolke am Himmel?",
+      "exampleRu": "Do you see the cloud in the sky?"
+    },
+    {
+      "id": "l06-wetter",
+      "section": "Foto",
+      "article": "das",
+      "word": "Wetter",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "weather",
+      "exampleDe": "Das Wetter ist nicht so gut.",
+      "exampleRu": "The weather is not very nice."
+    },
+    {
+      "id": "l06-losgehen",
+      "section": "Foto",
+      "article": null,
+      "word": "losgehen",
+      "wordNote": "geht los",
+      "partOfSpeech": "verb",
+      "translationRu": "to set off, to leave",
+      "exampleDe": "Sie gehen los.",
+      "exampleRu": "They set off."
+    },
+    {
+      "id": "l06-vergessen",
+      "section": "Foto",
+      "article": null,
+      "word": "vergessen",
+      "wordNote": "vergisst",
+      "partOfSpeech": "verb",
+      "translationRu": "to forget",
+      "exampleDe": "Sofia vergisst den Käse.",
+      "exampleRu": "Sofia forgets the cheese."
+    },
+    {
+      "id": "l06-durst",
+      "section": "Foto",
+      "article": "der",
+      "word": "Durst",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "thirst",
+      "exampleDe": "Lili hat Durst.",
+      "exampleRu": "Lili is thirsty."
+    },
+    {
+      "id": "l06-wienerli",
+      "section": "Foto",
+      "article": "das",
+      "word": "Wienerli",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Vienna sausage",
+      "exampleDe": "Lili möchte keine Wienerli essen.",
+      "exampleRu": "Lili does not want to eat Vienna sausages."
+    },
+    {
+      "id": "l06-nachricht",
+      "section": "Foto",
+      "article": "die",
+      "word": "Nachricht",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "message",
+      "exampleDe": "Lara schreibt eine Nachricht an Tim.",
+      "exampleRu": "Lara writes a message to Tim."
+    },
+    {
+      "id": "l06-grad",
+      "section": "A",
+      "article": "das",
+      "word": "Grad",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "degree",
+      "exampleDe": "Es sind 25 Grad.",
+      "exampleRu": "It is 25 degrees."
+    },
+    {
+      "id": "l06-warm",
+      "section": "A",
+      "article": null,
+      "word": "warm",
+      "partOfSpeech": "adj",
+      "translationRu": "warm",
+      "exampleDe": "Es ist warm.",
+      "exampleRu": "It is warm."
+    },
+    {
+      "id": "l06-windig",
+      "section": "A",
+      "article": null,
+      "word": "windig",
+      "partOfSpeech": "adj",
+      "translationRu": "windy",
+      "exampleDe": "Es ist windig.",
+      "exampleRu": "It is windy."
+    },
+    {
+      "id": "l06-kalt",
+      "section": "A",
+      "article": null,
+      "word": "kalt",
+      "partOfSpeech": "adj",
+      "translationRu": "cold",
+      "exampleDe": "Es sind nur 7 Grad. Es ist kalt.",
+      "exampleRu": "Only 7 degrees. It is cold."
+    },
+    {
+      "id": "l06-schneien",
+      "section": "A",
+      "article": null,
+      "word": "schneien",
+      "wordNote": "es schneit",
+      "partOfSpeech": "verb",
+      "translationRu": "to snow",
+      "exampleDe": "In St. Moritz schneit es.",
+      "exampleRu": "In St. Moritz it is snowing."
+    },
+    {
+      "id": "l06-bewoelkt",
+      "section": "A",
+      "article": null,
+      "word": "bewölkt",
+      "partOfSpeech": "adj",
+      "translationRu": "cloudy",
+      "exampleDe": "Am Bodensee ist es bewölkt.",
+      "exampleRu": "At Lake Constance it is cloudy."
+    },
+    {
+      "id": "l06-wetterbericht",
+      "section": "A",
+      "article": "der",
+      "word": "Wetterbericht",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "weather forecast",
+      "exampleDe": "Hier kommt der Wetterbericht für morgen.",
+      "exampleRu": "And now tomorrow’s weather forecast."
+    },
+    {
+      "id": "l06-vor-allem",
+      "section": "A",
+      "article": null,
+      "word": "vor allem",
+      "partOfSpeech": "phrase",
+      "translationRu": "above all, especially",
+      "exampleDe": "Vor allem in der Ostschweiz fällt Regen.",
+      "exampleRu": "Especially in eastern Switzerland it rains."
+    },
+    {
+      "id": "l06-ostschweiz",
+      "section": "A",
+      "article": "die",
+      "word": "Ostschweiz",
+      "wordNote": "Sg. · Ost- = eastern",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "eastern Switzerland",
+      "exampleDe": "In der Ostschweiz regnet es am Vormittag.",
+      "exampleRu": "In eastern Switzerland it rains before midday."
+    },
+    {
+      "id": "l06-fallen",
+      "section": "A",
+      "article": null,
+      "word": "fallen",
+      "wordNote": "fällt",
+      "partOfSpeech": "verb",
+      "translationRu": "to fall (of rain/snow)",
+      "exampleDe": "Am Vormittag fällt immer wieder Regen.",
+      "exampleRu": "Before midday rain falls from time to time."
+    },
+    {
+      "id": "l06-regen",
+      "section": "A",
+      "article": "der",
+      "word": "Regen",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "rain",
+      "exampleDe": "Am Vormittag fällt Regen.",
+      "exampleRu": "Before midday it rains."
+    },
+    {
+      "id": "l06-bleiben",
+      "section": "A",
+      "article": null,
+      "word": "bleiben",
+      "wordNote": "bleibt",
+      "partOfSpeech": "verb",
+      "translationRu": "to stay, to remain",
+      "exampleDe": "Es bleibt warm und sonnig.",
+      "exampleRu": "It stays warm and sunny."
+    },
+    {
+      "id": "l06-osten",
+      "section": "A",
+      "article": "der",
+      "word": "Osten",
+      "wordNote": "Sg., im Osten",
+      "partOfSpeech": "noun",
+      "translationRu": "east",
+      "exampleDe": "Im Osten maximal 19 Grad.",
+      "exampleRu": "In the east maximum 19 degrees."
+    },
+    {
+      "id": "l06-norden",
+      "section": "A",
+      "article": "der",
+      "word": "Norden",
+      "wordNote": "Sg., im Norden",
+      "partOfSpeech": "noun",
+      "translationRu": "north",
+      "exampleDe": "Basel liegt im Norden.",
+      "exampleRu": "Basel is in the north."
+    },
+    {
+      "id": "l06-sueden",
+      "section": "A",
+      "article": "der",
+      "word": "Süden",
+      "wordNote": "Sg., im Süden",
+      "partOfSpeech": "noun",
+      "translationRu": "south",
+      "exampleDe": "Locarno liegt im Süden.",
+      "exampleRu": "Locarno is in the south."
+    },
+    {
+      "id": "l06-westen",
+      "section": "A",
+      "article": "der",
+      "word": "Westen",
+      "wordNote": "Sg., im Westen",
+      "partOfSpeech": "noun",
+      "translationRu": "west",
+      "exampleDe": "Im Westen bleibt es trocken.",
+      "exampleRu": "In the west it will stay dry."
+    },
+    {
+      "id": "l06-stark",
+      "section": "A",
+      "article": null,
+      "word": "stark",
+      "partOfSpeech": "adj",
+      "translationRu": "strong, heavy, heavily",
+      "exampleDe": "Im Süden ist es stark bewölkt.",
+      "exampleRu": "In the south it is heavily overcast."
+    },
+    {
+      "id": "l06-sonnig",
+      "section": "A",
+      "article": null,
+      "word": "sonnig",
+      "partOfSpeech": "adj",
+      "translationRu": "sunny",
+      "exampleDe": "Morgen bleibt es sonnig.",
+      "exampleRu": "Tomorrow it will stay sunny."
+    },
+    {
+      "id": "l06-temperatur",
+      "section": "A",
+      "article": "die",
+      "word": "Temperatur",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "temperature",
+      "exampleDe": "Die Temperaturen: bis zu 20 Grad.",
+      "exampleRu": "Temperature: up to 20 degrees."
+    },
+    {
+      "id": "l06-steigen",
+      "section": "A",
+      "article": null,
+      "word": "steigen",
+      "wordNote": "steigt",
+      "partOfSpeech": "verb",
+      "translationRu": "to rise",
+      "exampleDe": "Die Temperaturen steigen auf 16 Grad.",
+      "exampleRu": "Temperatures rise to 16 degrees."
+    },
+    {
+      "id": "l06-sinken",
+      "section": "A",
+      "article": null,
+      "word": "sinken",
+      "wordNote": "sinkt",
+      "partOfSpeech": "verb",
+      "translationRu": "to drop, to fall",
+      "exampleDe": "Die Temperaturen sinken auf 10 Grad.",
+      "exampleRu": "Temperatures drop to 10 degrees."
+    },
+    {
+      "id": "l06-plus",
+      "section": "A",
+      "article": null,
+      "word": "plus",
+      "partOfSpeech": "adv",
+      "translationRu": "plus",
+      "exampleDe": "Es sind plus fünf Grad.",
+      "exampleRu": "Plus five degrees."
+    },
+    {
+      "id": "l06-minus",
+      "section": "A",
+      "article": null,
+      "word": "minus",
+      "partOfSpeech": "adv",
+      "translationRu": "minus",
+      "exampleDe": "Es ist minus ein Grad.",
+      "exampleRu": "Minus one degree."
+    },
+    {
+      "id": "l06-schnee",
+      "section": "A",
+      "article": "der",
+      "word": "Schnee",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "snow",
+      "exampleDe": "Ich mag Schnee.",
+      "exampleRu": "I like snow."
+    },
+    {
+      "id": "l06-radio",
+      "section": "A",
+      "article": "das",
+      "word": "Radio",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "radio",
+      "exampleDe": "Im Radio kommt der Wetterbericht für morgen.",
+      "exampleRu": "On the radio they give tomorrow’s weather forecast."
+    },
+    {
+      "id": "l06-internet",
+      "section": "A",
+      "article": "das",
+      "word": "Internet",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "internet",
+      "exampleDe": "Der Wetterbericht steht im Internet.",
+      "exampleRu": "The weather forecast is on the internet."
+    },
+    {
+      "id": "l06-sommer",
+      "section": "A",
+      "article": "der",
+      "word": "Sommer",
+      "wordNote": "- · im Sommer",
+      "partOfSpeech": "noun",
+      "translationRu": "summer",
+      "exampleDe": "Im Sommer ist das Wetter sehr gut.",
+      "exampleRu": "In summer the weather is very nice."
+    },
+    {
+      "id": "l06-heiss",
+      "section": "A",
+      "article": null,
+      "word": "heiss",
+      "partOfSpeech": "adj",
+      "translationRu": "hot",
+      "exampleDe": "Es ist heiss und es sind circa 30 Grad.",
+      "exampleRu": "It is hot, around 30 degrees."
+    },
+    {
+      "id": "l06-fruehling",
+      "section": "A",
+      "article": "der",
+      "word": "Frühling",
+      "wordNote": "-e · im Frühling",
+      "partOfSpeech": "noun",
+      "translationRu": "spring",
+      "exampleDe": "Im Frühling ist das Wetter oft schön.",
+      "exampleRu": "In spring the weather is often nice."
+    },
+    {
+      "id": "l06-herbst",
+      "section": "A",
+      "article": "der",
+      "word": "Herbst",
+      "wordNote": "-e · im Herbst",
+      "partOfSpeech": "noun",
+      "translationRu": "autumn",
+      "exampleDe": "Im Herbst regnet es viel.",
+      "exampleRu": "In autumn it often rains."
+    },
+    {
+      "id": "l06-schlecht",
+      "section": "A",
+      "article": null,
+      "word": "schlecht",
+      "partOfSpeech": "adj",
+      "translationRu": "bad, badly",
+      "exampleDe": "Am Nachmittag ist das Wetter schlecht.",
+      "exampleRu": "In the afternoon the weather is bad."
+    },
+    {
+      "id": "l06-winter",
+      "section": "A",
+      "article": "der",
+      "word": "Winter",
+      "wordNote": "- · im Winter",
+      "partOfSpeech": "noun",
+      "translationRu": "winter",
+      "exampleDe": "Im Winter ist es kalt.",
+      "exampleRu": "In winter it is cold."
+    },
+    {
+      "id": "l06-wind",
+      "section": "A",
+      "article": "der",
+      "word": "Wind",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "wind",
+      "exampleDe": "Ich mag Wind.",
+      "exampleRu": "I like wind."
+    },
+    {
+      "id": "l06-angenehm",
+      "section": "A",
+      "article": null,
+      "word": "angenehm",
+      "partOfSpeech": "adj",
+      "translationRu": "pleasant, nice",
+      "exampleDe": "Wind ist angenehm.",
+      "exampleRu": "Wind is pleasant."
+    },
+    {
+      "id": "l06-sehen",
+      "section": "B",
+      "article": null,
+      "word": "sehen",
+      "wordNote": "siehst, sieht",
+      "partOfSpeech": "verb",
+      "translationRu": "to see, to look",
+      "exampleDe": "Hier ist der Käse, siehst du?",
+      "exampleRu": "Here is the cheese, see?"
+    },
+    {
+      "id": "l06-speisekarte",
+      "section": "B",
+      "article": "die",
+      "word": "Speisekarte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "menu",
+      "exampleDe": "Wo ist die Speisekarte?",
+      "exampleRu": "Where is the menu?"
+    },
+    {
+      "id": "l06-hamburger",
+      "section": "B",
+      "article": "der",
+      "word": "Hamburger",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "hamburger",
+      "exampleDe": "Also, ich möchte einen Hamburger.",
+      "exampleRu": "So, I want a hamburger."
+    },
+    {
+      "id": "l06-speise",
+      "section": "B",
+      "article": "die",
+      "word": "Speise",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "dish, meal",
+      "exampleDe": "Kleine Speisen: Bratwurst, Wienerli, Salat.",
+      "exampleRu": "Light dishes: grilled sausage, sausages, salad."
+    },
+    {
+      "id": "l06-bratwurst",
+      "section": "B",
+      "article": "die",
+      "word": "Bratwurst",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "grilled sausage",
+      "exampleDe": "Ich möchte eine Bratwurst mit Brot.",
+      "exampleRu": "I would like a grilled sausage with bread."
+    },
+    {
+      "id": "l06-pommes-frites",
+      "section": "B",
+      "article": "die (Pl.)",
+      "word": "Pommes frites",
+      "partOfSpeech": "noun",
+      "translationRu": "chips, French fries",
+      "exampleDe": "Ich möchte bitte Pommes frites mit Ketchup.",
+      "exampleRu": "I would like chips with ketchup, please."
+    },
+    {
+      "id": "l06-portion",
+      "section": "B",
+      "article": "die",
+      "word": "Portion",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "portion, serving",
+      "exampleDe": "Ich möchte eine Portion Pommes frites.",
+      "exampleRu": "I would like a portion of chips."
+    },
+    {
+      "id": "l06-ketchup",
+      "section": "B",
+      "article": "der",
+      "word": "Ketchup",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "ketchup",
+      "exampleDe": "Pommes frites schmecken gut mit Ketchup.",
+      "exampleRu": "Chips are tasty with ketchup."
+    },
+    {
+      "id": "l06-sandwich",
+      "section": "B",
+      "article": "das",
+      "word": "Sandwich",
+      "wordNote": "-es",
+      "partOfSpeech": "noun",
+      "translationRu": "sandwich",
+      "exampleDe": "Ich möchte ein Käsesandwich.",
+      "exampleRu": "I would like a cheese sandwich."
+    },
+    {
+      "id": "l06-schinken",
+      "section": "B",
+      "article": "der",
+      "word": "Schinken",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "ham",
+      "exampleDe": "Ich habe zwei Schinkensandwiches für das Picknick.",
+      "exampleRu": "I have two ham sandwiches for the picnic."
+    },
+    {
+      "id": "l06-salat",
+      "section": "B",
+      "article": "der",
+      "word": "Salat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "salad",
+      "exampleDe": "Ich möchte einen Salat mit Ei und Speck.",
+      "exampleRu": "I would like a salad with egg and bacon."
+    },
+    {
+      "id": "l06-getraenk",
+      "section": "B",
+      "article": "das",
+      "word": "Getränk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "drink, beverage",
+      "exampleDe": "Papa kauft die Getränke.",
+      "exampleRu": "Dad is buying drinks."
+    },
+    {
+      "id": "l06-cola",
+      "section": "B",
+      "article": "das",
+      "word": "Cola",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "cola",
+      "exampleDe": "Ich möchte ein Cola.",
+      "exampleRu": "I would like a cola."
+    },
+    {
+      "id": "l06-glace",
+      "section": "B",
+      "article": "die",
+      "word": "Glace",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "ice cream",
+      "exampleDe": "Unsere Spezialität: Zimt-Glace.",
+      "exampleRu": "Our house speciality: cinnamon ice cream."
+    },
+    {
+      "id": "l06-fruechte",
+      "section": "B",
+      "article": "die (Pl.)",
+      "word": "Früchte",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "fruit",
+      "exampleDe": "Wir brauchen Brötchen, Wasser und Früchte.",
+      "exampleRu": "We need bread rolls, water and fruit."
+    },
+    {
+      "id": "l06-kiosk",
+      "section": "B",
+      "article": "der",
+      "word": "Kiosk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "kiosk",
+      "exampleDe": "Am Kiosk kaufen wir Getränke und Glace.",
+      "exampleRu": "At the kiosk we buy drinks and ice cream."
+    },
+    {
+      "id": "l06-doch",
+      "section": "C",
+      "article": null,
+      "word": "doch",
+      "partOfSpeech": "adv",
+      "translationRu": "yes (to a negative question), actually",
+      "exampleDe": "Haben wir den Käse nicht dabei? — Doch.",
+      "exampleRu": "Don’t we have the cheese with us? — Yes we do."
+    },
+    {
+      "id": "l06-lieber",
+      "section": "C",
+      "article": null,
+      "word": "lieber",
+      "partOfSpeech": "adv",
+      "translationRu": "rather, preferably",
+      "exampleDe": "Aber ich möchte lieber Käse.",
+      "exampleRu": "But I will rather take cheese."
+    },
+    {
+      "id": "l06-nehmen",
+      "section": "C",
+      "article": null,
+      "word": "nehmen",
+      "wordNote": "nimmst, nimmt",
+      "partOfSpeech": "verb",
+      "translationRu": "to take, to order",
+      "exampleDe": "Nimmst du keine Wurst?",
+      "exampleRu": "Aren’t you taking a sausage?"
+    },
+    {
+      "id": "l06-warum",
+      "section": "C",
+      "article": null,
+      "word": "warum",
+      "partOfSpeech": "adv",
+      "translationRu": "why",
+      "exampleDe": "Warum nicht? Spielst du nicht gern Fussball?",
+      "exampleRu": "Why not? Don’t you like playing football?"
+    },
+    {
+      "id": "l06-hund",
+      "section": "C",
+      "article": "der",
+      "word": "Hund",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "dog",
+      "exampleDe": "Hast du einen Hund?",
+      "exampleRu": "Do you have a dog?"
+    },
+    {
+      "id": "l06-tanzen",
+      "section": "D",
+      "article": null,
+      "word": "tanzen",
+      "wordNote": "tanzt",
+      "partOfSpeech": "verb",
+      "translationRu": "to dance",
+      "exampleDe": "Ich tanze gern.",
+      "exampleRu": "I like dancing."
+    },
+    {
+      "id": "l06-schwimmen",
+      "section": "D",
+      "article": null,
+      "word": "schwimmen",
+      "wordNote": "schwimmt",
+      "partOfSpeech": "verb",
+      "translationRu": "to swim",
+      "exampleDe": "Ich schwimme viel.",
+      "exampleRu": "I swim a lot."
+    },
+    {
+      "id": "l06-treffen",
+      "section": "D",
+      "article": null,
+      "word": "treffen",
+      "wordNote": "triffst, trifft",
+      "partOfSpeech": "verb",
+      "translationRu": "to meet, to meet up with",
+      "exampleDe": "Und ich treffe gern meine Freunde.",
+      "exampleRu": "And I also like meeting friends."
+    },
+    {
+      "id": "l06-fahrrad",
+      "section": "D",
+      "article": "das",
+      "word": "Fahrrad",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "bicycle",
+      "exampleDe": "Ich finde Fahrrad fahren super.",
+      "exampleRu": "I really like cycling."
+    },
+    {
+      "id": "l06-velo",
+      "section": "D",
+      "article": "das",
+      "word": "Velo",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "bicycle",
+      "exampleDe": "Ich fahre gern Velo.",
+      "exampleRu": "I like cycling."
+    },
+    {
+      "id": "l06-fahren",
+      "section": "D",
+      "article": null,
+      "word": "fahren",
+      "wordNote": "fährst, fährt",
+      "partOfSpeech": "verb",
+      "translationRu": "to drive, to ride",
+      "exampleDe": "Im Sommer mache ich gern Sport: Wandern und Velo fahren.",
+      "exampleRu": "In summer I like doing sport: hiking and cycling."
+    },
+    {
+      "id": "l06-grillieren",
+      "section": "D",
+      "article": null,
+      "word": "grillieren",
+      "wordNote": "grilliert",
+      "partOfSpeech": "verb",
+      "isSwiss": true,
+      "translationRu": "to barbecue",
+      "exampleDe": "Im Sommer grilliere ich gern.",
+      "exampleRu": "In summer I like barbecuing."
+    },
+    {
+      "id": "l06-stricken",
+      "section": "D",
+      "article": null,
+      "word": "stricken",
+      "wordNote": "strickt",
+      "partOfSpeech": "verb",
+      "translationRu": "to knit",
+      "exampleDe": "Abends stricke ich gern auf dem Sofa.",
+      "exampleRu": "In the evenings I like knitting on the sofa."
+    },
+    {
+      "id": "l06-spazieren-gehen",
+      "section": "D",
+      "article": null,
+      "word": "spazieren gehen",
+      "wordNote": "geht spazieren",
+      "partOfSpeech": "phrase",
+      "translationRu": "to go for a walk",
+      "exampleDe": "José geht gern mit seinem Hund Blacky spazieren.",
+      "exampleRu": "José likes walking with his dog Blacky."
+    },
+    {
+      "id": "l06-fussball-spielen",
+      "section": "D",
+      "article": null,
+      "word": "Fussball spielen",
+      "wordNote": "spielt Fussball",
+      "partOfSpeech": "phrase",
+      "translationRu": "to play football",
+      "exampleDe": "Ich spiele gern Fussball.",
+      "exampleRu": "I like playing football."
+    },
+    {
+      "id": "l06-freizeit",
+      "section": "D",
+      "article": "die",
+      "word": "Freizeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "free time, leisure",
+      "exampleDe": "Was machst du gern in der Freizeit?",
+      "exampleRu": "What do you like doing in your free time?"
+    },
+    {
+      "id": "l06-hobby",
+      "section": "D",
+      "article": "das",
+      "word": "Hobby",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "hobby",
+      "exampleDe": "Was sind deine Hobbys?",
+      "exampleRu": "What are your hobbies?"
+    },
+    {
+      "id": "l06-lesen",
+      "section": "D",
+      "article": null,
+      "word": "lesen",
+      "wordNote": "liest, liest",
+      "partOfSpeech": "verb",
+      "translationRu": "to read",
+      "exampleDe": "Ich lese gern.",
+      "exampleRu": "I like reading."
+    },
+    {
+      "id": "l06-krimi",
+      "section": "D",
+      "article": "der",
+      "word": "Krimi",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "crime novel, thriller",
+      "exampleDe": "Ich finde Krimis gut.",
+      "exampleRu": "I like crime novels."
+    },
+    {
+      "id": "l06-lieblingsfilm",
+      "section": "D",
+      "article": "der",
+      "word": "Lieblingsfilm",
+      "wordNote": "-e · Lieblings- = favourite",
+      "partOfSpeech": "noun",
+      "translationRu": "favourite film",
+      "exampleDe": "Mein Lieblingsfilm ist der James-Bond-Film Skyfall.",
+      "exampleRu": "My favourite film is the James Bond film “Skyfall”."
+    },
+    {
+      "id": "l06-film",
+      "section": "D",
+      "article": "der",
+      "word": "Film",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "film, movie",
+      "exampleDe": "Ich sehe am Wochenende gern einen Film.",
+      "exampleRu": "At the weekend I like watching a film."
+    },
+    {
+      "id": "l06-wichtig",
+      "section": "D",
+      "article": null,
+      "word": "wichtig",
+      "partOfSpeech": "adj",
+      "translationRu": "important",
+      "exampleDe": "Das ist wichtig: meine Familie.",
+      "exampleRu": "This is important: my family."
+    },
+    {
+      "id": "l06-sammeln",
+      "section": "E",
+      "article": null,
+      "word": "sammeln",
+      "wordNote": "ich sammle",
+      "partOfSpeech": "verb",
+      "translationRu": "to collect",
+      "exampleDe": "Alma sammelt Wolkenfotos.",
+      "exampleRu": "Alma collects photos of clouds."
+    },
+    {
+      "id": "l06-beruf",
+      "section": "E",
+      "article": "der",
+      "word": "Beruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "profession, job",
+      "exampleDe": "Was ist dein Beruf?",
+      "exampleRu": "What is your job?"
+    },
+    {
+      "id": "l06-foto",
+      "section": "E",
+      "article": "das",
+      "word": "Foto",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "photo, photograph",
+      "exampleDe": "Das Foto gefällt mir sehr.",
+      "exampleRu": "I like this photo very much."
+    },
+    {
+      "id": "l06-gefallen",
+      "section": "E",
+      "article": null,
+      "word": "gefallen",
+      "wordNote": "gefällt",
+      "partOfSpeech": "verb",
+      "translationRu": "to please, to be liked",
+      "exampleDe": "Gefallen dir Wolken nicht?",
+      "exampleRu": "Don’t you like clouds?"
+    },
+    {
+      "id": "l06-fotografieren",
+      "section": "E",
+      "article": null,
+      "word": "fotografieren",
+      "wordNote": "fotografiert",
+      "partOfSpeech": "verb",
+      "translationRu": "to take photos",
+      "exampleDe": "Ich finde Wolken schön und ich fotografiere gern.",
+      "exampleRu": "I think clouds are beautiful and I like taking photos."
+    },
+    {
+      "id": "l06-spass",
+      "section": "E",
+      "article": "der",
+      "word": "Spass",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "fun, enjoyment",
+      "exampleDe": "Das macht Spass.",
+      "exampleRu": "It is fun."
+    },
+    {
+      "id": "l06-smartphone",
+      "section": "E",
+      "article": "das",
+      "word": "Smartphone",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "smartphone",
+      "exampleDe": "Ich brauche nur mein Smartphone.",
+      "exampleRu": "I only need my smartphone."
+    },
+    {
+      "id": "l06-dumm",
+      "section": "E",
+      "article": null,
+      "word": "dumm",
+      "partOfSpeech": "adj",
+      "translationRu": "silly, annoying",
+      "exampleDe": "Oh, wie dumm!",
+      "exampleRu": "Oh, what a pity!"
+    },
+    {
+      "id": "l06-oft",
+      "section": "E",
+      "article": null,
+      "word": "oft",
+      "partOfSpeech": "adv",
+      "translationRu": "often",
+      "exampleDe": "Spielst du oft?",
+      "exampleRu": "Do you play often?"
+    },
+    {
+      "id": "l06-meinen",
+      "section": "E",
+      "article": null,
+      "word": "meinen",
+      "wordNote": "meint",
+      "partOfSpeech": "verb",
+      "translationRu": "to mean, to think",
+      "exampleDe": "Du meinst das Würfelspiel?",
+      "exampleRu": "Do you mean the game with dice?"
+    },
+    {
+      "id": "l06-wuerfel",
+      "section": "E",
+      "article": "der",
+      "word": "Würfel",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "die (dice)",
+      "exampleDe": "Für Backgammon braucht man zwei Würfel.",
+      "exampleRu": "For backgammon you need two dice."
+    },
+    {
+      "id": "l06-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "game",
+      "exampleDe": "Hast du kein Backgammon-Spiel?",
+      "exampleRu": "Don’t you have backgammon?"
+    },
+    {
+      "id": "l06-leider",
+      "section": "E",
+      "article": null,
+      "word": "leider",
+      "partOfSpeech": "adv",
+      "translationRu": "unfortunately",
+      "exampleDe": "Aber da gibt es leider ein Problem.",
+      "exampleRu": "But here there is a problem, unfortunately."
+    },
+    {
+      "id": "l06-problem",
+      "section": "E",
+      "article": "das",
+      "word": "Problem",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "problem",
+      "exampleDe": "Kein Problem, wir fangen gleich an.",
+      "exampleRu": "No problem, we are starting right now."
+    },
+    {
+      "id": "l06-immer",
+      "section": "E",
+      "article": null,
+      "word": "immer",
+      "partOfSpeech": "adv",
+      "translationRu": "always",
+      "exampleDe": "Das Backgammon-Spiel habe ich immer dabei.",
+      "exampleRu": "I always have backgammon with me."
+    },
+    {
+      "id": "l06-dabei",
+      "section": "E",
+      "article": null,
+      "word": "dabei",
+      "partOfSpeech": "adv",
+      "translationRu": "with oneself",
+      "exampleDe": "Haben wir den Käse nicht dabei?",
+      "exampleRu": "Don’t we have the cheese with us?"
+    },
+    {
+      "id": "l06-vielleicht",
+      "section": "E",
+      "article": null,
+      "word": "vielleicht",
+      "partOfSpeech": "adv",
+      "translationRu": "maybe, perhaps",
+      "exampleDe": "Oder vielleicht doch?",
+      "exampleRu": "Or maybe yes after all?"
+    },
+    {
+      "id": "l06-einfach",
+      "section": "E",
+      "article": null,
+      "word": "einfach",
+      "partOfSpeech": "adj",
+      "translationRu": "simple, easy, simply",
+      "exampleDe": "Ach, das ist ganz einfach.",
+      "exampleRu": "Yes, it is really easy."
+    },
+    {
+      "id": "l06-schnell",
+      "section": "E",
+      "article": null,
+      "word": "schnell",
+      "partOfSpeech": "adj",
+      "translationRu": "fast, quickly",
+      "exampleDe": "Das lernst du schnell.",
+      "exampleRu": "You will learn it quickly."
+    },
+    {
+      "id": "l06-billett",
+      "section": "E",
+      "article": "das",
+      "word": "Billett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "ticket",
+      "exampleDe": "Ich kaufe Zug-Billette im Internet.",
+      "exampleRu": "I buy train tickets online."
+    },
+    {
+      "id": "l06-halbtax",
+      "section": "E",
+      "article": "das",
+      "word": "Halbtax",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "50 % public transport discount pass",
+      "exampleDe": "Monir hat ein Halbtax-Abo.",
+      "exampleRu": "Monir has a Halbtax pass."
+    },
+    {
+      "id": "l06-velobillett",
+      "section": "E",
+      "article": "das",
+      "word": "Velobillett",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "bicycle ticket",
+      "exampleDe": "Mit einem Velobillett können Sie das Velo im Zug mitnehmen.",
+      "exampleRu": "With a bicycle ticket you can take your bike on the train."
+    },
+    {
+      "id": "l06-zug",
+      "section": "E",
+      "article": "der",
+      "word": "Zug",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "train",
+      "exampleDe": "Er fährt am Wochenende mit dem Zug nach Basel.",
+      "exampleRu": "At the weekend he goes to Basel by train."
+    },
+    {
+      "id": "l06-bahnhof",
+      "section": "E",
+      "article": "der",
+      "word": "Bahnhof",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "railway station",
+      "exampleDe": "Ich kaufe das Billett am Bahnhof.",
+      "exampleRu": "I buy the ticket at the station."
+    },
+    {
+      "id": "l06-hinfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Hinfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "outbound journey",
+      "exampleDe": "Die Hinfahrt ist am Freitag.",
+      "exampleRu": "The outbound journey is on Friday."
+    },
+    {
+      "id": "l06-rueckfahrt",
+      "section": "E",
+      "article": "die",
+      "word": "Rückfahrt",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "return journey",
+      "exampleDe": "Hin- und Rückfahrt, 2. Klasse.",
+      "exampleRu": "Outbound and return, 2nd class."
+    },
+    {
+      "id": "l06-ermaessigung",
+      "section": "E",
+      "article": "die",
+      "word": "Ermässigung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "discount, reduction",
+      "exampleDe": "Ermässigung: Halbtax.",
+      "exampleRu": "Discount: Halbtax."
+    },
+    {
+      "id": "l06-kostenlos",
+      "section": "E",
+      "article": null,
+      "word": "kostenlos",
+      "partOfSpeech": "adj",
+      "translationRu": "free of charge",
+      "exampleDe": "In einer Tasche ist das Velo kostenlos.",
+      "exampleRu": "In a bag, carrying a bicycle is free."
+    },
+    {
+      "id": "l06-arbeitsplan",
+      "section": "E",
+      "article": "der",
+      "word": "Arbeitsplan",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "work schedule, shift plan",
+      "exampleDe": "Das ist der Arbeitsplan für den Frühdienst.",
+      "exampleRu": "This is the work schedule for the morning shift."
+    },
+    {
+      "id": "l06-fruehdienst",
+      "section": "E",
+      "article": "der",
+      "word": "Frühdienst",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "morning shift",
+      "exampleDe": "Justyna hat Frühdienst von 06.15 bis 11.15 Uhr.",
+      "exampleRu": "Justyna has a morning shift from 06:15 to 11:15."
+    },
+    {
+      "id": "l06-duschen",
+      "section": "E",
+      "article": null,
+      "word": "duschen",
+      "partOfSpeech": "verb",
+      "translationRu": "to shower, to take a shower",
+      "exampleDe": "Am Morgen hilft sie beim Duschen.",
+      "exampleRu": "In the morning she helps take a shower."
+    },
+    {
+      "id": "l06-vorlesen",
+      "section": "E",
+      "article": null,
+      "word": "vorlesen",
+      "wordNote": "liest … vor",
+      "partOfSpeech": "verb",
+      "translationRu": "to read aloud",
+      "exampleDe": "Am Vormittag liest sie vor.",
+      "exampleRu": "Before midday she reads aloud."
+    }
+  ]
+}

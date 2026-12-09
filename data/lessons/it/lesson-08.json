@@ -1,0 +1,3770 @@
+{
+  "id": 8,
+  "insights": [
+    {
+      "id": "ins-08-1a",
+      "variant": "rule",
+      "badge": "Professioni",
+      "title": "Nomi maschili e femminili delle professioni",
+      "body": "Quasi ogni professione in tedesco ha due forme: maschile con articolo `der` (*Maskulinum*) e femminile con articolo `die` (*Femininum*).\n\n## Tre modi per formare il femminile\n• **Parole normali** — aggiungiamo il suffisso `-in`\n  *der Polizist → die Polizistin* (poliziotto / poliziotta)\n• **Parole brevi con a e o** — aggiungiamo `-in` e mettiamo la Umlaut (`ä / ö`)\n  *der Arzt → die Ärztin* (medico) · *der Koch → die Köchin* (cuoco / cuoca)\n• **Parole in -mann** — cambiamo in `-frau`, e per un gruppo misto in `-leute`\n  *der Pflegefachmann → die Pflegefachfrau → die Pflegefachleute* (personale infermieristico)",
+      "table": {
+        "caption": "Professioni della lezione",
+        "headers": [
+          "Maschile → femminile",
+          "Traduzione e note"
+        ],
+        "rows": [
+          [
+            "der Arzt\n→ **die Ärztin**",
+            "medico\n*a → ä*"
+          ],
+          [
+            "der Koch\n→ **die Köchin**",
+            "cuoco / cuoca\n*o → ö*"
+          ],
+          [
+            "der Mechatroniker\n→ **die Mechatronikerin**",
+            "meccatronico"
+          ],
+          [
+            "der Polizist\n→ **die Polizistin**",
+            "poliziotto / poliziotta"
+          ],
+          [
+            "der Journalist\n→ **die Journalistin**",
+            "giornalista"
+          ],
+          [
+            "der Hauswart\n→ **die Hauswartin**",
+            "custode, portinaio"
+          ],
+          [
+            "der Hausmann\n→ **die Hausfrau**",
+            "casalingo /\ncasalinga"
+          ],
+          [
+            "der Pflegefachmann\n→ **die Pflegefachfrau**",
+            "infermiere / infermiera"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Più donne — desinenza -innen",
+        "text": "Al plurale (*Plural*) alla forma femminile in `-in` si aggiunge `-nen`. Si ottiene `-innen` con due `n`:\n\n*die Mechatronikerinnen* (le meccatroniche) · *die Ärztinnen* (le dottoresse) · *die Verkäuferinnen* (le commesse)"
+      },
+      "swissNote": {
+        "title": "Nomi svizzeri delle professioni",
+        "text": "• **der Hauswart / die Hauswartin** — custode, addetto alla manutenzione di uno stabile\n• **der Pflegefachmann / die Pflegefachfrau** — infermiere / infermiera\n• **die Praxisassistentin** — assistente di studio medico"
+      },
+      "examples": [
+        {
+          "de": "Ida ist Ärztin und hat eine eigene Praxis.",
+          "ru": "Ida è medico e ha un proprio studio privato."
+        },
+        {
+          "de": "In der Werkstatt arbeiten drei Mechatronikerinnen.",
+          "ru": "In officina lavorano tre donne meccatroniche."
+        },
+        {
+          "de": "Wir suchen Pflegefachleute für die Seniorenresidenz.",
+          "ru": "Cerchiamo personale infermieristico per la residenza per anziani."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-1b",
+      "variant": "rule",
+      "badge": "als, bei, in",
+      "title": "Professione senza articolo e luogo di lavoro",
+      "body": "Per indicare la professione, il datore di lavoro e il luogo di lavoro servono tre preposizioni (*Präpositionen*): `als`, `bei` e `in`. La regola chiave: dopo `sein` e `als` il nome della professione va senza articolo.\n\n## Perché senza articolo\nQuando indichi la professione come ruolo (*Sono medico*, *lavoro come cuoco*), l'articolo `ein / eine` non si mette, altrimenti la frase suona innaturale.",
+      "cards": [
+        {
+          "title": "Professione — senza articolo",
+          "badge": "sein / als",
+          "subtitle": "Domande: Was sind Sie von Beruf? / Was machen Sie beruflich?",
+          "lines": [
+            "Ich bin **Physiotherapeutin** (von Beruf).\nSono fisioterapista — dopo `sein` non c'è articolo",
+            "Ich arbeite **als Hauswart**.\nLavoro come custode — dopo `als` (in qualità di) l'articolo non si mette"
+          ]
+        },
+        {
+          "title": "Dove lavori: bei oppure in?",
+          "badge": "azienda vs luogo",
+          "lines": [
+            "**bei** + nome dell'azienda o datore di lavoro\n*bei «Immowohl»* (presso «Immowohl») · *bei einem Paketdienst* (presso un corriere)",
+            "**in** + locale o tipo di luogo\n*in einer Praxis* (in uno studio medico) · *in einer Bäckerei* (in panetteria) · *im Büro* (in ufficio)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Luoghi di lavoro in Svizzera",
+        "text": "• **das Spital** (*im Spital*) — ospedale\n• **die Primarschule** (*an einer Primarschule*) — scuola elementare"
+      },
+      "examples": [
+        {
+          "de": "Ich arbeite als Hauswart bei «Immowohl».",
+          "ru": "Lavoro come custode presso «Immowohl»."
+        },
+        {
+          "de": "Sofia hat drei Jahre in einer Praxis gearbeitet.",
+          "ru": "Sofia ha lavorato tre anni in uno studio medico."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-1c",
+      "variant": "rule",
+      "badge": "Studio e stato",
+      "title": "Posto di lavoro, formazione e stato occupazionale",
+      "body": "Davanti alla professione in sé non c'è articolo, ma davanti alle parole `Stelle` (posto / ruolo), `Job` (lavoretto) e `Ausbildung` (formazione professionale) l'articolo `ein / eine` è obbligatorio: sono sostantivi concreti.",
+      "cards": [
+        {
+          "title": "Posto di lavoro e formazione",
+          "badge": "con articolo ein / eine",
+          "lines": [
+            "Ich habe **eine Stelle als** Ärztin.\nHo un posto come medico (davanti a `Stelle` c'è l'articolo, dopo `als` no)",
+            "Ich habe **einen Job als** Pizza-Kurier.\nHo un lavoro come fattorino delle pizze",
+            "Ich mache **eine Ausbildung als** Köchin (oppure **zur** Köchin / **zum** Koch).\nFaccio una formazione come cuoca — entrambe le forme sono corrette",
+            "Ich gehe noch zur Schule. / Ich studiere noch.\nVado ancora a scuola. / Studio ancora all'università."
+          ]
+        },
+        {
+          "title": "Stato occupazionale",
+          "badge": "con il verbo sein",
+          "lines": [
+            "**selbstständig** — lavoro in proprio (autonomo)\n*Sie hat eine eigene Praxis und ist selbstständig.*",
+            "**angestellt** — lavoro come dipendente\n*Er ist bei einer Firma angestellt.*",
+            "**arbeitslos** — disoccupato · **nicht berufstätig** — attualmente non lavoro\n*Im Moment bin ich arbeitslos.*"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Pronuncia (Phonetik): e breve e finali -e / -er",
+        "text": "• **La e breve suona come una ä aperta** — nelle parole *nett*, *Stelle*, *selbstständig*, *Chef*, *lernen* si sente una «e» aperta.\n• **Contrasto tra -e ed -er in finale** — in *ich arbeite*, *ich habe* si sente una «e» breve e debole, mentre in *Lehrer*, *Verkäufer*, *Mechatroniker* la `-er` finale suona come una «a» breve e morbida (senza «r» dura)."
+      },
+      "swissNote": {
+        "title": "Grafia di selbstständig",
+        "text": "Nel manuale svizzero si usa la grafia **selbstständig** con due `st` (nei dizionari si trova anche la variante *selbständig*)."
+      },
+      "examples": [
+        {
+          "de": "Seit fast drei Jahren mache ich eine Ausbildung zum Koch.",
+          "ru": "Da quasi tre anni faccio una formazione come cuoco."
+        },
+        {
+          "de": "Ich bin Praxisassistentin, aber im Moment bin ich arbeitslos.",
+          "ru": "Sono assistente di studio medico, ma al momento sono disoccupata."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-2a",
+      "variant": "rule",
+      "badge": "Tempo · vor e seit",
+      "title": "Quando vor («fa») e quando seit («da»)",
+      "body": "La scelta tra `vor` e `seit` è sempre suggerita dal verbo: l'evento è già accaduto nel passato oppure continua ancora adesso.\n\n## Come scegliere\n• **Evento nel passato** → `vor` («… fa»)\n  verbo al passato — **Perfekt** (passato prossimo in due parole: *bin gekommen*, *habe gemacht*) oppure **Präteritum** (passato semplice: *war*)\n• **Situazione che dura tuttora** → `seit` («da»)\n  verbo al presente — **Präsens** (*wohne*, *arbeite*, *lerne*)",
+      "cards": [
+        {
+          "title": "vor — «… fa»",
+          "badge": "Wann? (Quando?)",
+          "subtitle": "Punto nel passato · Perfekt o Präteritum",
+          "lines": [
+            "Wann haben Sie die Ausbildung gemacht? — **Vor** 40 Jahren.\nQuando ha fatto la formazione? — 40 anni fa.",
+            "Wir **sind vor** zwei Monaten nach Bern **gekommen**.\nSiamo arrivati a Berna due mesi fa."
+          ]
+        },
+        {
+          "title": "seit — «da»",
+          "badge": "Seit wann? / Wie lange?",
+          "subtitle": "Iniziato prima e continua ora · Präsens",
+          "lines": [
+            "Seit wann arbeiten Sie hier? — **Seit** 35 Jahren.\nDa quanto tempo lavora qui? — Da 35 anni.",
+            "Ich **wohne seit** einem Jahr in Winterthur.\nAbito a Winterthur da un anno (e ci abito tuttora)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Caso speciale: negazione al Perfekt con seit",
+        "text": "Quando si parla di qualcosa che non succede **tuttora** fino ad oggi, si usa `seit` anche con il verbo al Perfekt:\n\n*Wie lange hast du deine Familie nicht gesehen? — **Seit** einem Jahr.* (Non la vedo da un anno — e non la vedo tuttora.)"
+      },
+      "examples": [
+        {
+          "de": "Ich bin vor sechs Monaten in die Schweiz gekommen.",
+          "ru": "Sono arrivato in Svizzera sei mesi fa."
+        },
+        {
+          "de": "Ich lerne seit fünf Monaten Deutsch.",
+          "ru": "Studio tedesco da cinque mesi."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-2b",
+      "variant": "rule",
+      "badge": "Dativ dopo vor / seit",
+      "title": "Come cambiano le parole di tempo al Dativ",
+      "body": "Dopo le preposizioni `vor` e `seit` serve sempre il **Dativ** — il caso che cambia l'articolo e aggiunge la desinenza `-n` al plurale (**Dativ Plural**).\n\n## Tre cambiamenti al Dativ\n• **Maschile e neutro** (`der / das`) → `einem`\n  *ein Monat → vor **einem** Monat* (un mese fa) · *ein Jahr → seit **einem** Jahr* (da un anno)\n• **Femminile** (`die`) → `einer`\n  *eine Woche → vor **einer** Woche* (una settimana fa)\n• **Plurale** → aggiungiamo `-n` alla fine della parola\n  *zwei Monate → seit zwei Monat**en*** (da due mesi) · *drei Jahre → vor drei Jahr**en*** (tre anni fa)",
+      "table": {
+        "caption": "Forme dopo vor e seit (Dativ)",
+        "headers": [
+          "Parola",
+          "1 (Dativ)",
+          "2+ (Dativ Plural)"
+        ],
+        "rows": [
+          [
+            "der Tag\n*giorno*",
+            "ein**em** Tag",
+            "zwei Tag**en**"
+          ],
+          [
+            "der Monat\n*mese*",
+            "ein**em** Monat",
+            "zwei Monat**en**"
+          ],
+          [
+            "das Jahr\n*anno*",
+            "ein**em** Jahr",
+            "drei Jahr**en**"
+          ],
+          [
+            "die Woche\n*settimana*",
+            "ein**er** Woche",
+            "drei Woche**n**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Perché Wochen non aggiunge una seconda -n",
+        "text": "La parola *Wochen* termina già con `-n`, quindi non se ne aggiunge un'altra (*vor drei Wochen*). Con un anno preciso non serve alcun articolo: *seit 2014* (dal 2014)."
+      },
+      "examples": [
+        {
+          "de": "Vor drei Wochen haben wir eine schöne Wohnung gefunden.",
+          "ru": "Tre settimane fa abbiamo trovato un bell'appartamento."
+        },
+        {
+          "de": "Mein Mann arbeitet seit sechs Monaten als Pizza-Kurier.",
+          "ru": "Mio marito lavora da sei mesi come fattorino delle pizze."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-2c",
+      "variant": "tip",
+      "badge": "Tempo · für e senza preposizione",
+      "title": "Durata con für (Akkusativ) e durata senza preposizione",
+      "body": "Per indicare una durata futura (un piano, un contratto, un viaggio), si usa `für` + **Akkusativ** — il caso in cui cambia solo il maschile (`der → einen`), mentre al plurale non si aggiunge `-n`.\n\nSe invece la durata si è già conclusa nel passato o c'è il verbo `dauern` (durare), non serve alcuna preposizione.",
+      "table": {
+        "caption": "Confronto: vor / seit (Dativ) contro für (Akkusativ)",
+        "headers": [
+          "Parola",
+          "vor / seit (Dativ)",
+          "für (Akkusativ)"
+        ],
+        "rows": [
+          [
+            "der Monat / Tag",
+            "ein**em** Monat / Tag",
+            "ein**en** Monat / Tag"
+          ],
+          [
+            "das Jahr",
+            "ein**em** Jahr",
+            "**ein** Jahr"
+          ],
+          [
+            "die Woche",
+            "ein**er** Woche",
+            "ein**e** Woche"
+          ],
+          [
+            "drei Monate (Pl.)",
+            "drei Monat**en**",
+            "drei Monat**e**"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "für + Akkusativ",
+          "badge": "Für wie lange?",
+          "subtitle": "Piano, contratto o viaggio per una durata",
+          "lines": [
+            "Ich suche **für einen Monat** einen Job.\nCerco un lavoro per un mese",
+            "Sie möchte **für ein Jahr** im Ausland arbeiten.\nVorrebbe lavorare per un anno all'estero"
+          ]
+        },
+        {
+          "title": "Senza preposizione (—)",
+          "badge": "durata",
+          "subtitle": "Periodo concluso nel passato o verbo dauern",
+          "lines": [
+            "Zuerst habe ich **ein Jahr** einen Deutschkurs gemacht.\nAll'inizio ho frequentato un corso di tedesco per un anno (corso già finito — senza preposizione)",
+            "Die Ausbildung **dauert** noch **zwei Monate**.\nLa formazione dura ancora due mesi (dopo `dauern` non si mette `für`)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Promemoria da A1.1: am, um, im, von … bis",
+        "text": "• **am** — giorni della settimana, parti del giorno e fine settimana (*am Freitag* — venerdì · *am Wochenende* — nel fine settimana)\n• **um** — ora esatta (*um 12 Uhr* — alle 12)\n• **im** — mesi e stagioni (*im Januar* — a gennaio · *im Sommer* — d'estate)\n• **von … bis …** — intervallo (*von acht bis vierzehn Uhr* — dalle 8 alle 14)"
+      },
+      "examples": [
+        {
+          "de": "Anna möchte für ein Jahr im Ausland arbeiten.",
+          "ru": "Anna vorrebbe lavorare per un anno all'estero."
+        },
+        {
+          "de": "Zuerst haben wir zwölf Monate in Schindellegi gelebt.",
+          "ru": "All'inizio abbiamo vissuto dodici mesi a Schindellegi."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-3a",
+      "variant": "rule",
+      "badge": "Anni e nascita",
+      "title": "Come leggere gli anni e parlare della nascita",
+      "body": "Davanti all'anno in tedesco **non si mette la preposizione in** — si dice direttamente il numero: *Ich bin 1989 geboren*.\n\n## Perché con geboren si usa sein\nL'espressione «nascere» si costruisce sempre con il verbo `sein`, mai `haben`: *Ich **bin** in Italien geboren* (Sono nato in Italia). Letteralmente significa «essere nato».",
+      "cards": [
+        {
+          "title": "Anni prima del 2000 — a centinaia",
+          "badge": "1989 / 1978",
+          "subtitle": "Dividiamo il numero a metà: 19 centinaia + resto",
+          "lines": [
+            "**1989** → **neunzehnhundert**neunundachtzig\n19 centinaia + 89",
+            "**1978** → **neunzehnhundert**achtundsiebzig\n19 centinaia + 78"
+          ]
+        },
+        {
+          "title": "Anni dal 2000 — come numero normale",
+          "badge": "2015 / 2024",
+          "subtitle": "Iniziamo con zweitausend",
+          "lines": [
+            "**2015** → **zweitausend**fünfzehn\nduemila + 15",
+            "**2024** → **zweitausend**vierundzwanzig\nduemila + 24"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Con il verbo sein al presente",
+        "text": "Di una persona viva si parla al presente (*Ich **bin** 1989 geboren*), non al passato (*war geboren*). Cambia solo la forma di `sein`: *du bist geboren*, *er / sie ist geboren*."
+      },
+      "examples": [
+        {
+          "de": "Ich bin 1989 in Italien geboren.",
+          "ru": "Sono nato nel 1989 in Italia."
+        },
+        {
+          "de": "2014 habe ich meinen Abschluss gemacht.",
+          "ru": "Nel 2014 ho conseguito il diploma."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-3b",
+      "variant": "rule",
+      "badge": "Biografia",
+      "title": "Breve intervista e racconto di sé",
+      "body": "Per raccontare la propria storia al corso o a un colloquio bastano cinque domande. Uniscono gli anni senza `in`, le preposizioni `vor / seit` e il passato.",
+      "cards": [
+        {
+          "title": "Le cinque domande della biografia",
+          "badge": "Intervista",
+          "lines": [
+            "**Wann / Wo bist du geboren?** — Ich bin 1989 in Italien geboren.\nQuando / dove sei nato? — Sono nato nel 1989 in Italia.",
+            "**Wo hast du gelebt / gewohnt?** — Ich habe in Florenz und Rom gelebt.\nDove hai vissuto? — Ho vissuto a Firenze e a Roma.",
+            "**Wann bist du in die Schweiz gekommen?** — Vor einem Jahr.\nQuando sei arrivato in Svizzera? — Un anno fa.",
+            "**Was hast du beruflich gemacht?** — In Rom habe ich als Reiseführer gearbeitet.\nChe lavoro facevi? — A Roma lavoravo come guida turistica.",
+            "**Seit wann lernst du schon Deutsch?** — Seit sechs Monaten.\nDa quanto tempo studi tedesco? — Da sei mesi."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Connettivi utili per raccontare di sé",
+        "text": "• **Zuerst … dann / später … jetzt …** — Prima… poi / più tardi… adesso…\n• **Dort** — Là / lì (*Dort habe ich fünf Jahre gelebt.* — Là ho vissuto cinque anni.)"
+      },
+      "examples": [
+        {
+          "de": "Zola ist 1978 in Ghana geboren. Vor einem Jahr ist sie in die Schweiz gekommen.",
+          "ru": "Zola è nata nel 1978 in Ghana. Un anno fa è arrivata in Svizzera."
+        },
+        {
+          "de": "Seit sechs Monaten lernt Zola Deutsch.",
+          "ru": "Zola studia tedesco da sei mesi."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-3c",
+      "variant": "swiss",
+      "badge": "In Svizzera · Lettera formale",
+      "title": "Lettera al datore di lavoro (Bewerbung) e das E-Mail",
+      "body": "La candidatura per un posto o uno stage si chiama `die Bewerbung`. Una lettera formale si compone di tre brevi parti: oggetto e formula di apertura, scopo della lettera, saluto finale.",
+      "cards": [
+        {
+          "title": "1. Oggetto e apertura",
+          "badge": "Betreff + Anrede",
+          "lines": [
+            "**Betreff:** Bewerbung um ein Praktikum im Marketing\nOggetto: candidatura per uno stage nel marketing (`Bewerbung um`)",
+            "**Sehr geehrter Herr** Winter\nEgregio signor Winter (a un uomo — desinenza `-er`)",
+            "**Sehr geehrte Frau** Meier\nGentile signora Meier (a una donna — desinenza `-e`)"
+          ]
+        },
+        {
+          "title": "2. Scopo e chiusura",
+          "badge": "Testo principale",
+          "lines": [
+            "Ich möchte sehr gern ein Praktikum machen.\nVorrei molto fare uno stage.",
+            "Für weitere Informationen **stehe** ich Ihnen gern zur Verfügung.\nPer ulteriori informazioni resto a Sua disposizione (verbo `stehen`)."
+          ]
+        },
+        {
+          "title": "3. Firma",
+          "badge": "Senza punteggiatura",
+          "lines": [
+            "**Freundliche Grüsse**\nCordiali saluti — con `ss` e senza segni di punteggiatura alla fine"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Tre regole svizzere per la corrispondenza",
+        "text": "• **Genere neutro per E-Mail** — in Svizzera si dice `das E-Mail` (*mein E-Mail*, *ein E-Mail*)\n• **Apertura senza virgola** — dopo `Sehr geehrter Herr Winter` non si mette la virgola e la riga successiva inizia con la maiuscola (`Ich möchte…`)\n• **Saluto pulito** — dopo `Freundliche Grüsse` non si mette né virgola né `!`"
+      },
+      "examples": [
+        {
+          "de": "Lesen Sie das E-Mail von Frau Szabo.",
+          "ru": "Legga l'e-mail della signora Szabo."
+        },
+        {
+          "de": "Für weitere Informationen stehe ich Ihnen gern zur Verfügung.",
+          "ru": "Per ulteriori informazioni resto volentieri a Sua disposizione."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-4a",
+      "variant": "rule",
+      "badge": "Passato",
+      "title": "Präteritum dei verbi sein («ero») e haben («avevo»)",
+      "body": "Per le azioni comuni nel parlato si usa il **Perfekt** in due parole (*ich habe gearbeitet*). Ma per `sein` (essere) e `haben` (avere) si usa quasi sempre il passato breve in una sola parola — **Präteritum**: `war` e `hatte`.",
+      "table": {
+        "caption": "Forme di sein e haben: passato (sopra) e presente",
+        "headers": [
+          "Chi",
+          "sein (ero)",
+          "haben (avevo)"
+        ],
+        "rows": [
+          [
+            "ich\n*io*",
+            "**war**\n*bin*",
+            "**hatte**\n*habe*"
+          ],
+          [
+            "du\n*tu*",
+            "**warst**\n*bist*",
+            "**hattest**\n*hast*"
+          ],
+          [
+            "er / es / sie\n*lui, esso, lei*",
+            "**war**\n*ist*",
+            "**hatte**\n*hat*"
+          ],
+          [
+            "wir\n*noi*",
+            "**waren**\n*sind*",
+            "**hatten**\n*haben*"
+          ],
+          [
+            "ihr\n*voi, amici*",
+            "**wart**\n*seid*",
+            "**hattet**\n*habt*"
+          ],
+          [
+            "sie / Sie\n*loro / Lei*",
+            "**waren**\n*sind*",
+            "**hatten**\n*haben*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Come ricordare subito tutte e 6 le righe",
+        "text": "• **ich** ed **er / es / sie** coincidono — `war` e `hatte`\n• **wir** e **sie / Sie** coincidono — `waren` e `hatten`\n• Desinenze distinte solo per `du` e `ihr`: *du warst / hattest* · *ihr wart / hattet* (non confondere `ihr wart` con `waren`)"
+      },
+      "examples": [
+        {
+          "de": "Früher hatte ich fast keine Berufserfahrung.",
+          "ru": "Prima non avevo quasi nessuna esperienza lavorativa."
+        },
+        {
+          "de": "Wo wart ihr am Wochenende? — Wir waren in Basel.",
+          "ru": "Dov'eravate nel fine settimana? — Eravamo a Basilea."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-4b",
+      "variant": "rule",
+      "badge": "Perfekt e cornice",
+      "title": "Perfekt con haben / sein e struttura a parentesi (Satzklammer)",
+      "body": "Nel racconto al passato le azioni si esprimono con il **Perfekt**: il verbo ausiliare (`haben` o `sein`) sta sempre al **2° posto**, mentre il participio passato (**Partizip II**) va in fondo. Questa costruzione si chiama struttura a parentesi (*Satzklammer*).\n\n## Quando haben e quando sein\n• **Azioni comuni** → `haben` + Partizip II in fondo\n  *Ich **habe** in einem Café **gearbeitet**.* (Ho lavorato in un bar.)\n• **Movimento dal punto A al punto B** (`kommen`, `fahren`, `gehen`) → `sein` + Partizip II in fondo\n  *Vor einem Jahr **bin** ich nach London **gekommen**.* (Un anno fa sono arrivato a Londra.)",
+      "table": {
+        "caption": "Verbi frequenti della lezione al Perfekt",
+        "headers": [
+          "Infinito",
+          "Perfekt (ich)"
+        ],
+        "rows": [
+          [
+            "kommen *arrivare*",
+            "**bin gekommen**"
+          ],
+          [
+            "fahren *andare (con un mezzo)*",
+            "**bin gefahren**"
+          ],
+          [
+            "gehen *andare*",
+            "**bin gegangen**"
+          ],
+          [
+            "arbeiten *lavorare*",
+            "**habe gearbeitet**"
+          ],
+          [
+            "suchen *cercare*",
+            "**habe gesucht**"
+          ],
+          [
+            "finden *trovare*",
+            "**habe gefunden**"
+          ],
+          [
+            "treffen *incontrare*",
+            "**habe getroffen**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Se la frase inizia con il tempo",
+        "text": "Quando al 1° posto c'è il tempo (*Vor einem Jahr*), il verbo resta comunque al 2° posto e il soggetto `ich` passa al 3°:\n\n*Vor einem Jahr **bin** ich in die Schweiz **gekommen**.*"
+      },
+      "examples": [
+        {
+          "de": "Im Sommer habe ich einen Job als Reiseführer gefunden.",
+          "ru": "D'estate ho trovato un lavoro come guida turistica."
+        },
+        {
+          "de": "Danach bin ich mit Freunden nach Dublin gefahren.",
+          "ru": "Dopo di ciò sono andato a Dublino con gli amici."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-4c",
+      "variant": "rule",
+      "badge": "Esperienza passata",
+      "title": "Come descrivere il primo lavoro e il fine settimana",
+      "body": "Quando descrivi un lavoro passato, le impressioni o il fine settimana, combina il `Perfekt` (che cosa hai fatto) con `war / hatte` (com'era e che cosa avevi).",
+      "cards": [
+        {
+          "title": "Valutazione del lavoro e dei colleghi (war / waren)",
+          "badge": "sein",
+          "lines": [
+            "Mein erster Job **war** (nicht) einfach.\nIl mio primo lavoro (non) era facile.",
+            "Mein Chef **war** gar nicht nett. / Die Kollegen **waren** super.\nIl mio capo non era affatto simpatico. / I colleghi erano fantastici."
+          ]
+        },
+        {
+          "title": "Carico di lavoro e impressioni (hatte / hatten)",
+          "badge": "haben",
+          "lines": [
+            "Ich **hatte** viel Arbeit und oft Stress.\nAvevo molto lavoro e spesso stress.",
+            "Wir **hatten** viel Spass! / Ich **hatte** leider keine Zeit.\nCi siamo divertiti molto! / Purtroppo non avevo tempo."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Preposizione in Svizzera: an der Party",
+        "text": "In Svizzera con `Party` si usa la preposizione `an`:\n\n*Ich war **an der Party** bei Doris. Wir hatten viel Spass!* (Ero alla festa da Doris. Ci siamo divertiti molto!)"
+      },
+      "examples": [
+        {
+          "de": "Früher hatte ich total viel Arbeit. Heute arbeite ich in einem Restaurant.",
+          "ru": "Prima avevo moltissimo lavoro. Oggi lavoro in un ristorante."
+        },
+        {
+          "de": "Hattest du ein schönes Wochenende? — Ja, wir hatten viel Sonne!",
+          "ru": "Hai passato un bel fine settimana? — Sì, c'era molto sole!"
+        }
+      ]
+    },
+    {
+      "id": "ins-08-5a",
+      "variant": "rule",
+      "badge": "Orari con -s",
+      "title": "Tempo abituale: montags, vormittags",
+      "body": "Per dire che un'azione si ripete ogni settimana o ogni giorno, in tedesco si usa una sola parola — **con l'iniziale minuscola, con la -s finale e senza preposizione am**.\n\n## Una volta sola contro abituale\n• **Un momento preciso** → `am` + iniziale maiuscola\n  *am Montag* (questo lunedì) · *am Vormittag* (stamattina prima di pranzo)\n• **Si ripete regolarmente** → senza `am`, iniziale minuscola + `-s`\n  *jeden Montag = **montags*** (il lunedì / tutti i lunedì) · *jeden Vormittag = **vormittags*** (di mattina)",
+      "table": {
+        "caption": "Orari abituali negli annunci",
+        "headers": [
+          "Tedesco",
+          "Significato"
+        ],
+        "rows": [
+          [
+            "montags, dienstags, mittwochs …",
+            "il lunedì, il martedì, il mercoledì…"
+          ],
+          [
+            "samstags, sonntags",
+            "il sabato, la domenica"
+          ],
+          [
+            "morgens / vormittags",
+            "la mattina / in mattinata"
+          ],
+          [
+            "mittags / nachmittags / abends",
+            "a mezzogiorno / il pomeriggio / la sera"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "La parola jeweils negli orari",
+        "text": "Negli annunci si aggiunge spesso `jeweils` (ogni volta, di volta in volta):\n\n*jeweils samstags von 10 bis 18 Uhr* — ogni sabato dalle 10 alle 18."
+      },
+      "examples": [
+        {
+          "de": "Ich gehe montags und mittwochs in den Deutschkurs.",
+          "ru": "Il lunedì e il mercoledì vado al corso di tedesco."
+        },
+        {
+          "de": "Aushilfe gesucht, jeweils samstags von 10 bis 18 Uhr.",
+          "ru": "Cercasi aiuto, ogni sabato dalle 10 alle 18."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-5b",
+      "variant": "swiss",
+      "badge": "In Svizzera · Offerte di lavoro",
+      "title": "Come leggere gli annunci di lavoro svizzeri (Inserate)",
+      "body": "Negli annunci di lavoro il testo è molto sintetico: al posto di frasi lunghe ci sono termini brevi su orario, retribuzione e durata del contratto.",
+      "table": {
+        "caption": "Parole chiave negli annunci di lavoro",
+        "headers": [
+          "Tedesco",
+          "Traduzione e note"
+        ],
+        "rows": [
+          [
+            "**das Inserat**\n*= Stellenanzeige*",
+            "annuncio di lavoro"
+          ],
+          [
+            "**das Stellengesuch**",
+            "annuncio di ricerca lavoro"
+          ],
+          [
+            "**die Vollzeit**\n**/ die Teilzeit**",
+            "tempo pieno / tempo parziale"
+          ],
+          [
+            "**ganztags**\n**/ halbtags**",
+            "giornata intera\n/ mezza giornata"
+          ],
+          [
+            "**befristet**",
+            "a tempo determinato\n*per un periodo limitato*"
+          ],
+          [
+            "**die Aushilfe, -n**",
+            "personale di rinforzo / supplente"
+          ],
+          [
+            "**im Stundenlohn**",
+            "paga oraria"
+          ],
+          [
+            "**dringend / ab sofort**",
+            "urgente / da subito"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Se l'annuncio lo scrivi tu (Stellengesuch)",
+        "text": "In un breve annuncio di ricerca lavoro spesso si omette il pronome `ich` e si inizia direttamente dal verbo:\n\n*Suche Arbeit als Pizza-Kurier für einen Tag in der Woche.* — Cerco lavoro come fattorino delle pizze per un giorno a settimana."
+      },
+      "swissNote": {
+        "title": "Parole svizzere negli annunci",
+        "text": "• **das Inserat** (o *Stelleninserat*) — annuncio di lavoro\n• **die Spitex** — servizio di assistenza domiciliare\n• **das Spital** — ospedale · **die Primarschule** — scuola elementare · **der Hauswart** — custode"
+      },
+      "examples": [
+        {
+          "de": "Wir suchen befristet für ein Jahr Verkäufer/-innen in Teilzeit.",
+          "ru": "Cerchiamo commessi a tempo determinato per 1 anno a tempo parziale."
+        },
+        {
+          "de": "Private Spitex sucht Pflegefachleute, halbtags oder ganztags.",
+          "ru": "Servizio Spitex privato cerca personale infermieristico, mezza giornata o giornata intera."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-5c",
+      "variant": "rule",
+      "badge": "Telefonata",
+      "title": "Telefonare al datore di lavoro per un annuncio",
+      "body": "Una telefonata per un annuncio segue tre passaggi. Nell'invito al colloquio si usa il verbo separabile (*trennbares Verb*) `vorbeikommen` (passare): la radice sta al 2° posto e il prefisso `vorbei` va in fondo.",
+      "cards": [
+        {
+          "title": "1. Presentarsi e chiedere del posto",
+          "badge": "Inizio",
+          "lines": [
+            "Guten Tag, mein Name ist …\nBuongiorno, mi chiamo…",
+            "Ich habe Ihr **Inserat** gelesen. **Ist die Stelle noch frei?**\nHo letto il Suo annuncio. Il posto è ancora libero?"
+          ]
+        },
+        {
+          "title": "2. Chiedere dell'orario",
+          "badge": "Orario di lavoro",
+          "lines": [
+            "**Wie ist denn die Arbeitszeit?**\nQual è l'orario di lavoro? (la particella `denn` rende la domanda più morbida)",
+            "Aha, das passt. / Gut, okay.\nCapisco, va bene. / Bene, d'accordo."
+          ]
+        },
+        {
+          "title": "3. Fissare l'incontro e salutare",
+          "badge": "vorbeikommen",
+          "lines": [
+            "Dann **kommen** Sie morgen um 12 Uhr **vorbei**.\nAllora passi domani alle 12 (il prefisso `vorbei` sta in fondo).",
+            "Ja, da kann ich. **Auf Wiederhören!**\nSì, posso. Arrivederci! (al telefono sempre `Wiederhören`, non `Wiedersehen`)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Domanda frequente al telefono in Svizzera",
+        "text": "Il datore di lavoro può chiedere:\n*«Verstehen Sie auch **Schweizerdeutsch**?»* (Capisce anche lo svizzero tedesco?)\n\nRisposta calma e precisa:\n**«Ja, aber ich spreche nur Hochdeutsch.»** (Sì, ma parlo solo tedesco standard.)"
+      },
+      "examples": [
+        {
+          "de": "Guten Tag, ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?",
+          "ru": "Buongiorno, ho letto il Suo annuncio. Il posto è ancora libero?"
+        },
+        {
+          "de": "Verstehen Sie auch Schweizerdeutsch? — Ja, aber ich spreche nur Hochdeutsch.",
+          "ru": "Capisce anche lo svizzero tedesco? — Sì, ma parlo solo tedesco standard."
+        }
+      ]
+    },
+    {
+      "id": "ins-08-6a",
+      "variant": "tip",
+      "badge": "Riepilogo · Lista di controllo",
+      "title": "Cinque errori frequenti prima della verifica",
+      "body": "Cinque errori frequenti sugli argomenti della lezione: controlla la tabella prima della verifica finale.",
+      "swissNote": {
+        "title": "Segnali svizzeri della lezione",
+        "text": "`das E-Mail` (genere neutro) · `an der Party` · lettera senza virgola dopo la formula di apertura e senza segni dopo `Freundliche Grüsse` · `das Inserat`, `das Spital`, `die Spitex`, `der Hauswart`, `der Pflegefachmann`, `die Primarschule`."
+      },
+      "examples": [
+        {
+          "de": "Vor zwei Jahren bin ich in die Schweiz gekommen. Seit einem Jahr arbeite ich hier.",
+          "ru": "Due anni fa sono arrivata in Svizzera. Lavoro qui da un anno."
+        },
+        {
+          "de": "Die Ausbildung dauert noch zwei Monate. Dann fahre ich für einen Monat nach Hause.",
+          "ru": "La formazione dura ancora due mesi. Poi torno a casa per un mese."
+        }
+      ],
+      "table": {
+        "caption": "Errori frequenti e forme corrette",
+        "headers": [
+          "Come non dire",
+          "Come dire"
+        ],
+        "rows": [
+          [
+            "*Ich habe **für** ein Jahr gelernt*",
+            "Ich habe **ein Jahr** gelernt *(periodo concluso — senza preposizione)*"
+          ],
+          [
+            "*seit zwei **Monate*** / *für **einem** Monat*",
+            "seit zwei **Monaten** *(Dativ)* / für **einen** Monat *(Akkusativ)*"
+          ],
+          [
+            "*ihr **waren** / ihr **hatten***",
+            "ihr **wart** / ihr **hattet** *(forme di `ihr` al Präteritum)*"
+          ],
+          [
+            "*Ich komme **vorbei** morgen*",
+            "Ich komme morgen **vorbei** *(prefisso in fondo alla cornice)*"
+          ],
+          [
+            "*am **Montags***",
+            "**montags** / **vormittags** *(iniziale minuscola e senza `am`)*"
+          ]
+        ]
+      }
+    }
+  ],
+  "cheatsheet": {
+    "title": "Le 10 frasi chiave della lezione",
+    "intro": "Frasi essenziali su tutti gli argomenti della lezione.",
+    "items": [
+      {
+        "de": "Ich arbeite als Hauswart bei «Immowohl».",
+        "ru": "Lavoro come custode presso «Immowohl»."
+      },
+      {
+        "de": "Ich mache eine Ausbildung als Pflegefachfrau.",
+        "ru": "Faccio una formazione come infermiera (oppure: zur Pflegefachfrau)."
+      },
+      {
+        "de": "Vor zwei Jahren bin ich in die Schweiz gekommen.",
+        "ru": "Due anni fa sono arrivata in Svizzera."
+      },
+      {
+        "de": "Ich wohne seit einem Jahr in Zürich.",
+        "ru": "Abito a Zurigo da un anno."
+      },
+      {
+        "de": "Ich suche für einen Monat einen Job.",
+        "ru": "Cerco un lavoro per un mese."
+      },
+      {
+        "de": "Die Ausbildung dauert noch zwei Monate.",
+        "ru": "La formazione dura ancora due mesi (dopo dauern senza für)."
+      },
+      {
+        "de": "Früher hatte ich viel Stress. Mein Chef war gar nicht nett.",
+        "ru": "Prima avevo molto stress. Il mio capo non era affatto simpatico."
+      },
+      {
+        "de": "Ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?",
+        "ru": "Ho letto il Suo annuncio. Il posto è ancora libero?"
+      },
+      {
+        "de": "Ich verstehe Schweizerdeutsch, aber ich spreche nur Hochdeutsch.",
+        "ru": "Capisco lo svizzero tedesco, ma parlo solo tedesco standard."
+      },
+      {
+        "de": "Dann kommen Sie morgen um 12 Uhr vorbei. Auf Wiederhören!",
+        "ru": "Allora passi domani alle 12. Arrivederci (al telefono)!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Passo 1",
+      "title": "Professioni, -in/-innen e als / bei / in",
+      "subtitle": "Maschile e femminile delle professioni, articoli, stato e fonetica",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s1-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Passo 2",
+      "title": "Tempo: vor, seit, für e senza preposizione",
+      "subtitle": "Tempo verbale, Dativ Plural, Akkusativ e verbo dauern",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Passo 3",
+      "title": "Anni, biografia e das E-Mail",
+      "subtitle": "Lettura degli anni senza «in», intervista su di sé e lettera Bewerbung",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-3b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Passo 4",
+      "title": "Lavoro passato: war / hatte + Perfekt",
+      "subtitle": "Tabella del Präteritum, cornice del Perfekt e racconto del passato",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s4-03"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Passo 5",
+      "title": "Annunci (Inserate) e telefonata in Svizzera",
+      "subtitle": "Orari abituali con -s, elvetismi e frasi della telefonata",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-08-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Riepilogo",
+      "title": "Cinque errori frequenti",
+      "subtitle": "Verifica delle regole principali prima della pratica",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-08-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l08-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l08-s1-01",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Professioni",
+      "type": "choice",
+      "promptRu": "Scegli la forma femminile corretta per «der Koch»:",
+      "options": [
+        "die Kochin",
+        "die Köchin",
+        "die Köche",
+        "die Kochfrau"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Nella parola breve `der Koch`, aggiungendo `-in` compare la Umlaut `o → ö`: **die Köchin**."
+    },
+    {
+      "id": "l08-s1-02",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Coppie di professioni",
+      "type": "match",
+      "promptRu": "Abbina la forma maschile della professione alla forma femminile corretta:",
+      "pairs": [
+        {
+          "left": "der Arzt",
+          "right": "die Ärztin"
+        },
+        {
+          "left": "der Pflegefachmann",
+          "right": "die Pflegefachfrau"
+        },
+        {
+          "left": "der Hauswart",
+          "right": "die Hauswartin"
+        },
+        {
+          "left": "der Polizist",
+          "right": "die Polizistin"
+        }
+      ],
+      "explanationRu": "Alla maggior parte delle professioni si aggiunge `-in` (con Umlaut nelle parole brevi: *Ärztin*), mentre `-mann` cambia in `-frau`."
+    },
+    {
+      "id": "l08-s1-03",
+      "stepId": "step-1",
+      "topic": "Passo 1 · als e bei",
+      "type": "cloze",
+      "promptRu": "Inserisci le preposizioni (professione e azienda):",
+      "parts": [
+        "Herr Koch arbeitet ",
+        " Hauswart ",
+        " «Immowohl»."
+      ],
+      "bank": [
+        "als",
+        "bei",
+        "in",
+        "mit"
+      ],
+      "answers": [
+        "als",
+        "bei"
+      ],
+      "translationRu": "Il signor Koch lavora come custode presso «Immowohl».",
+      "explanationRu": "Davanti alla professione si usa `als` senza articolo, davanti al nome dell'azienda `bei`."
+    },
+    {
+      "id": "l08-s1-04",
+      "stepId": "step-1",
+      "topic": "Passo 1 · Dialogo sulla professione",
+      "type": "dialogue",
+      "situationRu": "Presentazione alla scuola di lingue a Zurigo",
+      "speakerName": "Tim",
+      "speakerLineDe": "Was machst du eigentlich beruflich?",
+      "speakerLineRu": "Che lavoro fai, a proposito?",
+      "options": [
+        "Ich arbeite als Verkäuferin in einer Bäckerei.",
+        "Ich bin eine Verkäuferin bei Bäckerei.",
+        "Ich arbeite wie eine Verkäuferin.",
+        "Ich mache Verkäuferin in Bäckerei."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo `arbeiten` si usa `als` senza articolo, mentre per il tipo di luogo (panetteria) si usa `in einer Bäckerei`."
+    },
+    {
+      "id": "l08-s2-01",
+      "stepId": "step-2",
+      "topic": "Passo 2 · vor vs seit",
+      "type": "choice",
+      "promptRu": "Scegli la preposizione giusta (fai attenzione al tempo del verbo):",
+      "contextDe": "Ich wohne ___ einem Jahr in Zürich.",
+      "options": [
+        "vor",
+        "seit",
+        "für",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Il verbo *wohne* è al presente (Präsens — ci abito tuttora) → quindi «da un anno» = `seit`."
+    },
+    {
+      "id": "l08-s2-02",
+      "stepId": "step-2",
+      "topic": "Passo 2 · Dativ Plural",
+      "type": "cloze",
+      "promptRu": "Fissa la preposizione e la desinenza del plurale (Dativ Plural):",
+      "parts": [
+        "Wir sind ",
+        " zwei ",
+        " nach Bern gekommen."
+      ],
+      "bank": [
+        "vor",
+        "Jahren",
+        "seit",
+        "Jahre"
+      ],
+      "answers": [
+        "vor",
+        "Jahren"
+      ],
+      "translationRu": "Siamo arrivati a Berna due anni fa.",
+      "explanationRu": "Passato Perfekt (*sind gekommen*) → `vor`. Dopo `vor` al Dativ Plural a `Jahre` si aggiunge `-n`: **Jahren**."
+    },
+    {
+      "id": "l08-s2-03",
+      "stepId": "step-2",
+      "topic": "Passo 2 · für vs senza preposizione",
+      "type": "choice",
+      "promptRu": "Verbo «dauern» (durare): che cosa va nello spazio?",
+      "contextDe": "Der Sprachkurs dauert ___ drei Monate.",
+      "options": [
+        "— (senza preposizione)",
+        "für",
+        "vor",
+        "seit"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo il verbo `dauern` non si mette alcuna preposizione: semplicemente *dauert drei Monate*."
+    },
+    {
+      "id": "l08-s2-04",
+      "stepId": "step-2",
+      "topic": "Passo 2 · für + Akkusativ",
+      "type": "builder",
+      "promptRu": "Componi la frase sulla ricerca di un lavoro per un mese:",
+      "translationRu": "Cerco un lavoro per un mese.",
+      "correctTokens": [
+        "Ich",
+        "suche",
+        "für",
+        "einen",
+        "Monat",
+        "einen",
+        "Job"
+      ],
+      "distractors": [
+        "einem",
+        "seit"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "suche",
+          "einen",
+          "Job",
+          "für",
+          "einen",
+          "Monat"
+        ]
+      ],
+      "explanationRu": "Dopo `für` serve l'**Akkusativ** (cambia il maschile): *der Monat → **einen** Monat*."
+    },
+    {
+      "id": "l08-s3-01",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Anno di nascita",
+      "type": "dialogue",
+      "situationRu": "Intervista per l'album del corso (Kursalbum)",
+      "speakerName": "Lara",
+      "speakerLineDe": "Antonio, wann bist du geboren?",
+      "speakerLineRu": "Antonio, quando sei nato?",
+      "options": [
+        "Ich bin in 1989 geboren.",
+        "Ich bin 1989 geboren.",
+        "Ich habe 1989 geboren.",
+        "Ich bin vor 1989 geboren."
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Davanti all'anno in tedesco non si mette `in`, e con `geboren` serve il verbo `sein`: *Ich bin 1989 geboren.*"
+    },
+    {
+      "id": "l08-s3-02",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Lettura degli anni",
+      "type": "choice",
+      "promptRu": "Come si legge correttamente l'anno «1989» in tedesco?",
+      "options": [
+        "eintausendneunhundertneunundachtzig",
+        "neunzehnhundertneunundachtzig",
+        "neunzehn achtundneunzig",
+        "zweitausendneunundachtzig"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Gli anni prima del 2000 si dividono in centinaia: **19 centinaia + 89** = *neunzehnhundertneunundachtzig*."
+    },
+    {
+      "id": "l08-s3-03",
+      "stepId": "step-3",
+      "topic": "Passo 3 · das E-Mail",
+      "type": "choice",
+      "promptRu": "Qual è l'articolo della parola «E-Mail» nel tedesco svizzero?",
+      "contextDe": "Ich habe ___ E-Mail an Herrn Winter geschickt.",
+      "options": [
+        "das",
+        "der",
+        "den",
+        "dem"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera E-Mail è neutro — `das E-Mail`."
+    },
+    {
+      "id": "l08-s3-04",
+      "stepId": "step-3",
+      "topic": "Passo 3 · Lettera formale",
+      "type": "cloze",
+      "promptRu": "Completa l'apertura e la firma in una lettera formale svizzera:",
+      "parts": [
+        "Sehr ",
+        " Frau Meier\nIch möchte ein Praktikum machen.\n",
+        " Grüsse"
+      ],
+      "bank": [
+        "geehrte",
+        "Freundliche",
+        "geehrter",
+        "Freundlichen"
+      ],
+      "answers": [
+        "geehrte",
+        "Freundliche"
+      ],
+      "translationRu": "Gentile signora Meier\nVorrei fare uno stage.\nCordiali saluti",
+      "explanationRu": "A una donna ci si rivolge con **Sehr geehrte Frau…** (senza virgola, riga seguente maiuscola), e la firma standard è **Freundliche Grüsse** (senza punteggiatura alla fine)."
+    },
+    {
+      "id": "l08-s4-01",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Präteritum",
+      "type": "choice",
+      "promptRu": "Scegli la forma giusta per «ich» al passato (Präteritum):",
+      "contextDe": "Früher ___ ich keine Berufserfahrung.",
+      "options": [
+        "habe",
+        "hatte",
+        "war",
+        "hattest"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "«Non avevo esperienza» — per *ich* la forma di *haben* al Präteritum è **hatte**."
+    },
+    {
+      "id": "l08-s4-02",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Forme ihr e wir",
+      "type": "cloze",
+      "promptRu": "Fissa «ihr» (voi, amici) e «wir» (noi):",
+      "parts": [
+        "Wo ",
+        " ihr am Wochenende? — Wir ",
+        " in Basel."
+      ],
+      "bank": [
+        "wart",
+        "waren",
+        "warst",
+        "hatten"
+      ],
+      "answers": [
+        "wart",
+        "waren"
+      ],
+      "translationRu": "Dov'eravate nel fine settimana? — Eravamo a Basilea.",
+      "explanationRu": "Con `ihr` sempre **wart**, con `wir` — **waren**."
+    },
+    {
+      "id": "l08-s4-03",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Ordine delle parole (Perfekt)",
+      "type": "builder",
+      "promptRu": "Componi la frase sul trasferimento (verbo di movimento al Perfekt):",
+      "translationRu": "Un anno fa sono arrivato in Svizzera.",
+      "correctTokens": [
+        "Vor",
+        "einem",
+        "Jahr",
+        "bin",
+        "ich",
+        "in",
+        "die",
+        "Schweiz",
+        "gekommen"
+      ],
+      "distractors": [
+        "habe",
+        "seit"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "bin",
+          "vor",
+          "einem",
+          "Jahr",
+          "in",
+          "die",
+          "Schweiz",
+          "gekommen"
+        ]
+      ],
+      "explanationRu": "`kommen` è un verbo di movimento, quindi al Perfekt serve `bin`, e il participio **gekommen** va in fondo (Satzklammer)."
+    },
+    {
+      "id": "l08-s4-04",
+      "stepId": "step-4",
+      "topic": "Passo 4 · Dialogo + an der Party",
+      "type": "dialogue",
+      "situationRu": "Un amico ti chiede perché non eri alla festa",
+      "speakerName": "Tobi",
+      "speakerLineDe": "Alle waren an der Party! Wo warst du denn?",
+      "speakerLineRu": "C'erano tutti alla festa! Ma dov'eri?",
+      "options": [
+        "Ich hatte leider einen Termin und keine Zeit.",
+        "Ich war leider einen Termin.",
+        "Ich hattet leider keine Zeit.",
+        "Ich bin leider keine Zeit."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«Avevo un appuntamento / non avevo tempo» — *Ich **hatte** einen Termin*. In Svizzera si dice `an der Party`."
+    },
+    {
+      "id": "l08-s5-01",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Orari con -s",
+      "type": "choice",
+      "promptRu": "Come si dice «il lunedì» (tutti i lunedì) in una sola parola?",
+      "contextDe": "Ich gehe ___ in den Deutschkurs.",
+      "options": [
+        "Montags",
+        "montags",
+        "am montags",
+        "jeder Montag"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Un giorno che si ripete regolarmente si scrive **con l'iniziale minuscola e con -s**: **montags** (senza `am`)."
+    },
+    {
+      "id": "l08-s5-02",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Lessico svizzero",
+      "type": "match",
+      "promptRu": "Abbina le parole degli annunci svizzeri alla traduzione:",
+      "pairs": [
+        {
+          "left": "das Inserat",
+          "right": "annuncio di lavoro"
+        },
+        {
+          "left": "befristet",
+          "right": "contratto a tempo determinato"
+        },
+        {
+          "left": "die Aushilfe",
+          "right": "personale di rinforzo / supplente"
+        },
+        {
+          "left": "halbtags",
+          "right": "mezza giornata"
+        }
+      ],
+      "explanationRu": "Sono 4 parole fondamentali che compaiono in quasi ogni annuncio di lavoro svizzero."
+    },
+    {
+      "id": "l08-s5-03",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Inizio della telefonata al datore",
+      "type": "dialogue",
+      "situationRu": "Telefoni a un ristorante per un annuncio su un giornale svizzero",
+      "speakerName": "Herr Schmid",
+      "speakerLineDe": "Restaurant Sonne, Schmid. Guten Tag!",
+      "speakerLineRu": "Ristorante Sonne, Schmid. Buongiorno!",
+      "options": [
+        "Guten Tag, mein Name ist Anna. Ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?",
+        "Hallo! Wann bist du geboren?",
+        "Guten Tag, ich war an der Party bei Doris.",
+        "Auf Wiederhören, ich habe keine Zeit."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Apertura classica di una telefonata per un annuncio in Svizzera: presentarsi, dire *Ich habe Ihr **Inserat** gelesen* e chiedere *Ist die Stelle noch frei?*"
+    },
+    {
+      "id": "l08-s5-04",
+      "stepId": "step-5",
+      "topic": "Passo 5 · Domanda sull'orario",
+      "type": "builder",
+      "promptRu": "Componi la domanda cortese sull'orario di lavoro:",
+      "translationRu": "Qual è l'orario di lavoro?",
+      "correctTokens": [
+        "Wie",
+        "ist",
+        "denn",
+        "die",
+        "Arbeitszeit"
+      ],
+      "distractors": [
+        "Wo",
+        "Inserat"
+      ],
+      "altAccepted": [
+        [
+          "Wie",
+          "ist",
+          "die",
+          "Arbeitszeit"
+        ]
+      ],
+      "explanationRu": "**Wie ist denn die Arbeitszeit?** — la particella `denn` ammorbidisce la domanda e la rende naturale nel parlato."
+    },
+    {
+      "id": "l08-s6-01",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Preposizioni temporali",
+      "type": "match",
+      "promptRu": "Abbina ogni situazione alla preposizione di tempo giusta:",
+      "pairs": [
+        {
+          "left": "… zwei Jahren (è arrivato, Perfekt)",
+          "right": "vor (+ Dativ)"
+        },
+        {
+          "left": "… einem Jahr (abito ora, Präsens)",
+          "right": "seit (+ Dativ)"
+        },
+        {
+          "left": "… einen Monat (viaggio per una durata)",
+          "right": "für (+ Akkusativ)"
+        },
+        {
+          "left": "dauert noch … zwei Monate",
+          "right": "— (senza preposizione)"
+        }
+      ],
+      "explanationRu": "Quattro regole temporali: passato → `vor`, continua ora → `seit`, piano per una durata → `für`, con `dauern` → senza preposizione."
+    },
+    {
+      "id": "l08-s6-02",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Dativ vs Akkusativ",
+      "type": "cloze",
+      "promptRu": "Distingui `seit` (Dativ Plural) e `für` (Akkusativ Plural) nella stessa frase:",
+      "parts": [
+        "Ich lerne seit zwei ",
+        " Deutsch und suche für zwei ",
+        " ein Praktikum."
+      ],
+      "bank": [
+        "Monaten",
+        "Monate",
+        "Monat",
+        "Jahren"
+      ],
+      "answers": [
+        "Monaten",
+        "Monate"
+      ],
+      "translationRu": "Studio tedesco da due mesi e cerco uno stage per due mesi.",
+      "explanationRu": "Dopo `seit` (Dativ Plural) compare la `-n` (**Monaten**), dopo `für` (Akkusativ Plural) non c'è `-n` (**Monate**)."
+    },
+    {
+      "id": "l08-s6-03",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Telefonata a Spitex",
+      "type": "dialogue",
+      "situationRu": "Telefoni al servizio svizzero di assistenza domiciliare Spitex Mohnblume",
+      "speakerName": "Herr Müller (Spitex)",
+      "speakerLineDe": "Können Sie morgen um 11 Uhr vorbeikommen?",
+      "speakerLineRu": "Può passare domani alle 11?",
+      "options": [
+        "Ja, da kann ich. Vielen Dank, auf Wiederhören!",
+        "Ja, ich war morgen um 11 Uhr.",
+        "Nein, ich habe Ihr Inserat gelesen.",
+        "Ja, da kann ich. Auf Wiedersehen!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Accordo sull'orario — **Ja, da kann ich**, e saluto al telefono sempre **Auf Wiederhören!**"
+    },
+    {
+      "id": "l08-s6-04",
+      "stepId": "step-6",
+      "topic": "Riepilogo · Präteritum + preposizione svizzera",
+      "type": "builder",
+      "promptRu": "Componi la domanda agli amici (ihr) sulla festa di ieri:",
+      "translationRu": "Eravate alla festa ieri?",
+      "correctTokens": [
+        "Wart",
+        "ihr",
+        "gestern",
+        "an",
+        "der",
+        "Party"
+      ],
+      "distractors": [
+        "Waren",
+        "hattet"
+      ],
+      "explanationRu": "Per `ihr` (voi, amici) da `sein` si usa **Wart**, e «alla festa» in Svizzera si dice `an der Party`."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-08-a",
+      "badge": "Sezione A",
+      "title": "Professioni, articoli, als / bei / in",
+      "subtitle": "Forme femminili, plurale e stato occupazionale",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-08-b",
+      "badge": "Sezione B",
+      "title": "Tempo: vor, seit, für e lettera formale",
+      "subtitle": "Dativ, Akkusativ, anni di nascita e Bewerbung",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-08-c",
+      "badge": "Sezione C",
+      "title": "Passato: war / hatte + Perfekt",
+      "subtitle": "Forme del Präteritum, racconto del lavoro passato e del fine settimana",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-08-d",
+      "badge": "Sezione D",
+      "title": "Annunci di lavoro, orari e Svizzera",
+      "subtitle": "Inserate, montags/samstags, telefonate ed elvetismi",
+      "stepId": "step-5"
+    },
+    {
+      "id": "pt-08-test",
+      "badge": "Riepilogo",
+      "title": "Allenamento finale",
+      "subtitle": "Esercizi misti su tutte le regole della lezione",
+      "stepId": "step-6"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l08-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Professioni",
+      "type": "choice",
+      "promptRu": "Scegli la forma femminile corretta per «der Arzt»:",
+      "options": [
+        "die Arztin",
+        "die Ärztin",
+        "die Ärzte",
+        "die Arztfrau"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Nei nomi brevi di professioni con `a` e `o` compaiono la Umlaut e il suffisso `-in`: *der Arzt → die Ärztin*."
+    },
+    {
+      "id": "l08-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Professioni",
+      "type": "choice",
+      "promptRu": "Come si dice «donne meccatroniche» al plurale?",
+      "contextDe": "In dieser Firma arbeiten drei ___.",
+      "options": [
+        "Mechatronikerin",
+        "Mechatronikerinen",
+        "Mechatronikerinnen",
+        "Mechatronikers"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Al plurale le professioni femminili in `-in` prendono sempre `-innen` (due `n`)."
+    },
+    {
+      "id": "l08-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Professioni",
+      "type": "choice",
+      "promptRu": "Scegli la forma femminile per la parola svizzera «der Pflegefachmann»:",
+      "options": [
+        "die Pflegefachin",
+        "die Pflegefachfrau",
+        "die Pflegefrau",
+        "die Pflegefachleute"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "La desinenza `-mann` cambia in `-frau`: *die Pflegefachfrau*."
+    },
+    {
+      "id": "l08-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Preposizioni als e bei",
+      "type": "cloze",
+      "promptRu": "Inserisci le preposizioni adatte (ruolo e azienda):",
+      "parts": [
+        "Ich arbeite ",
+        " Fahrer ",
+        " einem Paketdienst."
+      ],
+      "bank": [
+        "als",
+        "bei",
+        "in",
+        "für"
+      ],
+      "answers": [
+        "als",
+        "bei"
+      ],
+      "translationRu": "Lavoro come autista presso un corriere.",
+      "explanationRu": "Davanti alla professione — `als` senza articolo, davanti all'azienda/datore — `bei`."
+    },
+    {
+      "id": "l08-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · in vs bei",
+      "type": "choice",
+      "promptRu": "Qui è indicato il luogo di lavoro (studio medico), non il nome dell'azienda. Quale preposizione serve?",
+      "contextDe": "Sofia hat zuerst drei Jahre ___ einer Praxis gearbeitet.",
+      "options": [
+        "bei",
+        "in",
+        "als",
+        "zu"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`bei` si usa con il nome dell'azienda, mentre `in` con un locale o tipo di luogo (*in einer Praxis, im Spital*)."
+    },
+    {
+      "id": "l08-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Articolo con la professione",
+      "type": "choice",
+      "promptRu": "In quale frase l'articolo è usato correttamente?",
+      "options": [
+        "Ich bin eine Physiotherapeutin.",
+        "Ich arbeite als eine Ärztin.",
+        "Ich habe eine Stelle als Ärztin.",
+        "Ich habe Stelle als eine Ärztin."
+      ],
+      "correctIndex": 2,
+      "explanationRu": "Dopo `sein` e `als` la professione va **senza articolo**, mentre davanti a `Stelle` l'articolo serve: *Ich habe **eine** Stelle als Ärztin.*"
+    },
+    {
+      "id": "l08-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Occupazione",
+      "type": "cloze",
+      "promptRu": "Completa la frase sullo stato lavorativo:",
+      "parts": [
+        "Sofia hat eine eigene Praxis. Sie ist ",
+        "."
+      ],
+      "bank": [
+        "selbstständig",
+        "angestellt",
+        "arbeitslos",
+        "befristet"
+      ],
+      "answers": [
+        "selbstständig"
+      ],
+      "translationRu": "Sofia ha un proprio studio privato. Lavora in proprio.",
+      "explanationRu": "**selbstständig** — lavoratore autonomo (lavora in proprio, non come dipendente `angestellt`)."
+    },
+    {
+      "id": "l08-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Espressioni fisse",
+      "type": "choice",
+      "promptRu": "Quale verbo si usa con «eine Ausbildung»?",
+      "contextDe": "Jennifer ___ eine Ausbildung als Köchin.",
+      "options": [
+        "arbeitet",
+        "macht",
+        "lernt",
+        "ist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Espressione fissa: **eine Ausbildung machen** (seguire una formazione professionale)."
+    },
+    {
+      "id": "l08-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Ordine delle parole",
+      "type": "builder",
+      "promptRu": "Componi la frase in tedesco:",
+      "translationRu": "Lavora come poliziotta.",
+      "correctTokens": [
+        "Sie",
+        "arbeitet",
+        "als",
+        "Polizistin"
+      ],
+      "distractors": [
+        "bei",
+        "eine"
+      ],
+      "explanationRu": "**Sie arbeitet als Polizistin.** — dopo `arbeiten` si usa `als` senza articolo."
+    },
+    {
+      "id": "l08-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-08-a",
+      "topic": "A · Chi lavora dove",
+      "type": "match",
+      "promptRu": "Abbina ogni professione al luogo di lavoro:",
+      "pairs": [
+        {
+          "left": "die Ärztin",
+          "right": "das Spital"
+        },
+        {
+          "left": "die Praxisassistentin",
+          "right": "die Praxis"
+        },
+        {
+          "left": "der Hauswart",
+          "right": "das Wohnhaus"
+        },
+        {
+          "left": "die Lehrerin",
+          "right": "die Primarschule"
+        }
+      ],
+      "explanationRu": "Medico — in `Spital`, assistente — in `Praxis`, custode — in `Wohnhaus`, maestra — nella `Primarschule` svizzera."
+    },
+    {
+      "id": "l08-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Preposizioni temporali",
+      "type": "choice",
+      "promptRu": "Scegli la preposizione giusta:",
+      "contextDe": "Ich wohne ___ einem Jahr in Winterthur.",
+      "hintRu": "Ci abito da un anno e ci abito tuttora.",
+      "options": [
+        "vor",
+        "seit",
+        "für",
+        "ab"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Il verbo *wohne* è al presente (l'azione dura tuttora) → `seit` + Dativ."
+    },
+    {
+      "id": "l08-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Preposizioni temporali",
+      "type": "choice",
+      "promptRu": "Scegli la preposizione giusta:",
+      "contextDe": "Ich bin ___ sechs Monaten in die Schweiz gekommen.",
+      "hintRu": "L'arrivo è stato sei mesi fa.",
+      "options": [
+        "seit",
+        "vor",
+        "für",
+        "um"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Evento concluso nel passato (*bin gekommen*, Perfekt) → `vor` + Dativ."
+    },
+    {
+      "id": "l08-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Durata senza preposizione",
+      "type": "choice",
+      "promptRu": "Il corso è già finito nel passato: che cosa va nello spazio?",
+      "contextDe": "Zuerst habe ich ___ ein Jahr einen Deutschkurs gemacht.",
+      "options": [
+        "— (senza preposizione)",
+        "seit",
+        "vor",
+        "ab"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Una durata conclusa nel passato (*habe gemacht*) si esprime **senza preposizione**: semplicemente *ein Jahr*."
+    },
+    {
+      "id": "l08-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Verbo dauern",
+      "type": "choice",
+      "promptRu": "Come rispondere correttamente con il verbo «dauern»?",
+      "contextDe": "Wie lange dauert die Ausbildung noch? — Noch ___ zwei Monate.",
+      "options": [
+        "— (senza preposizione)",
+        "für",
+        "vor",
+        "seit"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo il verbo `dauern` non si mette alcuna preposizione — semplicemente *zwei Monate*."
+    },
+    {
+      "id": "l08-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · für + Akkusativ",
+      "type": "choice",
+      "promptRu": "Scegli l'articolo giusto:",
+      "contextDe": "Nadim sucht für ___ Monat einen Job.",
+      "options": [
+        "einem",
+        "einen",
+        "ein",
+        "einer"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "Dopo `für` serve l'**Akkusativ** (cambia il maschile): *der Monat* → **einen Monat**."
+    },
+    {
+      "id": "l08-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Dativ Singular e Plural",
+      "type": "cloze",
+      "promptRu": "Completa gli spazi con le forme giuste dopo «seit»:",
+      "parts": [
+        "Er lebt seit ",
+        " Jahr in Chur und lernt seit fünf ",
+        " Deutsch."
+      ],
+      "bank": [
+        "einem",
+        "Monaten",
+        "ein",
+        "Monate"
+      ],
+      "answers": [
+        "einem",
+        "Monaten"
+      ],
+      "translationRu": "Vive a Coira da un anno e studia tedesco da cinque mesi.",
+      "explanationRu": "`seit` + Dativ: *das Jahr → einem Jahr*, e al Dativ Plural si aggiunge `-n`: *fünf Monat**en***."
+    },
+    {
+      "id": "l08-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Contrasto seit / für",
+      "type": "cloze",
+      "promptRu": "Inserisci le preposizioni giuste nel racconto su Anna:",
+      "parts": [
+        "Anna ist ",
+        " einer Woche fertig mit der Schule. Nun möchte sie ",
+        " ein Jahr im Ausland arbeiten."
+      ],
+      "bank": [
+        "seit",
+        "für",
+        "vor",
+        "am"
+      ],
+      "answers": [
+        "seit",
+        "für"
+      ],
+      "translationRu": "Anna ha finito la scuola da una settimana. Ora vorrebbe lavorare per un anno all'estero.",
+      "explanationRu": "*ist fertig* (stato che dura da una settimana) → `seit`. Durata del viaggio («per un anno») → `für`."
+    },
+    {
+      "id": "l08-p-18",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Lettera formale",
+      "type": "cloze",
+      "promptRu": "Completa le formule cortesi nella Bewerbung:",
+      "parts": [
+        "Sehr ",
+        " Herr Scheidegger, für weitere Informationen ",
+        " ich Ihnen gern zur Verfügung."
+      ],
+      "bank": [
+        "geehrter",
+        "stehe",
+        "geehrte",
+        "habe"
+      ],
+      "answers": [
+        "geehrter",
+        "stehe"
+      ],
+      "translationRu": "Egregio signor Scheidegger, per ulteriori informazioni resto a Sua disposizione.",
+      "explanationRu": "A un uomo — **Sehr geehrter Herr…**, e la chiusura usa sempre il verbo `stehen` (*stehe ich Ihnen gern zur Verfügung*)."
+    },
+    {
+      "id": "l08-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Costruzione della domanda",
+      "type": "builder",
+      "promptRu": "Componi la domanda cortese dando del Lei:",
+      "translationRu": "Quando ha fatto la formazione?",
+      "correctTokens": [
+        "Wann",
+        "haben",
+        "Sie",
+        "die",
+        "Ausbildung",
+        "gemacht"
+      ],
+      "distractors": [
+        "seit",
+        "für"
+      ],
+      "explanationRu": "La domanda su un momento nel passato inizia con **Wann**, il verbo `haben` sta al 2° posto e `gemacht` in fondo."
+    },
+    {
+      "id": "l08-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-08-b",
+      "topic": "B · Domande sul tempo",
+      "type": "match",
+      "promptRu": "Abbina ogni domanda alla risposta adatta:",
+      "pairs": [
+        {
+          "left": "Wann bist du geboren?",
+          "right": "1989."
+        },
+        {
+          "left": "Wann hast du den Kurs gemacht?",
+          "right": "Vor zwei Monaten."
+        },
+        {
+          "left": "Seit wann lebst du in Basel?",
+          "right": "Seit einem Jahr."
+        },
+        {
+          "left": "Wie lange hat der Kurs gedauert?",
+          "right": "Drei Monate."
+        }
+      ],
+      "explanationRu": "*Wann?* → anno oppure `vor`, *Seit wann?* → `seit`, *Wie lange?* (al passato) → durata senza preposizione."
+    },
+    {
+      "id": "l08-p-21",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Präteritum sein",
+      "type": "choice",
+      "promptRu": "Scegli la forma corretta del verbo al passato:",
+      "contextDe": "Ich glaube, ich ___ keine gute Kellnerin.",
+      "options": [
+        "bin",
+        "war",
+        "hatte",
+        "wart"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "«Ero» — il Präteritum di `sein` per *ich* è **war**."
+    },
+    {
+      "id": "l08-p-22",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Präteritum haben",
+      "type": "choice",
+      "promptRu": "Scegli la forma giusta per «du»:",
+      "contextDe": "___ du ein schönes Wochenende, Sandra?",
+      "options": [
+        "Warst",
+        "Hattest",
+        "Hattet",
+        "Hatte"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "«Passare un bel fine settimana» — *ein schönes Wochenende **haben***. Per `du` → **Hattest**."
+    },
+    {
+      "id": "l08-p-23",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Dialogo + an der Party",
+      "type": "dialogue",
+      "situationRu": "Parli del fine settimana con un collega",
+      "speakerName": "Markus",
+      "speakerLineDe": "Wir waren an der Party bei Tobi. Wo warst du eigentlich?",
+      "speakerLineRu": "Eravamo alla festa da Tobi. Ma tu dov'eri?",
+      "options": [
+        "Ich hatte leider keine Zeit. Ich hatte zu viel Arbeit.",
+        "Ich war leider keine Zeit.",
+        "Ich hattet leider zu viel Arbeit.",
+        "Ich bin leider keine Zeit."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "«Non avevo tempo / avevo troppo lavoro» → **Ich hatte…** In Svizzera «alla festa» si dice `an der Party`."
+    },
+    {
+      "id": "l08-p-24",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · ihr e wir",
+      "type": "cloze",
+      "promptRu": "Completa il dialogo (rivolto ad amici con «ihr»):",
+      "parts": [
+        "Wo ",
+        " ihr denn im Urlaub? — Wir ",
+        " bei Freunden in Schweden."
+      ],
+      "bank": [
+        "wart",
+        "waren",
+        "warst",
+        "hatten"
+      ],
+      "answers": [
+        "wart",
+        "waren"
+      ],
+      "translationRu": "Ma dov'eravate in vacanza? — Eravamo da amici in Svezia.",
+      "explanationRu": "Per `ihr` (voi, amici) — **wart**, per `wir` (noi) — **waren**."
+    },
+    {
+      "id": "l08-p-25",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · sein vs haben",
+      "type": "choice",
+      "promptRu": "Scegli la coppia giusta di verbi:",
+      "contextDe": "Und wie ___ das Wetter? ___ ihr viel Sonne?",
+      "options": [
+        "war / Hattet",
+        "hatte / Wart",
+        "war / Hattest",
+        "waren / Hatten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Com'era il tempo → **war**. Avevate (`ihr`) molto sole → **Hattet ihr**."
+    },
+    {
+      "id": "l08-p-26",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Prima e oggi",
+      "type": "cloze",
+      "promptRu": "Confronta «prima» e «oggi»:",
+      "parts": [
+        "Früher ",
+        " ich total viel Stress. Heute ",
+        " ich eine tolle Chefin."
+      ],
+      "bank": [
+        "hatte",
+        "habe",
+        "war",
+        "bin"
+      ],
+      "answers": [
+        "hatte",
+        "habe"
+      ],
+      "translationRu": "Prima avevo moltissimo stress. Oggi ho una capa fantastica.",
+      "explanationRu": "Con *Früher* (prima) — **hatte**, con *Heute* (oggi) — **habe**."
+    },
+    {
+      "id": "l08-p-27",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Perfekt + Präteritum",
+      "type": "cloze",
+      "promptRu": "Unisci il Perfekt dell'azione e il Präteritum della descrizione:",
+      "parts": [
+        "Vor einem Jahr habe ich in einem Café ",
+        ". Mein Chef ",
+        " gar nicht nett."
+      ],
+      "bank": [
+        "gearbeitet",
+        "war",
+        "arbeite",
+        "hatte"
+      ],
+      "answers": [
+        "gearbeitet",
+        "war"
+      ],
+      "translationRu": "Un anno fa ho lavorato in un bar. Il mio capo non era affatto simpatico.",
+      "explanationRu": "Azione — Perfekt (*habe gearbeitet*), caratteristica del capo — Präteritum (*war*)."
+    },
+    {
+      "id": "l08-p-28",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Perfekt con sein",
+      "type": "choice",
+      "promptRu": "Verbo di movimento al passato (Perfekt): che cosa va inserito?",
+      "contextDe": "Vor einem Jahr ___ ich fürs Studium nach London gekommen.",
+      "options": [
+        "bin",
+        "habe",
+        "war",
+        "hatte"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "I verbi di movimento (*kommen, fahren, gehen*) formano il Perfekt con `sein`: *ich **bin** gekommen*."
+    },
+    {
+      "id": "l08-p-29",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Ordine delle parole",
+      "type": "builder",
+      "promptRu": "Componi la frase sull'inizio della carriera:",
+      "translationRu": "Prima non avevo esperienza lavorativa.",
+      "correctTokens": [
+        "Früher",
+        "hatte",
+        "ich",
+        "keine",
+        "Berufserfahrung"
+      ],
+      "distractors": [
+        "war",
+        "habe"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "hatte",
+          "früher",
+          "keine",
+          "Berufserfahrung"
+        ]
+      ],
+      "explanationRu": "Il verbo `hatte` sta sempre al secondo posto: *Früher hatte ich…* oppure *Ich hatte früher…*"
+    },
+    {
+      "id": "l08-p-30",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-08-c",
+      "topic": "C · Tabella delle forme",
+      "type": "match",
+      "promptRu": "Abbina il presente (Präsens) al passato (Präteritum):",
+      "pairs": [
+        {
+          "left": "ich bin",
+          "right": "ich war"
+        },
+        {
+          "left": "du hast",
+          "right": "du hattest"
+        },
+        {
+          "left": "ihr seid",
+          "right": "ihr wart"
+        },
+        {
+          "left": "wir haben",
+          "right": "wir hatten"
+        }
+      ],
+      "explanationRu": "*ich bin → war*, *du hast → hattest*, *ihr seid → wart*, *wir haben → hatten*."
+    },
+    {
+      "id": "l08-p-31",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Genere svizzero",
+      "type": "choice",
+      "promptRu": "Scegli l'articolo svizzero per la parola «E-Mail»:",
+      "contextDe": "Lesen Sie ___ E-Mail von Frau Szabo.",
+      "options": [
+        "das",
+        "der",
+        "den",
+        "dem"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Svizzera E-Mail è neutro — `das E-Mail`."
+    },
+    {
+      "id": "l08-p-32",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Orario abituale",
+      "type": "choice",
+      "promptRu": "Come sostituire «jeden Samstag» con una sola parola?",
+      "contextDe": "Wir suchen eine Aushilfe, jeweils ___ von 10 bis 18 Uhr.",
+      "options": [
+        "Samstags",
+        "samstags",
+        "am samstags",
+        "jeder Samstag"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "I giorni della settimana ripetuti si scrivono **con l'iniziale minuscola e con -s**: **samstags**."
+    },
+    {
+      "id": "l08-p-33",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Annunci di lavoro",
+      "type": "choice",
+      "promptRu": "Che cosa significa «befristet» in un annuncio di lavoro?",
+      "contextDe": "Wir suchen befristet für ein Jahr Verkäufer/-innen.",
+      "options": [
+        "contratto a tempo indeterminato",
+        "a tempo determinato (per un periodo limitato)",
+        "lavoro solo nel fine settimana",
+        "pagamento in contanti"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "**befristet** — contratto a tempo determinato (per un periodo limitato o fino a una data precisa)."
+    },
+    {
+      "id": "l08-p-34",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Preposizioni temporali e annuncio",
+      "type": "choice",
+      "promptRu": "Scegli la frase senza errori nelle preposizioni temporali e nelle espressioni svizzere:",
+      "options": [
+        "Ich habe Ihr Inserat gelesen und suche eine Stelle für einen Monat.",
+        "Ich habe Ihr Inserat gelesen und suche eine Stelle für einem Monat.",
+        "Ich habe Ihr Inserat gelesen und suche eine Stelle seit einen Monat.",
+        "Ich habe Ihr Inserat gelesen und suche eine Stelle vor einen Monat."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dopo `für` serve sempre l'Akkusativ (**für einen Monat** — «per un mese»), e in Svizzera l'annuncio di lavoro si chiama spesso `das Inserat`."
+    },
+    {
+      "id": "l08-p-35",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Orario di lavoro",
+      "type": "cloze",
+      "promptRu": "Completa le condizioni d'orario tratte dall'annuncio:",
+      "parts": [
+        "Arbeitszeit: von Montag bis Samstag, ",
+        " oder ",
+        "."
+      ],
+      "bank": [
+        "ganztags",
+        "halbtags",
+        "abends",
+        "dringend"
+      ],
+      "answers": [
+        "ganztags",
+        "halbtags"
+      ],
+      "translationRu": "Orario di lavoro: dal lunedì al sabato, giornata intera o mezza giornata.",
+      "explanationRu": "**ganztags** — giornata intera, **halbtags** — mezza giornata."
+    },
+    {
+      "id": "l08-p-36",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Telefonata per un annuncio",
+      "type": "cloze",
+      "promptRu": "Inizia una telefonata per un annuncio svizzero:",
+      "parts": [
+        "Guten Tag, mein Name ist Kiriac. Ich habe Ihr ",
+        " gelesen. Ist die Stelle noch ",
+        "?"
+      ],
+      "bank": [
+        "Inserat",
+        "frei",
+        "Ausbildung",
+        "befristet"
+      ],
+      "answers": [
+        "Inserat",
+        "frei"
+      ],
+      "translationRu": "Buongiorno, mi chiamo Kiriac. Ho letto il Suo annuncio. Il posto è ancora libero?",
+      "explanationRu": "`das Inserat` è il sinonimo svizzero di *Stellenanzeige*, e **Ist die Stelle noch frei?** è la domanda standard per un annuncio."
+    },
+    {
+      "id": "l08-p-37",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Dialogo in Svizzera",
+      "type": "dialogue",
+      "situationRu": "Telefonata ai grandi magazzini Warenhaus Glamor",
+      "speakerName": "Frau Meier (Glamor)",
+      "speakerLineDe": "Verstehen Sie auch Schweizerdeutsch?",
+      "speakerLineRu": "Capisce anche lo svizzero tedesco?",
+      "options": [
+        "Ja, aber ich spreche nur Hochdeutsch.",
+        "Nein, ich bin im Moment arbeitslos.",
+        "Ja, ich habe eine Ausbildung gemacht.",
+        "Vielen Dank, auf Wiederhören!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Risposta naturale dal manuale: **Ja, aber ich spreche nur Hochdeutsch.**"
+    },
+    {
+      "id": "l08-p-38",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Prefisso separabile",
+      "type": "builder",
+      "promptRu": "Componi l'invito del datore di lavoro a passare per il colloquio:",
+      "translationRu": "Allora passi domani alle 12.",
+      "correctTokens": [
+        "Dann",
+        "kommen",
+        "Sie",
+        "morgen",
+        "um",
+        "12",
+        "Uhr",
+        "vorbei"
+      ],
+      "distractors": [
+        "für",
+        "seit"
+      ],
+      "explanationRu": "Nel verbo con prefisso separabile `vorbeikommen` il prefisso **vorbei** va in fondo alla frase, e l'orario procede dal più generale al più preciso (`morgen um 12 Uhr`)."
+    },
+    {
+      "id": "l08-p-39",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Lessico degli annunci",
+      "type": "match",
+      "promptRu": "Abbina i termini degli annunci alla traduzione:",
+      "pairs": [
+        {
+          "left": "das Spital",
+          "right": "ospedale"
+        },
+        {
+          "left": "die Vollzeit",
+          "right": "tempo pieno"
+        },
+        {
+          "left": "die Nachhilfe",
+          "right": "ripetizioni"
+        },
+        {
+          "left": "der Stundenlohn",
+          "right": "paga oraria"
+        }
+      ],
+      "explanationRu": "Queste parole ricorrono regolarmente negli annunci e nei dialoghi svizzeri."
+    },
+    {
+      "id": "l08-p-40",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-08-d",
+      "topic": "D · Annuncio di ricerca lavoro",
+      "type": "cloze",
+      "promptRu": "Completa il tuo annuncio di ricerca lavoro (Stellengesuch):",
+      "parts": [
+        "Suche Arbeit als Pizza-Kurier ",
+        " einen Tag in der Woche ",
+        " Abend."
+      ],
+      "bank": [
+        "für",
+        "am",
+        "seit",
+        "vor"
+      ],
+      "answers": [
+        "für",
+        "am"
+      ],
+      "translationRu": "Cerco lavoro come fattorino delle pizze per un giorno a settimana la sera.",
+      "explanationRu": "Per una durata → `für` + Akkusativ (*einen Tag*). «La sera» → `am` Abend."
+    },
+    {
+      "id": "l08-p-41",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Parole",
+      "type": "cloze",
+      "promptRu": "Completa il racconto su Cem:",
+      "parts": [
+        "Cem ist im Moment ",
+        ". Er sucht eine ",
+        " als Busfahrer und schreibt viele Bewerbungen."
+      ],
+      "bank": [
+        "arbeitslos",
+        "Stelle",
+        "selbstständig",
+        "Abteilung"
+      ],
+      "answers": [
+        "arbeitslos",
+        "Stelle"
+      ],
+      "translationRu": "Cem al momento è disoccupato. Cerca un posto come autista di autobus e invia molte candidature.",
+      "explanationRu": "**arbeitslos** — disoccupato; **eine Stelle suchen** — cercare un posto di lavoro."
+    },
+    {
+      "id": "l08-p-42",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Präteritum",
+      "type": "cloze",
+      "promptRu": "Scegli le forme di sein e haben al passato:",
+      "parts": [
+        "Ich ",
+        " an der Party bei Doris. Wir ",
+        " viel Spass!"
+      ],
+      "bank": [
+        "war",
+        "hatten",
+        "hatte",
+        "waren"
+      ],
+      "answers": [
+        "war",
+        "hatten"
+      ],
+      "translationRu": "Ero alla festa da Doris. Ci siamo divertiti molto!",
+      "explanationRu": "*Ich **war** an der Party*, *Wir **hatten** viel Spass*."
+    },
+    {
+      "id": "l08-p-43",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Präteritum",
+      "type": "choice",
+      "promptRu": "Scegli la terna corretta di forme per ihr e wir:",
+      "contextDe": "Und wo ___ ihr? — Wir ___ in der Firma und ___ viel Arbeit.",
+      "options": [
+        "wart / waren / hatten",
+        "waren / wart / hattet",
+        "warst / waren / hatten",
+        "hattet / waren / waren"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`ihr` → **wart**, `wir` → **waren** (eravamo) e **hatten** (avevamo molto lavoro)."
+    },
+    {
+      "id": "l08-p-44",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · vor / seit",
+      "type": "cloze",
+      "promptRu": "Inserisci le preposizioni temporali (passato e presente):",
+      "parts": [
+        "",
+        " zwei Jahren bin ich in die Schweiz gekommen. Und ",
+        " fast drei Jahren mache ich eine Ausbildung."
+      ],
+      "bank": [
+        "Vor",
+        "seit",
+        "Für",
+        "am"
+      ],
+      "answers": [
+        "Vor",
+        "seit"
+      ],
+      "translationRu": "Due anni fa sono arrivata in Svizzera. E da quasi tre anni faccio una formazione.",
+      "explanationRu": "*bin gekommen* (Perfekt) → **Vor**, *mache* (Präsens) → **seit**."
+    },
+    {
+      "id": "l08-p-45",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · für",
+      "type": "choice",
+      "promptRu": "Scegli la preposizione per la durata del viaggio:",
+      "contextDe": "Dann möchte ich ___ einen Monat zu meiner Familie nach Spanien fahren.",
+      "options": [
+        "für",
+        "vor",
+        "seit",
+        "am"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Durata di un viaggio futuro («per un mese») + Akkusativ → `für`."
+    },
+    {
+      "id": "l08-p-46",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Dialogo",
+      "type": "dialogue",
+      "situationRu": "Conversazione con un collega sulla famiglia",
+      "speakerName": "Collega",
+      "speakerLineDe": "Wie lange hast du deine Familie nicht gesehen?",
+      "speakerLineRu": "Da quanto tempo non vedi la tua famiglia?",
+      "options": [
+        "Seit einem Jahr.",
+        "Vor einem Jahr.",
+        "Für ein Jahr.",
+        "In einem Jahr."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "La negazione al Perfekt descrive una situazione che dura tuttora (non la vedo tuttora) → **Seit einem Jahr**."
+    },
+    {
+      "id": "l08-p-47",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · am / im",
+      "type": "choice",
+      "promptRu": "Ripasso delle preposizioni temporali: scegli la coppia giusta:",
+      "contextDe": "Ich kann ___ Wochenende leider nicht, aber ___ Sommer habe ich Zeit.",
+      "options": [
+        "am / im",
+        "im / am",
+        "um / im",
+        "am / um"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Con il fine settimana — `am` Wochenende, con le stagioni — `im` Sommer."
+    },
+    {
+      "id": "l08-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Ausbildung zum",
+      "type": "builder",
+      "promptRu": "Componi la frase sulla formazione professionale:",
+      "translationRu": "Faccio una formazione come cuoco.",
+      "correctTokens": [
+        "Ich",
+        "mache",
+        "eine",
+        "Ausbildung",
+        "zum",
+        "Koch"
+      ],
+      "distractors": [
+        "ein",
+        "bei"
+      ],
+      "explanationRu": "In tedesco si dice spesso sia *eine Ausbildung als Koch* sia **eine Ausbildung zum Koch** (per le donne — *zur Köchin*)."
+    },
+    {
+      "id": "l08-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Realtà svizzera",
+      "type": "choice",
+      "promptRu": "Telefoni al servizio svizzero «Spitex Mohnblume». Di che cosa si occupa Spitex?",
+      "options": [
+        "Assistenza medica e aiuto a domicilio per i pazienti",
+        "Catena di supermercati e consegna della spesa",
+        "Servizio di consegna espressa di pacchi",
+        "Scuola comunale di lingua tedesca"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**Spitex** (*Spitalexterne Hilfe und Pflege*) è il servizio svizzero di assistenza a domicilio per malati e anziani."
+    },
+    {
+      "id": "l08-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-08-test",
+      "topic": "Riepilogo · Dialogo Spitex",
+      "type": "match",
+      "promptRu": "Abbina le battute della telefonata a Spitex:",
+      "pairs": [
+        {
+          "left": "Spitex Mohnblume, guten Tag.",
+          "right": "Ich habe Ihr Inserat gelesen."
+        },
+        {
+          "left": "Ist die Stelle noch frei?",
+          "right": "Ja, wir suchen eine Aushilfe."
+        },
+        {
+          "left": "Wie ist die Arbeitszeit?",
+          "right": "Montags bis freitags, 2 Stunden."
+        },
+        {
+          "left": "Können Sie morgen um 11 Uhr?",
+          "right": "Ja, da kann ich. Auf Wiederhören!"
+        }
+      ],
+      "explanationRu": "Schema completo della telefonata per un annuncio — e saluto al telefono sempre **Auf Wiederhören!**"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l08-geschichte",
+      "section": "Foto",
+      "article": "die",
+      "word": "Geschichte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "storia",
+      "exampleDe": "Die Geschichte spielt in der Praxis von Sofia.",
+      "exampleRu": "La storia si svolge nello studio di Sofia."
+    },
+    {
+      "id": "l08-spital",
+      "section": "Foto",
+      "article": "das",
+      "word": "Spital",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "ospedale",
+      "exampleDe": "Die Ärztin arbeitet im Spital.",
+      "exampleRu": "La dottoressa lavora in ospedale."
+    },
+    {
+      "id": "l08-interview",
+      "section": "Foto",
+      "article": "das",
+      "word": "Interview",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "intervista, colloquio",
+      "exampleDe": "Lara und Tim machen ein Interview für den Deutschkurs.",
+      "exampleRu": "Lara e Tim fanno un'intervista per il corso di tedesco."
+    },
+    {
+      "id": "l08-zeitung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Zeitung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "giornale",
+      "exampleDe": "Sie machen ein Interview für eine Zeitung.",
+      "exampleRu": "Fanno un'intervista per un giornale."
+    },
+    {
+      "id": "l08-fernsehen",
+      "section": "Foto",
+      "article": "das",
+      "word": "Fernsehen",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "televisione",
+      "exampleDe": "Am Wochenende habe ich einen Job beim Fernsehen.",
+      "exampleRu": "Nel fine settimana ho un lavoro in televisione."
+    },
+    {
+      "id": "l08-ausbildung",
+      "section": "Foto",
+      "article": "die",
+      "word": "Ausbildung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "formazione professionale",
+      "exampleDe": "Sie sprechen mit Sofia über Ausbildung und Beruf.",
+      "exampleRu": "Parlano con Sofia di formazione e professione."
+    },
+    {
+      "id": "l08-chef",
+      "section": "Foto",
+      "article": "der",
+      "word": "Chef",
+      "wordNote": "-s / die Chefin",
+      "partOfSpeech": "noun",
+      "translationRu": "capo, responsabile",
+      "exampleDe": "Mein Chef war gar nicht nett, aber meine Chefin ist toll!",
+      "exampleRu": "Il mio capo non era affatto simpatico, ma la mia capa è fantastica!"
+    },
+    {
+      "id": "l08-patient",
+      "section": "Foto",
+      "article": "der",
+      "word": "Patient",
+      "wordNote": "-en / die Patientin",
+      "partOfSpeech": "noun",
+      "translationRu": "paziente",
+      "exampleDe": "Herr Koch ist der Patient von Sofia.",
+      "exampleRu": "Il signor Koch è il paziente di Sofia."
+    },
+    {
+      "id": "l08-hauswart",
+      "section": "Foto",
+      "article": "der",
+      "word": "Hauswart",
+      "wordNote": "-e / die Hauswartin",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "custode, portinaio",
+      "exampleDe": "Herr Koch ist Hauswart von Beruf.",
+      "exampleRu": "Il signor Koch fa il custode di professione."
+    },
+    {
+      "id": "l08-journalist",
+      "section": "Foto",
+      "article": "der",
+      "word": "Journalist",
+      "wordNote": "-en / die Journalistin",
+      "partOfSpeech": "noun",
+      "translationRu": "giornalista",
+      "exampleDe": "Er ist Journalist von Beruf.",
+      "exampleRu": "È giornalista di professione."
+    },
+    {
+      "id": "l08-thema",
+      "section": "Foto",
+      "article": "das",
+      "word": "Thema",
+      "wordNote": "Themen",
+      "partOfSpeech": "noun",
+      "translationRu": "argomento, tema",
+      "exampleDe": "Das Thema ist «Arbeit und Beruf».",
+      "exampleRu": "Il tema è «Lavoro e professione»."
+    },
+    {
+      "id": "l08-eigen",
+      "section": "Foto",
+      "article": null,
+      "word": "eigen",
+      "wordNote": "eigene Praxis",
+      "partOfSpeech": "adj",
+      "translationRu": "proprio, personale",
+      "exampleDe": "Sofia hat eine eigene Praxis.",
+      "exampleRu": "Sofia ha un proprio studio."
+    },
+    {
+      "id": "l08-beruf",
+      "section": "A",
+      "article": "der",
+      "word": "Beruf",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "professione",
+      "exampleDe": "Was sind Sie von Beruf?",
+      "exampleRu": "Che lavoro fa?"
+    },
+    {
+      "id": "l08-praxis",
+      "section": "A",
+      "article": "die",
+      "word": "Praxis",
+      "wordNote": "Praxen",
+      "partOfSpeech": "noun",
+      "translationRu": "studio medico, ambulatorio",
+      "exampleDe": "Sofia hat zuerst drei Jahre in einer Praxis gearbeitet.",
+      "exampleRu": "All'inizio Sofia ha lavorato tre anni in uno studio privato."
+    },
+    {
+      "id": "l08-physiotherapeutin",
+      "section": "A",
+      "article": "die",
+      "word": "Physiotherapeutin",
+      "wordNote": "-nen / der Physiotherapeut",
+      "partOfSpeech": "noun",
+      "translationRu": "fisioterapista (donna)",
+      "exampleDe": "Ich bin Physiotherapeutin von Beruf.",
+      "exampleRu": "Sono fisioterapista di professione."
+    },
+    {
+      "id": "l08-praxisassistentin",
+      "section": "A",
+      "article": "die",
+      "word": "Praxisassistentin",
+      "wordNote": "-nen",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "assistente di studio medico",
+      "exampleDe": "Ich bin Praxisassistentin, aber im Moment arbeite ich nicht.",
+      "exampleRu": "Sono assistente di studio medico, ma al momento non lavoro."
+    },
+    {
+      "id": "l08-mechatroniker",
+      "section": "A",
+      "article": "der",
+      "word": "Mechatroniker",
+      "wordNote": "- / die Mechatronikerin",
+      "partOfSpeech": "noun",
+      "translationRu": "meccatronico",
+      "exampleDe": "Er arbeitet als Mechatroniker.",
+      "exampleRu": "Lavora come meccatronico."
+    },
+    {
+      "id": "l08-hausmann",
+      "section": "A",
+      "article": "der",
+      "word": "Hausmann",
+      "wordNote": "¨-er / die Hausfrau",
+      "partOfSpeech": "noun",
+      "translationRu": "casalingo / casalinga",
+      "exampleDe": "Sie ist Hausfrau.",
+      "exampleRu": "È casalinga."
+    },
+    {
+      "id": "l08-polizist",
+      "section": "A",
+      "article": "der",
+      "word": "Polizist",
+      "wordNote": "-en / die Polizistin",
+      "partOfSpeech": "noun",
+      "translationRu": "poliziotto",
+      "exampleDe": "Sie arbeitet als Polizistin.",
+      "exampleRu": "Lavora come poliziotta."
+    },
+    {
+      "id": "l08-arzt",
+      "section": "A",
+      "article": "der",
+      "word": "Arzt",
+      "wordNote": "¨-e / die Ärztin",
+      "partOfSpeech": "noun",
+      "translationRu": "medico",
+      "exampleDe": "Ida ist Ärztin und hat eine eigene Praxis.",
+      "exampleRu": "Ida è medico e ha un proprio studio."
+    },
+    {
+      "id": "l08-pflegefachmann",
+      "section": "A",
+      "article": "der",
+      "word": "Pflegefachmann",
+      "wordNote": "¨-er / die Pflegefachfrau",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "infermiere, operatore sanitario",
+      "exampleDe": "Er ist Pflegefachmann von Beruf.",
+      "exampleRu": "È infermiere di professione."
+    },
+    {
+      "id": "l08-verkaeufer",
+      "section": "A",
+      "article": "der",
+      "word": "Verkäufer",
+      "wordNote": "- / die Verkäuferin",
+      "partOfSpeech": "noun",
+      "translationRu": "commesso, venditore",
+      "exampleDe": "Wir suchen Verkäuferinnen in Teilzeit.",
+      "exampleRu": "Cerchiamo commesse a tempo parziale."
+    },
+    {
+      "id": "l08-beruflich",
+      "section": "A",
+      "article": null,
+      "word": "beruflich",
+      "partOfSpeech": "adj",
+      "translationRu": "di lavoro, professionale",
+      "exampleDe": "Was machen Sie beruflich?",
+      "exampleRu": "Che lavoro fa?"
+    },
+    {
+      "id": "l08-student",
+      "section": "A",
+      "article": "der",
+      "word": "Student",
+      "wordNote": "-en / die Studentin",
+      "partOfSpeech": "noun",
+      "translationRu": "studente universitario",
+      "exampleDe": "Ich bin Student und habe einen Job als Pizza-Kurier.",
+      "exampleRu": "Sono studente e lavoro come fattorino delle pizze."
+    },
+    {
+      "id": "l08-studieren",
+      "section": "A",
+      "article": null,
+      "word": "studieren",
+      "wordNote": "hat studiert",
+      "partOfSpeech": "verb",
+      "translationRu": "studiare all'università",
+      "exampleDe": "Ich studiere noch.",
+      "exampleRu": "Studio ancora all'università."
+    },
+    {
+      "id": "l08-job",
+      "section": "A",
+      "article": "der",
+      "word": "Job",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "lavoro, lavoretto",
+      "exampleDe": "Ich habe einen Job als Pizza-Kurier.",
+      "exampleRu": "Ho un lavoro come fattorino delle pizze."
+    },
+    {
+      "id": "l08-stelle",
+      "section": "A",
+      "article": "die",
+      "word": "Stelle",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "posto di lavoro, ruolo, posizione",
+      "exampleDe": "Ich habe eine Stelle als Ärztin.",
+      "exampleRu": "Ho un posto come medico."
+    },
+    {
+      "id": "l08-selbststaendig",
+      "section": "A",
+      "article": null,
+      "word": "selbstständig",
+      "partOfSpeech": "adj",
+      "translationRu": "autonomo, che lavora in proprio",
+      "exampleDe": "Ich bin selbstständig.",
+      "exampleRu": "Lavoro in proprio."
+    },
+    {
+      "id": "l08-angestellt",
+      "section": "A",
+      "article": null,
+      "word": "angestellt",
+      "partOfSpeech": "adj",
+      "translationRu": "dipendente, assunto",
+      "exampleDe": "Ich bin bei «Immowohl» angestellt.",
+      "exampleRu": "Sono assunto presso «Immowohl»."
+    },
+    {
+      "id": "l08-berufstaetig",
+      "section": "A",
+      "article": null,
+      "word": "berufstätig",
+      "partOfSpeech": "adj",
+      "translationRu": "occupato, che lavora",
+      "exampleDe": "Ich bin im Moment nicht berufstätig.",
+      "exampleRu": "Al momento non lavoro."
+    },
+    {
+      "id": "l08-arbeitslos",
+      "section": "A",
+      "article": null,
+      "word": "arbeitslos",
+      "partOfSpeech": "adj",
+      "translationRu": "disoccupato",
+      "exampleDe": "Ich bin im Moment arbeitslos.",
+      "exampleRu": "Al momento sono disoccupato."
+    },
+    {
+      "id": "l08-primarschule",
+      "section": "A",
+      "article": "die",
+      "word": "Primarschule",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "scuola elementare",
+      "exampleDe": "Sie arbeitet als Lehrerin an einer Primarschule.",
+      "exampleRu": "Lavora come maestra in una scuola elementare."
+    },
+    {
+      "id": "l08-dauern",
+      "section": "B",
+      "article": null,
+      "word": "dauern",
+      "wordNote": "hat gedauert",
+      "partOfSpeech": "verb",
+      "translationRu": "durare, proseguire",
+      "exampleDe": "Wie lange hat die Ausbildung gedauert? — Drei Jahre.",
+      "exampleRu": "Quanto è durata la formazione? — Tre anni."
+    },
+    {
+      "id": "l08-seit",
+      "section": "B",
+      "article": null,
+      "word": "seit",
+      "wordNote": "+ Dativ",
+      "partOfSpeech": "prep",
+      "translationRu": "da (un certo momento)",
+      "exampleDe": "Seit wann arbeiten Sie bei «Immowohl»? — Seit 35 Jahren.",
+      "exampleRu": "Da quando lavora presso «Immowohl»? — Da 35 anni."
+    },
+    {
+      "id": "l08-bewerbung",
+      "section": "B",
+      "article": "die",
+      "word": "Bewerbung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "candidatura, domanda di lavoro",
+      "exampleDe": "Bewerbung um ein Praktikum im Marketing.",
+      "exampleRu": "Candidatura per uno stage nel marketing."
+    },
+    {
+      "id": "l08-email",
+      "section": "B",
+      "article": "das",
+      "word": "E-Mail",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "e-mail",
+      "exampleDe": "Lesen Sie das E-Mail von Frau Szabo.",
+      "exampleRu": "Legga l'e-mail della signora Szabo."
+    },
+    {
+      "id": "l08-praktikum",
+      "section": "B",
+      "article": "das",
+      "word": "Praktikum",
+      "wordNote": "Praktika",
+      "partOfSpeech": "noun",
+      "translationRu": "stage, tirocinio",
+      "exampleDe": "Frau Szabo möchte ein Praktikum bei «MediaX» machen.",
+      "exampleRu": "La signora Szabo vorrebbe fare uno stage presso «MediaX»."
+    },
+    {
+      "id": "l08-abteilung",
+      "section": "B",
+      "article": "die",
+      "word": "Abteilung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "reparto, ufficio",
+      "exampleDe": "Ich möchte in Ihrer Marketing-Abteilung ein Praktikum machen.",
+      "exampleRu": "Vorrei fare uno stage nel Suo reparto marketing."
+    },
+    {
+      "id": "l08-leiter",
+      "section": "B",
+      "article": "der",
+      "word": "Leiter",
+      "wordNote": "- / die Leiterin",
+      "partOfSpeech": "noun",
+      "translationRu": "responsabile, direttore",
+      "exampleDe": "Der Abteilungsleiter hat noch Fragen.",
+      "exampleRu": "Il responsabile di reparto ha ancora delle domande."
+    },
+    {
+      "id": "l08-geehrt",
+      "section": "B",
+      "article": null,
+      "word": "geehrt",
+      "wordNote": "Sehr geehrter…",
+      "partOfSpeech": "adj",
+      "translationRu": "egregio, gentile (nelle lettere)",
+      "exampleDe": "Sehr geehrter Herr Winter",
+      "exampleRu": "Egregio signor Winter"
+    },
+    {
+      "id": "l08-wirtschaft",
+      "section": "B",
+      "article": "die",
+      "word": "Wirtschaft",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "economia",
+      "exampleDe": "Ich habe in Budapest Wirtschaft studiert.",
+      "exampleRu": "Ho studiato economia a Budapest."
+    },
+    {
+      "id": "l08-abschluss",
+      "section": "B",
+      "article": "der",
+      "word": "Abschluss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "diploma, laurea, titolo finale",
+      "exampleDe": "Ich habe meinen Abschluss gemacht.",
+      "exampleRu": "Ho conseguito il mio titolo di studio."
+    },
+    {
+      "id": "l08-information",
+      "section": "B",
+      "article": "die",
+      "word": "Information",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "informazione",
+      "exampleDe": "Für weitere Informationen stehe ich Ihnen gern zur Verfügung.",
+      "exampleRu": "Per ulteriori informazioni resto a Sua disposizione."
+    },
+    {
+      "id": "l08-gruss",
+      "section": "B",
+      "article": "der",
+      "word": "Gruss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "saluto",
+      "exampleDe": "Freundliche Grüsse",
+      "exampleRu": "Cordiali saluti"
+    },
+    {
+      "id": "l08-heiraten",
+      "section": "B",
+      "article": null,
+      "word": "heiraten",
+      "wordNote": "hat geheiratet",
+      "partOfSpeech": "verb",
+      "translationRu": "sposarsi",
+      "exampleDe": "Wann hast du geheiratet?",
+      "exampleRu": "Quando ti sei sposato?"
+    },
+    {
+      "id": "l08-eigentlich",
+      "section": "B",
+      "article": null,
+      "word": "eigentlich",
+      "partOfSpeech": "adv",
+      "translationRu": "a proposito, in realtà",
+      "exampleDe": "Wann bist du eigentlich geboren?",
+      "exampleRu": "Ma quando sei nato, a proposito?"
+    },
+    {
+      "id": "l08-spaeter",
+      "section": "B",
+      "article": null,
+      "word": "später",
+      "partOfSpeech": "adv",
+      "translationRu": "più tardi, poi",
+      "exampleDe": "Ich habe in Florenz und später in Rom gelebt.",
+      "exampleRu": "Ho vissuto a Firenze e poi a Roma."
+    },
+    {
+      "id": "l08-reisefuehrer",
+      "section": "B",
+      "article": "der",
+      "word": "Reiseführer",
+      "wordNote": "- / die Reiseführerin",
+      "partOfSpeech": "noun",
+      "translationRu": "guida turistica",
+      "exampleDe": "In Rom habe ich als Reiseführer gearbeitet.",
+      "exampleRu": "A Roma ho lavorato come guida turistica."
+    },
+    {
+      "id": "l08-tourist",
+      "section": "B",
+      "article": "der",
+      "word": "Tourist",
+      "wordNote": "-en / die Touristin",
+      "partOfSpeech": "noun",
+      "translationRu": "turista",
+      "exampleDe": "Ich habe Touristen die Stadt gezeigt.",
+      "exampleRu": "Mostravo la città ai turisti."
+    },
+    {
+      "id": "l08-zeigen",
+      "section": "B",
+      "article": null,
+      "word": "zeigen",
+      "wordNote": "hat gezeigt",
+      "partOfSpeech": "verb",
+      "translationRu": "mostrare, far vedere",
+      "exampleDe": "Ich habe Touristen die Stadt gezeigt.",
+      "exampleRu": "Mostravo la città ai turisti."
+    },
+    {
+      "id": "l08-berufserfahrung",
+      "section": "C",
+      "article": "die",
+      "word": "Berufserfahrung",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "esperienza lavorativa",
+      "exampleDe": "Ich hatte ja noch fast keine Berufserfahrung.",
+      "exampleRu": "Non avevo ancora quasi nessuna esperienza lavorativa."
+    },
+    {
+      "id": "l08-cafe",
+      "section": "C",
+      "article": "das",
+      "word": "Café",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "bar, caffetteria",
+      "exampleDe": "Vor einem Jahr habe ich in einem Café gearbeitet.",
+      "exampleRu": "Un anno fa ho lavorato in un bar."
+    },
+    {
+      "id": "l08-stress",
+      "section": "C",
+      "article": "der",
+      "word": "Stress",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "stress",
+      "exampleDe": "Ich hatte total viel Arbeit und oft Stress.",
+      "exampleRu": "Avevo moltissimo lavoro e spesso stress."
+    },
+    {
+      "id": "l08-manchmal",
+      "section": "C",
+      "article": null,
+      "word": "manchmal",
+      "partOfSpeech": "adv",
+      "translationRu": "a volte, talvolta",
+      "exampleDe": "Ich habe die Kunden manchmal nicht verstanden.",
+      "exampleRu": "A volte non capivo i clienti."
+    },
+    {
+      "id": "l08-kellner",
+      "section": "C",
+      "article": "der",
+      "word": "Kellner",
+      "wordNote": "- / die Kellnerin",
+      "partOfSpeech": "noun",
+      "translationRu": "cameriere",
+      "exampleDe": "Ich war keine gute Kellnerin.",
+      "exampleRu": "Non ero una brava cameriera."
+    },
+    {
+      "id": "l08-restaurant",
+      "section": "C",
+      "article": "das",
+      "word": "Restaurant",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "ristorante",
+      "exampleDe": "Heute arbeite ich in einem Restaurant.",
+      "exampleRu": "Oggi lavoro in un ristorante."
+    },
+    {
+      "id": "l08-architekt",
+      "section": "C",
+      "article": "der",
+      "word": "Architekt",
+      "wordNote": "-en / die Architektin",
+      "partOfSpeech": "noun",
+      "translationRu": "architetto",
+      "exampleDe": "Ich bin Architekt von Beruf.",
+      "exampleRu": "Sono architetto di professione."
+    },
+    {
+      "id": "l08-koch",
+      "section": "C",
+      "article": "der",
+      "word": "Koch",
+      "wordNote": "¨-e / die Köchin",
+      "partOfSpeech": "noun",
+      "translationRu": "cuoco",
+      "exampleDe": "Ich war Koch in einem Restaurant.",
+      "exampleRu": "Ero cuoco in un ristorante."
+    },
+    {
+      "id": "l08-wenig",
+      "section": "C",
+      "article": null,
+      "word": "wenig",
+      "partOfSpeech": "adv",
+      "translationRu": "poco",
+      "exampleDe": "Ich hatte wenig Arbeit.",
+      "exampleRu": "Avevo poco lavoro."
+    },
+    {
+      "id": "l08-kollege",
+      "section": "C",
+      "article": "der",
+      "word": "Kollege",
+      "wordNote": "-n / die Kollegin",
+      "partOfSpeech": "noun",
+      "translationRu": "collega",
+      "exampleDe": "Die Arbeitskollegen waren sehr nett.",
+      "exampleRu": "I colleghi di lavoro erano molto gentili."
+    },
+    {
+      "id": "l08-ausland",
+      "section": "D",
+      "article": "das",
+      "word": "Ausland",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "estero",
+      "exampleDe": "Im Ausland arbeiten oder studieren?",
+      "exampleRu": "Lavorare o studiare all'estero?"
+    },
+    {
+      "id": "l08-andere",
+      "section": "D",
+      "article": null,
+      "word": "andere",
+      "wordNote": "ein anderer Job",
+      "partOfSpeech": "adj",
+      "translationRu": "altro",
+      "exampleDe": "Ich will bald eine andere Stelle suchen.",
+      "exampleRu": "Voglio cercare presto un altro posto."
+    },
+    {
+      "id": "l08-traum",
+      "section": "D",
+      "article": "der",
+      "word": "Traum",
+      "wordNote": "¨-e / Traumjob",
+      "partOfSpeech": "noun",
+      "translationRu": "sogno",
+      "exampleDe": "Das ist nicht mein Traumjob.",
+      "exampleRu": "Questo non è il lavoro dei miei sogni."
+    },
+    {
+      "id": "l08-dreimal",
+      "section": "D",
+      "article": null,
+      "word": "dreimal",
+      "partOfSpeech": "adv",
+      "translationRu": "tre volte",
+      "exampleDe": "Ich gehe dreimal pro Woche in den Deutschkurs.",
+      "exampleRu": "Vado al corso di tedesco tre volte a settimana."
+    },
+    {
+      "id": "l08-bekommen",
+      "section": "D",
+      "article": null,
+      "word": "bekommen",
+      "wordNote": "hat bekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "ricevere, ottenere",
+      "exampleDe": "Ich habe sofort eine Stelle bekommen.",
+      "exampleRu": "Ho ottenuto subito un posto."
+    },
+    {
+      "id": "l08-fahrer",
+      "section": "D",
+      "article": "der",
+      "word": "Fahrer",
+      "wordNote": "- / die Fahrerin",
+      "partOfSpeech": "noun",
+      "translationRu": "autista, conducente",
+      "exampleDe": "Ich arbeite als Fahrer bei einem Paketdienst.",
+      "exampleRu": "Lavoro come autista presso un corriere."
+    },
+    {
+      "id": "l08-universitaet",
+      "section": "D",
+      "article": "die",
+      "word": "Universität",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "università",
+      "exampleDe": "Ich möchte an der Universität in Basel Pharmazie studieren.",
+      "exampleRu": "Vorrei studiare farmacia all'università di Basilea."
+    },
+    {
+      "id": "l08-befristet",
+      "section": "D",
+      "article": null,
+      "word": "befristet",
+      "partOfSpeech": "adj",
+      "translationRu": "a tempo determinato",
+      "exampleDe": "Wir suchen befristet für ein Jahr Verkäufer/-innen.",
+      "exampleRu": "Cerchiamo commessi a tempo determinato per un anno."
+    },
+    {
+      "id": "l08-vollzeit",
+      "section": "D",
+      "article": "die",
+      "word": "Vollzeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "tempo pieno",
+      "exampleDe": "Wir suchen Verkäufer/-innen in Vollzeit.",
+      "exampleRu": "Cerchiamo commessi a tempo pieno."
+    },
+    {
+      "id": "l08-teilzeit",
+      "section": "D",
+      "article": "die",
+      "word": "Teilzeit",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "tempo parziale",
+      "exampleDe": "Wir suchen einen Koch in Teilzeit.",
+      "exampleRu": "Cerchiamo un cuoco a tempo parziale."
+    },
+    {
+      "id": "l08-ganztags",
+      "section": "D",
+      "article": null,
+      "word": "ganztags",
+      "partOfSpeech": "adv",
+      "translationRu": "a giornata intera",
+      "exampleDe": "Arbeitszeit: ganztags oder halbtags.",
+      "exampleRu": "Orario di lavoro: giornata intera o mezza giornata."
+    },
+    {
+      "id": "l08-halbtags",
+      "section": "D",
+      "article": null,
+      "word": "halbtags",
+      "partOfSpeech": "adv",
+      "translationRu": "a mezza giornata",
+      "exampleDe": "Sie arbeitet halbtags im Büro.",
+      "exampleRu": "Lavora mezza giornata in ufficio."
+    },
+    {
+      "id": "l08-vormittags",
+      "section": "D",
+      "article": null,
+      "word": "vormittags",
+      "partOfSpeech": "adv",
+      "translationRu": "di mattina (prima di pranzo)",
+      "exampleDe": "Vormittags von 7 bis 14 Uhr.",
+      "exampleRu": "La mattina dalle 7 alle 14."
+    },
+    {
+      "id": "l08-nachmittags",
+      "section": "D",
+      "article": null,
+      "word": "nachmittags",
+      "partOfSpeech": "adv",
+      "translationRu": "di pomeriggio",
+      "exampleDe": "Nachmittags von 13 bis 20 Uhr.",
+      "exampleRu": "Il pomeriggio dalle 13 alle 20."
+    },
+    {
+      "id": "l08-abends",
+      "section": "D",
+      "article": null,
+      "word": "abends",
+      "partOfSpeech": "adv",
+      "translationRu": "di sera",
+      "exampleDe": "Abends von 19 bis 21 Uhr.",
+      "exampleRu": "La sera dalle 19 alle 21."
+    },
+    {
+      "id": "l08-nachhilfe",
+      "section": "D",
+      "article": "die",
+      "word": "Nachhilfe",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "ripetizioni",
+      "exampleDe": "Wer kann Nachhilfe in Englisch geben?",
+      "exampleRu": "Chi può dare ripetizioni di inglese?"
+    },
+    {
+      "id": "l08-montags",
+      "section": "D",
+      "article": null,
+      "word": "montags",
+      "partOfSpeech": "adv",
+      "translationRu": "il lunedì (tutti i lunedì)",
+      "exampleDe": "Montags habe ich Deutschkurs.",
+      "exampleRu": "Il lunedì ho il corso di tedesco."
+    },
+    {
+      "id": "l08-dienstags",
+      "section": "D",
+      "article": null,
+      "word": "dienstags",
+      "partOfSpeech": "adv",
+      "translationRu": "il martedì (tutti i martedì)",
+      "exampleDe": "Dienstags arbeite ich vormittags im Büro.",
+      "exampleRu": "Il martedì lavoro in ufficio la mattina."
+    },
+    {
+      "id": "l08-mittwochs",
+      "section": "D",
+      "article": null,
+      "word": "mittwochs",
+      "partOfSpeech": "adv",
+      "translationRu": "il mercoledì (tutti i mercoledì)",
+      "exampleDe": "Mittwochs gibt sie Nachhilfe in Mathematik.",
+      "exampleRu": "Il mercoledì dà ripetizioni di matematica."
+    },
+    {
+      "id": "l08-donnerstags",
+      "section": "D",
+      "article": null,
+      "word": "donnerstags",
+      "partOfSpeech": "adv",
+      "translationRu": "il giovedì (tutti i giovedì)",
+      "exampleDe": "Montags und donnerstags von 16 bis 18 Uhr.",
+      "exampleRu": "Il lunedì e il giovedì dalle 16 alle 18."
+    },
+    {
+      "id": "l08-freitags",
+      "section": "D",
+      "article": null,
+      "word": "freitags",
+      "partOfSpeech": "adv",
+      "translationRu": "il venerdì (tutti i venerdì)",
+      "exampleDe": "Freitags arbeite ich nur halbtags.",
+      "exampleRu": "Il venerdì lavoro solo mezza giornata."
+    },
+    {
+      "id": "l08-samstags",
+      "section": "D",
+      "article": null,
+      "word": "samstags",
+      "partOfSpeech": "adv",
+      "translationRu": "il sabato (tutti i sabati)",
+      "exampleDe": "Jeweils samstags von 10 bis 18 Uhr.",
+      "exampleRu": "Ogni sabato dalle 10 alle 18."
+    },
+    {
+      "id": "l08-sonntags",
+      "section": "D",
+      "article": null,
+      "word": "sonntags",
+      "partOfSpeech": "adv",
+      "translationRu": "la domenica (tutte le domeniche)",
+      "exampleDe": "Sonntags habe ich frei.",
+      "exampleRu": "La domenica sono libero."
+    },
+    {
+      "id": "l08-senioren",
+      "section": "D",
+      "article": "die (Pl.)",
+      "word": "Senioren",
+      "partOfSpeech": "noun",
+      "translationRu": "anziani, pensionati",
+      "exampleDe": "Wir suchen Pflegefachleute für die Seniorenresidenz.",
+      "exampleRu": "Cerchiamo personale infermieristico per la residenza per anziani."
+    },
+    {
+      "id": "l08-aushilfe",
+      "section": "D",
+      "article": "die",
+      "word": "Aushilfe",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "personale di rinforzo, supplente",
+      "exampleDe": "Dringend gesucht: Aushilfen in der Küche.",
+      "exampleRu": "Cercasi urgentemente personale di rinforzo in cucina."
+    },
+    {
+      "id": "l08-dringend",
+      "section": "D",
+      "article": null,
+      "word": "dringend",
+      "partOfSpeech": "adv",
+      "translationRu": "urgentemente, urgente",
+      "exampleDe": "Dringend gesucht: Aushilfen.",
+      "exampleRu": "Cercasi urgentemente personale di rinforzo."
+    },
+    {
+      "id": "l08-lohn",
+      "section": "D",
+      "article": "der",
+      "word": "Lohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "stipendio, paga",
+      "exampleDe": "Wir suchen Aushilfen auf Stundenlohn-Basis.",
+      "exampleRu": "Cerchiamo personale con paga oraria."
+    },
+    {
+      "id": "l08-stundenlohn",
+      "section": "D",
+      "article": "der",
+      "word": "Stundenlohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "paga oraria",
+      "exampleDe": "Das Café zahlt im Stundenlohn.",
+      "exampleRu": "Il bar paga a tariffa oraria."
+    },
+    {
+      "id": "l08-stunde",
+      "section": "D",
+      "article": "die",
+      "word": "Stunde",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "ora",
+      "exampleDe": "Wir arbeiten jeweils drei Stunden am Samstag.",
+      "exampleRu": "Lavoriamo tre ore ogni sabato."
+    },
+    {
+      "id": "l08-arbeitszeit",
+      "section": "D",
+      "article": "die",
+      "word": "Arbeitszeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "orario di lavoro",
+      "exampleDe": "Wie ist denn die Arbeitszeit?",
+      "exampleRu": "Qual è l'orario di lavoro?"
+    },
+    {
+      "id": "l08-service",
+      "section": "D",
+      "article": "der",
+      "word": "Service",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "servizio, sala",
+      "exampleDe": "Wir suchen eine Vollzeitkraft im Service.",
+      "exampleRu": "Cerchiamo una figura a tempo pieno in sala."
+    },
+    {
+      "id": "l08-stellenanzeige",
+      "section": "D",
+      "article": "die",
+      "word": "Stellenanzeige",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "annuncio di lavoro",
+      "exampleDe": "Ich habe Ihre Stellenanzeige gelesen.",
+      "exampleRu": "Ho letto il Suo annuncio di lavoro."
+    },
+    {
+      "id": "l08-stellengesuch",
+      "section": "D",
+      "article": "das",
+      "word": "Stellengesuch",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "annuncio di ricerca lavoro",
+      "exampleDe": "Schreiben Sie ein Stellengesuch für eine Zeitung.",
+      "exampleRu": "Scriva un annuncio di ricerca lavoro per un giornale."
+    },
+    {
+      "id": "l08-inserat",
+      "section": "D",
+      "article": "das",
+      "word": "Inserat",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "annuncio di lavoro",
+      "exampleDe": "Ich habe Ihr Inserat gelesen. Ist die Stelle noch frei?",
+      "exampleRu": "Ho letto il Suo annuncio. Il posto è ancora libero?"
+    },
+    {
+      "id": "l08-spitex",
+      "section": "D",
+      "article": "die",
+      "word": "Spitex",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "servizio di assistenza domiciliare",
+      "exampleDe": "Die Spitex sucht eine Aushilfe für Senioren.",
+      "exampleRu": "Spitex cerca personale di rinforzo per anziani."
+    },
+    {
+      "id": "l08-nachfrage",
+      "section": "D",
+      "article": "die",
+      "word": "Nachfrage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "richiesta, chiarimento",
+      "exampleDe": "Telefonische Nachfragen unter 071 171 70 10.",
+      "exampleRu": "Informazioni telefoniche al numero 071 171 70 10."
+    },
+    {
+      "id": "l08-vorbeikommen",
+      "section": "D",
+      "article": null,
+      "word": "vorbeikommen",
+      "wordNote": "ist vorbeigekommen",
+      "partOfSpeech": "verb",
+      "translationRu": "passare, fare un salto",
+      "exampleDe": "Dann kommen Sie morgen um 12 Uhr vorbei.",
+      "exampleRu": "Allora passi domani alle 12."
+    },
+    {
+      "id": "l08-zahlen",
+      "section": "D",
+      "article": null,
+      "word": "zahlen",
+      "wordNote": "hat gezahlt",
+      "partOfSpeech": "verb",
+      "translationRu": "pagare, retribuire",
+      "exampleDe": "Das Café «Rudolf» zahlt im Stundenlohn.",
+      "exampleRu": "Il bar «Rudolf» paga a tariffa oraria."
+    },
+    {
+      "id": "l08-jeweils",
+      "section": "D",
+      "article": null,
+      "word": "jeweils",
+      "partOfSpeech": "adv",
+      "translationRu": "ogni volta, rispettivamente",
+      "exampleDe": "Aushilfe gesucht, jeweils samstags von 10 bis 18 Uhr.",
+      "exampleRu": "Cercasi aiuto, ogni sabato dalle 10 alle 18."
+    },
+    {
+      "id": "l08-frei",
+      "section": "D",
+      "article": null,
+      "word": "frei",
+      "partOfSpeech": "adj",
+      "translationRu": "libero (di un posto / tempo)",
+      "exampleDe": "Ist die Stelle noch frei?",
+      "exampleRu": "Il posto è ancora libero?"
+    }
+  ]
+}

@@ -1,0 +1,3885 @@
+{
+  "id": 2,
+  "insights": [
+    {
+      "id": "ins-02-1a",
+      "variant": "rule",
+      "badge": "How are you",
+      "title": "How to ask “How are you?” and answer",
+      "body": "In German you literally ask “how is it going for you”, so instead of `du` and `Sie` the forms `dir` (to you) and `Ihnen` (to you, formal) appear here. The short `Wie geht's?` (short for `Wie geht es?`) works in both situations, while the return question always depends on the form of address.",
+      "cards": [
+        {
+          "title": "Asking “How are you?” (du vs Sie)",
+          "badge": "Dialogue",
+          "lines": [
+            "With du: **Wie geht es dir?** / **Wie geht's?** → return question: **Und dir?**\nHow are you? — And you?",
+            "With Sie: **Wie geht es Ihnen?** / **Wie geht's?** → return question: **Und Ihnen?**\nHow are you? — And you?"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Five levels of answer — from “great” to “not so good”",
+        "headers": [
+          "In German",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "**Super!**",
+            "Great!"
+          ],
+          [
+            "**Danke, sehr gut.**",
+            "Thank you, very well."
+          ],
+          [
+            "**Gut, danke.** / **Auch gut, danke.**",
+            "Fine, thank you. / Also fine, thank you."
+          ],
+          [
+            "**Es geht.**",
+            "Okay (so-so)."
+          ],
+          [
+            "**Ach, nicht so gut.**",
+            "Oh, not so good."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Melody and stress (Satzmelodie und Satzakzent)",
+        "text": "• **The voice rises in questions** — *Wie **geht** es Ihnen?*, *Und **dir**?*, *Und **Ihnen**?*\n• **The voice falls in answers** — *Sehr **gut**.*, ***Auch** gut.*, ***Nicht** so gut!*, *Es **geht**.*\n• **Stress** — in the first question stress the verb `geht`, in the return question `dir` or `Ihnen`, and in the answers `gut`, `Auch` or `Nicht`."
+      },
+      "examples": [
+        {
+          "de": "Hallo, Tim. Wie geht's? — Danke, gut. Und wie geht es dir?",
+          "ru": "Hi, Tim. How are you? — Fine, thank you. And you?"
+        },
+        {
+          "de": "Guten Morgen, Frau Gantner. Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
+          "ru": "Good morning, Ms Gantner. How are you? — Thank you, very well. And you?"
+        },
+        {
+          "de": "Wie geht's? — Ach, nicht so gut.",
+          "ru": "How are you? — Oh, not so good."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-1b",
+      "variant": "rule",
+      "badge": "Family",
+      "title": "Family members and words that exist only in the plural",
+      "body": "Names of relatives are easy to learn in pairs by gender (`der` and `die`). Learn three collective words separately: they have no singular and always take the plural article (**Plural**) `die`: `die Eltern`, `die Grosseltern`, `die Geschwister`.",
+      "table": {
+        "caption": "Family vocabulary",
+        "headers": [
+          "Male (der)",
+          "Female (die)",
+          "Together (Plural)"
+        ],
+        "rows": [
+          [
+            "der Vater\n*father*",
+            "die Mutter\n*mother*",
+            "**die Eltern**\n*parents*"
+          ],
+          [
+            "der Bruder\n*brother*",
+            "die Schwester\n*sister*",
+            "**die Geschwister**\n*brothers and sisters*"
+          ],
+          [
+            "der Sohn\n*son*",
+            "die Tochter\n*daughter*",
+            "**die Kinder**\n*(das Kind — child)*"
+          ],
+          [
+            "der Mann / Ehemann\n*husband*",
+            "die Frau / Ehefrau\n*wife*",
+            "**das Ehepaar**\n*married couple*"
+          ],
+          [
+            "der Grossvater\n*grandfather*",
+            "die Grossmutter\n*grandmother*",
+            "**die Grosseltern**\n*grandparents*"
+          ],
+          [
+            "der Enkel\n*grandson*",
+            "die Enkelin\n*granddaughter*",
+            "**die Enkel / Enkelkinder**\n*grandchildren*"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Grandparents in Switzerland",
+        "text": "In standard Swiss German people say **Grossmutter** and **Grossvater**, and in the colloquial Zurich dialect — **Grosi** and **Grosspapi**."
+      },
+      "examples": [
+        {
+          "de": "Das sind die Eltern von Tim: die Mutter und der Vater.",
+          "ru": "These are Tim’s parents: mum and dad."
+        },
+        {
+          "de": "Das sind meine Geschwister: mein Bruder und meine Schwester.",
+          "ru": "These are my brother and sister."
+        },
+        {
+          "de": "Walter ist der Grossvater von Lili.",
+          "ru": "Walter is Lili’s grandfather."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-1c",
+      "variant": "rule",
+      "badge": "Possession · von and -s",
+      "title": "How to say “Tim’s brother” or “Lara’s teacher”",
+      "body": "German has two equally valid ways to say whose relative or acquaintance someone is: with the preposition `von` (universal) or with the ending `-s` added directly to the name (shorter, no apostrophe).",
+      "table": {
+        "caption": "Two ways to say “whose”",
+        "headers": [
+          "With von (with an article)",
+          "With -s (no article)"
+        ],
+        "rows": [
+          [
+            "**der Bruder von Tim**\n*Tim’s brother*",
+            "**Tims Bruder**\n*Tim’s brother*"
+          ],
+          [
+            "**der Vater von Lara**\n*Lara’s father*",
+            "**Laras Vater**\n*Lara’s father*"
+          ],
+          [
+            "**die Enkelin von Walter**\n*Walter’s granddaughter*",
+            "**Walters Enkelin**\n*Walter’s granddaughter*"
+          ],
+          [
+            "**der Deutschlehrer von Lara**\n*Lara’s German teacher*",
+            "**Laras Deutschlehrer**\n*Lara’s German teacher*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "If the name ends in -s, -z or -x",
+        "text": "With names like `Lukas` or `Tobias` it is easier to use the `von` version: **der Bruder von Lukas** (in writing an apostrophe is sometimes used: *Lukas' Bruder*)."
+      },
+      "examples": [
+        {
+          "de": "Lili ist Walters Enkelin.",
+          "ru": "Lili is Walter’s granddaughter."
+        },
+        {
+          "de": "Tim ist nicht der Deutschlehrer von Lara.",
+          "ru": "Tim is not Lara’s German teacher."
+        },
+        {
+          "de": "Das sind Laras Grosseltern.",
+          "ru": "These are Lara’s grandparents."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2a",
+      "variant": "rule",
+      "badge": "mein, dein, Ihr",
+      "title": "Possessive determiners: mein / meine, dein / deine, Ihr / Ihre",
+      "body": "Possessive determiners (*Possessivartikel* — “my, your”) stand before the noun instead of `der / die / das`. The ending `-e` depends only on the gender of **the person you are talking about**, not on the speaker’s sex: both a man and a woman say `mein Vater` and `meine Mutter`.",
+      "table": {
+        "caption": "Forms of mein, dein, Ihr",
+        "headers": [
+          "Whose",
+          "der / das (no -e)",
+          "die / Plural (+ -e)"
+        ],
+        "rows": [
+          [
+            "ich\n*my*",
+            "**mein** Bruder / **mein** Kind\n*my brother / my child*",
+            "**meine** Tochter / **meine** Kinder\n*my daughter / my children*"
+          ],
+          [
+            "du\n*your*",
+            "**dein** Bruder / **dein** Kind\n*your brother / your child*",
+            "**deine** Tochter / **deine** Kinder\n*your daughter / your children*"
+          ],
+          [
+            "Sie\n*your (formal)*",
+            "**Ihr** Bruder / **Ihr** Kind\n*your brother / your child*",
+            "**Ihre** Tochter / **Ihre** Kinder\n*your daughter / your children*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Why Ihr is capitalised",
+        "text": "The polite **Ihr / Ihre** (“your”, formal) is always capitalised, even in the middle of a sentence. This way it is not confused with `ihr` (“you”, a group of friends) and `ihr` (“her”)."
+      },
+      "examples": [
+        {
+          "de": "Das ist mein Mann und das sind meine Kinder.",
+          "ru": "This is my husband and these are my children."
+        },
+        {
+          "de": "Wer ist das? Ihre Tochter? — Nein, das ist meine Enkelin Lili.",
+          "ru": "Who is this? Your daughter? — No, this is my granddaughter Lili."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2b",
+      "variant": "rule",
+      "badge": "Das ist · Das sind",
+      "title": "Introducing people: Das ist vs Das sind and the Name trap",
+      "body": "When you point to a person in a photo or introduce someone in real life, the link depends only on the number: one person or several.",
+      "cards": [
+        {
+          "title": "One person → Das ist",
+          "badge": "Singular",
+          "lines": [
+            "**Das ist** mein Vater. / **Das ist** meine Frau. / **Das ist** mein Kind.\nThis is my father. / This is my wife. / This is my child."
+          ]
+        },
+        {
+          "title": "Two or more → Das sind",
+          "badge": "Plural",
+          "lines": [
+            "**Das sind** meine Eltern. / **Das sind** Tim und Lara.\nThese are my parents. / These are Tim and Lara."
+          ]
+        },
+        {
+          "title": "A common trap: Name, Vorname and Familie",
+          "badge": "check the gender",
+          "lines": [
+            "`der Name` and `der Vorname` are masculine → no `-e`: **mein Name**, **mein Vorname** *(not meine Vorname)*\n*Mein Vorname ist Ines.* (My first name is Ines.)",
+            "`die Familie` is feminine → with `-e`: **meine Familie**\n*Das ist meine Familie.* (This is my family.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Phrase rhythm (Rhythmus)",
+        "text": "In introductions the stress falls on the word for the relative, and `mein / meine` sound quick and light: *Das ist meine **Toch**ter. · Das sind meine **Kin**der.*"
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, mein Name ist nicht Ammann, ich heisse Marti.",
+          "ru": "Sorry, my surname is not Ammann, my name is Marti."
+        },
+        {
+          "de": "Das ist meine Familie. Das sind meine Eltern und das ist mein Bruder.",
+          "ru": "This is my family. These are my parents, and this is my brother."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-2c",
+      "variant": "tip",
+      "badge": "Dialogue about a photo",
+      "title": "How to ask about family and switch mein ↔ dein / Ihr",
+      "body": "In a dialogue about family photos the possessive keeps switching: the other person asks about **your** relatives (`dein / Ihr`), and you answer about **your own** (`mein`). After the introduction, move on to talking about the person with `er` (he) or `sie` (she).",
+      "cards": [
+        {
+          "title": "Questions about a photo and short reactions",
+          "badge": "oder? / genau",
+          "lines": [
+            "Wer ist das? **Dein** Bruder? — Nein, das ist **mein** Vater.\nWho is this? Your brother? — No, this is my father.",
+            "Maria ist **deine** Ehefrau? — **Nein, falsch.**\nMaria is your wife? — No, that is wrong.",
+            "Maria ist **deine** Schwester, **oder**? — **Ja, genau.**\nMaria is your sister, right? — Yes, exactly."
+          ]
+        },
+        {
+          "title": "A short story about relatives",
+          "badge": "Example",
+          "lines": [
+            "Das ist mein Bruder. **Er** kommt aus Polen und **er** lebt jetzt in Bern.\nThis is my brother. He is from Poland and now lives in Bern.",
+            "Das sind meine Grosseltern. **Sie** leben in Luzern.\nThese are my grandparents. They live in Lucerne."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Das sind meine Geschwister: mein Bruder Emre und meine Schwester Ahu.",
+          "ru": "These are my brother and sister: my brother Emre and my sister Ahu."
+        },
+        {
+          "de": "Und wer ist das? Auch Ihre Schwester? — Nein, das ist meine Frau.",
+          "ru": "And who is this? Also your sister? — No, this is my wife."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3a",
+      "variant": "rule",
+      "badge": "Pronouns · all 6 persons",
+      "title": "Personal pronouns: er, sie, wir, ihr, sie / Sie",
+      "body": "To talk not only about yourself but also about family, friends or colleagues you need all the personal pronouns (*Personalpronomen*). German has two different “you” forms: `ihr` (a group of friends, children) and `Sie` (formal, to one person or a group).",
+      "table": {
+        "caption": "All personal pronouns",
+        "headers": [
+          "Pronoun",
+          "Meaning and example"
+        ],
+        "rows": [
+          [
+            "**ich** / **du**",
+            "I / you — *Ich bin Lara. Wer bist du?*"
+          ],
+          [
+            "**er**",
+            "he — *Tim → **Er** kommt aus Kanada.* (He is from Canada.)"
+          ],
+          [
+            "**sie** *(Sg.)*",
+            "she — *Lara → **Sie** kommt aus Polen.* (She is from Poland.)"
+          ],
+          [
+            "**wir**",
+            "we — *Wir kommen aus Bosnien.* (We are from Bosnia.)"
+          ],
+          [
+            "**ihr**",
+            "you (friends, children) — *Wer seid ihr? Woher kommt ihr?*"
+          ],
+          [
+            "**sie** *(Pl.)*",
+            "they — *Lara und Tim → **Sie** wohnen in Zürich.*"
+          ],
+          [
+            "**Sie**",
+            "you (formal, capitalised) — *Wo wohnen Sie?* (Where do you live?)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "How to tell the three “sie” apart",
+        "text": "Look at the verb ending and the capital letter:\n• **sie** (she) → verb in `-t` or `ist` (*Sie **lebt** in Frankreich. · Sie **ist** 20.*)\n• **sie** (they) → verb in `-en` or `sind` (*Sie **leben** in Luzern. · Sie **sind** geschieden.*)\n• **Sie** (you, formal) → always capitalised, even in the middle of a phrase (*Woher kommen **Sie**?*)"
+      },
+      "examples": [
+        {
+          "de": "Das sind Amir und Maya Navid. Sie kommen aus dem Iran.",
+          "ru": "These are Amir and Maja Navid. They are from Iran."
+        },
+        {
+          "de": "Hallo, wer seid ihr? — Wir sind Merima und Anisa.",
+          "ru": "Hi, who are you? — We are Merima and Anisa."
+        },
+        {
+          "de": "Das ist meine Familie. Sie ist international.",
+          "ru": "This is my family. It is international (die Familie is feminine, so sie ist)."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3b",
+      "variant": "rule",
+      "badge": "Conjugation · leben, heissen, sprechen",
+      "title": "Regular verbs and two special cases: heissen and sprechen",
+      "body": "Regular verbs (`leben`, `wohnen`, `lernen`, `kommen`) change in all six persons by one pattern: take the stem without `-en` and add `-e, -st, -t, -en, -t, -en`. `heissen` and `sprechen` each have one clear difference.",
+      "table": {
+        "caption": "Conjugation of leben, heissen, sprechen (Präsens)",
+        "headers": [
+          "Who",
+          "leben\n*to live*",
+          "heissen\n*to be called*",
+          "sprechen\n*to speak*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "leb**e**",
+            "heiss**e**",
+            "sprech**e**"
+          ],
+          [
+            "du",
+            "leb**st**",
+            "heiss**t**",
+            "spr**i**ch**st**"
+          ],
+          [
+            "er / sie",
+            "leb**t**",
+            "heiss**t**",
+            "spr**i**ch**t**"
+          ],
+          [
+            "wir",
+            "leb**en**",
+            "heiss**en**",
+            "sprech**en**"
+          ],
+          [
+            "ihr",
+            "leb**t**",
+            "heiss**t**",
+            "sprech**t**"
+          ],
+          [
+            "sie / Sie",
+            "leb**en**",
+            "heiss**en**",
+            "sprech**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Three details and the preposition in",
+        "text": "• **heissen**: the stem already ends in `ss`, so for `du` only `-t` is added (**du heisst**, not *heissst*).\n• **sprechen**: the change `e → i` works only in `du` and `er/sie` (`du sprichst`, `er spricht`), and in `ihr` the `e` comes back — **ihr sprecht**.\n• **leben / wohnen + in**: cities and most countries take no article (*in Bern*, *in Polen*), while Switzerland always takes one (*in der Schweiz*)."
+      },
+      "examples": [
+        {
+          "de": "Das ist Marie. Sie kommt aus Frankreich und wohnt in Rapperswil.",
+          "ru": "This is Marie. She is from France and lives in Rapperswil."
+        },
+        {
+          "de": "Ihr sprecht gut Deutsch! — Danke, wir lernen zusammen.",
+          "ru": "You speak German well! — Thank you, we are learning together."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-3c",
+      "variant": "rule",
+      "badge": "The verbs sein and haben",
+      "title": "The two main irregular verbs: sein and haben",
+      "body": "`sein` (to be) and `haben` (to have) appear in almost every dialogue about family and forms. Learn their forms as a whole — especially `ihr seid` and the dropped `b` in `du hast / er hat`.",
+      "table": {
+        "caption": "Full conjugation of sein and haben",
+        "headers": [
+          "Who",
+          "sein\n*to be*",
+          "haben\n*to have*"
+        ],
+        "rows": [
+          [
+            "ich",
+            "**bin**",
+            "hab**e**"
+          ],
+          [
+            "du",
+            "**bist**",
+            "**hast** *(no b)*"
+          ],
+          [
+            "er / sie",
+            "**ist**",
+            "**hat** *(no b)*"
+          ],
+          [
+            "wir",
+            "**sind**",
+            "hab**en**"
+          ],
+          [
+            "ihr",
+            "**seid**",
+            "hab**t** *(with b)*"
+          ],
+          [
+            "sie / Sie",
+            "**sind**",
+            "hab**en**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "“I have no children” — with keine",
+        "text": "In German you do not say *Ich habe nicht Kinder*. Before a noun without an article you use the negative word **keine**: *Ich habe **keine** Kinder.* (I have no children.) We will cover `kein / keine` in detail in the next lesson."
+      },
+      "examples": [
+        {
+          "de": "Hast du Kinder? — Nein, ich habe keine Kinder. Meine Schwester hat zwei Kinder.",
+          "ru": "Do you have children? — No, I have no children. My sister has two children."
+        },
+        {
+          "de": "Seid ihr verheiratet? Habt ihr Kinder? — Ja, wir haben ein Kind.",
+          "ru": "Are you married? Do you have children? — Yes, we have one child."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4a",
+      "variant": "rule",
+      "badge": "Numbers 0–20",
+      "title": "Counting from 0 to 20, age and phone number",
+      "body": "Numbers from 0 to 12 must be learned separately, and from 13 to 19 `-zehn` (ten) is added to the digit. For 16 and 17 the stem is slightly shortened to make the word easier to pronounce.",
+      "table": {
+        "caption": "Numbers from 0 to 20",
+        "headers": [
+          "0–10",
+          "11–20"
+        ],
+        "rows": [
+          [
+            "0 — **null** · 1 — **eins**",
+            "11 — **elf** · 12 — **zwölf**"
+          ],
+          [
+            "2 — **zwei** · 3 — **drei**",
+            "13 — **dreizehn** · 14 — **vierzehn**"
+          ],
+          [
+            "4 — **vier** · 5 — **fünf**",
+            "15 — **fünfzehn** · 16 — **sechzehn** *(no s)*"
+          ],
+          [
+            "6 — **sechs** · 7 — **sieben**",
+            "17 — **siebzehn** *(no en)* · 18 — **achtzehn**"
+          ],
+          [
+            "8 — **acht** · 9 — **neun** · 10 — **zehn**",
+            "19 — **neunzehn** · 20 — **zwanzig**"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Age and phone number",
+          "badge": "Dialogue",
+          "lines": [
+            "**Wie alt sind Sie / bist du?** — Ich bin zwanzig (Jahre alt).\nHow old are you? — I am twenty (years old).",
+            "**Wie alt sind Ihre Kinder?** — Meine Tochter ist acht und mein Sohn ist fünf.\nHow old are your children? — My daughter is eight and my son is five.",
+            "**Wie ist Ihre Telefonnummer?** — 061 211 01 89.\nWhat is your phone number? (numbers are read out digit by digit or in pairs: *15 11 08 — fünfzehn, elf, null, acht*)."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "eins vs ein",
+        "text": "The number 1 itself, when counting or in a phone number, is **eins** (*eins, zwei, drei*). Before a noun the `s` drops: *ein Kind* (one child), *eine Tochter* (one daughter), *ein Jahr* (one year)."
+      },
+      "examples": [
+        {
+          "de": "Lara ist zwanzig Jahre alt.",
+          "ru": "Lara is twenty years old."
+        },
+        {
+          "de": "Mein Bruder Luca ist dreizehn und meine Tochter ist acht.",
+          "ru": "My brother Luke is thirteen, and my daughter is eight."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4b",
+      "variant": "rule",
+      "badge": "Form questions",
+      "title": "Interview: W-questions and yes/no questions",
+      "body": "In a form interview two types of questions alternate: with a question word (`Wo`, `Wie` — verb in 2nd position) and yes/no questions (the verb moves to 1st position).",
+      "table": {
+        "caption": "Word order in interview questions",
+        "headers": [
+          "Type of question",
+          "1st position",
+          "2nd position",
+          "Then"
+        ],
+        "rows": [
+          [
+            "W-question",
+            "**Wo**",
+            "**wohnen**",
+            "Sie? *(Where do you live?)*"
+          ],
+          [
+            "Yes/no question",
+            "**Sind**",
+            "Sie",
+            "verheiratet? *(Are you married?)*"
+          ],
+          [
+            "Yes/no question",
+            "**Haben**",
+            "Sie",
+            "Kinder? *(Do you have children?)*"
+          ],
+          [
+            "Yes/no question",
+            "**Wohnen**",
+            "Sie",
+            "in Basel? *(Do you live in Basel?)*"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "Natural answers in an interview",
+          "badge": "Ja / Nein",
+          "lines": [
+            "**Sind** Sie verheiratet? — **Ja**, ich bin verheiratet. / **Nein**, ich bin ledig.\nAre you married? — Yes, I am married. / No, I am single.",
+            "**Haben** Sie Kinder? — **Ja**, zwei. / **Nein**, ich habe keine Kinder.\nDo you have children? — Yes, two. / No, I have no children."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Intonation of a yes/no question",
+        "text": "In questions without a W-word the voice always rises at the end: *Sind Sie verheiratet? · Haben Sie Kinder?*"
+      },
+      "examples": [
+        {
+          "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
+          "ru": "Are you married? — No, I am divorced."
+        },
+        {
+          "de": "Haben Sie Kinder? — Ja, ich habe drei Kinder.",
+          "ru": "Do you have children? — Yes, I have three children."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-4c",
+      "variant": "rule",
+      "badge": "Form · Personalien",
+      "title": "Form, place of birth and marital status",
+      "body": "The same fields keep appearing on forms for language courses, at the bank and at the post office. Learn the pair `Familienname = Nachname` (surname) and the ready-made phrase for the place of birth: `Ich bin in … geboren.`",
+      "table": {
+        "caption": "Form fields and marital status (Familienstand)",
+        "headers": [
+          "On the form",
+          "Translation and sample answer"
+        ],
+        "rows": [
+          [
+            "**der Familienname / Nachname**",
+            "surname (*Souza*)"
+          ],
+          [
+            "**das Heimatland**",
+            "native country (*Spanien, Portugal*)"
+          ],
+          [
+            "**der Geburtsort**",
+            "place of birth (*Wo sind Sie geboren? — In Madrid.*)"
+          ],
+          [
+            "**der Wohnort**",
+            "place of residence (*Wo wohnen Sie? — In Basel.*)"
+          ],
+          [
+            "**der Familienstand**",
+            "marital status:\n**ledig** (single)\n**verheiratet** (married)\n**geschieden** (divorced)\n**verwitwet** (widowed)"
+          ],
+          [
+            "**das Alter**",
+            "age (*Alter: 8 und 5*)"
+          ],
+          [
+            "**die Muttersprache / Fremdsprache**",
+            "native language / foreign language"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "How a street address is expressed in Switzerland",
+        "text": "In Switzerland the preposition **an** is used with a street name: *Ich wohne **an der** Kirschgartenstrasse 7 in Basel* (4-digit postcode: *4051 Basel*)."
+      },
+      "examples": [
+        {
+          "de": "Wo sind Sie geboren? — In Madrid. Und jetzt wohne ich in Basel.",
+          "ru": "Where were you born? — In Madrid. And now I live in Basel."
+        },
+        {
+          "de": "Ich wohne an der Kirschgartenstrasse 7 in Basel.",
+          "ru": "I live at Kirschgartenstrasse 7 in Basel."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-5a",
+      "variant": "swiss",
+      "badge": "In Switzerland · Geography and languages",
+      "title": "Switzerland on the map: 4 languages, the preposition in and compass points",
+      "body": "To say where on the map a city, river or lake is, use the verb `liegen` (to lie, to be located) and the preposition `in`. For the phrase “in Switzerland they speak …” use the impersonal `man` with the verb in the `er/sie` form: *In der Schweiz spricht man Deutsch.*",
+      "table": {
+        "caption": "Key facts about Switzerland",
+        "headers": [
+          "What",
+          "In German"
+        ],
+        "rows": [
+          [
+            "Capital (`die Hauptstadt`)",
+            "**Bern** (*Die Hauptstadt ist Bern.*)"
+          ],
+          [
+            "4 official languages",
+            "**Deutsch**, **Französisch**, **Italienisch**, **Rätoromanisch** *(in Graubünden)*"
+          ],
+          [
+            "River in the north (`der Fluss`)",
+            "**der Rhein** (*im Norden*)"
+          ],
+          [
+            "Mountain in the south (`der Berg`)",
+            "**das Matterhorn** (*im Süden*)"
+          ],
+          [
+            "Lakes (`der See`)",
+            "**Genfersee**, **Neuenburgersee** *(im Westen)* · **Lago Maggiore** *(im Süden)* · **Bodensee**"
+          ],
+          [
+            "5 neighbouring countries",
+            "**D** (Deutschland) · **A** (Österreich) · **F** (Frankreich) · **I** (Italien) · **FL** (Liechtenstein)"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "title": "The preposition in: cities, countries and compass points",
+          "badge": "Präposition in",
+          "lines": [
+            "**in** (no article) — cities and most countries: *in Bern*, *in Zürich*, *in Polen*, *in Italien*",
+            "**in der** — Switzerland and its parts: *in der Schweiz*, *in der Nordschweiz* (in northern Switzerland), *in der Südschweiz* (in southern Switzerland)",
+            "**im** (`in dem`) — compass points: **im Norden** (in the north), **im Süden** (in the south), **im Westen** (in the west), **im Osten** (in the east)",
+            "*Basel **liegt** in der Schweiz. · Lugano **liegt** im Süden.*\nBasel is in Switzerland. · Lugano is in the south."
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "de": "Bern ist die Hauptstadt der Schweiz.",
+          "ru": "Bern is the capital of Switzerland."
+        },
+        {
+          "de": "In der Schweiz spricht man Deutsch, Französisch, Italienisch und Rätoromanisch.",
+          "ru": "In Switzerland people speak German, French, Italian and Romansh."
+        },
+        {
+          "de": "Schaffhausen liegt in der Nordschweiz. Lugano liegt im Süden.",
+          "ru": "Schaffhausen is in the north of Switzerland. Lugano is in the south."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-5b",
+      "variant": "tip",
+      "badge": "Everyday life · Library",
+      "title": "Nationalities and joining the municipal library",
+      "body": "A nationality after the verb `sein` (like a profession) is used **without an article**: *Er ist Schweizer* (He is Swiss), *Meine Mutter ist Deutsche* (My mother is German). Here you will also find useful words for joining a Swiss municipal library.",
+      "cards": [
+        {
+          "title": "Nationalities (no article)",
+          "badge": "sein + nationality",
+          "lines": [
+            "**der Schweizer / die Schweizerin** — Swiss man / Swiss woman\n*Mein Freund heisst Peter. Er ist Schweizer.* (My friend is called Peter. He is Swiss.)",
+            "**der Deutsche / die Deutsche** — German man / German woman\n*Meine Mutter ist Deutsche.* (My mother is German.)",
+            "*Mein Vater ist Kroate.* (My father is Croatian.) · *Mein Mann ist Pole.* (My husband is Polish.)"
+          ]
+        },
+        {
+          "title": "Library form (Gemeindebibliothek)",
+          "badge": "Registering a child",
+          "subtitle": "With a school pass (Schülerausweis)",
+          "lines": [
+            "**das Geburtsdatum** — date of birth · **die Nationalität** — nationality · **das Datum** — date",
+            "**weiblich** (female) / **männlich** (male) · **die Unterschrift** — signature",
+            "**erlauben** (to allow): *Ich erlaube meiner Tochter / meinem Sohn …* — I allow my daughter / son …",
+            "**ausleihen** (to borrow): *Bücher* (books), *Zeitschriften* (magazines), *Hörbücher* (audiobooks), *Spiele* (games)"
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Library and school in Switzerland",
+        "text": "• **die Gemeindebibliothek** — the municipal library, found in almost every Swiss municipality (*Gemeinde*).\n• **die Primarschule** — primary school in Switzerland (a `Schülerausweis` usually states the class and the school)."
+      },
+      "examples": [
+        {
+          "de": "Mein Freund heisst Peter. Er ist Schweizer. Wir wohnen schon lange zusammen.",
+          "ru": "My friend is called Peter. He is Swiss. We have lived together for a long time."
+        },
+        {
+          "de": "Ich bin in Prag geboren. Prag ist die Hauptstadt von Tschechien.",
+          "ru": "I was born in Prague. Prague is the capital of the Czech Republic."
+        }
+      ]
+    },
+    {
+      "id": "ins-02-6a",
+      "variant": "tip",
+      "badge": "Summary · Checklist",
+      "title": "Five common mistakes before the check",
+      "body": "A quick check of the five places where people most often get confused in this topic.",
+      "table": {
+        "caption": "A common mistake and the correct version",
+        "headers": [
+          "What not to do",
+          "What is correct"
+        ],
+        "rows": [
+          [
+            "meine Vorname / mein Eltern",
+            "**mein Vorname / meine Eltern**\n*`der / das` without `-e`, `die / Plural` with `-e`*"
+          ],
+          [
+            "Sie leben (about one woman)",
+            "**Sie lebt** (she — `-t`) vs **Sie leben** (they — `-en`) vs **Sie leben** (you, formal — capitalised)"
+          ],
+          [
+            "ihr spricht / ihr seind / du habst",
+            "**ihr sprecht / ihr seid / du hast**\n*`sprechen`: `e → i` only in `du / er / sie`; `haben`: `du hast, er hat`, but `ihr habt`*"
+          ],
+          [
+            "sechszehn / siebenzehn",
+            "**sechzehn** (no `s`), **siebzehn** (no `en`), **elf** (11), **zwölf** (12), **zwanzig** (20)"
+          ],
+          [
+            "Wie geht es du? / Und du?",
+            "**Wie geht es dir? / Und dir?** (with du) · **Wie geht es Ihnen? / Und Ihnen?** (with Sie)"
+          ]
+        ]
+      },
+      "swissNote": {
+        "title": "Swiss markers of the lesson",
+        "text": "4 languages (`Deutsch, Französisch, Italienisch, Rätoromanisch`) · capital `Bern` · `Grossmutter / Grossvater` (in dialect `Grosi / Grosspapi`) · `an der …strasse` · `die Gemeindebibliothek` · `die Primarschule`."
+      },
+      "examples": [
+        {
+          "de": "Wir sind Dascha und Mascha. Wir leben in der Schweiz und sprechen Russisch und Deutsch.",
+          "ru": "We are Dasha and Masha. We live in Switzerland and speak Russian and German."
+        },
+        {
+          "de": "Seid ihr verheiratet? Habt ihr Kinder? — Nein, ich bin ledig und habe keine Kinder.",
+          "ru": "Are you married? Do you have children? — No, I am not married and I have no children."
+        }
+      ]
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 key phrases of the lesson",
+    "intro": "Core phrases from all topics of the lesson.",
+    "items": [
+      {
+        "de": "Wie geht es Ihnen? — Danke, sehr gut. Und Ihnen?",
+        "ru": "How are you? — Thank you, very well. And you?"
+      },
+      {
+        "de": "Wie geht es dir? — Gut, danke. Und dir? — Es geht.",
+        "ru": "How are you? — Fine, thank you. And you? — Okay."
+      },
+      {
+        "de": "Das ist mein Bruder und das ist meine Schwester.",
+        "ru": "This is my brother, and this is my sister."
+      },
+      {
+        "de": "Das sind meine Eltern und meine Grosseltern.",
+        "ru": "These are my parents and my grandparents."
+      },
+      {
+        "de": "Wer ist das? Ihre Tochter? — Nein, das ist meine Enkelin.",
+        "ru": "Who is this? Your daughter? — No, this is my granddaughter."
+      },
+      {
+        "de": "Hallo, wer seid ihr? Woher kommt ihr? — Wir kommen aus Bosnien.",
+        "ru": "Hi, who are you? Where are you from? — We are from Bosnia."
+      },
+      {
+        "de": "Wo sind Sie geboren? — In Madrid. Jetzt wohne ich in Basel.",
+        "ru": "Where were you born? — In Madrid. Now I live in Basel."
+      },
+      {
+        "de": "Sind Sie verheiratet? — Nein, ich bin geschieden.",
+        "ru": "Are you married? — No, I am divorced."
+      },
+      {
+        "de": "Haben Sie Kinder? — Ja, zwei. Sie sind acht und fünf Jahre alt.",
+        "ru": "Do you have children? — Yes, two. They are eight and five years old."
+      },
+      {
+        "de": "Bern ist die Hauptstadt der Schweiz. Lugano liegt im Süden.",
+        "ru": "Bern is the capital of Switzerland. Lugano is in the south."
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Step 1",
+      "title": "Wie geht's? and family members",
+      "subtitle": "Asking how someone is with du/Sie, family vocabulary and “whose” with von / -s",
+      "minutes": 6,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Step 2",
+      "title": "Possessive determiners mein / dein / Ihr",
+      "subtitle": "When -e is needed, Das ist / Das sind and a dialogue about family photos",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Step 3",
+      "title": "All 6 persons and full verb conjugation",
+      "subtitle": "er, sie, wir, ihr, sie / Sie and the tables for leben, sprechen, sein, haben",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Step 4",
+      "title": "Numbers 0–20, yes/no questions and a form",
+      "subtitle": "Counting to 20, verb in 1st position, marital status and address",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Step 5",
+      "title": "Map of Switzerland, 4 languages and the library",
+      "subtitle": "Capital, compass points, nationalities and the Gemeindebibliothek form",
+      "minutes": 5,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-02-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Summary",
+      "title": "Five common mistakes",
+      "subtitle": "Check of the main rules before practice",
+      "minutes": 4,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-02-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l02-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l02-s1-01",
+      "stepId": "step-1",
+      "topic": "Step 1 · Wie geht's?",
+      "type": "dialogue",
+      "situationRu": "You meet your colleague Ms Hartmann in the morning and use Sie",
+      "speakerName": "Ms Hartmann",
+      "speakerLineDe": "Guten Morgen! Wie geht es Ihnen?",
+      "speakerLineRu": "Good morning! How are you?",
+      "options": [
+        "Danke, gut. Und Ihnen?",
+        "Danke, gut. Und dir?",
+        "Nein, falsch. Und dir?",
+        "Ich komme aus Bern."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With the polite Sie the return question is **Und Ihnen?**"
+    },
+    {
+      "id": "l02-s1-02",
+      "stepId": "step-1",
+      "topic": "Step 1 · Answers about how you are",
+      "type": "match",
+      "promptRu": "Match the answer to “Wie geht's?” with its meaning:",
+      "pairs": [
+        {
+          "left": "Danke, sehr gut.",
+          "right": "Thank you, very well."
+        },
+        {
+          "left": "Auch gut, danke.",
+          "right": "Also fine, thank you."
+        },
+        {
+          "left": "Es geht.",
+          "right": "Okay, so-so."
+        },
+        {
+          "left": "Ach, nicht so gut.",
+          "right": "Oh, not so good."
+        }
+      ],
+      "explanationRu": "The four most common answers to the question `Wie geht's?`"
+    },
+    {
+      "id": "l02-s1-03",
+      "stepId": "step-1",
+      "topic": "Step 1 · Family",
+      "type": "cloze",
+      "promptRu": "Complete the family pairs with the words of the lesson:",
+      "parts": [
+        "Meine Eltern sind mein Vater und meine ",
+        ". Meine Geschwister sind mein Bruder und meine ",
+        "."
+      ],
+      "bank": [
+        "Mutter",
+        "Schwester",
+        "Tochter",
+        "Enkelin"
+      ],
+      "answers": [
+        "Mutter",
+        "Schwester"
+      ],
+      "translationRu": "My parents — my father and my mother. My brother and sister — my brother and my sister.",
+      "explanationRu": "`die Eltern` = `Vater` + `Mutter`; `die Geschwister` = `Bruder` + `Schwester`."
+    },
+    {
+      "id": "l02-s1-04",
+      "stepId": "step-1",
+      "topic": "Step 1 · Family in the plural",
+      "type": "choice",
+      "promptRu": "Which article is always used with the word for “grandparents”?",
+      "options": [
+        "der Grosseltern",
+        "die Grosseltern",
+        "das Grosseltern",
+        "ein Grosseltern"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Grosseltern` (like `die Eltern` and `die Geschwister`) is always plural with the article **die**."
+    },
+    {
+      "id": "l02-s2-01",
+      "stepId": "step-2",
+      "topic": "Step 2 · mein / meine",
+      "type": "choice",
+      "promptRu": "Choose the correct form of the possessive determiner for “Kinder” (plural):",
+      "contextDe": "Das sind ___ Kinder.",
+      "options": [
+        "mein",
+        "meine",
+        "dein",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "With the plural (`die Kinder`) `-e` is always added: **meine Kinder**."
+    },
+    {
+      "id": "l02-s2-02",
+      "stepId": "step-2",
+      "topic": "Step 2 · Das ist vs Das sind",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of the verb and the determiner:",
+      "parts": [
+        "Das ",
+        " mein Sohn Lukas, und das ",
+        " meine Eltern."
+      ],
+      "bank": [
+        "ist",
+        "sind",
+        "mein",
+        "meine"
+      ],
+      "answers": [
+        "ist",
+        "sind"
+      ],
+      "translationRu": "This is my son Lukas, and these are my parents.",
+      "explanationRu": "One person (`mein Sohn`) → **Das ist**; several people (`meine Eltern`) → **Das sind**."
+    },
+    {
+      "id": "l02-s2-03",
+      "stepId": "step-2",
+      "topic": "Step 2 · Switching Ihr ↔ mein",
+      "type": "dialogue",
+      "situationRu": "You show a colleague a photo of your granddaughter Lili",
+      "speakerName": "Colleague",
+      "speakerLineDe": "Wer ist das? Ihre Tochter?",
+      "speakerLineRu": "Who is this? Your daughter?",
+      "options": [
+        "Nein, das ist meine Enkelin Lili.",
+        "Nein, das ist mein Enkelin Lili.",
+        "Nein, das sind Ihre Enkelin Lili.",
+        "Ja, das ist deine Enkelin Lili."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Enkelin` is feminine, so **meine Enkelin**, and for one person — **Das ist**."
+    },
+    {
+      "id": "l02-s2-04",
+      "stepId": "step-2",
+      "topic": "Step 2 · Word order",
+      "type": "builder",
+      "promptRu": "Build a phrase about a family photo:",
+      "translationRu": "This is my husband and this is my daughter.",
+      "correctTokens": [
+        "Das",
+        "ist",
+        "mein",
+        "Mann",
+        "und",
+        "das",
+        "ist",
+        "meine",
+        "Tochter"
+      ],
+      "distractors": [
+        "sind",
+        "meine"
+      ],
+      "altAccepted": [
+        [
+          "Das",
+          "ist",
+          "meine",
+          "Tochter",
+          "und",
+          "das",
+          "ist",
+          "mein",
+          "Mann"
+        ]
+      ],
+      "explanationRu": "`der Mann` (masc.) → **mein Mann**, `die Tochter` (fem.) → **meine Tochter**."
+    },
+    {
+      "id": "l02-s3-01",
+      "stepId": "step-3",
+      "topic": "Step 3 · Three meanings of sie",
+      "type": "choice",
+      "promptRu": "It is about Amir and Maja (the two of them). Which verb form do you choose?",
+      "contextDe": "Das sind Amir und Maya. Sie ___ in der Schweiz.",
+      "options": [
+        "lebt",
+        "leben",
+        "lebst",
+        "lebe"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`sie` meaning “they” always takes the ending `-en`: **Sie leben**."
+    },
+    {
+      "id": "l02-s3-02",
+      "stepId": "step-3",
+      "topic": "Step 3 · Conjugation er / sie",
+      "type": "cloze",
+      "promptRu": "Tell about Lara and Tim (pay attention to the verb sprechen):",
+      "parts": [
+        "Das ist Tim. Er ",
+        " aus Kanada und ",
+        " ein bisschen Deutsch."
+      ],
+      "bank": [
+        "kommt",
+        "spricht",
+        "kommen",
+        "sprecht"
+      ],
+      "answers": [
+        "kommt",
+        "spricht"
+      ],
+      "translationRu": "This is Tim. He is from Canada and speaks a little German.",
+      "explanationRu": "For `er`: `kommen →` **kommt**, and `sprechen` changes the vowel `e → i`: **er spricht**."
+    },
+    {
+      "id": "l02-s3-03",
+      "stepId": "step-3",
+      "topic": "Step 3 · Forms of ihr",
+      "type": "choice",
+      "promptRu": "You are talking to two new acquaintances using ihr. Which pair of verbs is correct?",
+      "contextDe": "Hallo, wer ___ ihr? Woher ___ ihr?",
+      "options": [
+        "sind / kommen",
+        "seid / kommt",
+        "bist / kommst",
+        "ist / kommt"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "With `ihr` (you, friends): for `sein` — **seid**, for `kommen` — **kommt**."
+    },
+    {
+      "id": "l02-s3-04",
+      "stepId": "step-3",
+      "topic": "Step 3 · The verb haben",
+      "type": "builder",
+      "promptRu": "Build a phrase about your sister’s family:",
+      "translationRu": "My sister has two children.",
+      "correctTokens": [
+        "Meine",
+        "Schwester",
+        "hat",
+        "zwei",
+        "Kinder"
+      ],
+      "distractors": [
+        "haben",
+        "Mein"
+      ],
+      "explanationRu": "`die Schwester` (fem.) → **Meine Schwester**, and `haben` for `sie` (she) is **hat** (no `b`)."
+    },
+    {
+      "id": "l02-s4-01",
+      "stepId": "step-4",
+      "topic": "Step 4 · Numbers 16 and 17",
+      "type": "choice",
+      "promptRu": "How are the numbers 16 and 17 spelled in German?",
+      "options": [
+        "sechszehn und siebenzehn",
+        "sechzehn und siebzehn",
+        "sechzehn und siebenzehn",
+        "sechszehn und siebzehn"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "In **sechzehn** (16) the `s` drops, and in **siebzehn** (17) the `en` drops."
+    },
+    {
+      "id": "l02-s4-02",
+      "stepId": "step-4",
+      "topic": "Step 4 · Counting to 20",
+      "type": "match",
+      "promptRu": "Match the digit with the right word:",
+      "pairs": [
+        {
+          "left": "11",
+          "right": "elf"
+        },
+        {
+          "left": "12",
+          "right": "zwölf"
+        },
+        {
+          "left": "16",
+          "right": "sechzehn"
+        },
+        {
+          "left": "20",
+          "right": "zwanzig"
+        }
+      ],
+      "explanationRu": "Four numbers up to 20 in which spelling mistakes are most common."
+    },
+    {
+      "id": "l02-s4-03",
+      "stepId": "step-4",
+      "topic": "Step 4 · Marital status",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue when registering for a course:",
+      "parts": [
+        "",
+        " Sie verheiratet? — Nein, ich bin ",
+        ". — ",
+        " Sie Kinder? — Ja, zwei."
+      ],
+      "bank": [
+        "Sind",
+        "geschieden",
+        "Haben",
+        "Ist"
+      ],
+      "answers": [
+        "Sind",
+        "geschieden",
+        "Haben"
+      ],
+      "translationRu": "Are you married? — No, I am divorced. — Do you have children? — Yes, two.",
+      "explanationRu": "In yes/no questions the verb moves to 1st position: **Sind Sie…?**, **Haben Sie…?**"
+    },
+    {
+      "id": "l02-s4-04",
+      "stepId": "step-4",
+      "topic": "Step 4 · Form",
+      "type": "dialogue",
+      "situationRu": "A course employee checks your details for the form",
+      "speakerName": "Secretary",
+      "speakerLineDe": "Wo sind Sie geboren und wo wohnen Sie jetzt?",
+      "speakerLineRu": "Where were you born and where do you live now?",
+      "options": [
+        "Ich bin in Madrid geboren und wohne jetzt an der Kirschgartenstrasse in Basel.",
+        "Ich habe in Madrid geboren und wohne jetzt Basel.",
+        "Ich bin Madrid geboren und wohnen in Basel.",
+        "Ich bin ledig und habe zwei Kinder."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With `geboren` the verb is always `sein` (*Ich bin in … geboren*), and with a street name in Switzerland `an der …strasse` is often used."
+    },
+    {
+      "id": "l02-s5-01",
+      "stepId": "step-5",
+      "topic": "Step 5 · Map of Switzerland",
+      "type": "match",
+      "promptRu": "Match the Swiss geographic feature with its description:",
+      "pairs": [
+        {
+          "left": "Bern",
+          "right": "die Hauptstadt der Schweiz"
+        },
+        {
+          "left": "der Rhein",
+          "right": "der Fluss im Norden"
+        },
+        {
+          "left": "das Matterhorn",
+          "right": "der Berg im Süden"
+        },
+        {
+          "left": "Lago Maggiore",
+          "right": "der See im Süden"
+        }
+      ],
+      "explanationRu": "Four basic landmarks on the map of Switzerland: the capital Bern, the Rhine in the north, the Matterhorn and Lake Maggiore in the south."
+    },
+    {
+      "id": "l02-s5-02",
+      "stepId": "step-5",
+      "topic": "Step 5 · The 4 languages of Switzerland",
+      "type": "choice",
+      "promptRu": "What is the fourth official language of Switzerland (besides German, French and Italian)?",
+      "options": [
+        "Rätoromanisch",
+        "Spanisch",
+        "Englisch",
+        "Portugiesisch"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The four official languages of Switzerland: `Deutsch`, `Französisch`, `Italienisch` and **Rätoromanisch** (spoken in the canton of Graubünden)."
+    },
+    {
+      "id": "l02-s5-03",
+      "stepId": "step-5",
+      "topic": "Step 5 · Nationality and city",
+      "type": "cloze",
+      "promptRu": "Complete the story about yourself (no article before the nationality):",
+      "parts": [
+        "Mein Freund heisst Peter. Er ist ",
+        ". Wir ",
+        " in Zürich."
+      ],
+      "bank": [
+        "Schweizer",
+        "wohnen",
+        "ein Schweizer",
+        "wohnt"
+      ],
+      "answers": [
+        "Schweizer",
+        "wohnen"
+      ],
+      "translationRu": "My friend is called Peter. He is Swiss. We live in Zurich.",
+      "explanationRu": "After `sein` the nationality has no article (**Er ist Schweizer**), and for `wir` — **wohnen**."
+    },
+    {
+      "id": "l02-s5-04",
+      "stepId": "step-5",
+      "topic": "Step 5 · The library",
+      "type": "builder",
+      "promptRu": "Build a phrase about where Lugano is:",
+      "translationRu": "Lugano is in the south of Switzerland.",
+      "correctTokens": [
+        "Lugano",
+        "liegt",
+        "in",
+        "der",
+        "Südschweiz"
+      ],
+      "distractors": [
+        "liegen",
+        "im"
+      ],
+      "explanationRu": "For one city the form is **liegt**, and `die Südschweiz` is feminine (`in der Südschweiz`)."
+    },
+    {
+      "id": "l02-s6-01",
+      "stepId": "step-6",
+      "topic": "Summary · Verb forms",
+      "type": "cloze",
+      "promptRu": "Pick the right forms for “wir”, “sie (she)” and “ihr”:",
+      "parts": [
+        "Wir ",
+        " aus Russland. Mascha ",
+        " auch gut Englisch. Und ",
+        " ihr verheiratet?"
+      ],
+      "bank": [
+        "kommen",
+        "spricht",
+        "seid",
+        "sind"
+      ],
+      "answers": [
+        "kommen",
+        "spricht",
+        "seid"
+      ],
+      "translationRu": "We are from Russia. Masha also speaks English well. And are you married?",
+      "explanationRu": "`wir kommen`, `Mascha (sie) spricht`, `ihr seid`."
+    },
+    {
+      "id": "l02-s6-02",
+      "stepId": "step-6",
+      "topic": "Summary · mein / deine / Ihre",
+      "type": "cloze",
+      "promptRu": "Insert the correct possessive determiners into the dialogue:",
+      "parts": [
+        "Wie alt sind ",
+        " Kinder, Frau Gruber? — ",
+        " Kinder sind 19 und 20."
+      ],
+      "bank": [
+        "Ihre",
+        "Meine",
+        "Ihr",
+        "Mein"
+      ],
+      "answers": [
+        "Ihre",
+        "Meine"
+      ],
+      "translationRu": "How old are your children, Ms Gruber? — My children are 19 and 20.",
+      "explanationRu": "`die Kinder` is plural, so both in the question with Sie and in the answer you need `-e`: **Ihre Kinder**, **Meine Kinder**."
+    },
+    {
+      "id": "l02-s6-03",
+      "stepId": "step-6",
+      "topic": "Summary · Dialogue about how you are and an address",
+      "type": "dialogue",
+      "situationRu": "You greet an acquaintance, Mr Mbuta, and ask for his address using Sie",
+      "speakerName": "Mr Mbuta",
+      "speakerLineDe": "Guten Tag! Mir geht es sehr gut. Ich wohne in Genf.",
+      "speakerLineRu": "Good afternoon! I am very well. I live in Geneva.",
+      "options": [
+        "Wie ist Ihre Adresse, Herr Mbuta?",
+        "Wie ist deine Adresse, Herr Mbuta?",
+        "Woher ist Ihre Adresse?",
+        "Wie alt ist Ihre Adresse?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "You address `Herr Mbuta` with Sie, and `die Adresse` is feminine → **Wie ist Ihre Adresse?**"
+    },
+    {
+      "id": "l02-s6-04",
+      "stepId": "step-6",
+      "topic": "Summary · A question to friends",
+      "type": "builder",
+      "promptRu": "Build a question to friends (ihr) about children:",
+      "translationRu": "And you? Do you have children?",
+      "correctTokens": [
+        "Und",
+        "ihr",
+        "Habt",
+        "ihr",
+        "Kinder"
+      ],
+      "distractors": [
+        "Haben",
+        "Seid"
+      ],
+      "explanationRu": "For `haben` with `ihr` the form is **habt**, and in a yes/no question it comes in 1st position."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-02-a",
+      "badge": "Sections A–B",
+      "title": "How are you, family and mein / dein / Ihr",
+      "subtitle": "Wie geht's?, family vocabulary and possessive determiners",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-02-b",
+      "badge": "Section C",
+      "title": "Pronouns and verb conjugation",
+      "subtitle": "er, sie, wir, ihr, sie / Sie, leben, sprechen, sein, haben",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-02-c",
+      "badge": "Section D",
+      "title": "Numbers 0–20 and a form about yourself",
+      "subtitle": "Counting, age, phone, marital status and haben",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-02-d",
+      "badge": "Section E + Switzerland",
+      "title": "Switzerland, languages and the library",
+      "subtitle": "Map, compass points, nationalities and the Gemeindebibliothek",
+      "stepId": "step-5"
+    },
+    {
+      "id": "pt-02-test",
+      "badge": "Summary",
+      "title": "Final practice",
+      "subtitle": "Mixed practice of all the rules of the lesson",
+      "stepId": "step-6"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l02-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "A · How are you (du)",
+      "type": "cloze",
+      "promptRu": "Complete the friendly dialogue between Tobias and Tanja:",
+      "parts": [
+        "Hallo, Tanja. Wie geht es ",
+        "? — Super! Und ",
+        "? — ",
+        "."
+      ],
+      "bank": [
+        "dir",
+        "dir",
+        "Es geht",
+        "Ihnen"
+      ],
+      "answers": [
+        "dir",
+        "dir",
+        "Es geht"
+      ],
+      "translationRu": "Hi, Tanja. How are you? — Great! And you? — Okay.",
+      "explanationRu": "With du it is always `Wie geht es dir?` and the return `Und dir?`"
+    },
+    {
+      "id": "l02-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "A · Dialogue (Sie)",
+      "type": "dialogue",
+      "situationRu": "You greet Ms Müller at work",
+      "speakerName": "Ms Müller",
+      "speakerLineDe": "Guten Morgen, Herr Polo! Wie geht es Ihnen?",
+      "speakerLineRu": "Good morning, Mr Polo! How are you?",
+      "options": [
+        "Gut, danke. Und Ihnen?",
+        "Gut, danke. Und dir?",
+        "Super! Wer bist du?",
+        "Ach, ich wohne in Basel."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The other woman uses Sie (`Ihnen`), so you answer politely: **Gut, danke. Und Ihnen?**"
+    },
+    {
+      "id": "l02-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Relatives",
+      "type": "match",
+      "promptRu": "Match the male and female pairs of relatives:",
+      "pairs": [
+        {
+          "left": "der Grossvater",
+          "right": "die Grossmutter"
+        },
+        {
+          "left": "der Sohn",
+          "right": "die Tochter"
+        },
+        {
+          "left": "der Enkel",
+          "right": "die Enkelin"
+        },
+        {
+          "left": "der Ehemann",
+          "right": "die Ehefrau"
+        }
+      ],
+      "explanationRu": "All masculine words take `der`, all feminine ones `die`; in Switzerland `Grossvater / Grossmutter` is written with `ss`."
+    },
+    {
+      "id": "l02-p-04",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · mein / meine",
+      "type": "choice",
+      "promptRu": "Choose the correct possessive determiner:",
+      "contextDe": "Aha! Und das ist ___ Mann?",
+      "options": [
+        "dein",
+        "deine",
+        "meine",
+        "Ihre"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Mann` is masculine, so no `-e`: **dein Mann**."
+    },
+    {
+      "id": "l02-p-05",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · dein / deine (Plural)",
+      "type": "choice",
+      "promptRu": "Choose the correct form for “Eltern” (parents — plural):",
+      "contextDe": "Das sind ___ Eltern?",
+      "options": [
+        "dein",
+        "deine",
+        "mein",
+        "Ihr"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`die Eltern` is always plural → the ending `-e` is needed: **deine Eltern**."
+    },
+    {
+      "id": "l02-p-06",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Ihr / Ihre",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue with Sie about the photo of Sara’s granddaughter:",
+      "parts": [
+        "Und wer ist das, Frau Steiner? — Das ist ",
+        " Enkelin Sara. — Aha! ",
+        " Enkelin!"
+      ],
+      "bank": [
+        "meine",
+        "Ihre",
+        "mein",
+        "Ihr"
+      ],
+      "answers": [
+        "meine",
+        "Ihre"
+      ],
+      "translationRu": "And who is this, Ms Steiner? — This is my granddaughter Sara. — Aha! Your granddaughter!",
+      "explanationRu": "`die Enkelin` is feminine → **meine Enkelin** and **Ihre Enkelin**."
+    },
+    {
+      "id": "l02-p-07",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · The Vorname trap",
+      "type": "choice",
+      "promptRu": "Which determiner is needed with the word “Vorname” (masculine)?",
+      "contextDe": "Ich heisse nicht Iris. ___ Vorname ist Ines.",
+      "options": [
+        "Mein",
+        "Meine",
+        "Deine",
+        "Ihre"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Vorname` is masculine, so no `-e`: **Mein Vorname**."
+    },
+    {
+      "id": "l02-p-08",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Family in a photo",
+      "type": "cloze",
+      "promptRu": "Complete the caption of the family photo:",
+      "parts": [
+        "Das sind ",
+        " Grosseltern: ",
+        " Grossvater und ",
+        " Grossmutter."
+      ],
+      "bank": [
+        "meine",
+        "mein",
+        "meine",
+        "mein"
+      ],
+      "answers": [
+        "meine",
+        "mein",
+        "meine"
+      ],
+      "translationRu": "These are my grandparents: my grandfather and my grandmother.",
+      "explanationRu": "`Grosseltern` (Plural) → **meine**, `der Grossvater` (masc.) → **mein**, `die Grossmutter` (fem.) → **meine**."
+    },
+    {
+      "id": "l02-p-09",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Building a phrase",
+      "type": "builder",
+      "promptRu": "Build an introduction of a family:",
+      "translationRu": "This is my family: my husband and my children.",
+      "correctTokens": [
+        "Das",
+        "ist",
+        "meine",
+        "Familie",
+        "mein",
+        "Mann",
+        "und",
+        "meine",
+        "Kinder"
+      ],
+      "distractors": [
+        "sind",
+        "mein"
+      ],
+      "explanationRu": "`die Familie` (fem., singular) → `Das ist meine Familie`, `der Mann` → `mein Mann`, `die Kinder` (Pl.) → `meine Kinder`."
+    },
+    {
+      "id": "l02-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-02-a",
+      "topic": "B · Swiss dialect",
+      "type": "choice",
+      "promptRu": "What do people in Zurich often affectionately call grandma and granddad in dialect?",
+      "options": [
+        "Grosi und Grosspapi",
+        "Vater und Mutter",
+        "Bruder und Schwester",
+        "Enkel und Enkelin"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In standard Swiss German people say `Grossmutter` and `Grossvater`, and in Zurich dialect — **Grosi** and **Grosspapi**."
+    },
+    {
+      "id": "l02-p-11",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · er / sie (she)",
+      "type": "choice",
+      "promptRu": "Choose the correct verb form:",
+      "contextDe": "Er ___ Martin.",
+      "options": [
+        "heisse",
+        "heissen",
+        "heisst",
+        "bist"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "With `er / sie` the verb `heissen` ends in `-t` without an extra `s`: **er heisst**."
+    },
+    {
+      "id": "l02-p-12",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · ihr (you, friends)",
+      "type": "choice",
+      "promptRu": "Choose the correct verb form for “ihr”:",
+      "contextDe": "Ihr ___ in Vaduz.",
+      "options": [
+        "wohnst",
+        "wohnen",
+        "wohnt",
+        "wohne"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "With `ihr` (you, friends) verbs end in `-t`: **ihr wohnt**."
+    },
+    {
+      "id": "l02-p-13",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · ihr sprecht",
+      "type": "choice",
+      "promptRu": "Watch out for the verb sprechen! Which form is needed with “ihr”?",
+      "contextDe": "Ihr ___ gut Deutsch!",
+      "options": [
+        "spricht",
+        "sprichst",
+        "sprecht",
+        "sprechen"
+      ],
+      "correctIndex": 2,
+      "explanationRu": "The change `e → i` in `sprechen` occurs only in `du` and `er/sie`, and for `ihr` the stem is regular: **ihr sprecht**."
+    },
+    {
+      "id": "l02-p-14",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · sie (she) vs sie (they)",
+      "type": "choice",
+      "promptRu": "It is about a brother and a sister (Geschwister — two people). What do you put?",
+      "contextDe": "Sie ___ Geschwister.",
+      "options": [
+        "ist",
+        "sind",
+        "seid",
+        "bist"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`Geschwister` is plural (“they”), so **Sie sind Geschwister**."
+    },
+    {
+      "id": "l02-p-15",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · A story about family",
+      "type": "cloze",
+      "promptRu": "Insert the right pronouns instead of the names:",
+      "parts": [
+        "Mein Bruder heisst Florian. ",
+        " lebt in England. Meine Eltern leben in der Schweiz. ",
+        " wohnen in Luzern."
+      ],
+      "bank": [
+        "Er",
+        "Sie",
+        "Wir",
+        "Ihr"
+      ],
+      "answers": [
+        "Er",
+        "Sie"
+      ],
+      "translationRu": "My brother is called Florian. He lives in England. My parents live in Switzerland. They live in Lucerne.",
+      "explanationRu": "Florian (he) → **Er**; parents (they) → **Sie** (capitalised at the start of a sentence)."
+    },
+    {
+      "id": "l02-p-16",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Stefan’s story",
+      "type": "cloze",
+      "promptRu": "Complete Stefan’s text about himself and his friends:",
+      "parts": [
+        "Ich ",
+        " aus Frankreich und ",
+        " jetzt in der Schweiz. Max und Anja ",
+        " aus Deutschland. Wir drei ",
+        " in Basel."
+      ],
+      "bank": [
+        "komme",
+        "lebe",
+        "sind",
+        "wohnen",
+        "kommt"
+      ],
+      "answers": [
+        "komme",
+        "lebe",
+        "sind",
+        "wohnen"
+      ],
+      "translationRu": "I am from France and now live in Switzerland. Max and Anja are from Germany. The three of us live in Basel.",
+      "explanationRu": "`ich komme`, `ich lebe`, `Max und Anja (sie) sind`, `wir wohnen`."
+    },
+    {
+      "id": "l02-p-17",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · The verb sein (all persons)",
+      "type": "match",
+      "promptRu": "Match the pronoun with the form of the verb sein:",
+      "pairs": [
+        {
+          "left": "er / sie (she)",
+          "right": "ist"
+        },
+        {
+          "left": "wir",
+          "right": "sind"
+        },
+        {
+          "left": "ihr",
+          "right": "seid"
+        },
+        {
+          "left": "du",
+          "right": "bist"
+        }
+      ],
+      "explanationRu": "Forms of `sein`: `du bist`, `er/sie ist`, `wir sind`, `ihr seid`."
+    },
+    {
+      "id": "l02-p-18",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Building a phrase",
+      "type": "builder",
+      "promptRu": "Build a phrase about where Marie lives:",
+      "translationRu": "She lives in Rapperswil and is learning German.",
+      "correctTokens": [
+        "Sie",
+        "wohnt",
+        "in",
+        "Rapperswil",
+        "und",
+        "lernt",
+        "Deutsch"
+      ],
+      "distractors": [
+        "wohnen",
+        "lernen"
+      ],
+      "explanationRu": "It is about one person (`Sie` = she), so both verbs end in `-t`: **wohnt** and **lernt**."
+    },
+    {
+      "id": "l02-p-19",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · Dialogue of two couples",
+      "type": "dialogue",
+      "situationRu": "On your first working day you and your friend are asked something using ihr",
+      "speakerName": "Anna",
+      "speakerLineDe": "Hallo! Wie heisst ihr und woher kommt ihr?",
+      "speakerLineRu": "Hi! What are your names and where are you from?",
+      "options": [
+        "Wir sind Merima und Anisa. Wir kommen aus Bosnien.",
+        "Wir seid Merima und Anisa. Wir kommt aus Bosnien.",
+        "Ich bin Merima und Anisa. Ich kommen aus Bosnien.",
+        "Sie sind Merima und Anisa. Sie kommt aus Bosnien."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To a question with `ihr` you answer with “we” (`wir`): **Wir sind … Wir kommen …**"
+    },
+    {
+      "id": "l02-p-20",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-02-b",
+      "topic": "C · A teacher in Switzerland",
+      "type": "cloze",
+      "promptRu": "Complete the text about the teacher Mr Brauer:",
+      "parts": [
+        "Das ist Herr Brauer. Er ",
+        " aus Deutschland. Jetzt ",
+        " er in der Schweiz und ",
+        " sehr gut Deutsch."
+      ],
+      "bank": [
+        "kommt",
+        "lebt",
+        "spricht",
+        "sprechen"
+      ],
+      "answers": [
+        "kommt",
+        "lebt",
+        "spricht"
+      ],
+      "translationRu": "This is Mr Brauer. He is from Germany. Now he lives in Switzerland and speaks German very well.",
+      "explanationRu": "For `er`: **kommt**, **lebt**, **spricht** (`e → i`)."
+    },
+    {
+      "id": "l02-p-21",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Numbers",
+      "type": "choice",
+      "promptRu": "Which number does the word “dreizehn” mean?",
+      "options": [
+        "3",
+        "13",
+        "14",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanationRu": "`drei` (3) + `zehn` (10) = **13** (*dreizehn*)."
+    },
+    {
+      "id": "l02-p-22",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Phone number",
+      "type": "choice",
+      "promptRu": "How do you read the group of digits “12 06 04”?",
+      "options": [
+        "zwölf, null, sechs, null, vier",
+        "elf, null, sechs, null, fünf",
+        "zwanzig, null, sieben, null, vier",
+        "zwei, null, sechzehn, null, vier"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "12 = `zwölf`, 0 = `null`, 6 = `sechs`, 4 = `vier`."
+    },
+    {
+      "id": "l02-p-23",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · The verb haben (du / ich)",
+      "type": "cloze",
+      "promptRu": "Insert the correct forms of the verb haben:",
+      "parts": [
+        "",
+        " du Kinder? — Nein, ich ",
+        " keine Kinder. Aber meine Schwester ",
+        " zwei Kinder."
+      ],
+      "bank": [
+        "Hast",
+        "habe",
+        "hat",
+        "habt"
+      ],
+      "answers": [
+        "Hast",
+        "habe",
+        "hat"
+      ],
+      "translationRu": "Do you have children? — No, I have no children. But my sister has two children.",
+      "explanationRu": "`du hast` (no `b`), `ich habe`, `meine Schwester (sie) hat` (no `b`)."
+    },
+    {
+      "id": "l02-p-24",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · The verb haben (ihr / wir)",
+      "type": "cloze",
+      "promptRu": "Complete a short dialogue about children (to friends, using ihr):",
+      "parts": [
+        "Und ihr? ",
+        " ihr Kinder? — Ja, wir ",
+        " ein Kind."
+      ],
+      "bank": [
+        "Habt",
+        "haben",
+        "Hast",
+        "hat"
+      ],
+      "answers": [
+        "Habt",
+        "haben"
+      ],
+      "translationRu": "And you? Do you have children? — Yes, we have one child.",
+      "explanationRu": "With `ihr` the letter `b` stays — **ihr habt**, with `wir` — **wir haben**."
+    },
+    {
+      "id": "l02-p-25",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Marital status",
+      "type": "match",
+      "promptRu": "Match the word from the “Familienstand” field with its translation:",
+      "pairs": [
+        {
+          "left": "ledig",
+          "right": "single"
+        },
+        {
+          "left": "verheiratet",
+          "right": "married"
+        },
+        {
+          "left": "geschieden",
+          "right": "divorced"
+        },
+        {
+          "left": "verwitwet",
+          "right": "widowed"
+        }
+      ],
+      "explanationRu": "The four main statuses in the `Familienstand` field."
+    },
+    {
+      "id": "l02-p-26",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Form questions",
+      "type": "match",
+      "promptRu": "Match the form question with a suitable answer:",
+      "pairs": [
+        {
+          "left": "Wo sind Sie geboren?",
+          "right": "In Ankara."
+        },
+        {
+          "left": "Haben Sie Kinder?",
+          "right": "Ja, drei."
+        },
+        {
+          "left": "Sind Sie verheiratet?",
+          "right": "Nein, ich bin geschieden."
+        },
+        {
+          "left": "Wie ist Ihre Telefonnummer?",
+          "right": "052 181 78 13."
+        }
+      ],
+      "explanationRu": "Typical questions and answers when registering for a course or filling in a form."
+    },
+    {
+      "id": "l02-p-27",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · A question about age",
+      "type": "builder",
+      "promptRu": "Build a question about the children’s age:",
+      "translationRu": "How old are your children?",
+      "correctTokens": [
+        "Wie",
+        "alt",
+        "sind",
+        "Ihre",
+        "Kinder"
+      ],
+      "distractors": [
+        "ist",
+        "Ihr"
+      ],
+      "explanationRu": "`Wie alt` (How old) is in 1st position, the verb **sind** (for the plural `Kinder`) in 2nd."
+    },
+    {
+      "id": "l02-p-28",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Dialogue with Ruth Flückiger",
+      "type": "dialogue",
+      "situationRu": "You interview a classmate using Sie for a form",
+      "speakerName": "Ruth Flückiger",
+      "speakerLineDe": "Ja, ich habe zwei Kinder.",
+      "speakerLineRu": "Yes, I have two children.",
+      "options": [
+        "Wie alt sind sie?",
+        "Woher sind sie?",
+        "Wie heisst du?",
+        "Was haben sie geboren?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A logical next question about children: **Wie alt sind sie?** (How old are they?)"
+    },
+    {
+      "id": "l02-p-29",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Form fields",
+      "type": "choice",
+      "promptRu": "The form says “Geburtsort: Lissabon. Wohnort: 7000 Chur”. Where does Manuel live now?",
+      "options": [
+        "In Chur",
+        "In Lissabon",
+        "In Madrid",
+        "In Basel"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Geburtsort` — place of birth (Lisbon), `Wohnort` — place of residence now (Chur)."
+    },
+    {
+      "id": "l02-p-30",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-02-c",
+      "topic": "D · Dictating an e-mail",
+      "type": "choice",
+      "promptRu": "What is the German name for the symbol “_” in the address “ibrahim_19@gmail.com”?",
+      "options": [
+        "Unterstrich",
+        "Punkt",
+        "at",
+        "Strasse"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "When dictating an e-mail address, `_` = **Unterstrich**, `@` = **at**, `.` = **Punkt**."
+    },
+    {
+      "id": "l02-p-31",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Compass points",
+      "type": "match",
+      "promptRu": "Match the compass point with its translation:",
+      "pairs": [
+        {
+          "left": "der Norden",
+          "right": "north"
+        },
+        {
+          "left": "der Süden",
+          "right": "south"
+        },
+        {
+          "left": "der Westen",
+          "right": "west"
+        },
+        {
+          "left": "der Osten",
+          "right": "east"
+        }
+      ],
+      "explanationRu": "All four compass points are masculine (`der`) and with the preposition give `im Norden / Süden / Westen / Osten`."
+    },
+    {
+      "id": "l02-p-32",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Switzerland’s neighbours",
+      "type": "choice",
+      "promptRu": "Which country does not border Switzerland?",
+      "options": [
+        "Polen",
+        "Österreich",
+        "Italien",
+        "Liechtenstein"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Switzerland’s five neighbours: Germany (`D`), Austria (`A`), France (`F`), Italy (`I`) and Liechtenstein (`FL`)."
+    },
+    {
+      "id": "l02-p-33",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Geography",
+      "type": "cloze",
+      "promptRu": "Complete the sentences about cities and capitals:",
+      "parts": [
+        "Bern ist die ",
+        " der Schweiz. Prag ist die Hauptstadt von Tschechien, und Schaffhausen ",
+        " in der Nordschweiz."
+      ],
+      "bank": [
+        "Hauptstadt",
+        "liegt",
+        "Fluss",
+        "liegen"
+      ],
+      "answers": [
+        "Hauptstadt",
+        "liegt"
+      ],
+      "translationRu": "Bern is the capital of Switzerland. Prague is the capital of the Czech Republic, and Schaffhausen is in the north of Switzerland.",
+      "explanationRu": "`die Hauptstadt` — capital; with a single city `Schaffhausen` the verb `liegen` gives **liegt**."
+    },
+    {
+      "id": "l02-p-34",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Nationality",
+      "type": "choice",
+      "promptRu": "How do you correctly say “My mother is German”?",
+      "contextDe": "Mein Vater ist Kroate, meine Mutter ist ___.",
+      "options": [
+        "Deutsche",
+        "eine Deutsche",
+        "Deutsch",
+        "Deutscher"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "After `sein` the nationality has no article: **meine Mutter ist Deutsche** (`Deutsch` is the language, not the nationality)."
+    },
+    {
+      "id": "l02-p-35",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Lenka’s story",
+      "type": "cloze",
+      "promptRu": "Complete Lenka’s story about her husband Bartosz:",
+      "parts": [
+        "Mein Mann ist ",
+        ". Er heisst Bartosz und ",
+        " sehr gut Deutsch und Tschechisch. Er ",
+        " Lehrer."
+      ],
+      "bank": [
+        "Pole",
+        "spricht",
+        "ist",
+        "sprechen"
+      ],
+      "answers": [
+        "Pole",
+        "spricht",
+        "ist"
+      ],
+      "translationRu": "My husband is Polish. His name is Bartosz, and he speaks German and Czech very well. He is a teacher.",
+      "explanationRu": "Nationality without an article (**Pole**), `er spricht` (`e → i`), profession without an article (**Er ist Lehrer**)."
+    },
+    {
+      "id": "l02-p-36",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · The library",
+      "type": "match",
+      "promptRu": "Match the words from the Gemeindebibliothek form with their translation:",
+      "pairs": [
+        {
+          "left": "das Geburtsdatum",
+          "right": "date of birth"
+        },
+        {
+          "left": "die Unterschrift",
+          "right": "signature"
+        },
+        {
+          "left": "das Hörbuch",
+          "right": "audiobook"
+        },
+        {
+          "left": "die Zeitschrift",
+          "right": "magazine"
+        }
+      ],
+      "explanationRu": "Basic words from the form of a Swiss municipal library."
+    },
+    {
+      "id": "l02-p-37",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Swiss school",
+      "type": "choice",
+      "promptRu": "Schoolgirl Martha’s pass says “Primarschule Buchholz”. What is a “Primarschule” in Switzerland?",
+      "options": [
+        "primary school",
+        "university",
+        "language school for adults",
+        "municipal library"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**die Primarschule** — primary school in Switzerland."
+    },
+    {
+      "id": "l02-p-38",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Building a phrase",
+      "type": "builder",
+      "promptRu": "Build a phrase about where Basel and Schaffhausen are:",
+      "translationRu": "Basel and Schaffhausen are in the north of Switzerland.",
+      "correctTokens": [
+        "Basel",
+        "und",
+        "Schaffhausen",
+        "liegen",
+        "in",
+        "der",
+        "Nordschweiz"
+      ],
+      "distractors": [
+        "liegt",
+        "im"
+      ],
+      "explanationRu": "There are two cities (plural), so **liegen** (`-en`), and `die Nordschweiz` is feminine → **in der Nordschweiz**."
+    },
+    {
+      "id": "l02-p-39",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · Dialogue about a city",
+      "type": "dialogue",
+      "situationRu": "An acquaintance asks you, using Sie, where your hometown is",
+      "speakerName": "Acquaintance",
+      "speakerLineDe": "Wo sind Sie geboren? Ist das die Hauptstadt?",
+      "speakerLineRu": "Where were you born? Is it the capital?",
+      "options": [
+        "Ich bin in Prag geboren. Ja, Prag ist die Hauptstadt von Tschechien.",
+        "Ich habe in Prag geboren. Ja, Prag liegt Hauptstadt.",
+        "Ich bin geboren Prag. Nein, ich bin ledig.",
+        "Ich komme Prag. Meine Mutter ist Prag."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`Ich bin in … geboren` + `… ist die Hauptstadt von …`."
+    },
+    {
+      "id": "l02-p-40",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-02-d",
+      "topic": "E · A lake in the west",
+      "type": "choice",
+      "promptRu": "Which large lakes are in the west of Switzerland?",
+      "options": [
+        "Genfersee und Neuenburgersee",
+        "Lago Maggiore und Rhein",
+        "Matterhorn und Bern",
+        "Wien und Prag"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In the west of Switzerland lie Lake Geneva (**Genfersee**) and Lake Neuchâtel (**Neuenburgersee**)."
+    },
+    {
+      "id": "l02-p-41",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Family",
+      "type": "cloze",
+      "promptRu": "Finish the definitions of the family words:",
+      "parts": [
+        "Meine Kinder sind mein ",
+        " und meine ",
+        ". Meine Grosseltern sind mein ",
+        " und meine Grossmutter."
+      ],
+      "bank": [
+        "Sohn",
+        "Tochter",
+        "Grossvater",
+        "Bruder"
+      ],
+      "answers": [
+        "Sohn",
+        "Tochter",
+        "Grossvater"
+      ],
+      "translationRu": "My children — my son and my daughter. My grandparents — my grandfather and my grandmother.",
+      "explanationRu": "`Kinder` = `Sohn` + `Tochter`; `Grosseltern` = `Grossvater` + `Grossmutter`."
+    },
+    {
+      "id": "l02-p-42",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Numbers",
+      "type": "match",
+      "promptRu": "Match the numbers with the German spelling:",
+      "pairs": [
+        {
+          "left": "4",
+          "right": "vier"
+        },
+        {
+          "left": "9",
+          "right": "neun"
+        },
+        {
+          "left": "13",
+          "right": "dreizehn"
+        },
+        {
+          "left": "17",
+          "right": "siebzehn"
+        }
+      ],
+      "explanationRu": "In `siebzehn` (17) there is no `-en` in the middle."
+    },
+    {
+      "id": "l02-p-43",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Mr Jovanović’s form",
+      "type": "cloze",
+      "promptRu": "Complete the interview with Mr Jovanović:",
+      "parts": [
+        "Wo ",
+        " Sie? — In Chur. — Und wo sind Sie ",
+        "? — In Belgrad, das ist die ",
+        " von Serbien. — Ich bin ",
+        " und habe zwei Kinder."
+      ],
+      "bank": [
+        "wohnen",
+        "geboren",
+        "Hauptstadt",
+        "verheiratet",
+        "wohnt"
+      ],
+      "answers": [
+        "wohnen",
+        "geboren",
+        "Hauptstadt",
+        "verheiratet"
+      ],
+      "translationRu": "Where do you live? — In Chur. — And where were you born? — In Belgrade, the capital of Serbia. — I am married and have two children.",
+      "explanationRu": "`Wo wohnen Sie?`, `wo sind Sie geboren?`, `die Hauptstadt`, `verheiratet`."
+    },
+    {
+      "id": "l02-p-44",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · mein / dein / Er",
+      "type": "cloze",
+      "promptRu": "Complete the short dialogue about a husband:",
+      "parts": [
+        "Das ist ",
+        " Mann. — Woher kommt ",
+        " Mann? — Aus Frankreich. ",
+        " lebt schon 20 Jahre in der Schweiz."
+      ],
+      "bank": [
+        "mein",
+        "dein",
+        "Er",
+        "Sie"
+      ],
+      "answers": [
+        "mein",
+        "dein",
+        "Er"
+      ],
+      "translationRu": "This is my husband. — Where is your husband from? — From France. He has lived in Switzerland for 20 years.",
+      "explanationRu": "`der Mann` (masc.) → `mein Mann` / `dein Mann`, then replace it with `Er`."
+    },
+    {
+      "id": "l02-p-45",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Deine / sie",
+      "type": "cloze",
+      "promptRu": "Complete the dialogue about a daughter in Paris:",
+      "parts": [
+        "",
+        " Tochter lebt in Paris, oder? — Ja, ",
+        " lernt Französisch."
+      ],
+      "bank": [
+        "Deine",
+        "sie",
+        "Dein",
+        "er"
+      ],
+      "answers": [
+        "Deine",
+        "sie"
+      ],
+      "translationRu": "Your daughter lives in Paris, right? — Yes, she is learning French.",
+      "explanationRu": "`die Tochter` (fem.) → **Deine Tochter**, then replace it with **sie** (she)."
+    },
+    {
+      "id": "l02-p-46",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Conjugation (Dasha and Masha)",
+      "type": "choice",
+      "promptRu": "Choose the correct set of three verb forms:",
+      "contextDe": "Ich ___ ledig und ___ keine Kinder. Mascha ___ verheiratet und ___ eine Tochter.",
+      "options": [
+        "bin / habe / ist / hat",
+        "bin / hat / ist / habe",
+        "bist / hast / ist / hat",
+        "sind / haben / ist / hat"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`ich bin / habe`, and for `Mascha (sie)` — `ist / hat`."
+    },
+    {
+      "id": "l02-p-47",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Wie geht's? (du / Sie)",
+      "type": "cloze",
+      "promptRu": "Tell du and Sie apart in one conversation:",
+      "parts": [
+        "Hallo, Sarah. Wie geht's? — Danke, gut. Und wie geht es ",
+        "? — Guten Tag, Herr Mbuta. Und wie geht es ",
+        "?"
+      ],
+      "bank": [
+        "dir",
+        "Ihnen",
+        "du",
+        "Sie"
+      ],
+      "answers": [
+        "dir",
+        "Ihnen"
+      ],
+      "translationRu": "Hi, Sara. How are you? — Fine, thank you. And you? — Good afternoon, Mr Mbuta. And how are you?",
+      "explanationRu": "With `Wie geht es …?` it is always `dir` (with du) and `Ihnen` (with Sie), not `du / Sie`."
+    },
+    {
+      "id": "l02-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · A question about the address",
+      "type": "builder",
+      "promptRu": "Build a polite question about where Mr Mbuta lives:",
+      "translationRu": "Mr Mbuta, where do you live?",
+      "correctTokens": [
+        "Herr",
+        "Mbuta",
+        "wo",
+        "wohnen",
+        "Sie"
+      ],
+      "distractors": [
+        "woher",
+        "wohnt"
+      ],
+      "explanationRu": "Where? = `wo`, in 2nd position the verb **wohnen** with the polite `Sie`."
+    },
+    {
+      "id": "l02-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · The Swiss preposition for addresses",
+      "type": "choice",
+      "promptRu": "What do people often say in Switzerland when naming the street where they live?",
+      "contextDe": "Ich wohne ___ Kirschgartenstrasse 7 in Basel.",
+      "options": [
+        "an der",
+        "aus der",
+        "bei der",
+        "über der"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Switzerland the preposition **an der** is often used with a street name: *Ich wohne an der Kirschgartenstrasse 7.*"
+    },
+    {
+      "id": "l02-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-02-test",
+      "topic": "Summary · Introduction dialogue",
+      "type": "dialogue",
+      "situationRu": "In class you tell a classmate about your family using du",
+      "speakerName": "Matteo",
+      "speakerLineDe": "Ich habe zwei Geschwister. Hast du auch Geschwister?",
+      "speakerLineRu": "I have a brother and a sister. Do you also have brothers or sisters?",
+      "options": [
+        "Ja, ich habe eine Schwester. Sie ist neunzehn Jahre alt und wohnt in Basel.",
+        "Ja, ich hat eine Schwester. Sie sind neunzehn Jahre alt.",
+        "Ja, ich bin eine Schwester. Er wohnt in Basel.",
+        "Nein, ich wohne keine Schwester."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`ich habe` + `eine Schwester` + `Sie ist neunzehn Jahre alt und wohnt …`"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l02-lehrer",
+      "section": "Foto",
+      "article": "der",
+      "word": "Lehrer",
+      "wordNote": "- / die Lehrerin",
+      "partOfSpeech": "noun",
+      "translationRu": "teacher",
+      "exampleDe": "Tim ist nicht der Deutschlehrer von Lara.",
+      "exampleRu": "Tim is not Lara’s German teacher."
+    },
+    {
+      "id": "l02-lernen",
+      "section": "Foto",
+      "article": null,
+      "word": "lernen",
+      "wordNote": "er lernt",
+      "partOfSpeech": "verb",
+      "translationRu": "to learn, to study",
+      "exampleDe": "Tim lernt auch Deutsch.",
+      "exampleRu": "Tim is also learning German."
+    },
+    {
+      "id": "l02-pause",
+      "section": "Foto",
+      "article": "die",
+      "word": "Pause",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "break, pause",
+      "exampleDe": "Tim und Lara haben Pause.",
+      "exampleRu": "Tim and Lara are having a break."
+    },
+    {
+      "id": "l02-park",
+      "section": "Foto",
+      "article": "der",
+      "word": "Park",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "park",
+      "exampleDe": "Tim und Lara lernen im Park.",
+      "exampleRu": "Tim and Lara are studying in the park."
+    },
+    {
+      "id": "l02-familie",
+      "section": "Foto",
+      "article": "die",
+      "word": "Familie",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "family",
+      "exampleDe": "Das ist meine Familie.",
+      "exampleRu": "This is my family."
+    },
+    {
+      "id": "l02-vater",
+      "section": "Foto",
+      "article": "der",
+      "word": "Vater",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "father, dad",
+      "exampleDe": "Das ist Laras Vater.",
+      "exampleRu": "This is Lara’s father."
+    },
+    {
+      "id": "l02-grosseltern",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Grosseltern",
+      "partOfSpeech": "noun",
+      "translationRu": "grandparents",
+      "exampleDe": "Das sind Laras Grosseltern.",
+      "exampleRu": "These are Lara’s grandparents."
+    },
+    {
+      "id": "l02-mutter",
+      "section": "Foto",
+      "article": "die",
+      "word": "Mutter",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "mother, mum",
+      "exampleDe": "Das ist Laras Mutter.",
+      "exampleRu": "This is Lara’s mother."
+    },
+    {
+      "id": "l02-eltern",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Eltern",
+      "partOfSpeech": "noun",
+      "translationRu": "parents",
+      "exampleDe": "Das sind Tims Eltern.",
+      "exampleRu": "These are Tim’s parents."
+    },
+    {
+      "id": "l02-bruder",
+      "section": "Foto",
+      "article": "der",
+      "word": "Bruder",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "brother",
+      "exampleDe": "Das ist Tims Bruder.",
+      "exampleRu": "This is Tim’s brother."
+    },
+    {
+      "id": "l02-jahr",
+      "section": "Foto",
+      "article": "das",
+      "word": "Jahr",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "year",
+      "exampleDe": "Lara ist zwanzig Jahre alt.",
+      "exampleRu": "Lara is twenty years old."
+    },
+    {
+      "id": "l02-alt",
+      "section": "Foto",
+      "article": null,
+      "word": "alt",
+      "wordNote": "Wie alt?",
+      "partOfSpeech": "adj",
+      "translationRu": "old; aged",
+      "exampleDe": "Lara ist zwanzig Jahre alt.",
+      "exampleRu": "Lara is twenty years old."
+    },
+    {
+      "id": "l02-geschwister",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Geschwister",
+      "partOfSpeech": "noun",
+      "translationRu": "brothers and sisters",
+      "exampleDe": "Ich habe zwei Geschwister.",
+      "exampleRu": "I have two brothers/sisters."
+    },
+    {
+      "id": "l02-leben",
+      "section": "Foto",
+      "article": null,
+      "word": "leben",
+      "wordNote": "er lebt",
+      "partOfSpeech": "verb",
+      "translationRu": "to live",
+      "exampleDe": "Laras Vater lebt in Poznań.",
+      "exampleRu": "Lara’s father lives in Poznań."
+    },
+    {
+      "id": "l02-in",
+      "section": "Foto",
+      "article": null,
+      "word": "in",
+      "partOfSpeech": "prep",
+      "translationRu": "in",
+      "exampleDe": "Wir leben in der Schweiz.",
+      "exampleRu": "We live in Switzerland."
+    },
+    {
+      "id": "l02-wie-gehts",
+      "section": "A",
+      "article": null,
+      "word": "Wie geht's?",
+      "wordNote": "Wie geht es dir / Ihnen?",
+      "partOfSpeech": "phrase",
+      "translationRu": "how are you?",
+      "exampleDe": "Hallo, Tim. Wie geht's? — Danke, gut.",
+      "exampleRu": "Hi, Tim. How are you? — Fine, thank you."
+    },
+    {
+      "id": "l02-es-geht",
+      "section": "A",
+      "article": null,
+      "word": "Es geht",
+      "partOfSpeech": "phrase",
+      "translationRu": "okay, so-so",
+      "exampleDe": "Wie geht es dir? — Es geht.",
+      "exampleRu": "How are you? — Okay."
+    },
+    {
+      "id": "l02-super",
+      "section": "A",
+      "article": null,
+      "word": "super",
+      "partOfSpeech": "adj",
+      "translationRu": "great, excellent",
+      "exampleDe": "Wie geht's? — Super!",
+      "exampleRu": "How are you? — Great!"
+    },
+    {
+      "id": "l02-sehr",
+      "section": "A",
+      "article": null,
+      "word": "sehr",
+      "partOfSpeech": "adv",
+      "translationRu": "very",
+      "exampleDe": "Danke, sehr gut.",
+      "exampleRu": "Thank you, very well."
+    },
+    {
+      "id": "l02-ach",
+      "section": "A",
+      "article": null,
+      "word": "ach",
+      "partOfSpeech": "phrase",
+      "translationRu": "oh, hmm",
+      "exampleDe": "Ach, nicht so gut.",
+      "exampleRu": "Oh, not so good."
+    },
+    {
+      "id": "l02-so",
+      "section": "A",
+      "article": null,
+      "word": "so",
+      "partOfSpeech": "adv",
+      "translationRu": "so, that much",
+      "exampleDe": "Nicht so gut.",
+      "exampleRu": "Not so good."
+    },
+    {
+      "id": "l02-enkel",
+      "section": "B",
+      "article": "der",
+      "word": "Enkel",
+      "wordNote": "- / die Enkelin",
+      "partOfSpeech": "noun",
+      "translationRu": "grandson",
+      "exampleDe": "Das ist mein Enkel.",
+      "exampleRu": "This is my grandson."
+    },
+    {
+      "id": "l02-enkelin",
+      "section": "B",
+      "article": "die",
+      "word": "Enkelin",
+      "wordNote": "-nen",
+      "partOfSpeech": "noun",
+      "translationRu": "granddaughter",
+      "exampleDe": "Lili ist Walters Enkelin.",
+      "exampleRu": "Lili is Walter’s granddaughter."
+    },
+    {
+      "id": "l02-tochter",
+      "section": "B",
+      "article": "die",
+      "word": "Tochter",
+      "wordNote": "¨-",
+      "partOfSpeech": "noun",
+      "translationRu": "daughter",
+      "exampleDe": "Sofia ist Walters Tochter.",
+      "exampleRu": "Sofia is Walter’s daughter."
+    },
+    {
+      "id": "l02-sohn",
+      "section": "B",
+      "article": "der",
+      "word": "Sohn",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "son",
+      "exampleDe": "Tobias ist Walters Sohn.",
+      "exampleRu": "Tobias is Walter’s son."
+    },
+    {
+      "id": "l02-kind",
+      "section": "B",
+      "article": "das",
+      "word": "Kind",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "child",
+      "exampleDe": "Das sind meine Kinder.",
+      "exampleRu": "These are my children."
+    },
+    {
+      "id": "l02-schwester",
+      "section": "B",
+      "article": "die",
+      "word": "Schwester",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "sister",
+      "exampleDe": "Sofia ist Tobias' Schwester.",
+      "exampleRu": "Sofia is Tobias’s sister."
+    },
+    {
+      "id": "l02-grossmutter",
+      "section": "B",
+      "article": "die",
+      "word": "Grossmutter",
+      "wordNote": "¨- / Grosi",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "grandmother",
+      "exampleDe": "Luise ist die Grossmutter von Lili.",
+      "exampleRu": "Luisa is Lili’s grandmother."
+    },
+    {
+      "id": "l02-mann",
+      "section": "B",
+      "article": "der",
+      "word": "Mann",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "husband, man",
+      "exampleDe": "Walter ist der Mann von Luise.",
+      "exampleRu": "Walter is Luisa’s husband."
+    },
+    {
+      "id": "l02-grossvater",
+      "section": "B",
+      "article": "der",
+      "word": "Grossvater",
+      "wordNote": "¨- / Grosspapi",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "grandfather",
+      "exampleDe": "Walter ist der Grossvater von Lili.",
+      "exampleRu": "Walter is Lili’s grandfather."
+    },
+    {
+      "id": "l02-mein",
+      "section": "B",
+      "article": null,
+      "word": "mein",
+      "wordNote": "meine",
+      "partOfSpeech": "pron",
+      "translationRu": "my",
+      "exampleDe": "Das ist mein Bruder und das ist meine Enkelin.",
+      "exampleRu": "This is my brother, and this is my granddaughter."
+    },
+    {
+      "id": "l02-dein",
+      "section": "B",
+      "article": null,
+      "word": "dein",
+      "wordNote": "deine",
+      "partOfSpeech": "pron",
+      "translationRu": "your (informal)",
+      "exampleDe": "Wer ist das? Dein Bruder?",
+      "exampleRu": "Who is this? Your brother?"
+    },
+    {
+      "id": "l02-ihr-formal",
+      "section": "B",
+      "article": null,
+      "word": "Ihr",
+      "wordNote": "Ihre",
+      "partOfSpeech": "pron",
+      "translationRu": "your (formal)",
+      "exampleDe": "Wer ist das? Ihre Tochter?",
+      "exampleRu": "Who is this? Your daughter?"
+    },
+    {
+      "id": "l02-ehemann",
+      "section": "B",
+      "article": "der",
+      "word": "Ehemann",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "spouse, husband",
+      "exampleDe": "Das ist mein Ehemann.",
+      "exampleRu": "This is my husband."
+    },
+    {
+      "id": "l02-ehefrau",
+      "section": "B",
+      "article": "die",
+      "word": "Ehefrau",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "spouse, wife",
+      "exampleDe": "Maria ist deine Ehefrau?",
+      "exampleRu": "Maria is your wife?"
+    },
+    {
+      "id": "l02-falsch",
+      "section": "B",
+      "article": null,
+      "word": "falsch",
+      "partOfSpeech": "adj",
+      "translationRu": "wrong, incorrect",
+      "exampleDe": "Nein, falsch.",
+      "exampleRu": "No, that is wrong."
+    },
+    {
+      "id": "l02-genau",
+      "section": "B",
+      "article": null,
+      "word": "genau",
+      "partOfSpeech": "adv",
+      "translationRu": "exactly, precisely",
+      "exampleDe": "Ja, genau.",
+      "exampleRu": "Yes, exactly."
+    },
+    {
+      "id": "l02-sie-she",
+      "section": "C",
+      "article": null,
+      "word": "sie",
+      "wordNote": "Sg. — she",
+      "partOfSpeech": "pron",
+      "translationRu": "she",
+      "exampleDe": "Das ist Lara. Sie kommt aus Polen.",
+      "exampleRu": "This is Lara. She is from Poland."
+    },
+    {
+      "id": "l02-zusammen",
+      "section": "C",
+      "article": null,
+      "word": "zusammen",
+      "partOfSpeech": "adv",
+      "translationRu": "together",
+      "exampleDe": "Die Eltern von Lara leben nicht zusammen.",
+      "exampleRu": "Lara’s parents do not live together."
+    },
+    {
+      "id": "l02-sie-they",
+      "section": "C",
+      "article": null,
+      "word": "sie",
+      "wordNote": "Pl. — they",
+      "partOfSpeech": "pron",
+      "translationRu": "they",
+      "exampleDe": "Das sind die Eltern von Lara. Sie sind geschieden.",
+      "exampleRu": "These are Lara’s parents. They are divorced."
+    },
+    {
+      "id": "l02-geschieden",
+      "section": "C",
+      "article": null,
+      "word": "geschieden",
+      "partOfSpeech": "adj",
+      "translationRu": "divorced",
+      "exampleDe": "Nein, ich bin geschieden.",
+      "exampleRu": "No, I am divorced."
+    },
+    {
+      "id": "l02-er",
+      "section": "C",
+      "article": null,
+      "word": "er",
+      "partOfSpeech": "pron",
+      "translationRu": "he",
+      "exampleDe": "Das ist Tim. Er kommt aus Kanada.",
+      "exampleRu": "This is Tim. He is from Canada."
+    },
+    {
+      "id": "l02-wohnen",
+      "section": "C",
+      "article": null,
+      "word": "wohnen",
+      "wordNote": "er wohnt",
+      "partOfSpeech": "verb",
+      "translationRu": "to live, to reside",
+      "exampleDe": "Tim und Lara wohnen jetzt in Zürich.",
+      "exampleRu": "Tim and Lara now live in Zurich."
+    },
+    {
+      "id": "l02-jetzt",
+      "section": "C",
+      "article": null,
+      "word": "jetzt",
+      "partOfSpeech": "adv",
+      "translationRu": "now, at the moment",
+      "exampleDe": "Jetzt wohne ich in Basel.",
+      "exampleRu": "Now I live in Basel."
+    },
+    {
+      "id": "l02-ihr-plural",
+      "section": "C",
+      "article": null,
+      "word": "ihr",
+      "wordNote": "ihr seid / habt",
+      "partOfSpeech": "pron",
+      "translationRu": "you (a group of friends, children)",
+      "exampleDe": "Wer seid ihr? Woher kommt ihr?",
+      "exampleRu": "Who are you? Where are you from?"
+    },
+    {
+      "id": "l02-wir",
+      "section": "C",
+      "article": null,
+      "word": "wir",
+      "partOfSpeech": "pron",
+      "translationRu": "we",
+      "exampleDe": "Wir kommen aus Bosnien.",
+      "exampleRu": "We are from Bosnia."
+    },
+    {
+      "id": "l02-zahl",
+      "section": "D",
+      "article": "die",
+      "word": "Zahl",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "number, digit",
+      "exampleDe": "Wir lernen die Zahlen von null bis zwanzig.",
+      "exampleRu": "We are learning the numbers from zero to twenty."
+    },
+    {
+      "id": "l02-elf",
+      "section": "D",
+      "article": null,
+      "word": "elf",
+      "partOfSpeech": "phrase",
+      "translationRu": "eleven (11)",
+      "exampleDe": "Linda ist elf Jahre alt.",
+      "exampleRu": "Linda is eleven years old."
+    },
+    {
+      "id": "l02-zwoelf",
+      "section": "D",
+      "article": null,
+      "word": "zwölf",
+      "partOfSpeech": "phrase",
+      "translationRu": "twelve (12)",
+      "exampleDe": "Die Nummer beginnt mit zwölf.",
+      "exampleRu": "The number starts with twelve."
+    },
+    {
+      "id": "l02-sechzehn",
+      "section": "D",
+      "article": null,
+      "word": "sechzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "sixteen (16)",
+      "exampleDe": "Esila ist sechzehn Jahre alt.",
+      "exampleRu": "Esile is sixteen years old."
+    },
+    {
+      "id": "l02-siebzehn",
+      "section": "D",
+      "article": null,
+      "word": "siebzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "seventeen (17)",
+      "exampleDe": "Matteo ist siebzehn Jahre alt.",
+      "exampleRu": "Matteo is seventeen years old."
+    },
+    {
+      "id": "l02-zwanzig",
+      "section": "D",
+      "article": null,
+      "word": "zwanzig",
+      "partOfSpeech": "phrase",
+      "translationRu": "twenty (20)",
+      "exampleDe": "Meine Schwester Lena ist zwanzig.",
+      "exampleRu": "My sister Lena is twenty."
+    },
+    {
+      "id": "l02-wo",
+      "section": "D",
+      "article": null,
+      "word": "wo",
+      "partOfSpeech": "adv",
+      "translationRu": "where",
+      "exampleDe": "Wo sind Sie geboren?",
+      "exampleRu": "Where were you born?"
+    },
+    {
+      "id": "l02-geboren",
+      "section": "D",
+      "article": null,
+      "word": "geboren",
+      "wordNote": "sein + geboren",
+      "partOfSpeech": "adj",
+      "translationRu": "born",
+      "exampleDe": "Ich bin in Madrid geboren.",
+      "exampleRu": "I was born in Madrid."
+    },
+    {
+      "id": "l02-nummer",
+      "section": "D",
+      "article": "die",
+      "word": "Nummer",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "number",
+      "exampleDe": "Wie ist Ihre Telefonnummer?",
+      "exampleRu": "What is your phone number?"
+    },
+    {
+      "id": "l02-telefonnummer",
+      "section": "D",
+      "article": "die",
+      "word": "Telefonnummer",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "phone number",
+      "exampleDe": "Meine Telefonnummer ist 061 211 01 89.",
+      "exampleRu": "My phone number is 061 211 01 89."
+    },
+    {
+      "id": "l02-verheiratet",
+      "section": "D",
+      "article": null,
+      "word": "verheiratet",
+      "partOfSpeech": "adj",
+      "translationRu": "married",
+      "exampleDe": "Sind Sie verheiratet?",
+      "exampleRu": "Are you married?"
+    },
+    {
+      "id": "l02-haben",
+      "section": "D",
+      "article": null,
+      "word": "haben",
+      "wordNote": "du hast, er hat, ihr habt",
+      "partOfSpeech": "verb",
+      "translationRu": "to have",
+      "exampleDe": "Haben Sie Kinder? — Ja, zwei.",
+      "exampleRu": "Do you have children? — Yes, two."
+    },
+    {
+      "id": "l02-heimatland",
+      "section": "D",
+      "article": "das",
+      "word": "Heimatland",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "native country, homeland",
+      "exampleDe": "Heimatland: Spanien.",
+      "exampleRu": "Native country: Spain."
+    },
+    {
+      "id": "l02-geburtsort",
+      "section": "D",
+      "article": "der",
+      "word": "Geburtsort",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "place of birth",
+      "exampleDe": "Geburtsort: Madrid.",
+      "exampleRu": "Place of birth: Madrid."
+    },
+    {
+      "id": "l02-wohnort",
+      "section": "D",
+      "article": "der",
+      "word": "Wohnort",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "place of residence",
+      "exampleDe": "Wohnort: 4051 Basel.",
+      "exampleRu": "Place of residence: 4051 Basel."
+    },
+    {
+      "id": "l02-familienstand",
+      "section": "D",
+      "article": "der",
+      "word": "Familienstand",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "marital status",
+      "exampleDe": "Familienstand: geschieden.",
+      "exampleRu": "Marital status: divorced."
+    },
+    {
+      "id": "l02-ledig",
+      "section": "D",
+      "article": null,
+      "word": "ledig",
+      "partOfSpeech": "adj",
+      "translationRu": "single",
+      "exampleDe": "Ich bin ledig.",
+      "exampleRu": "I am single."
+    },
+    {
+      "id": "l02-verwitwet",
+      "section": "D",
+      "article": null,
+      "word": "verwitwet",
+      "partOfSpeech": "adj",
+      "translationRu": "widower, widow",
+      "exampleDe": "Mein Grossvater ist verwitwet.",
+      "exampleRu": "My grandfather is a widower."
+    },
+    {
+      "id": "l02-alter",
+      "section": "D",
+      "article": "das",
+      "word": "Alter",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "age",
+      "exampleDe": "Kinder: 2, Alter: 8 und 5.",
+      "exampleRu": "Children: 2, age: 8 and 5."
+    },
+    {
+      "id": "l02-hauptstadt",
+      "section": "E",
+      "article": "die",
+      "word": "Hauptstadt",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "capital",
+      "exampleDe": "Bern ist die Hauptstadt der Schweiz.",
+      "exampleRu": "Bern is the capital of Switzerland."
+    },
+    {
+      "id": "l02-fluss",
+      "section": "E",
+      "article": "der",
+      "word": "Fluss",
+      "wordNote": "¨-e",
+      "partOfSpeech": "noun",
+      "translationRu": "river",
+      "exampleDe": "Wie heisst der Fluss im Norden? — Der Rhein.",
+      "exampleRu": "What is the river in the north called? — The Rhine."
+    },
+    {
+      "id": "l02-norden",
+      "section": "E",
+      "article": "der",
+      "word": "Norden",
+      "wordNote": "Sg., im Norden, Nord-",
+      "partOfSpeech": "noun",
+      "translationRu": "north",
+      "exampleDe": "Basel ist im Norden.",
+      "exampleRu": "Basel is in the north."
+    },
+    {
+      "id": "l02-berg",
+      "section": "E",
+      "article": "der",
+      "word": "Berg",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "mountain",
+      "exampleDe": "Wie heisst der Berg im Süden? — Matterhorn.",
+      "exampleRu": "What is the mountain in the south called? — The Matterhorn."
+    },
+    {
+      "id": "l02-sueden",
+      "section": "E",
+      "article": "der",
+      "word": "Süden",
+      "wordNote": "Sg., im Süden, Süd-",
+      "partOfSpeech": "noun",
+      "translationRu": "south",
+      "exampleDe": "Lugano ist im Süden.",
+      "exampleRu": "Lugano is in the south."
+    },
+    {
+      "id": "l02-see",
+      "section": "E",
+      "article": "der",
+      "word": "See",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "lake",
+      "exampleDe": "Wie heisst der See im Westen?",
+      "exampleRu": "What is the lake in the west called?"
+    },
+    {
+      "id": "l02-westen",
+      "section": "E",
+      "article": "der",
+      "word": "Westen",
+      "wordNote": "Sg., im Westen",
+      "partOfSpeech": "noun",
+      "translationRu": "west",
+      "exampleDe": "Genf ist im Westen.",
+      "exampleRu": "Geneva is in the west."
+    },
+    {
+      "id": "l02-osten",
+      "section": "E",
+      "article": "der",
+      "word": "Osten",
+      "wordNote": "Sg., im Osten",
+      "partOfSpeech": "noun",
+      "translationRu": "east",
+      "exampleDe": "Graubünden liegt im Osten der Schweiz.",
+      "exampleRu": "Graubünden is in the east of Switzerland."
+    },
+    {
+      "id": "l02-liegen",
+      "section": "E",
+      "article": null,
+      "word": "liegen",
+      "wordNote": "liegt",
+      "partOfSpeech": "verb",
+      "translationRu": "to be located, to lie",
+      "exampleDe": "Basel liegt in der Schweiz.",
+      "exampleRu": "Basel is in Switzerland."
+    },
+    {
+      "id": "l02-raetoromanisch",
+      "section": "E",
+      "article": null,
+      "word": "Rätoromanisch",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Romansh",
+      "exampleDe": "In Graubünden spricht man auch Rätoromanisch.",
+      "exampleRu": "In Graubünden people also speak Romansh."
+    },
+    {
+      "id": "l02-schweizer",
+      "section": "E",
+      "article": "der",
+      "word": "Schweizer",
+      "wordNote": "- / die Schweizerin",
+      "partOfSpeech": "noun",
+      "translationRu": "Swiss man",
+      "exampleDe": "Mein Freund Peter ist Schweizer.",
+      "exampleRu": "My friend Peter is Swiss."
+    },
+    {
+      "id": "l02-lange",
+      "section": "E",
+      "article": null,
+      "word": "lange",
+      "partOfSpeech": "adv",
+      "translationRu": "for a long time",
+      "exampleDe": "Wir wohnen schon lange zusammen.",
+      "exampleRu": "We have lived together for a long time."
+    },
+    {
+      "id": "l02-deutsche",
+      "section": "E",
+      "article": "der",
+      "word": "Deutsche",
+      "wordNote": "-n / die Deutsche",
+      "partOfSpeech": "noun",
+      "translationRu": "German man, German woman",
+      "exampleDe": "Mein Vater ist Kroate, meine Mutter ist Deutsche.",
+      "exampleRu": "My father is Croatian, my mother is German."
+    },
+    {
+      "id": "l02-gemeindebibliothek",
+      "section": "E",
+      "article": "die",
+      "word": "Gemeindebibliothek",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "municipal library",
+      "exampleDe": "Luisa meldet ihre Tochter in der Gemeindebibliothek an.",
+      "exampleRu": "Luisa is registering her daughter at the municipal library."
+    },
+    {
+      "id": "l02-geburtsdatum",
+      "section": "E",
+      "article": "das",
+      "word": "Geburtsdatum",
+      "wordNote": "Geburtsdaten",
+      "partOfSpeech": "noun",
+      "translationRu": "date of birth",
+      "exampleDe": "Geburtsdatum: 18.07.2007.",
+      "exampleRu": "Date of birth: 18.07.2007."
+    },
+    {
+      "id": "l02-unterschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Unterschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "signature",
+      "exampleDe": "Bitte vergessen Sie die Unterschrift nicht.",
+      "exampleRu": "Please do not forget the signature."
+    },
+    {
+      "id": "l02-null",
+      "section": "D",
+      "article": null,
+      "word": "null",
+      "partOfSpeech": "phrase",
+      "translationRu": "zero (0)",
+      "exampleDe": "Die Nummer beginnt mit null.",
+      "exampleRu": "The number starts with zero."
+    },
+    {
+      "id": "l02-eins",
+      "section": "D",
+      "article": null,
+      "word": "eins",
+      "partOfSpeech": "phrase",
+      "translationRu": "one (1)",
+      "exampleDe": "Eins, zwei, drei.",
+      "exampleRu": "One, two, three."
+    },
+    {
+      "id": "l02-zwei",
+      "section": "D",
+      "article": null,
+      "word": "zwei",
+      "partOfSpeech": "phrase",
+      "translationRu": "two (2)",
+      "exampleDe": "Ich habe zwei Kinder.",
+      "exampleRu": "I have two children."
+    },
+    {
+      "id": "l02-drei",
+      "section": "D",
+      "article": null,
+      "word": "drei",
+      "partOfSpeech": "phrase",
+      "translationRu": "three (3)",
+      "exampleDe": "Wir haben drei Kinder.",
+      "exampleRu": "We have three children."
+    },
+    {
+      "id": "l02-vier",
+      "section": "D",
+      "article": null,
+      "word": "vier",
+      "partOfSpeech": "phrase",
+      "translationRu": "four (4)",
+      "exampleDe": "In der Schweiz spricht man vier Sprachen.",
+      "exampleRu": "In Switzerland people speak four languages."
+    },
+    {
+      "id": "l02-fuenf",
+      "section": "D",
+      "article": null,
+      "word": "fünf",
+      "partOfSpeech": "phrase",
+      "translationRu": "five (5)",
+      "exampleDe": "Mein Sohn ist fünf Jahre alt.",
+      "exampleRu": "My son is five years old."
+    },
+    {
+      "id": "l02-sechs",
+      "section": "D",
+      "article": null,
+      "word": "sechs",
+      "partOfSpeech": "phrase",
+      "translationRu": "six (6)",
+      "exampleDe": "Null, sechs, eins.",
+      "exampleRu": "Zero, six, one."
+    },
+    {
+      "id": "l02-sieben",
+      "section": "D",
+      "article": null,
+      "word": "sieben",
+      "partOfSpeech": "phrase",
+      "translationRu": "seven (7)",
+      "exampleDe": "Ich wohne an der Kirschgartenstrasse sieben.",
+      "exampleRu": "I live at Kirschgartenstrasse 7."
+    },
+    {
+      "id": "l02-acht",
+      "section": "D",
+      "article": null,
+      "word": "acht",
+      "partOfSpeech": "phrase",
+      "translationRu": "eight (8)",
+      "exampleDe": "Meine Tochter ist acht Jahre alt.",
+      "exampleRu": "My daughter is eight years old."
+    },
+    {
+      "id": "l02-neun",
+      "section": "D",
+      "article": null,
+      "word": "neun",
+      "partOfSpeech": "phrase",
+      "translationRu": "nine (9)",
+      "exampleDe": "Leo ist neun Jahre alt.",
+      "exampleRu": "Leo is nine years old."
+    },
+    {
+      "id": "l02-zehn",
+      "section": "D",
+      "article": null,
+      "word": "zehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "ten (10)",
+      "exampleDe": "Zehn, elf, zwölf.",
+      "exampleRu": "Ten, eleven, twelve."
+    },
+    {
+      "id": "l02-dreizehn",
+      "section": "D",
+      "article": null,
+      "word": "dreizehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "thirteen (13)",
+      "exampleDe": "Mein Bruder Luca ist dreizehn.",
+      "exampleRu": "My brother Luke is thirteen."
+    },
+    {
+      "id": "l02-vierzehn",
+      "section": "D",
+      "article": null,
+      "word": "vierzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "fourteen (14)",
+      "exampleDe": "Vierzehn, fünfzehn, sechzehn.",
+      "exampleRu": "Fourteen, fifteen, sixteen."
+    },
+    {
+      "id": "l02-fuenfzehn",
+      "section": "D",
+      "article": null,
+      "word": "fünfzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "fifteen (15)",
+      "exampleDe": "Fünfzehn, elf, null, acht.",
+      "exampleRu": "Fifteen, eleven, zero, eight."
+    },
+    {
+      "id": "l02-achtzehn",
+      "section": "D",
+      "article": null,
+      "word": "achtzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "eighteen (18)",
+      "exampleDe": "Für Jugendliche unter achtzehn Jahren.",
+      "exampleRu": "For teenagers up to eighteen years old."
+    },
+    {
+      "id": "l02-neunzehn",
+      "section": "D",
+      "article": null,
+      "word": "neunzehn",
+      "partOfSpeech": "phrase",
+      "translationRu": "nineteen (19)",
+      "exampleDe": "Ich bin neunzehn Jahre alt.",
+      "exampleRu": "I am nineteen years old."
+    },
+    {
+      "id": "l02-freund",
+      "section": "E",
+      "article": "der",
+      "word": "Freund",
+      "wordNote": "-e / die Freundin",
+      "partOfSpeech": "noun",
+      "translationRu": "friend, boyfriend",
+      "exampleDe": "Mein Freund heisst Peter. Er ist Schweizer.",
+      "exampleRu": "My friend is called Peter. He is Swiss."
+    },
+    {
+      "id": "l02-buch",
+      "section": "E",
+      "article": "das",
+      "word": "Buch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "book",
+      "exampleDe": "In der Gemeindebibliothek leihe ich Bücher aus.",
+      "exampleRu": "At the municipal library I borrow books."
+    },
+    {
+      "id": "l02-zeitschrift",
+      "section": "E",
+      "article": "die",
+      "word": "Zeitschrift",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "magazine",
+      "exampleDe": "Ich leihe Bücher und Zeitschriften aus.",
+      "exampleRu": "I borrow books and magazines."
+    },
+    {
+      "id": "l02-hoerbuch",
+      "section": "E",
+      "article": "das",
+      "word": "Hörbuch",
+      "wordNote": "¨-er",
+      "partOfSpeech": "noun",
+      "translationRu": "audiobook",
+      "exampleDe": "Meine Tochter hört gern Hörbücher.",
+      "exampleRu": "My daughter likes listening to audiobooks."
+    },
+    {
+      "id": "l02-spiel",
+      "section": "E",
+      "article": "das",
+      "word": "Spiel",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "game",
+      "exampleDe": "In der Bibliothek gibt es auch Spiele.",
+      "exampleRu": "The library also has games."
+    },
+    {
+      "id": "l02-ausleihen",
+      "section": "E",
+      "article": null,
+      "word": "ausleihen",
+      "wordNote": "leiht aus",
+      "partOfSpeech": "verb",
+      "translationRu": "to borrow (at a library)",
+      "exampleDe": "Wir leihen Bücher in der Gemeindebibliothek aus.",
+      "exampleRu": "We borrow books at the municipal library."
+    },
+    {
+      "id": "l02-weiblich",
+      "section": "E",
+      "article": null,
+      "word": "weiblich",
+      "partOfSpeech": "adj",
+      "translationRu": "female (sex on a form)",
+      "exampleDe": "Marta ist weiblich.",
+      "exampleRu": "Martha is female."
+    },
+    {
+      "id": "l02-maennlich",
+      "section": "E",
+      "article": null,
+      "word": "männlich",
+      "partOfSpeech": "adj",
+      "translationRu": "male (sex on a form)",
+      "exampleDe": "Kreuzen Sie an: weiblich oder männlich.",
+      "exampleRu": "Tick: female or male."
+    },
+    {
+      "id": "l02-nationalitaet",
+      "section": "E",
+      "article": "die",
+      "word": "Nationalität",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "citizenship, nationality",
+      "exampleDe": "Nationalität: Spanisch.",
+      "exampleRu": "Nationality: Spain."
+    }
+  ]
+}
