@@ -1424,7 +1424,7 @@ const EN: UiStrings = {
   wordsLevelTitle: (level) => `Words · ${level}`,
   allCourseWordsTitle: 'All course words',
   ankiDueSummary: (due, learned, total) =>
-    `Due today: ${due} words · in memory ${learned} of ${total}`,
+    `Due today: ${due} ${due === 1 ? 'word' : 'words'} · in memory ${learned} of ${total}`,
   ankiDoneSummary: (unseen) => `All reviewed for today · ${unseen} new left`,
   perDay: (limit) => `${limit}/day`,
   reviewWordsCount: (count) => `Review words (${count})`,
@@ -1479,9 +1479,9 @@ const EN: UiStrings = {
   ankiRoundDoneBadge: 'Review · round complete',
   ankiAllDoneTitle: 'All reviewed for today!',
   ankiInMemory: (learned, total) => `In memory: ${learned} of ${total}.`,
-  ankiMoreUnseen: (unseen) => ` ${unseen} new words in reserve.`,
+  ankiMoreUnseen: (unseen) => ` ${unseen} new ${unseen === 1 ? 'word' : 'words'} in reserve.`,
   ankiNextDue: (interval) => ` Next review in ${interval}.`,
-  learnMoreNew: (count) => `Learn +${count} new words`,
+  learnMoreNew: (count) => `Learn +${count} new ${count === 1 ? 'word' : 'words'}`,
   lessonWordsDoneBadge: (id) => `Lesson ${id} · words complete`,
   lessonWordsDoneTitle: 'Lesson flashcards complete!',
   lessonWordsDoneSub: (id, known, total) =>

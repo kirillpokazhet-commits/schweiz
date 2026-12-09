@@ -850,7 +850,7 @@
     {
       "id": "step-1",
       "order": 1,
-      "badge": "Lesson 1",
+      "badge": "Step 1",
       "title": "Greetings, introductions and reading rules",
       "subtitle": "Grüezi, du and Sie, how to introduce yourself and read words from day one",
       "minutes": 7,
@@ -888,7 +888,7 @@
     {
       "id": "step-2",
       "order": 2,
-      "badge": "Lesson 2",
+      "badge": "Step 2",
       "title": "Verbs, word order and questions",
       "subtitle": "Conjugation, verb in second position, W-questions and short yes/no questions",
       "minutes": 7,
@@ -926,7 +926,7 @@
     {
       "id": "step-3",
       "order": 3,
-      "badge": "Lesson 3",
+      "badge": "Step 3",
       "title": "Countries (aus), languages and natural reactions",
       "subtitle": "aus der Schweiz, countries with an article, languages and short reactions",
       "minutes": 7,
@@ -964,7 +964,7 @@
     {
       "id": "step-4",
       "order": 4,
-      "badge": "Lesson 4",
+      "badge": "Step 4",
       "title": "Alphabet, phone call and capital letters",
       "subtitle": "The full alphabet, spelling aloud, calling a company and spelling rules",
       "minutes": 7,
@@ -1002,7 +1002,7 @@
     {
       "id": "step-5",
       "order": 5,
-      "badge": "Lesson 5",
+      "badge": "Step 5",
       "title": "Business card, address, e-mail and form",
       "subtitle": "Address fields, envelope, country codes CH / FL / D / A and talking about yourself",
       "minutes": 6,
@@ -1069,7 +1069,7 @@
     {
       "id": "l01-s1-01",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Greetings in Switzerland",
+      "topic": "Step 1 · Greetings in Switzerland",
       "type": "choice",
       "promptRu": "Which polite Swiss greeting suits any time of day?",
       "options": [
@@ -1084,7 +1084,7 @@
     {
       "id": "l01-s1-02",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Greeting and goodbye",
+      "topic": "Step 1 · Greeting and goodbye",
       "type": "match",
       "promptRu": "Match the German phrase with the right situation:",
       "pairs": [
@@ -1110,7 +1110,7 @@
     {
       "id": "l01-s1-03",
       "stepId": "step-1",
-      "topic": "Lesson 1 · How to introduce yourself",
+      "topic": "Step 1 · How to introduce yourself",
       "type": "choice",
       "promptRu": "Sofia Baumann introduces herself. Which version is correct?",
       "options": [
@@ -1125,7 +1125,7 @@
     {
       "id": "l01-s1-04",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Introduction dialogue",
+      "topic": "Step 1 · Introduction dialogue",
       "type": "dialogue",
       "situationRu": "You meet a new colleague in the office and use Sie",
       "speakerName": "Richard Yulu",
@@ -1143,7 +1143,7 @@
     {
       "id": "l01-s2-01",
       "stepId": "step-2",
-      "topic": "Lesson 2 · The verb sprechen",
+      "topic": "Step 2 · The verb sprechen",
       "type": "choice",
       "promptRu": "Choose the correct form of the verb sprechen for “du”:",
       "contextDe": "Du ___ gut Deutsch!",
@@ -1159,7 +1159,7 @@
     {
       "id": "l01-s2-02",
       "stepId": "step-2",
-      "topic": "Lesson 2 · Verb conjugation",
+      "topic": "Step 2 · Verb conjugation",
       "type": "cloze",
       "promptRu": "Fill in the correct verb forms for “ich” and “du”:",
       "parts": [
@@ -1183,7 +1183,7 @@
     {
       "id": "l01-s2-03",
       "stepId": "step-2",
-      "topic": "Lesson 2 · W-question",
+      "topic": "Step 2 · W-question",
       "type": "builder",
       "promptRu": "Build a polite question with Sie:",
       "translationRu": "Where are you from, Ms Novak?",
@@ -1203,7 +1203,7 @@
     {
       "id": "l01-s2-04",
       "stepId": "step-2",
-      "topic": "Lesson 2 · Question words",
+      "topic": "Step 2 · Question words",
       "type": "match",
       "promptRu": "Match the question with the right answer:",
       "pairs": [
@@ -1229,7 +1229,7 @@
     {
       "id": "l01-s3-01",
       "stepId": "step-3",
-      "topic": "Lesson 3 · Country with an article",
+      "topic": "Step 3 · Country with an article",
       "type": "choice",
       "promptRu": "How do you correctly say “I am from Switzerland”?",
       "contextDe": "Ich komme ___ Schweiz.",
@@ -1245,7 +1245,7 @@
     {
       "id": "l01-s3-02",
       "stepId": "step-3",
-      "topic": "Lesson 3 · aus with countries",
+      "topic": "Step 3 · aus with countries",
       "type": "cloze",
       "promptRu": "Choose the correct option after “aus” for Ukraine and Iran:",
       "parts": [
@@ -1269,7 +1269,7 @@
     {
       "id": "l01-s3-03",
       "stepId": "step-3",
-      "topic": "Lesson 3 · Dialogue about languages",
+      "topic": "Step 3 · Dialogue about languages",
       "type": "dialogue",
       "situationRu": "A new acquaintance praises your German, using du",
       "speakerName": "Umut",
@@ -1287,7 +1287,7 @@
     {
       "id": "l01-s3-04",
       "stepId": "step-3",
-      "topic": "Lesson 3 · A phrase about languages",
+      "topic": "Step 3 · A phrase about languages",
       "type": "builder",
       "promptRu": "Build a phrase about the languages you speak:",
       "translationRu": "I speak Polish and a little German.",
@@ -1320,7 +1320,7 @@
     {
       "id": "l01-s4-01",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Diphthongs",
+      "topic": "Step 4 · Diphthongs",
       "type": "match",
       "promptRu": "Match the letter combination with its sound and an example:",
       "pairs": [
@@ -1346,7 +1346,7 @@
     {
       "id": "l01-s4-02",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Spelling aloud",
+      "topic": "Step 4 · Spelling aloud",
       "type": "choice",
       "promptRu": "You did not catch the other person’s surname. How do you politely ask them to spell it?",
       "options": [
@@ -1361,7 +1361,7 @@
     {
       "id": "l01-s4-03",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Entschuldigung vs Tut mir leid",
+      "topic": "Step 4 · Entschuldigung vs Tut mir leid",
       "type": "cloze",
       "promptRu": "Insert “Entschuldigung” (asking for repetition) and “Tut mir leid” (regret):",
       "parts": [
@@ -1385,7 +1385,7 @@
     {
       "id": "l01-s4-04",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Phone call",
+      "topic": "Step 4 · Phone call",
       "type": "dialogue",
       "situationRu": "You are calling the company “Microlab” and looking for Ms Bär",
       "speakerName": "Judith Kuster",
@@ -1403,7 +1403,7 @@
     {
       "id": "l01-s5-01",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Country codes",
+      "topic": "Step 5 · Country codes",
       "type": "match",
       "promptRu": "Match the international country code with the name:",
       "pairs": [
@@ -1429,7 +1429,7 @@
     {
       "id": "l01-s5-02",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Business card fields",
+      "topic": "Step 5 · Business card fields",
       "type": "choice",
       "promptRu": "A business card says “4057 Basel”. What is “4057”?",
       "options": [
@@ -1444,7 +1444,7 @@
     {
       "id": "l01-s5-03",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Course form",
+      "topic": "Step 5 · Course form",
       "type": "cloze",
       "promptRu": "Match the form words with Lucia Alvarez’s data:",
       "parts": [
@@ -1468,7 +1468,7 @@
     {
       "id": "l01-s5-04",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Talking about yourself",
+      "topic": "Step 5 · Talking about yourself",
       "type": "builder",
       "promptRu": "Build a phrase about where you live now:",
       "translationRu": "Now I am in Switzerland, in Basel.",

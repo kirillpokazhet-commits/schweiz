@@ -1,0 +1,3771 @@
+{
+  "id": 14,
+  "insights": [
+    {
+      "id": "ins-14-1a",
+      "variant": "rule",
+      "badge": "Dates and numbers",
+      "title": "How ordinal numbers (Ordinalzahlen) are formed",
+      "body": "Dates in German use ordinal numbers (*Ordinalzahlen* — answering 'which in order?': *first, third, twentieth*). In writing, a dot always follows the digit (`1.`, `15.`, `31.`), and in speech an ending is added to the number.\n\n## Two endings and four irregular stems\n• **Numbers 1 to 19 — ending -te**\n  `der zweite` (second) · `der vierte` (fourth) · `der fünfzehnte` (fifteenth) · `der neunzehnte` (nineteenth)\n• **Numbers from 20 upwards — ending -ste**\n  `der zwanzigste` (twentieth) · `der einundzwanzigste` (twenty-first) · `der dreissigste` (thirtieth)\n• **Four irregular stems**\n  `1.` → `der erste` (first, stem `erst-`) · `3.` → `der dritte` (third, stem `dritt-`) · `7.` → `der siebte` (seventh, without `-en`) · `8.` → `der achte` (eighth, single `t`, not doubled)",
+      "table": {
+        "caption": "Ordinal numbers in dates (Nominativ)",
+        "headers": [
+          "Digit",
+          "Rule",
+          "Form with der"
+        ],
+        "rows": [
+          [
+            "1.",
+            "irregular stem",
+            "**der erste**"
+          ],
+          [
+            "2.",
+            "1–19 → -te",
+            "**der zweite**"
+          ],
+          [
+            "3.",
+            "irregular stem",
+            "**der dritte**"
+          ],
+          [
+            "7.",
+            "without -en",
+            "**der siebte**"
+          ],
+          [
+            "8.",
+            "single letter t",
+            "**der achte**"
+          ],
+          [
+            "15.",
+            "1–19 → -te",
+            "**der fünfzehnte**"
+          ],
+          [
+            "20.",
+            "from 20 → -ste",
+            "**der zwanzigste**"
+          ],
+          [
+            "31.",
+            "from 20 → -ste",
+            "**der einunddreissigste**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "How to read compound numbers (21., 23., 31.)",
+        "text": "In longer numbers only the very end changes—`-ste` is added there: `21.` → *der einundzwanzigste*, `23.` → *der dreiundzwanzigste*, `31.` → *der einunddreissigste*. The first part of the number (`ein-`, `drei-`) stays unchanged."
+      },
+      "examples": [
+        {
+          "de": "Welches Datum ist heute? — Der elfte März.",
+          "ru": "What is the date today? — The eleventh of March."
+        },
+        {
+          "de": "Der einunddreissigste Juli ist der letzte Tag im Monat.",
+          "ru": "The thirty-first of July is the last day of the month."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-1b",
+      "variant": "rule",
+      "badge": "Dates · When?",
+      "title": "Today (der) and 'when?' (am, vom … bis am)",
+      "body": "The dot after a digit in a date is read differently depending on the case. Answering 'what is today's date?' uses *Nominativ* (no `-n`), whereas answering *Wann?* ('when?') uses *Dativ* (with `-n`).\n\n## Why -n appears after am and vom\n• **Without a preposition — Nominativ (-te / -ste)**\n  *Welches Datum ist heute?* — *Der elfte März.* (The eleventh of March.) · *Der zwanzigste April.* (The twentieth of April.)\n• **After am (= an dem) — Dativ (-ten / -sten)**\n  *Wann fängt Tim an?* — *Am fünfzehnten Januar.* (On the fifteenth of January.) After `dem`, the ordinal always takes `-n`.\n• **A period with vom (= von dem) … bis am — also Dativ**\n  *Vom ersten bis am siebten Mai hat Bruno Ferien.* (From the first to the seventh of May Bruno is on holiday.)",
+      "table": {
+        "caption": "Comparison: what date is it? vs. when?",
+        "headers": [
+          "Date",
+          "Today (der)",
+          "When? (am / vom)"
+        ],
+        "rows": [
+          [
+            "1. Januar",
+            "**der erste**",
+            "**am ersten**"
+          ],
+          [
+            "3. Oktober",
+            "**der dritte**",
+            "**am dritten**"
+          ],
+          [
+            "7. Mai",
+            "**der siebte**",
+            "**am siebten**"
+          ],
+          [
+            "8. Mai",
+            "**der achte**",
+            "**am achten**"
+          ],
+          [
+            "15. Januar",
+            "**der fünfzehnte**",
+            "**am fünfzehnten**"
+          ],
+          [
+            "20. April",
+            "**der zwanzigste**",
+            "**am zwanzigsten**"
+          ],
+          [
+            "30. November",
+            "**der dreissigste**",
+            "**am dreissigsten**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Word order when the date is at the start",
+        "text": "The whole date takes 1st position, so the conjugated verb immediately comes in 2nd position and a separable prefix goes to the end: *Am fünfzehnten Januar **fängt** Tim mit der Arbeit **an**.*"
+      },
+      "swissNote": {
+        "title": "bis am + date in Switzerland",
+        "text": "In Switzerland, the end date of a period is usually stated with `am`: *Vom 1. bis am 7. Mai*, *Die Fasnacht dauert bis am 28. Februar*, *Ja, noch bis am 3. Oktober*."
+      },
+      "examples": [
+        {
+          "de": "Am fünfzehnten Januar fängt Tim mit der Arbeit an.",
+          "ru": "On 15 January Tim starts work."
+        },
+        {
+          "de": "Am dreissigsten November reist Lara nach Hause.",
+          "ru": "On 30 November Lara is travelling home."
+        },
+        {
+          "de": "Vom ersten bis am siebten Mai hat Bruno Ferien.",
+          "ru": "From 1 to 7 May Bruno is on holiday."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-1c",
+      "variant": "rule",
+      "badge": "Months and birthdays",
+      "title": "Months, seasons, and birthdays",
+      "body": "All twelve months and four seasons are masculine (`der Januar`, `der Frühling`). When naming only a month or season, use `im` (*in dem*); with a specific date, use `am` (*an dem*).\n\n## Asking and answering about a birthday\n• **Question about the date**\n  *Wann hast du Geburtstag?* — When is your birthday?\n• **Answer with Geburtstag haben**\n  *Ich habe am 4. Januar Geburtstag.* (My birthday is on 4 January.) · *Ich habe im August Geburtstag.* (My birthday is in August.)\n• **Answer with geboren sein (to be born)**\n  *Ich bin am 19. Januar geboren.* (I was born on 19 January.) · *Ich bin im September geboren.* (I was born in September.)",
+      "cards": [
+        {
+          "title": "Months by season",
+          "badge": "der + im",
+          "lines": [
+            "**Frühling (spring):** März, April, Mai\n*im März, im April, im Mai* — in March, April, May",
+            "**Sommer (summer):** Juni, Juli, August\n*im Juni, im Juli, im August* — in June, July, August",
+            "**Herbst (autumn):** September, Oktober, November\n*im September, im Oktober, im November* — in September, October, November",
+            "**Winter (winter):** Dezember, Januar, Februar\n*im Dezember, im Januar, im Februar* — in December, January, February"
+          ]
+        },
+        {
+          "title": "Birthday wishes",
+          "badge": "Glückwünsche",
+          "lines": [
+            "**Alles Gute zum Geburtstag!** / **Alles Gute!**\nHappy birthday! / All the best!",
+            "**Herzlichen Glückwunsch!** / **(Ich) Gratuliere!**\nWarm congratulations! / Congratulations!",
+            "**Ich wünsche dir viel Glück!**\nI wish you lots of luck/happiness!",
+            "**Ich wünsche dir vor allem Gesundheit.**\nAbove all, I wish you good health."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "im with a month, am with a date",
+        "text": "If there is only a month, choose `im`: *im Februar*, *im Oktober*. As soon as a day of the month is added, the preposition changes to `am`: *am 11. Februar*, *am 14. Februar ist Valentinstag*."
+      },
+      "swissNote": {
+        "title": "Fasnacht, 1 May, and Finken slippers",
+        "text": "The winter carnival in Switzerland is called `die Fasnacht` (without `t` after `s`) and is known as the 'fifth season' (*die fünfte Jahreszeit*), especially in Lucerne and Basel. It takes `an`: *an der Fasnacht in Basel*. 1 May (*Tag der Arbeit*) is a public holiday (*Feiertag*) in many cantons. Warm house slippers are called `die Finken` in Switzerland."
+      },
+      "examples": [
+        {
+          "de": "Wann hast du Geburtstag? — Am dreizehnten März. Und du?",
+          "ru": "When is your birthday? — On 13 March. And yours?"
+        },
+        {
+          "de": "Alles Gute zum Geburtstag! Ich wünsche dir vor allem Gesundheit.",
+          "ru": "Happy birthday! Above all, I wish you good health."
+        },
+        {
+          "de": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+          "ru": "The last two days of carnival fall on 27 and 28 February."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2a",
+      "variant": "rule",
+      "badge": "Akkusativ · Pronouns",
+      "title": "Personal pronouns in Akkusativ",
+      "body": "Personal pronouns in *Akkusativ* (*Personalpronomen im Akkusativ*) answer *Wen oder was?* ('whom? what?'). They are used when an action is directed at a person or object, and always after the preposition `für` ('for').\n\n## How to learn the table quickly\n• **Only five forms change**\n  `ich → mich` (me) · `du → dich` (you) · `er → ihn` (him/it) · `wir → uns` (us) · `ihr → euch` (you pl.)\n• **Four forms stay the same**\n  `es → es` (it) · `sie → sie` (her / them) · `Sie → Sie` (you, formal)",
+      "table": {
+        "caption": "Who? (Nominativ) → Whom? What? (Akkusativ)",
+        "headers": [
+          "Nominativ",
+          "Akkusativ",
+          "Example with für"
+        ],
+        "rows": [
+          [
+            "**ich** (I)",
+            "**mich** (me)",
+            "*für mich*"
+          ],
+          [
+            "**du** (you, sg.)",
+            "**dich** (you, sg.)",
+            "*für dich*"
+          ],
+          [
+            "**er** (he)",
+            "**ihn** (him)",
+            "*für ihn*"
+          ],
+          [
+            "**es** (it)",
+            "**es** (it)",
+            "*für es*"
+          ],
+          [
+            "**sie** (she)",
+            "**sie** (her)",
+            "*für sie*"
+          ],
+          [
+            "**wir** (we)",
+            "**uns** (us)",
+            "*für uns*"
+          ],
+          [
+            "**ihr** (you, pl.)",
+            "**euch** (you, pl.)",
+            "*für euch*"
+          ],
+          [
+            "**sie** (they)",
+            "**sie** (them)",
+            "*für sie*"
+          ],
+          [
+            "**Sie** (you, formal)",
+            "**Sie** (you, formal)",
+            "*für Sie*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "How to tell the three forms of sie / Sie apart",
+        "text": "Formal `Sie` ('you') is always capitalised even in the middle of a sentence: *Kann ich Sie etwas fragen?* Lowercase `sie` ('her' or 'them') is distinguished from the context of the dialogue."
+      },
+      "swissNote": {
+        "title": "Grosspapi, Grossmama, and the greeting Hoi",
+        "text": "In Switzerland, grandparents in the family are often called `der Grosspapi` / `der Grosspapa` and `die Grossmama` (*Ich habe dich sehr gern, Grosspapi!*). A friendly message to a colleague or friend often starts with `Hoi`: *Hoi Leo! Kannst du mich später abholen?*"
+      },
+      "examples": [
+        {
+          "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+          "ru": "I love you very much, Granddad! — And I love you too."
+        },
+        {
+          "de": "Für mich gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für uns.",
+          "ru": "To me you are part of the family now. You are like a second daughter to us."
+        },
+        {
+          "de": "Hast du schon ein Geschenk für ihn?",
+          "ru": "Do you already have a present for him?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2b",
+      "variant": "rule",
+      "badge": "Verbs with Akkusativ",
+      "title": "Which verbs take Akkusativ",
+      "body": "Most action verbs in German require *Akkusativ* — a direct object without a preposition. If a verb answers 'whom? what?' (*to love, see, visit, invite*), use `mich, dich, ihn, uns, euch`.",
+      "cards": [
+        {
+          "title": "Feelings and communication",
+          "badge": "+ Akkusativ",
+          "lines": [
+            "**lieben / gern haben** — to love / be fond of\n*Ich liebe dich.* (I love you.) · *Ich habe dich sehr gern.* (I love you very much.)",
+            "**anrufen** — to call/phone someone\n*Ich rufe dich heute Abend an.* (I'll call you this evening.)",
+            "**fragen** — to ask someone\n*Kann ich Sie etwas fragen?* (May I ask you something?)",
+            "**einladen** — to invite someone\n*Ich lade euch herzlich ein.* (I warmly invite you.)"
+          ]
+        },
+        {
+          "title": "Meetings and actions",
+          "badge": "+ Akkusativ",
+          "lines": [
+            "**besuchen / sehen / kennen** — to visit / see / know\n*Ich besuche euch am Sonntag.* (I'll visit you on Sunday.)",
+            "**abholen / mitnehmen** — to pick up / take along\n*Nimmst du mich mit?* (Will you take me with you?) · *Ich hole dich ab.* (I'll pick you up.)",
+            "**vergessen / empfehlen** — to forget / recommend\n*Vergiss sie nicht!* (Don't forget them!) · *Ich kann es empfehlen.* (I can recommend it.)"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Watch out for the verb anrufen",
+        "text": "Unlike 'call to someone' in some languages, the German verb `anrufen` always takes *Akkusativ*: *Ich rufe **dich** an*, *Ruf **mich** bitte an!* (not *dir / mir*)."
+      },
+      "examples": [
+        {
+          "de": "Entschuldigung, Frau Schubiger, kann ich Sie etwas fragen?",
+          "ru": "Excuse me, Ms Schubiger, may I ask you something?"
+        },
+        {
+          "de": "Hallo Mama, hallo Papa, ich besuche euch am Sonntag. Okay?",
+          "ru": "Hi Mum, hi Dad, I'll visit you on Sunday. Okay?"
+        },
+        {
+          "de": "Ich fahre später in die Stadt. — Wunderbar! Nimmst du mich mit?",
+          "ru": "I'm going into town later. — Great! Will you take me with you?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-2c",
+      "variant": "rule",
+      "badge": "Replacing nouns",
+      "title": "How to replace an item with a pronoun and ask for help",
+      "body": "To avoid repeating the same noun in a dialogue, replace it with a pronoun in *Akkusativ*. Your choice depends strictly on the German article of the word.\n\n## The article tells you the pronoun\n• **Masculine (der) → ihn**\n  *der Wein* (wine) · *der Laptop* (laptop) · *der Rock* (skirt) · *der Film* (film) → `ihn`\n• **Neuter (das) → es**\n  *das Geschenk* (present) · *das Dessert* (dessert) · *das Bad* (bathroom) · *das Auto* (car) · *das Geschirr* (dishes) → `es`\n• **Feminine (die) and plural → sie**\n  *die Pizza* (pizza) · *die Küche* (kitchen) · *die Bluse* (blouse) · *die Getränke* (drinks) · *die Blumen* (flowers) → `sie`",
+      "cards": [
+        {
+          "title": "Everything is already done (Perfekt + Akkusativ)",
+          "badge": "Dialogue",
+          "lines": [
+            "Ich muss noch **den Wein** holen. — Ich habe **ihn** schon geholt.\nI still need to fetch the wine. — I've already fetched it.",
+            "Wir müssen noch **das Dessert** machen. — Ich habe **es** schon gemacht.\nWe still need to make the dessert. — I've already made it.",
+            "Wir müssen noch **die Küche** putzen. — Ich habe **sie** schon geputzt.\nWe still need to clean the kitchen. — I've already cleaned it.",
+            "Vergiss **die Blumen** nicht! — Ich habe **sie** schon gekauft.\nDon't forget the flowers! — I've already bought them."
+          ]
+        },
+        {
+          "title": "Asking for help (Um Hilfe bitten)",
+          "badge": "Request",
+          "lines": [
+            "Mein **Laptop** ist kaputt. Kannst du **ihn** bitte reparieren?\nMy laptop is broken. Could you please repair it?",
+            "Meine **Bluse** ist schmutzig. Kannst du **sie** bitte waschen?\nMy blouse is dirty. Could you please wash it?",
+            "Mein **Velo** ist kaputt. Vielleicht kannst du **es** reparieren.\nMy bike is broken. Maybe you can repair it."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Follow the German gender",
+        "text": "Always check the German article: *der Rock* (skirt) and *der Film* are masculine → `ihn` (*Ich finde ihn nicht so schön*). Meanwhile, *das Auto* (car), *das Velo* (bike), and *das Geschirr* (dishes) are neuter → `es` (*Ich liebe es einfach!*)."
+      },
+      "swissNote": {
+        "title": "das Velo, die Reception, and an meinen Geburtstag",
+        "text": "In Switzerland, a bicycle is always `das Velo` (neuter → `es`), a hotel reception desk uses the French spelling `die Reception` (*Wo finde ich die Reception? — Sie finden sie da hinten*), and birthdays often use `an`: *Hakim kommt auch an meinen Geburtstag.*"
+      },
+      "examples": [
+        {
+          "de": "Kaufst du den Rock? — Nein, ich finde ihn nicht so schön.",
+          "ru": "Will you buy this skirt? — No, I don't think it's very nice."
+        },
+        {
+          "de": "Das ist mein Auto. Es ist neu. Ich liebe es einfach!",
+          "ru": "This is my car. It's new. I simply love it!"
+        },
+        {
+          "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+          "ru": "My laptop is broken. Could you please repair it?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3a",
+      "variant": "rule",
+      "badge": "The conjunction denn",
+      "title": "Giving a reason with denn (position 0)",
+      "body": "The conjunction *denn* (*Konjunktion denn* — 'because', 'for') links two main clauses and explains a reason. There is always a comma before `denn`.\n\n## The main rule — position 0\n• **Word order stays intact**\n  `denn` stands in position 0 and does not take up the subject's slot. A normal clause follows straight after it: 1st position is the subject or time expression, 2nd position is the conjugated verb.\n• **Standard order (subject in 1st position)**\n  *Sie feiern Abschied, **denn** Lara und Tim **reisen** nach Hause.* — They are celebrating their farewell, because Lara and Tim are travelling home.\n• **Time in 1st position (inversion)**\n  *Frau Nehm putzt die Wohnung, **denn** heute Abend **kommen** Freunde.* — Ms Nehm is cleaning the flat, because friends are coming this evening. The verb `kommen` stays in 2nd position.",
+      "table": {
+        "caption": "Word order after denn",
+        "headers": [
+          "Position 0",
+          "Position 1",
+          "Position 2 (verb) + rest"
+        ],
+        "rows": [
+          [
+            "**denn**",
+            "er",
+            "**hat** nicht genug Geld."
+          ],
+          [
+            "**denn**",
+            "heute Abend",
+            "**kommen** Freunde."
+          ],
+          [
+            "**denn**",
+            "in einer Stunde",
+            "**ist** ihr Flug."
+          ],
+          [
+            "**denn**",
+            "ein Trambillett",
+            "**kostet** nicht viel."
+          ],
+          [
+            "**denn**",
+            "sie",
+            "**geht** an eine Hochzeit."
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Don't send the verb to the end after denn",
+        "text": "In everyday speech you will often hear another 'because' word, `weil`, which sends the verb to the end of the clause. After `denn` you must not do that: the conjugated verb always stays strictly in 2nd position."
+      },
+      "swissNote": {
+        "title": "an eine Hochzeit, das Tram, and das Trambillett",
+        "text": "In Switzerland, you go to a party or wedding with `an`: *an die Abschiedsfeier kommen*, *an eine Hochzeit gehen*. A tram is neuter—`das Tram`—and a tram ticket is `das Trambillett` (*Stefan nimmt gern das Tram, denn ein Trambillett kostet nicht viel*)."
+      },
+      "examples": [
+        {
+          "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+          "ru": "Today we are celebrating our farewell, because next week the German course finishes."
+        },
+        {
+          "de": "Meine Grossmutter fährt viel Velo, denn sie hat keinen Führerausweis.",
+          "ru": "My grandmother rides her bike a lot, because she doesn't have a driving licence."
+        },
+        {
+          "de": "Herr Illi kann nicht zur Arbeit fahren, denn heute fahren die S-Bahnen nicht.",
+          "ru": "Mr Illi cannot travel to work, because the S-Bahn trains aren't running today."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3b",
+      "variant": "rule",
+      "badge": "Conjunctions and phonetics",
+      "title": "Commas and intonation with denn, und, aber, oder",
+      "body": "The conjunctions `denn`, `und`, `aber`, and `oder` follow the same rule—all four stand in position 0 and keep the verb in 2nd position. They differ in meaning, comma use, and intonation (*Phonetik*).",
+      "table": {
+        "caption": "Four position-0 conjunctions",
+        "headers": [
+          "Conjunction",
+          "Comma",
+          "Example and translation"
+        ],
+        "rows": [
+          [
+            "**denn** (because)",
+            "always",
+            "*…, denn nächste Woche ist der Kurs fertig.* (because next week the course finishes)"
+          ],
+          [
+            "**aber** (but)",
+            "always",
+            "*…, aber ich habe kein Geld.* (but I have no money)"
+          ],
+          [
+            "**und** (and)",
+            "usually none",
+            "*Ich bringe Salat mit und Peter kauft Getränke.* (I'll bring salad and Peter will buy drinks)"
+          ],
+          [
+            "**oder** (or)",
+            "usually none",
+            "*Kommst du um drei oder erst um fünf?* (Are you coming at three or not until five?)"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Sentence melody (Phonetik)",
+        "text": "In statements with `denn`, `und`, `aber`, `oder`, your voice stays level at the end of the first part (signalling that the thought continues) and drops at the very end: *Ich möchte gern ein Auto kaufen, aber ich habe kein Geld.*\n\nIn choice questions with `oder`, your voice rises on the first option and falls on the second: *Trinkst du einen Kaffee oder möchtest du lieber einen Tee?*"
+      },
+      "examples": [
+        {
+          "de": "Ich bringe einen Salat mit und Peter kauft die Getränke.",
+          "ru": "I'll bring salad and Peter will buy drinks."
+        },
+        {
+          "de": "Ich möchte gern ein Auto kaufen, aber ich habe kein Geld.",
+          "ru": "I'd love to buy a car, but I have no money."
+        },
+        {
+          "de": "Kommst du um drei Uhr oder kannst du erst um fünf kommen?",
+          "ru": "Are you coming at three o'clock or can you only come at five?"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-3c",
+      "variant": "rule",
+      "badge": "Accepting and declining",
+      "title": "How to accept or politely decline an invitation",
+      "body": "It is customary to reply to an invitation in good time—German uses the fixed phrase `Bescheid geben` ('to let someone know'). Accepting is *Zusage*, and declining is *Absage*.\n\n## What makes up a polite refusal\n• **First, thanks or regret**\n  `Vielen Dank für die Einladung.` (Many thanks for the invitation.) · `Tut mir leid, …` (I'm sorry, …)\n• **Then the refusal with leider and a reason with denn or aber**\n  `Leider kann ich nicht kommen, denn ich muss arbeiten.` (Unfortunately I can't come, because I have to work.)",
+      "cards": [
+        {
+          "title": "Accepting an invitation (Zusagen)",
+          "badge": "Zusage",
+          "lines": [
+            "**Super Idee. Ich komme gern!**\nGreat idea. I'd love to come!",
+            "**Danke für die Einladung! Ich bin dabei.**\nThanks for the invitation! Count me in.",
+            "**Vielen Dank! Bis Freitag im Restaurant.**\nMany thanks! See you on Friday at the restaurant."
+          ]
+        },
+        {
+          "title": "Politely declining (Absagen)",
+          "badge": "Absage",
+          "lines": [
+            "**Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn …**\nMany thanks for the invitation. Unfortunately I can't come, because …",
+            "**Ich kann leider nicht mitkommen, denn ich habe am Abend noch einen Termin.**\nUnfortunately I can't come along, because I have another appointment in the evening.",
+            "**Tut mir leid, aber ich muss arbeiten. Am Freitag habe ich Nachtschicht.**\nI'm sorry, but I have to work. On Friday I have a night shift."
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Don't mix up the verb in Bescheid geben",
+        "text": "The phrase always uses `geben` (not `haben` or `machen`): *Gebt bitte Bescheid bis 25. November* (Please let us know by 25 November) · *Bitte geben Sie bis Mittwoch Bescheid* (Please let me know by Wednesday)."
+      },
+      "examples": [
+        {
+          "de": "Liebe Lara, lieber Tim! Leider kann ich nicht kommen, denn ich habe am Abend noch einen Kurs.",
+          "ru": "Dear Lara, dear Tim! Unfortunately I can't come, because I have another course in the evening."
+        },
+        {
+          "de": "Danke für die Einladung! Ich bin dabei. Bis morgen im Kurs.",
+          "ru": "Thanks for the invitation! I'll come. See you tomorrow in class."
+        },
+        {
+          "de": "Ich kann leider nicht mitkommen, denn mein Flug nach Hause ist schon am Freitagmittag. Schade!",
+          "ru": "Unfortunately I can't come with you, because my flight home is already on Friday afternoon. What a pity!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4a",
+      "variant": "rule",
+      "badge": "The verb werden",
+      "title": "Conjugation of werden and talking about age",
+      "body": "When stating someone's current age, use `sein` (*Ich bin 29*). To say how old someone is **turning** on their upcoming birthday, use *werden* ('to become / turn'): *Am Donnerstag werde ich 30!* In the past tense (*Perfekt*), it forms `ist geworden`.",
+      "table": {
+        "caption": "Present-tense conjugation of werden",
+        "headers": [
+          "Person",
+          "Form",
+          "Example"
+        ],
+        "rows": [
+          [
+            "**ich**",
+            "**werde**",
+            "*Ich werde nächste Woche 40.*"
+          ],
+          [
+            "**du**",
+            "**wirst**",
+            "*Was? Du wirst schon 30?!*"
+          ],
+          [
+            "**er / es / sie**",
+            "**wird**",
+            "*Grosspapa wird am Samstag 75.*"
+          ],
+          [
+            "**wir**",
+            "**werden**",
+            "*Wir werden zusammen 65.*"
+          ],
+          [
+            "**ihr**",
+            "**werdet**",
+            "*Wie alt werdet ihr?*"
+          ],
+          [
+            "**sie / Sie**",
+            "**werden**",
+            "*Sie werden heute 80, Frau Becker?*"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Three common traps in werden",
+        "text": "In 2nd and 3rd person singular, the stem vowel `e` changes to `i`: for `du`, the `d` drops—**du wirst** (not *wirdst*); for `er / es / sie`, there is no final `-t`—**er wird** (not *wirdt*). With `ihr`, `-e-` returns: **ihr werdet**."
+      },
+      "examples": [
+        {
+          "de": "Am Donnerstag werde ich 30! Das müssen wir feiern.",
+          "ru": "On Thursday I turn 30! That calls for a celebration."
+        },
+        {
+          "de": "Mein Arbeitskollege Urs wird am 21. Mai 49.",
+          "ru": "My colleague Urs turns 49 on 21 May."
+        },
+        {
+          "de": "Mein Mann und ich, wir werden dieses Jahr zusammen 65 Jahre alt.",
+          "ru": "Together my husband and I turn 65 this year."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4b",
+      "variant": "rule",
+      "badge": "The verb einladen",
+      "title": "How to invite: einladen + Akkusativ + zu + Dativ",
+      "body": "The verb `einladen` ('to invite') follows three rules at once: it separates the prefix `ein` to the end, puts the guest in *Akkusativ*, and requires `zu + Dativ` before the event.\n\n## Three steps to build the sentence\n• **The prefix ein moves to the end (du and er change the vowel)**\n  *Ich **lade** … **ein*** (I invite) · *du **lädst** … **ein*** (you invite) · *er/sie **lädt** … **ein*** (he/she invites)\n• **Whom you invite — Akkusativ**\n  *dich* (you sg.) · *euch* (you pl.) · *Sie* (you formal) · *alle Freunde* (all friends)\n• **Where you invite them to — zu + Dativ**\n  masculine and neuter (`der / das`) → `zum` / `zu meinem` · feminine (`die`) → `zur` / `zu meiner`",
+      "table": {
+        "caption": "Event after einladen zu + Dativ",
+        "headers": [
+          "Event (article)",
+          "Merged (zum / zur)",
+          "With possessive"
+        ],
+        "rows": [
+          [
+            "**der** Geburtstag / Apéro",
+            "**zum** Geburtstag / Apéro",
+            "**zu meinem** Geburtstag"
+          ],
+          [
+            "**das** Grillfest / Sommerfest",
+            "**zum** Grillfest / Sommerfest",
+            "**zu unserem** Sommerfest"
+          ],
+          [
+            "**die** Party / Feier",
+            "**zur** Party / Feier",
+            "**zu meiner** Party / Feier"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "The short word dazu ('to it')",
+        "text": "If the occasion has already been mentioned in the first part of the sentence, you can replace it with `dazu` in the second: *Ich möchte meinen Geburtstag feiern und lade Dich **dazu** ein.* (I want to celebrate my birthday and invite you to it.)"
+      },
+      "swissNote": {
+        "title": "Apéro, Cervelat, and Wienerli at celebrations",
+        "text": "At work in Switzerland, a farewell or birthday is almost always marked with `der Apéro`—a light reception with drinks and snacks (*Ich lade Sie alle zum Apéro ein*). At summer parties, alongside `Bratwurst`, people always grill the Swiss sausage `der Cervelat`, and colleagues in the canteen are often treated to `Wienerli und Kartoffelsalat` (frankfurters with potato salad)."
+      },
+      "examples": [
+        {
+          "de": "Ich lade dich zu meiner Party ein.",
+          "ru": "I invite you to my party."
+        },
+        {
+          "de": "Ich möchte meinen Abschied mit Ihnen feiern und lade Sie alle zum Apéro ein.",
+          "ru": "I want to celebrate my farewell with you and invite you all to an apéro."
+        },
+        {
+          "de": "Wir laden alle herzlich zu unserem Sommerfest im Kindergarten ein.",
+          "ru": "We warmly invite everyone to our summer party at the kindergarten."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-4c",
+      "variant": "swiss",
+      "badge": "In Switzerland · Invitations",
+      "title": "How to write an invitation to friends and colleagues",
+      "body": "Any invitation (*die Einladung*) has five short parts: greeting (*Anrede*), occasion (*Grund*), date and place (*Zeit / Ort*), request to reply (*Frage / Bitte*), and sign-off (*Gruss*).\n\n## Useful collocations for celebrations\n• **Organising and celebrating**\n  `ein Fest organisieren` (to organise a party) · `Geburtstag feiern` (to celebrate a birthday) · `Gäste einladen` (to invite guests)\n• **Writing, gifts, and wishes**\n  `eine Einladung schreiben` (to write an invitation) · `ein Geschenk kaufen` (to buy a present) · `Glück wünschen` (to wish good luck/happiness) · `Bescheid geben` (to let know)",
+      "cards": [
+        {
+          "title": "To friends (auf 'du')",
+          "badge": "Informal",
+          "lines": [
+            "**Anrede:** Liebe Vanessa / Lieber Paul\nDear Vanessa / Dear Paul",
+            "**Grund:** Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.\nOn Thursday I turn 30! I'm inviting you to my party.",
+            "**Wann / Wo:** Samstag, 19. August, ab 19 Uhr, bei mir zu Hause.\nSaturday, 19 August, from 7 p.m., at my place.",
+            "**Bitte & Gruss:** Kannst Du kommen? Ich würde mich freuen. Bitte gib Bescheid bis … / Viele Grüsse / Herzliche Grüsse\nCan you come? I'd be delighted. Please let me know by … / Best regards / Warm regards"
+          ]
+        },
+        {
+          "title": "To colleagues and formal (auf 'Sie')",
+          "badge": "Formal",
+          "lines": [
+            "**Anrede:** Liebe Mitarbeiterinnen und Mitarbeiter / Liebe Kolleginnen und Kollegen\nDear staff / Dear colleagues",
+            "**Grund:** Ganz herzlich möchten wir Sie zu unserer Weihnachtsfeier einladen.\nWe would like to invite you warmly to our Christmas party.",
+            "**Bitte:** Wir freuen uns auf Ihr Kommen. Bitte melden Sie sich bis 1. Dezember an.\nWe look forward to seeing you. Please register by 1 December.",
+            "**Gruss:** Freundliche Grüsse / Herzliche Grüsse\nKind regards / Warm regards"
+          ]
+        }
+      ],
+      "tip": {
+        "title": "Ich würde mich freuen and capitalised Du / Dich",
+        "text": "The phrase *Ich würde mich freuen* ('I would be very pleased') is the most natural way to close an invitation. In personal letters and cards, `Du`, `Dich`, `Euch` are often capitalised as a sign of warmth towards a friend, though lowercase `du / dich` is also correct."
+      },
+      "swissNote": {
+        "title": "Formatting letters and emails in Switzerland",
+        "text": "In Switzerland, no comma is placed after the greeting (`Liebe Vanessa`, `Liebe Mitarbeiterinnen und Mitarbeiter`, `Liebe Kolleginnen und Kollegen`), and the next paragraph starts with a capital letter. After the sign-off `Viele Grüsse`, `Herzliche Grüsse`, `Freundliche Grüsse`, there is neither a comma nor an exclamation mark."
+      },
+      "examples": [
+        {
+          "de": "Am Mittwoch habe ich Geburtstag und werde 33 Jahre alt! Ich lade Dich zu Kaffee und Kuchen ein.",
+          "ru": "On Wednesday it's my birthday and I turn 33! I invite you for coffee and cake."
+        },
+        {
+          "de": "Ganz herzlich möchten wir Sie auch dieses Jahr zu unserer Weihnachtsfeier im Restaurant Lindenhof einladen.",
+          "ru": "We warmly invite you again this year to our Christmas party at the Lindenhof restaurant."
+        },
+        {
+          "de": "Wann und wo: am Freitag, 29.3., um 15 Uhr in meinem Büro. Bitte geben Sie bis Mittwoch Bescheid.",
+          "ru": "When and where: on Friday, 29.03, at 3 p.m. in my office. Please let me know by Wednesday."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5a",
+      "variant": "rule",
+      "badge": "Holidays and wishes",
+      "title": "Main holidays and greeting formulas",
+      "body": "Every major holiday in German has its own fixed greeting. The verb `gratulieren` ('to congratulate') always takes `zu` with *Dativ*: *zur Hochzeit* (`die Hochzeit`), *zum Geburtstag* (`der Geburtstag`).\n\n## Why Herzlichen Glückwunsch ends in -en\nThe short greeting `Herzlichen Glückwunsch!` is short for *Ich wünsche dir einen herzlichen Glückwunsch*. The noun `der Glückwunsch` is masculine in *Akkusativ*, so the adjective takes `-en`.",
+      "table": {
+        "caption": "Holidays, dates, and greeting formulas",
+        "headers": [
+          "Holiday and symbols",
+          "How to congratulate"
+        ],
+        "rows": [
+          [
+            "**Ostern** (in spring)\n*die Ostereier, der Osterhase*",
+            "**Frohe Ostern!**\nHappy Easter!"
+          ],
+          [
+            "**Weihnachten** (25. Dezember)\n*der Christbaum, das Christkind*",
+            "**Schöne Weihnachten!**\nMerry Christmas!"
+          ],
+          [
+            "**Silvester / Neujahr** (31.12. / 1.1.)\n*das Feuerwerk*",
+            "**(Ein) Gutes neues Jahr!**\nHappy New Year!"
+          ],
+          [
+            "**die Hochzeit** (wedding)\n*der Hochzeitstag* (wedding anniversary)",
+            "**Wir gratulieren zur Hochzeit!**\nCongratulations on your wedding!"
+          ],
+          [
+            "**der Geburtstag** (birthday)\n*das Geschenk, die Karte*",
+            "**Alles Gute zum Geburtstag!**\n**Herzlichen Glückwunsch!**"
+          ]
+        ]
+      },
+      "tip": {
+        "title": "Articles of holiday names",
+        "text": "In the dictionary, holiday names are neuter singular: `das Ostern`, `das Weihnachten`, `das Silvester`, `das Neujahr`. In everyday speech, the article is almost always dropped: *Ostern kommt der Osterhase*, *Am 1. Januar ist Neujahr*."
+      },
+      "examples": [
+        {
+          "de": "Am 24. August sind Maria und Urs zehn Jahre verheiratet. Herzlichen Glückwunsch!",
+          "ru": "On 24 August it is Maria and Urs's tenth wedding anniversary. Warm congratulations!"
+        },
+        {
+          "de": "Wir gratulieren zur Hochzeit und wünschen euch viel Glück!",
+          "ru": "Congratulations on your wedding and we wish you lots of happiness!"
+        },
+        {
+          "de": "Ich wünsche euch schöne Weihnachten und ein gutes neues Jahr!",
+          "ru": "I wish you a Merry Christmas and a Happy New Year!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5b",
+      "variant": "swiss",
+      "badge": "In Switzerland · Traditions",
+      "title": "How people celebrate in Switzerland and other countries",
+      "body": "In Switzerland, winter and spring holidays have their own names, figures, and customs.",
+      "cards": [
+        {
+          "title": "Holidays in Switzerland",
+          "badge": "Swiss traditions",
+          "lines": [
+            "**6. Dezember: der Samichlaus & der Schmutzli**\nSaint Nicholas (`Samichlaus`) and his companion (`Schmutzli`) visit children with nuts and sweets.",
+            "**25. Dezember: an Weihnachten**\nPresents are brought by `das Christkind` (the Christ Child), and the Christmas tree is called `der Christbaum`.",
+            "**In spring: an Ostern**\nFor breakfast people eat sweet `Osterkuchen` and plaited bread `der Zopf`, play `Eiertütsche` (tapping boiled eggs together), and look for hidden `Ostereier` from `der Osterhase`.",
+            "**31. Dezember: an Silvester**\nAt midnight people set off fireworks (`das Feuerwerk`) and wish each other luck in the new year."
+          ]
+        },
+        {
+          "title": "Other traditions from the lesson stories",
+          "badge": "Different countries",
+          "lines": [
+            "**New Year and Christmas on 7 January**\nThe tree is put up for New Year (*Neujahrsbaum*), presents are given on 31 December, and Christmas is celebrated on 7 January (when children receive presents again).",
+            "**Eid al-Fitr (das Zuckerfest / Şeker Bayramı)**\nBegins on the first day after Ramadan and lasts three days: homes are cleaned thoroughly (`sauber`), people visit relatives (`Verwandte`), and children receive gifts and sweets (`Süssigkeiten`)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "The preposition an before holidays",
+        "text": "In Switzerland, holiday names take the preposition `an`: *an Ostern*, *an Weihnachten*, *an Silvester*, *an der Fasnacht*."
+      },
+      "examples": [
+        {
+          "de": "An Weihnachten bekommen alle Geschenke. Schöne Weihnachten!",
+          "ru": "At Christmas everyone gets presents. Merry Christmas!"
+        },
+        {
+          "de": "An Ostern gibt es Ostereier, Osterkuchen und Zopf. Frohe Ostern!",
+          "ru": "At Easter there are Easter eggs, Easter cake, and Zopf. Happy Easter!"
+        },
+        {
+          "de": "Am 6. Dezember kommen der Samichlaus und der Schmutzli.",
+          "ru": "On 6 December Samichlaus and Schmutzli come."
+        }
+      ]
+    },
+    {
+      "id": "ins-14-5c",
+      "variant": "swiss",
+      "badge": "In Switzerland · Posters and Müesli",
+      "title": "How to read event posters and Swiss words",
+      "body": "On town posters, websites, and information flyers in Switzerland (*Veranstaltungshinweise*), key details are listed in short lines: topic, date, place, and registration rules.\n\n## What to look for on a notice first\n• **Format and topic**\n  `Art` (type: *Infoveranstaltung*, *Messe*) · `Thema` (topic: *Hochzeit*, *Arbeitssuche*)\n• **Time and place**\n  `Termin` (date and time) · `Öffnungszeiten` (opening hours) · `Ort` (venue) · `Abfahrt` (bus departure)\n• **Registration and organiser**\n  `Anmeldung: keine Anmeldung nötig` (no registration needed) · `Veranstalter` (organiser) · `Inhalt` (content) · `Kontakt` (phone and email)",
+      "cards": [
+        {
+          "title": "Events and careers in Switzerland",
+          "badge": "Fokus Beruf",
+          "lines": [
+            "**BIZ (Berufsinformationszentrum)**\nFree career guidance centre: helps you choose a profession and write a *Bewerbung* (job application).",
+            "**Lernende & Berufsbildner / Berufsbildnerin**\nApprentices in dual vocational training (*Lehrberufe*) and their workplace trainers.",
+            "**Coiffeuse / Coiffeur**\nHairdresser (Switzerland uses the French word instead of *Friseur*).",
+            "**die Autogarage**\nCar repair garage (*Ihr Auto hat ein Problem? Fahren Sie in die Autogarage.*)."
+          ]
+        },
+        {
+          "title": "Swiss words from the end of A1",
+          "badge": "Swiss vocabulary",
+          "lines": [
+            "**das Müesli** vs **das 'Müsli'**\n`Müesli` (with `ue`) is muesli; dialect `Müsli` (with `ü`) means a little mouse.",
+            "**Juhui!**\nA joyful 'Hooray!' (*Juhui! Italien!* · *Juhui! Fertig mit A1!*).",
+            "**der Flohmarkt / die Sommerparty**\nFlea market (`Kinderflohmarkt`) and summer party by the lake (*Tickets: 20 Franken*)."
+          ]
+        }
+      ],
+      "swissNote": {
+        "title": "Why Switzerland writes Müesli instead of Müsli",
+        "text": "*Birchermüesli* was invented in Zurich. In Swiss German, `Müsli` with an umlaut `ü` means 'little mouse' (*kleine Maus*), so the oat-and-fruit breakfast is always spelled with `ue`: `das Müesli`."
+      },
+      "examples": [
+        {
+          "de": "Infoveranstaltung im BIZ Olten: Thema Arbeitssuche, 18. Mai, 17–19 Uhr, keine Anmeldung nötig.",
+          "ru": "Information session at BIZ Olten: job search topic, 18 May, 5–7 p.m., no registration needed."
+        },
+        {
+          "de": "Yvonne Hefti ist Coiffeuse von Beruf und besucht die Hochzeitsmesse in Bern.",
+          "ru": "Yvonne Hefti is a hairdresser by profession and is going to the wedding fair in Bern."
+        },
+        {
+          "de": "Juhui! Der A1-Deutschkurs ist fertig — bald geht es mit A2 weiter!",
+          "ru": "Hooray! The A1 German course is finished—soon we move on to A2!"
+        }
+      ]
+    },
+    {
+      "id": "ins-14-6a",
+      "variant": "tip",
+      "badge": "Summary · Checklist",
+      "title": "Five common mistakes before the practice test",
+      "body": "Five common mistakes in this lesson's topics—check this table before the final practice.",
+      "swissNote": {
+        "title": "Swiss markers in this lesson",
+        "text": "`bis am` + date · `an Ostern / an Weihnachten / an Silvester / an der Fasnacht / an eine Hochzeit` · letter with no comma after the greeting and no punctuation after `Freundliche Grüsse` · `Finken`, `Grosspapi`, `Apéro`, `Cervelat`, `Samichlaus`, `Christkind`, `Christbaum`, `Zopf`, `Eiertütsche`, `Müesli`, `Juhui!`, `Coiffeuse`, `Autogarage`, `BIZ`."
+      },
+      "examples": [
+        {
+          "de": "Am elften März werde ich 35 und lade euch alle herzlich zu meiner Feier ein.",
+          "ru": "On 11 March I turn 35, and I warmly invite you all to my party."
+        },
+        {
+          "de": "Leider kann ich nicht an deine Party kommen, denn vom ersten bis am siebten Mai bin ich in den Ferien.",
+          "ru": "Unfortunately I can't come to your party, because I'm on holiday from 1 to 7 May."
+        }
+      ],
+      "table": {
+        "caption": "Common mistakes and correct forms",
+        "headers": [
+          "Don't say",
+          "Say instead"
+        ],
+        "rows": [
+          [
+            "*am **dreissigte** / am **dritte** Mai*",
+            "am **dreissigsten** / am **dritten** Mai *(`am` → `-n`, from 20 → `-sten`)*"
+          ],
+          [
+            "*Kannst du **er** reparieren?* *(der Laptop)*",
+            "Kannst du **ihn** reparieren? *(masculine Akkusativ → `ihn`)*"
+          ],
+          [
+            "*…, denn sie an eine Hochzeit **geht***",
+            "…, denn sie **geht** an eine Hochzeit *(`denn` = position 0)*"
+          ],
+          [
+            "*Du **werdest** 30 / Er **wirdt** 30*",
+            "Du **wirst** 30 / Er **wird** 30 *(irregular forms of `werden`)*"
+          ],
+          [
+            "*Ich lade dich **an** Geburtstag ein*",
+            "Ich lade dich **zum** Geburtstag **ein** *(`einladen zu + Dativ`)*"
+          ]
+        ]
+      }
+    }
+  ],
+  "cheatsheet": {
+    "title": "10 key phrases from this lesson",
+    "intro": "Key phrases across all topics in this lesson.",
+    "items": [
+      {
+        "de": "Wann hast du Geburtstag? — Ich habe am 13. März Geburtstag.",
+        "ru": "When is your birthday? — My birthday is on 13 March."
+      },
+      {
+        "de": "Vom ersten bis am siebten Mai habe ich Ferien.",
+        "ru": "From 1 to 7 May I'm on holiday."
+      },
+      {
+        "de": "Ich habe dich sehr gern, Grosspapi! — Ich dich auch.",
+        "ru": "I love you very much, Granddad! — And I love you too."
+      },
+      {
+        "de": "Mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "ru": "My laptop is broken. Could you please repair it?"
+      },
+      {
+        "de": "Wir feiern heute Abschied, denn nächste Woche ist der Deutschkurs fertig.",
+        "ru": "Today we are celebrating our farewell, because next week the German course finishes."
+      },
+      {
+        "de": "Vielen Dank für die Einladung. Leider kann ich nicht kommen, denn ich habe Nachtschicht.",
+        "ru": "Many thanks for the invitation. Unfortunately I can't come, because I have a night shift."
+      },
+      {
+        "de": "Am Donnerstag werde ich 30! Ich lade Dich zu meiner Party ein.",
+        "ru": "On Thursday I turn 30! I'm inviting you to my party."
+      },
+      {
+        "de": "Ich lade Sie alle zum Apéro ein. Bitte geben Sie bis Mittwoch Bescheid.",
+        "ru": "I invite you all to an apéro. Please let me know by Wednesday."
+      },
+      {
+        "de": "Alles Gute zum Geburtstag! Ich wünsche dir viel Glück und vor allem Gesundheit.",
+        "ru": "Happy birthday! I wish you lots of happiness and above all good health."
+      },
+      {
+        "de": "Frohe Ostern! / Schöne Weihnachten! / Ein gutes neues Jahr! / Wir gratulieren zur Hochzeit!",
+        "ru": "Happy Easter! / Merry Christmas! / Happy New Year! / Congratulations on your wedding!"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "id": "step-1",
+      "order": 1,
+      "badge": "Step 1",
+      "title": "Ordinal numbers, dates, and months",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, birthdays, and Fasnacht",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-1c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s1-04"
+        }
+      ]
+    },
+    {
+      "id": "step-2",
+      "order": 2,
+      "badge": "Step 2",
+      "title": "Pronouns in Akkusativ and requests",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, verbs, für, and asking for help",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2a"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-2c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s2-04"
+        }
+      ]
+    },
+    {
+      "id": "step-3",
+      "order": 3,
+      "badge": "Step 3",
+      "title": "The conjunction denn, replies, and intonation",
+      "subtitle": "Reasons in position 0, commas, accepting, polite refusal, and phonetics",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3b"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-3c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s3-04"
+        }
+      ]
+    },
+    {
+      "id": "step-4",
+      "order": 4,
+      "badge": "Step 4",
+      "title": "The verb werden and invitations",
+      "subtitle": "Conjugation of werden, einladen zu + Dativ, Apéro, and Swiss letters",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-4c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s4-04"
+        }
+      ]
+    },
+    {
+      "id": "step-5",
+      "order": 5,
+      "badge": "Step 5",
+      "title": "Holidays, Swiss traditions, and posters",
+      "subtitle": "Ostern, Weihnachten, Silvester, Samichlaus, BIZ, and Müesli",
+      "minutes": 7,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-01"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5b"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-02"
+        },
+        {
+          "kind": "insight",
+          "insightId": "ins-14-5c"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s5-04"
+        }
+      ]
+    },
+    {
+      "id": "step-6",
+      "order": 6,
+      "badge": "Summary",
+      "title": "Five common mistakes",
+      "subtitle": "Review of dates, pronouns, denn, werden, and invitations",
+      "minutes": 5,
+      "isTest": true,
+      "items": [
+        {
+          "kind": "insight",
+          "insightId": "ins-14-6a"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-01"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-02"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-03"
+        },
+        {
+          "kind": "exercise",
+          "exerciseId": "l14-s6-04"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "l14-s1-01",
+      "stepId": "step-1",
+      "topic": "Step 1 · Ordinal numbers",
+      "type": "choice",
+      "promptRu": "Choose the right date for 7 May answering 'When?':",
+      "contextDe": "___ Mai muss Bruno zum Zahnarzt.",
+      "options": [
+        "Am siebten",
+        "Am siebente",
+        "Der siebte",
+        "Am siebsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The number `7.` is irregular (`siebt-`), belongs to `1.–19.` (`-te`), and after `am` in *Dativ* it takes `-n`: **Am siebten Mai**."
+    },
+    {
+      "id": "l14-s1-02",
+      "stepId": "step-1",
+      "topic": "Step 1 · Dates and periods",
+      "type": "cloze",
+      "promptRu": "Fill in the right ordinal forms for '30.' and '1.':",
+      "parts": [
+        "Am ",
+        " November reist Lara ab. Vom ",
+        " bis am siebten Mai hat Bruno frei."
+      ],
+      "bank": [
+        "dreissigsten",
+        "dreissigste",
+        "ersten",
+        "erste",
+        "dreissigten"
+      ],
+      "answers": [
+        "dreissigsten",
+        "ersten"
+      ],
+      "translationRu": "On 30 November Lara is leaving. From 1 to 7 May Bruno is off.",
+      "explanationRu": "From 20 upwards use `-ste`, after `am` → `-sten` (**dreissigsten**, with `ss`). For the 1st, use the irregular stem `erst-`, after `vom` → **ersten**."
+    },
+    {
+      "id": "l14-s1-03",
+      "stepId": "step-1",
+      "topic": "Step 1 · Months and prepositions",
+      "type": "match",
+      "promptRu": "Match each situation with the right German phrase:",
+      "pairs": [
+        {
+          "left": "in August (month only)",
+          "right": "im August"
+        },
+        {
+          "left": "on 13 March (day and month)",
+          "right": "am 13. März"
+        },
+        {
+          "left": "at carnival in Basel",
+          "right": "an der Fasnacht"
+        },
+        {
+          "left": "until 28 February (Swiss style)",
+          "right": "bis am 28. Februar"
+        }
+      ],
+      "explanationRu": "With a month alone use `im`, with a specific date use `am`, and in Switzerland the end date uses `bis am` and `an der Fasnacht`."
+    },
+    {
+      "id": "l14-s1-04",
+      "stepId": "step-1",
+      "topic": "Step 1 · Sentence with a date",
+      "type": "builder",
+      "promptRu": "Build the sentence: 'On 15 January Tim starts work':",
+      "translationRu": "On 15 January Tim starts work.",
+      "correctTokens": [
+        "Am",
+        "fünfzehnten",
+        "Januar",
+        "fängt",
+        "Tim",
+        "mit",
+        "der",
+        "Arbeit",
+        "an"
+      ],
+      "distractors": [
+        "fünfzehnte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Tim",
+          "fängt",
+          "am",
+          "fünfzehnten",
+          "Januar",
+          "mit",
+          "der",
+          "Arbeit",
+          "an"
+        ]
+      ],
+      "explanationRu": "The date `Am fünfzehnten Januar` takes 1st position, the conjugated verb **fängt** stands in 2nd position, and the separable prefix **an** goes to the end."
+    },
+    {
+      "id": "l14-s2-01",
+      "stepId": "step-2",
+      "topic": "Step 2 · Pronouns and für",
+      "type": "cloze",
+      "promptRu": "Fill in the right Akkusativ pronouns (for me / for us):",
+      "parts": [
+        "Für ",
+        " gehörst du jetzt zur Familie. Du bist wie eine zweite Tochter für ",
+        "."
+      ],
+      "bank": [
+        "mich",
+        "ich",
+        "uns",
+        "wir",
+        "dich"
+      ],
+      "answers": [
+        "mich",
+        "uns"
+      ],
+      "translationRu": "To me you are part of the family now. You are like a second daughter to us.",
+      "explanationRu": "The preposition `für` always takes *Akkusativ*: `ich` → **mich**, `wir` → **uns**."
+    },
+    {
+      "id": "l14-s2-02",
+      "stepId": "step-2",
+      "topic": "Step 2 · Akkusativ in dialogue",
+      "type": "choice",
+      "promptRu": "Choose the right polite form when addressing Ms Schubiger:",
+      "contextDe": "Entschuldigung, Frau Schubiger, kann ich ___ etwas fragen?",
+      "options": [
+        "Sie",
+        "euch",
+        "dich",
+        "ihr"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The verb `fragen` takes *Akkusativ*. Formal `Sie` ('you') keeps the form **Sie** in *Akkusativ* and is always capitalised."
+    },
+    {
+      "id": "l14-s2-03",
+      "stepId": "step-2",
+      "topic": "Step 2 · Replacing an item",
+      "type": "cloze",
+      "promptRu": "Replace the highlighted items with Akkusativ pronouns (`der Wein`, `das Dessert`, `die Küche`):",
+      "parts": [
+        "Ich muss noch den Wein holen. — Ich habe ",
+        " schon geholt. Und das Dessert? — Ich habe ",
+        " schon gemacht. Und die Küche? — Ich habe ",
+        " schon geputzt."
+      ],
+      "bank": [
+        "ihn",
+        "es",
+        "sie",
+        "er",
+        "mich"
+      ],
+      "answers": [
+        "ihn",
+        "es",
+        "sie"
+      ],
+      "translationRu": "I still need to fetch the wine. — I've already fetched it. And the dessert? — I've already made it. And the kitchen? — I've already cleaned it.",
+      "explanationRu": "Follow the article: `der Wein` → **ihn**, `das Dessert` → **es**, `die Küche` → **sie**."
+    },
+    {
+      "id": "l14-s2-04",
+      "stepId": "step-2",
+      "topic": "Step 2 · Asking for help",
+      "type": "dialogue",
+      "situationRu": "Your laptop (`der Laptop`) is broken. Ask a friend to help.",
+      "speakerName": "Tim",
+      "speakerLineDe": "Was ist los? Brauchst du Hilfe?",
+      "speakerLineRu": "What happened? Do you need help?",
+      "options": [
+        "Ja, mein Laptop ist kaputt. Kannst du ihn bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du er bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du sie bitte reparieren?",
+        "Ja, mein Laptop ist kaputt. Kannst du es bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`der Laptop` is masculine, so in *Akkusativ* it is replaced by **ihn**, and 'to repair' is `reparieren`."
+    },
+    {
+      "id": "l14-s3-01",
+      "stepId": "step-3",
+      "topic": "Step 3 · Word order with denn",
+      "type": "choice",
+      "promptRu": "Choose the grammatically correct continuation after denn:",
+      "contextDe": "Alina gibt das Gepäck ab, ___",
+      "options": [
+        "denn in einer Stunde ist ihr Flug.",
+        "denn in einer Stunde ihr Flug ist.",
+        "denn ist ihr Flug in einer Stunde.",
+        "denn ihr Flug in einer Stunde ist."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The conjunction `denn` stands in position 0. Here `in einer Stunde` is in 1st position, so the verb **ist** must come in 2nd position."
+    },
+    {
+      "id": "l14-s3-02",
+      "stepId": "step-3",
+      "topic": "Step 3 · Matching a reason",
+      "type": "match",
+      "promptRu": "Match a logical reason with denn to each sentence:",
+      "pairs": [
+        {
+          "left": "Herr Blatter kauft das Auto nicht,",
+          "right": "denn er hat nicht genug Geld."
+        },
+        {
+          "left": "Frau Nehm putzt die Wohnung,",
+          "right": "denn heute Abend kommen Freunde."
+        },
+        {
+          "left": "Meine Grossmutter fährt viel Velo,",
+          "right": "denn sie hat keinen Führerausweis."
+        },
+        {
+          "left": "Stefan nimmt gern das Tram,",
+          "right": "denn ein Trambillett kostet nicht viel."
+        }
+      ],
+      "explanationRu": "In every option, after the comma and `denn` (position 0), the verb stands strictly in 2nd position (`hat`, `kommen`, `hat`, `kostet`)."
+    },
+    {
+      "id": "l14-s3-03",
+      "stepId": "step-3",
+      "topic": "Step 3 · Polite refusal",
+      "type": "dialogue",
+      "situationRu": "Lara and Tim invite you to a farewell party on Friday, but you have a night shift.",
+      "speakerName": "Lara and Tim",
+      "speakerLineDe": "Wir feiern am Freitag ab 18.30 Uhr Abschied in der Park-Bar. Kommst du?",
+      "speakerLineRu": "We're celebrating our farewell on Friday from 6:30 p.m. at the Park-Bar. Are you coming?",
+      "options": [
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag habe ich Nachtschicht.",
+        "Vielen Dank für die Einladung! Leider kann ich nicht kommen, denn am Freitag ich habe Nachtschicht.",
+        "Nein, ich habe keine Lust. Tschüss!",
+        "Super Idee, ich komme gern, denn ich habe Nachtschicht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In a polite refusal, first thank them for the invitation, then give the reason with `denn`, keeping the verb **habe** in 2nd position."
+    },
+    {
+      "id": "l14-s3-04",
+      "stepId": "step-3",
+      "topic": "Step 3 · Build a reason with denn",
+      "type": "builder",
+      "promptRu": "Complete the reason after 'Wir feiern heute Abschied, …':",
+      "translationRu": "… because next week the German course finishes.",
+      "correctTokens": [
+        "denn",
+        "nächste",
+        "Woche",
+        "ist",
+        "der",
+        "Deutschkurs",
+        "fertig"
+      ],
+      "distractors": [
+        "sind",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "der",
+          "Deutschkurs",
+          "ist",
+          "nächste",
+          "Woche",
+          "fertig"
+        ]
+      ],
+      "explanationRu": "After `denn`, `nächste Woche` is in 1st position, the verb **ist** is in 2nd position, and `fertig` closes the sentence."
+    },
+    {
+      "id": "l14-s4-01",
+      "stepId": "step-4",
+      "topic": "Step 4 · The verb werden",
+      "type": "cloze",
+      "promptRu": "Fill in the right forms of werden for `du`, `er`, and `ihr`:",
+      "parts": [
+        "Was? Du ",
+        " schon 30?! Mein Kollege Urs ",
+        " am 21. Mai 49. Und wie alt ",
+        " ihr?"
+      ],
+      "bank": [
+        "wirst",
+        "wird",
+        "werdet",
+        "wirdst",
+        "wirdt",
+        "werden"
+      ],
+      "answers": [
+        "wirst",
+        "wird",
+        "werdet"
+      ],
+      "translationRu": "What? You're turning 30 already?! My colleague Urs turns 49 on 21 May. And how old are you turning?",
+      "explanationRu": "The verb `werden` changes its vowel in 2nd and 3rd person singular: `du` → **wirst** (no `d`), `er` → **wird** (no `-t`), and for `ihr` → **werdet**."
+    },
+    {
+      "id": "l14-s4-02",
+      "stepId": "step-4",
+      "topic": "Step 4 · Inviting with einladen",
+      "type": "builder",
+      "promptRu": "Build the sentence: 'I invite you to my party':",
+      "translationRu": "I invite you to my party.",
+      "correctTokens": [
+        "Ich",
+        "lade",
+        "dich",
+        "zu",
+        "meiner",
+        "Party",
+        "ein"
+      ],
+      "distractors": [
+        "einlade",
+        "meinem"
+      ],
+      "explanationRu": "`einladen` separates the prefix **ein** to the end, `dich` is in *Akkusativ*, and `zu` takes feminine *Dativ*: **zu meiner Party**."
+    },
+    {
+      "id": "l14-s4-03",
+      "stepId": "step-4",
+      "topic": "Step 4 · Fixed collocations",
+      "type": "match",
+      "promptRu": "Match each noun with the right verb for celebrations:",
+      "pairs": [
+        {
+          "left": "ein Fest",
+          "right": "organisieren"
+        },
+        {
+          "left": "Bescheid",
+          "right": "geben"
+        },
+        {
+          "left": "Gäste",
+          "right": "einladen"
+        },
+        {
+          "left": "viel Glück",
+          "right": "wünschen"
+        }
+      ],
+      "explanationRu": "Key pairs in this lesson: `ein Fest organisieren`, `Bescheid geben`, `Gäste einladen`, `Glück wünschen`."
+    },
+    {
+      "id": "l14-s4-04",
+      "stepId": "step-4",
+      "topic": "Step 4 · Writing letters in Switzerland",
+      "type": "choice",
+      "promptRu": "How do you format the sign-off in a formal Swiss invitation?",
+      "options": [
+        "Freundliche Grüsse",
+        "Freundliche Grüsse,",
+        "Freundliche Grüsse!",
+        "Freundliche Grüsse."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Switzerland, no comma, full stop, or exclamation mark is placed after the sign-off `Freundliche Grüsse`."
+    },
+    {
+      "id": "l14-s5-01",
+      "stepId": "step-5",
+      "topic": "Step 5 · Holiday greetings",
+      "type": "match",
+      "promptRu": "Match the right greeting to each occasion:",
+      "pairs": [
+        {
+          "left": "Easter (Ostern)",
+          "right": "Frohe Ostern!"
+        },
+        {
+          "left": "Christmas (Weihnachten)",
+          "right": "Schöne Weihnachten!"
+        },
+        {
+          "left": "New Year (Neujahr)",
+          "right": "Ein gutes neues Jahr!"
+        },
+        {
+          "left": "Wedding (Hochzeit)",
+          "right": "Wir gratulieren zur Hochzeit!"
+        }
+      ],
+      "explanationRu": "For a wedding use `gratulieren zu + Dativ` (`zur Hochzeit`), for Easter `Frohe Ostern!`, for Christmas `Schöne Weihnachten!`, and for New Year `Ein gutes neues Jahr!`."
+    },
+    {
+      "id": "l14-s5-02",
+      "stepId": "step-5",
+      "topic": "Step 5 · Swiss traditions",
+      "type": "choice",
+      "promptRu": "Who visits children in Switzerland on 6 December, and who brings presents at Christmas?",
+      "options": [
+        "On 6 December — der Samichlaus und der Schmutzli; at Christmas — das Christkind",
+        "On 6 December — der Osterhase; at Christmas — der Samichlaus",
+        "On 6 December — das Christkind; at Christmas — der Schmutzli",
+        "On 6 December — der Christbaum; at Christmas — der Osterhase"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "On 6 December **der Samichlaus und der Schmutzli** visit, and presents `an Weihnachten` in Switzerland are brought by **das Christkind**."
+    },
+    {
+      "id": "l14-s5-03",
+      "stepId": "step-5",
+      "topic": "Step 5 · Posters and Swiss words",
+      "type": "choice",
+      "promptRu": "What does 'Anmeldung: keine Anmeldung nötig' mean on a Swiss notice?",
+      "contextDe": "Infoveranstaltung im BIZ Olten · Thema: Arbeitssuche · Anmeldung: keine Anmeldung nötig",
+      "options": [
+        "No advance registration is needed—you can just come",
+        "Registration by phone a week in advance is mandatory",
+        "The event has been cancelled and registration is closed",
+        "Admission costs 20 francs on registration"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`keine Anmeldung nötig` means 'no registration required'. And `BIZ` is a Swiss career guidance centre (*Berufsinformationszentrum*)."
+    },
+    {
+      "id": "l14-s5-04",
+      "stepId": "step-5",
+      "topic": "Step 5 · Party conversation",
+      "type": "dialogue",
+      "situationRu": "A colleague tells you she is getting married on Saturday and also asks what 'Müesli' means.",
+      "speakerName": "Maria",
+      "speakerLineDe": "Am Samstag heiraten Urs und ich! Kommst du auch an unsere Hochzeit?",
+      "speakerLineRu": "Urs and I are getting married on Saturday! Are you coming to our wedding too?",
+      "options": [
+        "Oh, wunderbar! Herzlichen Glückwunsch! Ich komme sehr gern!",
+        "Frohe Ostern! Ich habe leider Nachtschicht.",
+        "Gute Besserung! Viel Glück beim Zahnarzt.",
+        "Schöne Weihnachten! Ich lade euch zum Apéro ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To news of a wedding, the natural reply is **Herzlichen Glückwunsch!** ('Warm congratulations!') followed by **Ich komme sehr gern!**"
+    },
+    {
+      "id": "l14-s6-01",
+      "stepId": "step-6",
+      "topic": "Summary · Dates and numbers",
+      "type": "cloze",
+      "promptRu": "Fill in the right date forms (`31.` after `am` and `11.` in Nominativ):",
+      "parts": [
+        "Wann fährst du nach Lugano? — Am ",
+        " Juli. Welches Datum ist heute? — Der ",
+        " März."
+      ],
+      "bank": [
+        "einunddreissigsten",
+        "einunddreissigste",
+        "elfte",
+        "elften",
+        "einunddreissigten"
+      ],
+      "answers": [
+        "einunddreissigsten",
+        "elfte"
+      ],
+      "translationRu": "When are you going to Lugano? — On 31 July. What is the date today? — 11 March.",
+      "explanationRu": "After `am` in *Dativ* you need `-sten` (**einunddreissigsten**, with `ss`), and after `Der` in *Nominativ* you need `-te` (**elfte**)."
+    },
+    {
+      "id": "l14-s6-02",
+      "stepId": "step-6",
+      "topic": "Summary · Pronouns in a message",
+      "type": "cloze",
+      "promptRu": "Complete Sonja's message to Leo with the right Akkusativ pronouns:",
+      "parts": [
+        "Hoi Leo! Kannst du ",
+        " später abholen? Mein Velo ist kaputt. Vielleicht kannst du ",
+        " reparieren. Sonja"
+      ],
+      "bank": [
+        "mich",
+        "es",
+        "ihn",
+        "ich",
+        "sie"
+      ],
+      "answers": [
+        "mich",
+        "es"
+      ],
+      "translationRu": "Hi Leo! Can you pick me up later? My bike is broken. Maybe you can repair it. Sonja",
+      "explanationRu": "After `abholen`, 'me' is **mich** (*Akkusativ*). A bicycle in Switzerland is neuter (`das Velo`), so 'it' is **es**."
+    },
+    {
+      "id": "l14-s6-03",
+      "stepId": "step-6",
+      "topic": "Summary · The conjunction denn",
+      "type": "builder",
+      "promptRu": "Complete the reason after 'Galina braucht ein Kleid, …':",
+      "translationRu": "… because she is going to a wedding.",
+      "correctTokens": [
+        "denn",
+        "sie",
+        "geht",
+        "an",
+        "eine",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "gehen",
+        "einer"
+      ],
+      "explanationRu": "After `denn` (position 0), standard word order follows: `sie` (1) + **geht** (2). In Switzerland, going to a wedding uses `an + Akkusativ`: **an eine Hochzeit**."
+    },
+    {
+      "id": "l14-s6-04",
+      "stepId": "step-6",
+      "topic": "Summary · Invitation and werden",
+      "type": "choice",
+      "promptRu": "Which invitation sentence has no errors in `werden`, `einladen`, or the date?",
+      "options": [
+        "Am 3. März werde ich 33 und lade euch herzlich zu meiner Feier ein.",
+        "Am 3. März wird ich 33 und einlade euch herzlich zu meine Feier.",
+        "Im 3. März werde ich 33 und lade ihr herzlich zur Feier ein.",
+        "Am 3. März werdet ich 33 und lade euch herzlich zu meinem Feier ein."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Dates use `Am`, `ich` takes **werde**, `euch` is in *Akkusativ*, `zu` takes *Dativ* (`zu meiner Feier`), and the prefix **ein** goes to the end."
+    }
+  ],
+  "practiceTopics": [
+    {
+      "id": "pt-14-a",
+      "badge": "Section A",
+      "title": "Dates, ordinals, and months",
+      "subtitle": "Ordinalzahlen (1.–31.), am / vom … bis am, seasons, and Fasnacht",
+      "stepId": "step-1"
+    },
+    {
+      "id": "pt-14-b",
+      "badge": "Section B",
+      "title": "Pronouns in Akkusativ and requests",
+      "subtitle": "mich, dich, ihn, es, sie, uns, euch, Sie, für, and asking for help",
+      "stepId": "step-2"
+    },
+    {
+      "id": "pt-14-c",
+      "badge": "Section C",
+      "title": "The conjunction denn, replies, and intonation",
+      "subtitle": "Reasons in position 0, accepting, refusing, and sentence melody",
+      "stepId": "step-3"
+    },
+    {
+      "id": "pt-14-d",
+      "badge": "Section D",
+      "title": "The verb werden and invitations",
+      "subtitle": "Conjugation of werden, einladen zu + Dativ, Apéro, and Swiss letters",
+      "stepId": "step-4"
+    },
+    {
+      "id": "pt-14-e",
+      "badge": "Section E and Summary",
+      "title": "Holidays, posters, and final review",
+      "subtitle": "Ostern, Weihnachten, Silvester, Swiss traditions, BIZ, Müesli, and test",
+      "stepId": "step-5"
+    }
+  ],
+  "practiceExercises": [
+    {
+      "id": "l14-p-01",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Ordinal numbers",
+      "type": "choice",
+      "promptRu": "How do you say 'on 8 May' in German?",
+      "contextDe": "___ Mai kauft Bruno Blumen für Julia.",
+      "options": [
+        "Am achten",
+        "Am achtte",
+        "Am achtten",
+        "Der achte"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The number `8.` has only one `t` (`acht-` + `-e/-en`). After `am` you need *Dativ*: **Am achten Mai**."
+    },
+    {
+      "id": "l14-p-02",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · bis am + date",
+      "type": "choice",
+      "promptRu": "Choose the right Swiss form for 'until 3 October':",
+      "contextDe": "Hast du noch Ferien? — Ja, noch bis am ___ Oktober.",
+      "options": [
+        "dritten",
+        "dritte",
+        "dreiten",
+        "drittsten"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The number `3.` has the irregular stem `dritt-`, and after `bis am` in *Dativ* it takes `-en`: **bis am dritten Oktober**."
+    },
+    {
+      "id": "l14-p-03",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Date in Nominativ",
+      "type": "cloze",
+      "promptRu": "Write the dates in words in Nominativ (`23.08.` and `20.04.`):",
+      "parts": [
+        "23.08. — der ",
+        " August. 20.04. — der ",
+        " April."
+      ],
+      "bank": [
+        "dreiundzwanzigste",
+        "dreiundzwanzigsten",
+        "zwanzigste",
+        "zwanzigsten",
+        "zwanzigte"
+      ],
+      "answers": [
+        "dreiundzwanzigste",
+        "zwanzigste"
+      ],
+      "translationRu": "23.08 is 23 August. 20.04 is 20 April.",
+      "explanationRu": "From 20 upwards use `-ste`. After `der` in *Nominativ*, no `-n` is added: **der dreiundzwanzigste**, **der zwanzigste**."
+    },
+    {
+      "id": "l14-p-04",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Seasons and months",
+      "type": "match",
+      "promptRu": "Match each season with its months:",
+      "pairs": [
+        {
+          "left": "der Frühling (spring)",
+          "right": "März, April, Mai"
+        },
+        {
+          "left": "der Sommer (summer)",
+          "right": "Juni, Juli, August"
+        },
+        {
+          "left": "der Herbst (autumn)",
+          "right": "September, Oktober, November"
+        },
+        {
+          "left": "der Winter (winter)",
+          "right": "Dezember, Januar, Februar"
+        }
+      ],
+      "explanationRu": "All months and seasons are masculine (`der`) and used with `im`: `im Frühling`, `im März`."
+    },
+    {
+      "id": "l14-p-05",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Birthday",
+      "type": "builder",
+      "promptRu": "Build the sentence: 'My birthday is on 4 January':",
+      "translationRu": "My birthday is on 4 January.",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "am",
+        "vierten",
+        "Januar",
+        "Geburtstag"
+      ],
+      "distractors": [
+        "vierte",
+        "im"
+      ],
+      "altAccepted": [
+        [
+          "Am",
+          "vierten",
+          "Januar",
+          "habe",
+          "ich",
+          "Geburtstag"
+        ]
+      ],
+      "explanationRu": "The pattern for 'to have a birthday' is `Ich habe am … Geburtstag`. After `am`, `4.` takes `-ten`: **am vierten Januar**."
+    },
+    {
+      "id": "l14-p-06",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · im or am with geboren",
+      "type": "choice",
+      "promptRu": "Choose the right pair of prepositions for a month and a specific date:",
+      "contextDe": "Ich bin ___ September geboren, und meine Schwester ist ___ 19. Januar geboren.",
+      "options": [
+        "im / am",
+        "am / im",
+        "am / am",
+        "in / an"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Before a month without a day, always use **im** (`im September`); before a specific date, use **am** (`am 19. Januar`)."
+    },
+    {
+      "id": "l14-p-07",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Bruno's calendar",
+      "type": "cloze",
+      "promptRu": "Complete Bruno's calendar with the right date forms (`2.`, `3.`, `10.`):",
+      "parts": [
+        "Vom ",
+        " bis am ",
+        " Mai besucht Bruno Tante Eva in Lugano. Am ",
+        " Mai spielt er Fussball."
+      ],
+      "bank": [
+        "zweiten",
+        "dritten",
+        "zehnten",
+        "zweite",
+        "dritte",
+        "zehnte"
+      ],
+      "answers": [
+        "zweiten",
+        "dritten",
+        "zehnten"
+      ],
+      "translationRu": "From 2 to 3 May Bruno visits Aunt Eva in Lugano. On 10 May he plays football.",
+      "explanationRu": "After `vom`, `bis am`, and `am`, ordinal numbers are in *Dativ* with `-n`: **zweiten**, **dritten**, **zehnten**."
+    },
+    {
+      "id": "l14-p-08",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Asking about a birthday",
+      "type": "dialogue",
+      "situationRu": "A classmate in your German course asks when your birthday is.",
+      "speakerName": "Pavel",
+      "speakerLineDe": "Wann hast du Geburtstag?",
+      "speakerLineRu": "When is your birthday?",
+      "options": [
+        "Am 13. März. Und du?",
+        "Im 13. März. Und du?",
+        "Der 13. März. Und du?",
+        "Bis 13. März. Und du?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "To answer `Wann?` with a specific date, use `Am + date`: **Am 13. März** (*am dreizehnten März*)."
+    },
+    {
+      "id": "l14-p-09",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Dates from 20 upwards",
+      "type": "choice",
+      "promptRu": "Choose the right form for 'on 30 November' (answering Wann?):",
+      "options": [
+        "am dreissigsten November",
+        "am dreissigten November",
+        "am dreissigste November",
+        "im dreissigsten November"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "For dates answering `Wann?`, use `am`, and for ordinals from 20 upwards use `-sten`: **am dreissigsten November**."
+    },
+    {
+      "id": "l14-p-10",
+      "stepId": "step-1",
+      "practiceTopicId": "pt-14-a",
+      "topic": "Section A · Holidays on the calendar",
+      "type": "choice",
+      "promptRu": "Which celebration in Lucerne and Basel is called the 'fifth season' (*die fünfte Jahreszeit*)?",
+      "options": [
+        "die Fasnacht",
+        "der Valentinstag",
+        "der erste Mai",
+        "der Geburtstag"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**die Fasnacht** (spelled without `t` after `s`) is the famous Swiss winter carnival known as *die fünfte Jahreszeit*."
+    },
+    {
+      "id": "l14-p-11",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Akkusativ for ihr",
+      "type": "choice",
+      "promptRu": "Karin writes to her parents in a chat. Which pronoun fits the gap?",
+      "contextDe": "Hallo Mama, hallo Papa, ich besuche ___ am Sonntag. Okay?",
+      "options": [
+        "euch",
+        "ihr",
+        "uns",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The verb `besuchen` takes *Akkusativ*. Addressing parents as 'you (pl.)' (`ihr`) becomes **euch** in *Akkusativ*."
+    },
+    {
+      "id": "l14-p-12",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Replacing in dialogue",
+      "type": "cloze",
+      "promptRu": "Fill in the right Akkusativ pronouns (`der Film` → it; `du` → you):",
+      "parts": [
+        "Den Film musst du sehen, der ist super. Ich habe ",
+        " schon zweimal gesehen. — Ja, klar. Ich hole ",
+        " um 19 Uhr ab."
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "es",
+        "du",
+        "er"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "You must watch this film, it's great. I've already seen it twice. — Yes, sure. I'll pick you up at 7 p.m.",
+      "explanationRu": "`der Film` (masculine) is replaced in *Akkusativ* by **ihn**, and `du` after `abholen` becomes **dich**."
+    },
+    {
+      "id": "l14-p-13",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · The verb mitnehmen",
+      "type": "choice",
+      "promptRu": "Choose the right pronoun in 'Will you take me with you?':",
+      "contextDe": "Ich fahre später in die Stadt. — Wunderbar! Nimmst du ___ mit?",
+      "options": [
+        "mich",
+        "ich",
+        "dich",
+        "uns"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The verb `mitnehmen` takes *Akkusativ* (whom?): `ich` → **mich** (*Nimmst du mich mit?*)."
+    },
+    {
+      "id": "l14-p-14",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Inviting friends",
+      "type": "cloze",
+      "promptRu": "Complete the invitation to Ali and Zoltan (`ihr` → you pl.; `eure Familien` → them):",
+      "parts": [
+        "Hallo Ali, hallo Zoltán, ich lade ",
+        " herzlich zu meinem Geburtstag ein. Bringt auch eure Familien mit. Ich möchte ",
+        " gern kennenlernen."
+      ],
+      "bank": [
+        "euch",
+        "sie",
+        "Sie",
+        "ihr",
+        "uns"
+      ],
+      "answers": [
+        "euch",
+        "sie"
+      ],
+      "translationRu": "Hi Ali, hi Zoltan, I warmly invite you to my birthday. Bring your families too. I want to meet them.",
+      "explanationRu": "For plural friends `ihr`, *Akkusativ* is **euch**, and for plural `eure Familien` ('them') it is lowercase **sie**."
+    },
+    {
+      "id": "l14-p-15",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · A present for Granddad",
+      "type": "cloze",
+      "promptRu": "Complete Irene's message to Paul (`für` + him; `anrufen` + you):",
+      "parts": [
+        "Hallo Paul, Grosspapa wird am Samstag 75. Hast du schon ein Geschenk für ",
+        "? Ich rufe ",
+        " heute Abend an, o.k.?"
+      ],
+      "bank": [
+        "ihn",
+        "dich",
+        "er",
+        "du",
+        "es"
+      ],
+      "answers": [
+        "ihn",
+        "dich"
+      ],
+      "translationRu": "Hi Paul, Granddad turns 75 on Saturday. Do you already have a present for him? I'll call you this evening, okay?",
+      "explanationRu": "After `für` and after `anrufen`, always use *Akkusativ*: `er` → **ihn**, `du` → **dich**."
+    },
+    {
+      "id": "l14-p-16",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Pronoun pairs",
+      "type": "match",
+      "promptRu": "Match each Nominativ pronoun with its Akkusativ form:",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "mich"
+        },
+        {
+          "left": "du",
+          "right": "dich"
+        },
+        {
+          "left": "er",
+          "right": "ihn"
+        },
+        {
+          "left": "wir",
+          "right": "uns"
+        },
+        {
+          "left": "ihr",
+          "right": "euch"
+        }
+      ],
+      "explanationRu": "These are all five personal pronouns that change in *Akkusativ*. The others (`es`, `sie`, `Sie`) stay unchanged."
+    },
+    {
+      "id": "l14-p-17",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · A line for Granddad",
+      "type": "builder",
+      "promptRu": "Build Lilli's warm phrase: 'I love you very much, Granddad':",
+      "translationRu": "I love you very much, Granddad!",
+      "correctTokens": [
+        "Ich",
+        "habe",
+        "dich",
+        "sehr",
+        "gern",
+        "Grosspapi"
+      ],
+      "distractors": [
+        "du",
+        "mich"
+      ],
+      "explanationRu": "The phrase `jemanden sehr gern haben` takes *Akkusativ* (**dich**), and in Switzerland a grandfather is affectionately called **Grosspapi**."
+    },
+    {
+      "id": "l14-p-18",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Replacing neuter nouns",
+      "type": "choice",
+      "promptRu": "Which pronoun replaces `das Hotel «Rössli»` in the reply?",
+      "contextDe": "Kannst du das Hotel «Rössli» empfehlen? — Nein, ich kann ___ nicht empfehlen.",
+      "options": [
+        "es",
+        "ihn",
+        "sie",
+        "er"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`das Hotel` is neuter, so in *Akkusativ* it is replaced by **es** (*Nein, ich kann es nicht empfehlen*)."
+    },
+    {
+      "id": "l14-p-19",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Asking for help",
+      "type": "dialogue",
+      "situationRu": "Your blouse (`die Bluse`) is dirty. Ask your flatmate to wash it.",
+      "speakerName": "Lara",
+      "speakerLineDe": "Ich mache gleich die Waschmaschine an. Brauchst du noch etwas?",
+      "speakerLineRu": "I'm putting the washing machine on now. Do you need anything else?",
+      "options": [
+        "Ja, meine Bluse ist schmutzig. Kannst du sie bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du ihn bitte waschen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du es bitte putzen?",
+        "Ja, meine Bluse ist schmutzig. Kannst du mich bitte waschen?"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Bluse` is feminine → **sie**, and 'to wash clothes' in German is `waschen` (`putzen` is used for cleaning rooms or shoes)."
+    },
+    {
+      "id": "l14-p-20",
+      "stepId": "step-2",
+      "practiceTopicId": "pt-14-b",
+      "topic": "Section B · Replacing feminine nouns",
+      "type": "choice",
+      "promptRu": "In a Swiss hotel someone asks you about reception (`die Reception`). Choose the right reply:",
+      "contextDe": "Wo finde ich die Reception? — Sie finden ___ da hinten.",
+      "options": [
+        "sie",
+        "ihn",
+        "es",
+        "Sie"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "`die Reception` is feminine, so in *Akkusativ* it is replaced by lowercase **sie** (capital `Sie` means formal 'you')."
+    },
+    {
+      "id": "l14-p-21",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · denn and modal verbs",
+      "type": "choice",
+      "promptRu": "Choose the right word order after denn:",
+      "contextDe": "Leo darf nicht fernsehen, ___",
+      "options": [
+        "denn er muss noch lernen.",
+        "denn er noch lernen muss.",
+        "denn muss er noch lernen.",
+        "denn lernen er muss noch."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "The conjunction `denn` is in position 0. It is followed by the subject `er` (1), the modal verb **muss** (2), and the infinitive `lernen` at the end."
+    },
+    {
+      "id": "l14-p-22",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Reason with gern haben",
+      "type": "choice",
+      "promptRu": "Why does Mr Kaiser prefer to drive by car?",
+      "contextDe": "Herr Kaiser fährt lieber mit dem Auto, ___",
+      "options": [
+        "denn er hat Busse und Züge nicht gern.",
+        "denn er Busse und Züge nicht gern hat.",
+        "denn hat er Busse und Züge nicht gern.",
+        "denn er nicht gern hat Busse und Züge."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "After `denn` (position 0), the verb **hat** stands in 2nd position right after `er`, and `nicht gern` closes the clause."
+    },
+    {
+      "id": "l14-p-23",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Joining sentences with denn",
+      "type": "cloze",
+      "promptRu": "Fill in the conjunction and 2nd-position verbs in two reason clauses:",
+      "parts": [
+        "Bob feiert seinen Geburtstag nicht, ",
+        " er ",
+        " Geburtstage nicht wichtig. Mandy organisiert eine Party, denn sie ",
+        " eine neue Wohnung."
+      ],
+      "bank": [
+        "denn",
+        "findet",
+        "hat",
+        "finden",
+        "haben",
+        "oder"
+      ],
+      "answers": [
+        "denn",
+        "findet",
+        "hat"
+      ],
+      "translationRu": "Bob doesn't celebrate his birthday, because he thinks birthdays aren't important. Mandy is having a party, because she has a new flat.",
+      "explanationRu": "The reason is introduced by **denn** (position 0). In 3rd person singular, the verbs stand in 2nd position: `er` **findet**, `sie` **hat**."
+    },
+    {
+      "id": "l14-p-24",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Inversion after denn",
+      "type": "builder",
+      "promptRu": "Complete the reason after 'Herr Illi kann nicht zur Arbeit fahren, …':",
+      "translationRu": "… because the S-Bahn trains aren't running today.",
+      "correctTokens": [
+        "denn",
+        "heute",
+        "fahren",
+        "die",
+        "S-Bahnen",
+        "nicht"
+      ],
+      "distractors": [
+        "fährt",
+        "weil"
+      ],
+      "altAccepted": [
+        [
+          "denn",
+          "die",
+          "S-Bahnen",
+          "fahren",
+          "heute",
+          "nicht"
+        ]
+      ],
+      "explanationRu": "In 1st position after `denn` stands `heute`, so the verb **fahren** (plural for `die S-Bahnen`) stands in 2nd position and `nicht` goes to the end."
+    },
+    {
+      "id": "l14-p-25",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Reason for declining",
+      "type": "builder",
+      "promptRu": "Complete Eduardo's reason after 'Ich kann leider nicht mitkommen, …':",
+      "translationRu": "… because my flight is already on Friday afternoon.",
+      "correctTokens": [
+        "denn",
+        "mein",
+        "Flug",
+        "ist",
+        "schon",
+        "am",
+        "Freitagmittag"
+      ],
+      "distractors": [
+        "im",
+        "sind"
+      ],
+      "explanationRu": "After `denn` comes normal word order: `mein Flug` (1) + **ist** (2) + `schon am Freitagmittag`."
+    },
+    {
+      "id": "l14-p-26",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Statement intonation",
+      "type": "choice",
+      "promptRu": "How does the voice move in the statement 'Ich möchte gern ein Auto kaufen, aber ich habe kein Geld'?",
+      "options": [
+        "At the end of the first part the voice stays level, and at the very end of the sentence it falls",
+        "At the end of the first part the voice drops sharply, and at the end of the sentence it rises",
+        "Both parts are spoken with rising intonation, like a question",
+        "There is no pause between parts, and the voice rises throughout"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In a compound statement with `denn`, `und`, `aber`, `oder`, a level tone at the end of the first part signals continuation, and a fall at the end closes the thought."
+    },
+    {
+      "id": "l14-p-27",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Choice-question intonation with oder",
+      "type": "choice",
+      "promptRu": "How does the choice question 'Trinkst du einen Kaffee oder möchtest du lieber einen Tee?' sound?",
+      "options": [
+        "On the first option (Kaffee) the voice rises, and on the second (Tee) it falls",
+        "On the first option the voice falls, and on the second it rises",
+        "On both options the voice falls",
+        "On both options the voice stays level"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In an alternative question with `oder`, the first option (`einen Kaffee`) rises and the second (`lieber einen Tee`) falls."
+    },
+    {
+      "id": "l14-p-28",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Accepting an invitation",
+      "type": "dialogue",
+      "situationRu": "Your course mates invite you to the Park-Bar on Friday evening, and you are free.",
+      "speakerName": "Joanna",
+      "speakerLineDe": "Wir feiern am Freitag das Ende vom Deutschkurs. Kommst du auch?",
+      "speakerLineRu": "We're celebrating the end of our German course on Friday. Are you coming too?",
+      "options": [
+        "Super Idee! Danke für die Einladung, ich bin dabei!",
+        "Tut mir leid, aber ich komme gern.",
+        "Danke für die Einladung, denn ich bin dabei.",
+        "Leider kann ich nicht kommen. Bis Freitag in der Bar!"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "An enthusiastic acceptance: **Super Idee! Danke für die Einladung, ich bin dabei!** ('Great idea! Thanks for the invitation, count me in!')."
+    },
+    {
+      "id": "l14-p-29",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Phrases for accepting and declining",
+      "type": "match",
+      "promptRu": "Match each German invitation reply with its exact meaning:",
+      "pairs": [
+        {
+          "left": "Ich bin dabei!",
+          "right": "Count me in, I'm coming!"
+        },
+        {
+          "left": "Gebt bitte Bescheid bis 25. November.",
+          "right": "Please let us know by 25 November."
+        },
+        {
+          "left": "Leider kann ich nicht mitkommen.",
+          "right": "Unfortunately I can't come along."
+        },
+        {
+          "left": "Am Freitag habe ich Nachtschicht.",
+          "right": "On Friday I have a night shift."
+        }
+      ],
+      "explanationRu": "These four expressions help you arrange a meeting clearly, let someone know (`Bescheid geben`), and explain when you are busy."
+    },
+    {
+      "id": "l14-p-30",
+      "stepId": "step-3",
+      "practiceTopicId": "pt-14-c",
+      "topic": "Section C · Reason for a trip to Basel",
+      "type": "choice",
+      "promptRu": "Choose the correctly built sentence with denn:",
+      "options": [
+        "Henry fährt am Montag nach Basel, denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel denn es ist Fasnacht.",
+        "Henry fährt am Montag nach Basel, denn es Fasnacht ist.",
+        "Henry fährt am Montag nach Basel, denn ist es Fasnacht."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A comma is required before `denn`, and after `denn` standard word order stays intact: `es` (1) + **ist** (2) + `Fasnacht`."
+    },
+    {
+      "id": "l14-p-31",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · werden in the plural",
+      "type": "choice",
+      "promptRu": "Choose the right form of werden for `wir`:",
+      "contextDe": "Mein Mann und ich, wir ___ dieses Jahr zusammen 65 Jahre alt.",
+      "options": [
+        "werden",
+        "werdet",
+        "wirst",
+        "wird"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "With `wir`, the verb matches the infinitive: **wir werden**."
+    },
+    {
+      "id": "l14-p-32",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · werden with 'Sie'",
+      "type": "choice",
+      "promptRu": "Congratulate Ms Becker on her milestone birthday using the right form of werden:",
+      "contextDe": "Sie ___ heute 80? Herzlichen Glückwunsch, Frau Becker!",
+      "options": [
+        "werden",
+        "wird",
+        "werdet",
+        "wirst"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "For formal `Sie` ('you'), use **werden**: *Sie werden heute 80?*"
+    },
+    {
+      "id": "l14-p-33",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · einladen zu + Dativ",
+      "type": "cloze",
+      "promptRu": "Fill in the right contractions of `zu` + Dativ (`der Geburtstag`, `die Party`, `das Grillfest`):",
+      "parts": [
+        "Ich lade dich ",
+        " Geburtstag, ",
+        " Party und ",
+        " Grillfest ein."
+      ],
+      "bank": [
+        "zum",
+        "zur",
+        "zum",
+        "zu",
+        "zur"
+      ],
+      "answers": [
+        "zum",
+        "zur",
+        "zum"
+      ],
+      "translationRu": "I invite you to my birthday, to the party, and to the barbecue.",
+      "explanationRu": "After `zu` comes *Dativ*: masculine and neuter (`der Geburtstag`, `das Grillfest`) give **zum** (*zu dem*), and feminine (`die Party`) gives **zur** (*zu der*)."
+    },
+    {
+      "id": "l14-p-34",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Age with werden",
+      "type": "builder",
+      "promptRu": "Build Vanessa's sentence: 'On Thursday I turn 30':",
+      "translationRu": "On Thursday I turn 30.",
+      "correctTokens": [
+        "Am",
+        "Donnerstag",
+        "werde",
+        "ich",
+        "dreissig"
+      ],
+      "distractors": [
+        "wird",
+        "bin"
+      ],
+      "altAccepted": [
+        [
+          "Ich",
+          "werde",
+          "am",
+          "Donnerstag",
+          "dreissig"
+        ]
+      ],
+      "explanationRu": "The time expression `Am Donnerstag` is in 1st position, the verb **werde** (for `ich`) is in 2nd position, followed by the subject `ich`."
+    },
+    {
+      "id": "l14-p-35",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Phrase from an invitation",
+      "type": "builder",
+      "promptRu": "Build the phrase from a summer party invitation: 'We are looking forward to many guests':",
+      "translationRu": "We are looking forward to many guests.",
+      "correctTokens": [
+        "Wir",
+        "freuen",
+        "uns",
+        "auf",
+        "viele",
+        "Gäste"
+      ],
+      "distractors": [
+        "euch",
+        "zu"
+      ],
+      "explanationRu": "The verb `sich freuen auf + Akkusativ` ('to look forward to'): with `wir` the reflexive pronoun is **uns**."
+    },
+    {
+      "id": "l14-p-36",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Farewell Apéro in Switzerland",
+      "type": "choice",
+      "promptRu": "Alexandra Bächli is leaving her job in Switzerland and invites colleagues to her office. What does 'Apéro' mean?",
+      "contextDe": "Am Freitag ist mein letzter Arbeitstag. Ich lade Sie alle zum Apéro ein.",
+      "options": [
+        "A light reception with drinks and snacks for an occasion",
+        "A formal job interview with the company director",
+        "An annual report on the last working day",
+        "A ticket for a celebratory dinner at a restaurant"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**der Apéro** is an important Swiss tradition: an informal reception with drinks and snacks at work, after a wedding, or before dinner."
+    },
+    {
+      "id": "l14-p-37",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Structure of an invitation",
+      "type": "match",
+      "promptRu": "Match each part of an invitation with the fitting line from a letter:",
+      "pairs": [
+        {
+          "left": "Anrede (greeting)",
+          "right": "Liebe Kolleginnen und Kollegen"
+        },
+        {
+          "left": "Grund (occasion)",
+          "right": "Am Freitag ist mein letzter Arbeitstag."
+        },
+        {
+          "left": "Zeit und Ort (time and place)",
+          "right": "am Freitag, 29.3., um 15 Uhr in meinem Büro"
+        },
+        {
+          "left": "Bitte um Antwort (request to reply)",
+          "right": "Bitte geben Sie bis Mittwoch Bescheid."
+        }
+      ],
+      "explanationRu": "This order of blocks makes any invitation clear at a glance."
+    },
+    {
+      "id": "l14-p-38",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Formatting a letter in Switzerland",
+      "type": "choice",
+      "promptRu": "How is a formal email invitation usually started in Switzerland?",
+      "options": [
+        "No comma is placed after 'Liebe Mitarbeiterinnen und Mitarbeiter', and the next line starts with a capital letter",
+        "An exclamation mark is always placed after the greeting, and the next line starts with a lowercase letter",
+        "A full stop is placed after the greeting, followed by the sender's surname",
+        "No greeting is used at all in invitations in Switzerland"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Swiss business letters and emails, the comma after the greeting (`Liebe Mitarbeiterinnen und Mitarbeiter`) is usually omitted, and the text starts with a capital letter (*Ganz herzlich möchten wir Sie…*)."
+    },
+    {
+      "id": "l14-p-39",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Inviting a colleague",
+      "type": "dialogue",
+      "situationRu": "Your birthday is on 4 April. You invite a colleague for Wienerli and potato salad in the canteen.",
+      "speakerName": "Ms Kunze",
+      "speakerLineDe": "Hallo! Du feierst nächste Woche deinen Geburtstag, oder?",
+      "speakerLineRu": "Hi! You're celebrating your birthday next week, aren't you?",
+      "options": [
+        "Ja, genau! Ich lade dich am 4. April um 12.30 Uhr zu Wienerli und Kartoffelsalat in die Cafeteria ein.",
+        "Ja, genau! Ich einlade dich im 4. April um 12.30 Uhr in Cafeteria.",
+        "Ja, genau! Du wirst am 4. April 30 und ich gebe dir Bescheid.",
+        "Nein, ich habe keinen Geburtstag, denn ich bin verheiratet."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In `einladen`, the prefix **ein** goes to the end, the date uses `am 4. April`, and inviting someone to food uses `zu`: **zu Wienerli und Kartoffelsalat**."
+    },
+    {
+      "id": "l14-p-40",
+      "stepId": "step-4",
+      "practiceTopicId": "pt-14-d",
+      "topic": "Section D · Topic verbs",
+      "type": "cloze",
+      "promptRu": "Fill in the right verbs in the fixed collocations:",
+      "parts": [
+        "Am Samstag möchte ich meinen Geburtstag ",
+        ". Zuerst muss ich eine Einladung ",
+        " und ein Geschenk ",
+        "."
+      ],
+      "bank": [
+        "feiern",
+        "schreiben",
+        "kaufen",
+        "nehmen",
+        "freuen"
+      ],
+      "answers": [
+        "feiern",
+        "schreiben",
+        "kaufen"
+      ],
+      "translationRu": "On Saturday I want to celebrate my birthday. First I need to write an invitation and buy a present.",
+      "explanationRu": "The right pairs are `Geburtstag feiern`, `eine Einladung schreiben`, `ein Geschenk kaufen`."
+    },
+    {
+      "id": "l14-p-41",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Easter in Switzerland",
+      "type": "choice",
+      "promptRu": "What is the Swiss Easter game 'Eiertütsche' that Mia talks about?",
+      "options": [
+        "Players tap boiled Easter eggs against each other: the winner is the one whose egg stays intact",
+        "Children race to bake Easter cake and plaited Zopf bread",
+        "Families set off fireworks in the garden on Easter morning",
+        "Players give each other flowers and write cards"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In **Eiertütsche**, everyone takes a boiled egg and taps it against others (*Peng, peng, peng!*): *Sind am Ende alle anderen Eier kaputt und nur dein Ei nicht? Dann hast du gewonnen!*"
+    },
+    {
+      "id": "l14-p-42",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Zuckerfest traditions",
+      "type": "choice",
+      "promptRu": "Which fact about 'Zuckerfest' (Şeker Bayramı) from Pinar's story is true?",
+      "options": [
+        "It begins on the first day after Ramadan, lasts three days, and children receive gifts and sweets",
+        "It begins on the first day of Ramadan and lasts three weeks",
+        "It is celebrated on 7 January under the New Year tree",
+        "At this festival children search the garden for chocolate bunnies"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "Pinar explains: *Das Zuckerfest beginnt am ersten Tag nach dem Ramadan und dauert drei Tage. Die Kinder bekommen Geschenke und Süssigkeiten.*"
+    },
+    {
+      "id": "l14-p-43",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · The preposition an with holidays",
+      "type": "choice",
+      "promptRu": "Which preposition is typically placed before holiday names in Switzerland?",
+      "contextDe": "___ Weihnachten bekommen alle Geschenke, und ___ Silvester gibt es ein Feuerwerk.",
+      "options": [
+        "An / an",
+        "Im / im",
+        "Auf / auf",
+        "Bei / bei"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In the Swiss standard, `Weihnachten`, `Ostern`, and `Silvester` take the preposition **an**: *An Weihnachten*, *An Ostern*, *An Silvester*."
+    },
+    {
+      "id": "l14-p-44",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Swiss words",
+      "type": "match",
+      "promptRu": "Match each Swiss word with its meaning:",
+      "pairs": [
+        {
+          "left": "der Samichlaus",
+          "right": "Saint Nicholas, who visits on 6 December"
+        },
+        {
+          "left": "der Zopf",
+          "right": "plaited Sunday bread"
+        },
+        {
+          "left": "die Finken",
+          "right": "house slippers"
+        },
+        {
+          "left": "der Cervelat",
+          "right": "Swiss sausage for grilling"
+        }
+      ],
+      "explanationRu": "These four words appear constantly in everyday and festive life in Switzerland."
+    },
+    {
+      "id": "l14-p-45",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Müesli or Müsli?",
+      "type": "choice",
+      "promptRu": "Why is muesli spelled 'das Müesli' in Switzerland instead of 'Müsli'?",
+      "options": [
+        "The word 'Müsli' in Swiss dialect means 'little mouse'",
+        "Switzerland does not use the letter ü at all",
+        "'Müesli' is the plural form and 'Müsli' is the singular",
+        "'Müesli' refers only to Easter breakfast"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "In Swiss dialect, `Müsli` means 'little mouse' (*kleine Maus*), so the famous Zurich dish is spelled with `ue`: **das Müesli**."
+    },
+    {
+      "id": "l14-p-46",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Swiss event posters",
+      "type": "choice",
+      "promptRu": "Akram is finishing school soon and looking for a future profession. Which event suits him?",
+      "options": [
+        "Nacht der Ausbildung in Basel — over 40 Lehrberufe, talking to Lernende and Berufsbildner",
+        "Hochzeitsmesse Bern — bridal fashion and workshops for Coiffeusen and Floristinnen",
+        "Sommerparty am See — party with a DJ, tickets 20 francs",
+        "Malschule Kunterbunt — Easter egg painting for children"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "At **Nacht der Ausbildung**, companies introduce school-leavers to over 40 dual-training professions (*Lehrberufe*) and let them talk to apprentices (*Lernende*) and trainers (*Berufsbildner*)."
+    },
+    {
+      "id": "l14-p-47",
+      "stepId": "step-5",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Section E · Finding services in Switzerland",
+      "type": "choice",
+      "promptRu": "Reto is currently unemployed and wants to learn how to write strong CVs/applications (Bewerbungen). Where should he go?",
+      "options": [
+        "To the free session 'Die Bewerbung – Werbung für mich' at BIZ Olten (keine Anmeldung nötig)",
+        "To the Autogarage to pick up his car after repair",
+        "To the children's party with Clown Konrad",
+        "To the Hochzeitsmesse Bern wedding fair"
+      ],
+      "correctIndex": 0,
+      "explanationRu": "**BIZ** (*Berufsinformationszentrum*) is the public career guidance centre in Switzerland that regularly runs free sessions on `Arbeitssuche` and `Bewerbung`."
+    },
+    {
+      "id": "l14-p-48",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Summary · Wedding anniversary",
+      "type": "cloze",
+      "promptRu": "Reconstruct the short story about Maria and Urs's anniversary:",
+      "parts": [
+        "Am 24. ",
+        " sind Maria und Urs zehn Jahre verheiratet. Urs kauft ",
+        " für Maria und sagt: «Ich ",
+        " dich.» Ihren Hochzeitstag ",
+        " sie mit der ganzen Familie."
+      ],
+      "bank": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern",
+        "Geschenk",
+        "Glückwunsch"
+      ],
+      "answers": [
+        "August",
+        "Blumen",
+        "liebe",
+        "feiern"
+      ],
+      "translationRu": "On 24 August it is Maria and Urs's tenth wedding anniversary. Urs buys flowers for Maria and says: 'I love you.' They celebrate their anniversary with the whole family.",
+      "explanationRu": "Check both meaning and grammar: `am 24. August`, `Blumen kaufen`, `Ich liebe dich` (*Akkusativ*), `den Hochzeitstag feiern`."
+    },
+    {
+      "id": "l14-p-49",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Summary · Wedding congratulations",
+      "type": "builder",
+      "promptRu": "Build the greeting: 'We warmly congratulate you on your wedding':",
+      "translationRu": "We warmly congratulate you on your wedding!",
+      "correctTokens": [
+        "Wir",
+        "gratulieren",
+        "herzlich",
+        "zur",
+        "Hochzeit"
+      ],
+      "distractors": [
+        "zum",
+        "für"
+      ],
+      "explanationRu": "The verb `gratulieren` takes `zu + Dativ`: feminine `die Hochzeit` gives **zur Hochzeit**."
+    },
+    {
+      "id": "l14-p-50",
+      "stepId": "step-6",
+      "practiceTopicId": "pt-14-e",
+      "topic": "Summary · Birthday wishes",
+      "type": "dialogue",
+      "situationRu": "Your friend Walter has his birthday today. Choose a natural greeting.",
+      "speakerName": "Walter",
+      "speakerLineDe": "Schön, dass ihr alle da seid! Kommt herein, die Torte ist schon fertig!",
+      "speakerLineRu": "How lovely that you all came! Come in, the cake is ready!",
+      "options": [
+        "Alles Gute zum Geburtstag, Walter! Wir wünschen dir viel Glück und vor allem Gesundheit!",
+        "Gute Besserung, Walter! Ich habe dir einen Termin gemacht.",
+        "Frohe Ostern, Walter! Der Osterhase hat ein Geschenk versteckt.",
+        "Gut gemacht, Walter! Bitte gib bis Montag Bescheid."
+      ],
+      "correctIndex": 0,
+      "explanationRu": "A classic birthday wish combination: **Alles Gute zum Geburtstag!** + **Wir wünschen dir viel Glück und vor allem Gesundheit!**"
+    }
+  ],
+  "cards": [
+    {
+      "id": "l14-geburtstag",
+      "section": "Foto",
+      "article": "der",
+      "word": "Geburtstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "birthday",
+      "exampleDe": "Wer hat heute Geburtstag? — Walter!",
+      "exampleRu": "Whose birthday is it today? — Walter's!"
+    },
+    {
+      "id": "l14-reifen",
+      "section": "Foto",
+      "article": "der",
+      "word": "Reifen",
+      "wordNote": "-",
+      "partOfSpeech": "noun",
+      "translationRu": "hoop; tyre",
+      "exampleDe": "Tim schenkt Walter einen Hula-Hoop-Reifen.",
+      "exampleRu": "Tim gives Walter a hula hoop."
+    },
+    {
+      "id": "l14-finken",
+      "section": "Foto",
+      "article": "die (Pl.)",
+      "word": "Finken",
+      "wordNote": "Pl.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "house slippers",
+      "exampleDe": "Sofia, Lara und Lili schenken Walter Finken.",
+      "exampleRu": "Sofia, Lara, and Lilli give Walter house slippers."
+    },
+    {
+      "id": "l14-erzaehlen",
+      "section": "Foto",
+      "article": null,
+      "word": "erzählen",
+      "wordNote": "hat erzählt",
+      "partOfSpeech": "verb",
+      "translationRu": "to tell, recount",
+      "exampleDe": "Tim erzählt von seiner neuen Stelle in der Schweiz.",
+      "exampleRu": "Tim tells about his new job in Switzerland."
+    },
+    {
+      "id": "l14-feiern",
+      "section": "Foto",
+      "article": null,
+      "word": "feiern",
+      "wordNote": "hat gefeiert",
+      "partOfSpeech": "verb",
+      "translationRu": "to celebrate",
+      "exampleDe": "Die Freunde feiern heute nicht nur Geburtstag.",
+      "exampleRu": "Today the friends are not only celebrating a birthday."
+    },
+    {
+      "id": "l14-abschied",
+      "section": "Foto",
+      "article": "der",
+      "word": "Abschied",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "farewell, goodbye",
+      "exampleDe": "Sie feiern auch Abschied, denn Lara reist nach Hause.",
+      "exampleRu": "They are also celebrating a farewell, because Lara is travelling home."
+    },
+    {
+      "id": "l14-bald",
+      "section": "Foto",
+      "article": null,
+      "word": "bald",
+      "partOfSpeech": "adv",
+      "translationRu": "soon",
+      "exampleDe": "Lara und Tim reisen bald nach Hause.",
+      "exampleRu": "Lara and Tim are travelling home soon."
+    },
+    {
+      "id": "l14-beginnen",
+      "section": "Foto",
+      "article": null,
+      "word": "beginnen",
+      "wordNote": "hat begonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "to begin, start",
+      "exampleDe": "Tim beginnt bald eine Ausbildung.",
+      "exampleRu": "Tim is starting his training soon."
+    },
+    {
+      "id": "l14-glueck",
+      "section": "Foto",
+      "article": "das",
+      "word": "Glück",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "luck, happiness",
+      "exampleDe": "Ich wünsche dir viel Glück!",
+      "exampleRu": "I wish you lots of luck/happiness!"
+    },
+    {
+      "id": "l14-wuenschen",
+      "section": "Foto",
+      "article": null,
+      "word": "wünschen",
+      "wordNote": "hat gewünscht; (sich) wünschen",
+      "partOfSpeech": "verb",
+      "translationRu": "to wish",
+      "exampleDe": "Ich wünsche dir vor allem Gesundheit.",
+      "exampleRu": "Above all, I wish you good health."
+    },
+    {
+      "id": "l14-gratulieren",
+      "section": "Foto",
+      "article": null,
+      "word": "gratulieren",
+      "wordNote": "hat gratuliert; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "to congratulate",
+      "exampleDe": "Alles Gute zum Geburtstag! Ich gratuliere!",
+      "exampleRu": "Happy birthday! Congratulations!"
+    },
+    {
+      "id": "l14-glueckwunsch",
+      "section": "Foto",
+      "article": "der",
+      "word": "Glückwunsch",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "congratulation, good wish",
+      "exampleDe": "Herzlichen Glückwunsch zum Geburtstag!",
+      "exampleRu": "Warm congratulations on your birthday!"
+    },
+    {
+      "id": "l14-januar",
+      "section": "A",
+      "article": "der",
+      "word": "Januar",
+      "wordNote": "im Januar",
+      "partOfSpeech": "noun",
+      "translationRu": "January",
+      "exampleDe": "Am 15. Januar fängt Tim mit der Arbeit an.",
+      "exampleRu": "On 15 January Tim starts work."
+    },
+    {
+      "id": "l14-februar",
+      "section": "A",
+      "article": "der",
+      "word": "Februar",
+      "wordNote": "im Februar",
+      "partOfSpeech": "noun",
+      "translationRu": "February",
+      "exampleDe": "Ich habe am 11. Februar Geburtstag.",
+      "exampleRu": "My birthday is on 11 February."
+    },
+    {
+      "id": "l14-maerz",
+      "section": "A",
+      "article": "der",
+      "word": "März",
+      "wordNote": "im März",
+      "partOfSpeech": "noun",
+      "translationRu": "March",
+      "exampleDe": "Wann hast du Geburtstag? — Am 13. März.",
+      "exampleRu": "When is your birthday? — On 13 March."
+    },
+    {
+      "id": "l14-april",
+      "section": "A",
+      "article": "der",
+      "word": "April",
+      "wordNote": "im April",
+      "partOfSpeech": "noun",
+      "translationRu": "April",
+      "exampleDe": "Ich bin am 29. April geboren.",
+      "exampleRu": "I was born on 29 April."
+    },
+    {
+      "id": "l14-mai",
+      "section": "A",
+      "article": "der",
+      "word": "Mai",
+      "wordNote": "im Mai",
+      "partOfSpeech": "noun",
+      "translationRu": "May",
+      "exampleDe": "Ich habe am 5. Mai Geburtstag.",
+      "exampleRu": "My birthday is on 5 May."
+    },
+    {
+      "id": "l14-juni",
+      "section": "A",
+      "article": "der",
+      "word": "Juni",
+      "wordNote": "im Juni",
+      "partOfSpeech": "noun",
+      "translationRu": "June",
+      "exampleDe": "Ich habe am 16. Juni Geburtstag.",
+      "exampleRu": "My birthday is on 16 June."
+    },
+    {
+      "id": "l14-juli",
+      "section": "A",
+      "article": "der",
+      "word": "Juli",
+      "wordNote": "im Juli",
+      "partOfSpeech": "noun",
+      "translationRu": "July",
+      "exampleDe": "Ich bin am 20. Juli geboren.",
+      "exampleRu": "I was born on 20 July."
+    },
+    {
+      "id": "l14-august",
+      "section": "A",
+      "article": "der",
+      "word": "August",
+      "wordNote": "im August",
+      "partOfSpeech": "noun",
+      "translationRu": "August",
+      "exampleDe": "Ich habe im August Geburtstag.",
+      "exampleRu": "My birthday is in August."
+    },
+    {
+      "id": "l14-september",
+      "section": "A",
+      "article": "der",
+      "word": "September",
+      "wordNote": "im September",
+      "partOfSpeech": "noun",
+      "translationRu": "September",
+      "exampleDe": "Ich bin im September geboren.",
+      "exampleRu": "I was born in September."
+    },
+    {
+      "id": "l14-oktober",
+      "section": "A",
+      "article": "der",
+      "word": "Oktober",
+      "wordNote": "im Oktober",
+      "partOfSpeech": "noun",
+      "translationRu": "October",
+      "exampleDe": "Ich habe im Oktober Geburtstag.",
+      "exampleRu": "My birthday is in October."
+    },
+    {
+      "id": "l14-november",
+      "section": "A",
+      "article": "der",
+      "word": "November",
+      "wordNote": "im November",
+      "partOfSpeech": "noun",
+      "translationRu": "November",
+      "exampleDe": "Am 30. November reist Lara nach Hause.",
+      "exampleRu": "On 30 November Lara travels home."
+    },
+    {
+      "id": "l14-dezember",
+      "section": "A",
+      "article": "der",
+      "word": "Dezember",
+      "wordNote": "im Dezember",
+      "partOfSpeech": "noun",
+      "translationRu": "December",
+      "exampleDe": "Ich bin am 6. Dezember geboren.",
+      "exampleRu": "I was born on 6 December."
+    },
+    {
+      "id": "l14-erste",
+      "section": "A",
+      "article": null,
+      "word": "erste",
+      "wordNote": "1. / am ersten",
+      "partOfSpeech": "adj",
+      "translationRu": "first",
+      "exampleDe": "Ich habe am ersten Januar Geburtstag.",
+      "exampleRu": "My birthday is on the first of January."
+    },
+    {
+      "id": "l14-zweite",
+      "section": "A",
+      "article": null,
+      "word": "zweite",
+      "wordNote": "2. / am zweiten",
+      "partOfSpeech": "adj",
+      "translationRu": "second",
+      "exampleDe": "Ich habe am zweiten Januar Geburtstag.",
+      "exampleRu": "My birthday is on the second of January."
+    },
+    {
+      "id": "l14-dritte",
+      "section": "A",
+      "article": null,
+      "word": "dritte",
+      "wordNote": "3. / am dritten",
+      "partOfSpeech": "adj",
+      "translationRu": "third",
+      "exampleDe": "Ich habe am dritten Januar Geburtstag.",
+      "exampleRu": "My birthday is on the third of January."
+    },
+    {
+      "id": "l14-blume",
+      "section": "A",
+      "article": "die",
+      "word": "Blume",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "flower",
+      "exampleDe": "Am 14. Februar soll man Blumen kaufen.",
+      "exampleRu": "On 14 February it's worth buying flowers."
+    },
+    {
+      "id": "l14-fasnacht",
+      "section": "A",
+      "article": "die",
+      "word": "Fasnacht",
+      "wordNote": "Sg.; an der Fasnacht",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "carnival, Fasnacht",
+      "exampleDe": "Die Fasnacht dauert in diesem Jahr bis am 28. Februar.",
+      "exampleRu": "This year carnival lasts until 28 February."
+    },
+    {
+      "id": "l14-veranstaltung",
+      "section": "A",
+      "article": "die",
+      "word": "Veranstaltung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "event",
+      "exampleDe": "Hier finden Sie alle Infos und Veranstaltungen.",
+      "exampleRu": "Here you will find all information and events."
+    },
+    {
+      "id": "l14-letzte",
+      "section": "A",
+      "article": null,
+      "word": "letzte",
+      "wordNote": "letzter, letzte, letztes",
+      "partOfSpeech": "adj",
+      "translationRu": "last",
+      "exampleDe": "Die letzten beiden Fasnachtstage sind am 27. und 28. Februar.",
+      "exampleRu": "The last two days of carnival fall on 27 and 28 February."
+    },
+    {
+      "id": "l14-mitmachen",
+      "section": "A",
+      "article": null,
+      "word": "mitmachen",
+      "wordNote": "hat mitgemacht",
+      "partOfSpeech": "verb",
+      "translationRu": "to take part, participate",
+      "exampleDe": "Machen Sie mit und schreiben Sie uns!",
+      "exampleRu": "Take part and write to us!"
+    },
+    {
+      "id": "l14-feiertag",
+      "section": "A",
+      "article": "der",
+      "word": "Feiertag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "public holiday",
+      "exampleDe": "Was machen Sie an diesem Feiertag?",
+      "exampleRu": "What are you doing on this public holiday?"
+    },
+    {
+      "id": "l14-juhui",
+      "section": "A",
+      "article": null,
+      "word": "Juhui",
+      "partOfSpeech": "phrase",
+      "isSwiss": true,
+      "translationRu": "Hooray!",
+      "exampleDe": "Juhui! Vom 11. bis am 16. Mai habe ich Ferien!",
+      "exampleRu": "Hooray! From 11 to 16 May I'm on holiday!"
+    },
+    {
+      "id": "l14-autogarage",
+      "section": "A",
+      "article": "die",
+      "word": "Autogarage",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "car repair garage",
+      "exampleDe": "Am fünften Mai holt Bruno sein Auto in der Autogarage ab.",
+      "exampleRu": "On 5 May Bruno picks up his car from the garage."
+    },
+    {
+      "id": "l14-grosspapi",
+      "section": "B",
+      "article": "der",
+      "word": "Grosspapi",
+      "wordNote": "-s / der Grosspapa",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "granddad, grandfather",
+      "exampleDe": "Ich habe dich sehr gern, Grosspapi!",
+      "exampleRu": "I love you very much, Granddad!"
+    },
+    {
+      "id": "l14-geschenk",
+      "section": "B",
+      "article": "das",
+      "word": "Geschenk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "present, gift",
+      "exampleDe": "Wir brauchen ein Geschenk für Andrej.",
+      "exampleRu": "We need a present for Andrej."
+    },
+    {
+      "id": "l14-lieben",
+      "section": "B",
+      "article": null,
+      "word": "lieben",
+      "wordNote": "hat geliebt",
+      "partOfSpeech": "verb",
+      "translationRu": "to love",
+      "exampleDe": "Ich liebe dich!",
+      "exampleRu": "I love you!"
+    },
+    {
+      "id": "l14-wunderbar",
+      "section": "B",
+      "article": null,
+      "word": "wunderbar",
+      "partOfSpeech": "adj",
+      "translationRu": "wonderful, lovely",
+      "exampleDe": "Wunderbar! Deine Schwester kommt auch.",
+      "exampleRu": "Wonderful! Your sister is coming too."
+    },
+    {
+      "id": "l14-dessert",
+      "section": "B",
+      "article": "das",
+      "word": "Dessert",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "dessert",
+      "exampleDe": "Wir müssen noch das Dessert machen.",
+      "exampleRu": "We still need to make the dessert."
+    },
+    {
+      "id": "l14-putzen",
+      "section": "B",
+      "article": null,
+      "word": "putzen",
+      "wordNote": "hat geputzt",
+      "partOfSpeech": "verb",
+      "translationRu": "to clean",
+      "exampleDe": "Wir müssen noch das Bad putzen.",
+      "exampleRu": "We still need to clean the bathroom."
+    },
+    {
+      "id": "l14-laptop",
+      "section": "B",
+      "article": "der",
+      "word": "Laptop",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "translationRu": "laptop",
+      "exampleDe": "Mein Laptop ist kaputt. Kannst du ihn reparieren?",
+      "exampleRu": "My laptop is broken. Can you repair it?"
+    },
+    {
+      "id": "l14-schmutzig",
+      "section": "B",
+      "article": null,
+      "word": "schmutzig",
+      "partOfSpeech": "adj",
+      "translationRu": "dirty",
+      "exampleDe": "Meine Bluse ist schmutzig.",
+      "exampleRu": "My blouse is dirty."
+    },
+    {
+      "id": "l14-waschen",
+      "section": "B",
+      "article": null,
+      "word": "waschen",
+      "wordNote": "wäschst, wäscht, hat gewaschen",
+      "partOfSpeech": "verb",
+      "translationRu": "to wash",
+      "exampleDe": "Kannst du die Bluse bitte waschen?",
+      "exampleRu": "Could you please wash the blouse?"
+    },
+    {
+      "id": "l14-denn",
+      "section": "C",
+      "article": null,
+      "word": "denn",
+      "wordNote": "conjunction (position 0)",
+      "partOfSpeech": "phrase",
+      "translationRu": "because, for",
+      "exampleDe": "Sie feiern Abschied, denn Lara und Tim reisen nach Hause.",
+      "exampleRu": "They are celebrating their farewell, because Lara and Tim are travelling home."
+    },
+    {
+      "id": "l14-feier",
+      "section": "C",
+      "article": "die",
+      "word": "Feier",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "party, celebration",
+      "exampleDe": "Lara und Tim organisieren eine Abschiedsfeier.",
+      "exampleRu": "Lara and Tim are organising a farewell party."
+    },
+    {
+      "id": "l14-organisieren",
+      "section": "C",
+      "article": null,
+      "word": "organisieren",
+      "wordNote": "hat organisiert",
+      "partOfSpeech": "verb",
+      "translationRu": "to organise",
+      "exampleDe": "Mandy organisiert eine Party für ihre Freunde.",
+      "exampleRu": "Mandy is organising a party for her friends."
+    },
+    {
+      "id": "l14-bescheid-geben",
+      "section": "C",
+      "article": null,
+      "word": "Bescheid geben",
+      "wordNote": "gibst Bescheid, hat Bescheid gegeben",
+      "partOfSpeech": "phrase",
+      "translationRu": "to let know",
+      "exampleDe": "Gebt bitte Bescheid bis 25. November.",
+      "exampleRu": "Please let us know by 25 November."
+    },
+    {
+      "id": "l14-schicht",
+      "section": "C",
+      "article": "die",
+      "word": "Schicht",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "shift (at work)",
+      "exampleDe": "Am Freitag habe ich Nachtschicht.",
+      "exampleRu": "On Friday I have a night shift."
+    },
+    {
+      "id": "l14-werden",
+      "section": "D",
+      "article": null,
+      "word": "werden",
+      "wordNote": "du wirst, er wird, ist geworden",
+      "partOfSpeech": "verb",
+      "translationRu": "to become; to turn (age)",
+      "exampleDe": "Am Donnerstag werde ich 30.",
+      "exampleRu": "On Thursday I turn 30."
+    },
+    {
+      "id": "l14-sich-freuen",
+      "section": "D",
+      "article": null,
+      "word": "sich freuen",
+      "wordNote": "hat sich gefreut; auf + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "to be glad, look forward to",
+      "exampleDe": "Kannst du kommen? Ich würde mich freuen.",
+      "exampleRu": "Can you come? I would be very pleased."
+    },
+    {
+      "id": "l14-fest",
+      "section": "D",
+      "article": "das",
+      "word": "Fest",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "festival, celebration",
+      "exampleDe": "Einladung zum Sommerfest im Kindergarten «Regenbogen».",
+      "exampleRu": "Invitation to the summer festival at the Rainbow kindergarten."
+    },
+    {
+      "id": "l14-herzlich",
+      "section": "D",
+      "article": null,
+      "word": "herzlich",
+      "partOfSpeech": "adj",
+      "translationRu": "warm, cordial",
+      "exampleDe": "Wir laden alle herzlich zu diesem Fest ein.",
+      "exampleRu": "We warmly invite everyone to this celebration."
+    },
+    {
+      "id": "l14-flohmarkt",
+      "section": "D",
+      "article": "der",
+      "word": "Flohmarkt",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "flea market",
+      "exampleDe": "Am Samstag ist Sommerfest mit Kinderflohmarkt.",
+      "exampleRu": "On Saturday there is a summer festival with a children's flea market."
+    },
+    {
+      "id": "l14-gast",
+      "section": "D",
+      "article": "der",
+      "word": "Gast",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "guest",
+      "exampleDe": "Wir freuen uns auf viele Gäste.",
+      "exampleRu": "We are glad to welcome many guests."
+    },
+    {
+      "id": "l14-grund",
+      "section": "D",
+      "article": "der",
+      "word": "Grund",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "translationRu": "reason, occasion",
+      "exampleDe": "Nennen Sie den Grund für die Einladung.",
+      "exampleRu": "State the reason for the invitation."
+    },
+    {
+      "id": "l14-antwort",
+      "section": "D",
+      "article": "die",
+      "word": "Antwort",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "reply, answer",
+      "exampleDe": "Bitten Sie in der Einladung um Antwort.",
+      "exampleRu": "Ask for a reply in the invitation."
+    },
+    {
+      "id": "l14-bitten",
+      "section": "D",
+      "article": null,
+      "word": "bitten",
+      "wordNote": "hat gebeten; um + Akk.",
+      "partOfSpeech": "verb",
+      "translationRu": "to ask, request",
+      "exampleDe": "Ich bitte Sie um eine kurze Antwort bis Montag.",
+      "exampleRu": "I kindly ask you for a short reply by Monday."
+    },
+    {
+      "id": "l14-einladen",
+      "section": "D",
+      "article": null,
+      "word": "einladen",
+      "wordNote": "lädst ein, lädt ein, hat eingeladen; zu + Dat.",
+      "partOfSpeech": "verb",
+      "translationRu": "to invite",
+      "exampleDe": "Ich lade Dich zu meiner Geburtstagsparty ein.",
+      "exampleRu": "I invite you to my birthday party."
+    },
+    {
+      "id": "l14-einladung",
+      "section": "D",
+      "article": "die",
+      "word": "Einladung",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "invitation",
+      "exampleDe": "Vielen Dank für die Einladung!",
+      "exampleRu": "Many thanks for the invitation!"
+    },
+    {
+      "id": "l14-gruss",
+      "section": "D",
+      "article": "der",
+      "word": "Gruss",
+      "wordNote": "-̈e; Freundliche / Viele Grüsse",
+      "partOfSpeech": "noun",
+      "translationRu": "greeting, regards (sign-off)",
+      "exampleDe": "Wir freuen uns auf Ihr Kommen. Freundliche Grüsse",
+      "exampleRu": "We look forward to seeing you. Kind regards"
+    },
+    {
+      "id": "l14-apero",
+      "section": "D",
+      "article": "der",
+      "word": "Apéro",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "apéro, drinks and snacks reception",
+      "exampleDe": "Ich lade Sie alle am Freitag um 15 Uhr zum Apéro ein.",
+      "exampleRu": "I invite you all on Friday at 3 p.m. for an apéro."
+    },
+    {
+      "id": "l14-cervelat",
+      "section": "D",
+      "article": "der",
+      "word": "Cervelat",
+      "wordNote": "-s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "cervelat, Swiss grilling sausage",
+      "exampleDe": "Auf dem Sommerfest gibt es Bratwurst und Cervelat.",
+      "exampleRu": "At the summer party there are bratwursts and cervelats."
+    },
+    {
+      "id": "l14-coiffeuse",
+      "section": "D",
+      "article": "die",
+      "word": "Coiffeuse",
+      "wordNote": "-n / der Coiffeur",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "hairdresser",
+      "exampleDe": "Yvonne Hefti ist Coiffeuse und besucht die Hochzeitsmesse.",
+      "exampleRu": "Yvonne Hefti is a hairdresser and is going to the wedding fair."
+    },
+    {
+      "id": "l14-weihnachten",
+      "section": "E",
+      "article": "das",
+      "word": "Weihnachten",
+      "wordNote": "Sg.; an Weihnachten",
+      "partOfSpeech": "noun",
+      "translationRu": "Christmas",
+      "exampleDe": "An Weihnachten bekommen alle Geschenke.",
+      "exampleRu": "At Christmas everyone gets presents."
+    },
+    {
+      "id": "l14-ostern",
+      "section": "E",
+      "article": "das",
+      "word": "Ostern",
+      "wordNote": "Sg.; an Ostern",
+      "partOfSpeech": "noun",
+      "translationRu": "Easter",
+      "exampleDe": "An Ostern gibt es Ostereier und Zopf.",
+      "exampleRu": "At Easter there are Easter eggs and plaited Zopf bread."
+    },
+    {
+      "id": "l14-hase",
+      "section": "E",
+      "article": "der",
+      "word": "Hase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "hare, rabbit",
+      "exampleDe": "An Ostern bekommen die Kinder Schokoladenhasen.",
+      "exampleRu": "At Easter children get chocolate bunnies."
+    },
+    {
+      "id": "l14-osterhase",
+      "section": "E",
+      "article": "der",
+      "word": "Osterhase",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "Easter Bunny",
+      "exampleDe": "Ostern kommt der Osterhase und versteckt die Eier.",
+      "exampleRu": "At Easter the Easter Bunny comes and hides eggs."
+    },
+    {
+      "id": "l14-osterei",
+      "section": "E",
+      "article": "das",
+      "word": "Osterei",
+      "wordNote": "-er",
+      "partOfSpeech": "noun",
+      "translationRu": "Easter egg",
+      "exampleDe": "Nach dem Frühstück suchen wir im Garten unsere Ostereier.",
+      "exampleRu": "After breakfast we look for our Easter eggs in the garden."
+    },
+    {
+      "id": "l14-silvester",
+      "section": "E",
+      "article": "das",
+      "word": "Silvester",
+      "wordNote": "Sg.; an Silvester",
+      "partOfSpeech": "noun",
+      "translationRu": "New Year's Eve (31 December)",
+      "exampleDe": "An Silvester gibt es ein Feuerwerk.",
+      "exampleRu": "On New Year's Eve people set off fireworks."
+    },
+    {
+      "id": "l14-neujahr",
+      "section": "E",
+      "article": "das",
+      "word": "Neujahr",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "translationRu": "New Year (1 January)",
+      "exampleDe": "Am 1. Januar ist Neujahr. Ein gutes neues Jahr!",
+      "exampleRu": "1 January is New Year's Day. Happy New Year!"
+    },
+    {
+      "id": "l14-feuerwerk",
+      "section": "E",
+      "article": "das",
+      "word": "Feuerwerk",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "fireworks",
+      "exampleDe": "Um Mitternacht finde ich das Feuerwerk immer so toll!",
+      "exampleRu": "At midnight I always think the fireworks are so pretty!"
+    },
+    {
+      "id": "l14-gewinnen",
+      "section": "E",
+      "article": null,
+      "word": "gewinnen",
+      "wordNote": "hat gewonnen",
+      "partOfSpeech": "verb",
+      "translationRu": "to win",
+      "exampleDe": "Alle anderen Eier sind kaputt — dann hast du gewonnen!",
+      "exampleRu": "All the other eggs are broken—so you won!"
+    },
+    {
+      "id": "l14-verstecken",
+      "section": "E",
+      "article": null,
+      "word": "verstecken",
+      "wordNote": "hat versteckt; (sich) verstecken",
+      "partOfSpeech": "verb",
+      "translationRu": "to hide",
+      "exampleDe": "Grossmama sagt: Der Osterhase hat die Ostereier versteckt.",
+      "exampleRu": "Grandma says: the Easter Bunny hid the eggs."
+    },
+    {
+      "id": "l14-sauber",
+      "section": "E",
+      "article": null,
+      "word": "sauber",
+      "partOfSpeech": "adj",
+      "translationRu": "clean",
+      "exampleDe": "Wir räumen die Wohnung auf und machen alles ganz sauber.",
+      "exampleRu": "We clean the flat and make everything completely clean."
+    },
+    {
+      "id": "l14-froehlich",
+      "section": "E",
+      "article": null,
+      "word": "fröhlich",
+      "partOfSpeech": "adj",
+      "translationRu": "cheerful, joyful",
+      "exampleDe": "Am Zuckerfest sind alle fröhlich.",
+      "exampleRu": "At Eid al-Fitr everyone is joyful."
+    },
+    {
+      "id": "l14-verwandte",
+      "section": "E",
+      "article": "der",
+      "word": "Verwandte",
+      "wordNote": "-n / die Verwandte",
+      "partOfSpeech": "noun",
+      "translationRu": "relative",
+      "exampleDe": "Man macht Besuche bei Freunden und Verwandten.",
+      "exampleRu": "People visit friends and relatives."
+    },
+    {
+      "id": "l14-suessigkeit",
+      "section": "E",
+      "article": "die",
+      "word": "Süssigkeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "sweet, candy",
+      "exampleDe": "Die Kinder bekommen Geschenke und Süssigkeiten.",
+      "exampleRu": "Children receive presents and sweets."
+    },
+    {
+      "id": "l14-karte",
+      "section": "E",
+      "article": "die",
+      "word": "Karte",
+      "wordNote": "-n",
+      "partOfSpeech": "noun",
+      "translationRu": "card, postcard",
+      "exampleDe": "Ich schreibe eine Karte zum Geburtstag.",
+      "exampleRu": "I am writing a birthday card."
+    },
+    {
+      "id": "l14-hochzeit",
+      "section": "E",
+      "article": "die",
+      "word": "Hochzeit",
+      "wordNote": "-en",
+      "partOfSpeech": "noun",
+      "translationRu": "wedding",
+      "exampleDe": "Wir gratulieren zur Hochzeit!",
+      "exampleRu": "Congratulations on your wedding!"
+    },
+    {
+      "id": "l14-hochzeitstag",
+      "section": "E",
+      "article": "der",
+      "word": "Hochzeitstag",
+      "wordNote": "-e",
+      "partOfSpeech": "noun",
+      "translationRu": "wedding anniversary",
+      "exampleDe": "Ihren Hochzeitstag feiern Maria und Urs mit der ganzen Familie.",
+      "exampleRu": "Maria and Urs celebrate their wedding anniversary with the whole family."
+    },
+    {
+      "id": "l14-samichlaus",
+      "section": "E",
+      "article": "der",
+      "word": "Samichlaus",
+      "wordNote": "Sg.; mit Schmutzli",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Saint Nicholas (visits on 6 December)",
+      "exampleDe": "Am 6. Dezember kommen der Samichlaus und der Schmutzli.",
+      "exampleRu": "On 6 December Samichlaus and Schmutzli come."
+    },
+    {
+      "id": "l14-christbaum",
+      "section": "E",
+      "article": "der",
+      "word": "Christbaum",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Christmas tree",
+      "exampleDe": "Der Christbaum ist an Weihnachten immer so schön.",
+      "exampleRu": "The Christmas tree is always so pretty at Christmas."
+    },
+    {
+      "id": "l14-christkind",
+      "section": "E",
+      "article": "das",
+      "word": "Christkind",
+      "wordNote": "Sg.",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Christ Child (brings presents)",
+      "exampleDe": "In der Schweiz bringt das Christkind an Weihnachten die Geschenke.",
+      "exampleRu": "In Switzerland the Christ Child brings presents at Christmas."
+    },
+    {
+      "id": "l14-zopf",
+      "section": "E",
+      "article": "der",
+      "word": "Zopf",
+      "wordNote": "-̈e",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "Zopf, plaited Sunday bread",
+      "exampleDe": "Am Ostersonntag gibt es Osterkuchen und Zopf.",
+      "exampleRu": "On Easter Sunday people eat Easter cake and Zopf."
+    },
+    {
+      "id": "l14-mueesli",
+      "section": "E",
+      "article": "das",
+      "word": "Müesli",
+      "wordNote": "- / -s",
+      "partOfSpeech": "noun",
+      "isSwiss": true,
+      "translationRu": "muesli (Bircher muesli)",
+      "exampleDe": "Zum Frühstück esse ich gern ein frisches Müesli.",
+      "exampleRu": "For breakfast I like eating fresh muesli."
+    }
+  ]
+}

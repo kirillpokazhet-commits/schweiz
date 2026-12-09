@@ -8,7 +8,7 @@ export const STRICT_LOCALES = ['es', 'en'];
 
 // TEMPORARY: while en lessons are being generated, missing en/lesson-XX.json
 // files are tolerated. Set to false after Lesson 14 is done (strict mode for all 14).
-export const EN_ALLOW_PARTIAL = true;
+export const EN_ALLOW_PARTIAL = false;
 
 export function allowsMissingFiles(locale) {
   if (locale === 'en') return EN_ALLOW_PARTIAL;

@@ -776,7 +776,7 @@
     {
       "id": "step-1",
       "order": 1,
-      "badge": "Lesson 1",
+      "badge": "Step 1",
       "title": "Groceries and Ja-/Nein-Fragen",
       "subtitle": "Basic groceries, a shopping list and a question with the verb in 1st position",
       "minutes": 5,
@@ -810,7 +810,7 @@
     {
       "id": "step-2",
       "order": 2,
-      "badge": "Lesson 2",
+      "badge": "Step 2",
       "title": "The articles ein / eine and kein / keine",
       "subtitle": "The indefinite article, kein vs nicht, asking again and stressed vowels",
       "minutes": 7,
@@ -848,7 +848,7 @@
     {
       "id": "step-3",
       "order": 3,
-      "badge": "Lesson 3",
+      "badge": "Step 3",
       "title": "Plural and keine",
       "subtitle": "Five types of Plural, Das sind and negation in the plural",
       "minutes": 6,
@@ -882,7 +882,7 @@
     {
       "id": "step-4",
       "order": 4,
-      "badge": "Lesson 4",
+      "badge": "Step 4",
       "title": "Numbers up to 100, prices in Switzerland and measures",
       "subtitle": "Two-digit numbers, francs, Rappen, packages, Pfund and kostet / kosten",
       "minutes": 7,
@@ -920,7 +920,7 @@
     {
       "id": "step-5",
       "order": 5,
-      "badge": "Lesson 5",
+      "badge": "Step 5",
       "title": "At the market, möchte, recipes and labels",
       "subtitle": "Polite ordering, a dialogue at the counter, Swiss departments and packaging",
       "minutes": 7,
@@ -991,7 +991,7 @@
     {
       "id": "l03-s1-01",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Basic groceries",
+      "topic": "Step 1 · Basic groceries",
       "type": "match",
       "promptRu": "Match the German groceries with their translation:",
       "pairs": [
@@ -1017,7 +1017,7 @@
     {
       "id": "l03-s1-02",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Shopping verbs",
+      "topic": "Step 1 · Shopping verbs",
       "type": "choice",
       "promptRu": "Choose the right verb in a question about a shopping list:",
       "contextDe": "Kim, ___ du Reis?",
@@ -1033,7 +1033,7 @@
     {
       "id": "l03-s1-03",
       "stepId": "step-1",
-      "topic": "Lesson 1 · Ja-/Nein-Frage",
+      "topic": "Step 1 · Ja-/Nein-Frage",
       "type": "builder",
       "promptRu": "Build a yes/no question about groceries at home:",
       "translationRu": "Do we have sugar?",
@@ -1051,7 +1051,7 @@
     {
       "id": "l03-s1-04",
       "stepId": "step-1",
-      "topic": "Lesson 1 · In the shop",
+      "topic": "Step 1 · In the shop",
       "type": "dialogue",
       "situationRu": "A customer in a shop politely asks whether eggs are on sale",
       "speakerName": "Customer",
@@ -1069,7 +1069,7 @@
     {
       "id": "l03-s2-01",
       "stepId": "step-2",
-      "topic": "Lesson 2 · ein and eine",
+      "topic": "Step 2 · ein and eine",
       "type": "choice",
       "promptRu": "Choose the right article for the word die Birne:",
       "contextDe": "Das ist kein Apfel. Das ist ___ Birne.",
@@ -1085,7 +1085,7 @@
     {
       "id": "l03-s2-02",
       "stepId": "step-2",
-      "topic": "Lesson 2 · kein and keine",
+      "topic": "Step 2 · kein and keine",
       "type": "cloze",
       "promptRu": "Insert the correct article forms into the dialogue about a chocolate egg:",
       "parts": [
@@ -1111,7 +1111,7 @@
     {
       "id": "l03-s2-03",
       "stepId": "step-2",
-      "topic": "Lesson 2 · Stressed vowel",
+      "topic": "Step 2 · Stressed vowel",
       "type": "match",
       "promptRu": "Match the word with the type of stressed vowel:",
       "pairs": [
@@ -1137,7 +1137,7 @@
     {
       "id": "l03-s2-04",
       "stepId": "step-2",
-      "topic": "Lesson 2 · What is this called in German?",
+      "topic": "Step 2 · What is this called in German?",
       "type": "dialogue",
       "situationRu": "You point at an orange and ask for its German name",
       "speakerName": "Teacher",
@@ -1155,7 +1155,7 @@
     {
       "id": "l03-s3-01",
       "stepId": "step-3",
-      "topic": "Lesson 3 · Plural groups",
+      "topic": "Step 3 · Plural groups",
       "type": "match",
       "promptRu": "Match the singular food with its plural form:",
       "pairs": [
@@ -1181,7 +1181,7 @@
     {
       "id": "l03-s3-02",
       "stepId": "step-3",
-      "topic": "Lesson 3 · Vegetables and fruit in the plural",
+      "topic": "Step 3 · Vegetables and fruit in the plural",
       "type": "cloze",
       "promptRu": "Write the plural forms for potatoes and onions:",
       "parts": [
@@ -1205,7 +1205,7 @@
     {
       "id": "l03-s3-03",
       "stepId": "step-3",
-      "topic": "Lesson 3 · Negation in the plural",
+      "topic": "Step 3 · Negation in the plural",
       "type": "choice",
       "promptRu": "How do you correctly say “There are no bananas on shelf B”?",
       "contextDe": "In Regal B ___ Bananen.",
@@ -1221,7 +1221,7 @@
     {
       "id": "l03-s3-04",
       "stepId": "step-3",
-      "topic": "Lesson 3 · A question about several things",
+      "topic": "Step 3 · A question about several things",
       "type": "builder",
       "promptRu": "Build the answer “No, these are not apples”:",
       "translationRu": "No, these are not apples.",
@@ -1241,7 +1241,7 @@
     {
       "id": "l03-s4-01",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Prices in Switzerland",
+      "topic": "Step 4 · Prices in Switzerland",
       "type": "choice",
       "promptRu": "How do you read the Swiss price tag Fr. 3.45?",
       "options": [
@@ -1256,7 +1256,7 @@
     {
       "id": "l03-s4-02",
       "stepId": "step-4",
-      "topic": "Lesson 4 · Packages and measures",
+      "topic": "Step 4 · Packages and measures",
       "type": "match",
       "promptRu": "Match the package or measure with a suitable food:",
       "pairs": [
@@ -1282,7 +1282,7 @@
     {
       "id": "l03-s4-03",
       "stepId": "step-4",
-      "topic": "Lesson 4 · kostet or kosten",
+      "topic": "Step 4 · kostet or kosten",
       "type": "cloze",
       "promptRu": "Choose the correct form of the verb kosten in two questions about price:",
       "parts": [
@@ -1306,7 +1306,7 @@
     {
       "id": "l03-s4-04",
       "stepId": "step-4",
-      "topic": "Lesson 4 · A question about price",
+      "topic": "Step 4 · A question about price",
       "type": "builder",
       "promptRu": "Build a question about the price of one kilo of oranges:",
       "translationRu": "How much does a kilo of oranges cost?",
@@ -1327,7 +1327,7 @@
     {
       "id": "l03-s5-01",
       "stepId": "step-5",
-      "topic": "Lesson 5 · The verb möchte",
+      "topic": "Step 5 · The verb möchte",
       "type": "choice",
       "promptRu": "Choose the correct form of möchte for the 3rd person (my son):",
       "contextDe": "Mein Sohn ___ Bananen-Crêpes.",
@@ -1343,7 +1343,7 @@
     {
       "id": "l03-s5-02",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Dialogue at the market",
+      "topic": "Step 5 · Dialogue at the market",
       "type": "dialogue",
       "situationRu": "You are buying pears at the market; the seller asks whether you need anything else",
       "speakerName": "Saleswoman",
@@ -1361,7 +1361,7 @@
     {
       "id": "l03-s5-03",
       "stepId": "step-5",
-      "topic": "Lesson 5 · A product label",
+      "topic": "Step 5 · A product label",
       "type": "match",
       "promptRu": "Match the text on the packaging with its meaning:",
       "pairs": [
@@ -1387,7 +1387,7 @@
     {
       "id": "l03-s5-04",
       "stepId": "step-5",
-      "topic": "Lesson 5 · Teigtaschen recipe",
+      "topic": "Step 5 · Teigtaschen recipe",
       "type": "cloze",
       "promptRu": "Complete the ingredient list for a dumpling recipe:",
       "parts": [
